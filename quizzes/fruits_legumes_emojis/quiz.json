@@ -1,0 +1,137 @@
+{
+ "title": "FRUITS & LÉGUMES",
+ "logo": "🥕",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🥕",
+   "🍎",
+   "🥦",
+   "🍇",
+   "🍋"
+  ]
+ },
+ "accroche_screen": "10 FRUITS ET LÉGUMES\nCACHÉS !",
+ "accroche_voice": "Dix fruits et légumes cachés dans des émojis. Trouve-les !",
+ "default_qtext": "QU'EST-CE\nQUE C'EST ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🟠🍊➡️🍹"
+   },
+   "short": "Jus d'orange",
+   "big": "JUS D'ORANGE",
+   "voice_r": "Du jus d'orange ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍓🍰"
+   },
+   "short": "Fraisier",
+   "big": "UN FRAISIER",
+   "voice_r": "Un fraisier !",
+   "voice_q": "Et celle-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥔🍟"
+   },
+   "short": "Pomme de terre",
+   "big": "POMME\nDE TERRE",
+   "voice_r": "La pomme de terre ! Bien joué !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌽🍿"
+   },
+   "short": "Maïs",
+   "big": "MAÏS",
+   "voice_r": "Le maïs !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍎🌲"
+   },
+   "short": "Pomme de pin",
+   "big": "POMME DE PIN",
+   "voice_r": "Une pomme de pin ! Piège !",
+   "voice_q": "Facile ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥒🧂🫙"
+   },
+   "short": "Cornichon",
+   "big": "CORNICHON",
+   "voice_r": "Le cornichon ! Bravo !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍇🍷"
+   },
+   "short": "Raisin",
+   "big": "RAISIN",
+   "voice_r": "Le raisin !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍋🥧"
+   },
+   "short": "Tarte citron",
+   "big": "TARTE\nAU CITRON",
+   "voice_r": "La tarte au citron !",
+   "voice_q": "Allez !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🟢🥑🌮"
+   },
+   "short": "Guacamole",
+   "big": "GUACAMOLE",
+   "voice_r": "Le guacamole !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🫘☕"
+   },
+   "short": "Café",
+   "big": "GRAIN DE CAFÉ",
+   "voice_r": "Le grain de café !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

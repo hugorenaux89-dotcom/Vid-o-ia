@@ -1,0 +1,221 @@
+{
+ "title": "QUIZ SCIENCES",
+ "logo": "⚗️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "⚗️",
+   "🔬",
+   "🧪",
+   "🧲",
+   "⚛️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nDE SCIENCES !",
+ "accroche_voice": "Dix questions de sciences. Mets ta blouse !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💧",
+    "prompt": "Quelle est la formule de l'eau ?",
+    "options": [
+     "CO2",
+     "H2O",
+     "O2",
+     "NaCl"
+    ],
+    "answer": 1
+   },
+   "short": "H2O",
+   "big": "B. H2O",
+   "voice_q": "Quelle est la formule de l'eau ?",
+   "voice_r": "H deux O ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌳",
+    "prompt": "Quel gaz les plantes rejettent-elles le jour ?",
+    "options": [
+     "Le dioxyde de carbone",
+     "L'oxygène",
+     "L'azote",
+     "L'hélium"
+    ],
+    "answer": 1
+   },
+   "short": "Oxygène",
+   "big": "B. L'OXYGÈNE",
+   "voice_q": "Quel gaz les plantes rejettent-elles le jour ?",
+   "voice_r": "L'oxygène !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧲",
+    "prompt": "Quels pôles d'aimants s'attirent ?",
+    "options": [
+     "Nord et nord",
+     "Sud et sud",
+     "Nord et sud",
+     "Aucun"
+    ],
+    "answer": 2
+   },
+   "short": "Nord et sud",
+   "big": "C. NORD ET SUD",
+   "voice_q": "Quels pôles d'aimants s'attirent ?",
+   "voice_r": "Nord et sud ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌡️",
+    "prompt": "À quelle température l'eau gèle-t-elle ?",
+    "options": [
+     "Zéro degré",
+     "Dix degrés",
+     "Moins dix degrés",
+     "Quatre degrés"
+    ],
+    "answer": 0
+   },
+   "short": "0 °C",
+   "big": "A. ZÉRO DEGRÉ",
+   "voice_q": "À quelle température l'eau gèle-t-elle ?",
+   "voice_r": "Zéro degré !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧂",
+    "prompt": "Quelle est la formule du sel de table ?",
+    "options": [
+     "NaCl",
+     "KCl",
+     "H2O",
+     "CaCO3"
+    ],
+    "answer": 0
+   },
+   "short": "NaCl",
+   "big": "A. NACL",
+   "voice_q": "Quelle est la formule du sel de table ?",
+   "voice_r": "N A C L !",
+   "source": "Chlorure de sodium.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💡",
+    "prompt": "Quelle est la vitesse de la lumière, environ ?",
+    "options": [
+     "Trois cents kilomètres par seconde",
+     "Trois mille kilomètres par seconde",
+     "Trois cent mille kilomètres par seconde",
+     "Trois millions de kilomètres par seconde"
+    ],
+    "answer": 2
+   },
+   "short": "300 000 km/s",
+   "big": "C. TROIS CENT MILLE KILOMÈTRES PAR SECONDE",
+   "voice_q": "Quelle est la vitesse de la lumière, environ ?",
+   "voice_r": "Trois cent mille kilomètres par seconde !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍎",
+    "prompt": "Qui a formulé la loi de la gravitation universelle ?",
+    "options": [
+     "Einstein",
+     "Newton",
+     "Galilée",
+     "Darwin"
+    ],
+    "answer": 1
+   },
+   "short": "Newton",
+   "big": "B. NEWTON",
+   "voice_q": "Qui a formulé la loi de la gravitation universelle ?",
+   "voice_r": "Isaac Newton !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚛️",
+    "prompt": "Quel est l'élément le plus abondant dans l'univers ?",
+    "options": [
+     "L'oxygène",
+     "Le carbone",
+     "L'hydrogène",
+     "Le fer"
+    ],
+    "answer": 2
+   },
+   "short": "Hydrogène",
+   "big": "C. L'HYDROGÈNE",
+   "voice_q": "Quel est l'élément le plus abondant dans l'univers ?",
+   "voice_r": "L'hydrogène !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧪",
+    "prompt": "Quel est le symbole chimique de l'or ?",
+    "options": [
+     "Or",
+     "Au",
+     "Ag",
+     "Go"
+    ],
+    "answer": 1
+   },
+   "short": "Au",
+   "big": "B. AU",
+   "voice_q": "Quel est le symbole chimique de l'or ?",
+   "voice_r": "A U ! Du latin aurum !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☢️",
+    "prompt": "Qui a reçu deux prix Nobel dans deux sciences différentes ?",
+    "options": [
+     "Albert Einstein",
+     "Marie Curie",
+     "Louis Pasteur",
+     "Isaac Newton"
+    ],
+    "answer": 1
+   },
+   "short": "Marie Curie",
+   "big": "B. MARIE CURIE",
+   "voice_q": "Qui a reçu deux prix Nobel dans deux sciences différentes ?",
+   "voice_r": "Marie Curie ! Physique et chimie !",
+   "source": "1903 et 1911.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

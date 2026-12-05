@@ -1,0 +1,221 @@
+{
+ "title": "FRANCOPHONIE",
+ "logo": "🗣️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🗣️",
+   "🇫🇷",
+   "🇧🇪",
+   "🇨🇭",
+   "🇨🇦"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS SUR\nLE FRANÇAIS DANS LE MONDE !",
+ "accroche_voice": "Le français dans le monde. Dix questions !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "Dans quelle province canadienne le français est-il la seule langue officielle ?",
+    "options": [
+     "L'Ontario",
+     "Le Québec",
+     "La Colombie-Britannique",
+     "L'Alberta"
+    ],
+    "answer": 1
+   },
+   "short": "Québec",
+   "big": "B. LE QUÉBEC",
+   "voice_q": "Dans quelle province canadienne le français est-il la seule langue officielle ?",
+   "voice_r": "Le Québec ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "Combien de langues officielles a la Belgique ?",
+    "options": [
+     "Une",
+     "Deux",
+     "Trois",
+     "Quatre"
+    ],
+    "answer": 2
+   },
+   "short": "Trois",
+   "big": "C. TROIS",
+   "voice_q": "Combien de langues officielles a la Belgique ?",
+   "voice_r": "Trois ! Français, néerlandais, allemand !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "Combien de langues officielles a la Suisse ?",
+    "options": [
+     "Deux",
+     "Trois",
+     "Quatre",
+     "Cinq"
+    ],
+    "answer": 2
+   },
+   "short": "Quatre",
+   "big": "C. QUATRE",
+   "voice_q": "Combien de langues officielles a la Suisse ?",
+   "voice_r": "Quatre ! Bien joué !",
+   "source": "Allemand, français, italien, romanche.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌍",
+    "prompt": "Sur quel continent vivent le plus de francophones ?",
+    "options": [
+     "L'Europe",
+     "L'Afrique",
+     "L'Amérique",
+     "L'Asie"
+    ],
+    "answer": 1
+   },
+   "short": "Afrique",
+   "big": "B. L'AFRIQUE",
+   "voice_q": "Sur quel continent vivent le plus de francophones ?",
+   "voice_r": "En Afrique !",
+   "source": "OIF.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇳",
+    "prompt": "Quelle est la langue officielle du Sénégal ?",
+    "options": [
+     "L'anglais",
+     "Le wolof",
+     "Le français",
+     "L'arabe"
+    ],
+    "answer": 2
+   },
+   "short": "Français",
+   "big": "C. LE FRANÇAIS",
+   "voice_q": "Quelle est la langue officielle du Sénégal ?",
+   "voice_r": "Le français !",
+   "source": "Wolof : langue nationale.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏙️",
+    "prompt": "Quelle ville a le plus de francophones au monde ?",
+    "options": [
+     "Paris",
+     "Montréal",
+     "Kinshasa",
+     "Abidjan"
+    ],
+    "answer": 2
+   },
+   "short": "Kinshasa",
+   "big": "C. KINSHASA",
+   "voice_q": "Quelle ville a le plus de francophones au monde ?",
+   "voice_r": "Kinshasa ! Devant Paris ! Bravo !",
+   "source": "Kinshasa souvent citée première.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇹",
+    "prompt": "Quel pays des Caraïbes parle français et créole ?",
+    "options": [
+     "Cuba",
+     "Haïti",
+     "La Jamaïque",
+     "Porto Rico"
+    ],
+    "answer": 1
+   },
+   "short": "Haïti",
+   "big": "B. HAÏTI",
+   "voice_q": "Quel pays des Caraïbes parle français et créole ?",
+   "voice_r": "Haïti !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇺",
+    "prompt": "Combien de langues officielles a le Luxembourg ?",
+    "options": [
+     "Une",
+     "Deux",
+     "Trois",
+     "Quatre"
+    ],
+    "answer": 2
+   },
+   "short": "Trois",
+   "big": "C. TROIS",
+   "voice_q": "Combien de langues officielles a le Luxembourg ?",
+   "voice_r": "Trois !",
+   "source": "Luxembourgeois, français, allemand.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📚",
+    "prompt": "Quelle institution veille sur la langue française ?",
+    "options": [
+     "La Sorbonne",
+     "L'Académie française",
+     "Le Sénat",
+     "L'Élysée"
+    ],
+    "answer": 1
+   },
+   "short": "Académie fr.",
+   "big": "B. L'ACADÉMIE FRANÇAISE",
+   "voice_q": "Quelle institution veille sur la langue française ?",
+   "voice_r": "L'Académie française !",
+   "source": "1635.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌐",
+    "prompt": "Combien de personnes parlent français dans le monde, environ ?",
+    "options": [
+     "Cent millions",
+     "Trois cents millions",
+     "Un milliard",
+     "Deux milliards"
+    ],
+    "answer": 1
+   },
+   "short": "~320 millions",
+   "big": "B. TROIS CENTS MILLIONS",
+   "voice_q": "Combien de personnes parlent français dans le monde, environ ?",
+   "voice_r": "Plus de trois cents millions !",
+   "source": "OIF ~321 M (2022).",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

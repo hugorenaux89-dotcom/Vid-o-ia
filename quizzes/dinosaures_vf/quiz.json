@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🦖",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦖",
+   "🦕",
+   "🌋",
+   "🦴",
+   "🥚"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nSPÉCIAL DINOSAURES !",
+ "accroche_voice": "Vrai ou faux, spécial dinosaures. Rugissant !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦖",
+    "text": "Le T-rex vivait à la même époque que le stégosaure.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le T-rex vivait à la même époque que le stégosaure.",
+   "voice_r": "Faux ! Plus de quatre-vingts millions d'années d'écart !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐦",
+    "text": "Les oiseaux sont des descendants des dinosaures.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les oiseaux sont des descendants des dinosaures.",
+   "voice_r": "Vrai ! Ce sont des dinosaures !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "☄️",
+    "text": "Une météorite a contribué à l'extinction des dinosaures.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une météorite a contribué à l'extinction des dinosaures.",
+   "voice_r": "Vrai ! Il y a soixante-six millions d'années !",
+   "source": "Chicxulub.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦕",
+    "text": "Le diplodocus était carnivore.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le diplodocus était carnivore.",
+   "voice_r": "Faux ! Il mangeait des plantes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥚",
+    "text": "Les dinosaures pondaient des œufs.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les dinosaures pondaient des œufs.",
+   "voice_r": "Vrai ! Tous pondaient des œufs !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪶",
+    "text": "Certains dinosaures avaient des plumes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certains dinosaures avaient des plumes.",
+   "voice_r": "Vrai ! Beaucoup en avaient !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦈",
+    "text": "Le mégalodon était un dinosaure.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le mégalodon était un dinosaure.",
+   "voice_r": "Faux ! C'était un requin !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇷",
+    "text": "On a trouvé des fossiles de dinosaures en France.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On a trouvé des fossiles de dinosaures en France.",
+   "voice_r": "Vrai ! Beaucoup !",
+   "source": "Ex. Plateau de Pléchaud.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦖",
+    "text": "Le T-rex avait des bras plus longs que les nôtres.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le T-rex avait des bras plus longs que les nôtres.",
+   "voice_r": "Faux ! Environ un mètre, mais très peu utiles !",
+   "source": "~1 m ; comparable ou plus court que nos bras.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐊",
+    "text": "Le crocodile est plus proche des dinosaures que le lézard.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le crocodile est plus proche des dinosaures que le lézard.",
+   "voice_r": "Vrai ! Ce sont des archosaures !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
