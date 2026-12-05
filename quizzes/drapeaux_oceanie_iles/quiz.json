@@ -1,0 +1,137 @@
+{
+ "title": "DRAPEAUX DES ÎLES",
+ "logo": "🏝️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏝️",
+   "🌊",
+   "🐚",
+   "🌺",
+   "⛵"
+  ]
+ },
+ "accroche_screen": "10 DRAPEAUX D'ÎLES :\nMÊME LES PROS GALÈRENT !",
+ "accroche_voice": "Dix drapeaux d'îles. Même les pros galèrent !",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇺"
+   },
+   "short": "Cuba",
+   "big": "CUBA",
+   "voice_r": "Cuba ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇲"
+   },
+   "short": "Jamaïque",
+   "big": "JAMAÏQUE",
+   "voice_r": "La Jamaïque !",
+   "voice_q": "Au suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇸"
+   },
+   "short": "Islande",
+   "big": "ISLANDE",
+   "voice_r": "L'Islande ! Bien joué !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇺"
+   },
+   "short": "Maurice",
+   "big": "ÎLE MAURICE",
+   "voice_r": "L'île Maurice !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇯"
+   },
+   "short": "Fidji",
+   "big": "FIDJI",
+   "voice_r": "Les Fidji !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇾"
+   },
+   "short": "Chypre",
+   "big": "CHYPRE",
+   "voice_r": "Chypre ! La carte est sur le drapeau !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇨"
+   },
+   "short": "Seychelles",
+   "big": "SEYCHELLES",
+   "voice_r": "Les Seychelles !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇬"
+   },
+   "short": "Papouasie",
+   "big": "PAPOUASIE-\nNOUVELLE-GUINÉE",
+   "voice_r": "La Papouasie-Nouvelle-Guinée !",
+   "voice_q": "Et celle-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇻🇺"
+   },
+   "short": "Vanuatu",
+   "big": "VANUATU",
+   "voice_r": "Le Vanuatu !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇴"
+   },
+   "short": "Tonga",
+   "big": "TONGA",
+   "voice_r": "Les Tonga !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

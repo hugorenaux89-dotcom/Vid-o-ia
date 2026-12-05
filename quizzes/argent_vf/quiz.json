@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "💶",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "💶",
+   "💰",
+   "🪙",
+   "🏦",
+   "💳"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nSPÉCIAL ARGENT !",
+ "accroche_voice": "Vrai ou faux, spécial argent. Accroche-toi !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💶",
+    "text": "L'euro est la monnaie de la France depuis deux mille deux.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'euro est la monnaie de la France depuis deux mille deux.",
+   "voice_r": "Vrai ! Les pièces et billets, en deux mille deux !",
+   "source": "Euro fiduciaire 2002.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇬🇧",
+    "text": "Le Royaume-Uni utilise l'euro.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le Royaume-Uni utilise l'euro.",
+   "voice_r": "Faux ! C'est la livre sterling !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪙",
+    "text": "Les pièces d'un euro sont identiques dans tous les pays.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les pièces d'un euro sont identiques dans tous les pays.",
+   "voice_r": "Faux ! Une face change selon le pays !",
+   "source": "Face nationale.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇭",
+    "text": "La Suisse utilise le franc suisse.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La Suisse utilise le franc suisse.",
+   "voice_r": "Vrai ! Le franc suisse !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💵",
+    "text": "Les billets en euros sont faits en papier de coton.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les billets en euros sont faits en papier de coton.",
+   "voice_r": "Vrai ! En fibres de coton !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐚",
+    "text": "Des coquillages ont servi de monnaie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Des coquillages ont servi de monnaie.",
+   "voice_r": "Vrai ! Les cauris !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇯🇵",
+    "text": "La monnaie du Japon est le yuan.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La monnaie du Japon est le yuan.",
+   "voice_r": "Faux ! C'est le yen !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💳",
+    "text": "La carte bancaire a été inventée avant la télévision.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La carte bancaire a été inventée avant la télévision.",
+   "voice_r": "Faux ! Bien après !",
+   "source": "TV années 1920, carte 1950.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏦",
+    "text": "Le mot « banque » vient du banc des changeurs italiens.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le mot « banque » vient du banc des changeurs italiens.",
+   "voice_r": "Vrai ! Du banco italien !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💶",
+    "text": "Le plus gros billet en euros vaut cinq cents euros.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le plus gros billet en euros vaut cinq cents euros.",
+   "voice_r": "Vrai ! Il existe encore, mais n'est plus fabriqué !",
+   "source": "Émission arrêtée en 2019.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

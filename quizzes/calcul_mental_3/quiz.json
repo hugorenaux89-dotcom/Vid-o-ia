@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🔢",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔢",
+   "➗",
+   "✖️",
+   "➕",
+   "🧠"
+  ]
+ },
+ "accroche_screen": "10 CALCULS :\nLE DERNIER EST VICIEUX !",
+ "accroche_voice": "Dix calculs. Le dernier est vicieux !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "11 + 11 = ?",
+    "reveal_emoji": "✅",
+    "size": 90,
+    "reveal_text": "11 + 11 = 22"
+   },
+   "short": "22",
+   "big": "22",
+   "voice_q": "Onze plus onze ?",
+   "voice_r": "Vingt-deux ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "9 × 9 = ?",
+    "reveal_emoji": "✅",
+    "size": 90,
+    "reveal_text": "9 × 9 = 81"
+   },
+   "short": "81",
+   "big": "81",
+   "voice_q": "Neuf fois neuf ?",
+   "voice_r": "Quatre-vingt-un !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "72 ÷ 8 = ?",
+    "reveal_emoji": "✅",
+    "size": 90,
+    "reveal_text": "72 ÷ 8 = 9"
+   },
+   "short": "9",
+   "big": "9",
+   "voice_q": "Soixante-douze divisé par huit ?",
+   "voice_r": "Neuf ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "35 + 47 = ?",
+    "reveal_emoji": "✅",
+    "size": 90,
+    "reveal_text": "35 + 47 = 82"
+   },
+   "short": "82",
+   "big": "82",
+   "voice_q": "Trente-cinq plus quarante-sept ?",
+   "voice_r": "Quatre-vingt-deux !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Le tiers de 90 ?",
+    "reveal_emoji": "✅",
+    "size": 90,
+    "reveal_text": "90 ÷ 3 = 30"
+   },
+   "short": "30",
+   "big": "30",
+   "voice_q": "Le tiers de quatre-vingt-dix ?",
+   "voice_r": "Trente !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "8 + 8 ÷ 8 = ?",
+    "reveal_emoji": "⚠️",
+    "size": 90,
+    "reveal_text": "8 + 1 = 9"
+   },
+   "short": "9",
+   "big": "9",
+   "voice_q": "Attention ! Huit plus huit divisé par huit ?",
+   "voice_r": "Neuf ! Pas deux ! Bravo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "16 × 25 = ?",
+    "reveal_emoji": "✅",
+    "size": 90,
+    "reveal_text": "16 × 25 = 400"
+   },
+   "short": "400",
+   "big": "400",
+   "voice_q": "Seize fois vingt-cinq ?",
+   "voice_r": "Quatre cents !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1000 − 1 − 10 − 100 = ?",
+    "reveal_emoji": "✅",
+    "size": 90,
+    "reveal_text": "1000 − 111 = 889"
+   },
+   "short": "889",
+   "big": "889",
+   "voice_q": "Mille moins un, moins dix, moins cent ?",
+   "voice_r": "Huit cent quatre-vingt-neuf !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "2 puissance 10 ?",
+    "reveal_emoji": "🔥",
+    "size": 90,
+    "reveal_text": "2¹⁰ = 1024"
+   },
+   "short": "1024",
+   "big": "1024",
+   "voice_q": "Deux puissance dix ?",
+   "voice_r": "Mille vingt-quatre !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "0,1 + 0,2 × 10 = ?",
+    "reveal_emoji": "🔥",
+    "size": 90,
+    "reveal_text": "0,1 + 2 = 2,1"
+   },
+   "short": "2,1",
+   "big": "2,1",
+   "voice_q": "Le dernier ! Zéro virgule un, plus zéro virgule deux fois dix ?",
+   "voice_r": "Deux virgule un !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

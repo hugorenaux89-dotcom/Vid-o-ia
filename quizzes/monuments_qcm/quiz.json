@@ -1,0 +1,221 @@
+{
+ "title": "MONUMENTS",
+ "logo": "🗽",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🗽",
+   "🗼",
+   "🏛️",
+   "🕌",
+   "🏯"
+  ]
+ },
+ "accroche_screen": "10 MONUMENTS :\nOÙ SONT-ILS ?",
+ "accroche_voice": "Dix monuments célèbres. Tu sais où ils sont ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗼",
+    "prompt": "Dans quelle ville se trouve la tour Eiffel ?",
+    "options": [
+     "Lyon",
+     "Paris",
+     "Marseille",
+     "Bruxelles"
+    ],
+    "answer": 1
+   },
+   "short": "Paris",
+   "big": "B. PARIS",
+   "voice_q": "Dans quelle ville se trouve la tour Eiffel ?",
+   "voice_r": "Paris ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗽",
+    "prompt": "Dans quelle ville se trouve la statue de la Liberté ?",
+    "options": [
+     "Washington",
+     "New York",
+     "Boston",
+     "Chicago"
+    ],
+    "answer": 1
+   },
+   "short": "New York",
+   "big": "B. NEW YORK",
+   "voice_q": "Dans quelle ville se trouve la statue de la Liberté ?",
+   "voice_r": "New York !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏛️",
+    "prompt": "Dans quelle ville se trouve le Colisée ?",
+    "options": [
+     "Athènes",
+     "Rome",
+     "Naples",
+     "Florence"
+    ],
+    "answer": 1
+   },
+   "short": "Rome",
+   "big": "B. ROME",
+   "voice_q": "Dans quelle ville se trouve le Colisée ?",
+   "voice_r": "Rome ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕌",
+    "prompt": "Dans quel pays se trouve le Taj Mahal ?",
+    "options": [
+     "Le Pakistan",
+     "L'Inde",
+     "L'Iran",
+     "L'Égypte"
+    ],
+    "answer": 1
+   },
+   "short": "Inde",
+   "big": "B. L'INDE",
+   "voice_q": "Dans quel pays se trouve le Taj Mahal ?",
+   "voice_r": "En Inde !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗿",
+    "prompt": "Où se trouvent les statues Moaï ?",
+    "options": [
+     "Hawaï",
+     "L'île de Pâques",
+     "Tahiti",
+     "Madagascar"
+    ],
+    "answer": 1
+   },
+   "short": "Île de Pâques",
+   "big": "B. L'ÎLE DE PÂQUES",
+   "voice_q": "Où se trouvent les statues Moaï ?",
+   "voice_r": "Sur l'île de Pâques !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛰️",
+    "prompt": "Dans quel pays se trouve le Machu Picchu ?",
+    "options": [
+     "Le Mexique",
+     "Le Pérou",
+     "La Bolivie",
+     "Le Chili"
+    ],
+    "answer": 1
+   },
+   "short": "Pérou",
+   "big": "B. LE PÉROU",
+   "voice_q": "Dans quel pays se trouve le Machu Picchu ?",
+   "voice_r": "Au Pérou ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏰",
+    "prompt": "Dans quel pays se trouve le château de Neuschwanstein ?",
+    "options": [
+     "L'Autriche",
+     "L'Allemagne",
+     "La Suisse",
+     "La France"
+    ],
+    "answer": 1
+   },
+   "short": "Allemagne",
+   "big": "B. L'ALLEMAGNE",
+   "voice_q": "Dans quel pays se trouve le château de Neuschwanstein ?",
+   "voice_r": "En Allemagne ! En Bavière !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛪",
+    "prompt": "Dans quelle ville se trouve la Sagrada Família ?",
+    "options": [
+     "Madrid",
+     "Séville",
+     "Barcelone",
+     "Valence"
+    ],
+    "answer": 2
+   },
+   "short": "Barcelone",
+   "big": "C. BARCELONE",
+   "voice_q": "Dans quelle ville se trouve la Sagrada Família ?",
+   "voice_r": "À Barcelone !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛕",
+    "prompt": "Dans quel pays se trouve Angkor Vat ?",
+    "options": [
+     "La Thaïlande",
+     "Le Vietnam",
+     "Le Cambodge",
+     "Le Laos"
+    ],
+    "answer": 2
+   },
+   "short": "Cambodge",
+   "big": "C. LE CAMBODGE",
+   "voice_q": "Dans quel pays se trouve Angkor Vat ?",
+   "voice_r": "Au Cambodge !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏺",
+    "prompt": "Dans quel pays se trouve la cité de Pétra ?",
+    "options": [
+     "L'Égypte",
+     "La Jordanie",
+     "Israël",
+     "La Syrie"
+    ],
+    "answer": 1
+   },
+   "short": "Jordanie",
+   "big": "B. LA JORDANIE",
+   "voice_q": "Dans quel pays se trouve la cité de Pétra ?",
+   "voice_r": "En Jordanie !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
