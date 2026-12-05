@@ -1,0 +1,161 @@
+{
+ "title": "ÉNIGMES",
+ "logo": "🧠",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧠",
+   "🤯",
+   "❓",
+   "💡",
+   "🔍"
+  ]
+ },
+ "accroche_screen": "10 ÉNIGMES :\n99 % SE TROMPENT !",
+ "accroche_voice": "Dix énigmes. Presque tout le monde se trompe !",
+ "default_qtext": "TA RÉPONSE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "Combien de mois ont 28 jours ?",
+    "reveal_emoji": "📅",
+    "size": 50
+   },
+   "short": "Tous",
+   "big": "TOUS !",
+   "voice_q": "Combien de mois ont vingt-huit jours ?",
+   "voice_r": "Tous ! Les douze ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Le père de Marie a 5 filles : Nana, Nene, Nini, Nono... et ?",
+    "reveal_emoji": "👧",
+    "size": 50
+   },
+   "short": "Marie",
+   "big": "MARIE",
+   "voice_q": "Le père de Marie a cinq filles : Nana, Nénée, Nini, Nono... et ?",
+   "voice_r": "Marie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Tu doubles le 2e d'une course. Tu es... ?",
+    "reveal_emoji": "🏃",
+    "size": 50
+   },
+   "short": "2e",
+   "big": "DEUXIÈME",
+   "voice_q": "Tu doubles le deuxième d'une course. Tu es à quelle place ?",
+   "voice_r": "Deuxième ! Pas premier ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Un fermier a 17 moutons. Tous meurent sauf 9. Combien en reste-t-il ?",
+    "reveal_emoji": "🐑",
+    "size": 50
+   },
+   "short": "9",
+   "big": "9",
+   "voice_q": "Un fermier a dix-sept moutons. Tous meurent sauf neuf. Combien en reste-t-il ?",
+   "voice_r": "Neuf !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Qu'est-ce qui est plus lourd : 1 kg de plumes ou 1 kg de plomb ?",
+    "reveal_emoji": "⚖️",
+    "size": 50
+   },
+   "short": "Pareil",
+   "big": "PAREIL !",
+   "voice_q": "Qu'est-ce qui est plus lourd : un kilo de plumes ou un kilo de plomb ?",
+   "voice_r": "Pareil ! Un kilo, c'est un kilo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Un avion s'écrase à la frontière. Où enterre-t-on les survivants ?",
+    "reveal_emoji": "✈️",
+    "size": 50
+   },
+   "short": "Nulle part",
+   "big": "NULLE PART",
+   "voice_q": "Un avion s'écrase à la frontière. Où enterre-t-on les survivants ?",
+   "voice_r": "Nulle part ! Ils sont vivants !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Une batte et une balle coûtent 1,10 €. La batte coûte 1 € de plus. Prix de la balle ?",
+    "reveal_emoji": "⚾",
+    "size": 50
+   },
+   "short": "5 centimes",
+   "big": "5 CENTIMES",
+   "voice_q": "Une batte et une balle coûtent un euro dix. La batte coûte un euro de plus que la balle. Combien coûte la balle ?",
+   "voice_r": "Cinq centimes ! Pas dix !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Combien d'animaux de chaque espèce Moïse a-t-il pris dans l'arche ?",
+    "reveal_emoji": "🚢",
+    "size": 50
+   },
+   "short": "Aucun",
+   "big": "AUCUN !",
+   "voice_q": "Combien d'animaux de chaque espèce Moïse a-t-il pris dans l'arche ?",
+   "voice_r": "Aucun ! C'était Noé !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "5 machines font 5 objets en 5 min. 100 machines font 100 objets en... ?",
+    "reveal_emoji": "⚙️",
+    "size": 50
+   },
+   "short": "5 minutes",
+   "big": "5 MINUTES",
+   "voice_q": "Cinq machines font cinq objets en cinq minutes. Combien de temps pour que cent machines fassent cent objets ?",
+   "voice_r": "Cinq minutes !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Un nénuphar double chaque jour. Il couvre le lac en 48 jours. La moitié ?",
+    "reveal_emoji": "🪷",
+    "size": 50
+   },
+   "short": "47 jours",
+   "big": "47 JOURS",
+   "voice_q": "Le dernier ! Un nénuphar double chaque jour et couvre le lac en quarante-huit jours. En combien de jours couvre-t-il la moitié ?",
+   "voice_r": "Quarante-sept jours !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

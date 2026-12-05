@@ -1,0 +1,137 @@
+{
+ "title": "EXPRESSIONS",
+ "logo": "💬",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "💬",
+   "🤔",
+   "😂",
+   "🗣️",
+   "🇫🇷"
+  ]
+ },
+ "accroche_screen": "10 EXPRESSIONS\nEN EMOJIS : LE RETOUR !",
+ "accroche_voice": "Dix nouvelles expressions en émojis. Tu les trouves ?",
+ "default_qtext": "QUELLE EST\nCETTE EXPRESSION ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧊🔨"
+   },
+   "short": "Briser glace",
+   "big": "BRISER\nLA GLACE",
+   "voice_r": "Briser la glace ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐟💧"
+   },
+   "short": "Comme poisson",
+   "big": "COMME UN POISSON\nDANS L'EAU",
+   "voice_r": "Comme un poisson dans l'eau !",
+   "voice_q": "Et celle-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌙🙋"
+   },
+   "short": "Dans la lune",
+   "big": "ÊTRE DANS\nLA LUNE",
+   "voice_r": "Être dans la lune ! Bien joué !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍋🫳"
+   },
+   "short": "Presser citron",
+   "big": "SE PRESSER\nLE CITRON",
+   "voice_r": "Se presser le citron !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐓🛏️"
+   },
+   "short": "Coucher poules",
+   "big": "SE COUCHER AVEC\nLES POULES",
+   "voice_r": "Se coucher avec les poules !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥚🧺"
+   },
+   "short": "Œufs panier",
+   "big": "METTRE TOUS SES\nŒUFS DANS LE MÊME\nPANIER",
+   "voice_r": "Mettre tous ses œufs dans le même panier !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐘🏺"
+   },
+   "short": "Éléphant",
+   "big": "UN ÉLÉPHANT DANS\nUN MAGASIN\nDE PORCELAINE",
+   "voice_r": "Comme un éléphant dans un magasin de porcelaine !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐑5️⃣🐾"
+   },
+   "short": "Mouton 5",
+   "big": "LE MOUTON\nÀ CINQ PATTES",
+   "voice_r": "Chercher le mouton à cinq pattes !",
+   "voice_q": "Au suivant !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐇🎩"
+   },
+   "short": "Lapin chapeau",
+   "big": "SORTIR UN LAPIN\nDU CHAPEAU",
+   "voice_r": "Sortir un lapin de son chapeau !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦆3️⃣🦵❌"
+   },
+   "short": "Canard",
+   "big": "ÇA NE CASSE PAS\nTROIS PATTES\nÀ UN CANARD",
+   "voice_r": "Ça ne casse pas trois pattes à un canard !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

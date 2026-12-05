@@ -65,6 +65,9 @@ def cut_after_expected(path, text):
             best_score, best_end, best_heard = sc, w["end"], " ".join(acc)
     if best_end is None:
         return 0.0, "", None
+    fillers = {"euh", "heu", "hum", "bah", "ben", "hein"}
+    if any(t in fillers and t not in exp for t in best_heard.split()):
+        best_score -= 0.3  # hésitation : prise refusée
     return best_score, best_heard, best_end
 
 

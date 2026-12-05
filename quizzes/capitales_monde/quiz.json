@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "10 CAPITALES DU MONDE :\nT'ES CHAUD ?",
+ "accroche_voice": "Dix capitales du monde. T'es chaud ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇵",
+    "prompt": "Quelle est la capitale du Japon ?",
+    "options": [
+     "Osaka",
+     "Kyoto",
+     "Tokyo",
+     "Séoul"
+    ],
+    "answer": 2
+   },
+   "short": "Tokyo",
+   "big": "C. TOKYO",
+   "voice_q": "Quelle est la capitale du Japon ?",
+   "voice_r": "Tokyo ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "Quelle est la capitale des États-Unis ?",
+    "options": [
+     "New York",
+     "Washington",
+     "Los Angeles",
+     "Chicago"
+    ],
+    "answer": 1
+   },
+   "short": "Washington",
+   "big": "B. WASHINGTON",
+   "voice_q": "Quelle est la capitale des États-Unis ?",
+   "voice_r": "Washington !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇬",
+    "prompt": "Quelle est la capitale de l'Égypte ?",
+    "options": [
+     "Alexandrie",
+     "Le Caire",
+     "Louxor",
+     "Assouan"
+    ],
+    "answer": 1
+   },
+   "short": "Le Caire",
+   "big": "B. LE CAIRE",
+   "voice_q": "Quelle est la capitale de l'Égypte ?",
+   "voice_r": "Le Caire ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "Quelle est la capitale du Canada ?",
+    "options": [
+     "Toronto",
+     "Montréal",
+     "Ottawa",
+     "Vancouver"
+    ],
+    "answer": 2
+   },
+   "short": "Ottawa",
+   "big": "C. OTTAWA",
+   "voice_q": "Quelle est la capitale du Canada ?",
+   "voice_r": "Ottawa ! Pas Toronto !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇷",
+    "prompt": "Quelle est la capitale du Brésil ?",
+    "options": [
+     "Rio de Janeiro",
+     "São Paulo",
+     "Brasilia",
+     "Salvador"
+    ],
+    "answer": 2
+   },
+   "short": "Brasilia",
+   "big": "C. BRASILIA",
+   "voice_q": "Quelle est la capitale du Brésil ?",
+   "voice_r": "Brasilia !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇦",
+    "prompt": "Quelle est la capitale du Maroc ?",
+    "options": [
+     "Casablanca",
+     "Marrakech",
+     "Rabat",
+     "Fès"
+    ],
+    "answer": 2
+   },
+   "short": "Rabat",
+   "big": "C. RABAT",
+   "voice_q": "Quelle est la capitale du Maroc ?",
+   "voice_r": "Rabat ! Pas Casablanca ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "Quelle est la capitale de la Nouvelle-Zélande ?",
+    "options": [
+     "Auckland",
+     "Wellington",
+     "Christchurch",
+     "Sydney"
+    ],
+    "answer": 1
+   },
+   "short": "Wellington",
+   "big": "B. WELLINGTON",
+   "voice_q": "Quelle est la capitale de la Nouvelle-Zélande ?",
+   "voice_r": "Wellington !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "Quelle est la capitale politique de la Côte d'Ivoire ?",
+    "options": [
+     "Abidjan",
+     "Yamoussoukro",
+     "Bouaké",
+     "Dakar"
+    ],
+    "answer": 1
+   },
+   "short": "Yamoussoukro",
+   "big": "B. YAMOUSSOUKRO",
+   "voice_q": "Quelle est la capitale politique de la Côte d'Ivoire ?",
+   "voice_r": "Yamoussoukro !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇿",
+    "prompt": "Quelle est la capitale du Kazakhstan ?",
+    "options": [
+     "Almaty",
+     "Astana",
+     "Tachkent",
+     "Bichkek"
+    ],
+    "answer": 1
+   },
+   "short": "Astana",
+   "big": "B. ASTANA",
+   "voice_q": "Quelle est la capitale du Kazakhstan ?",
+   "voice_r": "Astana !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇲",
+    "prompt": "Quelle est la capitale de la Birmanie ?",
+    "options": [
+     "Rangoun",
+     "Naypyidaw",
+     "Mandalay",
+     "Bangkok"
+    ],
+    "answer": 1
+   },
+   "short": "Naypyidaw",
+   "big": "B. NAYPYIDAW",
+   "voice_q": "Quelle est la capitale de la Birmanie ?",
+   "voice_r": "Naypyidaw !",
+   "source": "Depuis 2005.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🌌",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌌",
+   "🚀",
+   "🪐",
+   "☄️",
+   "🌠"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nSPÉCIAL ESPACE !",
+ "accroche_voice": "Vrai ou faux, spécial espace. Accroche-toi !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "☀️",
+    "text": "Le Soleil est une étoile.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le Soleil est une étoile.",
+   "voice_r": "Vrai ! Une étoile comme les autres !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌙",
+    "text": "Il y a de l'eau gelée sur la Lune.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il y a de l'eau gelée sur la Lune.",
+   "voice_r": "Vrai ! Aux pôles, dans les cratères !",
+   "source": "Glace aux pôles lunaires.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔊",
+    "text": "On peut entendre une explosion dans l'espace.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "On peut entendre une explosion dans l'espace.",
+   "voice_r": "Faux ! Pas d'air, pas de son !",
+   "source": "Vide : pas de propagation.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪐",
+    "text": "Saturne pourrait flotter dans une baignoire géante.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Saturne pourrait flotter dans une baignoire géante.",
+   "voice_r": "Vrai ! Elle est moins dense que l'eau !",
+   "source": "Densité ~0,69.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⭐",
+    "text": "Les étoiles filantes sont des étoiles.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les étoiles filantes sont des étoiles.",
+   "voice_r": "Faux ! Ce sont des poussières qui brûlent !",
+   "source": "Météores.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "Une journée sur Vénus dure plus longtemps qu'une année sur Vénus.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une journée sur Vénus dure plus longtemps qu'une année sur Vénus.",
+   "voice_r": "Vrai ! Vénus tourne très lentement !",
+   "source": "243 j contre 225 j.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👨‍🚀",
+    "text": "Les astronautes grandissent dans l'espace.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les astronautes grandissent dans l'espace.",
+   "voice_r": "Vrai ! De quelques centimètres !",
+   "source": "Décompression vertébrale.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌑",
+    "text": "La face cachée de la Lune est toujours dans le noir.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La face cachée de la Lune est toujours dans le noir.",
+   "voice_r": "Faux ! Elle est éclairée elle aussi !",
+   "source": "Face cachée ≠ face sombre.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "☄️",
+    "text": "Une comète a une queue qui pointe toujours à l'opposé du Soleil.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une comète a une queue qui pointe toujours à l'opposé du Soleil.",
+   "voice_r": "Vrai ! À cause du vent solaire !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🕳️",
+    "text": "Rien, pas même la lumière, ne s'échappe d'un trou noir.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Rien, pas même la lumière, ne s'échappe d'un trou noir.",
+   "voice_r": "Vrai ! Pas même la lumière !",
+   "source": "Horizon des événements.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
