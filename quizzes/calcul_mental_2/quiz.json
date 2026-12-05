@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "10 CALCULS :\nTÊTE OU CALCULATRICE ?",
+ "accroche_voice": "Dix calculs de tête. Pas de calculatrice !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "9 + 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 100,
+    "reveal_text": "9 + 6 = 15"
+   },
+   "short": "15",
+   "big": "15",
+   "voice_q": "Neuf plus six ?",
+   "voice_r": "Quinze ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "8 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 100,
+    "reveal_text": "8 × 5 = 40"
+   },
+   "short": "40",
+   "big": "40",
+   "voice_q": "Huit fois cinq ?",
+   "voice_r": "Quarante !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "50 − 18 = ?",
+    "reveal_emoji": "✅",
+    "size": 100,
+    "reveal_text": "50 − 18 = 32"
+   },
+   "short": "32",
+   "big": "32",
+   "voice_q": "Cinquante moins dix-huit ?",
+   "voice_r": "Trente-deux ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "12 × 12 = ?",
+    "reveal_emoji": "✅",
+    "size": 100,
+    "reveal_text": "12 × 12 = 144"
+   },
+   "short": "144",
+   "big": "144",
+   "voice_q": "Douze fois douze ?",
+   "voice_r": "Cent quarante-quatre !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Le double de 75 ?",
+    "reveal_emoji": "✅",
+    "size": 100,
+    "reveal_text": "75 × 2 = 150"
+   },
+   "short": "150",
+   "big": "150",
+   "voice_q": "Le double de soixante-quinze ?",
+   "voice_r": "Cent cinquante !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "10 − 2 × 3 = ?",
+    "reveal_emoji": "⚠️",
+    "size": 100,
+    "reveal_text": "10 − 6 = 4"
+   },
+   "short": "4",
+   "big": "4",
+   "voice_q": "Attention au piège ! Dix moins deux fois trois ?",
+   "voice_r": "Quatre ! Et pas vingt-quatre !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "19 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 100,
+    "reveal_text": "19 × 5 = 95"
+   },
+   "short": "95",
+   "big": "95",
+   "voice_q": "Dix-neuf fois cinq ?",
+   "voice_r": "Quatre-vingt-quinze !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "25 % de 80 ?",
+    "reveal_emoji": "✅",
+    "size": 100,
+    "reveal_text": "80 / 4 = 20"
+   },
+   "short": "20",
+   "big": "20",
+   "voice_q": "Vingt-cinq pour cent de quatre-vingts ?",
+   "voice_r": "Vingt !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "999 + 999 = ?",
+    "reveal_emoji": "🔥",
+    "size": 100,
+    "reveal_text": "999 + 999 = 1998"
+   },
+   "short": "1998",
+   "big": "1998",
+   "voice_q": "Neuf cent quatre-vingt-dix-neuf plus neuf cent quatre-vingt-dix-neuf ?",
+   "voice_r": "Mille neuf cent quatre-vingt-dix-huit !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "√144 + √81 = ?",
+    "reveal_emoji": "🔥",
+    "size": 100,
+    "reveal_text": "12 + 9 = 21"
+   },
+   "short": "21",
+   "big": "21",
+   "voice_q": "Le dernier ! Racine de cent quarante-quatre, plus racine de quatre-vingt-un ?",
+   "voice_r": "Vingt et un !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "QUIZ SPORT",
+ "logo": "⚽",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "⚽",
+   "🏀",
+   "🎾",
+   "🏆",
+   "🥇"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS SPORT :\nT'ES UN VRAI FAN ?",
+ "accroche_voice": "Dix questions de sport. T'es un vrai fan ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚽",
+    "prompt": "Combien de joueurs par équipe sur un terrain de foot ?",
+    "options": [
+     "Neuf",
+     "Dix",
+     "Onze",
+     "Douze"
+    ],
+    "answer": 2
+   },
+   "short": "Onze",
+   "big": "C. ONZE",
+   "voice_q": "Combien de joueurs par équipe sur un terrain de foot ?",
+   "voice_r": "Onze ! Trop facile !",
+   "source": "11 joueurs.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏀",
+    "prompt": "Combien de points vaut un panier à trois points ?",
+    "options": [
+     "Deux",
+     "Trois",
+     "Quatre",
+     "Cinq"
+    ],
+    "answer": 1
+   },
+   "short": "Trois",
+   "big": "B. TROIS",
+   "voice_q": "Combien de points vaut un panier à trois points ?",
+   "voice_r": "Trois, évidemment !",
+   "source": "3 points.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎾",
+    "prompt": "Sur quelle surface se joue Roland-Garros ?",
+    "options": [
+     "Gazon",
+     "Terre battue",
+     "Dur",
+     "Sable"
+    ],
+    "answer": 1
+   },
+   "short": "Terre battue",
+   "big": "B. TERRE BATTUE",
+   "voice_q": "Sur quelle surface se joue Roland-Garros ?",
+   "voice_r": "Sur terre battue ! Bien joué !",
+   "source": "Roland-Garros : terre battue.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏅",
+    "prompt": "Tous les combien d'années ont lieu les Jeux olympiques d'été ?",
+    "options": [
+     "Deux ans",
+     "Trois ans",
+     "Quatre ans",
+     "Cinq ans"
+    ],
+    "answer": 2
+   },
+   "short": "4 ans",
+   "big": "C. QUATRE ANS",
+   "voice_q": "Tous les combien d'années ont lieu les Jeux olympiques d'été ?",
+   "voice_r": "Tous les quatre ans !",
+   "source": "Olympiade de 4 ans.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏉",
+    "prompt": "Combien de joueurs dans une équipe de rugby à quinze ?",
+    "options": [
+     "Treize",
+     "Quatorze",
+     "Quinze",
+     "Seize"
+    ],
+    "answer": 2
+   },
+   "short": "Quinze",
+   "big": "C. QUINZE",
+   "voice_q": "Combien de joueurs dans une équipe de rugby à quinze ?",
+   "voice_r": "Quinze ! C'est dans le nom !",
+   "source": "Rugby à XV.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚴",
+    "prompt": "De quelle couleur est le maillot du leader du Tour de France ?",
+    "options": [
+     "Vert",
+     "Jaune",
+     "Blanc",
+     "À pois"
+    ],
+    "answer": 1
+   },
+   "short": "Jaune",
+   "big": "B. JAUNE",
+   "voice_q": "De quelle couleur est le maillot du leader du Tour de France ?",
+   "voice_r": "Jaune ! Bravo !",
+   "source": "Maillot jaune.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏆",
+    "prompt": "Combien de Coupes du monde la France a-t-elle gagnées en football masculin ?",
+    "options": [
+     "Une",
+     "Deux",
+     "Trois",
+     "Quatre"
+    ],
+    "answer": 1
+   },
+   "short": "Deux",
+   "big": "B. DEUX",
+   "voice_q": "Combien de Coupes du monde la France a-t-elle gagnées en football masculin ?",
+   "voice_r": "Deux ! Quatre-vingt-dix-huit et deux mille dix-huit !",
+   "source": "1998 et 2018.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏊",
+    "prompt": "Quelle nage est la plus rapide ?",
+    "options": [
+     "La brasse",
+     "Le dos",
+     "Le crawl",
+     "Le papillon"
+    ],
+    "answer": 2
+   },
+   "short": "Le crawl",
+   "big": "C. LE CRAWL",
+   "voice_q": "Quelle nage est la plus rapide ?",
+   "voice_r": "Le crawl !",
+   "source": "Nage libre = crawl, la plus rapide.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥋",
+    "prompt": "De quel pays vient le judo ?",
+    "options": [
+     "La Chine",
+     "La Corée",
+     "Le Japon",
+     "La Thaïlande"
+    ],
+    "answer": 2
+   },
+   "short": "Japon",
+   "big": "C. LE JAPON",
+   "voice_q": "De quel pays vient le judo ?",
+   "voice_r": "Du Japon !",
+   "source": "Créé par Jigoro Kano, 1882.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏃",
+    "prompt": "Combien mesure un marathon ?",
+    "options": [
+     "Quarante kilomètres",
+     "Quarante-deux kilomètres cent quatre-vingt-quinze",
+     "Cinquante kilomètres",
+     "Trente-huit kilomètres"
+    ],
+    "answer": 1
+   },
+   "short": "42,195 km",
+   "big": "B. QUARANTE-DEUX KILOMÈTRES CENT QUATRE-VINGT-QUINZE",
+   "voice_q": "Combien mesure un marathon ?",
+   "voice_r": "Quarante-deux virgule cent quatre-vingt-quinze kilomètres !",
+   "source": "42,195 km.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

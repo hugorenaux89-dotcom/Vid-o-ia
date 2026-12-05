@@ -1,0 +1,221 @@
+{
+ "title": "CORPS HUMAIN",
+ "logo": "🧠",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧠",
+   "🫀",
+   "🦴",
+   "🫁",
+   "👁️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR TON CORPS !",
+ "accroche_voice": "Dix questions sur ton propre corps. Tu te connais ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🫀",
+    "prompt": "Quel organe pompe le sang ?",
+    "options": [
+     "Les poumons",
+     "Le cœur",
+     "Le foie",
+     "Les reins"
+    ],
+    "answer": 1
+   },
+   "short": "Le cœur",
+   "big": "B. LE CŒUR",
+   "voice_q": "Quel organe pompe le sang ?",
+   "voice_r": "Le cœur ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🫁",
+    "prompt": "Combien avons-nous de poumons ?",
+    "options": [
+     "Un",
+     "Deux",
+     "Trois",
+     "Quatre"
+    ],
+    "answer": 1
+   },
+   "short": "Deux",
+   "big": "B. DEUX",
+   "voice_q": "Combien avons-nous de poumons ?",
+   "voice_r": "Deux !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦴",
+    "prompt": "Combien d'os a un adulte ?",
+    "options": [
+     "Cent six",
+     "Deux cent six",
+     "Trois cent six",
+     "Quatre cents"
+    ],
+    "answer": 1
+   },
+   "short": "206",
+   "big": "B. DEUX CENT SIX",
+   "voice_q": "Combien d'os a un adulte ?",
+   "voice_r": "Deux cent six ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧴",
+    "prompt": "Quel est le plus grand organe du corps ?",
+    "options": [
+     "Le foie",
+     "Le cerveau",
+     "La peau",
+     "L'intestin"
+    ],
+    "answer": 2
+   },
+   "short": "La peau",
+   "big": "C. LA PEAU",
+   "voice_q": "Quel est le plus grand organe du corps ?",
+   "voice_r": "La peau !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🩸",
+    "prompt": "Combien de litres de sang a un adulte ?",
+    "options": [
+     "Deux",
+     "Cinq",
+     "Dix",
+     "Quinze"
+    ],
+    "answer": 1
+   },
+   "short": "Environ 5 L",
+   "big": "B. CINQ",
+   "voice_q": "Combien de litres de sang a un adulte ?",
+   "voice_r": "Environ cinq litres !",
+   "source": "~5 L.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👂",
+    "prompt": "Où se trouve le plus petit os du corps ?",
+    "options": [
+     "Dans le nez",
+     "Dans l'oreille",
+     "Dans le pied",
+     "Dans la main"
+    ],
+    "answer": 1
+   },
+   "short": "L'oreille",
+   "big": "B. DANS L'OREILLE",
+   "voice_q": "Où se trouve le plus petit os du corps ?",
+   "voice_r": "Dans l'oreille ! L'étrier ! Bravo !",
+   "source": "Étrier.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦷",
+    "prompt": "Combien de dents a un adulte, avec les dents de sagesse ?",
+    "options": [
+     "Vingt-huit",
+     "Trente",
+     "Trente-deux",
+     "Trente-six"
+    ],
+    "answer": 2
+   },
+   "short": "32",
+   "big": "C. TRENTE-DEUX",
+   "voice_q": "Combien de dents a un adulte, avec les dents de sagesse ?",
+   "voice_r": "Trente-deux !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧠",
+    "prompt": "Quel est le poids moyen d'un cerveau adulte ?",
+    "options": [
+     "Cinq cents grammes",
+     "Un kilo quatre",
+     "Trois kilos",
+     "Cinq kilos"
+    ],
+    "answer": 1
+   },
+   "short": "1,4 kg",
+   "big": "B. UN KILO QUATRE",
+   "voice_q": "Quel est le poids moyen d'un cerveau adulte ?",
+   "voice_r": "Environ un kilo quatre !",
+   "source": "~1,3-1,4 kg.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👁️",
+    "prompt": "Combien de fois cligne-t-on des yeux par minute, environ ?",
+    "options": [
+     "Deux",
+     "Quinze",
+     "Cinquante",
+     "Cent"
+    ],
+    "answer": 1
+   },
+   "short": "Une quinzaine",
+   "big": "B. QUINZE",
+   "voice_q": "Combien de fois cligne-t-on des yeux par minute, environ ?",
+   "voice_r": "Une quinzaine de fois !",
+   "source": "~15-20/min.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧬",
+    "prompt": "Combien de chromosomes a un humain ?",
+    "options": [
+     "Vingt-trois",
+     "Trente-deux",
+     "Quarante-six",
+     "Soixante-quatre"
+    ],
+    "answer": 2
+   },
+   "short": "46",
+   "big": "C. QUARANTE-SIX",
+   "voice_q": "Combien de chromosomes a un humain ?",
+   "voice_r": "Quarante-six ! Vingt-trois paires !",
+   "source": "23 paires.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

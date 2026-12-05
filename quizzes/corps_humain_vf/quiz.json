@@ -1,0 +1,161 @@
+{
+ "title": "CORPS HUMAIN",
+ "logo": "🫀",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🫀",
+   "🧠",
+   "🦴",
+   "👁️",
+   "💪"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nTON CORPS !",
+ "accroche_voice": "Vrai ou faux, spécial corps humain. C'est parti !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "❤️",
+    "text": "Le cœur est un muscle.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le cœur est un muscle.",
+   "voice_r": "Vrai ! C'est un muscle !",
+   "source": "Le myocarde est un muscle.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦴",
+    "text": "Le fémur est l'os le plus long du corps.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le fémur est l'os le plus long du corps.",
+   "voice_r": "Vrai ! Le plus long !",
+   "source": "Fémur : os le plus long.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👃",
+    "text": "On peut éternuer les yeux ouverts.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On peut éternuer les yeux ouverts.",
+   "voice_r": "Vrai ! C'est possible !",
+   "source": "Réflexe de fermeture, mais possible.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧠",
+    "text": "On n'utilise que dix pour cent de notre cerveau.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "On n'utilise que dix pour cent de notre cerveau.",
+   "voice_r": "Faux ! C'est un mythe !",
+   "source": "Mythe : tout le cerveau est utilisé.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👅",
+    "text": "La langue a des zones pour chaque goût.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La langue a des zones pour chaque goût.",
+   "voice_r": "Faux ! Toute la langue goûte tout !",
+   "source": "La carte des goûts est un mythe.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💅",
+    "text": "Les ongles des mains poussent plus vite que ceux des pieds.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les ongles des mains poussent plus vite que ceux des pieds.",
+   "voice_r": "Vrai ! Plus vite !",
+   "source": "Environ 3 mm/mois contre 1 mm.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🩸",
+    "text": "Le sang dans les veines est bleu.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le sang dans les veines est bleu.",
+   "voice_r": "Faux ! Il est toujours rouge !",
+   "source": "Le sang est rouge foncé dans les veines.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👶",
+    "text": "Un bébé a plus d'os qu'un adulte.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un bébé a plus d'os qu'un adulte.",
+   "voice_r": "Vrai ! Ils fusionnent en grandissant !",
+   "source": "~300 os à la naissance, 206 adulte.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👁️",
+    "text": "L'œil humain voit plus de nuances de vert que d'autres couleurs.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'œil humain voit plus de nuances de vert que d'autres couleurs.",
+   "voice_r": "Vrai ! Le vert !",
+   "source": "Sensibilité maximale vers 555 nm (vert).",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦷",
+    "text": "L'émail des dents est la matière la plus dure du corps.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'émail des dents est la matière la plus dure du corps.",
+   "voice_r": "Vrai ! La plus dure !",
+   "source": "L'émail dentaire est le tissu le plus dur.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

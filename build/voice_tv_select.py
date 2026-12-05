@@ -78,6 +78,11 @@ def stt(path):
         return ""
 
 
+def cache_key(text, style):
+    import hashlib
+    return hashlib.sha1(f"{text}|{style}|{TEMPO}".encode()).hexdigest()[:16]
+
+
 def ffmpeg(i, o, af):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", i, "-af", af, "-ar", "44100", "-ac", "1", o], check=True)
 
@@ -98,6 +103,8 @@ def main():
     only = set(sys.argv[1:])
     for name, (text, style) in LINES.items():
         if only and name not in only:
+            continue
+        if os.environ.get("SEL_MISSING") and not only and os.path.exists(os.path.join(OUT, name + ".wav")):
             continue
         takes = sorted(glob.glob(os.path.join(RAW, f"{name}_*.wav")))
         best = None
@@ -131,8 +138,12 @@ def main():
         d2 = len(sf.read(out)[0]) / 44100
         flag = "" if score >= 0.85 else "   <-- À REVOIR"
         print(f"{name:<22} {d2:4.2f}s  fidélité {score:.2f}  « {heard} »{flag}")
+        if score >= 0.85 and os.environ.get("VOICE_CACHE"):
+            import shutil
+            os.makedirs(os.environ["VOICE_CACHE"], exist_ok=True)
+            shutil.copy(out, os.path.join(os.environ["VOICE_CACHE"], cache_key(text, style) + ".wav"))
         report.append(dict(name=name, score=score, heard=heard, dur=d2))
-    if not only:
+    if not only and not os.environ.get("SEL_MISSING"):
         json.dump(report, open(os.path.join(OUT, "selection.json"), "w"), ensure_ascii=False, indent=1)
 
 

@@ -1,0 +1,221 @@
+{
+ "title": "QUIZ ANIMAUX",
+ "logo": "🦁",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦁",
+   "🐘",
+   "🐬",
+   "🦒",
+   "🐧"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS ANIMAUX :\nT'ES INCOLLABLE ?",
+ "accroche_voice": "Dix questions sur les animaux. T'es incollable ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐄",
+    "prompt": "Comment s'appelle le petit de la vache ?",
+    "options": [
+     "Le poulain",
+     "Le veau",
+     "L'agneau",
+     "Le chevreau"
+    ],
+    "answer": 1
+   },
+   "short": "Le veau",
+   "big": "B. LE VEAU",
+   "voice_q": "Comment s'appelle le petit de la vache ?",
+   "voice_r": "Le veau ! Trop facile !",
+   "source": "Petit de la vache : le veau.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦒",
+    "prompt": "Quel est l'animal le plus grand ?",
+    "options": [
+     "L'éléphant",
+     "Le chameau",
+     "La girafe",
+     "L'autruche"
+    ],
+    "answer": 2
+   },
+   "short": "La girafe",
+   "big": "C. LA GIRAFE",
+   "voice_q": "Quel est l'animal le plus grand ?",
+   "voice_r": "La girafe !",
+   "source": "La girafe dépasse 5 m.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐝",
+    "prompt": "Que fabriquent les abeilles ?",
+    "options": [
+     "Du lait",
+     "De la soie",
+     "De la cire et du miel",
+     "Du sucre"
+    ],
+    "answer": 2
+   },
+   "short": "Miel et cire",
+   "big": "C. DE LA CIRE ET DU MIEL",
+   "voice_q": "Que fabriquent les abeilles ?",
+   "voice_r": "Du miel et de la cire ! Bien joué !",
+   "source": "Abeilles : miel et cire.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐙",
+    "prompt": "Combien de bras a une pieuvre ?",
+    "options": [
+     "Six",
+     "Huit",
+     "Dix",
+     "Douze"
+    ],
+    "answer": 1
+   },
+   "short": "Huit bras",
+   "big": "B. HUIT",
+   "voice_q": "Combien de bras a une pieuvre ?",
+   "voice_r": "Huit bras !",
+   "source": "La pieuvre a 8 bras.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐋",
+    "prompt": "La baleine est...",
+    "options": [
+     "Un poisson",
+     "Un mammifère",
+     "Un reptile",
+     "Un amphibien"
+    ],
+    "answer": 1
+   },
+   "short": "Un mammifère",
+   "big": "B. UN MAMMIFÈRE",
+   "voice_q": "La baleine est...",
+   "voice_r": "Un mammifère !",
+   "source": "Les cétacés sont des mammifères.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐧",
+    "prompt": "Où vivent les manchots empereurs ?",
+    "options": [
+     "Au pôle Nord",
+     "En Antarctique",
+     "En Islande",
+     "Au Canada"
+    ],
+    "answer": 1
+   },
+   "short": "Antarctique",
+   "big": "B. EN ANTARCTIQUE",
+   "voice_q": "Où vivent les manchots empereurs ?",
+   "voice_r": "En Antarctique ! Bravo !",
+   "source": "Manchot empereur : Antarctique.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐨",
+    "prompt": "Que mange presque uniquement le koala ?",
+    "options": [
+     "Du bambou",
+     "De l'eucalyptus",
+     "Des insectes",
+     "Des fruits"
+    ],
+    "answer": 1
+   },
+   "short": "Eucalyptus",
+   "big": "B. DE L'EUCALYPTUS",
+   "voice_q": "Que mange presque uniquement le koala ?",
+   "voice_r": "De l'eucalyptus !",
+   "source": "Le koala se nourrit d'eucalyptus.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦩",
+    "prompt": "Pourquoi le flamant est-il rose ?",
+    "options": [
+     "Ses gènes",
+     "Le soleil",
+     "Son alimentation",
+     "Le froid"
+    ],
+    "answer": 2
+   },
+   "short": "Alimentation",
+   "big": "C. SON ALIMENTATION",
+   "voice_q": "Pourquoi le flamant est-il rose ?",
+   "voice_r": "Son alimentation !",
+   "source": "Pigments (caroténoïdes) des crevettes et algues.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐴",
+    "prompt": "Quel animal peut dormir debout ?",
+    "options": [
+     "Le chat",
+     "Le cheval",
+     "Le lapin",
+     "Le chien"
+    ],
+    "answer": 1
+   },
+   "short": "Le cheval",
+   "big": "B. LE CHEVAL",
+   "voice_q": "Quel animal peut dormir debout ?",
+   "voice_r": "Le cheval !",
+   "source": "Le cheval verrouille ses articulations pour somnoler debout.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦈",
+    "prompt": "Le requin peut-il arrêter de nager ?",
+    "options": [
+     "Aucun",
+     "Certains, oui",
+     "Tous, oui",
+     "Seulement la nuit"
+    ],
+    "answer": 1
+   },
+   "short": "Certains",
+   "big": "B. CERTAINS, OUI",
+   "voice_q": "Le requin peut-il arrêter de nager ?",
+   "voice_r": "Certains, oui !",
+   "source": "Certains requins (ex. requin-nourrice) respirent immobiles.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

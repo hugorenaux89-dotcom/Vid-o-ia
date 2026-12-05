@@ -1,0 +1,161 @@
+{
+ "title": "DEVINETTES",
+ "logo": "🧩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧩",
+   "🤔",
+   "💡",
+   "❓",
+   "🔍"
+  ]
+ },
+ "accroche_screen": "10 DEVINETTES :\nT'ES PLUS MALIN ?",
+ "accroche_voice": "Dix nouvelles devinettes. T'es plus malin que moi ?",
+ "default_qtext": "QUI SUIS-JE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "Plus j'ai de gardiens, moins je suis gardé.",
+    "reveal_emoji": "🤫",
+    "size": 56
+   },
+   "short": "Un secret",
+   "big": "UN SECRET",
+   "voice_q": "Plus j'ai de gardiens, moins je suis gardé. Qui suis-je ?",
+   "voice_r": "Un secret ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'ai des aiguilles, mais je ne couds pas.",
+    "reveal_emoji": "⏰",
+    "size": 56
+   },
+   "short": "Une horloge",
+   "big": "UNE HORLOGE",
+   "voice_q": "J'ai des aiguilles, mais je ne couds pas.",
+   "voice_r": "Une horloge !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je monte et je descends sans jamais bouger.",
+    "reveal_emoji": "🪜",
+    "size": 56
+   },
+   "short": "Un escalier",
+   "big": "UN ESCALIER",
+   "voice_q": "Je monte et je descends sans jamais bouger.",
+   "voice_r": "Un escalier ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Plus je sèche, plus je suis mouillée.",
+    "reveal_emoji": "🧻",
+    "size": 56
+   },
+   "short": "Une serviette",
+   "big": "UNE SERVIETTE",
+   "voice_q": "Plus je sèche, plus je suis mouillée.",
+   "voice_r": "Une serviette !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'ai une tête et une queue, mais pas de corps.",
+    "reveal_emoji": "🪙",
+    "size": 56
+   },
+   "short": "Une pièce",
+   "big": "UNE PIÈCE",
+   "voice_q": "J'ai une tête et une queue, mais pas de corps.",
+   "voice_r": "Une pièce de monnaie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "On me casse avant de m'utiliser.",
+    "reveal_emoji": "🥚",
+    "size": 56
+   },
+   "short": "Un œuf",
+   "big": "UN ŒUF",
+   "voice_q": "On me casse avant de m'utiliser.",
+   "voice_r": "Un œuf ! Bravo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'ai des villes sans maisons, des forêts sans arbres.",
+    "reveal_emoji": "🗺️",
+    "size": 56
+   },
+   "short": "Une carte",
+   "big": "UNE CARTE",
+   "voice_q": "J'ai des villes sans maisons, des forêts sans arbres.",
+   "voice_r": "Une carte !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je suis toujours devant toi, mais tu ne me vois jamais.",
+    "reveal_emoji": "📅",
+    "size": 56
+   },
+   "short": "L'avenir",
+   "big": "L'AVENIR",
+   "voice_q": "Je suis toujours devant toi, mais tu ne me vois jamais.",
+   "voice_r": "L'avenir !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je parle toutes les langues sans en avoir appris aucune.",
+    "reveal_emoji": "🏔️",
+    "size": 56
+   },
+   "short": "L'écho",
+   "big": "L'ÉCHO",
+   "voice_q": "Je parle toutes les langues sans en avoir appris aucune.",
+   "voice_r": "L'écho !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'ai des touches, mais je n'ouvre aucune porte.",
+    "reveal_emoji": "🎹",
+    "size": 56
+   },
+   "short": "Un piano",
+   "big": "UN PIANO",
+   "voice_q": "Le dernier ! J'ai des touches, mais je n'ouvre aucune porte.",
+   "voice_r": "Un piano !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

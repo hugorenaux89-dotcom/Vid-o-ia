@@ -1,0 +1,221 @@
+{
+ "title": "QUIZ FRANÇAIS",
+ "logo": "✍️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "✍️",
+   "📖",
+   "🔤",
+   "📝",
+   "🇫🇷"
+  ]
+ },
+ "accroche_screen": "10 PIÈGES\nDE LA LANGUE FRANÇAISE !",
+ "accroche_voice": "Dix pièges de la langue française. Zéro faute ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📝",
+    "prompt": "Quelle est la bonne orthographe ?",
+    "options": [
+     "Événement",
+     "Évènnement",
+     "Évenement",
+     "Évenemment"
+    ],
+    "answer": 0
+   },
+   "short": "Événement",
+   "big": "A. ÉVÉNEMENT",
+   "voice_q": "Quelle est la bonne orthographe ?",
+   "voice_r": "Événement ! Trop facile !",
+   "source": "« Événement » (et « évènement » accepté depuis 1990).",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔤",
+    "prompt": "Combien de voyelles dans l'alphabet français ?",
+    "options": [
+     "Cinq",
+     "Six",
+     "Sept",
+     "Huit"
+    ],
+    "answer": 1
+   },
+   "short": "Six",
+   "big": "B. SIX",
+   "voice_q": "Combien de voyelles dans l'alphabet français ?",
+   "voice_r": "Six ! Avec le Y !",
+   "source": "a e i o u y.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📖",
+    "prompt": "Quel est le pluriel de cheval ?",
+    "options": [
+     "Chevals",
+     "Chevaux",
+     "Chevauxs",
+     "Chevales"
+    ],
+    "answer": 1
+   },
+   "short": "Chevaux",
+   "big": "B. CHEVAUX",
+   "voice_q": "Quel est le pluriel de cheval ?",
+   "voice_r": "Chevaux ! Bien joué !",
+   "source": "Chevaux.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✍️",
+    "prompt": "Le féminin de « loup » ?",
+    "options": [
+     "Loupe",
+     "Louve",
+     "Loupette",
+     "Louse"
+    ],
+    "answer": 1
+   },
+   "short": "Louve",
+   "big": "B. LOUVE",
+   "voice_q": "Le féminin de « loup » ?",
+   "voice_r": "Louve !",
+   "source": "Louve.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤔",
+    "prompt": "Quel est le pluriel de « bijou » ?",
+    "options": [
+     "Bijous",
+     "Bijoux",
+     "Bijouxs",
+     "Bijou"
+    ],
+    "answer": 1
+   },
+   "short": "Bijoux",
+   "big": "B. BIJOUX",
+   "voice_q": "Quel est le pluriel de « bijou » ?",
+   "voice_r": "Bijoux ! Avec un X !",
+   "source": "Bijou, caillou, chou, genou, hibou, joujou, pou : -x.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📝",
+    "prompt": "Comment écrit-on ce mot ?",
+    "options": [
+     "Parmis",
+     "Parmi",
+     "Parmit",
+     "Parmie"
+    ],
+    "answer": 1
+   },
+   "short": "Parmi",
+   "big": "B. PARMI",
+   "voice_q": "Comment écrit-on ce mot ?",
+   "voice_r": "Parmi ! Sans S ! Bravo !",
+   "source": "« Parmi » ne prend jamais de s.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔠",
+    "prompt": "Quel est le mot le plus long ?",
+    "options": [
+     "Anticonstitutionnellement",
+     "Intergouvernementalisation",
+     "Désinstitutionnalisation",
+     "Incompréhensibilité"
+    ],
+    "answer": 0
+   },
+   "short": "Anticonstit.",
+   "big": "A. ANTICONSTITUTIONNELLEMENT",
+   "voice_q": "Quel est le mot le plus long ?",
+   "voice_r": "Anticonstitutionnellement !",
+   "source": "25 lettres, mot courant le plus long cité.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✏️",
+    "prompt": "« Je m'en suis souvenu » ou « je m'en suis rappelé » ?",
+    "options": [
+     "Les deux",
+     "Souvenu seulement",
+     "Rappelé seulement",
+     "Aucun"
+    ],
+    "answer": 0
+   },
+   "short": "Les deux",
+   "big": "A. LES DEUX",
+   "voice_q": "« Je m'en suis souvenu » ou « je m'en suis rappelé » ?",
+   "voice_r": "Les deux sont corrects !",
+   "source": "Les deux formes sont correctes.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧐",
+    "prompt": "Quel est le pluriel de « œil » ?",
+    "options": [
+     "Œils",
+     "Yeux",
+     "Œillets",
+     "Œux"
+    ],
+    "answer": 1
+   },
+   "short": "Yeux",
+   "big": "B. YEUX",
+   "voice_q": "Quel est le pluriel de « œil » ?",
+   "voice_r": "Des yeux !",
+   "source": "Œil → yeux.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📚",
+    "prompt": "Combien de temps compte la conjugaison française, à peu près ?",
+    "options": [
+     "Huit",
+     "Douze",
+     "Vingt",
+     "Trente"
+    ],
+    "answer": 2
+   },
+   "short": "Une vingtaine",
+   "big": "C. VINGT",
+   "voice_q": "Combien de temps compte la conjugaison française, à peu près ?",
+   "voice_r": "Une vingtaine !",
+   "source": "Environ 20 temps tous modes confondus (selon le décompte).",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

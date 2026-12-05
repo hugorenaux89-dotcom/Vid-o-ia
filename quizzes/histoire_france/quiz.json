@@ -1,0 +1,221 @@
+{
+ "title": "HISTOIRE",
+ "logo": "🏰",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏰",
+   "👑",
+   "⚔️",
+   "📜",
+   "🇫🇷"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nD'HISTOIRE DE FRANCE !",
+ "accroche_voice": "Dix questions d'histoire de France. Tu tiens le coup ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏰",
+    "prompt": "En quelle année a eu lieu la prise de la Bastille ?",
+    "options": [
+     "1789",
+     "1815",
+     "1848",
+     "1914"
+    ],
+    "answer": 0
+   },
+   "short": "1789",
+   "big": "A. 1789",
+   "voice_q": "En quelle année a eu lieu la prise de la Bastille ?",
+   "voice_r": "Mille sept cent quatre-vingt-neuf !",
+   "source": "14 juillet 1789.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👑",
+    "prompt": "Quel roi était surnommé le Roi-Soleil ?",
+    "options": [
+     "Louis XIV",
+     "Louis XVI",
+     "Henri IV",
+     "François Ier"
+    ],
+    "answer": 0
+   },
+   "short": "Louis XIV",
+   "big": "A. LOUIS XIV",
+   "voice_q": "Quel roi était surnommé le Roi-Soleil ?",
+   "voice_r": "Louis Quatorze !",
+   "source": "Louis XIV.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚔️",
+    "prompt": "Qui a délivré Orléans en 1429 ?",
+    "options": [
+     "Napoléon",
+     "Jeanne d'Arc",
+     "Charlemagne",
+     "Vercingétorix"
+    ],
+    "answer": 1
+   },
+   "short": "Jeanne d'Arc",
+   "big": "B. JEANNE D'ARC",
+   "voice_q": "Qui a délivré Orléans en 1429 ?",
+   "voice_r": "Jeanne d'Arc ! Bien joué !",
+   "source": "Siège d'Orléans, 1429.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎩",
+    "prompt": "Où Napoléon est-il mort ?",
+    "options": [
+     "À l'île d'Elbe",
+     "À Sainte-Hélène",
+     "À Paris",
+     "En Corse"
+    ],
+    "answer": 1
+   },
+   "short": "Ste-Hélène",
+   "big": "B. À SAINTE-HÉLÈNE",
+   "voice_q": "Où Napoléon est-il mort ?",
+   "voice_r": "À Sainte-Hélène !",
+   "source": "1821, Sainte-Hélène.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗼",
+    "prompt": "Pour quel événement la tour Eiffel a-t-elle été construite ?",
+    "options": [
+     "Les Jeux olympiques",
+     "L'Exposition universelle",
+     "La fin d'une guerre",
+     "Le sacre d'un roi"
+    ],
+    "answer": 1
+   },
+   "short": "Expo 1889",
+   "big": "B. L'EXPOSITION UNIVERSELLE",
+   "voice_q": "Pour quel événement la tour Eiffel a-t-elle été construite ?",
+   "voice_r": "L'Exposition universelle !",
+   "source": "Exposition universelle de 1889.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛡️",
+    "prompt": "Qui a été battu à Alésia ?",
+    "options": [
+     "Clovis",
+     "Vercingétorix",
+     "Charlemagne",
+     "Attila"
+    ],
+    "answer": 1
+   },
+   "short": "Vercingétorix",
+   "big": "B. VERCINGÉTORIX",
+   "voice_q": "Qui a été battu à Alésia ?",
+   "voice_r": "Vercingétorix ! Bravo !",
+   "source": "Alésia, 52 av. J.-C.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗳️",
+    "prompt": "En quelle année les Françaises ont-elles voté pour la première fois ?",
+    "options": [
+     "1848",
+     "1918",
+     "1945",
+     "1968"
+    ],
+    "answer": 2
+   },
+   "short": "1945",
+   "big": "C. 1945",
+   "voice_q": "En quelle année les Françaises ont-elles voté pour la première fois ?",
+   "voice_r": "En mille neuf cent quarante-cinq !",
+   "source": "Ordonnance de 1944, premier vote 1945.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👑",
+    "prompt": "Qui fut le premier roi des Francs baptisé ?",
+    "options": [
+     "Clovis",
+     "Pépin",
+     "Hugues Capet",
+     "Dagobert"
+    ],
+    "answer": 0
+   },
+   "short": "Clovis",
+   "big": "A. CLOVIS",
+   "voice_q": "Qui fut le premier roi des Francs baptisé ?",
+   "voice_r": "Clovis !",
+   "source": "Baptême vers 496-508.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📜",
+    "prompt": "Combien de temps a duré la guerre de Cent Ans ?",
+    "options": [
+     "Cent ans",
+     "Quatre-vingt-dix-neuf ans",
+     "Cent seize ans",
+     "Cent trente ans"
+    ],
+    "answer": 2
+   },
+   "short": "116 ans",
+   "big": "C. CENT SEIZE ANS",
+   "voice_q": "Combien de temps a duré la guerre de Cent Ans ?",
+   "voice_r": "Cent seize ans !",
+   "source": "1337-1453.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏛️",
+    "prompt": "Quelle République est la France aujourd'hui ?",
+    "options": [
+     "La Troisième",
+     "La Quatrième",
+     "La Cinquième",
+     "La Sixième"
+    ],
+    "answer": 2
+   },
+   "short": "La 5e",
+   "big": "C. LA CINQUIÈME",
+   "voice_q": "Quelle République est la France aujourd'hui ?",
+   "voice_r": "La Cinquième !",
+   "source": "Ve République depuis 1958.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

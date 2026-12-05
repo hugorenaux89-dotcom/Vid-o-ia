@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐾",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐾",
+   "🐶",
+   "🐱",
+   "🦉",
+   "🐢"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nSPÉCIAL ANIMAUX !",
+ "accroche_voice": "Vrai ou faux, spécial animaux. On y va !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐶",
+    "text": "Le chien descend du loup.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le chien descend du loup.",
+   "voice_r": "Vrai ! Il descend du loup !",
+   "source": "Canis lupus familiaris.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐟",
+    "text": "Le poisson rouge a une mémoire de trois secondes.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le poisson rouge a une mémoire de trois secondes.",
+   "voice_r": "Faux ! Il se souvient pendant des mois !",
+   "source": "Études : mémoire de plusieurs mois.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐘",
+    "text": "L'éléphant a peur des souris.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "L'éléphant a peur des souris.",
+   "voice_r": "Faux ! C'est une légende !",
+   "source": "Aucune preuve scientifique.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦉",
+    "text": "La chouette peut tourner la tête à deux cent soixante-dix degrés.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La chouette peut tourner la tête à deux cent soixante-dix degrés.",
+   "voice_r": "Vrai ! Deux cent soixante-dix degrés !",
+   "source": "Jusqu'à 270°.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐄",
+    "text": "Les vaches ont quatre estomacs.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les vaches ont quatre estomacs.",
+   "voice_r": "Faux ! Un seul estomac à quatre poches !",
+   "source": "Un estomac à 4 compartiments (souvent dit « 4 estomacs »).",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐢",
+    "text": "La tortue peut sortir de sa carapace.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La tortue peut sortir de sa carapace.",
+   "voice_r": "Faux ! Sa carapace fait partie de son squelette !",
+   "source": "Carapace soudée aux vertèbres et côtes.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦈",
+    "text": "Les requins existaient avant les dinosaures.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les requins existaient avant les dinosaures.",
+   "voice_r": "Vrai ! Bien avant !",
+   "source": "Requins ~450 Ma, dinosaures ~230 Ma.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐌",
+    "text": "L'escargot a des milliers de dents.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'escargot a des milliers de dents.",
+   "voice_r": "Vrai ! Des milliers !",
+   "source": "Radula portant des milliers de denticules.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦇",
+    "text": "La chauve-souris est un oiseau.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La chauve-souris est un oiseau.",
+   "voice_r": "Faux ! C'est un mammifère !",
+   "source": "Mammifère volant.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐙",
+    "text": "La pieuvre a trois cœurs.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La pieuvre a trois cœurs.",
+   "voice_r": "Vrai ! Trois cœurs !",
+   "source": "Deux branchiaux + un systémique.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

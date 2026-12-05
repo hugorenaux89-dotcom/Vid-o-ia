@@ -1,0 +1,137 @@
+{
+ "title": "ANIMAUX MYSTÈRE",
+ "logo": "🐾",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐾",
+   "🦓",
+   "🦜",
+   "🐊",
+   "🦔"
+  ]
+ },
+ "accroche_screen": "10 ANIMAUX\nEN EMOJIS !",
+ "accroche_voice": "Dix animaux cachés dans des émojis. Tu les trouves ?",
+ "default_qtext": "QUEL EST\nCET ANIMAL ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦓➖⚫⚪"
+   },
+   "short": "Zèbre",
+   "big": "ZÈBRE",
+   "voice_r": "Le zèbre ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐝👑"
+   },
+   "short": "Reine abeille",
+   "big": "LA REINE\nDES ABEILLES",
+   "voice_r": "La reine des abeilles !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐟⭐"
+   },
+   "short": "Étoile de mer",
+   "big": "ÉTOILE\nDE MER",
+   "voice_r": "L'étoile de mer ! Bien joué !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐄🌊"
+   },
+   "short": "Vache marine",
+   "big": "LE LAMANTIN",
+   "voice_r": "Le lamantin ! La vache marine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐴🌊"
+   },
+   "short": "Hippocampe",
+   "big": "HIPPOCAMPE",
+   "voice_r": "L'hippocampe ! Le cheval de mer !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐷🦔"
+   },
+   "short": "Porc-épic",
+   "big": "PORC-ÉPIC",
+   "voice_r": "Le porc-épic ! Bravo !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐟🗡️"
+   },
+   "short": "Espadon",
+   "big": "ESPADON",
+   "voice_r": "L'espadon !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐻🐼🎋"
+   },
+   "short": "Panda",
+   "big": "PANDA",
+   "voice_r": "Le panda !",
+   "voice_q": "Attention !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦁🌊"
+   },
+   "short": "Lion de mer",
+   "big": "LION DE MER",
+   "voice_r": "Le lion de mer ! L'otarie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐟🔨"
+   },
+   "short": "Requin-marteau",
+   "big": "REQUIN-\nMARTEAU",
+   "voice_r": "Le requin-marteau !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

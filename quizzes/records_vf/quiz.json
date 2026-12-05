@@ -1,0 +1,161 @@
+{
+ "title": "RECORDS",
+ "logo": "🏆",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏆",
+   "📏",
+   "🌍",
+   "🥇",
+   "🚀"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nRECORDS DU MONDE !",
+ "accroche_voice": "Vrai ou faux, spécial records du monde. Prêt ?",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐆",
+    "text": "Le guépard est l'animal terrestre le plus rapide.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le guépard est l'animal terrestre le plus rapide.",
+   "voice_r": "Vrai ! Plus de cent kilomètres-heure !",
+   "source": "Guépard ~100-110 km/h.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌊",
+    "text": "Le Nil et l'Amazone se disputent le titre de plus long fleuve.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le Nil et l'Amazone se disputent le titre de plus long fleuve.",
+   "voice_r": "Vrai ! Les deux se disputent le titre !",
+   "source": "Mesures débattues.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐋",
+    "text": "La baleine bleue est le plus gros animal ayant existé.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La baleine bleue est le plus gros animal ayant existé.",
+   "voice_r": "Vrai ! Plus gros que les dinosaures !",
+   "source": "Jusqu'à ~30 m, ~150-200 t.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏔️",
+    "text": "Le mont Blanc est la plus haute montagne d'Europe.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le mont Blanc est la plus haute montagne d'Europe.",
+   "voice_r": "Faux ! C'est l'Elbrouz, en Russie !",
+   "source": "Elbrouz 5 642 m (si on inclut le Caucase).",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌵",
+    "text": "Le Sahara est le plus grand désert du monde.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le Sahara est le plus grand désert du monde.",
+   "voice_r": "Faux ! C'est l'Antarctique !",
+   "source": "Désert froid de l'Antarctique plus grand.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐦",
+    "text": "Le colibri peut voler en arrière.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le colibri peut voler en arrière.",
+   "voice_r": "Vrai ! Le seul oiseau à le faire vraiment !",
+   "source": "Vol stationnaire et arrière.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌳",
+    "text": "Les plus grands arbres du monde dépassent cent mètres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les plus grands arbres du monde dépassent cent mètres.",
+   "voice_r": "Vrai ! Le séquoia Hyperion, cent seize mètres !",
+   "source": "Hyperion ~116 m.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏃",
+    "text": "Usain Bolt a couru le cent mètres en moins de neuf secondes.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Usain Bolt a couru le cent mètres en moins de neuf secondes.",
+   "voice_r": "Faux ! Neuf secondes cinquante-huit !",
+   "source": "9,58 s en 2009.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧍",
+    "text": "L'homme le plus grand de l'histoire mesurait plus de deux mètres soixante-dix.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'homme le plus grand de l'histoire mesurait plus de deux mètres soixante-dix.",
+   "voice_r": "Vrai ! Robert Wadlow, deux mètres soixante-douze !",
+   "source": "Robert Wadlow, 2,72 m.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌡️",
+    "text": "La température la plus froide mesurée sur Terre est sous moins quatre-vingt-dix degrés.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La température la plus froide mesurée sur Terre est sous moins quatre-vingt-dix degrés.",
+   "voice_r": "Vrai ! Moins quatre-vingt-neuf en surface, moins quatre-vingt-dix-huit par satellite !",
+   "source": "−89,2 °C Vostok ; ~−98 °C satellites.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -66,12 +66,15 @@ def main():
     only = set(sys.argv[3:])
     takes = int(os.environ.get("TAKES", "2"))
     os.makedirs(outdir, exist_ok=True)
+    final_dir = os.environ.get("FINAL_DIR")
     for name, (text, style) in LINES.items():
         if only and name not in only:
             continue
+        if final_dir and not only and os.path.exists(os.path.join(final_dir, name + ".wav")):
+            continue
         for k in range(takes):
             path = os.path.join(outdir, f"{name}_{k}.wav")
-            if os.path.exists(path) and not only:
+            if os.path.exists(path):
                 continue
             torch.manual_seed(97 * k + 13)
             t0 = time.time(); a, sr = say(text, voice)

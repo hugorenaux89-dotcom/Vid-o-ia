@@ -1,0 +1,137 @@
+{
+ "title": "MÉTIERS EN EMOJIS",
+ "logo": "👷",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "👷",
+   "🩺",
+   "🔧",
+   "🎨",
+   "🍳"
+  ]
+ },
+ "accroche_screen": "10 MÉTIERS EN EMOJIS :\nTU DEVINES ?",
+ "accroche_voice": "Dix métiers en émojis. Tu devines ?",
+ "default_qtext": "QUEL EST\nCE MÉTIER ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦷🪥😁"
+   },
+   "short": "Dentiste",
+   "big": "DENTISTE",
+   "voice_r": "Dentiste ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍞🥖🌅"
+   },
+   "short": "Boulanger",
+   "big": "BOULANGER",
+   "voice_r": "Boulanger !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔥🚒🧯"
+   },
+   "short": "Pompier",
+   "big": "POMPIER",
+   "voice_r": "Pompier ! Bien joué !",
+   "voice_q": "Au suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐶🐱💉"
+   },
+   "short": "Vétérinaire",
+   "big": "VÉTÉRINAIRE",
+   "voice_r": "Vétérinaire !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "✂️💇🪞"
+   },
+   "short": "Coiffeur",
+   "big": "COIFFEUR",
+   "voice_r": "Coiffeur !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "✈️👨‍✈️☁️"
+   },
+   "short": "Pilote",
+   "big": "PILOTE",
+   "voice_r": "Pilote de ligne ! Bravo !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⚖️👨‍⚖️📜"
+   },
+   "short": "Juge",
+   "big": "JUGE",
+   "voice_r": "Juge !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐝🍯👨‍🌾"
+   },
+   "short": "Apiculteur",
+   "big": "APICULTEUR",
+   "voice_r": "Apiculteur !",
+   "voice_q": "Attention !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔭⭐📝"
+   },
+   "short": "Astronome",
+   "big": "ASTRONOME",
+   "voice_r": "Astronome !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🗺️⛰️📏"
+   },
+   "short": "Cartographe",
+   "big": "CARTOGRAPHE",
+   "voice_r": "Cartographe !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

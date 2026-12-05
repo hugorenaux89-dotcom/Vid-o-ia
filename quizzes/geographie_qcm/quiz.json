@@ -1,0 +1,221 @@
+{
+ "title": "QUIZ GÉO",
+ "logo": "🌍",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌍",
+   "🏔️",
+   "🌊",
+   "🏜️",
+   "🧭"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS DE GÉO :\nTU CONNAIS LE MONDE ?",
+ "accroche_voice": "Dix questions de géographie. Tu connais le monde ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Quel est le plus grand océan ?",
+    "options": [
+     "Atlantique",
+     "Indien",
+     "Pacifique",
+     "Arctique"
+    ],
+    "answer": 2
+   },
+   "short": "Pacifique",
+   "big": "C. PACIFIQUE",
+   "voice_q": "Quel est le plus grand océan ?",
+   "voice_r": "Le Pacifique ! Trop facile !",
+   "source": "Pacifique.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏔️",
+    "prompt": "Quelle est la plus haute montagne du monde ?",
+    "options": [
+     "Le mont Blanc",
+     "L'Everest",
+     "Le K2",
+     "Le Kilimandjaro"
+    ],
+    "answer": 1
+   },
+   "short": "Everest",
+   "big": "B. L'EVEREST",
+   "voice_q": "Quelle est la plus haute montagne du monde ?",
+   "voice_r": "L'Everest !",
+   "source": "8 849 m.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌍",
+    "prompt": "Sur quel continent se trouve le Kenya ?",
+    "options": [
+     "Asie",
+     "Afrique",
+     "Amérique",
+     "Océanie"
+    ],
+    "answer": 1
+   },
+   "short": "Afrique",
+   "big": "B. AFRIQUE",
+   "voice_q": "Sur quel continent se trouve le Kenya ?",
+   "voice_r": "En Afrique ! Bien joué !",
+   "source": "Afrique de l'Est.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏜️",
+    "prompt": "Quel est le plus grand désert chaud du monde ?",
+    "options": [
+     "Le Gobi",
+     "Le Sahara",
+     "L'Atacama",
+     "Le Kalahari"
+    ],
+    "answer": 1
+   },
+   "short": "Sahara",
+   "big": "B. LE SAHARA",
+   "voice_q": "Quel est le plus grand désert chaud du monde ?",
+   "voice_r": "Le Sahara !",
+   "source": "Sahara, plus grand désert chaud.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏞️",
+    "prompt": "Quel est le plus long fleuve de France ?",
+    "options": [
+     "La Seine",
+     "Le Rhône",
+     "La Loire",
+     "La Garonne"
+    ],
+    "answer": 2
+   },
+   "short": "La Loire",
+   "big": "C. LA LOIRE",
+   "voice_q": "Quel est le plus long fleuve de France ?",
+   "voice_r": "La Loire !",
+   "source": "~1 006 km.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗺️",
+    "prompt": "Quel est le plus grand pays du monde ?",
+    "options": [
+     "La Chine",
+     "Le Canada",
+     "La Russie",
+     "Les États-Unis"
+    ],
+    "answer": 2
+   },
+   "short": "La Russie",
+   "big": "C. LA RUSSIE",
+   "voice_q": "Quel est le plus grand pays du monde ?",
+   "voice_r": "La Russie ! Bravo !",
+   "source": "~17 millions de km².",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏙️",
+    "prompt": "Quel pays compte le plus d'habitants ?",
+    "options": [
+     "La Chine",
+     "L'Inde",
+     "Les États-Unis",
+     "L'Indonésie"
+    ],
+    "answer": 1
+   },
+   "short": "L'Inde",
+   "big": "B. L'INDE",
+   "voice_q": "Quel pays compte le plus d'habitants ?",
+   "voice_r": "L'Inde ! Depuis deux mille vingt-trois !",
+   "source": "ONU : l'Inde dépasse la Chine en 2023.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏔️",
+    "prompt": "Quel est le plus haut sommet d'Europe de l'Ouest ?",
+    "options": [
+     "Le Cervin",
+     "Le mont Blanc",
+     "Le Mont-Rose",
+     "L'Aneto"
+    ],
+    "answer": 1
+   },
+   "short": "Mont Blanc",
+   "big": "B. LE MONT BLANC",
+   "voice_q": "Quel est le plus haut sommet d'Europe de l'Ouest ?",
+   "voice_r": "Le mont Blanc !",
+   "source": "~4 806 m.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇺",
+    "prompt": "Quelle est la capitale de l'Australie ?",
+    "options": [
+     "Sydney",
+     "Melbourne",
+     "Canberra",
+     "Perth"
+    ],
+    "answer": 2
+   },
+   "short": "Canberra",
+   "big": "C. CANBERRA",
+   "voice_q": "Quelle est la capitale de l'Australie ?",
+   "voice_r": "Canberra ! Pas Sydney !",
+   "source": "Canberra.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌐",
+    "prompt": "Combien de pays dans l'Union européenne ?",
+    "options": [
+     "Vingt-cinq",
+     "Vingt-sept",
+     "Vingt-huit",
+     "Trente"
+    ],
+    "answer": 1
+   },
+   "short": "27",
+   "big": "B. VINGT-SEPT",
+   "voice_q": "Combien de pays dans l'Union européenne ?",
+   "voice_r": "Vingt-sept !",
+   "source": "27 depuis le Brexit (2020).",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

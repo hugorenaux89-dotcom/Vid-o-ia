@@ -1,0 +1,137 @@
+{
+ "title": "DRAPEAUX D'AFRIQUE",
+ "logo": "🌍",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌍",
+   "🇸🇳",
+   "🇲🇦",
+   "🇨🇮",
+   "🇿🇦"
+  ]
+ },
+ "accroche_screen": "10 DRAPEAUX D'AFRIQUE :\nCHALLENGE !",
+ "accroche_voice": "Dix drapeaux d'Afrique. Challenge accepté ?",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇦"
+   },
+   "short": "Maroc",
+   "big": "MAROC",
+   "voice_r": "Le Maroc ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇳"
+   },
+   "short": "Sénégal",
+   "big": "SÉNÉGAL",
+   "voice_r": "Le Sénégal !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇿"
+   },
+   "short": "Algérie",
+   "big": "ALGÉRIE",
+   "voice_r": "L'Algérie ! Bien joué !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇮"
+   },
+   "short": "Côte d'Ivoire",
+   "big": "CÔTE D'IVOIRE",
+   "voice_r": "La Côte d'Ivoire !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇳"
+   },
+   "short": "Tunisie",
+   "big": "TUNISIE",
+   "voice_r": "La Tunisie !",
+   "voice_q": "Facile ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇿🇦"
+   },
+   "short": "Afrique du Sud",
+   "big": "AFRIQUE\nDU SUD",
+   "voice_r": "L'Afrique du Sud ! Bravo !",
+   "voice_q": "Facile ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇲"
+   },
+   "short": "Cameroun",
+   "big": "CAMEROUN",
+   "voice_r": "Le Cameroun !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇪"
+   },
+   "short": "Kenya",
+   "big": "KENYA",
+   "voice_r": "Le Kenya !",
+   "voice_q": "Et celle-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇬"
+   },
+   "short": "Madagascar",
+   "big": "MADAGASCAR",
+   "voice_r": "Madagascar !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇫"
+   },
+   "short": "Burkina Faso",
+   "big": "BURKINA FASO",
+   "voice_r": "Le Burkina Faso !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

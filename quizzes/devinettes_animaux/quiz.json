@@ -1,0 +1,161 @@
+{
+ "title": "DEVINETTES",
+ "logo": "🐾",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐾",
+   "🦊",
+   "🦉",
+   "🐸",
+   "🦋"
+  ]
+ },
+ "accroche_screen": "QUEL EST\nCET ANIMAL ?",
+ "accroche_voice": "Dix animaux à deviner. Écoute bien les indices !",
+ "default_qtext": "QUEL ANIMAL\nSUIS-JE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "Je porte ma maison sur mon dos et je laisse une trace brillante.",
+    "reveal_emoji": "🐌",
+    "size": 54
+   },
+   "short": "L'escargot",
+   "big": "L'ESCARGOT",
+   "voice_q": "Je porte ma maison sur mon dos et je laisse une trace brillante.",
+   "voice_r": "L'escargot ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je change de couleur pour me cacher.",
+    "reveal_emoji": "🦎",
+    "size": 54
+   },
+   "short": "Caméléon",
+   "big": "LE CAMÉLÉON",
+   "voice_q": "Je change de couleur pour me cacher.",
+   "voice_r": "Le caméléon !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je dors la tête en bas et je vole la nuit.",
+    "reveal_emoji": "🦇",
+    "size": 54
+   },
+   "short": "Chauve-souris",
+   "big": "LA CHAUVE-\nSOURIS",
+   "voice_q": "Je dors la tête en bas et je vole la nuit.",
+   "voice_r": "La chauve-souris ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'ai une trompe, mais je ne suis pas un éléphant. Je butine.",
+    "reveal_emoji": "🦋",
+    "size": 54
+   },
+   "short": "Le papillon",
+   "big": "LE PAPILLON",
+   "voice_q": "J'ai une trompe, mais je ne suis pas un éléphant. Je butine.",
+   "voice_r": "Le papillon !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je suis un oiseau, mais je ne vole pas, et je nage très bien.",
+    "reveal_emoji": "🐧",
+    "size": 54
+   },
+   "short": "Le manchot",
+   "big": "LE MANCHOT",
+   "voice_q": "Je suis un oiseau, mais je ne vole pas, et je nage très bien.",
+   "voice_r": "Le manchot !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je suis né têtard, et je coasse.",
+    "reveal_emoji": "🐸",
+    "size": 54
+   },
+   "short": "La grenouille",
+   "big": "LA GRENOUILLE",
+   "voice_q": "Je suis né têtard, et je coasse.",
+   "voice_r": "La grenouille ! Bravo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'ai une poche sur le ventre et je saute.",
+    "reveal_emoji": "🦘",
+    "size": 54
+   },
+   "short": "Le kangourou",
+   "big": "LE KANGOUROU",
+   "voice_q": "J'ai une poche sur le ventre et je saute.",
+   "voice_r": "Le kangourou !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je suis un mammifère qui pond des œufs, avec un bec de canard.",
+    "reveal_emoji": "🦆🥚",
+    "size": 54
+   },
+   "short": "Ornithorynque",
+   "big": "L'ORNITHO-\nRYNQUE",
+   "voice_q": "Je suis un mammifère qui pond des œufs, avec un bec de canard.",
+   "voice_r": "L'ornithorynque !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je n'ai pas de cerveau, pas de cœur, et je suis fait d'eau à quatre-vingt-quinze pour cent.",
+    "reveal_emoji": "🪼",
+    "size": 54
+   },
+   "short": "La méduse",
+   "big": "LA MÉDUSE",
+   "voice_q": "Je n'ai pas de cerveau, pas de cœur, et je suis fait presque que d'eau.",
+   "voice_r": "La méduse !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je peux survivre au vide spatial et je mesure moins d'un millimètre.",
+    "reveal_emoji": "🔬",
+    "size": 54
+   },
+   "short": "Le tardigrade",
+   "big": "LE TARDIGRADE",
+   "voice_q": "Le dernier ! Je peux survivre dans l'espace, et je mesure moins d'un millimètre.",
+   "voice_r": "Le tardigrade !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

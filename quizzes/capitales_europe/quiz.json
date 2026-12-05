@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🇪🇺",
+   "🗺️",
+   "🏰",
+   "📍"
+  ]
+ },
+ "accroche_screen": "10 CAPITALES D'EUROPE :\nZÉRO FAUTE ?",
+ "accroche_voice": "Dix capitales d'Europe. Zéro faute ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "Quelle est la capitale du Portugal ?",
+    "options": [
+     "Porto",
+     "Lisbonne",
+     "Madrid",
+     "Faro"
+    ],
+    "answer": 1
+   },
+   "short": "Lisbonne",
+   "big": "B. LISBONNE",
+   "voice_q": "Quelle est la capitale du Portugal ?",
+   "voice_r": "Lisbonne ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "Quelle est la capitale de la Belgique ?",
+    "options": [
+     "Anvers",
+     "Liège",
+     "Bruxelles",
+     "Bruges"
+    ],
+    "answer": 2
+   },
+   "short": "Bruxelles",
+   "big": "C. BRUXELLES",
+   "voice_q": "Quelle est la capitale de la Belgique ?",
+   "voice_r": "Bruxelles !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "Quelle est la capitale des Pays-Bas ?",
+    "options": [
+     "Rotterdam",
+     "Amsterdam",
+     "La Haye",
+     "Utrecht"
+    ],
+    "answer": 1
+   },
+   "short": "Amsterdam",
+   "big": "B. AMSTERDAM",
+   "voice_q": "Quelle est la capitale des Pays-Bas ?",
+   "voice_r": "Amsterdam ! Bien joué !",
+   "source": "Amsterdam (constitutionnelle).",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "Quelle est la capitale de la Suisse ?",
+    "options": [
+     "Genève",
+     "Zurich",
+     "Berne",
+     "Lausanne"
+    ],
+    "answer": 2
+   },
+   "short": "Berne",
+   "big": "C. BERNE",
+   "voice_q": "Quelle est la capitale de la Suisse ?",
+   "voice_r": "Berne ! Pas Genève !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "Quelle est la capitale de la Pologne ?",
+    "options": [
+     "Cracovie",
+     "Varsovie",
+     "Gdansk",
+     "Prague"
+    ],
+    "answer": 1
+   },
+   "short": "Varsovie",
+   "big": "B. VARSOVIE",
+   "voice_q": "Quelle est la capitale de la Pologne ?",
+   "voice_r": "Varsovie !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "Quelle est la capitale de la Turquie ?",
+    "options": [
+     "Istanbul",
+     "Ankara",
+     "Izmir",
+     "Antalya"
+    ],
+    "answer": 1
+   },
+   "short": "Ankara",
+   "big": "B. ANKARA",
+   "voice_q": "Quelle est la capitale de la Turquie ?",
+   "voice_r": "Ankara ! Pas Istanbul ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "Quelle est la capitale de la Finlande ?",
+    "options": [
+     "Oslo",
+     "Helsinki",
+     "Stockholm",
+     "Tallinn"
+    ],
+    "answer": 1
+   },
+   "short": "Helsinki",
+   "big": "B. HELSINKI",
+   "voice_q": "Quelle est la capitale de la Finlande ?",
+   "voice_r": "Helsinki !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇺",
+    "prompt": "Quelle est la capitale de la Hongrie ?",
+    "options": [
+     "Budapest",
+     "Bucarest",
+     "Belgrade",
+     "Vienne"
+    ],
+    "answer": 0
+   },
+   "short": "Budapest",
+   "big": "A. BUDAPEST",
+   "voice_q": "Quelle est la capitale de la Hongrie ?",
+   "voice_r": "Budapest !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇮",
+    "prompt": "Quelle est la capitale de la Slovénie ?",
+    "options": [
+     "Bratislava",
+     "Ljubljana",
+     "Zagreb",
+     "Sarajevo"
+    ],
+    "answer": 1
+   },
+   "short": "Ljubljana",
+   "big": "B. LJUBLJANA",
+   "voice_q": "Quelle est la capitale de la Slovénie ?",
+   "voice_r": "Ljubljana !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇩",
+    "prompt": "Quelle est la capitale de la Moldavie ?",
+    "options": [
+     "Chisinau",
+     "Minsk",
+     "Kiev",
+     "Riga"
+    ],
+    "answer": 0
+   },
+   "short": "Chisinau",
+   "big": "A. CHISINAU",
+   "voice_q": "Quelle est la capitale de la Moldavie ?",
+   "voice_r": "Chisinau !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

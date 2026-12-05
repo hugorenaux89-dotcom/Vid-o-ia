@@ -1,0 +1,168 @@
+{
+ "title": "PROVERBES",
+ "logo": "📜",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📜",
+   "🗣️",
+   "💬",
+   "🤓",
+   "✍️"
+  ]
+ },
+ "accroche_screen": "COMPLÈTE\nCES 10 PROVERBES !",
+ "accroche_voice": "Complète ces dix proverbes. Facile ?",
+ "default_qtext": "COMPLÈTE\nLE PROVERBE !",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "Qui vole un œuf...",
+    "reveal_emoji": "🐂",
+    "size": 70,
+    "reveal_text": "Qui vole un œuf\nvole un bœuf"
+   },
+   "short": "Vole un bœuf",
+   "big": "VOLE UN BŒUF",
+   "voice_q": "Qui vole un œuf...",
+   "voice_r": "Vole un bœuf ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Petit à petit...",
+    "reveal_emoji": "🐦",
+    "size": 70,
+    "reveal_text": "Petit à petit,\nl'oiseau fait son nid"
+   },
+   "short": "Fait son nid",
+   "big": "L'OISEAU FAIT\nSON NID",
+   "voice_q": "Petit à petit...",
+   "voice_r": "L'oiseau fait son nid !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "L'habit ne fait pas...",
+    "reveal_emoji": "👘",
+    "size": 70,
+    "reveal_text": "L'habit ne fait\npas le moine"
+   },
+   "short": "Le moine",
+   "big": "LE MOINE",
+   "voice_q": "L'habit ne fait pas...",
+   "voice_r": "Le moine ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Il ne faut pas vendre la peau de l'ours...",
+    "reveal_emoji": "🐻",
+    "size": 70
+   },
+   "short": "Avant tuer",
+   "big": "AVANT DE\nL'AVOIR TUÉ",
+   "voice_q": "Il ne faut pas vendre la peau de l'ours...",
+   "voice_r": "Avant de l'avoir tué !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Pierre qui roule...",
+    "reveal_emoji": "🪨",
+    "size": 70,
+    "reveal_text": "Pierre qui roule\nn'amasse pas mousse"
+   },
+   "short": "Mousse",
+   "big": "N'AMASSE\nPAS MOUSSE",
+   "voice_q": "Pierre qui roule...",
+   "voice_r": "N'amasse pas mousse !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Après la pluie...",
+    "reveal_emoji": "☀️",
+    "size": 70,
+    "reveal_text": "Après la pluie,\nle beau temps"
+   },
+   "short": "Le beau temps",
+   "big": "LE BEAU\nTEMPS",
+   "voice_q": "Après la pluie...",
+   "voice_r": "Le beau temps ! Bravo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Chat échaudé...",
+    "reveal_emoji": "🐱",
+    "size": 70,
+    "reveal_text": "Chat échaudé\ncraint l'eau froide"
+   },
+   "short": "Eau froide",
+   "big": "CRAINT\nL'EAU FROIDE",
+   "voice_q": "Chat échaudé...",
+   "voice_r": "Craint l'eau froide !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Une hirondelle...",
+    "reveal_emoji": "🐦",
+    "size": 70
+   },
+   "short": "Le printemps",
+   "big": "NE FAIT PAS\nLE PRINTEMPS",
+   "voice_q": "Une hirondelle...",
+   "voice_r": "Ne fait pas le printemps !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Il faut battre le fer...",
+    "reveal_emoji": "🔥",
+    "size": 70
+   },
+   "short": "Tant qu'il est",
+   "big": "TANT QU'IL\nEST CHAUD",
+   "voice_q": "Il faut battre le fer...",
+   "voice_r": "Tant qu'il est chaud !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Les chiens aboient...",
+    "reveal_emoji": "🐫",
+    "size": 70,
+    "reveal_text": "Les chiens aboient,\nla caravane passe"
+   },
+   "short": "La caravane",
+   "big": "LA CARAVANE\nPASSE",
+   "voice_q": "Le dernier ! Les chiens aboient...",
+   "voice_r": "La caravane passe !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

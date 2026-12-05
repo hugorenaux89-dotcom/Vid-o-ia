@@ -1,0 +1,137 @@
+{
+ "title": "DRAPEAUX D'EUROPE",
+ "logo": "🇪🇺",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇪🇺",
+   "🇫🇷",
+   "🇩🇪",
+   "🇮🇹",
+   "🇪🇸"
+  ]
+ },
+ "accroche_screen": "10 DRAPEAUX D'EUROPE :\nTU LES CONNAIS ?",
+ "accroche_voice": "Dix drapeaux d'Europe. Tu les connais tous ?",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇪"
+   },
+   "short": "Allemagne",
+   "big": "ALLEMAGNE",
+   "voice_r": "L'Allemagne ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇸"
+   },
+   "short": "Espagne",
+   "big": "ESPAGNE",
+   "voice_r": "L'Espagne !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇧"
+   },
+   "short": "Royaume-Uni",
+   "big": "ROYAUME-UNI",
+   "voice_r": "Le Royaume-Uni ! Bien joué !",
+   "voice_q": "Au suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇹"
+   },
+   "short": "Portugal",
+   "big": "PORTUGAL",
+   "voice_r": "Le Portugal !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇭"
+   },
+   "short": "Suisse",
+   "big": "SUISSE",
+   "voice_r": "La Suisse !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇪"
+   },
+   "short": "Suède",
+   "big": "SUÈDE",
+   "voice_r": "La Suède ! Bravo !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇪"
+   },
+   "short": "Irlande",
+   "big": "IRLANDE",
+   "voice_r": "L'Irlande ! Pas la Côte d'Ivoire !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇷"
+   },
+   "short": "Croatie",
+   "big": "CROATIE",
+   "voice_r": "La Croatie !",
+   "voice_q": "Et maintenant ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇹"
+   },
+   "short": "Malte",
+   "big": "MALTE",
+   "voice_r": "Malte !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇹"
+   },
+   "short": "Lituanie",
+   "big": "LITUANIE",
+   "voice_r": "La Lituanie !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

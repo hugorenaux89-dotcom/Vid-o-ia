@@ -1,0 +1,137 @@
+{
+ "title": "DESSINS ANIMÉS",
+ "logo": "📺",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📺",
+   "🎬",
+   "🍿",
+   "⭐",
+   "🎨"
+  ]
+ },
+ "accroche_screen": "10 DESSINS ANIMÉS\nEN EMOJIS !",
+ "accroche_voice": "Dix dessins animés en émojis. Tu les reconnais ?",
+ "default_qtext": "QUEL EST CE\nDESSIN ANIMÉ ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦸👨‍👩‍👧‍👦🔥"
+   },
+   "short": "Indestructible",
+   "big": "LES INDES-\nTRUCTIBLES",
+   "voice_r": "Les Indestructibles ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "❄️👸⛄"
+   },
+   "short": "Reine neiges",
+   "big": "LA REINE\nDES NEIGES",
+   "voice_r": "La Reine des neiges !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚗⚡🏁"
+   },
+   "short": "Cars",
+   "big": "CARS",
+   "voice_r": "Cars ! Bien joué !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐘👂🎪"
+   },
+   "short": "Dumbo",
+   "big": "DUMBO",
+   "voice_r": "Dumbo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🤖🌱❤️"
+   },
+   "short": "Wall-E",
+   "big": "WALL-E",
+   "voice_r": "Wall-E !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧜‍♀️🦀🔱"
+   },
+   "short": "Petite Sirène",
+   "big": "LA PETITE\nSIRÈNE",
+   "voice_r": "La Petite Sirène ! Bravo !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐉🔥🧑"
+   },
+   "short": "Dragons",
+   "big": "DRAGONS",
+   "voice_r": "Dragons !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💀🎸🌼"
+   },
+   "short": "Coco",
+   "big": "COCO",
+   "voice_r": "Coco !",
+   "voice_q": "Et celui-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧠😀😢😡"
+   },
+   "short": "Vice-versa",
+   "big": "VICE-VERSA",
+   "voice_r": "Vice-versa !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐼🥋🍜"
+   },
+   "short": "Kung Fu Panda",
+   "big": "KUNG FU\nPANDA",
+   "voice_r": "Kung Fu Panda !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

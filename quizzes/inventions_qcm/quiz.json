@@ -1,0 +1,221 @@
+{
+ "title": "INVENTIONS",
+ "logo": "💡",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "💡",
+   "⚙️",
+   "🔭",
+   "📞",
+   "🚂"
+  ]
+ },
+ "accroche_screen": "10 INVENTIONS :\nQUI A INVENTÉ QUOI ?",
+ "accroche_voice": "Qui a inventé quoi ? Dix questions !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💡",
+    "prompt": "Qui a fait breveter l'ampoule à incandescence en 1879 ?",
+    "options": [
+     "Thomas Edison",
+     "Nikola Tesla",
+     "Albert Einstein",
+     "Isaac Newton"
+    ],
+    "answer": 0
+   },
+   "short": "Edison",
+   "big": "A. THOMAS EDISON",
+   "voice_q": "Qui a fait breveter l'ampoule à incandescence en 1879 ?",
+   "voice_r": "Thomas Edison ! Trop facile !",
+   "source": "Brevet Edison 1879-1880.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎥",
+    "prompt": "Quels frères français ont inventé le cinématographe ?",
+    "options": [
+     "Les frères Wright",
+     "Les frères Lumière",
+     "Les frères Grimm",
+     "Les frères Montgolfier"
+    ],
+    "answer": 1
+   },
+   "short": "Lumière",
+   "big": "B. LES FRÈRES LUMIÈRE",
+   "voice_q": "Quels frères français ont inventé le cinématographe ?",
+   "voice_r": "Les frères Lumière !",
+   "source": "1895.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎈",
+    "prompt": "Qui a fait voler la première montgolfière ?",
+    "options": [
+     "Les frères Montgolfier",
+     "Les frères Wright",
+     "Léonard de Vinci",
+     "Clément Ader"
+    ],
+    "answer": 0
+   },
+   "short": "Montgolfier",
+   "big": "A. LES FRÈRES MONTGOLFIER",
+   "voice_q": "Qui a fait voler la première montgolfière ?",
+   "voice_r": "Les frères Montgolfier ! Bien joué !",
+   "source": "1783.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📞",
+    "prompt": "Qui est associé à l'invention du téléphone ?",
+    "options": [
+     "Edison",
+     "Graham Bell",
+     "Marconi",
+     "Morse"
+    ],
+    "answer": 1
+   },
+   "short": "Graham Bell",
+   "big": "B. GRAHAM BELL",
+   "voice_q": "Qui est associé à l'invention du téléphone ?",
+   "voice_r": "Graham Bell !",
+   "source": "Brevet 1876.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦠",
+    "prompt": "Qui a créé le vaccin contre la rage ?",
+    "options": [
+     "Marie Curie",
+     "Louis Pasteur",
+     "Alexander Fleming",
+     "Robert Koch"
+    ],
+    "answer": 1
+   },
+   "short": "Pasteur",
+   "big": "B. LOUIS PASTEUR",
+   "voice_q": "Qui a créé le vaccin contre la rage ?",
+   "voice_r": "Louis Pasteur !",
+   "source": "1885.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📖",
+    "prompt": "Qui a inventé l'écriture pour les aveugles ?",
+    "options": [
+     "Louis Braille",
+     "Victor Hugo",
+     "Blaise Pascal",
+     "Jules Verne"
+    ],
+    "answer": 0
+   },
+   "short": "Braille",
+   "big": "A. LOUIS BRAILLE",
+   "voice_q": "Qui a inventé l'écriture pour les aveugles ?",
+   "voice_r": "Louis Braille ! Bravo !",
+   "source": "Vers 1825-1829.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧮",
+    "prompt": "Qui a inventé l'une des premières machines à calculer ?",
+    "options": [
+     "Descartes",
+     "Pascal",
+     "Voltaire",
+     "Lavoisier"
+    ],
+    "answer": 1
+   },
+   "short": "Pascal",
+   "big": "B. PASCAL",
+   "voice_q": "Qui a inventé l'une des premières machines à calculer ?",
+   "voice_r": "Blaise Pascal ! La Pascaline !",
+   "source": "Pascaline, 1642.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌐",
+    "prompt": "Qui a inventé le World Wide Web ?",
+    "options": [
+     "Bill Gates",
+     "Steve Jobs",
+     "Tim Berners-Lee",
+     "Mark Zuckerberg"
+    ],
+    "answer": 2
+   },
+   "short": "Berners-Lee",
+   "big": "C. TIM BERNERS-LEE",
+   "voice_q": "Qui a inventé le World Wide Web ?",
+   "voice_r": "Tim Berners-Lee !",
+   "source": "1989-1991, CERN.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💊",
+    "prompt": "Qui a découvert la pénicilline ?",
+    "options": [
+     "Pasteur",
+     "Fleming",
+     "Koch",
+     "Jenner"
+    ],
+    "answer": 1
+   },
+   "short": "Fleming",
+   "big": "B. FLEMING",
+   "voice_q": "Qui a découvert la pénicilline ?",
+   "voice_r": "Alexander Fleming !",
+   "source": "1928.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📷",
+    "prompt": "Qui a réalisé la plus ancienne photographie connue ?",
+    "options": [
+     "Daguerre",
+     "Niépce",
+     "Nadar",
+     "Lumière"
+    ],
+    "answer": 1
+   },
+   "short": "Niépce",
+   "big": "B. NIÉPCE",
+   "voice_q": "Qui a réalisé la plus ancienne photographie connue ?",
+   "voice_r": "Nicéphore Niépce !",
+   "source": "Vers 1826-1827.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

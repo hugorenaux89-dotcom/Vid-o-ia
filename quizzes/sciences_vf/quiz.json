@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🔬",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔬",
+   "⚗️",
+   "🧲",
+   "💡",
+   "🧪"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nSPÉCIAL SCIENCES !",
+ "accroche_voice": "Vrai ou faux, spécial sciences. T'es prêt ?",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💧",
+    "text": "L'eau bout à cent degrés au niveau de la mer.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'eau bout à cent degrés au niveau de la mer.",
+   "voice_r": "Vrai ! Cent degrés !",
+   "source": "100 °C à 1 atm.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "La Terre est parfaitement ronde.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La Terre est parfaitement ronde.",
+   "voice_r": "Faux ! Elle est aplatie aux pôles !",
+   "source": "Ellipsoïde légèrement aplati.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⚡",
+    "text": "La foudre est plus chaude que la surface du Soleil.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La foudre est plus chaude que la surface du Soleil.",
+   "voice_r": "Vrai ! Environ cinq fois plus !",
+   "source": "~30 000 °C contre ~5 500 °C.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧲",
+    "text": "Un aimant attire l'aluminium.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Un aimant attire l'aluminium.",
+   "voice_r": "Faux ! L'aluminium n'est pas magnétique !",
+   "source": "Aluminium non ferromagnétique.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔊",
+    "text": "Le son voyage plus vite dans l'eau que dans l'air.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le son voyage plus vite dans l'eau que dans l'air.",
+   "voice_r": "Vrai ! Environ quatre fois plus vite !",
+   "source": "~1 480 m/s contre ~343 m/s.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧊",
+    "text": "L'eau chaude peut geler plus vite que l'eau froide.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'eau chaude peut geler plus vite que l'eau froide.",
+   "voice_r": "Vrai ! C'est l'effet Mpemba !",
+   "source": "Effet Mpemba observé dans certaines conditions.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💎",
+    "text": "Le diamant est fait de carbone.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le diamant est fait de carbone.",
+   "voice_r": "Vrai ! Du carbone pur !",
+   "source": "Carbone cristallisé.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌙",
+    "text": "On voit toujours la même face de la Lune.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On voit toujours la même face de la Lune.",
+   "voice_r": "Vrai ! Toujours la même !",
+   "source": "Rotation synchrone.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌡️",
+    "text": "Le zéro absolu, c'est moins cent degrés.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le zéro absolu, c'est moins cent degrés.",
+   "voice_r": "Faux ! C'est moins deux cent soixante-treize !",
+   "source": "−273,15 °C.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧬",
+    "text": "L'humain partage environ soixante pour cent de ses gènes avec la banane.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'humain partage environ soixante pour cent de ses gènes avec la banane.",
+   "voice_r": "Vrai ! Environ soixante pour cent !",
+   "source": "Chiffre souvent cité (gènes homologues).",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

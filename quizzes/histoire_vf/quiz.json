@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "📜",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📜",
+   "🏛️",
+   "⚔️",
+   "👑",
+   "🗿"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nSPÉCIAL HISTOIRE !",
+ "accroche_voice": "Vrai ou faux, spécial histoire. Tu vas te faire piéger !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏛️",
+    "text": "Les pyramides de Gizeh ont été construites par les Égyptiens.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les pyramides de Gizeh ont été construites par les Égyptiens.",
+   "voice_r": "Vrai ! Par les Égyptiens !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦖",
+    "text": "Les hommes préhistoriques ont côtoyé les dinosaures.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les hommes préhistoriques ont côtoyé les dinosaures.",
+   "voice_r": "Faux ! Soixante millions d'années d'écart !",
+   "source": "Dinosaures non aviens éteints il y a 66 Ma.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⚔️",
+    "text": "Les Vikings portaient des casques à cornes.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les Vikings portaient des casques à cornes.",
+   "voice_r": "Faux ! C'est une invention du dix-neuvième siècle !",
+   "source": "Image romantique XIXe.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎩",
+    "text": "Napoléon était très petit.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Napoléon était très petit.",
+   "voice_r": "Faux ! Il était dans la moyenne de son époque !",
+   "source": "~1,69 m, confusion pouces français/anglais.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🗽",
+    "text": "La statue de la Liberté a été offerte par la France.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La statue de la Liberté a été offerte par la France.",
+   "voice_r": "Vrai ! Un cadeau de la France !",
+   "source": "1886.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧱",
+    "text": "La Grande Muraille de Chine se voit de la Lune à l'œil nu.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La Grande Muraille de Chine se voit de la Lune à l'œil nu.",
+   "voice_r": "Faux ! C'est un mythe !",
+   "source": "Invisible à l'œil nu depuis la Lune.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👑",
+    "text": "Cléopâtre a vécu plus près de l'invention de l'iPhone que de la construction des pyramides.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Cléopâtre a vécu plus près de l'invention de l'iPhone que de la construction des pyramides.",
+   "voice_r": "Vrai ! C'est vrai !",
+   "source": "Pyramides ~2560 av. J.-C., Cléopâtre ~30 av. J.-C.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍰",
+    "text": "Marie-Antoinette a vraiment dit : « Qu'ils mangent de la brioche ».",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Marie-Antoinette a vraiment dit : « Qu'ils mangent de la brioche ».",
+   "voice_r": "Faux ! Aucune preuve !",
+   "source": "Attribution apocryphe.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦣",
+    "text": "Des mammouths vivaient encore quand les pyramides ont été construites.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Des mammouths vivaient encore quand les pyramides ont été construites.",
+   "voice_r": "Vrai ! Sur l'île Wrangel !",
+   "source": "Jusqu'à ~2000 av. J.-C.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏰",
+    "text": "La guerre de Cent Ans a duré exactement cent ans.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La guerre de Cent Ans a duré exactement cent ans.",
+   "voice_r": "Faux ! Cent seize ans !",
+   "source": "1337-1453.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

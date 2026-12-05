@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🍔",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🍔",
+   "🍫",
+   "🍓",
+   "🥑",
+   "🍯"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nSPÉCIAL BOUFFE !",
+ "accroche_voice": "Vrai ou faux, spécial bouffe. T'es prêt ?",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍯",
+    "text": "Le miel peut se conserver des milliers d'années.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le miel peut se conserver des milliers d'années.",
+   "voice_r": "Vrai ! Il ne périme presque pas !",
+   "source": "Miel comestible retrouvé dans des tombes égyptiennes.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍓",
+    "text": "La fraise est une baie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La fraise est une baie.",
+   "voice_r": "Faux ! Botaniquement, non !",
+   "source": "Faux-fruit ; les akènes sont les vrais fruits.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍌",
+    "text": "La banane est une baie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La banane est une baie.",
+   "voice_r": "Vrai ! C'est une baie !",
+   "source": "Botaniquement, la banane est une baie.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥕",
+    "text": "Les carottes ont toujours été orange.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les carottes ont toujours été orange.",
+   "voice_r": "Faux ! Elles étaient violettes ou jaunes !",
+   "source": "Carottes orange sélectionnées vers le XVIIe siècle.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍫",
+    "text": "Le chocolat est dangereux pour les chiens.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le chocolat est dangereux pour les chiens.",
+   "voice_r": "Vrai ! À cause de la théobromine !",
+   "source": "Théobromine toxique pour le chien.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥑",
+    "text": "L'avocat est un fruit.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'avocat est un fruit.",
+   "voice_r": "Vrai ! C'est un fruit !",
+   "source": "Fruit (baie) de l'avocatier.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍅",
+    "text": "La tomate est un légume.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La tomate est un légume.",
+   "voice_r": "Faux ! C'est un fruit !",
+   "source": "Botaniquement un fruit.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥜",
+    "text": "La cacahuète est une noix.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La cacahuète est une noix.",
+   "voice_r": "Faux ! C'est une légumineuse !",
+   "source": "Arachide : légumineuse.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍿",
+    "text": "Le pop-corn existe depuis des milliers d'années.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le pop-corn existe depuis des milliers d'années.",
+   "voice_r": "Vrai ! Des milliers d'années !",
+   "source": "Traces de maïs éclaté au Pérou il y a ~6 000 ans.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥐",
+    "text": "Le croissant vient d'Autriche.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le croissant vient d'Autriche.",
+   "voice_r": "Vrai ! Le kipferl autrichien !",
+   "source": "Inspiré du kipferl viennois.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

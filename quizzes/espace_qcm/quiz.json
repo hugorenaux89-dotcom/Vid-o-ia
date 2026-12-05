@@ -1,0 +1,221 @@
+{
+ "title": "QUIZ ESPACE",
+ "logo": "🚀",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🚀",
+   "🪐",
+   "🌙",
+   "⭐",
+   "☄️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR L'ESPACE !",
+ "accroche_voice": "Dix questions sur l'espace. Prêt au décollage ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌍",
+    "prompt": "Quelle est la planète la plus proche du Soleil ?",
+    "options": [
+     "Vénus",
+     "Mercure",
+     "Mars",
+     "Terre"
+    ],
+    "answer": 1
+   },
+   "short": "Mercure",
+   "big": "B. MERCURE",
+   "voice_q": "Quelle est la planète la plus proche du Soleil ?",
+   "voice_r": "Mercure ! Trop facile !",
+   "source": "Mercure.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔴",
+    "prompt": "Quelle planète est surnommée la planète rouge ?",
+    "options": [
+     "Jupiter",
+     "Vénus",
+     "Mars",
+     "Saturne"
+    ],
+    "answer": 2
+   },
+   "short": "Mars",
+   "big": "C. MARS",
+   "voice_q": "Quelle planète est surnommée la planète rouge ?",
+   "voice_r": "Mars !",
+   "source": "Mars.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌙",
+    "prompt": "Qui a marché le premier sur la Lune ?",
+    "options": [
+     "Youri Gagarine",
+     "Buzz Aldrin",
+     "Neil Armstrong",
+     "Thomas Pesquet"
+    ],
+    "answer": 2
+   },
+   "short": "Armstrong",
+   "big": "C. NEIL ARMSTRONG",
+   "voice_q": "Qui a marché le premier sur la Lune ?",
+   "voice_r": "Neil Armstrong ! Bien joué !",
+   "source": "1969, Apollo 11.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪐",
+    "prompt": "Combien de planètes dans le système solaire ?",
+    "options": [
+     "Sept",
+     "Huit",
+     "Neuf",
+     "Dix"
+    ],
+    "answer": 1
+   },
+   "short": "Huit",
+   "big": "B. HUIT",
+   "voice_q": "Combien de planètes dans le système solaire ?",
+   "voice_r": "Huit !",
+   "source": "Pluton déclassée en 2006.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☀️",
+    "prompt": "Combien de temps met la lumière du Soleil pour nous atteindre ?",
+    "options": [
+     "Huit secondes",
+     "Huit minutes",
+     "Huit heures",
+     "Un jour"
+    ],
+    "answer": 1
+   },
+   "short": "8 minutes",
+   "big": "B. HUIT MINUTES",
+   "voice_q": "Combien de temps met la lumière du Soleil pour nous atteindre ?",
+   "voice_r": "Environ huit minutes !",
+   "source": "~8 min 20 s.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪐",
+    "prompt": "Quelle planète a les anneaux les plus visibles ?",
+    "options": [
+     "Jupiter",
+     "Uranus",
+     "Saturne",
+     "Neptune"
+    ],
+    "answer": 2
+   },
+   "short": "Saturne",
+   "big": "C. SATURNE",
+   "voice_q": "Quelle planète a les anneaux les plus visibles ?",
+   "voice_r": "Saturne ! Bravo !",
+   "source": "Saturne.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔥",
+    "prompt": "Quelle est la planète la plus chaude ?",
+    "options": [
+     "Mercure",
+     "Vénus",
+     "Mars",
+     "Jupiter"
+    ],
+    "answer": 1
+   },
+   "short": "Vénus",
+   "big": "B. VÉNUS",
+   "voice_q": "Quelle est la planète la plus chaude ?",
+   "voice_r": "Vénus ! Pas Mercure !",
+   "source": "Effet de serre : ~460 °C.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌌",
+    "prompt": "Comment s'appelle notre galaxie ?",
+    "options": [
+     "Andromède",
+     "La Voie lactée",
+     "Orion",
+     "Le Grand Nuage"
+    ],
+    "answer": 1
+   },
+   "short": "Voie lactée",
+   "big": "B. LA VOIE LACTÉE",
+   "voice_q": "Comment s'appelle notre galaxie ?",
+   "voice_r": "La Voie lactée !",
+   "source": "Voie lactée.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧑‍🚀",
+    "prompt": "Quel pays a envoyé le premier homme dans l'espace ?",
+    "options": [
+     "Les États-Unis",
+     "L'URSS",
+     "La Chine",
+     "La France"
+    ],
+    "answer": 1
+   },
+   "short": "L'URSS",
+   "big": "B. L'URSS",
+   "voice_q": "Quel pays a envoyé le premier homme dans l'espace ?",
+   "voice_r": "L'URSS ! Gagarine, en 1961 !",
+   "source": "Gagarine, 12 avril 1961.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌕",
+    "prompt": "La Lune s'éloigne de la Terre chaque année d'environ...",
+    "options": [
+     "Quatre millimètres",
+     "Quatre centimètres",
+     "Quatre mètres",
+     "Quarante mètres"
+    ],
+    "answer": 1
+   },
+   "short": "4 cm",
+   "big": "B. QUATRE CENTIMÈTRES",
+   "voice_q": "La Lune s'éloigne de la Terre chaque année d'environ...",
+   "voice_r": "Quatre centimètres !",
+   "source": "~3,8 cm/an mesuré par laser.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
