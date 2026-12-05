@@ -1,0 +1,221 @@
+{
+ "title": "QUIZ MUSIQUE",
+ "logo": "🎵",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎵",
+   "🎸",
+   "🎹",
+   "🥁",
+   "🎤"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nDE MUSIQUE !",
+ "accroche_voice": "Dix questions de musique. Tu as l'oreille ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎹",
+    "prompt": "Combien de touches a un piano classique ?",
+    "options": [
+     "Soixante-quatre",
+     "Soixante-seize",
+     "Quatre-vingt-huit",
+     "Cent"
+    ],
+    "answer": 2
+   },
+   "short": "88",
+   "big": "C. QUATRE-VINGT-HUIT",
+   "voice_q": "Combien de touches a un piano classique ?",
+   "voice_r": "Quatre-vingt-huit ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎸",
+    "prompt": "Combien de cordes a une guitare classique ?",
+    "options": [
+     "Quatre",
+     "Cinq",
+     "Six",
+     "Sept"
+    ],
+    "answer": 2
+   },
+   "short": "Six",
+   "big": "C. SIX",
+   "voice_q": "Combien de cordes a une guitare classique ?",
+   "voice_r": "Six !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎼",
+    "prompt": "Combien de notes dans la gamme de do majeur ?",
+    "options": [
+     "Cinq",
+     "Sept",
+     "Huit",
+     "Douze"
+    ],
+    "answer": 1
+   },
+   "short": "Sept",
+   "big": "B. SEPT",
+   "voice_q": "Combien de notes dans la gamme de do majeur ?",
+   "voice_r": "Sept ! Do, ré, mi, fa, sol, la, si !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥁",
+    "prompt": "Dans quelle famille est la batterie ?",
+    "options": [
+     "Les cordes",
+     "Les vents",
+     "Les percussions",
+     "Les cuivres"
+    ],
+    "answer": 2
+   },
+   "short": "Percussions",
+   "big": "C. LES PERCUSSIONS",
+   "voice_q": "Dans quelle famille est la batterie ?",
+   "voice_r": "Les percussions !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎻",
+    "prompt": "Quel est le plus grand instrument de la famille du violon ?",
+    "options": [
+     "L'alto",
+     "Le violoncelle",
+     "La contrebasse",
+     "La viole"
+    ],
+    "answer": 2
+   },
+   "short": "Contrebasse",
+   "big": "C. LA CONTREBASSE",
+   "voice_q": "Quel est le plus grand instrument de la famille du violon ?",
+   "voice_r": "La contrebasse !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎺",
+    "prompt": "La trompette fait partie des...",
+    "options": [
+     "Bois",
+     "Cuivres",
+     "Cordes",
+     "Percussions"
+    ],
+    "answer": 1
+   },
+   "short": "Cuivres",
+   "big": "B. CUIVRES",
+   "voice_q": "La trompette fait partie des...",
+   "voice_r": "Les cuivres ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎷",
+    "prompt": "Le saxophone fait partie des...",
+    "options": [
+     "Cuivres",
+     "Bois",
+     "Cordes",
+     "Claviers"
+    ],
+    "answer": 1
+   },
+   "short": "Bois",
+   "big": "B. BOIS",
+   "voice_q": "Le saxophone fait partie des...",
+   "voice_r": "Des bois ! À cause de l'anche !",
+   "source": "Anche → famille des bois.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👨‍🎤",
+    "prompt": "Quel compositeur est devenu sourd ?",
+    "options": [
+     "Mozart",
+     "Beethoven",
+     "Bach",
+     "Chopin"
+    ],
+    "answer": 1
+   },
+   "short": "Beethoven",
+   "big": "B. BEETHOVEN",
+   "voice_q": "Quel compositeur est devenu sourd ?",
+   "voice_r": "Beethoven !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎶",
+    "prompt": "À quel âge Mozart a-t-il composé ses premières œuvres ?",
+    "options": [
+     "Cinq ans",
+     "Dix ans",
+     "Quinze ans",
+     "Vingt ans"
+    ],
+    "answer": 0
+   },
+   "short": "5 ans",
+   "big": "A. CINQ ANS",
+   "voice_q": "À quel âge Mozart a-t-il composé ses premières œuvres ?",
+   "voice_r": "Vers cinq ans !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Qui a composé « La Marseillaise » ?",
+    "options": [
+     "Rouget de Lisle",
+     "Berlioz",
+     "Bizet",
+     "Debussy"
+    ],
+    "answer": 0
+   },
+   "short": "Rouget de",
+   "big": "A. ROUGET DE LISLE",
+   "voice_q": "Qui a composé « La Marseillaise » ?",
+   "voice_r": "Rouget de Lisle !",
+   "source": "1792.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

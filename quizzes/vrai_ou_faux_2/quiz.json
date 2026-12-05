@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🤔",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🤔",
+   "✅",
+   "❌",
+   "💡",
+   "🧐"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nTU VAS TE FAIRE AVOIR !",
+ "accroche_voice": "Vrai ou faux. Attention, ça piège !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦒",
+    "text": "La girafe a autant de vertèbres au cou que l'humain.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La girafe a autant de vertèbres au cou que l'humain.",
+   "voice_r": "Vrai ! Sept, comme nous !",
+   "source": "7 vertèbres cervicales.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐧",
+    "text": "Les manchots vivent au pôle Nord.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les manchots vivent au pôle Nord.",
+   "voice_r": "Faux ! Au pôle Sud !",
+   "source": "Hémisphère sud.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍯",
+    "text": "Les abeilles dorment.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les abeilles dorment.",
+   "voice_r": "Vrai ! Elles dorment vraiment !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌈",
+    "text": "Un arc-en-ciel a sept couleurs.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un arc-en-ciel a sept couleurs.",
+   "voice_r": "Vrai ! Sept, par convention !",
+   "source": "Convention newtonienne.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐊",
+    "text": "Un crocodile ne peut pas tirer la langue.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un crocodile ne peut pas tirer la langue.",
+   "voice_r": "Vrai ! Elle est attachée !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧠",
+    "text": "Le cerveau ne ressent pas la douleur.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le cerveau ne ressent pas la douleur.",
+   "voice_r": "Vrai ! Il n'a pas de capteurs de douleur !",
+   "source": "Pas de nocicepteurs dans le tissu cérébral.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🗼",
+    "text": "La tour Eiffel grandit en été.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La tour Eiffel grandit en été.",
+   "voice_r": "Vrai ! Le métal se dilate !",
+   "source": "Jusqu'à ~15 cm.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐄",
+    "text": "Les vaches ont des meilleures amies.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les vaches ont des meilleures amies.",
+   "voice_r": "Vrai ! Elles stressent sans elles !",
+   "source": "Étude sur l'attachement social bovin.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍌",
+    "text": "Les bananes sont légèrement radioactives.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les bananes sont légèrement radioactives.",
+   "voice_r": "Vrai ! À cause du potassium !",
+   "source": "Potassium 40.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "Il y a plus d'arbres sur Terre que d'étoiles dans notre galaxie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il y a plus d'arbres sur Terre que d'étoiles dans notre galaxie.",
+   "voice_r": "Vrai ! Trois mille milliards d'arbres !",
+   "source": "~3 000 milliards d'arbres vs 100-400 milliards d'étoiles.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "QUIZ BOUFFE",
+ "logo": "🍽️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🍽️",
+   "🍕",
+   "🧀",
+   "🥐",
+   "🍰"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nQUI DONNENT FAIM !",
+ "accroche_voice": "Dix questions qui donnent faim. C'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍕",
+    "prompt": "De quel pays vient la pizza ?",
+    "options": [
+     "La France",
+     "L'Italie",
+     "L'Espagne",
+     "La Grèce"
+    ],
+    "answer": 1
+   },
+   "short": "Italie",
+   "big": "B. L'ITALIE",
+   "voice_q": "De quel pays vient la pizza ?",
+   "voice_r": "D'Italie ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧀",
+    "prompt": "Avec quel lait fait-on le roquefort ?",
+    "options": [
+     "Vache",
+     "Chèvre",
+     "Brebis",
+     "Bufflonne"
+    ],
+    "answer": 2
+   },
+   "short": "Brebis",
+   "big": "C. BREBIS",
+   "voice_q": "Avec quel lait fait-on le roquefort ?",
+   "voice_r": "Au lait de brebis !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍣",
+    "prompt": "De quel pays viennent les sushis ?",
+    "options": [
+     "La Chine",
+     "Le Japon",
+     "La Corée",
+     "La Thaïlande"
+    ],
+    "answer": 1
+   },
+   "short": "Japon",
+   "big": "B. LE JAPON",
+   "voice_q": "De quel pays viennent les sushis ?",
+   "voice_r": "Du Japon ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥂",
+    "prompt": "De quelle région vient le champagne ?",
+    "options": [
+     "La Bourgogne",
+     "La Champagne",
+     "L'Alsace",
+     "La Provence"
+    ],
+    "answer": 1
+   },
+   "short": "Champagne",
+   "big": "B. LA CHAMPAGNE",
+   "voice_q": "De quelle région vient le champagne ?",
+   "voice_r": "La Champagne !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥘",
+    "prompt": "La paella vient de quel pays ?",
+    "options": [
+     "Mexique",
+     "Portugal",
+     "Espagne",
+     "Italie"
+    ],
+    "answer": 2
+   },
+   "short": "Espagne",
+   "big": "C. ESPAGNE",
+   "voice_q": "La paella vient de quel pays ?",
+   "voice_r": "D'Espagne ! De Valence !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌶️",
+    "prompt": "Avec quelle unité mesure-t-on le piquant d'un piment ?",
+    "options": [
+     "Celsius",
+     "Scoville",
+     "Richter",
+     "Newton"
+    ],
+    "answer": 1
+   },
+   "short": "Scoville",
+   "big": "B. SCOVILLE",
+   "voice_q": "Avec quelle unité mesure-t-on le piquant d'un piment ?",
+   "voice_r": "L'échelle de Scoville ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍫",
+    "prompt": "Le chocolat vient de quelle plante ?",
+    "options": [
+     "Le caféier",
+     "Le cacaoyer",
+     "La vanille",
+     "La canne à sucre"
+    ],
+    "answer": 1
+   },
+   "short": "Cacaoyer",
+   "big": "B. LE CACAOYER",
+   "voice_q": "Le chocolat vient de quelle plante ?",
+   "voice_r": "Le cacaoyer !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥐",
+    "prompt": "Combien de couches de beurre dans une pâte feuilletée classique ?",
+    "options": [
+     "Trois",
+     "Dix",
+     "Des centaines",
+     "Une seule"
+    ],
+    "answer": 2
+   },
+   "short": "Des centaines",
+   "big": "C. DES CENTAINES",
+   "voice_q": "Combien de couches de beurre dans une pâte feuilletée classique ?",
+   "voice_r": "Des centaines !",
+   "source": "6 tours → 729 couches.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥑",
+    "prompt": "Quel fruit est la base du guacamole ?",
+    "options": [
+     "La mangue",
+     "L'avocat",
+     "Le citron",
+     "La tomate"
+    ],
+    "answer": 1
+   },
+   "short": "L'avocat",
+   "big": "B. L'AVOCAT",
+   "voice_q": "Quel fruit est la base du guacamole ?",
+   "voice_r": "L'avocat !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍅",
+    "prompt": "Quelle épice est la plus chère du monde ?",
+    "options": [
+     "Le poivre",
+     "La vanille",
+     "Le safran",
+     "La cannelle"
+    ],
+    "answer": 2
+   },
+   "short": "Safran",
+   "big": "C. LE SAFRAN",
+   "voice_q": "Quelle épice est la plus chère du monde ?",
+   "voice_r": "Le safran !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
