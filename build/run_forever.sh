@@ -10,7 +10,7 @@ while true; do
   ./build/make_voices.sh quizzes/$todo 2>&1 | grep -E "VOIX_A_REVOIR|cache|Error|Trace"
   if CRF=20 ./build/build_video.sh quizzes/$todo > /tmp/bv.log 2>&1; then
     echo "VIDEO_OK $todo $(tail -1 /tmp/bv.log)s"
-    git add quizzes/$todo output/$todo.mp4 output/$todo.jpg assets/voice_cache build batches 2>/dev/null
+    git add -f quizzes/$todo/voice/*.wav assets/voice_cache/*.wav; git add quizzes/$todo output/$todo.mp4 output/$todo.jpg assets/voice_cache build batches 2>/dev/null
     git commit -qm "Quiz $todo
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

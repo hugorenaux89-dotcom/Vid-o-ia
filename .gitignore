@@ -14,3 +14,6 @@ assets/voice_fab/raw/
 quizzes/*/voice/raw/
 build/frames/
 build/mix.wav
+quizzes/*/voice/*.wav
+quizzes/*/voice/*.json
+assets/voice_cache/
