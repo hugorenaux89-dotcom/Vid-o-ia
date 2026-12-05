@@ -39,7 +39,7 @@ vf("dinosaures_vf", "VRAI OU FAUX", "🦖", ["🦖", "🦕", "🌋", "🦴", "�
     ("🪶", "Certains dinosaures avaient des plumes.", True, "Beaucoup en avaient !", ""),
     ("🦈", "Le mégalodon était un dinosaure.", False, "C'était un requin !", ""),
     ("🇫🇷", "On a trouvé des fossiles de dinosaures en France.", True, "Beaucoup !", "Ex. Plateau de Pléchaud."),
-    ("🦖", "Le T-rex avait des bras plus longs que les nôtres.", False, "Environ un mètre, mais très peu utiles !", "~1 m ; comparable ou plus court que nos bras."),
+    ("📖", "Le mot « dinosaure » veut dire « terrible lézard ».", True, "Terrible lézard, en grec !", "Owen, 1842."),
     ("🐊", "Le crocodile est plus proche des dinosaures que le lézard.", True, "Ce sont des archosaures !", ""),
 ])
 

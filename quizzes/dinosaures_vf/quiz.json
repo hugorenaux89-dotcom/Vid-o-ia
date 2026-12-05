@@ -130,15 +130,15 @@
   {
    "media": {
     "type": "truefalse",
-    "emoji": "🦖",
-    "text": "Le T-rex avait des bras plus longs que les nôtres.",
-    "answer": false
+    "emoji": "📖",
+    "text": "Le mot « dinosaure » veut dire « terrible lézard ».",
+    "answer": true
    },
-   "short": "Faux",
-   "big": "FAUX !",
-   "voice_q": "Le T-rex avait des bras plus longs que les nôtres.",
-   "voice_r": "Faux ! Environ un mètre, mais très peu utiles !",
-   "source": "~1 m ; comparable ou plus court que nos bras.",
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le mot « dinosaure » veut dire « terrible lézard ».",
+   "voice_r": "Vrai ! Terrible lézard, en grec !",
+   "source": "Owen, 1842.",
    "level": "EXTREME"
   },
   {
