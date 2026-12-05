@@ -225,7 +225,12 @@ def media_contents(q):
         crop = im.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize(full.size, Image.LANCZOS)
         return crop, full
     if t == "emoji":
-        row = emoji_row(m["text"], 210, 500)
+        flag = all(0x1F1E6 <= ord(ch) <= 0x1F1FF for ch in m["text"]) and len(m["text"]) == 2
+        row = emoji_row(m["text"], 480 if flag else 210, 500)
+        if flag:  # drapeau seul : on retire la marge transparente pour qu'il remplisse la carte
+            bb = row.getbbox()
+            if bb:
+                row = row.crop(bb)
         c = stack(row, w=520)
         return c, c
     if t == "text":  # devinette : texte, puis emoji de la réponse à la révélation
