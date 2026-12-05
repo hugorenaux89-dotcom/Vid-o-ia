@@ -1,0 +1,137 @@
+{
+ "title": "SPORTS EN EMOJIS",
+ "logo": "🏅",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏅",
+   "⚽",
+   "🏀",
+   "🎾",
+   "🏆"
+  ]
+ },
+ "accroche_screen": "10 SPORTS\nEN EMOJIS !",
+ "accroche_voice": "Dix sports en émojis. Tu les trouves ?",
+ "default_qtext": "QUEL EST\nCE SPORT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏐🏖️"
+   },
+   "short": "Beach-volley",
+   "big": "BEACH-VOLLEY",
+   "voice_r": "Le beach-volley ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐴🏆"
+   },
+   "short": "Équitation",
+   "big": "ÉQUITATION",
+   "voice_r": "L'équitation !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏒🧊"
+   },
+   "short": "Hockey glace",
+   "big": "HOCKEY\nSUR GLACE",
+   "voice_r": "Le hockey sur glace ! Bien joué !",
+   "voice_q": "Au suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏹🎯"
+   },
+   "short": "Tir à l'arc",
+   "big": "TIR À L'ARC",
+   "voice_r": "Le tir à l'arc !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏄🌊"
+   },
+   "short": "Surf",
+   "big": "SURF",
+   "voice_r": "Le surf !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥊🦵"
+   },
+   "short": "Boxe thaïe",
+   "big": "BOXE THAÏE",
+   "voice_r": "La boxe thaïe ! Bravo !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⛳🏌️"
+   },
+   "short": "Golf",
+   "big": "GOLF",
+   "voice_r": "Le golf !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🤺⚔️"
+   },
+   "short": "Escrime",
+   "big": "ESCRIME",
+   "voice_r": "L'escrime !",
+   "voice_q": "Et celui-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛶🌊💨"
+   },
+   "short": "Kayak",
+   "big": "CANOË-KAYAK",
+   "voice_r": "Le canoë-kayak !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎿🔫🎯"
+   },
+   "short": "Biathlon",
+   "big": "BIATHLON",
+   "voice_r": "Le biathlon !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

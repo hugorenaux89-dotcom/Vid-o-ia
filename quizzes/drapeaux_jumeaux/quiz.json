@@ -1,0 +1,137 @@
+{
+ "title": "DRAPEAUX PIÈGES",
+ "logo": "🎭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎭",
+   "🇮🇩",
+   "🇲🇨",
+   "🇹🇩",
+   "🇷🇴"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX JUMEAUX :\n90 % SE TROMPENT !",
+ "accroche_voice": "Ces drapeaux se ressemblent. Quatre-vingt-dix pour cent se trompent !",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇹"
+   },
+   "short": "Italie",
+   "big": "ITALIE",
+   "voice_r": "L'Italie ! Pas l'Irlande ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇪"
+   },
+   "short": "Irlande",
+   "big": "IRLANDE",
+   "voice_r": "L'Irlande !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇱"
+   },
+   "short": "Pays-Bas",
+   "big": "PAYS-BAS",
+   "voice_r": "Les Pays-Bas ! Pas le Luxembourg !",
+   "voice_q": "Au suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇺"
+   },
+   "short": "Luxembourg",
+   "big": "LUXEMBOURG",
+   "voice_r": "Le Luxembourg !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇨"
+   },
+   "short": "Monaco",
+   "big": "MONACO",
+   "voice_r": "Monaco ! Pas l'Indonésie !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇩"
+   },
+   "short": "Indonésie",
+   "big": "INDONÉSIE",
+   "voice_r": "L'Indonésie ! Bravo !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇴"
+   },
+   "short": "Roumanie",
+   "big": "ROUMANIE",
+   "voice_r": "La Roumanie ! Pas le Tchad !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇩"
+   },
+   "short": "Tchad",
+   "big": "TCHAD",
+   "voice_r": "Le Tchad !",
+   "voice_q": "Concentre-toi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇿"
+   },
+   "short": "Nouvelle-Zélan",
+   "big": "NOUVELLE-\nZÉLANDE",
+   "voice_r": "La Nouvelle-Zélande ! Pas l'Australie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇳"
+   },
+   "short": "Sénégal",
+   "big": "SÉNÉGAL",
+   "voice_r": "Le Sénégal ! Pas le Mali !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

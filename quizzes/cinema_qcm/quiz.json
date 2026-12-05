@@ -1,0 +1,221 @@
+{
+ "title": "QUIZ CINÉMA",
+ "logo": "🎬",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎬",
+   "🍿",
+   "🎥",
+   "🏆",
+   "⭐"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS CINÉMA :\nT'ES CINÉPHILE ?",
+ "accroche_voice": "Dix questions de cinéma. T'es cinéphile ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏆",
+    "prompt": "Comment s'appelle la statuette des Oscars ?",
+    "options": [
+     "Oscar",
+     "César",
+     "Ours",
+     "Palme"
+    ],
+    "answer": 0
+   },
+   "short": "Oscar",
+   "big": "A. OSCAR",
+   "voice_q": "Comment s'appelle la statuette des Oscars ?",
+   "voice_r": "Oscar, tout simplement ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Comment s'appellent les récompenses du cinéma français ?",
+    "options": [
+     "Les Oscars",
+     "Les César",
+     "Les Molières",
+     "Les Victoires"
+    ],
+    "answer": 1
+   },
+   "short": "Les César",
+   "big": "B. LES CÉSAR",
+   "voice_q": "Comment s'appellent les récompenses du cinéma français ?",
+   "voice_r": "Les César !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌴",
+    "prompt": "Quel festival remet la Palme d'or ?",
+    "options": [
+     "Venise",
+     "Berlin",
+     "Cannes",
+     "Deauville"
+    ],
+    "answer": 2
+   },
+   "short": "Cannes",
+   "big": "C. CANNES",
+   "voice_q": "Quel festival remet la Palme d'or ?",
+   "voice_r": "Le festival de Cannes ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎞️",
+    "prompt": "Combien d'images par seconde au cinéma classique ?",
+    "options": [
+     "Douze",
+     "Vingt-quatre",
+     "Soixante",
+     "Cent"
+    ],
+    "answer": 1
+   },
+   "short": "24",
+   "big": "B. VINGT-QUATRE",
+   "voice_q": "Combien d'images par seconde au cinéma classique ?",
+   "voice_r": "Vingt-quatre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦖",
+    "prompt": "Qui a réalisé Jurassic Park ?",
+    "options": [
+     "James Cameron",
+     "Steven Spielberg",
+     "George Lucas",
+     "Ridley Scott"
+    ],
+    "answer": 1
+   },
+   "short": "Spielberg",
+   "big": "B. STEVEN SPIELBERG",
+   "voice_q": "Qui a réalisé Jurassic Park ?",
+   "voice_r": "Steven Spielberg !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚢",
+    "prompt": "Qui a réalisé Titanic ?",
+    "options": [
+     "James Cameron",
+     "Steven Spielberg",
+     "Christopher Nolan",
+     "Martin Scorsese"
+    ],
+    "answer": 0
+   },
+   "short": "Cameron",
+   "big": "A. JAMES CAMERON",
+   "voice_q": "Qui a réalisé Titanic ?",
+   "voice_r": "James Cameron ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎥",
+    "prompt": "En quelle année a eu lieu la première projection publique payante des frères Lumière ?",
+    "options": [
+     "1855",
+     "1895",
+     "1915",
+     "1925"
+    ],
+    "answer": 1
+   },
+   "short": "1895",
+   "big": "B. 1895",
+   "voice_q": "En quelle année a eu lieu la première projection publique payante des frères Lumière ?",
+   "voice_r": "En mille huit cent quatre-vingt-quinze !",
+   "source": "28 décembre 1895.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐭",
+    "prompt": "Quel personnage est la mascotte de Disney ?",
+    "options": [
+     "Donald",
+     "Mickey",
+     "Pluto",
+     "Dingo"
+    ],
+    "answer": 1
+   },
+   "short": "Mickey",
+   "big": "B. MICKEY",
+   "voice_q": "Quel personnage est la mascotte de Disney ?",
+   "voice_r": "Mickey !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎬",
+    "prompt": "Quel film français a fait plus de vingt millions d'entrées en France ?",
+    "options": [
+     "Les Visiteurs",
+     "Intouchables",
+     "Bienvenue chez les Ch'tis",
+     "Astérix"
+    ],
+    "answer": 2
+   },
+   "short": "Les Ch'tis",
+   "big": "C. BIENVENUE CHEZ LES CH'TIS",
+   "voice_q": "Quel film français a fait plus de vingt millions d'entrées en France ?",
+   "voice_r": "Bienvenue chez les Ch'tis !",
+   "source": "~20,5 millions d'entrées.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📽️",
+    "prompt": "Quel est le premier long métrage d'animation de Disney ?",
+    "options": [
+     "Pinocchio",
+     "Blanche-Neige",
+     "Bambi",
+     "Cendrillon"
+    ],
+    "answer": 1
+   },
+   "short": "Blanche-Neige",
+   "big": "B. BLANCHE-NEIGE",
+   "voice_q": "Quel est le premier long métrage d'animation de Disney ?",
+   "voice_r": "Blanche-Neige ! En mille neuf cent trente-sept !",
+   "source": "1937.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

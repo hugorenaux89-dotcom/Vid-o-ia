@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🧍",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧍",
+   "🫀",
+   "🧠",
+   "🦴",
+   "👅"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nTON CORPS TE CACHE DES TRUCS !",
+ "accroche_voice": "Vrai ou faux. Ton corps te cache des trucs !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👅",
+    "text": "La langue est le muscle le plus fort du corps.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La langue est le muscle le plus fort du corps.",
+   "voice_r": "Faux ! C'est un mythe !",
+   "source": "Le masséter est souvent cité.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😴",
+    "text": "On grandit en dormant.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On grandit en dormant.",
+   "voice_r": "Vrai ! L'hormone de croissance agit la nuit !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🫁",
+    "text": "On respire environ vingt mille fois par jour.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On respire environ vingt mille fois par jour.",
+   "voice_r": "Vrai ! Environ vingt mille !",
+   "source": "12-20/min.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧊",
+    "text": "On perd la majorité de sa chaleur par la tête.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "On perd la majorité de sa chaleur par la tête.",
+   "voice_r": "Faux ! Pas plus qu'ailleurs !",
+   "source": "Proportionnel à la surface.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👃",
+    "text": "Le nez peut reconnaître des milliers d'odeurs.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le nez peut reconnaître des milliers d'odeurs.",
+   "voice_r": "Vrai ! Et même bien plus !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💇",
+    "text": "Les cheveux continuent de pousser après la mort.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les cheveux continuent de pousser après la mort.",
+   "voice_r": "Faux ! C'est la peau qui se rétracte !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦴",
+    "text": "Les os sont plus solides que le béton, à poids égal.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les os sont plus solides que le béton, à poids égal.",
+   "voice_r": "Vrai ! Bien plus solides !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👁️",
+    "text": "Les yeux gardent la même taille depuis la naissance.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les yeux gardent la même taille depuis la naissance.",
+   "voice_r": "Faux ! Ils grandissent un peu !",
+   "source": "~16-17 mm → ~24 mm.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🩸",
+    "text": "Le sang fait le tour du corps en une minute environ.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le sang fait le tour du corps en une minute environ.",
+   "voice_r": "Vrai ! Environ une minute !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧠",
+    "text": "Le cerveau consomme environ vingt pour cent de notre énergie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le cerveau consomme environ vingt pour cent de notre énergie.",
+   "voice_r": "Vrai ! Vingt pour cent !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
