@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🗺️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🗺️",
+   "🌍",
+   "🏝️",
+   "🏔️",
+   "🧭"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nSPÉCIAL GÉO !",
+ "accroche_voice": "Vrai ou faux, spécial géographie. Tu vas voyager !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇷",
+    "text": "La France a des frontières avec le Brésil.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La France a des frontières avec le Brésil.",
+   "voice_r": "Vrai ! Par la Guyane !",
+   "source": "Frontière Guyane-Brésil.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "L'Afrique est le plus grand continent.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "L'Afrique est le plus grand continent.",
+   "voice_r": "Faux ! C'est l'Asie !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇺",
+    "text": "L'Australie est à la fois un pays et un continent.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'Australie est à la fois un pays et un continent.",
+   "voice_r": "Vrai ! Les deux !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇷🇺",
+    "text": "La Russie a plus de dix fuseaux horaires.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La Russie a plus de dix fuseaux horaires.",
+   "voice_r": "Vrai ! Onze fuseaux horaires !",
+   "source": "11 fuseaux.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌊",
+    "text": "La mer Morte est un lac.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La mer Morte est un lac.",
+   "voice_r": "Vrai ! Un lac salé !",
+   "source": "Lac endoréique.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏔️",
+    "text": "L'Everest grandit encore chaque année.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'Everest grandit encore chaque année.",
+   "voice_r": "Vrai ! De quelques millimètres !",
+   "source": "Tectonique himalayenne.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇹",
+    "text": "Le Vatican est le plus petit pays du monde.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le Vatican est le plus petit pays du monde.",
+   "voice_r": "Vrai ! Moins d'un demi-kilomètre carré !",
+   "source": "~0,44 km².",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌋",
+    "text": "Il n'y a aucun volcan en France métropolitaine.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Il n'y a aucun volcan en France métropolitaine.",
+   "voice_r": "Faux ! Il y a la chaîne des Puys !",
+   "source": "Volcans d'Auvergne (endormis).",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇦",
+    "text": "Le Canada a plus de lacs que tout le reste du monde réuni.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le Canada a plus de lacs que tout le reste du monde réuni.",
+   "voice_r": "Vrai ! Plus de la moitié des lacs du monde !",
+   "source": "~60 % des lacs.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇵",
+    "text": "Le drapeau du Népal n'est pas rectangulaire.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le drapeau du Népal n'est pas rectangulaire.",
+   "voice_r": "Vrai ! Deux triangles !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -107,8 +107,8 @@ txt("devinettes_2", "DEVINETTES", "🧩", ["🧩", "🤔", "💡", "❓", "🔍"
     ("Plus je sèche, plus je suis mouillée.", "Plus je sèche, plus je suis mouillée.", "🧻", "Une serviette", "UNE SERVIETTE", "Une serviette !", None),
     ("J'ai une tête et une queue, mais pas de corps.", "J'ai une tête et une queue, mais pas de corps.", "🪙", "Une pièce", "UNE PIÈCE", "Une pièce de monnaie !", None),
     ("On me casse avant de m'utiliser.", "On me casse avant de m'utiliser.", "🥚", "Un œuf", "UN ŒUF", "Un œuf !", None),
-    ("J'ai des villes sans maisons, des forêts sans arbres.", "J'ai des villes sans maisons, des forêts sans arbres.", "🗺️", "Une carte", "UNE CARTE", "Une carte !", None),
+    ("Je vole sans ailes et je pleure sans yeux.", "Je vole sans ailes et je pleure sans yeux.", "☁️", "Un nuage", "UN NUAGE", "Un nuage !", None),
     ("Je suis toujours devant toi, mais tu ne me vois jamais.", "Je suis toujours devant toi, mais tu ne me vois jamais.", "📅", "L'avenir", "L'AVENIR", "L'avenir !", None),
-    ("Je parle toutes les langues sans en avoir appris aucune.", "Je parle toutes les langues sans en avoir appris aucune.", "🏔️", "L'écho", "L'ÉCHO", "L'écho !", None),
+    ("Je tombe sans jamais me faire mal.", "Je tombe sans jamais me faire mal.", "🌙", "La nuit", "LA NUIT", "La nuit !", None),
     ("J'ai des touches, mais je n'ouvre aucune porte.", "Le dernier ! J'ai des touches, mais je n'ouvre aucune porte.", "🎹", "Un piano", "UN PIANO", "Un piano !", None),
 ], size=56)

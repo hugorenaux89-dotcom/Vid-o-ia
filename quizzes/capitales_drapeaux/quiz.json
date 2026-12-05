@@ -1,0 +1,137 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏙️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏙️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "UN DRAPEAU,\nUNE CAPITALE !",
+ "accroche_voice": "Un drapeau, une capitale. Trouve-la !",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇷"
+   },
+   "short": "Paris",
+   "big": "PARIS",
+   "voice_r": "Paris ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇧"
+   },
+   "short": "Londres",
+   "big": "LONDRES",
+   "voice_r": "Londres !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇪"
+   },
+   "short": "Berlin",
+   "big": "BERLIN",
+   "voice_r": "Berlin ! Bien joué !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇷"
+   },
+   "short": "Athènes",
+   "big": "ATHÈNES",
+   "voice_r": "Athènes !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇹"
+   },
+   "short": "Vienne",
+   "big": "VIENNE",
+   "voice_r": "Vienne !",
+   "voice_q": "Facile ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇴"
+   },
+   "short": "Oslo",
+   "big": "OSLO",
+   "voice_r": "Oslo ! Bravo !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇸"
+   },
+   "short": "Reykjavik",
+   "big": "REYKJAVIK",
+   "voice_r": "Reykjavik !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇪"
+   },
+   "short": "Lima",
+   "big": "LIMA",
+   "voice_r": "Lima !",
+   "voice_q": "Au suivant !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇬"
+   },
+   "short": "Abuja",
+   "big": "ABUJA",
+   "voice_r": "Abuja ! Pas Lagos !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇴"
+   },
+   "short": "Sucre",
+   "big": "SUCRE",
+   "voice_r": "Sucre ! La capitale constitutionnelle !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

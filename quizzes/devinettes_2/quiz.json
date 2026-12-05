@@ -102,14 +102,14 @@
   {
    "media": {
     "type": "text",
-    "text": "J'ai des villes sans maisons, des forêts sans arbres.",
-    "reveal_emoji": "🗺️",
+    "text": "Je vole sans ailes et je pleure sans yeux.",
+    "reveal_emoji": "☁️",
     "size": 56
    },
-   "short": "Une carte",
-   "big": "UNE CARTE",
-   "voice_q": "J'ai des villes sans maisons, des forêts sans arbres.",
-   "voice_r": "Une carte !",
+   "short": "Un nuage",
+   "big": "UN NUAGE",
+   "voice_q": "Je vole sans ailes et je pleure sans yeux.",
+   "voice_r": "Un nuage !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -130,14 +130,14 @@
   {
    "media": {
     "type": "text",
-    "text": "Je parle toutes les langues sans en avoir appris aucune.",
-    "reveal_emoji": "🏔️",
+    "text": "Je tombe sans jamais me faire mal.",
+    "reveal_emoji": "🌙",
     "size": 56
    },
-   "short": "L'écho",
-   "big": "L'ÉCHO",
-   "voice_q": "Je parle toutes les langues sans en avoir appris aucune.",
-   "voice_r": "L'écho !",
+   "short": "La nuit",
+   "big": "LA NUIT",
+   "voice_q": "Je tombe sans jamais me faire mal.",
+   "voice_r": "La nuit !",
    "level": "EXTREME",
    "source": ""
   },

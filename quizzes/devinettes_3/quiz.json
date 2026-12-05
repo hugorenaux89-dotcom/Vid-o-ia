@@ -1,0 +1,161 @@
+{
+ "title": "DEVINETTES",
+ "logo": "❓",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "❓",
+   "🧩",
+   "🤔",
+   "💡",
+   "🕵️"
+  ]
+ },
+ "accroche_screen": "10 DEVINETTES :\nNIVEAU DÉTECTIVE !",
+ "accroche_voice": "Dix devinettes de détective. Prêt ?",
+ "default_qtext": "QUI SUIS-JE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "Je suis plein de dents, mais je ne mange jamais.",
+    "reveal_emoji": "🌿",
+    "size": 54
+   },
+   "short": "Un râteau",
+   "big": "UN RÂTEAU",
+   "voice_q": "Je suis plein de dents, mais je ne mange jamais.",
+   "voice_r": "Un râteau ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'ai quatre pieds, mais je ne marche pas.",
+    "reveal_emoji": "🪑",
+    "size": 54
+   },
+   "short": "Une chaise",
+   "big": "UNE CHAISE",
+   "voice_q": "J'ai quatre pieds, mais je ne marche pas.",
+   "voice_r": "Une chaise ! Ou une table !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'ai des feuilles, mais je ne suis pas un arbre.",
+    "reveal_emoji": "📖",
+    "size": 54
+   },
+   "short": "Un livre",
+   "big": "UN LIVRE",
+   "voice_q": "J'ai des feuilles, mais je ne suis pas un arbre.",
+   "voice_r": "Un livre ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "On me remplit le matin et on me vide le soir. J'ai une fermeture éclair.",
+    "reveal_emoji": "🎒",
+    "size": 54
+   },
+   "short": "Un cartable",
+   "big": "UN CARTABLE",
+   "voice_q": "On me remplit le matin, on me vide le soir, et j'ai une fermeture éclair.",
+   "voice_r": "Un cartable !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'ai un œil, mais je ne vois rien.",
+    "reveal_emoji": "🪡",
+    "size": 54
+   },
+   "short": "Une aiguille",
+   "big": "UNE AIGUILLE",
+   "voice_q": "J'ai un œil, mais je ne vois rien.",
+   "voice_r": "Une aiguille !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je suis noir quand tu m'achètes, rouge quand tu m'utilises, gris quand tu me jettes.",
+    "reveal_emoji": "🔥",
+    "size": 54
+   },
+   "short": "Le charbon",
+   "big": "LE CHARBON",
+   "voice_q": "Je suis noir quand tu m'achètes, rouge quand tu m'utilises, gris quand tu me jettes.",
+   "voice_r": "Le charbon ! Bravo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Plus tu en prends, plus tu en laisses derrière toi.",
+    "reveal_emoji": "👣",
+    "size": 54
+   },
+   "short": "Des pas",
+   "big": "DES PAS",
+   "voice_q": "Plus tu en prends, plus tu en laisses derrière toi.",
+   "voice_r": "Des pas !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je t'appartiens, mais les autres m'utilisent plus que toi.",
+    "reveal_emoji": "🏷️",
+    "size": 54
+   },
+   "short": "Ton prénom",
+   "big": "TON PRÉNOM",
+   "voice_q": "Je t'appartiens, mais les autres m'utilisent plus que toi.",
+   "voice_r": "Ton prénom !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je suis avec toi au soleil et je disparais dans le noir.",
+    "reveal_emoji": "👤",
+    "size": 54
+   },
+   "short": "Ton ombre",
+   "big": "TON OMBRE",
+   "voice_q": "On me voit avec toi au soleil, et je disparais dans le noir.",
+   "voice_r": "Ton ombre !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je commence la nuit et je termine le matin.",
+    "reveal_emoji": "🔤",
+    "size": 54
+   },
+   "short": "La lettre N",
+   "big": "LA LETTRE N",
+   "voice_q": "Le dernier ! Je commence la nuit et je termine le matin.",
+   "voice_r": "La lettre N !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
