@@ -1,0 +1,137 @@
+{
+ "title": "NOËL EN EMOJIS",
+ "logo": "🎅",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎅",
+   "🎄",
+   "🎁",
+   "⛄",
+   "🦌"
+  ]
+ },
+ "accroche_screen": "10 MOTS DE NOËL\nEN EMOJIS !",
+ "accroche_voice": "Dix mots de Noël en émojis. Tu les trouves ?",
+ "default_qtext": "QU'EST-CE\nQUE C'EST ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎅🛷"
+   },
+   "short": "Traîneau",
+   "big": "LE TRAÎNEAU",
+   "voice_r": "Le traîneau ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⛄🥕"
+   },
+   "short": "Bonhomme",
+   "big": "BONHOMME\nDE NEIGE",
+   "voice_r": "Le bonhomme de neige !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎄⭐"
+   },
+   "short": "Sapin",
+   "big": "LE SAPIN",
+   "voice_r": "Le sapin de Noël ! Bien joué !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧦🎁"
+   },
+   "short": "Chaussette",
+   "big": "LA CHAUSSETTE",
+   "voice_r": "La chaussette de Noël !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪵🎂🎄"
+   },
+   "short": "Bûche",
+   "big": "LA BÛCHE",
+   "voice_r": "La bûche !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔔🔔🎶"
+   },
+   "short": "Vive le vent",
+   "big": "VIVE LE VENT",
+   "voice_r": "Vive le vent ! Bravo !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌿💋"
+   },
+   "short": "Gui",
+   "big": "LE GUI",
+   "voice_r": "Le gui !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍪🥛🎅"
+   },
+   "short": "Biscuits",
+   "big": "BISCUITS\nET LAIT",
+   "voice_r": "Les biscuits et le lait !",
+   "voice_q": "Allez !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧝🔨🎁"
+   },
+   "short": "Lutin",
+   "big": "LE LUTIN",
+   "voice_r": "Le lutin !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🕯️4️⃣🌲"
+   },
+   "short": "Couronne",
+   "big": "COURONNE\nDE L'AVENT",
+   "voice_r": "La couronne de l'Avent !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "EXPLORATEURS",
+ "logo": "🧭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧭",
+   "⛵",
+   "🗺️",
+   "🏔️",
+   "🧊"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS SUR\nLES EXPLORATEURS !",
+ "accroche_voice": "Dix questions sur les grands explorateurs. Embarque !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧊",
+    "prompt": "Qui a atteint le pôle Sud en premier, en mille neuf cent onze ?",
+    "options": [
+     "Scott",
+     "Amundsen",
+     "Shackleton",
+     "Peary"
+    ],
+    "answer": 1
+   },
+   "short": "Amundsen",
+   "big": "B. AMUNDSEN",
+   "voice_q": "Qui a atteint le pôle Sud en premier, en mille neuf cent onze ?",
+   "voice_r": "Roald Amundsen ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐫",
+    "prompt": "Quel Vénitien a raconté son voyage en Chine ?",
+    "options": [
+     "Marco Polo",
+     "Magellan",
+     "Colomb",
+     "Cook"
+    ],
+    "answer": 0
+   },
+   "short": "Marco Polo",
+   "big": "A. MARCO POLO",
+   "voice_q": "Quel Vénitien a raconté son voyage en Chine ?",
+   "voice_r": "Marco Polo !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "Quel Français a exploré le Canada et le Saint-Laurent ?",
+    "options": [
+     "Jacques Cartier",
+     "Champlain",
+     "La Pérouse",
+     "Bougainville"
+    ],
+    "answer": 0
+   },
+   "short": "Cartier",
+   "big": "A. JACQUES CARTIER",
+   "voice_q": "Quel Français a exploré le Canada et le Saint-Laurent ?",
+   "voice_r": "Jacques Cartier ! Bien joué !",
+   "source": "1534.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Qui a inventé le scaphandre autonome avec Émile Gagnan ?",
+    "options": [
+     "Jacques-Yves Cousteau",
+     "Jules Verne",
+     "Piccard",
+     "Tabarly"
+    ],
+    "answer": 0
+   },
+   "short": "Cousteau",
+   "big": "A. JACQUES-YVES COUSTEAU",
+   "voice_q": "Qui a inventé le scaphandre autonome avec Émile Gagnan ?",
+   "voice_r": "Le commandant Cousteau !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "Quel Portugais a ouvert la route maritime vers l'Inde ?",
+    "options": [
+     "Vasco de Gama",
+     "Magellan",
+     "Cabral",
+     "Dias"
+    ],
+    "answer": 0
+   },
+   "short": "Vasco de Gama",
+   "big": "A. VASCO DE GAMA",
+   "voice_q": "Quel Portugais a ouvert la route maritime vers l'Inde ?",
+   "voice_r": "Vasco de Gama !",
+   "source": "1498.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏝️",
+    "prompt": "Quel capitaine anglais a exploré l'Australie et le Pacifique ?",
+    "options": [
+     "James Cook",
+     "Drake",
+     "Nelson",
+     "Darwin"
+    ],
+    "answer": 0
+   },
+   "short": "James Cook",
+   "big": "A. JAMES COOK",
+   "voice_q": "Quel capitaine anglais a exploré l'Australie et le Pacifique ?",
+   "voice_r": "James Cook ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧬",
+    "prompt": "Quel scientifique a voyagé sur le Beagle ?",
+    "options": [
+     "Pasteur",
+     "Charles Darwin",
+     "Newton",
+     "Lamarck"
+    ],
+    "answer": 1
+   },
+   "short": "Darwin",
+   "big": "B. CHARLES DARWIN",
+   "voice_q": "Quel scientifique a voyagé sur le Beagle ?",
+   "voice_r": "Charles Darwin !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚀",
+    "prompt": "Qui a été le premier humain dans l'espace ?",
+    "options": [
+     "Armstrong",
+     "Gagarine",
+     "Glenn",
+     "Leonov"
+    ],
+    "answer": 1
+   },
+   "short": "Gagarine",
+   "big": "B. GAGARINE",
+   "voice_q": "Qui a été le premier humain dans l'espace ?",
+   "voice_r": "Youri Gagarine !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏔️",
+    "prompt": "Quel explorateur norvégien a traversé le Groenland à ski ?",
+    "options": [
+     "Nansen",
+     "Amundsen",
+     "Heyerdahl",
+     "Byrd"
+    ],
+    "answer": 0
+   },
+   "short": "Nansen",
+   "big": "A. NANSEN",
+   "voice_q": "Quel explorateur norvégien a traversé le Groenland à ski ?",
+   "voice_r": "Fridtjof Nansen !",
+   "source": "1888.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎈",
+    "prompt": "Qui a fait le premier tour du monde en ballon sans escale, avec Brian Jones ?",
+    "options": [
+     "Bertrand Piccard",
+     "Steve Fossett",
+     "Richard Branson",
+     "Jules Verne"
+    ],
+    "answer": 0
+   },
+   "short": "Piccard",
+   "big": "A. BERTRAND PICCARD",
+   "voice_q": "Qui a fait le premier tour du monde en ballon sans escale, avec Brian Jones ?",
+   "voice_r": "Bertrand Piccard ! En mille neuf cent quatre-vingt-dix-neuf !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

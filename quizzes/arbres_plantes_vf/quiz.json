@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🌳",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌳",
+   "🌱",
+   "🌵",
+   "🌸",
+   "🍃"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nARBRES ET PLANTES !",
+ "accroche_voice": "Vrai ou faux, arbres et plantes. Ça pousse !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌵",
+    "text": "Le cactus stocke de l'eau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le cactus stocke de l'eau.",
+   "voice_r": "Vrai ! Dans ses tiges !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌳",
+    "text": "On peut connaître l'âge d'un arbre avec ses cernes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On peut connaître l'âge d'un arbre avec ses cernes.",
+   "voice_r": "Vrai ! Un cerne par an !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌻",
+    "text": "Les tournesols jeunes suivent le soleil.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les tournesols jeunes suivent le soleil.",
+   "voice_r": "Vrai ! De l'est vers l'ouest !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍄",
+    "text": "Les champignons sont des plantes.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les champignons sont des plantes.",
+   "voice_r": "Faux ! C'est un règne à part !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎋",
+    "text": "Le bambou peut pousser de près d'un mètre par jour.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le bambou peut pousser de près d'un mètre par jour.",
+   "voice_r": "Vrai ! Certaines espèces !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌿",
+    "text": "Les plantes respirent.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les plantes respirent.",
+   "voice_r": "Vrai ! Elles respirent jour et nuit !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍎",
+    "text": "Les pépins de pomme sont totalement inoffensifs en grande quantité.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les pépins de pomme sont totalement inoffensifs en grande quantité.",
+   "voice_r": "Faux ! Ils contiennent un composé toxique, en grande quantité !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌸",
+    "text": "Certaines plantes mangent des insectes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certaines plantes mangent des insectes.",
+   "voice_r": "Vrai ! Comme la dionée !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌲",
+    "text": "Le sapin perd ses aiguilles en hiver.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le sapin perd ses aiguilles en hiver.",
+   "voice_r": "Faux ! Il les garde !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌊",
+    "text": "Environ la moitié de l'oxygène vient des océans.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Environ la moitié de l'oxygène vient des océans.",
+   "voice_r": "Vrai ! Grâce au plancton !",
+   "source": "Phytoplancton ~50 %.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
