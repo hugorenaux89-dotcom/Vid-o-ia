@@ -1,0 +1,137 @@
+{
+ "title": "CONTES EN EMOJIS",
+ "logo": "📖",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📖",
+   "🏰",
+   "🧚",
+   "🐺",
+   "👑"
+  ]
+ },
+ "accroche_screen": "10 CONTES\nEN EMOJIS !",
+ "accroche_voice": "Dix contes célèbres en émojis. Tu les reconnais ?",
+ "default_qtext": "QUEL EST\nCE CONTE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👧🔴🐺"
+   },
+   "short": "Chaperon rouge",
+   "big": "LE PETIT\nCHAPERON ROUGE",
+   "voice_r": "Le Petit Chaperon rouge ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐷🐷🐷🐺"
+   },
+   "short": "3 petits",
+   "big": "LES TROIS\nPETITS COCHONS",
+   "voice_r": "Les Trois Petits Cochons !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👸🍎😴"
+   },
+   "short": "Blanche-Neige",
+   "big": "BLANCHE-NEIGE",
+   "voice_r": "Blanche-Neige ! Bien joué !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👠🕛🎃"
+   },
+   "short": "Cendrillon",
+   "big": "CENDRILLON",
+   "voice_r": "Cendrillon !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👦👧🍬🏠"
+   },
+   "short": "Hansel",
+   "big": "HANSEL\nET GRETEL",
+   "voice_r": "Hansel et Gretel !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐱👢"
+   },
+   "short": "Chat botté",
+   "big": "LE CHAT BOTTÉ",
+   "voice_r": "Le Chat botté ! Bravo !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👸💤🌹"
+   },
+   "short": "Belle dormant",
+   "big": "LA BELLE\nAU BOIS DORMANT",
+   "voice_r": "La Belle au bois dormant !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👃🪵🤥"
+   },
+   "short": "Pinocchio",
+   "big": "PINOCCHIO",
+   "voice_r": "Pinocchio !",
+   "voice_q": "On enchaîne !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👸🐸💋"
+   },
+   "short": "Roi grenouille",
+   "big": "LE ROI\nGRENOUILLE",
+   "voice_r": "Le Roi grenouille !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧔🔵🔑"
+   },
+   "short": "Barbe bleue",
+   "big": "BARBE BLEUE",
+   "voice_r": "Barbe bleue !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

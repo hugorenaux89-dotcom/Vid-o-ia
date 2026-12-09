@@ -1,0 +1,221 @@
+{
+ "title": "QUIZ TECH",
+ "logo": "💻",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "💻",
+   "📱",
+   "🖱️",
+   "🌐",
+   "🤖"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS TECH :\nT'ES UN GEEK ?",
+ "accroche_voice": "Dix questions de tech. T'es un vrai geek ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💾",
+    "prompt": "Que veut dire « USB » ?",
+    "options": [
+     "Universal Serial Bus",
+     "Ultra Speed Box",
+     "Unit System Base",
+     "Universal Sound Bridge"
+    ],
+    "answer": 0
+   },
+   "short": "Universal...",
+   "big": "A. UNIVERSAL SERIAL BUS",
+   "voice_q": "Que veut dire « USB » ?",
+   "voice_r": "Universal Serial Bus ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌐",
+    "prompt": "Que signifie « www » ?",
+    "options": [
+     "World Wide Web",
+     "Web World Wide",
+     "Wide Web World",
+     "World Web Wire"
+    ],
+    "answer": 0
+   },
+   "short": "World Wide Web",
+   "big": "A. WORLD WIDE WEB",
+   "voice_q": "Que signifie « www » ?",
+   "voice_r": "World Wide Web !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🖱️",
+    "prompt": "Qui a popularisé la souris d'ordinateur ?",
+    "options": [
+     "IBM",
+     "Apple",
+     "Microsoft",
+     "Nokia"
+    ],
+    "answer": 1
+   },
+   "short": "Apple",
+   "big": "B. APPLE",
+   "voice_q": "Qui a popularisé la souris d'ordinateur ?",
+   "voice_r": "Apple ! Avec le Macintosh ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📱",
+    "prompt": "En quelle année est sorti le premier iPhone ?",
+    "options": [
+     "Deux mille cinq",
+     "Deux mille sept",
+     "Deux mille neuf",
+     "Deux mille dix"
+    ],
+    "answer": 1
+   },
+   "short": "2007",
+   "big": "B. DEUX MILLE SEPT",
+   "voice_q": "En quelle année est sorti le premier iPhone ?",
+   "voice_r": "Deux mille sept !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔢",
+    "prompt": "Combien de bits dans un octet ?",
+    "options": [
+     "Quatre",
+     "Huit",
+     "Seize",
+     "Trente-deux"
+    ],
+    "answer": 1
+   },
+   "short": "Huit",
+   "big": "B. HUIT",
+   "voice_q": "Combien de bits dans un octet ?",
+   "voice_r": "Huit !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐧",
+    "prompt": "Quel système a un pingouin pour mascotte ?",
+    "options": [
+     "Windows",
+     "macOS",
+     "Linux",
+     "Android"
+    ],
+    "answer": 2
+   },
+   "short": "Linux",
+   "big": "C. LINUX",
+   "voice_q": "Quel système a un pingouin pour mascotte ?",
+   "voice_r": "Linux ! Il s'appelle Tux ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📧",
+    "prompt": "Quel symbole trouve-t-on dans toutes les adresses e-mail ?",
+    "options": [
+     "Le dièse",
+     "L'arobase",
+     "L'esperluette",
+     "Le dollar"
+    ],
+    "answer": 1
+   },
+   "short": "L'arobase",
+   "big": "B. L'AROBASE",
+   "voice_q": "Quel symbole trouve-t-on dans toutes les adresses e-mail ?",
+   "voice_r": "L'arobase !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤖",
+    "prompt": "Quel mot désigne un programme malveillant ?",
+    "options": [
+     "Un cookie",
+     "Un malware",
+     "Un pixel",
+     "Un widget"
+    ],
+    "answer": 1
+   },
+   "short": "Malware",
+   "big": "B. UN MALWARE",
+   "voice_q": "Quel mot désigne un programme malveillant ?",
+   "voice_r": "Un malware !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐞",
+    "prompt": "Pourquoi appelle-t-on une erreur informatique un « bug » ?",
+    "options": [
+     "Un insecte dans une machine",
+     "Un nom d'ingénieur",
+     "Un sigle",
+     "Un bruit de machine"
+    ],
+    "answer": 0
+   },
+   "short": "Un insecte",
+   "big": "A. UN INSECTE DANS UNE MACHINE",
+   "voice_q": "Pourquoi appelle-t-on une erreur informatique un « bug » ?",
+   "voice_r": "À cause d'un insecte dans une machine !",
+   "source": "Papillon de nuit du Harvard Mark II, 1947 (terme plus ancien).",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💻",
+    "prompt": "Quelle entreprise a créé Windows ?",
+    "options": [
+     "Apple",
+     "Google",
+     "Microsoft",
+     "IBM"
+    ],
+    "answer": 2
+   },
+   "short": "Microsoft",
+   "big": "C. MICROSOFT",
+   "voice_q": "Quelle entreprise a créé Windows ?",
+   "voice_r": "Microsoft !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

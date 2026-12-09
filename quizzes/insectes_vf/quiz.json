@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐞",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐞",
+   "🐝",
+   "🦋",
+   "🐜",
+   "🕷️"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nSPÉCIAL PETITES BÊTES !",
+ "accroche_voice": "Vrai ou faux, spécial petites bêtes. Ça grouille !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🕷️",
+    "text": "L'araignée est un insecte.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "L'araignée est un insecte.",
+   "voice_r": "Faux ! C'est un arachnide !",
+   "source": "8 pattes.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐝",
+    "text": "Une abeille meurt après avoir piqué un humain.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une abeille meurt après avoir piqué un humain.",
+   "voice_r": "Vrai ! Son dard reste planté !",
+   "source": "Abeille ouvrière.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦋",
+    "text": "Les papillons goûtent avec leurs pattes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les papillons goûtent avec leurs pattes.",
+   "voice_r": "Vrai ! Avec leurs pattes !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐜",
+    "text": "Les fourmis dorment.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les fourmis dorment.",
+   "voice_r": "Vrai ! Par petites siestes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦟",
+    "text": "Seules les femelles moustiques piquent.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Seules les femelles moustiques piquent.",
+   "voice_r": "Vrai ! Seulement les femelles !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐞",
+    "text": "On connaît l'âge d'une coccinelle à ses points.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "On connaît l'âge d'une coccinelle à ses points.",
+   "voice_r": "Faux ! C'est une légende !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪳",
+    "text": "Un cafard peut survivre plusieurs jours sans tête.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un cafard peut survivre plusieurs jours sans tête.",
+   "voice_r": "Vrai ! Plusieurs jours !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐛",
+    "text": "La chenille devient papillon dans une chrysalide.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La chenille devient papillon dans une chrysalide.",
+   "voice_r": "Vrai ! C'est la métamorphose !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦗",
+    "text": "Les grillons chantent avec leur bouche.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les grillons chantent avec leur bouche.",
+   "voice_r": "Faux ! Avec leurs ailes !",
+   "source": "Stridulation.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐜",
+    "text": "Il y a plus de fourmis que d'humains sur Terre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il y a plus de fourmis que d'humains sur Terre.",
+   "voice_r": "Vrai ! Des millions de fois plus !",
+   "source": "~20 millions de milliards.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

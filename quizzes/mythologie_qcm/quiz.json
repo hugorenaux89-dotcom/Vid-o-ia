@@ -1,0 +1,221 @@
+{
+ "title": "MYTHOLOGIE",
+ "logo": "⚡",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "⚡",
+   "🏛️",
+   "🔱",
+   "🦉",
+   "🐍"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS SUR\nLES DIEUX GRECS !",
+ "accroche_voice": "Dix questions sur la mythologie grecque. Prêt ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚡",
+    "prompt": "Qui est le roi des dieux grecs ?",
+    "options": [
+     "Apollon",
+     "Zeus",
+     "Hadès",
+     "Arès"
+    ],
+    "answer": 1
+   },
+   "short": "Zeus",
+   "big": "B. ZEUS",
+   "voice_q": "Qui est le roi des dieux grecs ?",
+   "voice_r": "Zeus ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔱",
+    "prompt": "Qui est le dieu de la mer ?",
+    "options": [
+     "Poséidon",
+     "Hermès",
+     "Héphaïstos",
+     "Dionysos"
+    ],
+    "answer": 0
+   },
+   "short": "Poséidon",
+   "big": "A. POSÉIDON",
+   "voice_q": "Qui est le dieu de la mer ?",
+   "voice_r": "Poséidon !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💀",
+    "prompt": "Qui règne sur les Enfers ?",
+    "options": [
+     "Hadès",
+     "Zeus",
+     "Arès",
+     "Cronos"
+    ],
+    "answer": 0
+   },
+   "short": "Hadès",
+   "big": "A. HADÈS",
+   "voice_q": "Qui règne sur les Enfers ?",
+   "voice_r": "Hadès ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦉",
+    "prompt": "Quelle déesse a pour symbole la chouette ?",
+    "options": [
+     "Aphrodite",
+     "Héra",
+     "Athéna",
+     "Artémis"
+    ],
+    "answer": 2
+   },
+   "short": "Athéna",
+   "big": "C. ATHÉNA",
+   "voice_q": "Quelle déesse a pour symbole la chouette ?",
+   "voice_r": "Athéna !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "❤️",
+    "prompt": "Qui est la déesse de l'amour ?",
+    "options": [
+     "Héra",
+     "Aphrodite",
+     "Déméter",
+     "Hestia"
+    ],
+    "answer": 1
+   },
+   "short": "Aphrodite",
+   "big": "B. APHRODITE",
+   "voice_q": "Qui est la déesse de l'amour ?",
+   "voice_r": "Aphrodite !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐍",
+    "prompt": "Quel monstre avait des serpents à la place des cheveux ?",
+    "options": [
+     "La Chimère",
+     "Méduse",
+     "L'Hydre",
+     "Le Sphinx"
+    ],
+    "answer": 1
+   },
+   "short": "Méduse",
+   "big": "B. MÉDUSE",
+   "voice_q": "Quel monstre avait des serpents à la place des cheveux ?",
+   "voice_r": "Méduse ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👟",
+    "prompt": "Quel dieu messager porte des sandales ailées ?",
+    "options": [
+     "Apollon",
+     "Hermès",
+     "Éros",
+     "Pan"
+    ],
+    "answer": 1
+   },
+   "short": "Hermès",
+   "big": "B. HERMÈS",
+   "voice_q": "Quel dieu messager porte des sandales ailées ?",
+   "voice_r": "Hermès !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦶",
+    "prompt": "Quel héros était invulnérable sauf au talon ?",
+    "options": [
+     "Hercule",
+     "Ulysse",
+     "Achille",
+     "Persée"
+    ],
+    "answer": 2
+   },
+   "short": "Achille",
+   "big": "C. ACHILLE",
+   "voice_q": "Quel héros était invulnérable sauf au talon ?",
+   "voice_r": "Achille !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐴",
+    "prompt": "Comment les Grecs sont-ils entrés dans Troie ?",
+    "options": [
+     "Par un tunnel",
+     "Avec un cheval de bois",
+     "Par la mer",
+     "Avec des échelles"
+    ],
+    "answer": 1
+   },
+   "short": "Cheval de bois",
+   "big": "B. AVEC UN CHEVAL DE BOIS",
+   "voice_q": "Comment les Grecs sont-ils entrés dans Troie ?",
+   "voice_r": "Avec un cheval de bois !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📦",
+    "prompt": "Qui a ouvert la boîte qui libéra tous les maux du monde ?",
+    "options": [
+     "Pandore",
+     "Perséphone",
+     "Hélène",
+     "Médée"
+    ],
+    "answer": 0
+   },
+   "short": "Pandore",
+   "big": "A. PANDORE",
+   "voice_q": "Qui a ouvert la boîte qui libéra tous les maux du monde ?",
+   "voice_r": "Pandore !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
