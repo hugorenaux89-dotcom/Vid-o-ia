@@ -1,0 +1,221 @@
+{
+ "title": "QUIZ NOËL",
+ "logo": "🎄",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎄",
+   "🎅",
+   "🎁",
+   "⛄",
+   "🦌"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSPÉCIAL NOËL !",
+ "accroche_voice": "Dix questions spécial Noël. Ho ho ho !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎅",
+    "prompt": "De quelle couleur est le costume du Père Noël ?",
+    "options": [
+     "Vert",
+     "Rouge et blanc",
+     "Bleu",
+     "Jaune"
+    ],
+    "answer": 1
+   },
+   "short": "Rouge",
+   "big": "B. ROUGE ET BLANC",
+   "voice_q": "De quelle couleur est le costume du Père Noël ?",
+   "voice_r": "Rouge et blanc ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦌",
+    "prompt": "Comment s'appelle le renne au nez rouge ?",
+    "options": [
+     "Tornade",
+     "Rudolph",
+     "Comète",
+     "Éclair"
+    ],
+    "answer": 1
+   },
+   "short": "Rudolph",
+   "big": "B. RUDOLPH",
+   "voice_q": "Comment s'appelle le renne au nez rouge ?",
+   "voice_r": "Rudolph !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📅",
+    "prompt": "Quel jour fête-t-on Noël ?",
+    "options": [
+     "Le vingt-quatre",
+     "Le vingt-cinq décembre",
+     "Le premier janvier",
+     "Le six janvier"
+    ],
+    "answer": 1
+   },
+   "short": "25 décembre",
+   "big": "B. LE VINGT-CINQ DÉCEMBRE",
+   "voice_q": "Quel jour fête-t-on Noël ?",
+   "voice_r": "Le vingt-cinq décembre ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎄",
+    "prompt": "Quel pays a popularisé le sapin de Noël ?",
+    "options": [
+     "La France",
+     "L'Allemagne",
+     "L'Italie",
+     "La Suède"
+    ],
+    "answer": 1
+   },
+   "short": "Allemagne",
+   "big": "B. L'ALLEMAGNE",
+   "voice_q": "Quel pays a popularisé le sapin de Noël ?",
+   "voice_r": "L'Allemagne !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍫",
+    "prompt": "Quel calendrier fait patienter jusqu'à Noël ?",
+    "options": [
+     "Le calendrier lunaire",
+     "Le calendrier de l'Avent",
+     "Le calendrier maya",
+     "Le calendrier grégorien"
+    ],
+    "answer": 1
+   },
+   "short": "De l'Avent",
+   "big": "B. LE CALENDRIER DE L'AVENT",
+   "voice_q": "Quel calendrier fait patienter jusqu'à Noël ?",
+   "voice_r": "Le calendrier de l'Avent !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪵",
+    "prompt": "Quel dessert de Noël a la forme d'un tronc ?",
+    "options": [
+     "La galette",
+     "La bûche",
+     "Le pudding",
+     "Le panettone"
+    ],
+    "answer": 1
+   },
+   "short": "La bûche",
+   "big": "B. LA BÛCHE",
+   "voice_q": "Quel dessert de Noël a la forme d'un tronc ?",
+   "voice_r": "La bûche ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌍",
+    "prompt": "Dans quel pays vit le Père Noël, selon la tradition finlandaise ?",
+    "options": [
+     "Au Canada",
+     "En Finlande",
+     "En Islande",
+     "En Russie"
+    ],
+    "answer": 1
+   },
+   "short": "Finlande",
+   "big": "B. EN FINLANDE",
+   "voice_q": "Dans quel pays vit le Père Noël, selon la tradition finlandaise ?",
+   "voice_r": "En Finlande ! En Laponie !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦌",
+    "prompt": "Combien de rennes tirent le traîneau, sans Rudolph ?",
+    "options": [
+     "Quatre",
+     "Six",
+     "Huit",
+     "Dix"
+    ],
+    "answer": 2
+   },
+   "short": "Huit",
+   "big": "C. HUIT",
+   "voice_q": "Combien de rennes tirent le traîneau, sans Rudolph ?",
+   "voice_r": "Huit !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "Quelle sorcière apporte les cadeaux en Italie ?",
+    "options": [
+     "Baba Yaga",
+     "La Befana",
+     "Morgane",
+     "Circé"
+    ],
+    "answer": 1
+   },
+   "short": "La Befana",
+   "big": "B. LA BEFANA",
+   "voice_q": "Quelle sorcière apporte les cadeaux en Italie ?",
+   "voice_r": "La Befana !",
+   "source": "6 janvier.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎶",
+    "prompt": "En quelle langue a été écrit à l'origine « Douce nuit » ?",
+    "options": [
+     "Anglais",
+     "Allemand",
+     "Français",
+     "Latin"
+    ],
+    "answer": 1
+   },
+   "short": "Allemand",
+   "big": "B. ALLEMAND",
+   "voice_q": "En quelle langue a été écrit à l'origine « Douce nuit » ?",
+   "voice_r": "En allemand ! Stille Nacht !",
+   "source": "1818, Autriche.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

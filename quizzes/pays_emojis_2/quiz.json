@@ -1,0 +1,137 @@
+{
+ "title": "PAYS EN EMOJIS",
+ "logo": "🧳",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧳",
+   "✈️",
+   "🌍",
+   "📍",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "10 PAYS EN EMOJIS :\nLE RETOUR !",
+ "accroche_voice": "Dix pays en émojis, le retour ! Tu les trouves ?",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍁🏒🫎"
+   },
+   "short": "Canada",
+   "big": "CANADA",
+   "voice_r": "Le Canada ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍺🥨🏰"
+   },
+   "short": "Allemagne",
+   "big": "ALLEMAGNE",
+   "voice_r": "L'Allemagne !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💃🥘🐂"
+   },
+   "short": "Espagne",
+   "big": "ESPAGNE",
+   "voice_r": "L'Espagne ! Bien joué !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🗽🍔🏈"
+   },
+   "short": "États-Unis",
+   "big": "ÉTATS-UNIS",
+   "voice_r": "Les États-Unis !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⚽☕🎭🌴"
+   },
+   "short": "Brésil",
+   "big": "BRÉSIL",
+   "voice_r": "Le Brésil !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏔️🧀⌚"
+   },
+   "short": "Suisse",
+   "big": "SUISSE",
+   "voice_r": "La Suisse ! Bravo !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐨🦘🏝️"
+   },
+   "short": "Australie",
+   "big": "AUSTRALIE",
+   "voice_r": "L'Australie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🕌🐪🫖"
+   },
+   "short": "Maroc",
+   "big": "MAROC",
+   "voice_r": "Le Maroc !",
+   "voice_q": "Et maintenant ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐘🛕🍛"
+   },
+   "short": "Inde",
+   "big": "INDE",
+   "voice_r": "L'Inde !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌋🧊🐴"
+   },
+   "short": "Islande",
+   "big": "ISLANDE",
+   "voice_r": "L'Islande !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

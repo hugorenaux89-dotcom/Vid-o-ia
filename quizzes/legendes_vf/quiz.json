@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🕵️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🕵️",
+   "❓",
+   "🤫",
+   "🧐",
+   "💥"
+  ]
+ },
+ "accroche_screen": "LÉGENDES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Légendes et idées reçues. Vrai ou faux ?",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍬",
+    "text": "Le sucre rend les enfants hyperactifs.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le sucre rend les enfants hyperactifs.",
+   "voice_r": "Faux ! Les études ne le montrent pas !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥕",
+    "text": "Les carottes améliorent la vue la nuit.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les carottes améliorent la vue la nuit.",
+   "voice_r": "Faux ! C'était de la propagande de guerre !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⚡",
+    "text": "On peut survivre à la foudre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On peut survivre à la foudre.",
+   "voice_r": "Vrai ! La plupart des victimes survivent !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐂",
+    "text": "Le rouge énerve les taureaux.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le rouge énerve les taureaux.",
+   "voice_r": "Faux ! Ils voient mal le rouge, c'est le mouvement !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍫",
+    "text": "Le chocolat donne des boutons.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le chocolat donne des boutons.",
+   "voice_r": "Faux ! Aucun lien prouvé !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💧",
+    "text": "Il faut attendre deux heures après manger pour se baigner.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Il faut attendre deux heures après manger pour se baigner.",
+   "voice_r": "Faux ! Aucune règle scientifique !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧠",
+    "text": "On a cinq sens seulement.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "On a cinq sens seulement.",
+   "voice_r": "Faux ! Bien plus : équilibre, chaleur…",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦴",
+    "text": "Craquer ses doigts donne de l'arthrose.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Craquer ses doigts donne de l'arthrose.",
+   "voice_r": "Faux ! Aucun lien prouvé !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐛",
+    "text": "Un ver de terre coupé en deux donne deux vers.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Un ver de terre coupé en deux donne deux vers.",
+   "voice_r": "Faux ! Le plus souvent, non !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌙",
+    "text": "La pleine lune fait naître plus de bébés.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La pleine lune fait naître plus de bébés.",
+   "voice_r": "Faux ! Les statistiques disent non !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
