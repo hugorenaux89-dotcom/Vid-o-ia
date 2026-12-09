@@ -1,0 +1,221 @@
+{
+ "title": "PIRATES",
+ "logo": "🏴‍☠️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏴‍☠️",
+   "⚓",
+   "🦜",
+   "💰",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nDE PIRATES !",
+ "accroche_voice": "Dix questions de pirates. À l'abordage !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏴‍☠️",
+    "prompt": "Comment s'appelle le drapeau pirate à tête de mort ?",
+    "options": [
+     "Jolly Roger",
+     "Union Jack",
+     "Black Pearl",
+     "Skull Flag"
+    ],
+    "answer": 0
+   },
+   "short": "Jolly Roger",
+   "big": "A. JOLLY ROGER",
+   "voice_q": "Comment s'appelle le drapeau pirate à tête de mort ?",
+   "voice_r": "Le Jolly Roger ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦜",
+    "prompt": "Quel oiseau est associé aux pirates ?",
+    "options": [
+     "Le hibou",
+     "Le perroquet",
+     "La mouette",
+     "Le corbeau"
+    ],
+    "answer": 1
+   },
+   "short": "Perroquet",
+   "big": "B. LE PERROQUET",
+   "voice_q": "Quel oiseau est associé aux pirates ?",
+   "voice_r": "Le perroquet !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧔",
+    "prompt": "Quel pirate célèbre avait une barbe noire ?",
+    "options": [
+     "Barbe Noire",
+     "Barberousse",
+     "Barbe Bleue",
+     "Barbe Grise"
+    ],
+    "answer": 0
+   },
+   "short": "Barbe Noire",
+   "big": "A. BARBE NOIRE",
+   "voice_q": "Quel pirate célèbre avait une barbe noire ?",
+   "voice_r": "Barbe Noire ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗺️",
+    "prompt": "Que marque le X sur une carte au trésor ?",
+    "options": [
+     "Un port",
+     "Le trésor",
+     "Un danger",
+     "Une île"
+    ],
+    "answer": 1
+   },
+   "short": "Le trésor",
+   "big": "B. LE TRÉSOR",
+   "voice_q": "Que marque le X sur une carte au trésor ?",
+   "voice_r": "Le trésor !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚓",
+    "prompt": "Comment appelle-t-on l'arrière d'un bateau ?",
+    "options": [
+     "La proue",
+     "La poupe",
+     "Le mât",
+     "La coque"
+    ],
+    "answer": 1
+   },
+   "short": "La poupe",
+   "big": "B. LA POUPE",
+   "voice_q": "Comment appelle-t-on l'arrière d'un bateau ?",
+   "voice_r": "La poupe !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔭",
+    "prompt": "Avec quoi un pirate regarde-t-il au loin ?",
+    "options": [
+     "Une boussole",
+     "Une longue-vue",
+     "Un sextant",
+     "Une loupe"
+    ],
+    "answer": 1
+   },
+   "short": "Longue-vue",
+   "big": "B. UNE LONGUE-VUE",
+   "voice_q": "Avec quoi un pirate regarde-t-il au loin ?",
+   "voice_r": "La longue-vue ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏝️",
+    "prompt": "Quel roman raconte la chasse au trésor de Jim Hawkins ?",
+    "options": [
+     "L'Île au trésor",
+     "Robinson Crusoé",
+     "Moby Dick",
+     "Vingt mille lieues"
+    ],
+    "answer": 0
+   },
+   "short": "Île au trésor",
+   "big": "A. L'ÎLE AU TRÉSOR",
+   "voice_q": "Quel roman raconte la chasse au trésor de Jim Hawkins ?",
+   "voice_r": "L'Île au trésor !",
+   "source": "Stevenson, 1883.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💰",
+    "prompt": "Comment s'appelle la pièce d'or espagnole des pirates ?",
+    "options": [
+     "Le doublon",
+     "Le franc",
+     "Le ducat",
+     "Le florin"
+    ],
+    "answer": 0
+   },
+   "short": "Doublon",
+   "big": "A. LE DOUBLON",
+   "voice_q": "Comment s'appelle la pièce d'or espagnole des pirates ?",
+   "voice_r": "Le doublon !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚔️",
+    "prompt": "Comment appelle-t-on un pirate autorisé par un roi ?",
+    "options": [
+     "Un flibustier",
+     "Un corsaire",
+     "Un boucanier",
+     "Un forban"
+    ],
+    "answer": 1
+   },
+   "short": "Corsaire",
+   "big": "B. UN CORSAIRE",
+   "voice_q": "Comment appelle-t-on un pirate autorisé par un roi ?",
+   "voice_r": "Un corsaire !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Quel corsaire de Saint-Malo est devenu célèbre ?",
+    "options": [
+     "Surcouf",
+     "Jean Bart",
+     "La Buse",
+     "Lafitte"
+    ],
+    "answer": 0
+   },
+   "short": "Surcouf",
+   "big": "A. SURCOUF",
+   "voice_q": "Quel corsaire de Saint-Malo est devenu célèbre ?",
+   "voice_r": "Robert Surcouf !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

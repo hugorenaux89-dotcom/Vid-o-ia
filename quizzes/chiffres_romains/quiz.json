@@ -1,0 +1,171 @@
+{
+ "title": "CHIFFRES ROMAINS",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "📜",
+   "🔢",
+   "⚔️",
+   "🏺"
+  ]
+ },
+ "accroche_screen": "10 CHIFFRES ROMAINS :\nTU SAIS LIRE ?",
+ "accroche_voice": "Dix nombres en chiffres romains. Tu sais les lire ?",
+ "default_qtext": "QUEL\nNOMBRE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "V",
+    "reveal_emoji": "✅",
+    "size": 150,
+    "reveal_text": "V = 5"
+   },
+   "short": "5",
+   "big": "5",
+   "voice_q": "Celui-là ?",
+   "voice_r": "Cinq ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "X",
+    "reveal_emoji": "✅",
+    "size": 150,
+    "reveal_text": "X = 10"
+   },
+   "short": "10",
+   "big": "10",
+   "voice_q": "Et celui-ci ?",
+   "voice_r": "Dix !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "IV",
+    "reveal_emoji": "✅",
+    "size": 150,
+    "reveal_text": "IV = 4"
+   },
+   "short": "4",
+   "big": "4",
+   "voice_q": "Attention, piège !",
+   "voice_r": "Quatre ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "XII",
+    "reveal_emoji": "✅",
+    "size": 150,
+    "reveal_text": "XII = 12"
+   },
+   "short": "12",
+   "big": "12",
+   "voice_q": "Et là ?",
+   "voice_r": "Douze !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "XIX",
+    "reveal_emoji": "✅",
+    "size": 150,
+    "reveal_text": "XIX = 19"
+   },
+   "short": "19",
+   "big": "19",
+   "voice_q": "Un peu plus dur !",
+   "voice_r": "Dix-neuf !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "L",
+    "reveal_emoji": "✅",
+    "size": 150,
+    "reveal_text": "L = 50"
+   },
+   "short": "50",
+   "big": "50",
+   "voice_q": "Une seule lettre !",
+   "voice_r": "Cinquante ! Bravo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "XL",
+    "reveal_emoji": "✅",
+    "size": 150,
+    "reveal_text": "XL = 40"
+   },
+   "short": "40",
+   "big": "40",
+   "voice_q": "Et celui-ci ?",
+   "voice_r": "Quarante !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "C",
+    "reveal_emoji": "✅",
+    "size": 150,
+    "reveal_text": "C = 100"
+   },
+   "short": "100",
+   "big": "100",
+   "voice_q": "Facile ou pas ?",
+   "voice_r": "Cent !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "MD",
+    "reveal_emoji": "✅",
+    "size": 150,
+    "reveal_text": "MD = 1500"
+   },
+   "short": "1500",
+   "big": "1500",
+   "voice_q": "Ça se corse !",
+   "voice_r": "Mille cinq cents !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "MCMXC",
+    "reveal_emoji": "✅",
+    "size": 150,
+    "reveal_text": "MCMXC = 1990"
+   },
+   "short": "1990",
+   "big": "1990",
+   "voice_q": "Le dernier ! Celui-là est terrible !",
+   "voice_r": "Mille neuf cent quatre-vingt-dix !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

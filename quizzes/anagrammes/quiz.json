@@ -1,0 +1,171 @@
+{
+ "title": "ANAGRAMMES",
+ "logo": "🔀",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔀",
+   "🔤",
+   "🧠",
+   "✏️",
+   "🧩"
+  ]
+ },
+ "accroche_screen": "10 ANAGRAMMES :\nREMETS LES LETTRES !",
+ "accroche_voice": "Dix mots aux lettres mélangées. Remets-les dans l'ordre !",
+ "default_qtext": "QUEL\nMOT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "NOTCHA",
+    "reveal_emoji": "🐱",
+    "size": 110,
+    "reveal_text": "NOTCHA → CHATON"
+   },
+   "short": "Chaton",
+   "big": "CHATON",
+   "voice_q": "Un bébé chat.",
+   "voice_r": "Chaton ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "ELUPO",
+    "reveal_emoji": "🐔",
+    "size": 110,
+    "reveal_text": "ELUPO → POULE"
+   },
+   "short": "Poule",
+   "big": "POULE",
+   "voice_q": "Elle pond des œufs.",
+   "voice_r": "Poule !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "ERCUS",
+    "reveal_emoji": "🍬",
+    "size": 110,
+    "reveal_text": "ERCUS → SUCRE"
+   },
+   "short": "Sucre",
+   "big": "SUCRE",
+   "voice_q": "Ça rend le café plus doux.",
+   "voice_r": "Sucre ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "GENA",
+    "reveal_emoji": "😇",
+    "size": 110,
+    "reveal_text": "GENA → ANGE"
+   },
+   "short": "Ange",
+   "big": "ANGE",
+   "voice_q": "Il a des ailes et une auréole.",
+   "voice_r": "Ange !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "NEICH",
+    "reveal_emoji": "🐕",
+    "size": 110,
+    "reveal_text": "NEICH → CHIEN"
+   },
+   "short": "Chien",
+   "big": "CHIEN",
+   "voice_q": "Il aboie.",
+   "voice_r": "Chien !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "NAGERO",
+    "reveal_emoji": "🍊",
+    "size": 110,
+    "reveal_text": "NAGERO → ORANGE"
+   },
+   "short": "Orange",
+   "big": "ORANGE",
+   "voice_q": "Un fruit plein de vitamine C.",
+   "voice_r": "Orange ! Bravo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "LISOLE",
+    "reveal_emoji": "☀️",
+    "size": 110,
+    "reveal_text": "LISOLE → SOLEIL"
+   },
+   "short": "Soleil",
+   "big": "SOLEIL",
+   "voice_q": "Il brille dans le ciel.",
+   "voice_r": "Soleil !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "AUTREMA",
+    "reveal_emoji": "🔨",
+    "size": 110,
+    "reveal_text": "AUTREMA → MARTEAU"
+   },
+   "short": "Marteau",
+   "big": "MARTEAU",
+   "voice_q": "Un outil pour les clous.",
+   "voice_r": "Marteau !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "YERGURE",
+    "reveal_emoji": "🧀",
+    "size": 110,
+    "reveal_text": "YERGURE → GRUYÈRE"
+   },
+   "short": "Gruyère",
+   "big": "GRUYÈRE",
+   "voice_q": "Un fromage suisse.",
+   "voice_r": "Gruyère !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "TEPLANE",
+    "reveal_emoji": "🌍",
+    "size": 110,
+    "reveal_text": "TEPLANE → PLANÈTE"
+   },
+   "short": "Planète",
+   "big": "PLANÈTE",
+   "voice_q": "Le dernier ! La Terre en est une.",
+   "voice_r": "Planète !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🌊",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌊",
+   "🐙",
+   "🐋",
+   "⚓",
+   "🐚"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLA MER !",
+ "accroche_voice": "Vrai ou faux, spécial mer. Plonge !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐙",
+    "text": "La pieuvre a trois cœurs.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La pieuvre a trois cœurs.",
+   "voice_r": "Vrai ! Trois cœurs !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧂",
+    "text": "La mer Morte est si salée qu'on y flotte facilement.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La mer Morte est si salée qu'on y flotte facilement.",
+   "voice_r": "Vrai ! On flotte sans effort !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐋",
+    "text": "La baleine est un poisson.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La baleine est un poisson.",
+   "voice_r": "Faux ! C'est un mammifère !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌊",
+    "text": "Les océans couvrent environ soixante-dix pour cent de la Terre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les océans couvrent environ soixante-dix pour cent de la Terre.",
+   "voice_r": "Vrai ! Environ soixante et onze pour cent !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦈",
+    "text": "Les requins doivent tous nager pour respirer.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les requins doivent tous nager pour respirer.",
+   "voice_r": "Faux ! Pas tous ! Certains se reposent au fond !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐚",
+    "text": "On entend vraiment la mer dans un coquillage.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "On entend vraiment la mer dans un coquillage.",
+   "voice_r": "Faux ! C'est le bruit ambiant qui résonne !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⭐",
+    "text": "L'étoile de mer peut faire repousser un bras.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'étoile de mer peut faire repousser un bras.",
+   "voice_r": "Vrai ! Elle se régénère !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌙",
+    "text": "La Lune provoque les marées.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La Lune provoque les marées.",
+   "voice_r": "Vrai ! Avec l'aide du Soleil !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐟",
+    "text": "Le poisson-clown peut changer de sexe.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le poisson-clown peut changer de sexe.",
+   "voice_r": "Vrai ! Le mâle peut devenir femelle !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏔️",
+    "text": "Le point le plus profond de l'océan dépasse dix mille mètres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le point le plus profond de l'océan dépasse dix mille mètres.",
+   "voice_r": "Vrai ! La fosse des Mariannes, onze mille mètres !",
+   "source": "Environ 10 935 m.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

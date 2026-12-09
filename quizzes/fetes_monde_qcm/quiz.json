@@ -1,0 +1,221 @@
+{
+ "title": "FÊTES DU MONDE",
+ "logo": "🎉",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎉",
+   "🎆",
+   "🏮",
+   "🎃",
+   "🥳"
+  ]
+ },
+ "accroche_screen": "10 FÊTES\nDU MONDE !",
+ "accroche_voice": "Dix questions sur les fêtes du monde. C'est la fête !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎃",
+    "prompt": "Quelle fête se célèbre le trente et un octobre ?",
+    "options": [
+     "Pâques",
+     "Halloween",
+     "Noël",
+     "Carnaval"
+    ],
+    "answer": 1
+   },
+   "short": "Halloween",
+   "big": "B. HALLOWEEN",
+   "voice_q": "Quelle fête se célèbre le trente et un octobre ?",
+   "voice_r": "Halloween ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥚",
+    "prompt": "À quelle fête cache-t-on des œufs en chocolat ?",
+    "options": [
+     "Pâques",
+     "Noël",
+     "Halloween",
+     "Nouvel An"
+    ],
+    "answer": 0
+   },
+   "short": "Pâques",
+   "big": "A. PÂQUES",
+   "voice_q": "À quelle fête cache-t-on des œufs en chocolat ?",
+   "voice_r": "Pâques !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Que fête-t-on en France le quatorze juillet ?",
+    "options": [
+     "La Toussaint",
+     "La fête nationale",
+     "L'Armistice",
+     "La fête du travail"
+    ],
+    "answer": 1
+   },
+   "short": "Fête nationale",
+   "big": "B. LA FÊTE NATIONALE",
+   "voice_q": "Que fête-t-on en France le quatorze juillet ?",
+   "voice_r": "La fête nationale ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏮",
+    "prompt": "Dans quel pays le Nouvel An lunaire est-il la plus grande fête ?",
+    "options": [
+     "Japon",
+     "Chine",
+     "Brésil",
+     "Inde"
+    ],
+    "answer": 1
+   },
+   "short": "Chine",
+   "big": "B. CHINE",
+   "voice_q": "Dans quel pays le Nouvel An lunaire est-il la plus grande fête ?",
+   "voice_r": "La Chine !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎭",
+    "prompt": "Quelle ville du Brésil est célèbre pour son carnaval ?",
+    "options": [
+     "São Paulo",
+     "Rio de Janeiro",
+     "Brasília",
+     "Salvador"
+    ],
+    "answer": 1
+   },
+   "short": "Rio",
+   "big": "B. RIO DE JANEIRO",
+   "voice_q": "Quelle ville du Brésil est célèbre pour son carnaval ?",
+   "voice_r": "Rio de Janeiro !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪔",
+    "prompt": "Comment s'appelle la fête indienne des lumières ?",
+    "options": [
+     "Holi",
+     "Diwali",
+     "Ramadan",
+     "Vesak"
+    ],
+    "answer": 1
+   },
+   "short": "Diwali",
+   "big": "B. DIWALI",
+   "voice_q": "Comment s'appelle la fête indienne des lumières ?",
+   "voice_r": "Diwali ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌈",
+    "prompt": "Quelle fête indienne se fête avec des poudres colorées ?",
+    "options": [
+     "Holi",
+     "Diwali",
+     "Onam",
+     "Pongal"
+    ],
+    "answer": 0
+   },
+   "short": "Holi",
+   "big": "A. HOLI",
+   "voice_q": "Quelle fête indienne se fête avec des poudres colorées ?",
+   "voice_r": "Holi !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦃",
+    "prompt": "Quel plat mange-t-on traditionnellement à Thanksgiving ?",
+    "options": [
+     "Du saumon",
+     "De la dinde",
+     "Du canard",
+     "Des pâtes"
+    ],
+    "answer": 1
+   },
+   "short": "La dinde",
+   "big": "B. DE LA DINDE",
+   "voice_q": "Quel plat mange-t-on traditionnellement à Thanksgiving ?",
+   "voice_r": "La dinde !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍺",
+    "prompt": "Dans quelle ville a lieu l'Oktoberfest ?",
+    "options": [
+     "Berlin",
+     "Munich",
+     "Vienne",
+     "Prague"
+    ],
+    "answer": 1
+   },
+   "short": "Munich",
+   "big": "B. MUNICH",
+   "voice_q": "Dans quelle ville a lieu l'Oktoberfest ?",
+   "voice_r": "Munich !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💀",
+    "prompt": "Quel pays célèbre le Jour des morts avec des crânes colorés ?",
+    "options": [
+     "Espagne",
+     "Mexique",
+     "Pérou",
+     "Cuba"
+    ],
+    "answer": 1
+   },
+   "short": "Mexique",
+   "big": "B. MEXIQUE",
+   "voice_q": "Quel pays célèbre le Jour des morts avec des crânes colorés ?",
+   "voice_r": "Le Mexique !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
