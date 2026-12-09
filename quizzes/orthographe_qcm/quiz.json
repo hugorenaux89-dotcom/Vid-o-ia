@@ -1,0 +1,221 @@
+{
+ "title": "ZÉRO FAUTE",
+ "logo": "📝",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📝",
+   "✍️",
+   "📖",
+   "🔤",
+   "🧐"
+  ]
+ },
+ "accroche_screen": "ORTHOGRAPHE :\n90 % SE TROMPENT !",
+ "accroche_voice": "Orthographe. Quatre-vingt-dix pour cent se trompent !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✍️",
+    "prompt": "Quelle est la bonne orthographe ?",
+    "options": [
+     "Language",
+     "Langage",
+     "Langague",
+     "Lenguage"
+    ],
+    "answer": 1
+   },
+   "short": "Langage",
+   "big": "B. LANGAGE",
+   "voice_q": "Quelle est la bonne orthographe ?",
+   "voice_r": "Langage ! Sans U ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✍️",
+    "prompt": "Quelle est la bonne orthographe ?",
+    "options": [
+     "Dilemme",
+     "Dilemne",
+     "Dillemme",
+     "Dilème"
+    ],
+    "answer": 0
+   },
+   "short": "Dilemme",
+   "big": "A. DILEMME",
+   "voice_q": "Quelle est la bonne orthographe ?",
+   "voice_r": "Dilemme ! Deux M !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✍️",
+    "prompt": "Quelle est la bonne orthographe ?",
+    "options": [
+     "Connection",
+     "Connexion",
+     "Conexion",
+     "Connéxion"
+    ],
+    "answer": 1
+   },
+   "short": "Connexion",
+   "big": "B. CONNEXION",
+   "voice_q": "Quelle est la bonne orthographe ?",
+   "voice_r": "Connexion ! Avec un X ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✍️",
+    "prompt": "Quelle est la bonne orthographe ?",
+    "options": [
+     "Développer",
+     "Dévellopper",
+     "Déveloper",
+     "Dévelloper"
+    ],
+    "answer": 0
+   },
+   "short": "Développer",
+   "big": "A. DÉVELOPPER",
+   "voice_q": "Quelle est la bonne orthographe ?",
+   "voice_r": "Développer ! Un L, deux P !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✍️",
+    "prompt": "Quelle est la bonne orthographe ?",
+    "options": [
+     "Apparemment",
+     "Apparament",
+     "Apparamment",
+     "Aparemment"
+    ],
+    "answer": 0
+   },
+   "short": "Apparemment",
+   "big": "A. APPAREMMENT",
+   "voice_q": "Quelle est la bonne orthographe ?",
+   "voice_r": "Apparemment !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✍️",
+    "prompt": "Quelle est la bonne orthographe ?",
+    "options": [
+     "Rhythme",
+     "Rythme",
+     "Rytme",
+     "Ryhtme"
+    ],
+    "answer": 1
+   },
+   "short": "Rythme",
+   "big": "B. RYTHME",
+   "voice_q": "Quelle est la bonne orthographe ?",
+   "voice_r": "Rythme ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✍️",
+    "prompt": "Quelle est la bonne orthographe ?",
+    "options": [
+     "Occurence",
+     "Occurrence",
+     "Ocurrence",
+     "Occurance"
+    ],
+    "answer": 1
+   },
+   "short": "Occurrence",
+   "big": "B. OCCURRENCE",
+   "voice_q": "Quelle est la bonne orthographe ?",
+   "voice_r": "Occurrence ! Deux C, deux R !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✍️",
+    "prompt": "Quelle est la bonne orthographe ?",
+    "options": [
+     "Abbréviation",
+     "Abréviation",
+     "Abrévation",
+     "Abréviassion"
+    ],
+    "answer": 1
+   },
+   "short": "Abréviation",
+   "big": "B. ABRÉVIATION",
+   "voice_q": "Quelle est la bonne orthographe ?",
+   "voice_r": "Abréviation ! Un seul B !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✍️",
+    "prompt": "Quelle est la bonne orthographe ?",
+    "options": [
+     "Plupart",
+     "Pluspart",
+     "Plus part",
+     "Pluppart"
+    ],
+    "answer": 0
+   },
+   "short": "Plupart",
+   "big": "A. PLUPART",
+   "voice_q": "Quelle est la bonne orthographe ?",
+   "voice_r": "La plupart ! Sans S !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✍️",
+    "prompt": "Quelle est la bonne orthographe ?",
+    "options": [
+     "Quatre-vingts euros",
+     "Quatre-vingt euros",
+     "Quatre vingts euros",
+     "Quatres-vingts euros"
+    ],
+    "answer": 0
+   },
+   "short": "80 = vingts",
+   "big": "A. QUATRE-VINGTS EUROS",
+   "voice_q": "Quelle est la bonne orthographe ?",
+   "voice_r": "Quatre-vingts ! Avec un S !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "QUIZ CHIFFRES",
+ "logo": "🔢",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔢",
+   "📊",
+   "🧮",
+   "📏",
+   "⏱️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nDE CHIFFRES !",
+ "accroche_voice": "Dix questions de chiffres. Fais travailler ta tête !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📅",
+    "prompt": "Combien de jours dans une année bissextile ?",
+    "options": [
+     "Trois cent soixante-cinq",
+     "Trois cent soixante-six",
+     "Trois cent soixante",
+     "Trois cent soixante-quatre"
+    ],
+    "answer": 1
+   },
+   "short": "366",
+   "big": "B. TROIS CENT SOIXANTE-SIX",
+   "voice_q": "Combien de jours dans une année bissextile ?",
+   "voice_r": "Trois cent soixante-six ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⏱️",
+    "prompt": "Combien de secondes dans une heure ?",
+    "options": [
+     "Six cents",
+     "Trois mille six cents",
+     "Six mille",
+     "Trente-six mille"
+    ],
+    "answer": 1
+   },
+   "short": "3 600",
+   "big": "B. TROIS MILLE SIX CENTS",
+   "voice_q": "Combien de secondes dans une heure ?",
+   "voice_r": "Trois mille six cents !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕸️",
+    "prompt": "Combien de pattes ont trois araignées ?",
+    "options": [
+     "Dix-huit",
+     "Vingt-quatre",
+     "Trente",
+     "Trente-six"
+    ],
+    "answer": 1
+   },
+   "short": "24",
+   "big": "B. VINGT-QUATRE",
+   "voice_q": "Combien de pattes ont trois araignées ?",
+   "voice_r": "Vingt-quatre ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📏",
+    "prompt": "Combien de centimètres dans un kilomètre ?",
+    "options": [
+     "Mille",
+     "Dix mille",
+     "Cent mille",
+     "Un million"
+    ],
+    "answer": 2
+   },
+   "short": "100 000",
+   "big": "C. CENT MILLE",
+   "voice_q": "Combien de centimètres dans un kilomètre ?",
+   "voice_r": "Cent mille !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗓️",
+    "prompt": "Combien de semaines dans une année ?",
+    "options": [
+     "Quarante-huit",
+     "Cinquante",
+     "Cinquante-deux",
+     "Cinquante-six"
+    ],
+    "answer": 2
+   },
+   "short": "52",
+   "big": "C. CINQUANTE-DEUX",
+   "voice_q": "Combien de semaines dans une année ?",
+   "voice_r": "Cinquante-deux !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔺",
+    "prompt": "Quelle est la somme des angles d'un triangle ?",
+    "options": [
+     "Quatre-vingt-dix degrés",
+     "Cent quatre-vingts degrés",
+     "Trois cent soixante degrés",
+     "Ça dépend"
+    ],
+    "answer": 1
+   },
+   "short": "180°",
+   "big": "B. CENT QUATRE-VINGTS DEGRÉS",
+   "voice_q": "Quelle est la somme des angles d'un triangle ?",
+   "voice_r": "Cent quatre-vingts degrés ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥧",
+    "prompt": "Quelles sont les premières décimales de pi ?",
+    "options": [
+     "Trois virgule quatorze",
+     "Trois virgule quarante et un",
+     "Deux virgule soixante-douze",
+     "Un virgule soixante et un"
+    ],
+    "answer": 0
+   },
+   "short": "3,14",
+   "big": "A. TROIS VIRGULE QUATORZE",
+   "voice_q": "Quelles sont les premières décimales de pi ?",
+   "voice_r": "Trois virgule quatorze !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔢",
+    "prompt": "Quel est le seul nombre premier pair ?",
+    "options": [
+     "Zéro",
+     "Un",
+     "Deux",
+     "Quatre"
+    ],
+    "answer": 2
+   },
+   "short": "2",
+   "big": "C. DEUX",
+   "voice_q": "Quel est le seul nombre premier pair ?",
+   "voice_r": "Deux !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "♾️",
+    "prompt": "Combien font zéro fois l'infini, en maths ?",
+    "options": [
+     "Zéro",
+     "L'infini",
+     "Un",
+     "Ce n'est pas défini"
+    ],
+    "answer": 3
+   },
+   "short": "Indéfini",
+   "big": "D. CE N'EST PAS DÉFINI",
+   "voice_q": "Combien font zéro fois l'infini, en maths ?",
+   "voice_r": "Ce n'est pas défini !",
+   "source": "Forme indéterminée.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧮",
+    "prompt": "Combien de zéros dans un milliard ?",
+    "options": [
+     "Six",
+     "Neuf",
+     "Douze",
+     "Quinze"
+    ],
+    "answer": 1
+   },
+   "short": "Neuf",
+   "big": "B. NEUF",
+   "voice_q": "Combien de zéros dans un milliard ?",
+   "voice_r": "Neuf zéros !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

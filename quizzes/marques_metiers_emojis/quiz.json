@@ -1,0 +1,137 @@
+{
+ "title": "LIEUX EN EMOJIS",
+ "logo": "📍",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📍",
+   "🏥",
+   "🏫",
+   "🏦",
+   "🏟️"
+  ]
+ },
+ "accroche_screen": "10 LIEUX\nEN EMOJIS !",
+ "accroche_voice": "Dix lieux cachés en émojis. Tu les trouves ?",
+ "default_qtext": "QUEL EST\nCE LIEU ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🩺🛏️🚑"
+   },
+   "short": "Hôpital",
+   "big": "HÔPITAL",
+   "voice_r": "L'hôpital ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📚✏️👩‍🏫"
+   },
+   "short": "École",
+   "big": "ÉCOLE",
+   "voice_r": "L'école !",
+   "voice_q": "Et celle-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍞🥐☕"
+   },
+   "short": "Boulangerie",
+   "big": "BOULANGERIE",
+   "voice_r": "La boulangerie ! Bien joué !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐘🦁🦒"
+   },
+   "short": "Zoo",
+   "big": "ZOO",
+   "voice_r": "Le zoo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "✈️🧳🛂"
+   },
+   "short": "Aéroport",
+   "big": "AÉROPORT",
+   "voice_r": "L'aéroport !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎢🎡🍭"
+   },
+   "short": "Fête foraine",
+   "big": "FÊTE FORAINE",
+   "voice_r": "La fête foraine ! Bravo !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏛️🖼️🗿"
+   },
+   "short": "Musée",
+   "big": "MUSÉE",
+   "voice_r": "Le musée !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔭🌌⭐"
+   },
+   "short": "Observatoire",
+   "big": "OBSERVATOIRE",
+   "voice_r": "L'observatoire !",
+   "voice_q": "Et celle-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⚖️👨‍⚖️🔨"
+   },
+   "short": "Tribunal",
+   "big": "TRIBUNAL",
+   "voice_r": "Le tribunal !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐟🦈🐢🪟"
+   },
+   "short": "Aquarium",
+   "big": "AQUARIUM",
+   "voice_r": "L'aquarium !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

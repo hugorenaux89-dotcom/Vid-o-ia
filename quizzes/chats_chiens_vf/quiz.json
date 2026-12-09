@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐾",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐱",
+   "🐶",
+   "🐾",
+   "🦴",
+   "🧶"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nCHATS ET CHIENS !",
+ "accroche_voice": "Vrai ou faux, spécial chats et chiens. Team chat ou team chien ?",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐱",
+    "text": "Un chat retombe presque toujours sur ses pattes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un chat retombe presque toujours sur ses pattes.",
+   "voice_r": "Vrai ! Grâce à son réflexe de redressement !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐶",
+    "text": "Les chiens voient en noir et blanc.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les chiens voient en noir et blanc.",
+   "voice_r": "Faux ! Ils voient le bleu et le jaune !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😺",
+    "text": "Le ronronnement du chat peut aider à se calmer.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le ronronnement du chat peut aider à se calmer.",
+   "voice_r": "Vrai ! Ça apaise !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐕",
+    "text": "La truffe d'un chien est unique, comme une empreinte digitale.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La truffe d'un chien est unique, comme une empreinte digitale.",
+   "voice_r": "Vrai ! Unique !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥛",
+    "text": "Le lait est bon pour les chats.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le lait est bon pour les chats.",
+   "voice_r": "Faux ! La plupart digèrent mal le lactose !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐶",
+    "text": "Un an de chien égale exactement sept ans humains.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Un an de chien égale exactement sept ans humains.",
+   "voice_r": "Faux ! C'est plus compliqué !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐱",
+    "text": "Les chats dorment environ quinze heures par jour.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les chats dorment environ quinze heures par jour.",
+   "voice_r": "Vrai ! De douze à seize heures !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👃",
+    "text": "Le flair du chien est des milliers de fois meilleur que le nôtre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le flair du chien est des milliers de fois meilleur que le nôtre.",
+   "voice_r": "Vrai ! Des milliers de fois !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐈",
+    "text": "Les chats ne sentent pas le goût sucré.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les chats ne sentent pas le goût sucré.",
+   "voice_r": "Vrai ! Ils n'ont pas le récepteur !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐕",
+    "text": "Le chien transpire surtout par la langue.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le chien transpire surtout par la langue.",
+   "voice_r": "Faux ! Il halète, mais transpire par les coussinets !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
