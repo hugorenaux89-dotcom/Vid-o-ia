@@ -1,0 +1,161 @@
+{
+ "title": "DICTONS",
+ "logo": "🌦️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌦️",
+   "🌱",
+   "❄️",
+   "🌞",
+   "📜"
+  ]
+ },
+ "accroche_screen": "COMPLÈTE\nCES 10 DICTONS !",
+ "accroche_voice": "Dix dictons populaires à compléter. Tu les connais ?",
+ "default_qtext": "COMPLÈTE\nLE DICTON !",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "En avril,\nne te découvre\npas d'un…",
+    "reveal_emoji": "🧵",
+    "size": 72
+   },
+   "short": "Fil",
+   "big": "FIL",
+   "voice_q": "En avril, ne te découvre pas d'un…",
+   "voice_r": "Fil ! En mai, fais ce qu'il te plaît !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Noël au balcon,\nPâques au…",
+    "reveal_emoji": "🔥",
+    "size": 72
+   },
+   "short": "Tison",
+   "big": "TISON",
+   "voice_q": "Noël au balcon, Pâques au…",
+   "voice_r": "Tison !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Une hirondelle\nne fait pas\nle…",
+    "reveal_emoji": "🌸",
+    "size": 72
+   },
+   "short": "Printemps",
+   "big": "PRINTEMPS",
+   "voice_q": "Une hirondelle ne fait pas le…",
+   "voice_r": "Printemps ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Pluie du matin\nn'arrête pas\nle…",
+    "reveal_emoji": "🚶",
+    "size": 72
+   },
+   "short": "Pèlerin",
+   "big": "PÈLERIN",
+   "voice_q": "Pluie du matin n'arrête pas le…",
+   "voice_r": "Pèlerin !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Qui sème le vent\nrécolte la…",
+    "reveal_emoji": "🌪️",
+    "size": 72
+   },
+   "short": "Tempête",
+   "big": "TEMPÊTE",
+   "voice_q": "Qui sème le vent récolte la…",
+   "voice_r": "Tempête !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Mieux vaut\ntard que…",
+    "reveal_emoji": "⏰",
+    "size": 72
+   },
+   "short": "Jamais",
+   "big": "JAMAIS",
+   "voice_q": "Mieux vaut tard que…",
+   "voice_r": "Jamais ! Bravo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "L'habit ne fait\npas le…",
+    "reveal_emoji": "⛪",
+    "size": 72
+   },
+   "short": "Moine",
+   "big": "MOINE",
+   "voice_q": "L'habit ne fait pas le…",
+   "voice_r": "Moine !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Qui va à la chasse\nperd sa…",
+    "reveal_emoji": "🪑",
+    "size": 72
+   },
+   "short": "Place",
+   "big": "PLACE",
+   "voice_q": "Qui va à la chasse perd sa…",
+   "voice_r": "Place !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Les chiens\nne font pas\ndes…",
+    "reveal_emoji": "🐱",
+    "size": 72
+   },
+   "short": "Chats",
+   "big": "CHATS",
+   "voice_q": "Les chiens ne font pas des…",
+   "voice_r": "Chats !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Rien ne sert\nde courir, il faut\npartir à…",
+    "reveal_emoji": "🐢",
+    "size": 72
+   },
+   "short": "Point",
+   "big": "POINT",
+   "voice_q": "Le dernier ! Rien ne sert de courir, il faut partir à…",
+   "voice_r": "Point !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

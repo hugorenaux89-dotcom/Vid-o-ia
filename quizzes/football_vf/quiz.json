@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "⚽",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "⚽",
+   "🥅",
+   "🏟️",
+   "🏆",
+   "👟"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLE FOOTBALL !",
+ "accroche_voice": "Vrai ou faux, spécial foot. Coup d'envoi !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⚽",
+    "text": "Une équipe de foot compte onze joueurs sur le terrain.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une équipe de foot compte onze joueurs sur le terrain.",
+   "voice_r": "Vrai ! Gardien compris !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⏱️",
+    "text": "Un match dure quatre-vingt-dix minutes, hors arrêts de jeu.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un match dure quatre-vingt-dix minutes, hors arrêts de jeu.",
+   "voice_r": "Vrai ! Deux mi-temps de quarante-cinq !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🟥",
+    "text": "Un carton jaune signifie l'exclusion.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Un carton jaune signifie l'exclusion.",
+   "voice_r": "Faux ! C'est le carton rouge !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏆",
+    "text": "La France a gagné deux Coupes du monde.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La France a gagné deux Coupes du monde.",
+   "voice_r": "Vrai ! En quatre-vingt-dix-huit et deux mille dix-huit !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧤",
+    "text": "Le gardien peut prendre le ballon à la main partout sur le terrain.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le gardien peut prendre le ballon à la main partout sur le terrain.",
+   "voice_r": "Faux ! Seulement dans sa surface !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇷",
+    "text": "Le Brésil a gagné cinq Coupes du monde.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le Brésil a gagné cinq Coupes du monde.",
+   "voice_r": "Vrai ! C'est le record !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥅",
+    "text": "Un penalty se tire à onze mètres du but.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un penalty se tire à onze mètres du but.",
+   "voice_r": "Vrai ! Onze mètres !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "La première Coupe du monde a eu lieu en Uruguay.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La première Coupe du monde a eu lieu en Uruguay.",
+   "voice_r": "Vrai ! En mille neuf cent trente !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🚩",
+    "text": "Un hors-jeu peut être sifflé sur une touche.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Un hors-jeu peut être sifflé sur une touche.",
+   "voice_r": "Faux ! Pas de hors-jeu sur une touche !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⚽",
+    "text": "Le ballon officiel pèse plus d'un kilo.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le ballon officiel pèse plus d'un kilo.",
+   "voice_r": "Faux ! Environ quatre cent cinquante grammes !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

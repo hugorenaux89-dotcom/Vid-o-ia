@@ -1,0 +1,221 @@
+{
+ "title": "CRIS DES ANIMAUX",
+ "logo": "🦁",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦁",
+   "🐘",
+   "🐸",
+   "🐍",
+   "🦉"
+  ]
+ },
+ "accroche_screen": "QUEL ANIMAL\nFAIT CE CRI ?",
+ "accroche_voice": "Dix questions sur les cris des animaux. Tends l'oreille !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐱",
+    "prompt": "Le chat...",
+    "options": [
+     "aboie",
+     "miaule",
+     "hennit",
+     "brait"
+    ],
+    "answer": 1
+   },
+   "short": "Miaule",
+   "big": "B. MIAULE",
+   "voice_q": "Le chat...",
+   "voice_r": "Il miaule ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐴",
+    "prompt": "Le cheval...",
+    "options": [
+     "hennit",
+     "mugit",
+     "bêle",
+     "barrit"
+    ],
+    "answer": 0
+   },
+   "short": "Hennit",
+   "big": "A. HENNIT",
+   "voice_q": "Le cheval...",
+   "voice_r": "Il hennit !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐑",
+    "prompt": "Le mouton...",
+    "options": [
+     "bêle",
+     "meugle",
+     "glousse",
+     "rugit"
+    ],
+    "answer": 0
+   },
+   "short": "Bêle",
+   "big": "A. BÊLE",
+   "voice_q": "Le mouton...",
+   "voice_r": "Il bêle ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦁",
+    "prompt": "Le lion...",
+    "options": [
+     "rugit",
+     "barrit",
+     "brame",
+     "jappe"
+    ],
+    "answer": 0
+   },
+   "short": "Rugit",
+   "big": "A. RUGIT",
+   "voice_q": "Le lion...",
+   "voice_r": "Il rugit !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐘",
+    "prompt": "L'éléphant...",
+    "options": [
+     "rugit",
+     "barrit",
+     "beugle",
+     "siffle"
+    ],
+    "answer": 1
+   },
+   "short": "Barrit",
+   "big": "B. BARRIT",
+   "voice_q": "L'éléphant...",
+   "voice_r": "Il barrit !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐍",
+    "prompt": "Le serpent...",
+    "options": [
+     "siffle",
+     "coasse",
+     "croasse",
+     "hulule"
+    ],
+    "answer": 0
+   },
+   "short": "Siffle",
+   "big": "A. SIFFLE",
+   "voice_q": "Le serpent...",
+   "voice_r": "Il siffle ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐸",
+    "prompt": "La grenouille...",
+    "options": [
+     "croasse",
+     "coasse",
+     "caquette",
+     "glapit"
+    ],
+    "answer": 1
+   },
+   "short": "Coasse",
+   "big": "B. COASSE",
+   "voice_q": "La grenouille...",
+   "voice_r": "Elle coasse !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐦",
+    "prompt": "Le corbeau...",
+    "options": [
+     "coasse",
+     "croasse",
+     "roucoule",
+     "piaille"
+    ],
+    "answer": 1
+   },
+   "short": "Croasse",
+   "big": "B. CROASSE",
+   "voice_q": "Le corbeau...",
+   "voice_r": "Il croasse !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦌",
+    "prompt": "Le cerf...",
+    "options": [
+     "brame",
+     "barrit",
+     "bêle",
+     "grogne"
+    ],
+    "answer": 0
+   },
+   "short": "Brame",
+   "big": "A. BRAME",
+   "voice_q": "Le cerf...",
+   "voice_r": "Il brame !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐄",
+    "prompt": "La vache...",
+    "options": [
+     "meugle",
+     "bêle",
+     "brait",
+     "hennit"
+    ],
+    "answer": 0
+   },
+   "short": "Meugle",
+   "big": "A. MEUGLE",
+   "voice_q": "La vache...",
+   "voice_r": "Elle meugle !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

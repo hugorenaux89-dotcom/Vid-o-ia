@@ -1,0 +1,221 @@
+{
+ "title": "BÉBÉS ANIMAUX",
+ "logo": "🐣",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐣",
+   "🐥",
+   "🐻",
+   "🐴",
+   "🐰"
+  ]
+ },
+ "accroche_screen": "COMMENT S'APPELLENT\nLES BÉBÉS ?",
+ "accroche_voice": "Dix questions sur les bébés des animaux. Trop mignon !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐴",
+    "prompt": "Comment s'appelle le petit du cheval ?",
+    "options": [
+     "Le poulain",
+     "Le veau",
+     "L'agneau",
+     "Le chevreau"
+    ],
+    "answer": 0
+   },
+   "short": "Poulain",
+   "big": "A. LE POULAIN",
+   "voice_q": "Comment s'appelle le petit du cheval ?",
+   "voice_r": "Le poulain ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐑",
+    "prompt": "Comment s'appelle le petit de la brebis ?",
+    "options": [
+     "Le cabri",
+     "L'agneau",
+     "Le marcassin",
+     "Le faon"
+    ],
+    "answer": 1
+   },
+   "short": "Agneau",
+   "big": "B. L'AGNEAU",
+   "voice_q": "Comment s'appelle le petit de la brebis ?",
+   "voice_r": "L'agneau !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐄",
+    "prompt": "Comment s'appelle le petit de la vache ?",
+    "options": [
+     "Le veau",
+     "Le poulain",
+     "Le porcelet",
+     "Le lapereau"
+    ],
+    "answer": 0
+   },
+   "short": "Veau",
+   "big": "A. LE VEAU",
+   "voice_q": "Comment s'appelle le petit de la vache ?",
+   "voice_r": "Le veau ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦌",
+    "prompt": "Comment s'appelle le petit de la biche ?",
+    "options": [
+     "Le faon",
+     "Le louveteau",
+     "Le renardeau",
+     "Le chevreau"
+    ],
+    "answer": 0
+   },
+   "short": "Faon",
+   "big": "A. LE FAON",
+   "voice_q": "Comment s'appelle le petit de la biche ?",
+   "voice_r": "Le faon !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐗",
+    "prompt": "Comment s'appelle le petit du sanglier ?",
+    "options": [
+     "Le porcelet",
+     "Le marcassin",
+     "Le goret",
+     "Le lionceau"
+    ],
+    "answer": 1
+   },
+   "short": "Marcassin",
+   "big": "B. LE MARCASSIN",
+   "voice_q": "Comment s'appelle le petit du sanglier ?",
+   "voice_r": "Le marcassin !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐐",
+    "prompt": "Comment s'appelle le petit de la chèvre ?",
+    "options": [
+     "Le chevreau",
+     "L'ânon",
+     "Le veau",
+     "L'agneau"
+    ],
+    "answer": 0
+   },
+   "short": "Chevreau",
+   "big": "A. LE CHEVREAU",
+   "voice_q": "Comment s'appelle le petit de la chèvre ?",
+   "voice_r": "Le chevreau ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐸",
+    "prompt": "Comment s'appelle le petit de la grenouille ?",
+    "options": [
+     "La larve",
+     "Le têtard",
+     "L'alevin",
+     "La chenille"
+    ],
+    "answer": 1
+   },
+   "short": "Têtard",
+   "big": "B. LE TÊTARD",
+   "voice_q": "Comment s'appelle le petit de la grenouille ?",
+   "voice_r": "Le têtard !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦅",
+    "prompt": "Comment s'appelle le petit de l'aigle ?",
+    "options": [
+     "L'aiglon",
+     "Le poussin",
+     "Le caneton",
+     "Le pigeonneau"
+    ],
+    "answer": 0
+   },
+   "short": "Aiglon",
+   "big": "A. L'AIGLON",
+   "voice_q": "Comment s'appelle le petit de l'aigle ?",
+   "voice_r": "L'aiglon !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐟",
+    "prompt": "Comment s'appelle un bébé poisson ?",
+    "options": [
+     "Le têtard",
+     "L'alevin",
+     "Le naissain",
+     "Le poisseau"
+    ],
+    "answer": 1
+   },
+   "short": "Alevin",
+   "big": "B. L'ALEVIN",
+   "voice_q": "Comment s'appelle un bébé poisson ?",
+   "voice_r": "L'alevin !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐇",
+    "prompt": "Comment s'appelle le petit du lièvre ?",
+    "options": [
+     "Le lapereau",
+     "Le levraut",
+     "Le lièvreau",
+     "Le lapin"
+    ],
+    "answer": 1
+   },
+   "short": "Levraut",
+   "big": "B. LE LEVRAUT",
+   "voice_q": "Comment s'appelle le petit du lièvre ?",
+   "voice_r": "Le levraut !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
