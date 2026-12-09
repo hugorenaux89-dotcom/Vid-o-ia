@@ -1,0 +1,221 @@
+{
+ "title": "QUIZ ART",
+ "logo": "🎨",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎨",
+   "🖼️",
+   "🖌️",
+   "🗿",
+   "🏛️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS D'ART :\nT'ES UN ARTISTE ?",
+ "accroche_voice": "Dix questions d'art. T'es un artiste ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🖼️",
+    "prompt": "Qui a peint la Joconde ?",
+    "options": [
+     "Michel-Ange",
+     "Léonard de Vinci",
+     "Raphaël",
+     "Picasso"
+    ],
+    "answer": 1
+   },
+   "short": "De Vinci",
+   "big": "B. LÉONARD DE VINCI",
+   "voice_q": "Qui a peint la Joconde ?",
+   "voice_r": "Léonard de Vinci ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏛️",
+    "prompt": "Dans quel musée est exposée la Joconde ?",
+    "options": [
+     "Le Louvre",
+     "Orsay",
+     "Le Prado",
+     "Les Offices"
+    ],
+    "answer": 0
+   },
+   "short": "Le Louvre",
+   "big": "A. LE LOUVRE",
+   "voice_q": "Dans quel musée est exposée la Joconde ?",
+   "voice_r": "Au Louvre !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌻",
+    "prompt": "Qui a peint « Les Tournesols » ?",
+    "options": [
+     "Monet",
+     "Van Gogh",
+     "Cézanne",
+     "Renoir"
+    ],
+    "answer": 1
+   },
+   "short": "Van Gogh",
+   "big": "B. VAN GOGH",
+   "voice_q": "Qui a peint « Les Tournesols » ?",
+   "voice_r": "Van Gogh ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎨",
+    "prompt": "Quelles sont les trois couleurs primaires en peinture ?",
+    "options": [
+     "Rouge, vert, bleu",
+     "Rouge, jaune, bleu",
+     "Noir, blanc, gris",
+     "Orange, violet, vert"
+    ],
+    "answer": 1
+   },
+   "short": "Rouge jaune",
+   "big": "B. ROUGE, JAUNE, BLEU",
+   "voice_q": "Quelles sont les trois couleurs primaires en peinture ?",
+   "voice_r": "Rouge, jaune et bleu !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌅",
+    "prompt": "Quel tableau de Monet a donné son nom à l'impressionnisme ?",
+    "options": [
+     "Les Nymphéas",
+     "Impression, soleil levant",
+     "La Pie",
+     "Les Coquelicots"
+    ],
+    "answer": 1
+   },
+   "short": "Impression",
+   "big": "B. IMPRESSION, SOLEIL LEVANT",
+   "voice_q": "Quel tableau de Monet a donné son nom à l'impressionnisme ?",
+   "voice_r": "Impression, soleil levant !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🟦",
+    "prompt": "Picasso est le créateur de quel mouvement ?",
+    "options": [
+     "Le surréalisme",
+     "Le cubisme",
+     "Le pop art",
+     "Le fauvisme"
+    ],
+    "answer": 1
+   },
+   "short": "Cubisme",
+   "big": "B. LE CUBISME",
+   "voice_q": "Picasso est le créateur de quel mouvement ?",
+   "voice_r": "Le cubisme ! Avec Braque ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛪",
+    "prompt": "Qui a peint le plafond de la chapelle Sixtine ?",
+    "options": [
+     "Raphaël",
+     "Michel-Ange",
+     "Botticelli",
+     "Le Caravage"
+    ],
+    "answer": 1
+   },
+   "short": "Michel-Ange",
+   "big": "B. MICHEL-ANGE",
+   "voice_q": "Qui a peint le plafond de la chapelle Sixtine ?",
+   "voice_r": "Michel-Ange !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕰️",
+    "prompt": "Qui a peint les montres molles ?",
+    "options": [
+     "Magritte",
+     "Dali",
+     "Miro",
+     "Picasso"
+    ],
+    "answer": 1
+   },
+   "short": "Dali",
+   "big": "B. DALI",
+   "voice_q": "Qui a peint les montres molles ?",
+   "voice_r": "Salvador Dali !",
+   "source": "La Persistance de la mémoire.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗿",
+    "prompt": "Qui a sculpté « Le Penseur » ?",
+    "options": [
+     "Rodin",
+     "Camille Claudel",
+     "Giacometti",
+     "Bernini"
+    ],
+    "answer": 0
+   },
+   "short": "Rodin",
+   "big": "A. RODIN",
+   "voice_q": "Qui a sculpté « Le Penseur » ?",
+   "voice_r": "Auguste Rodin !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👂",
+    "prompt": "Quel peintre s'est coupé une partie de l'oreille ?",
+    "options": [
+     "Gauguin",
+     "Van Gogh",
+     "Munch",
+     "Matisse"
+    ],
+    "answer": 1
+   },
+   "short": "Van Gogh",
+   "big": "B. VAN GOGH",
+   "voice_q": "Quel peintre s'est coupé une partie de l'oreille ?",
+   "voice_r": "Van Gogh !",
+   "source": "1888.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "JEUX",
+ "logo": "🎲",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎲",
+   "♟️",
+   "🃏",
+   "🧩",
+   "🎯"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS SUR\nLES JEUX DE SOCIÉTÉ !",
+ "accroche_voice": "Dix questions sur les jeux de société. À toi de jouer !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎲",
+    "prompt": "Combien de faces a un dé classique ?",
+    "options": [
+     "Quatre",
+     "Six",
+     "Huit",
+     "Douze"
+    ],
+    "answer": 1
+   },
+   "short": "Six",
+   "big": "B. SIX",
+   "voice_q": "Combien de faces a un dé classique ?",
+   "voice_r": "Six ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "♟️",
+    "prompt": "Aux échecs, quelle pièce ne se déplace qu'en L ?",
+    "options": [
+     "Le fou",
+     "La tour",
+     "Le cavalier",
+     "La dame"
+    ],
+    "answer": 2
+   },
+   "short": "Le cavalier",
+   "big": "C. LE CAVALIER",
+   "voice_q": "Aux échecs, quelle pièce ne se déplace qu'en L ?",
+   "voice_r": "Le cavalier !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🃏",
+    "prompt": "Combien de cartes dans un jeu classique sans jokers ?",
+    "options": [
+     "Trente-deux",
+     "Cinquante-deux",
+     "Cinquante-quatre",
+     "Soixante"
+    ],
+    "answer": 1
+   },
+   "short": "52",
+   "big": "B. CINQUANTE-DEUX",
+   "voice_q": "Combien de cartes dans un jeu classique sans jokers ?",
+   "voice_r": "Cinquante-deux ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "♟️",
+    "prompt": "Combien de cases sur un échiquier ?",
+    "options": [
+     "Quarante-neuf",
+     "Soixante-quatre",
+     "Quatre-vingt-un",
+     "Cent"
+    ],
+    "answer": 1
+   },
+   "short": "64",
+   "big": "B. SOIXANTE-QUATRE",
+   "voice_q": "Combien de cases sur un échiquier ?",
+   "voice_r": "Soixante-quatre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔤",
+    "prompt": "Au Scrabble, combien vaut la lettre Z ?",
+    "options": [
+     "Cinq points",
+     "Huit points",
+     "Dix points",
+     "Douze points"
+    ],
+    "answer": 2
+   },
+   "short": "10 points",
+   "big": "C. DIX POINTS",
+   "voice_q": "Au Scrabble, combien vaut la lettre Z ?",
+   "voice_r": "Dix points !",
+   "source": "Version française.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚫",
+    "prompt": "Combien de pions chaque joueur a-t-il aux dames, sur un damier de cent cases ?",
+    "options": [
+     "Douze",
+     "Quinze",
+     "Vingt",
+     "Vingt-quatre"
+    ],
+    "answer": 2
+   },
+   "short": "Vingt",
+   "big": "C. VINGT",
+   "voice_q": "Combien de pions chaque joueur a-t-il aux dames, sur un damier de cent cases ?",
+   "voice_r": "Vingt ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👑",
+    "prompt": "Aux échecs, comment s'appelle la fin de partie gagnante ?",
+    "options": [
+     "Le pat",
+     "L'échec et mat",
+     "Le roque",
+     "La promotion"
+    ],
+    "answer": 1
+   },
+   "short": "Échec et mat",
+   "big": "B. L'ÉCHEC ET MAT",
+   "voice_q": "Aux échecs, comment s'appelle la fin de partie gagnante ?",
+   "voice_r": "Échec et mat !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎯",
+    "prompt": "Combien vaut le centre d'une cible de fléchettes ?",
+    "options": [
+     "Vingt-cinq",
+     "Cinquante",
+     "Soixante",
+     "Cent"
+    ],
+    "answer": 1
+   },
+   "short": "50",
+   "big": "B. CINQUANTE",
+   "voice_q": "Combien vaut le centre d'une cible de fléchettes ?",
+   "voice_r": "Cinquante !",
+   "source": "Bullseye.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧩",
+    "prompt": "Combien de faces a un Rubik's Cube ?",
+    "options": [
+     "Quatre",
+     "Six",
+     "Huit",
+     "Neuf"
+    ],
+    "answer": 1
+   },
+   "short": "Six",
+   "big": "B. SIX",
+   "voice_q": "Combien de faces a un Rubik's Cube ?",
+   "voice_r": "Six faces !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "♟️",
+    "prompt": "Aux échecs, quelle pièce peut faire le roque avec le roi ?",
+    "options": [
+     "Le fou",
+     "Le cavalier",
+     "La tour",
+     "La dame"
+    ],
+    "answer": 2
+   },
+   "short": "La tour",
+   "big": "C. LA TOUR",
+   "voice_q": "Aux échecs, quelle pièce peut faire le roque avec le roi ?",
+   "voice_r": "La tour !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

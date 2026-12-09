@@ -1,0 +1,137 @@
+{
+ "title": "QUIZ FILMS",
+ "logo": "🍿",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🍿",
+   "🎬",
+   "🎥",
+   "⭐",
+   "🎞️"
+  ]
+ },
+ "accroche_screen": "10 FILMS EN EMOJIS :\nLE RETOUR !",
+ "accroche_voice": "Dix films en émojis, le retour ! Tu les trouves ?",
+ "default_qtext": "QUEL EST\nCE FILM ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👽📞🏠"
+   },
+   "short": "E.T.",
+   "big": "E.T.",
+   "voice_r": "E.T. ! Téléphone maison ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦈🏖️😱"
+   },
+   "short": "Les Dents mer",
+   "big": "LES DENTS\nDE LA MER",
+   "voice_r": "Les Dents de la mer !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🕷️🧑🏙️"
+   },
+   "short": "Spider-Man",
+   "big": "SPIDER-MAN",
+   "voice_r": "Spider-Man ! Bien joué !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧙💍🌋"
+   },
+   "short": "Seigneur",
+   "big": "LE SEIGNEUR\nDES ANNEAUX",
+   "voice_r": "Le Seigneur des anneaux !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👻🚫🔫"
+   },
+   "short": "Ghostbusters",
+   "big": "SOS FANTÔMES",
+   "voice_r": "SOS Fantômes !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦍🏙️✈️"
+   },
+   "short": "King Kong",
+   "big": "KING KONG",
+   "voice_r": "King Kong ! Bravo !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚗⏰⚡"
+   },
+   "short": "Retour futur",
+   "big": "RETOUR\nVERS LE FUTUR",
+   "voice_r": "Retour vers le futur !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍫🏭🎩"
+   },
+   "short": "Charlie",
+   "big": "CHARLIE ET LA\nCHOCOLATERIE",
+   "voice_r": "Charlie et la Chocolaterie !",
+   "voice_q": "Et celle-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧑‍🚀🌽🕳️⏳"
+   },
+   "short": "Interstellar",
+   "big": "INTERSTELLAR",
+   "voice_r": "Interstellar !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🃏🦇🌃"
+   },
+   "short": "Dark Knight",
+   "big": "THE DARK\nKNIGHT",
+   "voice_r": "The Dark Knight !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

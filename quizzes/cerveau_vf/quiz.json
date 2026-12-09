@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🧠",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧠",
+   "💭",
+   "😴",
+   "💡",
+   "🤯"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nTON CERVEAU !",
+ "accroche_voice": "Vrai ou faux, spécial cerveau. Ça va chauffer !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😴",
+    "text": "On rêve toutes les nuits, même sans s'en souvenir.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On rêve toutes les nuits, même sans s'en souvenir.",
+   "voice_r": "Vrai ! Toutes les nuits !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧠",
+    "text": "Le cerveau est composé à environ soixante-quinze pour cent d'eau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le cerveau est composé à environ soixante-quinze pour cent d'eau.",
+   "voice_r": "Vrai ! Environ trois quarts !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎵",
+    "text": "Écouter Mozart rend plus intelligent.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Écouter Mozart rend plus intelligent.",
+   "voice_r": "Faux ! L'effet Mozart est un mythe !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🙃",
+    "text": "Les yeux voient le monde à l'envers, le cerveau le remet à l'endroit.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les yeux voient le monde à l'envers, le cerveau le remet à l'endroit.",
+   "voice_r": "Vrai ! Le cerveau corrige !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥶",
+    "text": "Manger une glace trop vite peut donner mal à la tête.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Manger une glace trop vite peut donner mal à la tête.",
+   "voice_r": "Vrai ! Le « brain freeze » !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👶",
+    "text": "On ne peut pas se chatouiller soi-même.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On ne peut pas se chatouiller soi-même.",
+   "voice_r": "Vrai ! Le cerveau anticipe le geste !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐠",
+    "text": "On a moins d'attention qu'un poisson rouge.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "On a moins d'attention qu'un poisson rouge.",
+   "voice_r": "Faux ! Cette étude n'existe pas !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😂",
+    "text": "Le rire est contagieux.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le rire est contagieux.",
+   "voice_r": "Vrai ! Très contagieux !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🫥",
+    "text": "Les gauchers utilisent seulement le cerveau droit.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les gauchers utilisent seulement le cerveau droit.",
+   "voice_r": "Faux ! On utilise les deux côtés !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💤",
+    "text": "Le cerveau se nettoie pendant le sommeil.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le cerveau se nettoie pendant le sommeil.",
+   "voice_r": "Vrai ! Le système glymphatique !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
