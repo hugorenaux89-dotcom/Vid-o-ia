@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "👨‍🍳",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "👨‍🍳",
+   "🍳",
+   "🥘",
+   "🧂",
+   "🔪"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nEN CUISINE !",
+ "accroche_voice": "Vrai ou faux, en cuisine. À tes fourneaux !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧂",
+    "text": "Le sel fait bouillir l'eau plus vite.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le sel fait bouillir l'eau plus vite.",
+   "voice_r": "Faux ! Ça la fait même bouillir un poil plus tard !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥚",
+    "text": "Un œuf frais coule dans l'eau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un œuf frais coule dans l'eau.",
+   "voice_r": "Vrai ! Un œuf vieux flotte !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧅",
+    "text": "Couper un oignon fait pleurer à cause d'un gaz.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Couper un oignon fait pleurer à cause d'un gaz.",
+   "voice_r": "Vrai ! Un gaz soufré !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍝",
+    "text": "Il faut mettre de l'huile dans l'eau des pâtes pour qu'elles ne collent pas.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Il faut mettre de l'huile dans l'eau des pâtes pour qu'elles ne collent pas.",
+   "voice_r": "Faux ! Il faut surtout remuer !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍯",
+    "text": "Le miel cristallise avec le temps.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le miel cristallise avec le temps.",
+   "voice_r": "Vrai ! C'est normal !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍅",
+    "text": "Le ketchup était vendu comme médicament au dix-neuvième siècle.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le ketchup était vendu comme médicament au dix-neuvième siècle.",
+   "voice_r": "Vrai ! Aux États-Unis !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧀",
+    "text": "Le gruyère français a des trous.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le gruyère français a des trous.",
+   "voice_r": "Vrai ! Le français, oui !",
+   "source": "Le gruyère suisse n'en a quasiment pas.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌶️",
+    "text": "Boire de l'eau calme le piquant du piment.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Boire de l'eau calme le piquant du piment.",
+   "voice_r": "Faux ! Le lait est bien plus efficace !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥔",
+    "text": "La pomme de terre vient d'Amérique du Sud.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La pomme de terre vient d'Amérique du Sud.",
+   "voice_r": "Vrai ! Des Andes !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍞",
+    "text": "La baguette doit peser environ deux cent cinquante grammes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La baguette doit peser environ deux cent cinquante grammes.",
+   "voice_r": "Vrai ! Environ deux cent cinquante grammes !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "ROME ANTIQUE",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "⚔️",
+   "🛡️",
+   "🏟️",
+   "🍇"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS SUR\nLA ROME ANTIQUE !",
+ "accroche_voice": "Dix questions sur la Rome antique. Ave !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐺",
+    "prompt": "Quel animal a nourri Romulus et Rémus ?",
+    "options": [
+     "Une ourse",
+     "Une louve",
+     "Une chèvre",
+     "Une lionne"
+    ],
+    "answer": 1
+   },
+   "short": "Une louve",
+   "big": "B. UNE LOUVE",
+   "voice_q": "Quel animal a nourri Romulus et Rémus ?",
+   "voice_r": "Une louve ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏟️",
+    "prompt": "Où combattaient les gladiateurs à Rome ?",
+    "options": [
+     "Au Panthéon",
+     "Au Colisée",
+     "Au Forum",
+     "Aux thermes"
+    ],
+    "answer": 1
+   },
+   "short": "Colisée",
+   "big": "B. AU COLISÉE",
+   "voice_q": "Où combattaient les gladiateurs à Rome ?",
+   "voice_r": "Au Colisée !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔢",
+    "prompt": "Comment écrit-on dix en chiffres romains ?",
+    "options": [
+     "V",
+     "X",
+     "L",
+     "C"
+    ],
+    "answer": 1
+   },
+   "short": "X",
+   "big": "B. X",
+   "voice_q": "Comment écrit-on dix en chiffres romains ?",
+   "voice_r": "X ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛁",
+    "prompt": "Comment s'appelaient les bains publics romains ?",
+    "options": [
+     "Les thermes",
+     "Les arènes",
+     "Les aqueducs",
+     "Les villas"
+    ],
+    "answer": 0
+   },
+   "short": "Thermes",
+   "big": "A. LES THERMES",
+   "voice_q": "Comment s'appelaient les bains publics romains ?",
+   "voice_r": "Les thermes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌋",
+    "prompt": "Quelle ville a été ensevelie par le Vésuve ?",
+    "options": [
+     "Naples",
+     "Pompéi",
+     "Ostie",
+     "Capoue"
+    ],
+    "answer": 1
+   },
+   "short": "Pompéi",
+   "big": "B. POMPÉI",
+   "voice_q": "Quelle ville a été ensevelie par le Vésuve ?",
+   "voice_r": "Pompéi !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💧",
+    "prompt": "Quel ouvrage transportait l'eau vers les villes ?",
+    "options": [
+     "Le pont-levis",
+     "L'aqueduc",
+     "Le moulin",
+     "Le canal"
+    ],
+    "answer": 1
+   },
+   "short": "Aqueduc",
+   "big": "B. L'AQUEDUC",
+   "voice_q": "Quel ouvrage transportait l'eau vers les villes ?",
+   "voice_r": "L'aqueduc ! Comme le pont du Gard !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔢",
+    "prompt": "Quel nombre représente la lettre M en chiffres romains ?",
+    "options": [
+     "Cent",
+     "Cinq cents",
+     "Mille",
+     "Dix mille"
+    ],
+    "answer": 2
+   },
+   "short": "1 000",
+   "big": "C. MILLE",
+   "voice_q": "Quel nombre représente la lettre M en chiffres romains ?",
+   "voice_r": "Mille !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👑",
+    "prompt": "Qui fut le premier empereur romain ?",
+    "options": [
+     "Jules César",
+     "Auguste",
+     "Néron",
+     "Trajan"
+    ],
+    "answer": 1
+   },
+   "short": "Auguste",
+   "big": "B. AUGUSTE",
+   "voice_q": "Qui fut le premier empereur romain ?",
+   "voice_r": "Auguste ! Pas César !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗺️",
+    "prompt": "Comment les Romains appelaient-ils la France ?",
+    "options": [
+     "La Germanie",
+     "La Gaule",
+     "L'Hispanie",
+     "La Bretagne"
+    ],
+    "answer": 1
+   },
+   "short": "La Gaule",
+   "big": "B. LA GAULE",
+   "voice_q": "Comment les Romains appelaient-ils la France ?",
+   "voice_r": "La Gaule !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧱",
+    "prompt": "Quel mur les Romains ont-ils construit en Grande-Bretagne ?",
+    "options": [
+     "Le mur d'Hadrien",
+     "Le mur de Trajan",
+     "Le mur de César",
+     "Le limes du Rhin"
+    ],
+    "answer": 0
+   },
+   "short": "Hadrien",
+   "big": "A. LE MUR D'HADRIEN",
+   "voice_q": "Quel mur les Romains ont-ils construit en Grande-Bretagne ?",
+   "voice_r": "Le mur d'Hadrien !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

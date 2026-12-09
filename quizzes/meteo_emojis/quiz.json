@@ -1,0 +1,137 @@
+{
+ "title": "MÉTÉO EN EMOJIS",
+ "logo": "⛅",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "⛅",
+   "🌧️",
+   "❄️",
+   "🌈",
+   "⚡"
+  ]
+ },
+ "accroche_screen": "10 MOTS MÉTÉO\nEN EMOJIS !",
+ "accroche_voice": "Dix mots de la météo en émojis. Sors ton parapluie !",
+ "default_qtext": "QUEL EST\nCE MOT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "☀️🌧️🌈"
+   },
+   "short": "Arc-en-ciel",
+   "big": "ARC-EN-CIEL",
+   "voice_r": "Arc-en-ciel ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⚡🔊"
+   },
+   "short": "Orage",
+   "big": "ORAGE",
+   "voice_r": "Un orage !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "❄️⛄"
+   },
+   "short": "Neige",
+   "big": "NEIGE",
+   "voice_r": "La neige ! Bien joué !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌫️🚗"
+   },
+   "short": "Brouillard",
+   "big": "BROUILLARD",
+   "voice_r": "Le brouillard !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧊🌧️"
+   },
+   "short": "Grêle",
+   "big": "GRÊLE",
+   "voice_r": "La grêle !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌪️🏠"
+   },
+   "short": "Tornade",
+   "big": "TORNADE",
+   "voice_r": "Une tornade ! Bravo !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌡️🔥🥵"
+   },
+   "short": "Canicule",
+   "big": "CANICULE",
+   "voice_r": "La canicule !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧊🛣️🚗"
+   },
+   "short": "Verglas",
+   "big": "VERGLAS",
+   "voice_r": "Le verglas !",
+   "voice_q": "Allez !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌬️🍃"
+   },
+   "short": "Mistral",
+   "big": "MISTRAL",
+   "voice_r": "Le mistral !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌅🌈❄️🌌"
+   },
+   "short": "Aurore boréale",
+   "big": "AURORE\nBORÉALE",
+   "voice_r": "L'aurore boréale !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
