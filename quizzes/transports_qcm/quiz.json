@@ -1,0 +1,221 @@
+{
+ "title": "TRANSPORTS",
+ "logo": "🚄",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🚄",
+   "✈️",
+   "🚗",
+   "🚢",
+   "🚀"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES TRANSPORTS !",
+ "accroche_voice": "Dix questions sur les transports. Attache ta ceinture !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚄",
+    "prompt": "Que veut dire TGV ?",
+    "options": [
+     "Train à grande vitesse",
+     "Train général de voyage",
+     "Transport grande ville",
+     "Train grand voyageur"
+    ],
+    "answer": 0
+   },
+   "short": "Grande vitesse",
+   "big": "A. TRAIN À GRANDE VITESSE",
+   "voice_q": "Que veut dire TGV ?",
+   "voice_r": "Train à grande vitesse ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✈️",
+    "prompt": "Qui a fait le premier vol motorisé en avion ?",
+    "options": [
+     "Les frères Wright",
+     "Blériot",
+     "Lindbergh",
+     "Ader"
+    ],
+    "answer": 0
+   },
+   "short": "Frères Wright",
+   "big": "A. LES FRÈRES WRIGHT",
+   "voice_q": "Qui a fait le premier vol motorisé en avion ?",
+   "voice_r": "Les frères Wright ! Ou Clément Ader, selon les Français !",
+   "source": "1903 ; Ader 1890 discuté.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚗",
+    "prompt": "De quel côté roule-t-on au Royaume-Uni ?",
+    "options": [
+     "À droite",
+     "À gauche",
+     "Au milieu",
+     "Ça dépend"
+    ],
+    "answer": 1
+   },
+   "short": "À gauche",
+   "big": "B. À GAUCHE",
+   "voice_q": "De quel côté roule-t-on au Royaume-Uni ?",
+   "voice_r": "À gauche ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚢",
+    "prompt": "Quel paquebot célèbre a coulé en mille neuf cent douze ?",
+    "options": [
+     "Le Queen Mary",
+     "Le Titanic",
+     "Le Normandie",
+     "Le France"
+    ],
+    "answer": 1
+   },
+   "short": "Titanic",
+   "big": "B. LE TITANIC",
+   "voice_q": "Quel paquebot célèbre a coulé en mille neuf cent douze ?",
+   "voice_r": "Le Titanic !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛩️",
+    "prompt": "Qui a traversé la Manche en avion en premier ?",
+    "options": [
+     "Lindbergh",
+     "Louis Blériot",
+     "Roland Garros",
+     "Saint-Exupéry"
+    ],
+    "answer": 1
+   },
+   "short": "Blériot",
+   "big": "B. LOUIS BLÉRIOT",
+   "voice_q": "Qui a traversé la Manche en avion en premier ?",
+   "voice_r": "Louis Blériot ! En mille neuf cent neuf !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚇",
+    "prompt": "Dans quelle ville a été construit le premier métro ?",
+    "options": [
+     "Paris",
+     "Londres",
+     "New York",
+     "Berlin"
+    ],
+    "answer": 1
+   },
+   "short": "Londres",
+   "big": "B. LONDRES",
+   "voice_q": "Dans quelle ville a été construit le premier métro ?",
+   "voice_r": "Londres ! En mille huit cent soixante-trois !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚄",
+    "prompt": "Quel est le record de vitesse du TGV ?",
+    "options": [
+     "Trois cents kilomètres-heure",
+     "Quatre cents kilomètres-heure",
+     "Cinq cent soixante-quatorze kilomètres-heure",
+     "Sept cents kilomètres-heure"
+    ],
+    "answer": 2
+   },
+   "short": "574,8 km/h",
+   "big": "C. CINQ CENT SOIXANTE-QUATORZE KILOMÈTRES-HEURE",
+   "voice_q": "Quel est le record de vitesse du TGV ?",
+   "voice_r": "Cinq cent soixante-quatorze kilomètres-heure !",
+   "source": "2007.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌉",
+    "prompt": "Quel tunnel relie la France et l'Angleterre ?",
+    "options": [
+     "Le tunnel du Mont-Blanc",
+     "Le tunnel sous la Manche",
+     "Le tunnel du Fréjus",
+     "Le Gothard"
+    ],
+    "answer": 1
+   },
+   "short": "Sous la Manche",
+   "big": "B. LE TUNNEL SOUS LA MANCHE",
+   "voice_q": "Quel tunnel relie la France et l'Angleterre ?",
+   "voice_r": "Le tunnel sous la Manche !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✈️",
+    "prompt": "Quel avion supersonique franco-britannique a volé jusqu'en deux mille trois ?",
+    "options": [
+     "L'Airbus A380",
+     "Le Concorde",
+     "Le Caravelle",
+     "Le Mirage"
+    ],
+    "answer": 1
+   },
+   "short": "Concorde",
+   "big": "B. LE CONCORDE",
+   "voice_q": "Quel avion supersonique franco-britannique a volé jusqu'en deux mille trois ?",
+   "voice_r": "Le Concorde !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚀",
+    "prompt": "Quelle fusée européenne décolle de Guyane ?",
+    "options": [
+     "Saturn",
+     "Ariane",
+     "Falcon",
+     "Soyouz seulement"
+    ],
+    "answer": 1
+   },
+   "short": "Ariane",
+   "big": "B. ARIANE",
+   "voice_q": "Quelle fusée européenne décolle de Guyane ?",
+   "voice_r": "Ariane !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐦",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐦",
+   "🦜",
+   "🦅",
+   "🦉",
+   "🐧"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nSPÉCIAL OISEAUX !",
+ "accroche_voice": "Vrai ou faux, spécial oiseaux. Ça vole haut !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐧",
+    "text": "Le manchot est un oiseau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le manchot est un oiseau.",
+   "voice_r": "Vrai ! Un oiseau qui ne vole pas !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦜",
+    "text": "Certains perroquets peuvent vivre plus de cinquante ans.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certains perroquets peuvent vivre plus de cinquante ans.",
+   "voice_r": "Vrai ! Parfois plus de quatre-vingts !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦉",
+    "text": "Les chouettes voient très bien la nuit.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les chouettes voient très bien la nuit.",
+   "voice_r": "Vrai ! Elles chassent la nuit !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦢",
+    "text": "Tous les cygnes sont blancs.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Tous les cygnes sont blancs.",
+   "voice_r": "Faux ! Il existe des cygnes noirs !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐓",
+    "text": "La poule descend des dinosaures.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La poule descend des dinosaures.",
+   "voice_r": "Vrai ! Comme tous les oiseaux !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦅",
+    "text": "L'aigle peut voir une proie à plusieurs kilomètres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'aigle peut voir une proie à plusieurs kilomètres.",
+   "voice_r": "Vrai ! Jusqu'à trois kilomètres !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐦",
+    "text": "Les oiseaux ont des dents.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les oiseaux ont des dents.",
+   "voice_r": "Faux ! Aucun oiseau actuel !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦩",
+    "text": "Le flamant rose dort sur une patte.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le flamant rose dort sur une patte.",
+   "voice_r": "Vrai ! Pour garder sa chaleur !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🕊️",
+    "text": "Les pigeons voyageurs retrouvent leur maison à des centaines de kilomètres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les pigeons voyageurs retrouvent leur maison à des centaines de kilomètres.",
+   "voice_r": "Vrai ! Des centaines !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐤",
+    "text": "L'autruche cache sa tête dans le sable quand elle a peur.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "L'autruche cache sa tête dans le sable quand elle a peur.",
+   "voice_r": "Faux ! C'est un mythe !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

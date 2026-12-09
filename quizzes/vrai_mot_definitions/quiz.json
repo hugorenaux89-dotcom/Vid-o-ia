@@ -1,0 +1,161 @@
+{
+ "title": "DÉFINITIONS",
+ "logo": "📖",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📖",
+   "🔤",
+   "🤓",
+   "💡",
+   "✍️"
+  ]
+ },
+ "accroche_screen": "DEVINE LE MOT\nGRÂCE À SA DÉFINITION !",
+ "accroche_voice": "Devine le mot grâce à sa définition. Dix mots !",
+ "default_qtext": "QUEL EST\nCE MOT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "Personne qui écrit des livres.",
+    "reveal_emoji": "✍️",
+    "size": 58
+   },
+   "short": "Écrivain",
+   "big": "ÉCRIVAIN",
+   "voice_q": "Personne qui écrit des livres.",
+   "voice_r": "Écrivain ! Ou auteur ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Grande étendue d'eau salée.",
+    "reveal_emoji": "🌊",
+    "size": 58
+   },
+   "short": "Mer",
+   "big": "LA MER",
+   "voice_q": "Grande étendue d'eau salée.",
+   "voice_r": "La mer ! Ou l'océan !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Peur des araignées.",
+    "reveal_emoji": "🕷️",
+    "size": 58
+   },
+   "short": "Arachnophobie",
+   "big": "ARACHNOPHOBIE",
+   "voice_q": "Comment s'appelle la peur des araignées ?",
+   "voice_r": "Arachnophobie ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Animal qui mange de tout.",
+    "reveal_emoji": "🐻",
+    "size": 58
+   },
+   "short": "Omnivore",
+   "big": "OMNIVORE",
+   "voice_q": "Un animal qui mange de tout est...",
+   "voice_r": "Omnivore !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Mot qui se lit pareil dans les deux sens.",
+    "reveal_emoji": "🔁",
+    "size": 58
+   },
+   "short": "Palindrome",
+   "big": "PALINDROME",
+   "voice_q": "Un mot qui se lit pareil dans les deux sens.",
+   "voice_r": "Palindrome ! Comme kayak !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Peur d'être enfermé.",
+    "reveal_emoji": "🚪",
+    "size": 58
+   },
+   "short": "Claustrophobie",
+   "big": "CLAUSTROPHOBIE",
+   "voice_q": "La peur d'être enfermé.",
+   "voice_r": "Claustrophobie ! Bravo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Qui vit la nuit.",
+    "reveal_emoji": "🦉",
+    "size": 58
+   },
+   "short": "Nocturne",
+   "big": "NOCTURNE",
+   "voice_q": "Un animal qui vit la nuit est...",
+   "voice_r": "Nocturne !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Science qui étudie les tremblements de terre.",
+    "reveal_emoji": "🌍",
+    "size": 58
+   },
+   "short": "Sismologie",
+   "big": "SISMOLOGIE",
+   "voice_q": "La science des tremblements de terre.",
+   "voice_r": "Sismologie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Mot de sens contraire.",
+    "reveal_emoji": "↔️",
+    "size": 58
+   },
+   "short": "Antonyme",
+   "big": "ANTONYME",
+   "voice_q": "Un mot de sens contraire, c'est un...",
+   "voice_r": "Antonyme !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Mot qui se prononce pareil qu'un autre mais s'écrit différemment.",
+    "reveal_emoji": "🗣️",
+    "size": 58
+   },
+   "short": "Homophone",
+   "big": "HOMOPHONE",
+   "voice_q": "Le dernier ! Un mot qui se prononce pareil qu'un autre, mais s'écrit autrement.",
+   "voice_r": "Homophone ! Comme vert et verre !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
