@@ -1,0 +1,221 @@
+{
+ "title": "HISTOIRE",
+ "logo": "🌍",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌍",
+   "📜",
+   "⚔️",
+   "🏛️",
+   "👑"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nD'HISTOIRE DU MONDE !",
+ "accroche_voice": "Dix questions d'histoire du monde. Prêt ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛵",
+    "prompt": "Qui a atteint l'Amérique en mille quatre cent quatre-vingt-douze ?",
+    "options": [
+     "Magellan",
+     "Christophe Colomb",
+     "Vasco de Gama",
+     "Marco Polo"
+    ],
+    "answer": 1
+   },
+   "short": "Colomb",
+   "big": "B. CHRISTOPHE COLOMB",
+   "voice_q": "Qui a atteint l'Amérique en mille quatre cent quatre-vingt-douze ?",
+   "voice_r": "Christophe Colomb ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏛️",
+    "prompt": "Quelle civilisation a construit le Parthénon ?",
+    "options": [
+     "Les Romains",
+     "Les Grecs",
+     "Les Égyptiens",
+     "Les Perses"
+    ],
+    "answer": 1
+   },
+   "short": "Les Grecs",
+   "big": "B. LES GRECS",
+   "voice_q": "Quelle civilisation a construit le Parthénon ?",
+   "voice_r": "Les Grecs !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧱",
+    "prompt": "En quelle année est tombé le mur de Berlin ?",
+    "options": [
+     "Mille neuf cent soixante et un",
+     "Mille neuf cent quatre-vingt-neuf",
+     "Mille neuf cent quatre-vingt-onze",
+     "Deux mille"
+    ],
+    "answer": 1
+   },
+   "short": "1989",
+   "big": "B. MILLE NEUF CENT QUATRE-VINGT-NEUF",
+   "voice_q": "En quelle année est tombé le mur de Berlin ?",
+   "voice_r": "Mille neuf cent quatre-vingt-neuf !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚢",
+    "prompt": "En quelle année le Titanic a-t-il coulé ?",
+    "options": [
+     "Mille neuf cent cinq",
+     "Mille neuf cent douze",
+     "Mille neuf cent vingt",
+     "Mille neuf cent trente"
+    ],
+    "answer": 1
+   },
+   "short": "1912",
+   "big": "B. MILLE NEUF CENT DOUZE",
+   "voice_q": "En quelle année le Titanic a-t-il coulé ?",
+   "voice_r": "Mille neuf cent douze !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👑",
+    "prompt": "Quel empereur romain est associé à « Veni, vidi, vici » ?",
+    "options": [
+     "Néron",
+     "Auguste",
+     "Jules César",
+     "Caligula"
+    ],
+    "answer": 2
+   },
+   "short": "Jules César",
+   "big": "C. JULES CÉSAR",
+   "voice_q": "Quel empereur romain est associé à « Veni, vidi, vici » ?",
+   "voice_r": "Jules César !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗺️",
+    "prompt": "Qui a fait le premier tour du monde en bateau, achevé en mille cinq cent vingt-deux ?",
+    "options": [
+     "L'expédition de Magellan",
+     "Colomb",
+     "Cook",
+     "Cartier"
+    ],
+    "answer": 0
+   },
+   "short": "Magellan",
+   "big": "A. L'EXPÉDITION DE MAGELLAN",
+   "voice_q": "Qui a fait le premier tour du monde en bateau, achevé en mille cinq cent vingt-deux ?",
+   "voice_r": "L'expédition de Magellan ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕊️",
+    "prompt": "En quelle année s'est terminée la Seconde Guerre mondiale ?",
+    "options": [
+     "Mille neuf cent quarante-quatre",
+     "Mille neuf cent quarante-cinq",
+     "Mille neuf cent quarante-six",
+     "Mille neuf cent cinquante"
+    ],
+    "answer": 1
+   },
+   "short": "1945",
+   "big": "B. MILLE NEUF CENT QUARANTE-CINQ",
+   "voice_q": "En quelle année s'est terminée la Seconde Guerre mondiale ?",
+   "voice_r": "Mille neuf cent quarante-cinq !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏯",
+    "prompt": "Comment s'appelaient les guerriers du Japon féodal ?",
+    "options": [
+     "Les Vikings",
+     "Les samouraïs",
+     "Les spartiates",
+     "Les janissaires"
+    ],
+    "answer": 1
+   },
+   "short": "Samouraïs",
+   "big": "B. LES SAMOURAÏS",
+   "voice_q": "Comment s'appelaient les guerriers du Japon féodal ?",
+   "voice_r": "Les samouraïs !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📜",
+    "prompt": "Quel peuple a inventé l'écriture cunéiforme ?",
+    "options": [
+     "Les Égyptiens",
+     "Les Sumériens",
+     "Les Chinois",
+     "Les Mayas"
+    ],
+    "answer": 1
+   },
+   "short": "Sumériens",
+   "big": "B. LES SUMÉRIENS",
+   "voice_q": "Quel peuple a inventé l'écriture cunéiforme ?",
+   "voice_r": "Les Sumériens !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧭",
+    "prompt": "Quel peuple a inventé la boussole ?",
+    "options": [
+     "Les Grecs",
+     "Les Chinois",
+     "Les Arabes",
+     "Les Vikings"
+    ],
+    "answer": 1
+   },
+   "short": "Chinois",
+   "big": "B. LES CHINOIS",
+   "voice_q": "Quel peuple a inventé la boussole ?",
+   "voice_r": "Les Chinois !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

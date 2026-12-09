@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🪐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🪐",
+   "🌍",
+   "🔴",
+   "🌕",
+   "☀️"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES PLANÈTES !",
+ "accroche_voice": "Vrai ou faux, spécial planètes. Décollage !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪐",
+    "text": "Jupiter est la plus grosse planète du système solaire.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Jupiter est la plus grosse planète du système solaire.",
+   "voice_r": "Vrai ! La plus grosse !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔴",
+    "text": "Mars a deux lunes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Mars a deux lunes.",
+   "voice_r": "Vrai ! Phobos et Deimos !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "La Terre est la seule planète avec de l'eau.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La Terre est la seule planète avec de l'eau.",
+   "voice_r": "Faux ! Il y a de la glace ailleurs !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌕",
+    "text": "La Lune est une planète.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La Lune est une planète.",
+   "voice_r": "Faux ! C'est un satellite !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "☀️",
+    "text": "Le Soleil représente plus de quatre-vingt-dix-neuf pour cent de la masse du système solaire.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le Soleil représente plus de quatre-vingt-dix-neuf pour cent de la masse du système solaire.",
+   "voice_r": "Vrai ! Quatre-vingt-dix-neuf virgule huit !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔵",
+    "text": "Neptune est la planète la plus éloignée du Soleil.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Neptune est la planète la plus éloignée du Soleil.",
+   "voice_r": "Vrai ! Depuis que Pluton est déclassée !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌪️",
+    "text": "La grande tache rouge de Jupiter est une tempête.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La grande tache rouge de Jupiter est une tempête.",
+   "voice_r": "Vrai ! Plus grande que la Terre !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪐",
+    "text": "Seule Saturne a des anneaux.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Seule Saturne a des anneaux.",
+   "voice_r": "Faux ! Jupiter, Uranus et Neptune aussi !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⏳",
+    "text": "Une année sur Mercure dure quatre-vingt-huit jours.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une année sur Mercure dure quatre-vingt-huit jours.",
+   "voice_r": "Vrai ! Quatre-vingt-huit jours !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧊",
+    "text": "Uranus tourne couchée sur le côté.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Uranus tourne couchée sur le côté.",
+   "voice_r": "Vrai ! Elle roule sur son orbite !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

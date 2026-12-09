@@ -1,0 +1,137 @@
+{
+ "title": "EXPRESSIONS",
+ "logo": "🗯️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🗯️",
+   "🤔",
+   "😂",
+   "🗣️",
+   "🇫🇷"
+  ]
+ },
+ "accroche_screen": "EXPRESSIONS\nEN EMOJIS : NIVEAU 3 !",
+ "accroche_voice": "Expressions en émojis, niveau trois. Accroche-toi !",
+ "default_qtext": "QUELLE EST\nCETTE EXPRESSION ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👀🐟🍳"
+   },
+   "short": "Yeux merlan",
+   "big": "DES YEUX DE\nMERLAN FRIT",
+   "voice_r": "Des yeux de merlan frit ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐮🗣️🇪🇸"
+   },
+   "short": "Vache",
+   "big": "PARLER COMME UNE\nVACHE ESPAGNOLE",
+   "voice_r": "Parler français comme une vache espagnole !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "😴👂👂"
+   },
+   "short": "2 oreilles",
+   "big": "DORMIR SUR\nSES DEUX OREILLES",
+   "voice_r": "Dormir sur ses deux oreilles !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍞🙏"
+   },
+   "short": "Pain béni",
+   "big": "C'EST DU\nPAIN BÉNI",
+   "voice_r": "C'est du pain béni !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐓➡️🫏"
+   },
+   "short": "Coq à l'âne",
+   "big": "PASSER DU COQ\nÀ L'ÂNE",
+   "voice_r": "Passer du coq à l'âne !",
+   "voice_q": "Facile ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💸🪟"
+   },
+   "short": "Argent fenêtre",
+   "big": "JETER L'ARGENT\nPAR LES FENÊTRES",
+   "voice_r": "Jeter l'argent par les fenêtres !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧈💰🥛"
+   },
+   "short": "Beurre",
+   "big": "LE BEURRE ET\nL'ARGENT DU BEURRE",
+   "voice_r": "Vouloir le beurre et l'argent du beurre !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧗🐴🐴"
+   },
+   "short": "Grands chevaux",
+   "big": "MONTER SUR\nSES GRANDS CHEVAUX",
+   "voice_r": "Monter sur ses grands chevaux !",
+   "voice_q": "Et celle-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐒🎓"
+   },
+   "short": "Vieux singe",
+   "big": "ON N'APPREND PAS AUX\nVIEUX SINGES...",
+   "voice_r": "On n'apprend pas aux vieux singes à faire la grimace !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐮👀🚂"
+   },
+   "short": "Vache train",
+   "big": "UNE VACHE\nQUI REGARDE\nUN TRAIN",
+   "voice_r": "Regarder comme une vache regarde passer un train !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
