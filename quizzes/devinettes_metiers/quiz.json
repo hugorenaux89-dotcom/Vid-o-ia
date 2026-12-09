@@ -1,0 +1,161 @@
+{
+ "title": "QUI SUIS-JE ?",
+ "logo": "👷",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "👷",
+   "🩺",
+   "🧑‍🍳",
+   "🧑‍🚒",
+   "🧑‍🏫"
+  ]
+ },
+ "accroche_screen": "10 MÉTIERS\nÀ DEVINER !",
+ "accroche_voice": "Dix métiers à deviner. Écoute bien !",
+ "default_qtext": "QUEL EST\nMON MÉTIER ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "Je soigne les dents.",
+    "reveal_emoji": "🦷",
+    "size": 60
+   },
+   "short": "Dentiste",
+   "big": "DENTISTE",
+   "voice_q": "Je soigne les dents. Qui suis-je ?",
+   "voice_r": "Dentiste ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je distribue les lettres.",
+    "reveal_emoji": "📬",
+    "size": 60
+   },
+   "short": "Facteur",
+   "big": "FACTEUR",
+   "voice_q": "Je distribue les lettres.",
+   "voice_r": "Facteur !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je fais le pain la nuit.",
+    "reveal_emoji": "🥖",
+    "size": 60
+   },
+   "short": "Boulanger",
+   "big": "BOULANGER",
+   "voice_q": "Je fais le pain la nuit.",
+   "voice_r": "Boulanger ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je conduis un avion.",
+    "reveal_emoji": "✈️",
+    "size": 60
+   },
+   "short": "Pilote",
+   "big": "PILOTE",
+   "voice_q": "Je conduis un avion.",
+   "voice_r": "Pilote !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je répare les fuites d'eau.",
+    "reveal_emoji": "🔧",
+    "size": 60
+   },
+   "short": "Plombier",
+   "big": "PLOMBIER",
+   "voice_q": "Je répare les fuites d'eau.",
+   "voice_r": "Plombier !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je dessine les plans des maisons.",
+    "reveal_emoji": "📐",
+    "size": 60
+   },
+   "short": "Architecte",
+   "big": "ARCHITECTE",
+   "voice_q": "Je dessine les plans des maisons.",
+   "voice_r": "Architecte ! Bravo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'étudie les volcans.",
+    "reveal_emoji": "🌋",
+    "size": 60
+   },
+   "short": "Volcanologue",
+   "big": "VOLCANOLOGUE",
+   "voice_q": "J'étudie les volcans.",
+   "voice_r": "Volcanologue !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je fabrique et répare les chaussures.",
+    "reveal_emoji": "👞",
+    "size": 60
+   },
+   "short": "Cordonnier",
+   "big": "CORDONNIER",
+   "voice_q": "Je fabrique et répare les chaussures.",
+   "voice_r": "Cordonnier !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'étudie les insectes.",
+    "reveal_emoji": "🐞",
+    "size": 60
+   },
+   "short": "Entomologiste",
+   "big": "ENTOMOLOGISTE",
+   "voice_q": "J'étudie les insectes.",
+   "voice_r": "Entomologiste !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je choisis et sers les vins au restaurant.",
+    "reveal_emoji": "🍷",
+    "size": 60
+   },
+   "short": "Sommelier",
+   "big": "SOMMELIER",
+   "voice_q": "Le dernier ! Je choisis et je sers les vins au restaurant.",
+   "voice_r": "Sommelier !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

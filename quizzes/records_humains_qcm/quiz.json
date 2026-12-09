@@ -1,0 +1,221 @@
+{
+ "title": "RECORDS",
+ "logo": "🥇",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🥇",
+   "🏆",
+   "📏",
+   "⏱️",
+   "🌍"
+  ]
+ },
+ "accroche_screen": "10 RECORDS\nHUMAINS FOUS !",
+ "accroche_voice": "Dix records humains complètement fous !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏃",
+    "prompt": "Quel est le record du cent mètres d'Usain Bolt ?",
+    "options": [
+     "Neuf secondes cinquante-huit",
+     "Neuf secondes quatre-vingt-dix",
+     "Dix secondes",
+     "Neuf secondes vingt"
+    ],
+    "answer": 0
+   },
+   "short": "9,58 s",
+   "big": "A. NEUF SECONDES CINQUANTE-HUIT",
+   "voice_q": "Quel est le record du cent mètres d'Usain Bolt ?",
+   "voice_r": "Neuf secondes cinquante-huit !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧗",
+    "prompt": "Qui a gravi l'Everest en premier, en mille neuf cent cinquante-trois ?",
+    "options": [
+     "Hillary et Tensing",
+     "Messner",
+     "Mallory",
+     "Herzog"
+    ],
+    "answer": 0
+   },
+   "short": "Hillary",
+   "big": "A. HILLARY ET TENSING",
+   "voice_q": "Qui a gravi l'Everest en premier, en mille neuf cent cinquante-trois ?",
+   "voice_r": "Hillary et Tensing !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👵",
+    "prompt": "Quel est l'âge record d'un être humain ?",
+    "options": [
+     "Cent dix ans",
+     "Cent seize ans",
+     "Cent vingt-deux ans",
+     "Cent trente ans"
+    ],
+    "answer": 2
+   },
+   "short": "122 ans",
+   "big": "C. CENT VINGT-DEUX ANS",
+   "voice_q": "Quel est l'âge record d'un être humain ?",
+   "voice_r": "Cent vingt-deux ans ! Jeanne Calment !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚀",
+    "prompt": "Quel astronaute français a passé le plus de temps dans l'espace ?",
+    "options": [
+     "Thomas Pesquet",
+     "Jean-Loup Chrétien",
+     "Claudie Haigneré",
+     "Michel Tognini"
+    ],
+    "answer": 0
+   },
+   "short": "Pesquet",
+   "big": "A. THOMAS PESQUET",
+   "voice_q": "Quel astronaute français a passé le plus de temps dans l'espace ?",
+   "voice_r": "Thomas Pesquet !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏊",
+    "prompt": "Combien de médailles d'or olympiques a Michael Phelps ?",
+    "options": [
+     "Huit",
+     "Quatorze",
+     "Vingt-trois",
+     "Trente"
+    ],
+    "answer": 2
+   },
+   "short": "23",
+   "big": "C. VINGT-TROIS",
+   "voice_q": "Combien de médailles d'or olympiques a Michael Phelps ?",
+   "voice_r": "Vingt-trois !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧍",
+    "prompt": "Quelle taille faisait Robert Wadlow, l'homme le plus grand ?",
+    "options": [
+     "Deux mètres quarante",
+     "Deux mètres cinquante-cinq",
+     "Deux mètres soixante-douze",
+     "Trois mètres"
+    ],
+    "answer": 2
+   },
+   "short": "2,72 m",
+   "big": "C. DEUX MÈTRES SOIXANTE-DOUZE",
+   "voice_q": "Quelle taille faisait Robert Wadlow, l'homme le plus grand ?",
+   "voice_r": "Deux mètres soixante-douze ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛵",
+    "prompt": "Combien de temps pour le tour du monde à la voile le plus rapide en solitaire, environ ?",
+    "options": [
+     "Quarante jours",
+     "Quarante-deux jours",
+     "Soixante jours",
+     "Quatre-vingts jours"
+    ],
+    "answer": 1
+   },
+   "short": "42 jours",
+   "big": "B. QUARANTE-DEUX JOURS",
+   "voice_q": "Combien de temps pour le tour du monde à la voile le plus rapide en solitaire, environ ?",
+   "voice_r": "Environ quarante-deux jours ! François Gabart !",
+   "source": "2017, 42 j 16 h.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎂",
+    "prompt": "Combien de pays pour la plus grande chaîne humaine ?",
+    "options": [
+     "Un",
+     "Trois",
+     "Dix",
+     "Cinquante"
+    ],
+    "answer": 1
+   },
+   "short": "Trois",
+   "big": "B. TROIS",
+   "voice_q": "Combien de pays pour la plus grande chaîne humaine ?",
+   "voice_r": "Trois ! La Voie balte !",
+   "source": "1989, Estonie-Lettonie-Lituanie.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Quelle profondeur a atteint l'homme dans la fosse des Mariannes ?",
+    "options": [
+     "Cinq mille mètres",
+     "Huit mille mètres",
+     "Près de onze mille mètres",
+     "Quinze mille mètres"
+    ],
+    "answer": 2
+   },
+   "short": "~11 000 m",
+   "big": "C. PRÈS DE ONZE MILLE MÈTRES",
+   "voice_q": "Quelle profondeur a atteint l'homme dans la fosse des Mariannes ?",
+   "voice_r": "Près de onze mille mètres !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧠",
+    "prompt": "Combien de décimales de pi le record de mémoire dépasse-t-il ?",
+    "options": [
+     "Mille",
+     "Dix mille",
+     "Soixante-dix mille",
+     "Un million"
+    ],
+    "answer": 2
+   },
+   "short": "70 000",
+   "big": "C. SOIXANTE-DIX MILLE",
+   "voice_q": "Combien de décimales de pi le record de mémoire dépasse-t-il ?",
+   "voice_r": "Plus de soixante-dix mille !",
+   "source": "Records Guinness ~70 000.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
