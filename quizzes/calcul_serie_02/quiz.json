@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "TON CERVEAU\nEST-IL RAPIDE ?",
+ "accroche_voice": "Ton cerveau est-il rapide ? Dix calculs !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "5 + 9 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "5 + 9 = 14"
+   },
+   "short": "14",
+   "big": "14",
+   "voice_q": "Cinq plus neuf ?",
+   "voice_r": "Quatorze !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "9 × 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "9 × 3 = 27"
+   },
+   "short": "27",
+   "big": "27",
+   "voice_q": "Neuf fois trois ?",
+   "voice_r": "Vingt-sept !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "9 + 13 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "9 + 13 = 22"
+   },
+   "short": "22",
+   "big": "22",
+   "voice_q": "Neuf plus treize ?",
+   "voice_r": "Vingt-deux !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "12 × 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "12 × 6 = 72"
+   },
+   "short": "72",
+   "big": "72",
+   "voice_q": "Douze fois six ?",
+   "voice_r": "Soixante-douze !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "19 × 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "19 × 3 = 57"
+   },
+   "short": "57",
+   "big": "57",
+   "voice_q": "Dix-neuf fois trois ?",
+   "voice_r": "Cinquante-sept !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "72 ÷ 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "72 ÷ 6 = 12"
+   },
+   "short": "12",
+   "big": "12",
+   "voice_q": "Soixante-douze divisé par six ?",
+   "voice_r": "Douze !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "25 % de 360 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "25 % de 360 = 90"
+   },
+   "short": "90",
+   "big": "90",
+   "voice_q": "Vingt-cinq pour cent de trois cent soixante ?",
+   "voice_r": "Quatre-vingt-dix !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "50 % de 400 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "50 % de 400 = 200"
+   },
+   "short": "200",
+   "big": "200",
+   "voice_q": "Cinquante pour cent de quatre cents ?",
+   "voice_r": "Deux cents !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(7 + 14) × 5 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(7 + 14) × 5 = 105"
+   },
+   "short": "105",
+   "big": "105",
+   "voice_q": "Sept plus quatorze, le tout fois cinq ?",
+   "voice_r": "Cent cinq !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(6 + 17) × 4 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(6 + 17) × 4 = 92"
+   },
+   "short": "92",
+   "big": "92",
+   "voice_q": "Le dernier ! Six plus dix-sept, le tout fois quatre ?",
+   "voice_r": "Quatre-vingt-douze !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

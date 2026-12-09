@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "10 CALCULS :\nSANS CALCULATRICE !",
+ "accroche_voice": "Dix calculs, sans calculatrice !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "5 × 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "5 × 6 = 30"
+   },
+   "short": "30",
+   "big": "30",
+   "voice_q": "Cinq fois six ?",
+   "voice_r": "Trente !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "34 − 8 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "34 − 8 = 26"
+   },
+   "short": "26",
+   "big": "26",
+   "voice_q": "Trente-quatre moins huit ?",
+   "voice_r": "Vingt-six !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "29 − 11 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "29 − 11 = 18"
+   },
+   "short": "18",
+   "big": "18",
+   "voice_q": "Vingt-neuf moins onze ?",
+   "voice_r": "Dix-huit !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "6 + 4 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "6 + 4 × 5 = 26"
+   },
+   "short": "26",
+   "big": "26",
+   "voice_q": "Attention ! six plus quatre fois cinq ?",
+   "voice_r": "Vingt-six !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "37 + 86 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "37 + 86 = 123"
+   },
+   "short": "123",
+   "big": "123",
+   "voice_q": "Trente-sept plus quatre-vingt-six ?",
+   "voice_r": "Cent vingt-trois !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "15 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "15 × 5 = 75"
+   },
+   "short": "75",
+   "big": "75",
+   "voice_q": "Quinze fois cinq ?",
+   "voice_r": "Soixante-quinze !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "10 % de 160 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "10 % de 160 = 16"
+   },
+   "short": "16",
+   "big": "16",
+   "voice_q": "Dix pour cent de cent soixante ?",
+   "voice_r": "Seize !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "14² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "14² = 196"
+   },
+   "short": "196",
+   "big": "196",
+   "voice_q": "Quatorze au carré ?",
+   "voice_r": "Cent quatre-vingt-seize !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 20 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 20 = 210"
+   },
+   "short": "210",
+   "big": "210",
+   "voice_q": "La somme des nombres de un à vingt ?",
+   "voice_r": "Deux cent dix !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(6 + 12) × 9 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(6 + 12) × 9 = 162"
+   },
+   "short": "162",
+   "big": "162",
+   "voice_q": "Le dernier ! Six plus douze, le tout fois neuf ?",
+   "voice_r": "Cent soixante-deux !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "10 CALCULS :\nSANS CALCULATRICE !",
+ "accroche_voice": "Dix calculs, sans calculatrice !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "14 + 17 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "14 + 17 = 31"
+   },
+   "short": "31",
+   "big": "31",
+   "voice_q": "Quatorze plus dix-sept ?",
+   "voice_r": "Trente et un !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "6 + 8 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "6 + 8 = 14"
+   },
+   "short": "14",
+   "big": "14",
+   "voice_q": "Six plus huit ?",
+   "voice_r": "Quatorze !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "6 × 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "6 × 6 = 36"
+   },
+   "short": "36",
+   "big": "36",
+   "voice_q": "Six fois six ?",
+   "voice_r": "Trente-six !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "16 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "16 × 5 = 80"
+   },
+   "short": "80",
+   "big": "80",
+   "voice_q": "Seize fois cinq ?",
+   "voice_r": "Quatre-vingts !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "13 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "13 × 5 = 65"
+   },
+   "short": "65",
+   "big": "65",
+   "voice_q": "Treize fois cinq ?",
+   "voice_r": "Soixante-cinq !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "42 ÷ 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "42 ÷ 6 = 7"
+   },
+   "short": "7",
+   "big": "7",
+   "voice_q": "Quarante-deux divisé par six ?",
+   "voice_r": "Sept !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "20 × 16 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "20 × 16 = 320"
+   },
+   "short": "320",
+   "big": "320",
+   "voice_q": "Vingt fois seize ?",
+   "voice_r": "Trois cent vingt !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "10 % de 360 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "10 % de 360 = 36"
+   },
+   "short": "36",
+   "big": "36",
+   "voice_q": "Dix pour cent de trois cent soixante ?",
+   "voice_r": "Trente-six !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(9 + 18) × 4 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(9 + 18) × 4 = 108"
+   },
+   "short": "108",
+   "big": "108",
+   "voice_q": "Neuf plus dix-huit, le tout fois quatre ?",
+   "voice_r": "Cent huit !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(9 + 11) × 2 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(9 + 11) × 2 = 40"
+   },
+   "short": "40",
+   "big": "40",
+   "voice_q": "Le dernier ! Neuf plus onze, le tout fois deux ?",
+   "voice_r": "Quarante !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

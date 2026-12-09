@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "TON CERVEAU\nEST-IL RAPIDE ?",
+ "accroche_voice": "Ton cerveau est-il rapide ? Dix calculs !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "4 + 15 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "4 + 15 = 19"
+   },
+   "short": "19",
+   "big": "19",
+   "voice_q": "Quatre plus quinze ?",
+   "voice_r": "Dix-neuf !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "3 × 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "3 × 4 = 12"
+   },
+   "short": "12",
+   "big": "12",
+   "voice_q": "Trois fois quatre ?",
+   "voice_r": "Douze !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "9 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "9 × 5 = 45"
+   },
+   "short": "45",
+   "big": "45",
+   "voice_q": "Neuf fois cinq ?",
+   "voice_r": "Quarante-cinq !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "55 ÷ 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "55 ÷ 5 = 11"
+   },
+   "short": "11",
+   "big": "11",
+   "voice_q": "Cinquante-cinq divisé par cinq ?",
+   "voice_r": "Onze !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "49 + 87 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "49 + 87 = 136"
+   },
+   "short": "136",
+   "big": "136",
+   "voice_q": "Quarante-neuf plus quatre-vingt-sept ?",
+   "voice_r": "Cent trente-six !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "8 + 3 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "8 + 3 × 5 = 23"
+   },
+   "short": "23",
+   "big": "23",
+   "voice_q": "Attention ! huit plus trois fois cinq ?",
+   "voice_r": "Vingt-trois !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "11² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "11² = 121"
+   },
+   "short": "121",
+   "big": "121",
+   "voice_q": "Onze au carré ?",
+   "voice_r": "Cent vingt et un !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "25 % de 480 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "25 % de 480 = 120"
+   },
+   "short": "120",
+   "big": "120",
+   "voice_q": "Vingt-cinq pour cent de quatre cent quatre-vingts ?",
+   "voice_r": "Cent vingt !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(5 + 16) × 8 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(5 + 16) × 8 = 168"
+   },
+   "short": "168",
+   "big": "168",
+   "voice_q": "Cinq plus seize, le tout fois huit ?",
+   "voice_r": "Cent soixante-huit !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "39 × 17 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "39 × 17 = 663"
+   },
+   "short": "663",
+   "big": "663",
+   "voice_q": "Le dernier ! Trente-neuf fois dix-sept ?",
+   "voice_r": "Six cent soixante-trois !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

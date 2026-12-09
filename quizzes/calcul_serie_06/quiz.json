@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "10 CALCULS :\nSANS CALCULATRICE !",
+ "accroche_voice": "Dix calculs, sans calculatrice !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "19 + 13 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "19 + 13 = 32"
+   },
+   "short": "32",
+   "big": "32",
+   "voice_q": "Dix-neuf plus treize ?",
+   "voice_r": "Trente-deux !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "32 − 11 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "32 − 11 = 21"
+   },
+   "short": "21",
+   "big": "21",
+   "voice_q": "Trente-deux moins onze ?",
+   "voice_r": "Vingt et un !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "50 − 19 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "50 − 19 = 31"
+   },
+   "short": "31",
+   "big": "31",
+   "voice_q": "Cinquante moins dix-neuf ?",
+   "voice_r": "Trente et un !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "8 + 4 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "8 + 4 × 5 = 28"
+   },
+   "short": "28",
+   "big": "28",
+   "voice_q": "Attention ! huit plus quatre fois cinq ?",
+   "voice_r": "Vingt-huit !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "24 ÷ 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "24 ÷ 3 = 8"
+   },
+   "short": "8",
+   "big": "8",
+   "voice_q": "Vingt-quatre divisé par trois ?",
+   "voice_r": "Huit !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "13 × 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "13 × 4 = 52"
+   },
+   "short": "52",
+   "big": "52",
+   "voice_q": "Treize fois quatre ?",
+   "voice_r": "Cinquante-deux !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "13 × 14 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "13 × 14 = 182"
+   },
+   "short": "182",
+   "big": "182",
+   "voice_q": "Treize fois quatorze ?",
+   "voice_r": "Cent quatre-vingt-deux !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "15² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "15² = 225"
+   },
+   "short": "225",
+   "big": "225",
+   "voice_q": "Quinze au carré ?",
+   "voice_r": "Deux cent vingt-cinq !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(7 + 11) × 2 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(7 + 11) × 2 = 36"
+   },
+   "short": "36",
+   "big": "36",
+   "voice_q": "Sept plus onze, le tout fois deux ?",
+   "voice_r": "Trente-six !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(7 + 12) × 4 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(7 + 12) × 4 = 76"
+   },
+   "short": "76",
+   "big": "76",
+   "voice_q": "Le dernier ! Sept plus douze, le tout fois quatre ?",
+   "voice_r": "Soixante-seize !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
