@@ -1,0 +1,137 @@
+{
+ "title": "DESSERTS",
+ "logo": "🍰",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🍰",
+   "🍩",
+   "🍫",
+   "🍪",
+   "🧁"
+  ]
+ },
+ "accroche_screen": "10 DESSERTS\nEN EMOJIS !",
+ "accroche_voice": "Dix desserts en émojis. Ça donne faim !",
+ "default_qtext": "QUEL EST\nCE DESSERT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍫🎂"
+   },
+   "short": "Gâteau choco",
+   "big": "GÂTEAU AU\nCHOCOLAT",
+   "voice_r": "Le gâteau au chocolat ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍎🥧"
+   },
+   "short": "Tarte pommes",
+   "big": "TARTE\nAUX POMMES",
+   "voice_r": "La tarte aux pommes !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥞🍫"
+   },
+   "short": "Crêpe",
+   "big": "CRÊPE\nAU CHOCOLAT",
+   "voice_r": "La crêpe au chocolat ! Bien joué !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍮🔥"
+   },
+   "short": "Crème brûlée",
+   "big": "CRÈME BRÛLÉE",
+   "voice_r": "La crème brûlée !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "☕🍰🇮🇹"
+   },
+   "short": "Tiramisu",
+   "big": "TIRAMISU",
+   "voice_r": "Le tiramisu !",
+   "voice_q": "Le suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍓🍰🇫🇷"
+   },
+   "short": "Fraisier",
+   "big": "FRAISIER",
+   "voice_r": "Le fraisier ! Bravo !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥚☁️🍮"
+   },
+   "short": "Île flottante",
+   "big": "ÎLE FLOTTANTE",
+   "voice_r": "L'île flottante !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪵🎄🍫"
+   },
+   "short": "Bûche",
+   "big": "BÛCHE DE NOËL",
+   "voice_r": "La bûche de Noël !",
+   "voice_q": "Et celui-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👑🎂🫘"
+   },
+   "short": "Galette",
+   "big": "GALETTE\nDES ROIS",
+   "voice_r": "La galette des rois !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍐🍫🍨"
+   },
+   "short": "Poire Belle",
+   "big": "POIRE\nBELLE-HÉLÈNE",
+   "voice_r": "La poire Belle-Hélène !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

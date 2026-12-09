@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🔤",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔤",
+   "📖",
+   "🗣️",
+   "✍️",
+   "🇫🇷"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLA LANGUE FRANÇAISE !",
+ "accroche_voice": "Vrai ou faux, la langue française. Ça va piéger !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔤",
+    "text": "L'alphabet français a vingt-six lettres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'alphabet français a vingt-six lettres.",
+   "voice_r": "Vrai ! Vingt-six !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍕",
+    "text": "Le mot « pizza » est entré dans le dictionnaire français.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le mot « pizza » est entré dans le dictionnaire français.",
+   "voice_r": "Vrai ! Depuis longtemps !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇬🇧",
+    "text": "Beaucoup de mots anglais viennent du français.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Beaucoup de mots anglais viennent du français.",
+   "voice_r": "Vrai ! Environ un tiers !",
+   "source": "Influence normande.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📖",
+    "text": "Le mot le plus long du dictionnaire est « anticonstitutionnellement ».",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le mot le plus long du dictionnaire est « anticonstitutionnellement ».",
+   "voice_r": "Faux ! Il y a plus long, mais c'est le plus connu !",
+   "source": "Ex. intergouvernementalisation.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "✍️",
+    "text": "« Oignon » peut s'écrire « ognon ».",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "« Oignon » peut s'écrire « ognon ».",
+   "voice_r": "Vrai ! Depuis la réforme de quatre-vingt-dix !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🗣️",
+    "text": "Le français est une langue officielle de l'ONU.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le français est une langue officielle de l'ONU.",
+   "voice_r": "Vrai ! Une des six !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔠",
+    "text": "La lettre la plus utilisée en français est le A.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La lettre la plus utilisée en français est le A.",
+   "voice_r": "Faux ! C'est le E !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💬",
+    "text": "« Aïe » est une interjection.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "« Aïe » est une interjection.",
+   "voice_r": "Vrai ! Une interjection !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "Le français est la langue la plus parlée au monde.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le français est la langue la plus parlée au monde.",
+   "voice_r": "Faux ! Plutôt la cinquième !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📚",
+    "text": "Le dictionnaire de l'Académie française a été commencé au dix-septième siècle.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le dictionnaire de l'Académie française a été commencé au dix-septième siècle.",
+   "voice_r": "Vrai ! En seize cent trente-cinq !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

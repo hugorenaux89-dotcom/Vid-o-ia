@@ -1,0 +1,221 @@
+{
+ "title": "SANTÉ",
+ "logo": "🩺",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🩺",
+   "💊",
+   "🍎",
+   "🏃",
+   "😴"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSANTÉ ET CORPS !",
+ "accroche_voice": "Dix questions sur la santé. Docteur, à toi de jouer !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💧",
+    "prompt": "Combien de litres d'eau boire par jour, environ ?",
+    "options": [
+     "Un demi-litre",
+     "Un litre et demi",
+     "Cinq litres",
+     "Dix litres"
+    ],
+    "answer": 1
+   },
+   "short": "1,5 L",
+   "big": "B. UN LITRE ET DEMI",
+   "voice_q": "Combien de litres d'eau boire par jour, environ ?",
+   "voice_r": "Environ un litre et demi ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😴",
+    "prompt": "Combien d'heures de sommeil pour un adulte, en général ?",
+    "options": [
+     "Quatre",
+     "Sept à neuf",
+     "Douze",
+     "Quinze"
+    ],
+    "answer": 1
+   },
+   "short": "7 à 9 h",
+   "big": "B. SEPT À NEUF",
+   "voice_q": "Combien d'heures de sommeil pour un adulte, en général ?",
+   "voice_r": "Sept à neuf heures !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍊",
+    "prompt": "Quelle vitamine trouve-t-on beaucoup dans l'orange ?",
+    "options": [
+     "La vitamine A",
+     "La vitamine C",
+     "La vitamine D",
+     "La vitamine K"
+    ],
+    "answer": 1
+   },
+   "short": "Vitamine C",
+   "big": "B. LA VITAMINE C",
+   "voice_q": "Quelle vitamine trouve-t-on beaucoup dans l'orange ?",
+   "voice_r": "La vitamine C ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☀️",
+    "prompt": "Quelle vitamine le corps fabrique-t-il grâce au soleil ?",
+    "options": [
+     "La vitamine B",
+     "La vitamine C",
+     "La vitamine D",
+     "La vitamine E"
+    ],
+    "answer": 2
+   },
+   "short": "Vitamine D",
+   "big": "C. LA VITAMINE D",
+   "voice_q": "Quelle vitamine le corps fabrique-t-il grâce au soleil ?",
+   "voice_r": "La vitamine D !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "❤️",
+    "prompt": "Combien de battements par minute pour un cœur au repos, environ ?",
+    "options": [
+     "Vingt",
+     "Soixante à cent",
+     "Cent cinquante",
+     "Deux cents"
+    ],
+    "answer": 1
+   },
+   "short": "60 à 100",
+   "big": "B. SOIXANTE À CENT",
+   "voice_q": "Combien de battements par minute pour un cœur au repos, environ ?",
+   "voice_r": "Soixante à cent !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌡️",
+    "prompt": "Quelle est la température normale du corps ?",
+    "options": [
+     "Trente-cinq degrés",
+     "Trente-sept degrés",
+     "Trente-neuf degrés",
+     "Quarante et un degrés"
+    ],
+    "answer": 1
+   },
+   "short": "37 °C",
+   "big": "B. TRENTE-SEPT DEGRÉS",
+   "voice_q": "Quelle est la température normale du corps ?",
+   "voice_r": "Environ trente-sept degrés ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦴",
+    "prompt": "Quel minéral rend les os solides ?",
+    "options": [
+     "Le fer",
+     "Le calcium",
+     "Le sodium",
+     "Le zinc"
+    ],
+    "answer": 1
+   },
+   "short": "Calcium",
+   "big": "B. LE CALCIUM",
+   "voice_q": "Quel minéral rend les os solides ?",
+   "voice_r": "Le calcium !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🩸",
+    "prompt": "Quel groupe sanguin est donneur universel ?",
+    "options": [
+     "A positif",
+     "B négatif",
+     "AB positif",
+     "O négatif"
+    ],
+    "answer": 3
+   },
+   "short": "O négatif",
+   "big": "D. O NÉGATIF",
+   "voice_q": "Quel groupe sanguin est donneur universel ?",
+   "voice_r": "O négatif !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧠",
+    "prompt": "Quelle partie du corps consomme le plus d'énergie au repos ?",
+    "options": [
+     "Les muscles",
+     "Le cerveau",
+     "Le cœur",
+     "L'estomac"
+    ],
+    "answer": 1
+   },
+   "short": "Cerveau",
+   "big": "B. LE CERVEAU",
+   "voice_q": "Quelle partie du corps consomme le plus d'énergie au repos ?",
+   "voice_r": "Le cerveau, avec le foie !",
+   "source": "Cerveau ~20 %, foie ~20 %.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦠",
+    "prompt": "Qui a découvert les microbes responsables de maladies et la pasteurisation ?",
+    "options": [
+     "Pasteur",
+     "Fleming",
+     "Koch",
+     "Jenner"
+    ],
+    "answer": 0
+   },
+   "short": "Pasteur",
+   "big": "A. PASTEUR",
+   "voice_q": "Qui a découvert les microbes responsables de maladies et la pasteurisation ?",
+   "voice_r": "Louis Pasteur !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
