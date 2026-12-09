@@ -300,7 +300,8 @@ def make_background(seed=3):
     return np.repeat(bg[:, :, None], 3, axis=2).astype(np.float32)
 
 
-def composite(bg, fg_img, cam, extra_glow=None, brightness=1.0, bg_boost=0.0, reflect=True, grain_seed=0, text_img=None):
+def composite(bg, fg_img, cam, extra_glow=None, brightness=1.0, bg_boost=0.0, reflect=True, grain_seed=0, text_img=None,
+              horizon=True):
     fg_small = fg_img.resize((W, H), Image.LANCZOS)
     if text_img is not None:
         fg_small = Image.fromarray(np.maximum(np.asarray(fg_small), np.asarray(text_img)))
@@ -316,8 +317,9 @@ def composite(bg, fg_img, cam, extra_glow=None, brightness=1.0, bg_boost=0.0, re
     gy = int(round(cam.ground_y()))
     # halo du sol
     yy = np.arange(H, dtype=np.float32)[:, None]
-    horizon = 0.10 * np.exp(-((yy - gy) ** 2) / (2 * 30.0**2)) + 0.03 * np.exp(-((yy - gy) ** 2) / (2 * 220.0**2))
-    out += horizon[:, :, None]
+    horizon_band = 0.10 * np.exp(-((yy - gy) ** 2) / (2 * 30.0**2)) + 0.03 * np.exp(-((yy - gy) ** 2) / (2 * 220.0**2))
+    if horizon:
+        out += horizon_band[:, :, None]
     if reflect and 0 < gy < H:
         hh = min(gy, H - gy)
         if hh > 4:
