@@ -53,7 +53,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Athènes est la capitale de la Croatie.",
-   "voice_r": "Faux ! C'est Zagreb !",
+   "voice_r": "Faux ! La capitale de la Croatie, c'est Zagreb !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Sofia est la capitale du Danemark.",
-   "voice_r": "Faux ! C'est Copenhague !",
+   "voice_r": "Faux ! La capitale du Danemark, c'est Copenhague !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Kampala est la capitale de l'Éthiopie.",
-   "voice_r": "Faux ! C'est Addis-Abeba !",
+   "voice_r": "Faux ! La capitale de l'Éthiopie, c'est Addis-Abeba !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "N'Djaména est la capitale du Gabon.",
-   "voice_r": "Faux ! C'est Libreville !",
+   "voice_r": "Faux ! La capitale du Gabon, c'est Libreville !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Bucarest est la capitale de la Slovénie.",
-   "voice_r": "Faux ! C'est Ljubljana !",
+   "voice_r": "Faux ! La capitale de la Slovénie, c'est Ljubljana !",
    "level": "EXTREME",
    "source": ""
   },

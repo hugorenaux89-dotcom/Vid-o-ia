@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Reykjavik est la capitale de l'Allemagne.",
-   "voice_r": "Faux ! C'est Berlin !",
+   "voice_r": "Faux ! La capitale de l'Allemagne, c'est Berlin !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Kaboul est la capitale de l'Inde.",
-   "voice_r": "Faux ! C'est New Delhi !",
+   "voice_r": "Faux ! La capitale de l'Inde, c'est New Delhi !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Vientiane est la capitale de la Thaïlande.",
-   "voice_r": "Faux ! C'est Bangkok !",
+   "voice_r": "Faux ! La capitale de la Thaïlande, c'est Bangkok !",
    "level": "FACILE",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Phnom Penh est la capitale du Liban.",
-   "voice_r": "Faux ! C'est Beyrouth !",
+   "voice_r": "Faux ! La capitale du Liban, c'est Beyrouth !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Khartoum est la capitale du Burkina Faso.",
-   "voice_r": "Faux ! C'est Ouagadougou !",
+   "voice_r": "Faux ! La capitale du Burkina Faso, c'est Ouagadougou !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Thimphou est la capitale du Cambodge.",
-   "voice_r": "Faux ! C'est Phnom Penh !",
+   "voice_r": "Faux ! La capitale du Cambodge, c'est Phnom Penh !",
    "level": "EXTREME",
    "source": ""
   },

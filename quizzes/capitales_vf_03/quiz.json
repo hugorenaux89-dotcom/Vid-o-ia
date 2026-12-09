@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Mexico est la capitale du Canada.",
-   "voice_r": "Faux ! C'est Ottawa !",
+   "voice_r": "Faux ! La capitale du Canada, c'est Ottawa !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Port Moresby est la capitale de l'Australie.",
-   "voice_r": "Faux ! C'est Canberra !",
+   "voice_r": "Faux ! La capitale de l'Australie, c'est Canberra !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Dodoma est la capitale de la Côte d'Ivoire.",
-   "voice_r": "Faux ! C'est Yamoussoukro !",
+   "voice_r": "Faux ! La capitale de la Côte d'Ivoire, c'est Yamoussoukro !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Kuala Lumpur est la capitale de la Corée du Sud.",
-   "voice_r": "Faux ! C'est Séoul !",
+   "voice_r": "Faux ! La capitale de la Corée du Sud, c'est Séoul !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Ottawa est la capitale du Chili.",
-   "voice_r": "Faux ! C'est Santiago !",
+   "voice_r": "Faux ! La capitale du Chili, c'est Santiago !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Nairobi est la capitale du Rwanda.",
-   "voice_r": "Faux ! C'est Kigali !",
+   "voice_r": "Faux ! La capitale du Rwanda, c'est Kigali !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Suva est la capitale de la Papouasie-Nouvelle-Guinée.",
-   "voice_r": "Faux ! C'est Port Moresby !",
+   "voice_r": "Faux ! La capitale de la Papouasie-Nouvelle-Guinée, c'est Port Moresby !",
    "level": "EXTREME",
    "source": ""
   }

@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Minsk est la capitale de la Russie.",
-   "voice_r": "Faux ! C'est Moscou !",
+   "voice_r": "Faux ! La capitale de la Russie, c'est Moscou !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Kigali est la capitale de la Tunisie.",
-   "voice_r": "Faux ! C'est Tunis !",
+   "voice_r": "Faux ! La capitale de la Tunisie, c'est Tunis !",
    "level": "FACILE",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Hanoï est la capitale de Singapour.",
-   "voice_r": "Faux ! C'est Singapour !",
+   "voice_r": "Faux ! La capitale de Singapour, c'est Singapour !",
    "level": "MOYEN",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Katmandou est la capitale de l'Afghanistan.",
-   "voice_r": "Faux ! C'est Kaboul !",
+   "voice_r": "Faux ! La capitale de l'Afghanistan, c'est Kaboul !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Manille est la capitale du Bangladesh.",
-   "voice_r": "Faux ! C'est Dacca !",
+   "voice_r": "Faux ! La capitale du Bangladesh, c'est Dacca !",
    "level": "EXTREME",
    "source": ""
   }

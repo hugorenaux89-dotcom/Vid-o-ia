@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Sarajevo est la capitale de la Belgique.",
-   "voice_r": "Faux ! C'est Bruxelles !",
+   "voice_r": "Faux ! La capitale de la Belgique, c'est Bruxelles !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Minsk est la capitale de la Grèce.",
-   "voice_r": "Faux ! C'est Athènes !",
+   "voice_r": "Faux ! La capitale de la Grèce, c'est Athènes !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Séoul est la capitale du Vietnam.",
-   "voice_r": "Faux ! C'est Hanoï !",
+   "voice_r": "Faux ! La capitale du Vietnam, c'est Hanoï !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Dodoma est la capitale de Madagascar.",
-   "voice_r": "Faux ! C'est Antananarivo !",
+   "voice_r": "Faux ! La capitale de Madagascar, c'est Antananarivo !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Amman est la capitale de l'Iran.",
-   "voice_r": "Faux ! C'est Téhéran !",
+   "voice_r": "Faux ! La capitale de l'Iran, c'est Téhéran !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Damas est la capitale du Kazakhstan.",
-   "voice_r": "Faux ! C'est Astana !",
+   "voice_r": "Faux ! La capitale du Kazakhstan, c'est Astana !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Amsterdam est la capitale de la Slovaquie.",
-   "voice_r": "Faux ! C'est Bratislava !",
+   "voice_r": "Faux ! La capitale de la Slovaquie, c'est Bratislava !",
    "level": "EXTREME",
    "source": ""
   }

@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Lisbonne est la capitale de l'Espagne.",
-   "voice_r": "Faux ! C'est Madrid !",
+   "voice_r": "Faux ! La capitale de l'Espagne, c'est Madrid !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Rabat est la capitale de l'Algérie.",
-   "voice_r": "Faux ! C'est Alger !",
+   "voice_r": "Faux ! La capitale de l'Algérie, c'est Alger !",
    "level": "FACILE",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Budapest est la capitale de la Roumanie.",
-   "voice_r": "Faux ! C'est Bucarest !",
+   "voice_r": "Faux ! La capitale de la Roumanie, c'est Bucarest !",
    "level": "MOYEN",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Dacca est la capitale du Laos.",
-   "voice_r": "Faux ! C'est Vientiane !",
+   "voice_r": "Faux ! La capitale du Laos, c'est Vientiane !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Riyad est la capitale de la Mongolie.",
-   "voice_r": "Faux ! C'est Oulan-Bator !",
+   "voice_r": "Faux ! La capitale de la Mongolie, c'est Oulan-Bator !",
    "level": "EXTREME",
    "source": ""
   },

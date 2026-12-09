@@ -53,7 +53,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Nouakchott est la capitale du Sénégal.",
-   "voice_r": "Faux ! C'est Dakar !",
+   "voice_r": "Faux ! La capitale du Sénégal, c'est Dakar !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Mexico est la capitale de l'Argentine.",
-   "voice_r": "Faux ! C'est Buenos Aires !",
+   "voice_r": "Faux ! La capitale de l'Argentine, c'est Buenos Aires !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Saint-Domingue est la capitale du Pérou.",
-   "voice_r": "Faux ! C'est Lima !",
+   "voice_r": "Faux ! La capitale du Pérou, c'est Lima !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Alger est la capitale de la Guinée.",
-   "voice_r": "Faux ! C'est Conakry !",
+   "voice_r": "Faux ! La capitale de la Guinée, c'est Conakry !",
    "level": "DIFFICILE",
    "source": ""
   },
