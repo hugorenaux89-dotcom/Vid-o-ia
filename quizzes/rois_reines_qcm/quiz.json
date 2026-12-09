@@ -1,0 +1,221 @@
+{
+ "title": "ROIS & REINES",
+ "logo": "👑",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "👑",
+   "🏰",
+   "⚜️",
+   "🗡️",
+   "💎"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS SUR\nLES ROIS ET REINES !",
+ "accroche_voice": "Dix questions sur les rois et les reines. Votre Majesté est prête ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👑",
+    "prompt": "Qui était le roi de France pendant la Révolution ?",
+    "options": [
+     "Louis Quatorze",
+     "Louis Seize",
+     "Henri Quatre",
+     "Charles Dix"
+    ],
+    "answer": 1
+   },
+   "short": "Louis XVI",
+   "big": "B. LOUIS SEIZE",
+   "voice_q": "Qui était le roi de France pendant la Révolution ?",
+   "voice_r": "Louis Seize ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "Quelle reine a régné soixante-dix ans au Royaume-Uni ?",
+    "options": [
+     "Victoria",
+     "Élisabeth Deux",
+     "Anne",
+     "Marie"
+    ],
+    "answer": 1
+   },
+   "short": "Élisabeth II",
+   "big": "B. ÉLISABETH DEUX",
+   "voice_q": "Quelle reine a régné soixante-dix ans au Royaume-Uni ?",
+   "voice_r": "Élisabeth Deux !",
+   "source": "1952-2022.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏰",
+    "prompt": "Qui a fait construire Versailles en grand ?",
+    "options": [
+     "Louis Treize",
+     "Louis Quatorze",
+     "Louis Quinze",
+     "François Premier"
+    ],
+    "answer": 1
+   },
+   "short": "Louis XIV",
+   "big": "B. LOUIS QUATORZE",
+   "voice_q": "Qui a fait construire Versailles en grand ?",
+   "voice_r": "Louis Quatorze ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐍",
+    "prompt": "Quelle reine d'Égypte est célèbre pour sa beauté ?",
+    "options": [
+     "Néfertiti",
+     "Cléopâtre",
+     "Hatchepsout",
+     "Isis"
+    ],
+    "answer": 1
+   },
+   "short": "Cléopâtre",
+   "big": "B. CLÉOPÂTRE",
+   "voice_q": "Quelle reine d'Égypte est célèbre pour sa beauté ?",
+   "voice_r": "Cléopâtre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍰",
+    "prompt": "Quelle reine de France était autrichienne ?",
+    "options": [
+     "Marie-Antoinette",
+     "Catherine de Médicis",
+     "Anne d'Autriche",
+     "Les deux dernières"
+    ],
+    "answer": 0
+   },
+   "short": "Marie-Antoinet",
+   "big": "A. MARIE-ANTOINETTE",
+   "voice_q": "Quelle reine de France était autrichienne ?",
+   "voice_r": "Marie-Antoinette !",
+   "source": "Anne d'Autriche était espagnole de naissance.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚔️",
+    "prompt": "Quel roi est célèbre pour sa Table ronde ?",
+    "options": [
+     "Richard Cœur de Lion",
+     "Arthur",
+     "Charlemagne",
+     "Clovis"
+    ],
+    "answer": 1
+   },
+   "short": "Arthur",
+   "big": "B. ARTHUR",
+   "voice_q": "Quel roi est célèbre pour sa Table ronde ?",
+   "voice_r": "Le roi Arthur ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👑",
+    "prompt": "Qui a été sacré empereur en l'an huit cents ?",
+    "options": [
+     "Clovis",
+     "Charlemagne",
+     "Pépin le Bref",
+     "Hugues Capet"
+    ],
+    "answer": 1
+   },
+   "short": "Charlemagne",
+   "big": "B. CHARLEMAGNE",
+   "voice_q": "Qui a été sacré empereur en l'an huit cents ?",
+   "voice_r": "Charlemagne !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐔",
+    "prompt": "Quel roi voulait « une poule au pot » chaque dimanche ?",
+    "options": [
+     "Louis Quatorze",
+     "Henri Quatre",
+     "François Premier",
+     "Saint Louis"
+    ],
+    "answer": 1
+   },
+   "short": "Henri IV",
+   "big": "B. HENRI QUATRE",
+   "voice_q": "Quel roi voulait « une poule au pot » chaque dimanche ?",
+   "voice_r": "Henri Quatre !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎨",
+    "prompt": "Quel roi a accueilli Léonard de Vinci en France ?",
+    "options": [
+     "Louis Douze",
+     "François Premier",
+     "Henri Deux",
+     "Charles Huit"
+    ],
+    "answer": 1
+   },
+   "short": "François Ier",
+   "big": "B. FRANÇOIS PREMIER",
+   "voice_q": "Quel roi a accueilli Léonard de Vinci en France ?",
+   "voice_r": "François Premier !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Qui fut le dernier roi des Français ?",
+    "options": [
+     "Louis Seize",
+     "Charles Dix",
+     "Louis-Philippe",
+     "Napoléon Trois"
+    ],
+    "answer": 2
+   },
+   "short": "Louis-Philippe",
+   "big": "C. LOUIS-PHILIPPE",
+   "voice_q": "Qui fut le dernier roi des Français ?",
+   "voice_r": "Louis-Philippe !",
+   "source": "1830-1848.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

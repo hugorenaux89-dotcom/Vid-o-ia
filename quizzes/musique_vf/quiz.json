@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🎶",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎶",
+   "🎸",
+   "🎤",
+   "🎧",
+   "🎹"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nSPÉCIAL MUSIQUE !",
+ "accroche_voice": "Vrai ou faux, spécial musique. Monte le son !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎹",
+    "text": "Le piano est un instrument à cordes frappées.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le piano est un instrument à cordes frappées.",
+   "voice_r": "Vrai ! Des marteaux frappent les cordes !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎻",
+    "text": "Un violon a quatre cordes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un violon a quatre cordes.",
+   "voice_r": "Vrai ! Quatre cordes !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎤",
+    "text": "La Marseillaise a été écrite à Marseille.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La Marseillaise a été écrite à Marseille.",
+   "voice_r": "Faux ! À Strasbourg !",
+   "source": "1792, Strasbourg.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐋",
+    "text": "Les baleines chantent.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les baleines chantent.",
+   "voice_r": "Vrai ! Surtout les baleines à bosse !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎵",
+    "text": "Une portée de musique a cinq lignes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une portée de musique a cinq lignes.",
+   "voice_r": "Vrai ! Cinq lignes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎸",
+    "text": "La guitare électrique a été inventée avant la télévision.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La guitare électrique a été inventée avant la télévision.",
+   "voice_r": "Faux ! Presque en même temps, mais après !",
+   "source": "TV 1926, guitare électrique ~1931.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥁",
+    "text": "Le xylophone est un instrument à vent.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le xylophone est un instrument à vent.",
+   "voice_r": "Faux ! C'est une percussion !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎼",
+    "text": "Beethoven a composé alors qu'il était sourd.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Beethoven a composé alors qu'il était sourd.",
+   "voice_r": "Vrai ! Sa Neuvième symphonie !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "La fête de la musique a été créée en France.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La fête de la musique a été créée en France.",
+   "voice_r": "Vrai ! En mille neuf cent quatre-vingt-deux !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎺",
+    "text": "Le saxophone a été inventé par un Belge.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le saxophone a été inventé par un Belge.",
+   "voice_r": "Vrai ! Adolphe Sax !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

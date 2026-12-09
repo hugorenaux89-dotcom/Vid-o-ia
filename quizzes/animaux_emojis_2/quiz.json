@@ -1,0 +1,137 @@
+{
+ "title": "ANIMAUX MYSTÈRE",
+ "logo": "🦊",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦊",
+   "🦉",
+   "🐊",
+   "🦩",
+   "🐿️"
+  ]
+ },
+ "accroche_screen": "10 ANIMAUX CACHÉS\nDANS DES EMOJIS !",
+ "accroche_voice": "Dix animaux cachés dans des émojis. Prêt ?",
+ "default_qtext": "QUEL EST\nCET ANIMAL ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐱🐟"
+   },
+   "short": "Poisson-chat",
+   "big": "POISSON-CHAT",
+   "voice_r": "Le poisson-chat ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🗡️🐟"
+   },
+   "short": "Espadon",
+   "big": "ESPADON",
+   "voice_r": "L'espadon !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦅👑"
+   },
+   "short": "Aigle royal",
+   "big": "AIGLE ROYAL",
+   "voice_r": "L'aigle royal ! Bien joué !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐻⚪❄️"
+   },
+   "short": "Ours polaire",
+   "big": "OURS POLAIRE",
+   "voice_r": "L'ours polaire !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐟🎈"
+   },
+   "short": "Poisson-globe",
+   "big": "POISSON-\nGLOBE",
+   "voice_r": "Le poisson-globe !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐍🔔"
+   },
+   "short": "Serpent",
+   "big": "SERPENT\nÀ SONNETTE",
+   "voice_r": "Le serpent à sonnette ! Bravo !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐒🔴🍑"
+   },
+   "short": "Babouin",
+   "big": "BABOUIN",
+   "voice_r": "Le babouin !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦋🌙"
+   },
+   "short": "Papillon nuit",
+   "big": "PAPILLON\nDE NUIT",
+   "voice_r": "Le papillon de nuit !",
+   "voice_q": "Allez !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐟🪚"
+   },
+   "short": "Poisson-scie",
+   "big": "POISSON-SCIE",
+   "voice_r": "Le poisson-scie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦎🐉🏝️"
+   },
+   "short": "Komodo",
+   "big": "DRAGON\nDE KOMODO",
+   "voice_r": "Le dragon de Komodo !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
