@@ -60,3 +60,18 @@ Thèmes ajoutés en plus des 15 de départ (fond / lueur / mots-clés) :
 | recup | RÉCUPÉRATION | bleu ardoise | bleu ciel | menthe |
 | rugby | LE RUGBY | vert foncé | blanc | doré |
 | nutrition | BIEN MANGER | vert olive sombre | vert pomme | orange |
+
+## Vidéos texte animé
+
+`engine/textvideo.py` transforme chaque ligne de `scripts/videos.txt` en vidéo 1080×1920 de 10 à 20 s :
+mots qui apparaissent en « pop », mots-clés en couleur avec halo, fond animé aux couleurs du thème (`engine/themes.py`),
+étiquette + barre de progression, punchline + encart « Envoie ça à quelqu'un qui doit le voir ».
+Musique originale synthétisée : intro calme, drop au 2e écran, whoosh à chaque changement, impact sur la punchline.
+
+```bash
+python3 tools/render_texts.py output/textes --jobs 4            # tout (≈ 45 min pour 511 vidéos)
+python3 tools/render_texts.py output/textes --only foot,muscu    # certains thèmes
+python3 tools/render_texts.py /tmp/prev --preview --only sport   # images d'aperçu
+```
+
+Les vidéos déjà rendues sont sautées : relancer la commande ne rend que les nouvelles lignes.
