@@ -1,0 +1,221 @@
+{
+ "title": "QUIZ NATURE",
+ "logo": "🌦️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌦️",
+   "🌋",
+   "🌪️",
+   "❄️",
+   "🌈"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LA NATURE !",
+ "accroche_voice": "Dix questions sur la nature et la météo. C'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌈",
+    "prompt": "Que faut-il pour voir un arc-en-ciel ?",
+    "options": [
+     "De la neige et du vent",
+     "Du soleil et de la pluie",
+     "La nuit",
+     "Du brouillard seul"
+    ],
+    "answer": 1
+   },
+   "short": "Soleil + pluie",
+   "big": "B. DU SOLEIL ET DE LA PLUIE",
+   "voice_q": "Que faut-il pour voir un arc-en-ciel ?",
+   "voice_r": "Du soleil et de la pluie ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "❄️",
+    "prompt": "Combien de branches a un flocon de neige ?",
+    "options": [
+     "Quatre",
+     "Cinq",
+     "Six",
+     "Huit"
+    ],
+    "answer": 2
+   },
+   "short": "Six",
+   "big": "C. SIX",
+   "voice_q": "Combien de branches a un flocon de neige ?",
+   "voice_r": "Six branches !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚡",
+    "prompt": "Qu'est-ce qu'on voit en premier ?",
+    "options": [
+     "Le tonnerre",
+     "L'éclair",
+     "Les deux en même temps",
+     "Ça dépend"
+    ],
+    "answer": 1
+   },
+   "short": "L'éclair",
+   "big": "B. L'ÉCLAIR",
+   "voice_q": "Qu'est-ce qu'on voit en premier ?",
+   "voice_r": "L'éclair ! La lumière va plus vite que le son !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌋",
+    "prompt": "Comment s'appelle la roche en fusion sous terre ?",
+    "options": [
+     "La lave",
+     "Le magma",
+     "Le basalte",
+     "La cendre"
+    ],
+    "answer": 1
+   },
+   "short": "Le magma",
+   "big": "B. LE MAGMA",
+   "voice_q": "Comment s'appelle la roche en fusion sous terre ?",
+   "voice_r": "Le magma ! Ça devient de la lave dehors !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌪️",
+    "prompt": "Comment s'appelle un cyclone dans l'océan Atlantique ?",
+    "options": [
+     "Un typhon",
+     "Un ouragan",
+     "Une tornade",
+     "Une tempête"
+    ],
+    "answer": 1
+   },
+   "short": "Un ouragan",
+   "big": "B. UN OURAGAN",
+   "voice_q": "Comment s'appelle un cyclone dans l'océan Atlantique ?",
+   "voice_r": "Un ouragan !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍂",
+    "prompt": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+    "options": [
+     "Le froid les peint",
+     "La chlorophylle disparaît",
+     "La pluie les lave",
+     "Les insectes"
+    ],
+    "answer": 1
+   },
+   "short": "Chlorophylle",
+   "big": "B. LA CHLOROPHYLLE DISPARAÎT",
+   "voice_q": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+   "voice_r": "La chlorophylle disparaît ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌍",
+    "prompt": "Quelle couche protège la Terre des rayons UV ?",
+    "options": [
+     "La couche d'ozone",
+     "Les nuages",
+     "La troposphère",
+     "Le champ magnétique"
+    ],
+    "answer": 0
+   },
+   "short": "Ozone",
+   "big": "A. LA COUCHE D'OZONE",
+   "voice_q": "Quelle couche protège la Terre des rayons UV ?",
+   "voice_r": "La couche d'ozone !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌳",
+    "prompt": "Quel est l'arbre le plus vieux connu, environ ?",
+    "options": [
+     "Cinq cents ans",
+     "Mille ans",
+     "Plus de quatre mille ans",
+     "Dix mille ans"
+    ],
+    "answer": 2
+   },
+   "short": "4 000+ ans",
+   "big": "C. PLUS DE QUATRE MILLE ANS",
+   "voice_q": "Quel est l'arbre le plus vieux connu, environ ?",
+   "voice_r": "Plus de quatre mille ans !",
+   "source": "Pin Bristlecone Mathusalem.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌡️",
+    "prompt": "Où a-t-on mesuré la température la plus chaude sur Terre ?",
+    "options": [
+     "Au Sahara",
+     "Dans la Vallée de la Mort",
+     "En Inde",
+     "En Australie"
+    ],
+    "answer": 1
+   },
+   "short": "Death Valley",
+   "big": "B. DANS LA VALLÉE DE LA MORT",
+   "voice_q": "Où a-t-on mesuré la température la plus chaude sur Terre ?",
+   "voice_r": "Dans la Vallée de la Mort ! Cinquante-six degrés !",
+   "source": "56,7 °C (1913, contesté).",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧊",
+    "prompt": "Quelle part de l'eau douce est stockée dans les glaces ?",
+    "options": [
+     "Dix pour cent",
+     "Trente pour cent",
+     "Près de soixante-dix pour cent",
+     "Quatre-vingt-dix-neuf pour cent"
+    ],
+    "answer": 2
+   },
+   "short": "~70 %",
+   "big": "C. PRÈS DE SOIXANTE-DIX POUR CENT",
+   "voice_q": "Quelle part de l'eau douce est stockée dans les glaces ?",
+   "voice_r": "Près de soixante-dix pour cent !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

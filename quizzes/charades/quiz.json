@@ -1,0 +1,161 @@
+{
+ "title": "CHARADES",
+ "logo": "🎭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎭",
+   "🧩",
+   "🤔",
+   "📝",
+   "💡"
+  ]
+ },
+ "accroche_screen": "10 CHARADES :\nTU TROUVES LE MOT ?",
+ "accroche_voice": "Dix charades. Trouve le mot !",
+ "default_qtext": "QUEL EST\nLE MOT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "Mon 1er miaule. Mon 2e coule du robinet. Mon tout est le logement d'un roi.",
+    "reveal_emoji": "🏰",
+    "size": 50
+   },
+   "short": "Château",
+   "big": "CHAT + EAU\n= CHÂTEAU",
+   "voice_q": "Mon premier miaule. Mon second coule du robinet. Mon tout est le logement d'un roi.",
+   "voice_r": "Château ! Chat, et eau ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Mon 1er est un rongeur. Mon 2e est le passé de « dire ». Mon tout est un légume.",
+    "reveal_emoji": "🥕",
+    "size": 50
+   },
+   "short": "Radis",
+   "big": "RAT + DIT\n= RADIS",
+   "voice_q": "Mon premier est un rongeur. Mon second est le passé de « dire ». Mon tout est un légume.",
+   "voice_r": "Radis ! Rat, et dit !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Mon 1er est le contraire de dur. Mon 2e est un poisson. Mon tout fait « bêê ».",
+    "reveal_emoji": "🐑",
+    "size": 50
+   },
+   "short": "Mouton",
+   "big": "MOU + THON\n= MOUTON",
+   "voice_q": "Mon premier est le contraire de dur. Mon second est un poisson. Mon tout fait « bêê ».",
+   "voice_r": "Mouton ! Mou, et thon ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Mon 1er est le contraire de haut. Mon 2e est le contraire de tard. Mon tout flotte.",
+    "reveal_emoji": "⛵",
+    "size": 50
+   },
+   "short": "Bateau",
+   "big": "BAS + TÔT\n= BATEAU",
+   "voice_q": "Mon premier est le contraire de haut. Mon second est le contraire de tard. Mon tout flotte.",
+   "voice_r": "Bateau ! Bas, et tôt !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Mon 1er est une note de musique. Mon 2e se mange au petit-déjeuner. Mon tout a de grandes oreilles.",
+    "reveal_emoji": "🐇",
+    "size": 50
+   },
+   "short": "Lapin",
+   "big": "LA + PAIN\n= LAPIN",
+   "voice_q": "Mon premier est une note de musique. Mon second se mange au petit-déjeuner. Mon tout a de grandes oreilles.",
+   "voice_r": "Lapin ! La, et pain !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Mon 1er se lit sur une balance. Mon 2e s'écoute. Mon tout nage.",
+    "reveal_emoji": "🐟",
+    "size": 50
+   },
+   "short": "Poisson",
+   "big": "POIDS + SON\n= POISSON",
+   "voice_q": "Mon premier se lit sur une balance. Mon second s'écoute. Mon tout nage.",
+   "voice_r": "Poisson ! Poids, et son ! Bravo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Mon 1er miaule. Mon 2e s'écrit. Mon tout a des bosses.",
+    "reveal_emoji": "🐫",
+    "size": 50
+   },
+   "short": "Chameau",
+   "big": "CHAT + MOT\n= CHAMEAU",
+   "voice_q": "Mon premier miaule. Mon second s'écrit. Mon tout a des bosses.",
+   "voice_r": "Chameau ! Chat, et mot !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Mon 1er est un légume vert. Mon 2e, c'est ce que vous êtes. Mon tout est un oiseau de nuit.",
+    "reveal_emoji": "🦉",
+    "size": 50
+   },
+   "short": "Chouette",
+   "big": "CHOU + ÊTES\n= CHOUETTE",
+   "voice_q": "Mon premier est un légume vert. Mon second, c'est ce que vous êtes. Mon tout est un oiseau de nuit.",
+   "voice_r": "Chouette ! Chou, et êtes !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Mon 1er est la 1re lettre de l'alphabet. Mon 2e est une céréale. Mon 3e coule du robinet. Mon tout est un légume.",
+    "reveal_emoji": "🫘",
+    "size": 50
+   },
+   "short": "Haricot",
+   "big": "A + RIZ + EAU\n= HARICOT",
+   "voice_q": "Mon premier est la première lettre de l'alphabet. Mon second est une céréale. Mon troisième coule du robinet. Mon tout est un légume.",
+   "voice_r": "Haricot ! A, riz, et eau !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Mon 1er est le contraire de rien. Mon 2e sert à demander le moment. Mon tout est un oiseau au gros bec.",
+    "reveal_emoji": "🦜",
+    "size": 50
+   },
+   "short": "Toucan",
+   "big": "TOUT + QUAND\n= TOUCAN",
+   "voice_q": "Le dernier ! Mon premier est le contraire de rien. Mon second sert à demander le moment. Mon tout est un oiseau au gros bec.",
+   "voice_r": "Toucan ! Tout, et quand !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

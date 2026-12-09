@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏠",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏠",
+   "🪥",
+   "🧴",
+   "📱",
+   "🔑"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nTES OBJETS DU QUOTIDIEN !",
+ "accroche_voice": "Vrai ou faux, tes objets du quotidien. Tu vas être surpris !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📱",
+    "text": "Un téléphone a plus de bactéries qu'une cuvette de toilettes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un téléphone a plus de bactéries qu'une cuvette de toilettes.",
+   "voice_r": "Vrai ! Souvent, oui !",
+   "source": "Études répétées.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪥",
+    "text": "Il faut changer de brosse à dents tous les trois mois.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il faut changer de brosse à dents tous les trois mois.",
+   "voice_r": "Vrai ! Tous les trois mois !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍯",
+    "text": "Le miel est le seul aliment qui ne pourrit pas.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le miel est le seul aliment qui ne pourrit pas.",
+   "voice_r": "Faux ! Le sel et le sucre non plus !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧲",
+    "text": "Les aimants effacent les cartes bancaires à puce.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les aimants effacent les cartes bancaires à puce.",
+   "voice_r": "Faux ! La puce ne craint pas les aimants !",
+   "source": "La piste magnétique, si.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔋",
+    "text": "Mettre des piles au frigo les fait durer plus longtemps.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Mettre des piles au frigo les fait durer plus longtemps.",
+   "voice_r": "Faux ! Ça ne sert à rien aujourd'hui !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍌",
+    "text": "Les bananes noircissent plus vite au frigo.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les bananes noircissent plus vite au frigo.",
+   "voice_r": "Vrai ! La peau noircit !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👕",
+    "text": "Le jean a été inventé pour les mineurs.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le jean a été inventé pour les mineurs.",
+   "voice_r": "Vrai ! Pour les chercheurs d'or !",
+   "source": "Levi Strauss, 1873.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "✏️",
+    "text": "Un crayon peut tracer une ligne de plusieurs kilomètres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un crayon peut tracer une ligne de plusieurs kilomètres.",
+   "voice_r": "Vrai ! Environ cinquante kilomètres !",
+   "source": "Estimation ~56 km.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧻",
+    "text": "Le papier toilette a été inventé en Chine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le papier toilette a été inventé en Chine.",
+   "voice_r": "Vrai ! Au sixième siècle !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪒",
+    "text": "Se raser fait repousser les poils plus épais.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Se raser fait repousser les poils plus épais.",
+   "voice_r": "Faux ! C'est une légende !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
