@@ -1,0 +1,137 @@
+{
+ "title": "DEVINE LE MOT",
+ "logo": "🔤",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔤",
+   "🤔",
+   "💡",
+   "🧩",
+   "❓"
+  ]
+ },
+ "accroche_screen": "10 MOTS EN EMOJIS :\nTU LES TROUVES ?",
+ "accroche_voice": "Dix mots cachés en émojis. Tu les trouves ?",
+ "default_qtext": "QUEL EST\nCE MOT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "☀️🌻"
+   },
+   "short": "Tournesol",
+   "big": "TOURNESOL",
+   "voice_r": "Tournesol ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌈⛈️"
+   },
+   "short": "Arc-en-ciel",
+   "big": "ARC-EN-CIEL",
+   "voice_r": "Arc-en-ciel !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎂🎉"
+   },
+   "short": "Anniversaire",
+   "big": "ANNIVERSAIRE",
+   "voice_r": "Anniversaire ! Bien joué !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⭐🐟"
+   },
+   "short": "Étoile de mer",
+   "big": "ÉTOILE DE MER",
+   "voice_r": "Étoile de mer !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍿🎬"
+   },
+   "short": "Cinéma",
+   "big": "CINÉMA",
+   "voice_r": "Cinéma !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐝🏠"
+   },
+   "short": "Ruche",
+   "big": "RUCHE",
+   "voice_r": "Une ruche ! Bravo !",
+   "voice_q": "Facile ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌙🍯"
+   },
+   "short": "Lune de miel",
+   "big": "LUNE DE MIEL",
+   "voice_r": "Lune de miel !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦶⚽"
+   },
+   "short": "Football",
+   "big": "FOOTBALL",
+   "voice_r": "Football !",
+   "voice_q": "Concentre-toi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐉🪰"
+   },
+   "short": "Libellule",
+   "big": "LIBELLULE",
+   "voice_r": "Libellule ! La mouche dragon !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧈🪰"
+   },
+   "short": "Papillon",
+   "big": "PAPILLON",
+   "voice_r": "Papillon ! Butterfly, en anglais !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "QUIZ OCÉAN",
+ "logo": "🌊",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌊",
+   "🐠",
+   "🐙",
+   "🐳",
+   "🦀"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES OCÉANS !",
+ "accroche_voice": "Dix questions sur les océans. On plonge ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Quelle part de la Terre est couverte d'eau, environ ?",
+    "options": [
+     "Un quart",
+     "La moitié",
+     "Soixante-dix pour cent",
+     "Quatre-vingt-dix pour cent"
+    ],
+    "answer": 2
+   },
+   "short": "70 %",
+   "big": "C. SOIXANTE-DIX POUR CENT",
+   "voice_q": "Quelle part de la Terre est couverte d'eau, environ ?",
+   "voice_r": "Soixante-dix pour cent ! Trop facile !",
+   "source": "~71 %.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧂",
+    "prompt": "Pourquoi l'eau de mer est-elle salée ?",
+    "options": [
+     "Les poissons",
+     "Les roches dissoutes",
+     "Le soleil",
+     "La pluie"
+    ],
+    "answer": 1
+   },
+   "short": "Roches",
+   "big": "B. LES ROCHES DISSOUTES",
+   "voice_q": "Pourquoi l'eau de mer est-elle salée ?",
+   "voice_r": "À cause des minéraux des roches !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐳",
+    "prompt": "Comment respire une baleine ?",
+    "options": [
+     "Avec des branchies",
+     "Avec des poumons",
+     "Par la peau",
+     "Elle ne respire pas"
+    ],
+    "answer": 1
+   },
+   "short": "Poumons",
+   "big": "B. AVEC DES POUMONS",
+   "voice_q": "Comment respire une baleine ?",
+   "voice_r": "Avec des poumons ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕳️",
+    "prompt": "Quelle est la fosse la plus profonde du monde ?",
+    "options": [
+     "Fosse des Mariannes",
+     "Fosse de Porto Rico",
+     "Fosse du Japon",
+     "Fosse des Tonga"
+    ],
+    "answer": 0
+   },
+   "short": "Mariannes",
+   "big": "A. FOSSE DES MARIANNES",
+   "voice_q": "Quelle est la fosse la plus profonde du monde ?",
+   "voice_r": "La fosse des Mariannes ! Onze kilomètres !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐠",
+    "prompt": "Quel poisson vit dans les anémones ?",
+    "options": [
+     "Le poisson-chirurgien",
+     "Le poisson-clown",
+     "Le mérou",
+     "Le poisson-ange"
+    ],
+    "answer": 1
+   },
+   "short": "Poisson-clown",
+   "big": "B. LE POISSON-CLOWN",
+   "voice_q": "Quel poisson vit dans les anémones ?",
+   "voice_r": "Le poisson-clown !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪸",
+    "prompt": "Quelle est la plus grande barrière de corail ?",
+    "options": [
+     "En Australie",
+     "Au Mexique",
+     "En Égypte",
+     "Aux Maldives"
+    ],
+    "answer": 0
+   },
+   "short": "Australie",
+   "big": "A. EN AUSTRALIE",
+   "voice_q": "Quelle est la plus grande barrière de corail ?",
+   "voice_r": "En Australie ! Bravo !",
+   "source": "Grande Barrière.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐙",
+    "prompt": "De quelle couleur est le sang de la pieuvre ?",
+    "options": [
+     "Rouge",
+     "Bleu",
+     "Vert",
+     "Transparent"
+    ],
+    "answer": 1
+   },
+   "short": "Bleu",
+   "big": "B. BLEU",
+   "voice_q": "De quelle couleur est le sang de la pieuvre ?",
+   "voice_r": "Bleu ! À cause du cuivre !",
+   "source": "Hémocyanine.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦈",
+    "prompt": "Quel est le plus grand poisson du monde ?",
+    "options": [
+     "Le grand requin blanc",
+     "Le requin-baleine",
+     "L'espadon",
+     "Le thon rouge"
+    ],
+    "answer": 1
+   },
+   "short": "Requin-baleine",
+   "big": "B. LE REQUIN-BALEINE",
+   "voice_q": "Quel est le plus grand poisson du monde ?",
+   "voice_r": "Le requin-baleine !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌕",
+    "prompt": "Qu'est-ce qui provoque les marées ?",
+    "options": [
+     "Le vent",
+     "La Lune",
+     "Les volcans",
+     "Les baleines"
+    ],
+    "answer": 1
+   },
+   "short": "La Lune",
+   "big": "B. LA LUNE",
+   "voice_q": "Qu'est-ce qui provoque les marées ?",
+   "voice_r": "La Lune ! Et un peu le Soleil !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧭",
+    "prompt": "Quelle part des océans a été explorée en détail ?",
+    "options": [
+     "Moins de dix pour cent",
+     "La moitié",
+     "Les trois quarts",
+     "Presque tout"
+    ],
+    "answer": 0
+   },
+   "short": "Moins de 10 %",
+   "big": "A. MOINS DE DIX POUR CENT",
+   "voice_q": "Quelle part des océans a été explorée en détail ?",
+   "voice_r": "Moins de dix pour cent !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

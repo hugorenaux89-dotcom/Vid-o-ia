@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏟️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏟️",
+   "⚽",
+   "🏀",
+   "🎾",
+   "🏅"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nSPÉCIAL SPORT !",
+ "accroche_voice": "Vrai ou faux, spécial sport. Échauffe-toi !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⚽",
+    "text": "Un match de foot dure quatre-vingt-dix minutes, hors arrêts de jeu.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un match de foot dure quatre-vingt-dix minutes, hors arrêts de jeu.",
+   "voice_r": "Vrai ! Deux fois quarante-cinq !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏀",
+    "text": "Le basket a été inventé aux États-Unis.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le basket a été inventé aux États-Unis.",
+   "voice_r": "Vrai ! En mille huit cent quatre-vingt-onze !",
+   "source": "James Naismith.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎾",
+    "text": "Au tennis, après quinze et trente, on compte quarante-cinq.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Au tennis, après quinze et trente, on compte quarante-cinq.",
+   "voice_r": "Faux ! On compte quarante !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏅",
+    "text": "Les médailles d'or olympiques sont en or massif.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les médailles d'or olympiques sont en or massif.",
+   "voice_r": "Faux ! Surtout de l'argent, plaqué or !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏉",
+    "text": "Au rugby, on peut faire une passe vers l'avant.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Au rugby, on peut faire une passe vers l'avant.",
+   "voice_r": "Faux ! Seulement vers l'arrière !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥅",
+    "text": "Le gardien de but peut toucher le ballon avec les mains dans sa surface.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le gardien de but peut toucher le ballon avec les mains dans sa surface.",
+   "voice_r": "Vrai ! Dans sa surface !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏊",
+    "text": "Michael Phelps a gagné plus de vingt médailles d'or olympiques.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Michael Phelps a gagné plus de vingt médailles d'or olympiques.",
+   "voice_r": "Vrai ! Vingt-trois !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🚴",
+    "text": "Le Tour de France existe depuis plus de cent ans.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le Tour de France existe depuis plus de cent ans.",
+   "voice_r": "Vrai ! Depuis mille neuf cent trois !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏐",
+    "text": "Au volley, une équipe a six joueurs sur le terrain.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Au volley, une équipe a six joueurs sur le terrain.",
+   "voice_r": "Vrai ! Six !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⛳",
+    "text": "Des astronautes ont joué au golf sur la Lune.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Des astronautes ont joué au golf sur la Lune.",
+   "voice_r": "Vrai ! Alan Shepard, en soixante et onze !",
+   "source": "Apollo 14.",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,161 @@
+{
+ "title": "ANGLAIS",
+ "logo": "🇬🇧",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇬🇧",
+   "🇺🇸",
+   "📚",
+   "🗣️",
+   "✍️"
+  ]
+ },
+ "accroche_screen": "TRADUIS CES\n10 MOTS ANGLAIS !",
+ "accroche_voice": "Traduis ces dix mots anglais. Easy ?",
+ "default_qtext": "EN FRANÇAIS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "Dog",
+    "reveal_emoji": "🐶",
+    "size": 95
+   },
+   "short": "Chien",
+   "big": "CHIEN",
+   "voice_q": "Dog ?",
+   "voice_r": "Chien ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Apple",
+    "reveal_emoji": "🍎",
+    "size": 95
+   },
+   "short": "Pomme",
+   "big": "POMME",
+   "voice_q": "Apple ?",
+   "voice_r": "Pomme !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "House",
+    "reveal_emoji": "🏠",
+    "size": 95
+   },
+   "short": "Maison",
+   "big": "MAISON",
+   "voice_q": "House ?",
+   "voice_r": "Maison ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Butterfly",
+    "reveal_emoji": "🦋",
+    "size": 95
+   },
+   "short": "Papillon",
+   "big": "PAPILLON",
+   "voice_q": "Butterfly ?",
+   "voice_r": "Papillon !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Strawberry",
+    "reveal_emoji": "🍓",
+    "size": 95
+   },
+   "short": "Fraise",
+   "big": "FRAISE",
+   "voice_q": "Strawberry ?",
+   "voice_r": "Fraise !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Library",
+    "reveal_emoji": "📚",
+    "size": 95
+   },
+   "short": "Bibliothèque",
+   "big": "BIBLIOTHÈQUE",
+   "voice_q": "Library ? Attention, piège !",
+   "voice_r": "Bibliothèque ! Pas librairie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Mushroom",
+    "reveal_emoji": "🍄",
+    "size": 95
+   },
+   "short": "Champignon",
+   "big": "CHAMPIGNON",
+   "voice_q": "Mushroom ?",
+   "voice_r": "Champignon !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Squirrel",
+    "reveal_emoji": "🐿️",
+    "size": 95
+   },
+   "short": "Écureuil",
+   "big": "ÉCUREUIL",
+   "voice_q": "Squirrel ?",
+   "voice_r": "Écureuil !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Eyebrow",
+    "reveal_emoji": "🤨",
+    "size": 95
+   },
+   "short": "Sourcil",
+   "big": "SOURCIL",
+   "voice_q": "Eyebrow ?",
+   "voice_r": "Sourcil !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Wheelbarrow",
+    "reveal_emoji": "🛒",
+    "size": 95
+   },
+   "short": "Brouette",
+   "big": "BROUETTE",
+   "voice_q": "Le dernier ! Wheelbarrow ?",
+   "voice_r": "Brouette !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
