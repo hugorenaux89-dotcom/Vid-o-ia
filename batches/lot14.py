@@ -54,5 +54,5 @@ txt("anglais_traduction", "ANGLAIS", "🇬🇧", ["🇬🇧", "🇺🇸", "📚"
     ("Mushroom", "Mushroom ?", "🍄", "Champignon", "CHAMPIGNON", "Champignon !", None),
     ("Squirrel", "Squirrel ?", "🐿️", "Écureuil", "ÉCUREUIL", "Écureuil !", None),
     ("Eyebrow", "Eyebrow ?", "🤨", "Sourcil", "SOURCIL", "Sourcil !", None),
-    ("Wheelbarrow", "Le dernier ! Wheelbarrow ?", "🛒", "Brouette", "BROUETTE", "Brouette !", None),
+    ("Wheelbarrow", "Le dernier ! Et celui-là, en français ?", "🛒", "Brouette", "BROUETTE", "Brouette !", None),
 ], size=95)
