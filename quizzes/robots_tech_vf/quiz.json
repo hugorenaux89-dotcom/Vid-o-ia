@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🤖",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🤖",
+   "💻",
+   "📱",
+   "🛰️",
+   "🔋"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLA TECHNOLOGIE !",
+ "accroche_voice": "Vrai ou faux, spécial technologie. Allume ton cerveau !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📱",
+    "text": "Le premier iPhone est sorti en deux mille sept.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le premier iPhone est sorti en deux mille sept.",
+   "voice_r": "Vrai ! En deux mille sept !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💻",
+    "text": "Le mot bug vient d'un vrai insecte coincé dans un ordinateur.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le mot bug vient d'un vrai insecte coincé dans un ordinateur.",
+   "voice_r": "Vrai ! Un papillon de nuit, en quarante-sept !",
+   "source": "Harvard Mark II, 1947.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌐",
+    "text": "Internet et le Web, c'est exactement la même chose.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Internet et le Web, c'est exactement la même chose.",
+   "voice_r": "Faux ! Le Web n'est qu'un service d'Internet !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🛰️",
+    "text": "Le GPS fonctionne grâce à des satellites.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le GPS fonctionne grâce à des satellites.",
+   "voice_r": "Vrai ! Une trentaine de satellites !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔋",
+    "text": "Il faut toujours vider complètement sa batterie de téléphone avant de la recharger.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Il faut toujours vider complètement sa batterie de téléphone avant de la recharger.",
+   "voice_r": "Faux ! Pas pour les batteries lithium !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🤖",
+    "text": "Le mot robot vient du tchèque.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le mot robot vient du tchèque.",
+   "voice_r": "Vrai ! De robota, le travail !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📧",
+    "text": "Le premier e-mail a été envoyé dans les années soixante-dix.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le premier e-mail a été envoyé dans les années soixante-dix.",
+   "voice_r": "Vrai ! En mille neuf cent soixante et onze !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🖱️",
+    "text": "La souris d'ordinateur a été inventée dans les années soixante.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La souris d'ordinateur a été inventée dans les années soixante.",
+   "voice_r": "Vrai ! Par Douglas Engelbart !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📶",
+    "text": "Le Wi-Fi veut dire Wireless Fidelity officiellement.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le Wi-Fi veut dire Wireless Fidelity officiellement.",
+   "voice_r": "Faux ! C'est juste un nom de marque !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💾",
+    "text": "Un octet contient huit bits.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un octet contient huit bits.",
+   "voice_r": "Vrai ! Huit bits !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

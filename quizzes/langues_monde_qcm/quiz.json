@@ -1,0 +1,221 @@
+{
+ "title": "LANGUES DU MONDE",
+ "logo": "🗣️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🗣️",
+   "🌍",
+   "💬",
+   "📖",
+   "🔤"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS SUR\nLES LANGUES !",
+ "accroche_voice": "Dix questions sur les langues du monde. Tu parles combien de langues ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇷",
+    "prompt": "Quelle langue parle-t-on au Brésil ?",
+    "options": [
+     "Espagnol",
+     "Portugais",
+     "Brésilien",
+     "Italien"
+    ],
+    "answer": 1
+   },
+   "short": "Portugais",
+   "big": "B. PORTUGAIS",
+   "voice_q": "Quelle langue parle-t-on au Brésil ?",
+   "voice_r": "Le portugais ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👋",
+    "prompt": "Comment dit-on bonjour en espagnol ?",
+    "options": [
+     "Hello",
+     "Hola",
+     "Ciao",
+     "Hallo"
+    ],
+    "answer": 1
+   },
+   "short": "Hola",
+   "big": "B. HOLA",
+   "voice_q": "Comment dit-on bonjour en espagnol ?",
+   "voice_r": "Hola !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🙏",
+    "prompt": "Comment dit-on merci en italien ?",
+    "options": [
+     "Gracias",
+     "Danke",
+     "Grazie",
+     "Obrigado"
+    ],
+    "answer": 2
+   },
+   "short": "Grazie",
+   "big": "C. GRAZIE",
+   "voice_q": "Comment dit-on merci en italien ?",
+   "voice_r": "Grazie ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "Quelles sont les deux langues officielles du Canada ?",
+    "options": [
+     "Anglais et français",
+     "Anglais et espagnol",
+     "Français et inuit",
+     "Anglais seulement"
+    ],
+    "answer": 0
+   },
+   "short": "Anglais,",
+   "big": "A. ANGLAIS ET FRANÇAIS",
+   "voice_q": "Quelles sont les deux langues officielles du Canada ?",
+   "voice_r": "L'anglais et le français !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "Combien la Suisse a-t-elle de langues nationales ?",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "answer": 2
+   },
+   "short": "4",
+   "big": "C. 4",
+   "voice_q": "Combien la Suisse a-t-elle de langues nationales ?",
+   "voice_r": "Quatre ! Allemand, français, italien et romanche !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌍",
+    "prompt": "Quelle langue a le plus de locuteurs natifs ?",
+    "options": [
+     "Anglais",
+     "Espagnol",
+     "Mandarin",
+     "Hindi"
+    ],
+    "answer": 2
+   },
+   "short": "Mandarin",
+   "big": "C. MANDARIN",
+   "voice_q": "Quelle langue a le plus de locuteurs natifs ?",
+   "voice_r": "Le chinois mandarin ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇬",
+    "prompt": "Quelle langue parle-t-on en Égypte ?",
+    "options": [
+     "L'arabe",
+     "Le grec",
+     "Le turc",
+     "Le persan"
+    ],
+    "answer": 0
+   },
+   "short": "Arabe",
+   "big": "A. L'ARABE",
+   "voice_q": "Quelle langue parle-t-on en Égypte ?",
+   "voice_r": "L'arabe !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🙏",
+    "prompt": "Comment dit-on merci en allemand ?",
+    "options": [
+     "Danke",
+     "Bitte",
+     "Tak",
+     "Dank je"
+    ],
+    "answer": 0
+   },
+   "short": "Danke",
+   "big": "A. DANKE",
+   "voice_q": "Comment dit-on merci en allemand ?",
+   "voice_r": "Danke !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "Quelles langues sont officielles en Belgique ?",
+    "options": [
+     "Français seulement",
+     "Français, néerlandais, allemand",
+     "Français et anglais",
+     "Néerlandais seulement"
+    ],
+    "answer": 1
+   },
+   "short": "FR, NL, DE",
+   "big": "B. FRANÇAIS, NÉERLANDAIS, ALLEMAND",
+   "voice_q": "Quelles langues sont officielles en Belgique ?",
+   "voice_r": "Français, néerlandais et allemand !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇵",
+    "prompt": "Comment dit-on merci en japonais ?",
+    "options": [
+     "Arigato",
+     "Konnichiwa",
+     "Sayonara",
+     "Kawaii"
+    ],
+    "answer": 0
+   },
+   "short": "Arigato",
+   "big": "A. ARIGATO",
+   "voice_q": "Comment dit-on merci en japonais ?",
+   "voice_r": "Arigato !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

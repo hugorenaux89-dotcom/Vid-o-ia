@@ -1,0 +1,161 @@
+{
+ "title": "DEVINETTES",
+ "logo": "🤔",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🤔",
+   "❓",
+   "💡",
+   "🧠",
+   "🔎"
+  ]
+ },
+ "accroche_screen": "10 DEVINETTES\nPOUR LES MALINS !",
+ "accroche_voice": "Dix devinettes pour les malins. Réfléchis bien !",
+ "default_qtext": "QUI\nSUIS-JE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "Le jour, je suis\nplein de pieds.\nLa nuit, je suis vide.",
+    "reveal_emoji": "👟",
+    "size": 56
+   },
+   "short": "Une chaussure",
+   "big": "UNE\nCHAUSSURE",
+   "voice_q": "Le jour, je suis plein de pieds. La nuit, je suis vide. Qui suis-je ?",
+   "voice_r": "Une chaussure ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je commence par E,\nje finis par E,\net je contiens une lettre.",
+    "reveal_emoji": "✉️",
+    "size": 56
+   },
+   "short": "Une enveloppe",
+   "big": "UNE\nENVELOPPE",
+   "voice_q": "Je commence par E, je finis par E, et je ne contiens qu'une lettre.",
+   "voice_r": "Une enveloppe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je grandis\nquand je mange,\nje meurs si je bois.",
+    "reveal_emoji": "🔥",
+    "size": 56
+   },
+   "short": "Le feu",
+   "big": "LE FEU",
+   "voice_q": "Je grandis quand je mange, et je meurs si je bois.",
+   "voice_r": "Le feu ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'ai un œil\nmais je ne vois rien,\net je tourne très vite.",
+    "reveal_emoji": "🌀",
+    "size": 56
+   },
+   "short": "Un cyclone",
+   "big": "UN CYCLONE",
+   "voice_q": "J'ai un œil mais je ne vois rien, et je tourne très vite.",
+   "voice_r": "Un cyclone !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je monte\nmais je ne\nredescends jamais.",
+    "reveal_emoji": "🎂",
+    "size": 56
+   },
+   "short": "L'âge",
+   "big": "L'ÂGE",
+   "voice_q": "Je monte, mais je ne redescends jamais.",
+   "voice_r": "Ton âge !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je fais le tour\ndu monde en restant\ndans mon coin.",
+    "reveal_emoji": "📮",
+    "size": 56
+   },
+   "short": "Un timbre",
+   "big": "UN TIMBRE",
+   "voice_q": "Je fais le tour du monde en restant dans mon coin.",
+   "voice_r": "Un timbre ! Bravo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Plus je suis chaud,\nplus je suis frais.",
+    "reveal_emoji": "🥖",
+    "size": 56
+   },
+   "short": "Le pain",
+   "big": "LE PAIN",
+   "voice_q": "Plus je suis chaud, plus je suis frais.",
+   "voice_r": "Le pain !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Plus je vieillis,\nplus je\nrapetisse.",
+    "reveal_emoji": "🕯️",
+    "size": 56
+   },
+   "short": "Une bougie",
+   "big": "UNE BOUGIE",
+   "voice_q": "Plus je vieillis, plus je rapetisse.",
+   "voice_r": "Une bougie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "On me gonfle d'air\npuis on me donne\ndes coups de pied.",
+    "reveal_emoji": "⚽",
+    "size": 56
+   },
+   "short": "Un ballon",
+   "big": "UN BALLON",
+   "voice_q": "On me gonfle d'air, puis on me donne des coups de pied.",
+   "voice_r": "Un ballon !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Quatre pattes le matin,\ndeux à midi,\ntrois le soir.",
+    "reveal_emoji": "🧓",
+    "size": 56
+   },
+   "short": "L'humain",
+   "big": "L'HUMAIN",
+   "voice_q": "Le dernier, l'énigme du Sphinx ! Quatre pattes le matin, deux à midi, trois le soir.",
+   "voice_r": "L'humain ! Bébé, adulte, puis avec une canne !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
