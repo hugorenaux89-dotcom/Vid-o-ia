@@ -1,0 +1,161 @@
+{
+ "title": "DEVINETTES",
+ "logo": "🏠",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏠",
+   "🔑",
+   "🛋️",
+   "🚪",
+   "🧹"
+  ]
+ },
+ "accroche_screen": "10 DEVINETTES\nDE LA MAISON !",
+ "accroche_voice": "Dix devinettes cachées dans ta maison. Cherche bien !",
+ "default_qtext": "QUI SUIS-JE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "J'ai un cou, deux bras, mais pas de mains. On m'accroche dans l'armoire.",
+    "reveal_emoji": "👔",
+    "size": 54
+   },
+   "short": "Une chemise",
+   "big": "UNE CHEMISE",
+   "voice_q": "J'ai un cou, deux bras, mais pas de mains. On m'accroche dans l'armoire.",
+   "voice_r": "Une chemise ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je m'ouvre et je me ferme, mais je ne parle jamais.",
+    "reveal_emoji": "🚪",
+    "size": 54
+   },
+   "short": "Une porte",
+   "big": "UNE PORTE",
+   "voice_q": "Je m'ouvre et je me ferme, mais je ne parle jamais. On passe à travers moi.",
+   "voice_r": "Une porte !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je montre ton visage, mais je n'ai pas d'yeux.",
+    "reveal_emoji": "🪞",
+    "size": 54
+   },
+   "short": "Un miroir",
+   "big": "UN MIROIR",
+   "voice_q": "Je montre ton visage, mais je n'ai pas d'yeux.",
+   "voice_r": "Un miroir ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je chauffe, je sonne, et ton repas tourne en moi.",
+    "reveal_emoji": "🍲",
+    "size": 54
+   },
+   "short": "Micro-ondes",
+   "big": "MICRO-ONDES",
+   "voice_q": "Je chauffe, je sonne, et ton repas tourne en moi.",
+   "voice_r": "Le micro-ondes !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'ai des dents et je démêle les cheveux.",
+    "reveal_emoji": "🪮",
+    "size": 54
+   },
+   "short": "Un peigne",
+   "big": "UN PEIGNE",
+   "voice_q": "J'ai des dents, et je démêle les cheveux.",
+   "voice_r": "Un peigne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je garde le froid et la lumière s'allume quand on m'ouvre.",
+    "reveal_emoji": "🧊",
+    "size": 54
+   },
+   "short": "Le frigo",
+   "big": "LE FRIGO",
+   "voice_q": "Je garde le froid, et ma lumière s'allume quand on m'ouvre.",
+   "voice_r": "Le frigo ! Bravo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'avale la poussière sans jamais tousser.",
+    "reveal_emoji": "🧹",
+    "size": 54
+   },
+   "short": "Aspirateur",
+   "big": "L'ASPIRATEUR",
+   "voice_q": "J'avale la poussière sans jamais tousser.",
+   "voice_r": "L'aspirateur !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "L'été, je tourne au plafond pour te rafraîchir.",
+    "reveal_emoji": "🌀",
+    "size": 54
+   },
+   "short": "Ventilateur",
+   "big": "LE VENTILATEUR",
+   "voice_q": "L'été, je tourne au plafond pour te rafraîchir.",
+   "voice_r": "Le ventilateur !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Plus je travaille, plus je deviens petite. Je mousse.",
+    "reveal_emoji": "🧼",
+    "size": 54
+   },
+   "short": "Savonnette",
+   "big": "LA SAVONNETTE",
+   "voice_q": "Plus je travaille, plus je deviens petite. Et je mousse !",
+   "voice_r": "La savonnette !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'ai des pieds, un dos, mais je ne marche jamais.",
+    "reveal_emoji": "🪑",
+    "size": 54
+   },
+   "short": "Une chaise",
+   "big": "UNE CHAISE",
+   "voice_q": "Le dernier ! J'ai quatre pieds et un dos, mais je ne marche jamais.",
+   "voice_r": "Une chaise !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

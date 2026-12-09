@@ -1,0 +1,221 @@
+{
+ "title": "MOYEN ÂGE",
+ "logo": "🛡️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🛡️",
+   "⚔️",
+   "🏰",
+   "🐴",
+   "👑"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LE MOYEN ÂGE !",
+ "accroche_voice": "Dix questions sur le Moyen Âge. En garde !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏰",
+    "prompt": "Comment s'appelle le pont qu'on relève devant un château ?",
+    "options": [
+     "Le pont-levis",
+     "Le pont suspendu",
+     "La passerelle",
+     "Le viaduc"
+    ],
+    "answer": 0
+   },
+   "short": "Pont-levis",
+   "big": "A. LE PONT-LEVIS",
+   "voice_q": "Comment s'appelle le pont qu'on relève devant un château ?",
+   "voice_r": "Le pont-levis ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛡️",
+    "prompt": "Comment appelle-t-on la cérémonie pour devenir chevalier ?",
+    "options": [
+     "Le sacre",
+     "L'adoubement",
+     "Le baptême",
+     "La croisade"
+    ],
+    "answer": 1
+   },
+   "short": "Adoubement",
+   "big": "B. L'ADOUBEMENT",
+   "voice_q": "Comment appelle-t-on la cérémonie pour devenir chevalier ?",
+   "voice_r": "L'adoubement !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Comment s'appelle le fossé rempli d'eau autour d'un château ?",
+    "options": [
+     "Les douves",
+     "Le donjon",
+     "Les remparts",
+     "La herse"
+    ],
+    "answer": 0
+   },
+   "short": "Les douves",
+   "big": "A. LES DOUVES",
+   "voice_q": "Comment s'appelle le fossé rempli d'eau autour d'un château ?",
+   "voice_r": "Les douves ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗼",
+    "prompt": "Quelle est la plus haute tour d'un château fort ?",
+    "options": [
+     "Le beffroi",
+     "Le donjon",
+     "Le clocher",
+     "Le minaret"
+    ],
+    "answer": 1
+   },
+   "short": "Le donjon",
+   "big": "B. LE DONJON",
+   "voice_q": "Quelle est la plus haute tour d'un château fort ?",
+   "voice_r": "Le donjon !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚔️",
+    "prompt": "Comment appelle-t-on le jeune qui sert un chevalier ?",
+    "options": [
+     "Le page ou l'écuyer",
+     "Le bouffon",
+     "Le serf",
+     "Le moine"
+    ],
+    "answer": 0
+   },
+   "short": "Écuyer",
+   "big": "A. LE PAGE OU L'ÉCUYER",
+   "voice_q": "Comment appelle-t-on le jeune qui sert un chevalier ?",
+   "voice_r": "L'écuyer !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐀",
+    "prompt": "Quelle grande épidémie a frappé l'Europe en mille trois cent quarante-sept ?",
+    "options": [
+     "La grippe",
+     "La peste noire",
+     "Le choléra",
+     "La variole"
+    ],
+    "answer": 1
+   },
+   "short": "Peste noire",
+   "big": "B. LA PESTE NOIRE",
+   "voice_q": "Quelle grande épidémie a frappé l'Europe en mille trois cent quarante-sept ?",
+   "voice_r": "La peste noire ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📜",
+    "prompt": "Qui écrivait les livres à la main au Moyen Âge ?",
+    "options": [
+     "Les chevaliers",
+     "Les moines copistes",
+     "Les rois",
+     "Les marchands"
+    ],
+    "answer": 1
+   },
+   "short": "Moines",
+   "big": "B. LES MOINES COPISTES",
+   "voice_q": "Qui écrivait les livres à la main au Moyen Âge ?",
+   "voice_r": "Les moines copistes !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎯",
+    "prompt": "Quelle arme lançait de grosses pierres sur les châteaux ?",
+    "options": [
+     "L'arbalète",
+     "Le trébuchet",
+     "La lance",
+     "Le bouclier"
+    ],
+    "answer": 1
+   },
+   "short": "Trébuchet",
+   "big": "B. LE TRÉBUCHET",
+   "voice_q": "Quelle arme lançait de grosses pierres sur les châteaux ?",
+   "voice_r": "Le trébuchet !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏹",
+    "prompt": "Quel héros anglais volait les riches pour donner aux pauvres ?",
+    "options": [
+     "Ivanhoé",
+     "Robin des Bois",
+     "Lancelot",
+     "Guillaume Tell"
+    ],
+    "answer": 1
+   },
+   "short": "Robin des Bois",
+   "big": "B. ROBIN DES BOIS",
+   "voice_q": "Quel héros anglais volait les riches pour donner aux pauvres ?",
+   "voice_r": "Robin des Bois !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧵",
+    "prompt": "Quelle broderie raconte la conquête de l'Angleterre en mille soixante-six ?",
+    "options": [
+     "La tapisserie de Bayeux",
+     "La dame à la licorne",
+     "Le suaire de Turin",
+     "L'Apocalypse d'Angers"
+    ],
+    "answer": 0
+   },
+   "short": "Bayeux",
+   "big": "A. LA TAPISSERIE DE BAYEUX",
+   "voice_q": "Quelle broderie raconte la conquête de l'Angleterre en mille soixante-six ?",
+   "voice_r": "La tapisserie de Bayeux !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
