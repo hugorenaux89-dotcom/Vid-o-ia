@@ -1,0 +1,171 @@
+{
+ "title": "MÉLANGE DE COULEURS",
+ "logo": "🎨",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎨",
+   "🖌️",
+   "🌈",
+   "🖍️",
+   "🎨"
+  ]
+ },
+ "accroche_screen": "10 MÉLANGES\nDE COULEURS !",
+ "accroche_voice": "Dix mélanges de couleurs en peinture. Quelle couleur on obtient ?",
+ "default_qtext": "QUELLE\nCOULEUR ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "🟦 + 🟨",
+    "reveal_emoji": "🟩",
+    "size": 110,
+    "reveal_text": "Bleu + Jaune = Vert"
+   },
+   "short": "Vert",
+   "big": "VERT",
+   "voice_q": "Bleu plus jaune ?",
+   "voice_r": "Vert ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "🟥 + 🟨",
+    "reveal_emoji": "🟧",
+    "size": 110,
+    "reveal_text": "Rouge + Jaune = Orange"
+   },
+   "short": "Orange",
+   "big": "ORANGE",
+   "voice_q": "Rouge plus jaune ?",
+   "voice_r": "Orange !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "🟥 + 🟦",
+    "reveal_emoji": "🟪",
+    "size": 110,
+    "reveal_text": "Rouge + Bleu = Violet"
+   },
+   "short": "Violet",
+   "big": "VIOLET",
+   "voice_q": "Rouge plus bleu ?",
+   "voice_r": "Violet ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "🟥 + ⬜",
+    "reveal_emoji": "🩷",
+    "size": 110,
+    "reveal_text": "Rouge + Blanc = Rose"
+   },
+   "short": "Rose",
+   "big": "ROSE",
+   "voice_q": "Rouge plus blanc ?",
+   "voice_r": "Rose !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "⬛ + ⬜",
+    "reveal_emoji": "🩶",
+    "size": 110,
+    "reveal_text": "Noir + Blanc = Gris"
+   },
+   "short": "Gris",
+   "big": "GRIS",
+   "voice_q": "Noir plus blanc ?",
+   "voice_r": "Gris !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "🟦 + ⬜",
+    "reveal_emoji": "🩵",
+    "size": 110,
+    "reveal_text": "Bleu + Blanc = Bleu clair"
+   },
+   "short": "Bleu clair",
+   "big": "BLEU CLAIR",
+   "voice_q": "Bleu plus blanc ?",
+   "voice_r": "Bleu clair ! Bravo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "🟧 + ⬛",
+    "reveal_emoji": "🟫",
+    "size": 110,
+    "reveal_text": "Orange + Noir = Marron"
+   },
+   "short": "Marron",
+   "big": "MARRON",
+   "voice_q": "Orange plus noir ?",
+   "voice_r": "Marron !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "🟥 + 🟩",
+    "reveal_emoji": "🟫",
+    "size": 110,
+    "reveal_text": "Rouge + Vert = Marron"
+   },
+   "short": "Marron",
+   "big": "MARRON",
+   "voice_q": "Rouge plus vert ?",
+   "voice_r": "Marron ! Des couleurs complémentaires !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "🟨 + ⬜",
+    "reveal_emoji": "🟨",
+    "size": 110,
+    "reveal_text": "Jaune + Blanc = Jaune pâle"
+   },
+   "short": "Jaune pâle",
+   "big": "JAUNE PÂLE",
+   "voice_q": "Jaune plus blanc ?",
+   "voice_r": "Jaune pâle !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "🟦 + 🟨 + 🟥",
+    "reveal_emoji": "🟫",
+    "size": 110,
+    "reveal_text": "Les 3 primaires = Marron foncé"
+   },
+   "short": "Marron",
+   "big": "MARRON",
+   "voice_q": "Le dernier ! Les trois couleurs primaires ?",
+   "voice_r": "Un marron foncé, presque noir !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

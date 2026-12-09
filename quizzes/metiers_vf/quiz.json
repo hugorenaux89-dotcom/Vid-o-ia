@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "👷",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "👷",
+   "👩‍⚕️",
+   "👨‍🍳",
+   "👮",
+   "👩‍🚀"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES MÉTIERS !",
+ "accroche_voice": "Vrai ou faux, spécial métiers. Au boulot !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👨‍🍳",
+    "text": "La toque d'un chef cuisinier a souvent cent plis.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La toque d'un chef cuisinier a souvent cent plis.",
+   "voice_r": "Vrai ! Selon la tradition, pour cent façons de cuire un œuf !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦷",
+    "text": "Un orthodontiste soigne les pieds.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Un orthodontiste soigne les pieds.",
+   "voice_r": "Faux ! Il redresse les dents !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐴",
+    "text": "Un maréchal-ferrant pose des fers aux chevaux.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un maréchal-ferrant pose des fers aux chevaux.",
+   "voice_r": "Vrai ! Exactement !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "Un cartographe dessine des cartes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un cartographe dessine des cartes.",
+   "voice_r": "Vrai ! Des cartes géographiques !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍯",
+    "text": "Un apiculteur élève des abeilles.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un apiculteur élève des abeilles.",
+   "voice_r": "Vrai ! Pour le miel !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👟",
+    "text": "Un cordonnier fabrique des cordes.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Un cordonnier fabrique des cordes.",
+   "voice_r": "Faux ! Il répare les chaussures !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦴",
+    "text": "Un paléontologue étudie les fossiles.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un paléontologue étudie les fossiles.",
+   "voice_r": "Vrai ! Comme les dinosaures !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👁️",
+    "text": "Un ophtalmologue soigne les oreilles.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Un ophtalmologue soigne les oreilles.",
+   "voice_r": "Faux ! Il soigne les yeux !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍇",
+    "text": "Un viticulteur cultive la vigne.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un viticulteur cultive la vigne.",
+   "voice_r": "Vrai ! Pour le raisin et le vin !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎻",
+    "text": "Un luthier fabrique des instruments à cordes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un luthier fabrique des instruments à cordes.",
+   "voice_r": "Vrai ! Violons, guitares !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

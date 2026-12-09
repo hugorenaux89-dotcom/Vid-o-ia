@@ -1,0 +1,221 @@
+{
+ "title": "CALENDRIER",
+ "logo": "📅",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📅",
+   "⏰",
+   "🗓️",
+   "⌛",
+   "🌗"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LE CALENDRIER !",
+ "accroche_voice": "Dix questions sur le temps et le calendrier. Top chrono !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📅",
+    "prompt": "Combien y a-t-il de mois dans une année ?",
+    "options": [
+     "10",
+     "11",
+     "12",
+     "13"
+    ],
+    "answer": 2
+   },
+   "short": "12",
+   "big": "C. 12",
+   "voice_q": "Combien y a-t-il de mois dans une année ?",
+   "voice_r": "Douze ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗓️",
+    "prompt": "Combien de jours compte une année bissextile ?",
+    "options": [
+     "364",
+     "365",
+     "366",
+     "367"
+    ],
+    "answer": 2
+   },
+   "short": "366",
+   "big": "C. 366",
+   "voice_q": "Combien de jours compte une année bissextile ?",
+   "voice_r": "Trois cent soixante-six !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⏰",
+    "prompt": "Combien de minutes y a-t-il dans une heure ?",
+    "options": [
+     "30",
+     "60",
+     "100",
+     "120"
+    ],
+    "answer": 1
+   },
+   "short": "60",
+   "big": "B. 60",
+   "voice_q": "Combien de minutes y a-t-il dans une heure ?",
+   "voice_r": "Soixante ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "❄️",
+    "prompt": "Quel est le mois le plus court ?",
+    "options": [
+     "Janvier",
+     "Février",
+     "Avril",
+     "Novembre"
+    ],
+    "answer": 1
+   },
+   "short": "Février",
+   "big": "B. FÉVRIER",
+   "voice_q": "Quel est le mois le plus court ?",
+   "voice_r": "Février !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☀️",
+    "prompt": "En quel mois commence l'été ?",
+    "options": [
+     "Mai",
+     "Juin",
+     "Juillet",
+     "Août"
+    ],
+    "answer": 1
+   },
+   "short": "Juin",
+   "big": "B. JUIN",
+   "voice_q": "En quel mois commence l'été ?",
+   "voice_r": "Juin ! Le vingt et un environ !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗓️",
+    "prompt": "Combien de semaines y a-t-il environ dans une année ?",
+    "options": [
+     "48",
+     "50",
+     "52",
+     "56"
+    ],
+    "answer": 2
+   },
+   "short": "52",
+   "big": "C. 52",
+   "voice_q": "Combien de semaines y a-t-il environ dans une année ?",
+   "voice_r": "Cinquante-deux ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⌛",
+    "prompt": "Combien de secondes dans une heure ?",
+    "options": [
+     "600",
+     "3600",
+     "6000",
+     "360"
+    ],
+    "answer": 1
+   },
+   "short": "3600",
+   "big": "B. 3600",
+   "voice_q": "Combien de secondes dans une heure ?",
+   "voice_r": "Trois mille six cents !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌗",
+    "prompt": "Combien de jours dure environ un cycle de la Lune ?",
+    "options": [
+     "7",
+     "15",
+     "29",
+     "40"
+    ],
+    "answer": 2
+   },
+   "short": "29",
+   "big": "C. 29",
+   "voice_q": "Combien de jours dure environ un cycle de la Lune ?",
+   "voice_r": "Environ vingt-neuf jours et demi !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏛️",
+    "prompt": "Quel empereur a donné son nom au mois de juillet ?",
+    "options": [
+     "Auguste",
+     "Jules César",
+     "Néron",
+     "Trajan"
+    ],
+    "answer": 1
+   },
+   "short": "Jules César",
+   "big": "B. JULES CÉSAR",
+   "voice_q": "Quel empereur a donné son nom au mois de juillet ?",
+   "voice_r": "Jules César !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📆",
+    "prompt": "Combien d'heures y a-t-il dans une semaine ?",
+    "options": [
+     "148",
+     "168",
+     "178",
+     "186"
+    ],
+    "answer": 1
+   },
+   "short": "168",
+   "big": "B. 168",
+   "voice_q": "Combien d'heures y a-t-il dans une semaine ?",
+   "voice_r": "Cent soixante-huit !",
+   "source": "7 × 24 = 168",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
