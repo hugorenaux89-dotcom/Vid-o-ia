@@ -1,0 +1,221 @@
+{
+ "title": "CHIMIE",
+ "logo": "🧪",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧪",
+   "⚗️",
+   "🔬",
+   "⚛️",
+   "💧"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nDE CHIMIE !",
+ "accroche_voice": "Dix questions de chimie. Attention, ça mousse !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💧",
+    "prompt": "Quelle est la formule de l'eau ?",
+    "options": [
+     "CO2",
+     "H2O",
+     "O2",
+     "NaCl"
+    ],
+    "answer": 1
+   },
+   "short": "H2O",
+   "big": "B. H2O",
+   "voice_q": "Quelle est la formule de l'eau ?",
+   "voice_r": "H deux O ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧂",
+    "prompt": "Quel est le nom chimique du sel de cuisine ?",
+    "options": [
+     "Chlorure de sodium",
+     "Carbonate de calcium",
+     "Sulfate de fer",
+     "Nitrate"
+    ],
+    "answer": 0
+   },
+   "short": "NaCl",
+   "big": "A. CHLORURE DE SODIUM",
+   "voice_q": "Quel est le nom chimique du sel de cuisine ?",
+   "voice_r": "Le chlorure de sodium !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🫁",
+    "prompt": "Quel gaz respirons-nous pour vivre ?",
+    "options": [
+     "L'azote",
+     "L'oxygène",
+     "L'hélium",
+     "Le néon"
+    ],
+    "answer": 1
+   },
+   "short": "Oxygène",
+   "big": "B. L'OXYGÈNE",
+   "voice_q": "Quel gaz respirons-nous pour vivre ?",
+   "voice_r": "L'oxygène ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌍",
+    "prompt": "Quel gaz est le plus abondant dans l'air ?",
+    "options": [
+     "L'oxygène",
+     "L'azote",
+     "Le CO2",
+     "L'argon"
+    ],
+    "answer": 1
+   },
+   "short": "Azote",
+   "big": "B. L'AZOTE",
+   "voice_q": "Quel gaz est le plus abondant dans l'air ?",
+   "voice_r": "L'azote ! Environ soixante-dix-huit pour cent !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎈",
+    "prompt": "Quel gaz fait flotter les ballons de fête ?",
+    "options": [
+     "L'hélium",
+     "L'oxygène",
+     "L'azote",
+     "Le chlore"
+    ],
+    "answer": 0
+   },
+   "short": "Hélium",
+   "big": "A. L'HÉLIUM",
+   "voice_q": "Quel gaz fait flotter les ballons de fête ?",
+   "voice_r": "L'hélium !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥇",
+    "prompt": "Quel est le symbole chimique de l'or ?",
+    "options": [
+     "Or",
+     "Au",
+     "Ag",
+     "Go"
+    ],
+    "answer": 1
+   },
+   "short": "Au",
+   "big": "B. AU",
+   "voice_q": "Quel est le symbole chimique de l'or ?",
+   "voice_r": "A U ! Du latin aurum ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥈",
+    "prompt": "Quel est le symbole chimique de l'argent ?",
+    "options": [
+     "Ar",
+     "Ag",
+     "Au",
+     "Sn"
+    ],
+    "answer": 1
+   },
+   "short": "Ag",
+   "big": "B. AG",
+   "voice_q": "Quel est le symbole chimique de l'argent ?",
+   "voice_r": "A G ! Du latin argentum !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍋",
+    "prompt": "Le jus de citron est...",
+    "options": [
+     "Acide",
+     "Basique",
+     "Neutre",
+     "Salé"
+    ],
+    "answer": 0
+   },
+   "short": "Acide",
+   "big": "A. ACIDE",
+   "voice_q": "Le jus de citron est...",
+   "voice_r": "Acide !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧊",
+    "prompt": "À quelle température l'eau gèle-t-elle ?",
+    "options": [
+     "Zéro degré",
+     "Dix degrés",
+     "Moins dix degrés",
+     "Quatre degrés"
+    ],
+    "answer": 0
+   },
+   "short": "0 °C",
+   "big": "A. ZÉRO DEGRÉ",
+   "voice_q": "À quelle température l'eau gèle-t-elle ?",
+   "voice_r": "Zéro degré !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚛️",
+    "prompt": "Quel élément est le premier du tableau périodique ?",
+    "options": [
+     "L'hélium",
+     "L'hydrogène",
+     "Le carbone",
+     "L'oxygène"
+    ],
+    "answer": 1
+   },
+   "short": "Hydrogène",
+   "big": "B. L'HYDROGÈNE",
+   "voice_q": "Quel élément est le premier du tableau périodique ?",
+   "voice_r": "L'hydrogène !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

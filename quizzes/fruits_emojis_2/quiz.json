@@ -1,0 +1,137 @@
+{
+ "title": "FRUITS EN EMOJIS",
+ "logo": "🍓",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🍓",
+   "🍍",
+   "🥝",
+   "🍒",
+   "🍉"
+  ]
+ },
+ "accroche_screen": "10 EXPRESSIONS\nFRUITÉES !",
+ "accroche_voice": "Dix expressions avec des fruits et légumes, en émojis. Tu trouves ?",
+ "default_qtext": "QUELLE\nEXPRESSION ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍐🪑🧀"
+   },
+   "short": "Poire fromage",
+   "big": "ENTRE LA POIRE\nET LE FROMAGE",
+   "voice_r": "Entre la poire et le fromage !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍌😁"
+   },
+   "short": "Avoir la",
+   "big": "AVOIR\nLA BANANE",
+   "voice_r": "Avoir la banane !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍒🎂"
+   },
+   "short": "Cerise sur le",
+   "big": "LA CERISE\nSUR LE GÂTEAU",
+   "voice_r": "La cerise sur le gâteau ! Bien joué !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍋🫳"
+   },
+   "short": "Presser comme",
+   "big": "PRESSÉ COMME\nUN CITRON",
+   "voice_r": "Pressé comme un citron !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍎🍐"
+   },
+   "short": "Couper la",
+   "big": "COUPER LA POIRE\nEN DEUX",
+   "voice_r": "Couper la poire en deux !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥕🥕✅"
+   },
+   "short": "Les carottes",
+   "big": "LES CAROTTES\nSONT CUITES",
+   "voice_r": "Les carottes sont cuites ! Bravo !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍅😳"
+   },
+   "short": "Rouge comme",
+   "big": "ROUGE COMME\nUNE TOMATE",
+   "voice_r": "Rouge comme une tomate !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🫛🫛"
+   },
+   "short": "Comme deux",
+   "big": "COMME DEUX\nPETITS POIS",
+   "voice_r": "Comme deux petits pois !",
+   "voice_q": "Et maintenant ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍑💪"
+   },
+   "short": "Avoir la pêche",
+   "big": "AVOIR\nLA PÊCHE",
+   "voice_r": "Avoir la pêche !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍓🙋"
+   },
+   "short": "Ramener sa",
+   "big": "RAMENER\nSA FRAISE",
+   "voice_r": "Ramener sa fraise !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

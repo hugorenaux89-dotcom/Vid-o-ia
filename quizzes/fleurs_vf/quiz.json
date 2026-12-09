@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🌷",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌷",
+   "🌹",
+   "🌻",
+   "🌼",
+   "💐"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES FLEURS !",
+ "accroche_voice": "Vrai ou faux, spécial fleurs. Ça sent bon !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌷",
+    "text": "La tulipe vient à l'origine des Pays-Bas.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La tulipe vient à l'origine des Pays-Bas.",
+   "voice_r": "Faux ! Elle vient d'Asie centrale et de Turquie !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌹",
+    "text": "Les roses ont des épines.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les roses ont des épines.",
+   "voice_r": "Vrai ! Techniquement, des aiguillons !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐝",
+    "text": "Les abeilles butinent les fleurs pour le nectar.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les abeilles butinent les fleurs pour le nectar.",
+   "voice_r": "Vrai ! Pour faire du miel !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌻",
+    "text": "Le cœur du tournesol est fait de centaines de petites fleurs.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le cœur du tournesol est fait de centaines de petites fleurs.",
+   "voice_r": "Vrai ! Des centaines de fleurs !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌼",
+    "text": "La marguerite est le symbole de l'amour : il m'aime un peu, beaucoup...",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La marguerite est le symbole de l'amour : il m'aime un peu, beaucoup...",
+   "voice_r": "Vrai ! On l'effeuille !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💙",
+    "text": "Les roses bleues existent naturellement.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les roses bleues existent naturellement.",
+   "voice_r": "Faux ! Elles sont teintes ou modifiées !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌺",
+    "text": "Certaines fleurs s'ouvrent seulement la nuit.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certaines fleurs s'ouvrent seulement la nuit.",
+   "voice_r": "Vrai ! Comme la belle-de-nuit !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪷",
+    "text": "Le lotus est sacré en Inde.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le lotus est sacré en Inde.",
+   "voice_r": "Vrai ! Symbole de pureté !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌸",
+    "text": "Le cerisier en fleurs est un symbole du Japon.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le cerisier en fleurs est un symbole du Japon.",
+   "voice_r": "Vrai ! Le sakura !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌵",
+    "text": "Les cactus ne fleurissent jamais.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les cactus ne fleurissent jamais.",
+   "voice_r": "Faux ! Ils fleurissent, parfois magnifiquement !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
