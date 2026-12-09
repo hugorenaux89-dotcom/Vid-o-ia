@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇨🇴",
+   "🇦🇱",
+   "🇮🇷",
+   "🇵🇹",
+   "🇱🇦"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Islande",
+     "Grèce",
+     "Luxembourg",
+     "Biélorussie"
+    ],
+    "answer": 1
+   },
+   "short": "Grèce",
+   "big": "B. GRÈCE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "La Grèce !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Irak",
+     "Chine",
+     "Népal",
+     "Qatar"
+    ],
+    "answer": 1
+   },
+   "short": "Chine",
+   "big": "B. CHINE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Chine !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Finlande",
+     "Moldavie",
+     "Russie",
+     "Pays-Bas"
+    ],
+    "answer": 0
+   },
+   "short": "Finlande",
+   "big": "A. FINLANDE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Finlande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Égypte",
+     "Bénin",
+     "Cameroun",
+     "Sénégal"
+    ],
+    "answer": 3
+   },
+   "short": "Sénégal",
+   "big": "D. SÉNÉGAL",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Sénégal !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Mexique",
+     "Cuba",
+     "Argentine",
+     "Haïti"
+    ],
+    "answer": 2
+   },
+   "short": "Argentine",
+   "big": "C. ARGENTINE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "L'Argentine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇸",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Slovaquie",
+     "Portugal",
+     "Malte",
+     "Serbie"
+    ],
+    "answer": 3
+   },
+   "short": "Serbie",
+   "big": "D. SERBIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Serbie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "États-Unis",
+     "Uruguay",
+     "Panama",
+     "Bolivie"
+    ],
+    "answer": 2
+   },
+   "short": "Panama",
+   "big": "C. PANAMA",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Panama !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Équateur",
+     "Chili",
+     "Mexique",
+     "Guatemala"
+    ],
+    "answer": 3
+   },
+   "short": "Guatemala",
+   "big": "D. GUATEMALA",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Guatemala !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇯",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Guinée",
+     "Rwanda",
+     "Bénin",
+     "Kenya"
+    ],
+    "answer": 2
+   },
+   "short": "Bénin",
+   "big": "C. BÉNIN",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Bénin !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇰",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Pakistan",
+     "Arabie saoudite",
+     "Sri Lanka",
+     "Laos"
+    ],
+    "answer": 2
+   },
+   "short": "Sri Lanka",
+   "big": "C. SRI LANKA",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Sri Lanka !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

@@ -79,7 +79,7 @@ def serie_continents(k, r, used):
                                         "Sur quel continent se trouvent ces dix pays ?", "QUEL\nCONTINENT ?"), qs, f"k{k}")
 
 
-if __name__ == "__main__":
+if __name__ == "__main__" and len(sys.argv) == 1:
     r = random.Random(2026)
     u1, u2, u3, u4 = {}, {}, {}, {}
     for k in range(1, 13): serie_drapeaux(k, r, u1)
@@ -87,3 +87,40 @@ if __name__ == "__main__":
     for k in range(1, 9): serie_capitales_qcm(k, r, u3)
     for k in range(1, 7): serie_continents(k, r, u4)
     print("ok")
+
+
+def serie_drapeaux_qcm(k, r, used):
+    qs = []
+    for i, p in enumerate(pick(r, used)):
+        others = [x[1] for x in PAYS if x[4] == p[4] and x[0] != p[0]]
+        opts = r.sample(others, 3) + [p[1]]; r.shuffle(opts); a = opts.index(p[1])
+        qs.append(dict(media=dict(type="choices", emoji=flag(p[0]), prompt="À quel pays est ce drapeau ?", options=opts, answer=a),
+                       short=p[1], big=f"{'ABCD'[a]}. {p[1].upper()}", voice_q=r.choice(["À qui est ce drapeau ?", "Quel pays ?", "Et celui-là ?", "Ce drapeau ?"]) if i else "À quel pays est ce drapeau ?",
+                       voice_r=nom_article(p) + " !"))
+    _write(f"drapeaux_qcm_{k:02d}", _meta("DRAPEAUX", "🚩", [flag(p[0]) for p in r.sample(PAYS, 5)], "DRAPEAUX :\nA, B, C OU D ?",
+                                          "Drapeaux du monde. A, B, C ou D ?", "A, B, C\nOU D ?"), qs, f"dq{k}")
+
+
+def serie_capitales_vf(k, r, used):
+    qs = []
+    for i, p in enumerate(pick(r, used, lambda p: p[0] not in NO_CAP)):
+        ok = r.random() < 0.5
+        if ok:
+            cap = p[3]
+        else:
+            cands = [x[3] for x in PAYS if x[4] == p[4] and x[3] != p[3] and x[0] not in NO_CAP]
+            cap = r.choice(cands)
+        text = f"{cap} est la capitale {de(p)}."
+        vr = (f"Vrai ! " if ok else f"Faux ! C'est {p[3]} !") if not ok else "Vrai !"
+        qs.append(dict(media=dict(type="truefalse", emoji=flag(p[0]), text=text, answer=ok), short="Vrai" if ok else "Faux",
+                       big="VRAI !" if ok else "FAUX !", voice_q=text, voice_r=vr if not ok else f"Vrai ! C'est bien {p[3]} !"))
+    _write(f"capitales_vf_{k:02d}", _meta("VRAI OU FAUX", "🏛️", ["🏛️", "✅", "❌", "🗺️", "📍"], "CAPITALES :\nVRAI OU FAUX ?",
+                                          "Capitales, vrai ou faux ? Attention aux pièges !", "VRAI OU FAUX ?"), qs, f"cv{k}")
+
+
+if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "extra":
+    r = random.Random(4242)
+    u5, u6 = {}, {}
+    for k in range(1, 9): serie_drapeaux_qcm(k, r, u5)
+    for k in range(1, 9): serie_capitales_vf(k, r, u6)
+    print("extra ok")

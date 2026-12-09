@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇦",
+    "text": "Mexico est la capitale du Canada.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Mexico est la capitale du Canada.",
+   "voice_r": "Faux ! C'est Ottawa !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇺",
+    "text": "Port Moresby est la capitale de l'Australie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Port Moresby est la capitale de l'Australie.",
+   "voice_r": "Faux ! C'est Canberra !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇮",
+    "text": "Dodoma est la capitale de la Côte d'Ivoire.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Dodoma est la capitale de la Côte d'Ivoire.",
+   "voice_r": "Faux ! C'est Yamoussoukro !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇰🇷",
+    "text": "Kuala Lumpur est la capitale de la Corée du Sud.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Kuala Lumpur est la capitale de la Corée du Sud.",
+   "voice_r": "Faux ! C'est Séoul !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇹",
+    "text": "Vienne est la capitale de l'Autriche.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Vienne est la capitale de l'Autriche.",
+   "voice_r": "Vrai ! C'est bien Vienne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇱🇺",
+    "text": "Luxembourg est la capitale du Luxembourg.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Luxembourg est la capitale du Luxembourg.",
+   "voice_r": "Vrai ! C'est bien Luxembourg !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇱",
+    "text": "Ottawa est la capitale du Chili.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Ottawa est la capitale du Chili.",
+   "voice_r": "Faux ! C'est Santiago !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇷🇼",
+    "text": "Nairobi est la capitale du Rwanda.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Nairobi est la capitale du Rwanda.",
+   "voice_r": "Faux ! C'est Kigali !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇴",
+    "text": "Luanda est la capitale de l'Angola.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Luanda est la capitale de l'Angola.",
+   "voice_r": "Vrai ! C'est bien Luanda !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇬",
+    "text": "Suva est la capitale de la Papouasie-Nouvelle-Guinée.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Suva est la capitale de la Papouasie-Nouvelle-Guinée.",
+   "voice_r": "Faux ! C'est Port Moresby !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

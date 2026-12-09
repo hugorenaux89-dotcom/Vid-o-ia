@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇷",
+    "text": "Paris est la capitale de la France.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Paris est la capitale de la France.",
+   "voice_r": "Vrai ! C'est bien Paris !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇪🇬",
+    "text": "Le Caire est la capitale de l'Égypte.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le Caire est la capitale de l'Égypte.",
+   "voice_r": "Vrai ! C'est bien Le Caire !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇸🇳",
+    "text": "Nouakchott est la capitale du Sénégal.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Nouakchott est la capitale du Sénégal.",
+   "voice_r": "Faux ! C'est Dakar !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇷",
+    "text": "Mexico est la capitale de l'Argentine.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Mexico est la capitale de l'Argentine.",
+   "voice_r": "Faux ! C'est Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇪",
+    "text": "Dublin est la capitale de l'Irlande.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Dublin est la capitale de l'Irlande.",
+   "voice_r": "Vrai ! C'est bien Dublin !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇦",
+    "text": "Panama est la capitale du Panama.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Panama est la capitale du Panama.",
+   "voice_r": "Vrai ! C'est bien Panama !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇪",
+    "text": "Saint-Domingue est la capitale du Pérou.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Saint-Domingue est la capitale du Pérou.",
+   "voice_r": "Faux ! C'est Lima !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇬🇳",
+    "text": "Alger est la capitale de la Guinée.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Alger est la capitale de la Guinée.",
+   "voice_r": "Faux ! C'est Conakry !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇸🇩",
+    "text": "Khartoum est la capitale du Soudan.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Khartoum est la capitale du Soudan.",
+   "voice_r": "Vrai ! C'est bien Khartoum !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇺🇾",
+    "text": "Montevideo est la capitale de l'Uruguay.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Montevideo est la capitale de l'Uruguay.",
+   "voice_r": "Vrai ! C'est bien Montevideo !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

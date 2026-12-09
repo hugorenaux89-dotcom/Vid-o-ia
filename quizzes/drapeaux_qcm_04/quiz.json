@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇪🇸",
+   "🇧🇴",
+   "🇲🇺",
+   "🇦🇹",
+   "🇺🇦"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Italie",
+     "Russie",
+     "France",
+     "Monaco"
+    ],
+    "answer": 2
+   },
+   "short": "France",
+   "big": "C. FRANCE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "La France !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Nouvelle-Zélande",
+     "Papouasie-Nouvelle-Guinée",
+     "Australie",
+     "Fidji"
+    ],
+    "answer": 2
+   },
+   "short": "Australie",
+   "big": "C. AUSTRALIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Australie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Grèce",
+     "Slovaquie",
+     "Suède",
+     "Danemark"
+    ],
+    "answer": 2
+   },
+   "short": "Suède",
+   "big": "C. SUÈDE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Suède !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Jamaïque",
+     "Costa Rica",
+     "République dominicaine",
+     "Paraguay"
+    ],
+    "answer": 0
+   },
+   "short": "Jamaïque",
+   "big": "A. JAMAÏQUE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Jamaïque !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Côte d'Ivoire",
+     "Cameroun",
+     "Guinée",
+     "Nigeria"
+    ],
+    "answer": 0
+   },
+   "short": "Côte d'Ivoire",
+   "big": "A. CÔTE D'IVOIRE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Côte d'Ivoire !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Cuba",
+     "Pérou",
+     "Canada",
+     "République dominicaine"
+    ],
+    "answer": 1
+   },
+   "short": "Pérou",
+   "big": "B. PÉROU",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Pérou !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇧",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Qatar",
+     "Liban",
+     "Sri Lanka",
+     "Pakistan"
+    ],
+    "answer": 1
+   },
+   "short": "Liban",
+   "big": "B. LIBAN",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Liban !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Albanie",
+     "Slovénie",
+     "Luxembourg",
+     "Malte"
+    ],
+    "answer": 3
+   },
+   "short": "Malte",
+   "big": "D. MALTE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Malte !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Cambodge",
+     "Irak",
+     "Chine",
+     "Sri Lanka"
+    ],
+    "answer": 0
+   },
+   "short": "Cambodge",
+   "big": "A. CAMBODGE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Cambodge !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Qatar",
+     "Jordanie",
+     "Afghanistan",
+     "Israël"
+    ],
+    "answer": 1
+   },
+   "short": "Jordanie",
+   "big": "B. JORDANIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Jordanie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

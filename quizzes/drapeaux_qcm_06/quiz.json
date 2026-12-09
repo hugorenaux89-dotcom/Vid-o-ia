@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇰🇿",
+   "🇱🇾",
+   "🇯🇴",
+   "🇯🇲",
+   "🇸🇳"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "États-Unis",
+     "Pérou",
+     "Argentine",
+     "Haïti"
+    ],
+    "answer": 0
+   },
+   "short": "États-Unis",
+   "big": "A. ÉTATS-UNIS",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Les États-Unis !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Inde",
+     "Bhoutan",
+     "Laos",
+     "Pakistan"
+    ],
+    "answer": 0
+   },
+   "short": "Inde",
+   "big": "A. INDE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "L'Inde !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tunisie",
+     "Kenya",
+     "Mauritanie",
+     "Burkina Faso"
+    ],
+    "answer": 0
+   },
+   "short": "Tunisie",
+   "big": "A. TUNISIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Tunisie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇲",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Algérie",
+     "Afrique du Sud",
+     "Cameroun",
+     "Rwanda"
+    ],
+    "answer": 2
+   },
+   "short": "Cameroun",
+   "big": "C. CAMEROUN",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Cameroun !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Corée du Sud",
+     "Philippines",
+     "Chine",
+     "Japon"
+    ],
+    "answer": 0
+   },
+   "short": "Corée du Sud",
+   "big": "A. CORÉE DU SUD",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Corée du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Estonie",
+     "Chypre",
+     "Tchéquie",
+     "Ukraine"
+    ],
+    "answer": 2
+   },
+   "short": "Tchéquie",
+   "big": "C. TCHÉQUIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Tchéquie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇶",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Irak",
+     "Syrie",
+     "Pakistan",
+     "Sri Lanka"
+    ],
+    "answer": 0
+   },
+   "short": "Irak",
+   "big": "A. IRAK",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "L'Irak !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Albanie",
+     "Bosnie-Herzégovine",
+     "Roumanie",
+     "Italie"
+    ],
+    "answer": 1
+   },
+   "short": "Bosnie-Herzégo",
+   "big": "B. BOSNIE-HERZÉGOVINE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Bosnie-Herzégovine !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇻",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Islande",
+     "Lettonie",
+     "Pologne",
+     "Portugal"
+    ],
+    "answer": 1
+   },
+   "short": "Lettonie",
+   "big": "B. LETTONIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Lettonie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tchad",
+     "Rwanda",
+     "Mauritanie",
+     "Tanzanie"
+    ],
+    "answer": 3
+   },
+   "short": "Tanzanie",
+   "big": "D. TANZANIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Tanzanie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

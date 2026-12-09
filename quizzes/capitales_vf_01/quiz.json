@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇩🇪",
+    "text": "Reykjavik est la capitale de l'Allemagne.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Reykjavik est la capitale de l'Allemagne.",
+   "voice_r": "Faux ! C'est Berlin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇳",
+    "text": "Kaboul est la capitale de l'Inde.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Kaboul est la capitale de l'Inde.",
+   "voice_r": "Faux ! C'est New Delhi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇹🇭",
+    "text": "Vientiane est la capitale de la Thaïlande.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Vientiane est la capitale de la Thaïlande.",
+   "voice_r": "Faux ! C'est Bangkok !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇯🇲",
+    "text": "Brasilia est la capitale de la Jamaïque.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Brasilia est la capitale de la Jamaïque.",
+   "voice_r": "Faux ! C'est Kingston !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇱",
+    "text": "Varsovie est la capitale de la Pologne.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Varsovie est la capitale de la Pologne.",
+   "voice_r": "Vrai ! C'est bien Varsovie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇱🇧",
+    "text": "Phnom Penh est la capitale du Liban.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Phnom Penh est la capitale du Liban.",
+   "voice_r": "Faux ! C'est Beyrouth !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇫",
+    "text": "Khartoum est la capitale du Burkina Faso.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Khartoum est la capitale du Burkina Faso.",
+   "voice_r": "Faux ! C'est Ouagadougou !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇷",
+    "text": "San José est la capitale du Costa Rica.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "San José est la capitale du Costa Rica.",
+   "voice_r": "Vrai ! C'est bien San José !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇰🇭",
+    "text": "Thimphou est la capitale du Cambodge.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Thimphou est la capitale du Cambodge.",
+   "voice_r": "Faux ! C'est Phnom Penh !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇹",
+    "text": "Thimphou est la capitale du Bhoutan.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Thimphou est la capitale du Bhoutan.",
+   "voice_r": "Vrai ! C'est bien Thimphou !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

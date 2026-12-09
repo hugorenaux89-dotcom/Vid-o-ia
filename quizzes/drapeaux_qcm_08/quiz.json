@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇦🇹",
+   "🇨🇭",
+   "🇧🇦",
+   "🇬🇦",
+   "🇲🇰"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Lettonie",
+     "Espagne",
+     "Royaume-Uni",
+     "France"
+    ],
+    "answer": 2
+   },
+   "short": "Royaume-Uni",
+   "big": "C. ROYAUME-UNI",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Royaume-Uni !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Russie",
+     "Irlande",
+     "Albanie",
+     "Biélorussie"
+    ],
+    "answer": 0
+   },
+   "short": "Russie",
+   "big": "A. RUSSIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Russie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Philippines",
+     "Vietnam",
+     "Malaisie",
+     "Ouzbékistan"
+    ],
+    "answer": 1
+   },
+   "short": "Vietnam",
+   "big": "B. VIETNAM",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Vietnam !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Malte",
+     "Pologne",
+     "Ukraine",
+     "Russie"
+    ],
+    "answer": 2
+   },
+   "short": "Ukraine",
+   "big": "C. UKRAINE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Ukraine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Luxembourg",
+     "Croatie",
+     "Macédoine du Nord",
+     "Suède"
+    ],
+    "answer": 3
+   },
+   "short": "Suède",
+   "big": "D. SUÈDE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Suède !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Émirats arabes unis",
+     "Irak",
+     "Japon",
+     "Malaisie"
+    ],
+    "answer": 3
+   },
+   "short": "Malaisie",
+   "big": "D. MALAISIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Malaisie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Haïti",
+     "Colombie",
+     "Brésil",
+     "Guatemala"
+    ],
+    "answer": 0
+   },
+   "short": "Haïti",
+   "big": "A. HAÏTI",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Haïti !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇯",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Nouvelle-Zélande",
+     "Papouasie-Nouvelle-Guinée",
+     "Fidji",
+     "Australie"
+    ],
+    "answer": 2
+   },
+   "short": "Fidji",
+   "big": "C. FIDJI",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Les Fidji !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇬",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Fidji",
+     "Australie",
+     "Papouasie-Nouvelle-Guinée",
+     "Nouvelle-Zélande"
+    ],
+    "answer": 2
+   },
+   "short": "Papouasie-Nouv",
+   "big": "C. PAPOUASIE-NOUVELLE-GUINÉE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Papouasie-Nouvelle-Guinée !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇫",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Israël",
+     "Pakistan",
+     "Jordanie",
+     "Afghanistan"
+    ],
+    "answer": 3
+   },
+   "short": "Afghanistan",
+   "big": "D. AFGHANISTAN",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "L'Afghanistan !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

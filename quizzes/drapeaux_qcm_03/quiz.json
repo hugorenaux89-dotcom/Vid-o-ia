@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇷🇺",
+   "🇧🇷",
+   "🇻🇪",
+   "🇲🇬",
+   "🇵🇪"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Islande",
+     "Chypre",
+     "Belgique",
+     "Estonie"
+    ],
+    "answer": 2
+   },
+   "short": "Belgique",
+   "big": "C. BELGIQUE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "La Belgique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Belgique",
+     "Croatie",
+     "Portugal",
+     "Slovaquie"
+    ],
+    "answer": 2
+   },
+   "short": "Portugal",
+   "big": "C. PORTUGAL",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Portugal !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Chypre",
+     "Croatie",
+     "Espagne",
+     "Tchéquie"
+    ],
+    "answer": 1
+   },
+   "short": "Croatie",
+   "big": "B. CROATIE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Croatie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Malte",
+     "Serbie",
+     "Slovaquie",
+     "Norvège"
+    ],
+    "answer": 3
+   },
+   "short": "Norvège",
+   "big": "D. NORVÈGE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Norvège !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Slovaquie",
+     "Portugal",
+     "Autriche",
+     "Moldavie"
+    ],
+    "answer": 2
+   },
+   "short": "Autriche",
+   "big": "C. AUTRICHE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "L'Autriche !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇶🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Qatar",
+     "Iran",
+     "Inde",
+     "Malaisie"
+    ],
+    "answer": 0
+   },
+   "short": "Qatar",
+   "big": "A. QATAR",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Qatar !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Chili",
+     "Argentine",
+     "Paraguay",
+     "Colombie"
+    ],
+    "answer": 3
+   },
+   "short": "Colombie",
+   "big": "D. COLOMBIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Colombie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Suède",
+     "Islande",
+     "Estonie",
+     "Lettonie"
+    ],
+    "answer": 2
+   },
+   "short": "Estonie",
+   "big": "C. ESTONIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Estonie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Israël",
+     "Chine",
+     "Syrie",
+     "Indonésie"
+    ],
+    "answer": 2
+   },
+   "short": "Syrie",
+   "big": "C. SYRIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Syrie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Corée du Sud",
+     "Qatar",
+     "Mongolie",
+     "Ouzbékistan"
+    ],
+    "answer": 3
+   },
+   "short": "Ouzbékistan",
+   "big": "D. OUZBÉKISTAN",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Ouzbékistan !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

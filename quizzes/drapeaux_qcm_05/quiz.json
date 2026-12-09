@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇧🇷",
+   "🇲🇾",
+   "🇸🇳",
+   "🇬🇹",
+   "🇵🇰"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Chili",
+     "Cuba",
+     "Paraguay",
+     "Brésil"
+    ],
+    "answer": 3
+   },
+   "short": "Brésil",
+   "big": "D. BRÉSIL",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Brésil !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇽",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "République dominicaine",
+     "Mexique",
+     "Costa Rica",
+     "Haïti"
+    ],
+    "answer": 1
+   },
+   "short": "Mexique",
+   "big": "B. MEXIQUE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Mexique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Slovaquie",
+     "Slovénie",
+     "Lettonie",
+     "Pologne"
+    ],
+    "answer": 3
+   },
+   "short": "Pologne",
+   "big": "D. POLOGNE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Pologne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Indonésie",
+     "Thaïlande",
+     "Iran",
+     "Israël"
+    ],
+    "answer": 1
+   },
+   "short": "Thaïlande",
+   "big": "B. THAÏLANDE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Thaïlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Mali",
+     "Ghana",
+     "Niger",
+     "Afrique du Sud"
+    ],
+    "answer": 3
+   },
+   "short": "Afrique du Sud",
+   "big": "D. AFRIQUE DU SUD",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "L'Afrique du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇩",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Gabon",
+     "Mali",
+     "Tunisie",
+     "RD Congo"
+    ],
+    "answer": 3
+   },
+   "short": "RD Congo",
+   "big": "D. RD CONGO",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La RD Congo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Népal",
+     "Corée du Sud",
+     "Israël",
+     "Émirats arabes unis"
+    ],
+    "answer": 2
+   },
+   "short": "Israël",
+   "big": "C. ISRAËL",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Israël !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇬",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Cameroun",
+     "Maroc",
+     "Togo",
+     "Rwanda"
+    ],
+    "answer": 2
+   },
+   "short": "Togo",
+   "big": "C. TOGO",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Togo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Biélorussie",
+     "Slovaquie",
+     "Albanie",
+     "Lituanie"
+    ],
+    "answer": 0
+   },
+   "short": "Biélorussie",
+   "big": "A. BIÉLORUSSIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Biélorussie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Guatemala",
+     "Bolivie",
+     "Uruguay",
+     "Canada"
+    ],
+    "answer": 2
+   },
+   "short": "Uruguay",
+   "big": "C. URUGUAY",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Uruguay !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

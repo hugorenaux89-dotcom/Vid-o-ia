@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇳🇵",
+   "🇲🇷",
+   "🇷🇴",
+   "🇲🇩",
+   "🇧🇹"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bénin",
+     "Algérie",
+     "Niger",
+     "Tchad"
+    ],
+    "answer": 1
+   },
+   "short": "Algérie",
+   "big": "B. ALGÉRIE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "L'Algérie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇸",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Finlande",
+     "Tchéquie",
+     "Croatie",
+     "Espagne"
+    ],
+    "answer": 3
+   },
+   "short": "Espagne",
+   "big": "D. ESPAGNE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Espagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Macédoine du Nord",
+     "Irlande",
+     "Monaco",
+     "Albanie"
+    ],
+    "answer": 1
+   },
+   "short": "Irlande",
+   "big": "B. IRLANDE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Irlande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tchéquie",
+     "Estonie",
+     "Bulgarie",
+     "Pays-Bas"
+    ],
+    "answer": 3
+   },
+   "short": "Pays-Bas",
+   "big": "D. PAYS-BAS",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Les Pays-Bas !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Turquie",
+     "Malaisie",
+     "Émirats arabes unis",
+     "Jordanie"
+    ],
+    "answer": 0
+   },
+   "short": "Turquie",
+   "big": "A. TURQUIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Turquie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇫",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tunisie",
+     "Côte d'Ivoire",
+     "Cameroun",
+     "Burkina Faso"
+    ],
+    "answer": 3
+   },
+   "short": "Burkina Faso",
+   "big": "D. BURKINA FASO",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Burkina Faso !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇬",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Albanie",
+     "Bulgarie",
+     "Autriche",
+     "Finlande"
+    ],
+    "answer": 1
+   },
+   "short": "Bulgarie",
+   "big": "B. BULGARIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Bulgarie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "République dominicaine",
+     "Paraguay",
+     "Haïti",
+     "Guatemala"
+    ],
+    "answer": 1
+   },
+   "short": "Paraguay",
+   "big": "B. PARAGUAY",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Paraguay !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇼",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Angola",
+     "Algérie",
+     "Rwanda",
+     "Sénégal"
+    ],
+    "answer": 2
+   },
+   "short": "Rwanda",
+   "big": "C. RWANDA",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Rwanda !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇰",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Belgique",
+     "Suisse",
+     "Luxembourg",
+     "Macédoine du Nord"
+    ],
+    "answer": 3
+   },
+   "short": "Macédoine du",
+   "big": "D. MACÉDOINE DU NORD",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Macédoine du Nord !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
