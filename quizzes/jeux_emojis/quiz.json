@@ -1,0 +1,137 @@
+{
+ "title": "JEUX EN EMOJIS",
+ "logo": "🎮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎮",
+   "🎲",
+   "🃏",
+   "♟️",
+   "🧩"
+  ]
+ },
+ "accroche_screen": "10 JEUX\nEN EMOJIS !",
+ "accroche_voice": "Dix jeux cachés dans des émojis. Tu les trouves ?",
+ "default_qtext": "QUEL EST\nCE JEU ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🙈🔢🏃"
+   },
+   "short": "Cache-cache",
+   "big": "CACHE-CACHE",
+   "voice_r": "Cache-cache ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⚫⚪♟️"
+   },
+   "short": "Dames",
+   "big": "LES DAMES",
+   "voice_r": "Les dames !",
+   "voice_q": "Et celle-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪢🦘"
+   },
+   "short": "Corde à sauter",
+   "big": "CORDE\nÀ SAUTER",
+   "voice_r": "La corde à sauter ! Bien joué !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏠🏨💰🎲"
+   },
+   "short": "Monopoly",
+   "big": "MONOPOLY",
+   "voice_r": "Le Monopoly !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐍🪜🎲"
+   },
+   "short": "Serpents",
+   "big": "SERPENTS\nET ÉCHELLES",
+   "voice_r": "Serpents et échelles !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧱⬇️🟦"
+   },
+   "short": "Tetris",
+   "big": "TETRIS",
+   "voice_r": "Tetris ! Bravo !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔤🔠✖️"
+   },
+   "short": "Scrabble",
+   "big": "SCRABBLE",
+   "voice_r": "Le Scrabble !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🃏👑♠️"
+   },
+   "short": "Bataille",
+   "big": "LA BATAILLE",
+   "voice_r": "La bataille !",
+   "voice_q": "Et celle-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🟡👻🍒"
+   },
+   "short": "Pac-Man",
+   "big": "PAC-MAN",
+   "voice_r": "Pac-Man !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "♟️👑🏰"
+   },
+   "short": "Échecs",
+   "big": "LES ÉCHECS",
+   "voice_r": "Les échecs !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

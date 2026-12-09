@@ -1,0 +1,221 @@
+{
+ "title": "ÉGYPTE ANTIQUE",
+ "logo": "🐫",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐫",
+   "🔺",
+   "🏺",
+   "☀️",
+   "🐍"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS SUR\nL'ÉGYPTE ANTIQUE !",
+ "accroche_voice": "Dix questions sur l'Égypte antique. Prêt pour l'aventure ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔺",
+    "prompt": "Comment s'appelaient les rois d'Égypte ?",
+    "options": [
+     "Les empereurs",
+     "Les pharaons",
+     "Les sultans",
+     "Les tsars"
+    ],
+    "answer": 1
+   },
+   "short": "Pharaons",
+   "big": "B. LES PHARAONS",
+   "voice_q": "Comment s'appelaient les rois d'Égypte ?",
+   "voice_r": "Les pharaons ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Quel fleuve traverse l'Égypte ?",
+    "options": [
+     "Le Tigre",
+     "Le Nil",
+     "L'Euphrate",
+     "Le Congo"
+    ],
+    "answer": 1
+   },
+   "short": "Le Nil",
+   "big": "B. LE NIL",
+   "voice_q": "Quel fleuve traverse l'Égypte ?",
+   "voice_r": "Le Nil !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧻",
+    "prompt": "Comment appelle-t-on un corps embaumé ?",
+    "options": [
+     "Un fantôme",
+     "Une momie",
+     "Un sarcophage",
+     "Un zombie"
+    ],
+    "answer": 1
+   },
+   "short": "Une momie",
+   "big": "B. UNE MOMIE",
+   "voice_q": "Comment appelle-t-on un corps embaumé ?",
+   "voice_r": "Une momie ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📜",
+    "prompt": "Comment s'appelle l'écriture égyptienne ?",
+    "options": [
+     "Le cunéiforme",
+     "Les hiéroglyphes",
+     "L'alphabet grec",
+     "Les runes"
+    ],
+    "answer": 1
+   },
+   "short": "Hiéroglyphes",
+   "big": "B. LES HIÉROGLYPHES",
+   "voice_q": "Comment s'appelle l'écriture égyptienne ?",
+   "voice_r": "Les hiéroglyphes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦁",
+    "prompt": "Quelle statue a un corps de lion et une tête humaine ?",
+    "options": [
+     "Le Colosse",
+     "Le Sphinx",
+     "L'obélisque",
+     "Anubis"
+    ],
+    "answer": 1
+   },
+   "short": "Le Sphinx",
+   "big": "B. LE SPHINX",
+   "voice_q": "Quelle statue a un corps de lion et une tête humaine ?",
+   "voice_r": "Le Sphinx !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👑",
+    "prompt": "Quel pharaon a été retrouvé avec un trésor intact en mille neuf cent vingt-deux ?",
+    "options": [
+     "Ramsès Deux",
+     "Toutânkhamon",
+     "Khéops",
+     "Akhenaton"
+    ],
+    "answer": 1
+   },
+   "short": "Toutânkhamon",
+   "big": "B. TOUTÂNKHAMON",
+   "voice_q": "Quel pharaon a été retrouvé avec un trésor intact en mille neuf cent vingt-deux ?",
+   "voice_r": "Toutânkhamon ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔑",
+    "prompt": "Quelle pierre a permis de déchiffrer les hiéroglyphes ?",
+    "options": [
+     "La pierre de Rosette",
+     "La pierre philosophale",
+     "La pierre de lune",
+     "Le menhir"
+    ],
+    "answer": 0
+   },
+   "short": "Rosette",
+   "big": "A. LA PIERRE DE ROSETTE",
+   "voice_q": "Quelle pierre a permis de déchiffrer les hiéroglyphes ?",
+   "voice_r": "La pierre de Rosette ! Grâce à Champollion !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐈",
+    "prompt": "Quel animal était sacré en Égypte ?",
+    "options": [
+     "Le chien",
+     "Le chat",
+     "Le cheval",
+     "Le lapin"
+    ],
+    "answer": 1
+   },
+   "short": "Le chat",
+   "big": "B. LE CHAT",
+   "voice_q": "Quel animal était sacré en Égypte ?",
+   "voice_r": "Le chat !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔺",
+    "prompt": "Pour quel pharaon a été construite la grande pyramide ?",
+    "options": [
+     "Toutânkhamon",
+     "Khéops",
+     "Ramsès",
+     "Cléopâtre"
+    ],
+    "answer": 1
+   },
+   "short": "Khéops",
+   "big": "B. KHÉOPS",
+   "voice_q": "Pour quel pharaon a été construite la grande pyramide ?",
+   "voice_r": "Khéops !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐺",
+    "prompt": "Quel dieu à tête de chacal guidait les morts ?",
+    "options": [
+     "Râ",
+     "Anubis",
+     "Horus",
+     "Osiris"
+    ],
+    "answer": 1
+   },
+   "short": "Anubis",
+   "big": "B. ANUBIS",
+   "voice_q": "Quel dieu à tête de chacal guidait les morts ?",
+   "voice_r": "Anubis !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

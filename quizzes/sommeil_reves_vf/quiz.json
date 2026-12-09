@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "😴",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "😴",
+   "🌙",
+   "💤",
+   "🛏️",
+   "💭"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nSOMMEIL ET RÊVES !",
+ "accroche_voice": "Vrai ou faux, sommeil et rêves. Ne t'endors pas !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💤",
+    "text": "On passe environ un tiers de sa vie à dormir.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On passe environ un tiers de sa vie à dormir.",
+   "voice_r": "Vrai ! Un tiers !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐬",
+    "text": "Les dauphins dorment avec la moitié du cerveau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les dauphins dorment avec la moitié du cerveau.",
+   "voice_r": "Vrai ! Une moitié veille !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😴",
+    "text": "On peut éternuer en dormant.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "On peut éternuer en dormant.",
+   "voice_r": "Faux ! Le réflexe est bloqué pendant le sommeil profond !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌈",
+    "text": "Certaines personnes rêvent en noir et blanc.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certaines personnes rêvent en noir et blanc.",
+   "voice_r": "Vrai ! Surtout les plus âgés !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🚶",
+    "text": "Il est dangereux de réveiller un somnambule.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Il est dangereux de réveiller un somnambule.",
+   "voice_r": "Faux ! C'est surtout déroutant pour lui !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦒",
+    "text": "La girafe dort très peu.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La girafe dort très peu.",
+   "voice_r": "Vrai ! Moins de deux heures par jour !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📱",
+    "text": "La lumière des écrans peut retarder l'endormissement.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La lumière des écrans peut retarder l'endormissement.",
+   "voice_r": "Vrai ! La lumière bleue !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧸",
+    "text": "Les bébés dorment plus que les adultes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les bébés dorment plus que les adultes.",
+   "voice_r": "Vrai ! Jusqu'à seize heures !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐌",
+    "text": "Les rêves ne durent que quelques secondes.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les rêves ne durent que quelques secondes.",
+   "voice_r": "Faux ! Ils peuvent durer de longues minutes !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧠",
+    "text": "On oublie la plupart de ses rêves au réveil.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On oublie la plupart de ses rêves au réveil.",
+   "voice_r": "Vrai ! La grande majorité !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
