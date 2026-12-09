@@ -139,10 +139,10 @@
    "media": {
     "type": "choices",
     "emoji": "🔠",
-    "prompt": "Quel est le mot le plus long ?",
+    "prompt": "Lequel de ces mots est le plus long ?",
     "options": [
      "Anticonstitutionnellement",
-     "Intergouvernementalisation",
+     "Constitutionnellement",
      "Désinstitutionnalisation",
      "Incompréhensibilité"
     ],
@@ -150,7 +150,7 @@
    },
    "short": "Anticonstit.",
    "big": "A. ANTICONSTITUTIONNELLEMENT",
-   "voice_q": "Quel est le mot le plus long ?",
+   "voice_q": "Lequel de ces mots est le plus long ?",
    "voice_r": "Anticonstitutionnellement !",
    "source": "25 lettres, mot courant le plus long cité.",
    "level": "DIFFICILE"

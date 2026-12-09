@@ -65,7 +65,7 @@ qcm("langue_francaise", "QUIZ FRANÇAIS", "✍️", ["✍️", "📖", "🔤", "
     ("✍️", "Le féminin de « loup » ?", ["Loupe", "Louve", "Loupette", "Louse"], 1, "Louve", "Louve !", "Louve."),
     ("🤔", "Quel est le pluriel de « bijou » ?", ["Bijous", "Bijoux", "Bijouxs", "Bijou"], 1, "Bijoux", "Bijoux ! Avec un X !", "Bijou, caillou, chou, genou, hibou, joujou, pou : -x."),
     ("📝", "Comment écrit-on ce mot ?", ["Parmis", "Parmi", "Parmit", "Parmie"], 1, "Parmi", "Parmi ! Sans S !", "« Parmi » ne prend jamais de s."),
-    ("🔠", "Quel est le mot le plus long ?", ["Anticonstitutionnellement", "Intergouvernementalisation", "Désinstitutionnalisation", "Incompréhensibilité"], 0, "Anticonstit.", "Anticonstitutionnellement !", "25 lettres, mot courant le plus long cité."),
+    ("🔠", "Lequel de ces mots est le plus long ?", ["Anticonstitutionnellement", "Constitutionnellement", "Désinstitutionnalisation", "Incompréhensibilité"], 0, "Anticonstit.", "Anticonstitutionnellement !", "25 lettres, mot courant le plus long cité."),
     ("✏️", "« Je m'en suis souvenu » ou « je m'en suis rappelé » ?", ["Les deux", "Souvenu seulement", "Rappelé seulement", "Aucun"], 0, "Les deux", "Les deux sont corrects !", "Les deux formes sont correctes."),
     ("🧐", "Quel est le pluriel de « œil » ?", ["Œils", "Yeux", "Œillets", "Œux"], 1, "Yeux", "Des yeux !", "Œil → yeux."),
     ("📚", "Combien de temps compte la conjugaison française, à peu près ?", ["Huit", "Douze", "Vingt", "Trente"], 2, "Une vingtaine", "Une vingtaine !", "Environ 20 temps tous modes confondus (selon le décompte)."),
