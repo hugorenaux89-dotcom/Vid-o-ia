@@ -1,0 +1,221 @@
+{
+ "title": "TERRE EN COLÈRE",
+ "logo": "🌋",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌋",
+   "🌍",
+   "🌊",
+   "⛰️",
+   "🔥"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nVOLCANS ET SÉISMES !",
+ "accroche_voice": "Dix questions sur les volcans et les séismes. Ça va trembler !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌋",
+    "prompt": "Comment s'appelle la lave qui sort d'un volcan ?",
+    "options": [
+     "Le magma",
+     "La lave",
+     "Le basalte",
+     "La cendre"
+    ],
+    "answer": 1
+   },
+   "short": "La lave",
+   "big": "B. LA LAVE",
+   "voice_q": "Comment s'appelle la lave qui sort d'un volcan ?",
+   "voice_r": "La lave ! Trop facile !",
+   "source": "Magma sous terre, lave en surface.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📏",
+    "prompt": "Avec quelle échelle mesure-t-on souvent la force d'un séisme ?",
+    "options": [
+     "Celsius",
+     "Richter",
+     "Beaufort",
+     "Scoville"
+    ],
+    "answer": 1
+   },
+   "short": "Richter",
+   "big": "B. RICHTER",
+   "voice_q": "Avec quelle échelle mesure-t-on souvent la force d'un séisme ?",
+   "voice_r": "L'échelle de Richter !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "Quel volcan a détruit Pompéi ?",
+    "options": [
+     "L'Etna",
+     "Le Vésuve",
+     "Le Stromboli",
+     "Le Fuji"
+    ],
+    "answer": 1
+   },
+   "short": "Le Vésuve",
+   "big": "B. LE VÉSUVE",
+   "voice_q": "Quel volcan a détruit Pompéi ?",
+   "voice_r": "Le Vésuve ! En l'an soixante-dix-neuf !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Comment s'appelle une vague géante causée par un séisme ?",
+    "options": [
+     "Un cyclone",
+     "Un tsunami",
+     "Une marée",
+     "Un geyser"
+    ],
+    "answer": 1
+   },
+   "short": "Tsunami",
+   "big": "B. UN TSUNAMI",
+   "voice_q": "Comment s'appelle une vague géante causée par un séisme ?",
+   "voice_r": "Un tsunami !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔥",
+    "prompt": "Comment s'appelle la ceinture de volcans autour du Pacifique ?",
+    "options": [
+     "La ceinture de feu",
+     "L'arc volcanique",
+     "La chaîne des Puys",
+     "Le rift"
+    ],
+    "answer": 0
+   },
+   "short": "Ceinture de",
+   "big": "A. LA CEINTURE DE FEU",
+   "voice_q": "Comment s'appelle la ceinture de volcans autour du Pacifique ?",
+   "voice_r": "La ceinture de feu !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Quel volcan français est actif à La Réunion ?",
+    "options": [
+     "Le piton de la Fournaise",
+     "Le puy de Dôme",
+     "La montagne Pelée",
+     "Le Cantal"
+    ],
+    "answer": 0
+   },
+   "short": "Fournaise",
+   "big": "A. LE PITON DE LA FOURNAISE",
+   "voice_q": "Quel volcan français est actif à La Réunion ?",
+   "voice_r": "Le piton de la Fournaise ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💨",
+    "prompt": "Qu'est-ce qu'un geyser ?",
+    "options": [
+     "Un jet d'eau chaude",
+     "Un volcan éteint",
+     "Une avalanche",
+     "Un nuage"
+    ],
+    "answer": 0
+   },
+   "short": "Jet d'eau",
+   "big": "A. UN JET D'EAU CHAUDE",
+   "voice_q": "Qu'est-ce qu'un geyser ?",
+   "voice_r": "Un jet d'eau chaude naturel !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌍",
+    "prompt": "Comment s'appellent les morceaux de la croûte terrestre qui bougent ?",
+    "options": [
+     "Les plaques tectoniques",
+     "Les dorsales",
+     "Les cratères",
+     "Les failles"
+    ],
+    "answer": 0
+   },
+   "short": "Plaques",
+   "big": "A. LES PLAQUES TECTONIQUES",
+   "voice_q": "Comment s'appellent les morceaux de la croûte terrestre qui bougent ?",
+   "voice_r": "Les plaques tectoniques !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗻",
+    "prompt": "Le mont Fuji est-il un volcan ?",
+    "options": [
+     "Non",
+     "Oui, actif",
+     "Oui, éteint depuis un million d'années",
+     "C'est une colline"
+    ],
+    "answer": 1
+   },
+   "short": "Oui, actif",
+   "big": "B. OUI, ACTIF",
+   "voice_q": "Le mont Fuji est-il un volcan ?",
+   "voice_r": "Oui ! Un volcan actif !",
+   "source": "Dernière éruption 1707.",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔴",
+    "prompt": "Quel est le plus grand volcan connu du système solaire ?",
+    "options": [
+     "Le Mauna Kea",
+     "L'Olympus Mons",
+     "L'Etna",
+     "Le Kilimandjaro"
+    ],
+    "answer": 1
+   },
+   "short": "Olympus Mons",
+   "big": "B. L'OLYMPUS MONS",
+   "voice_q": "Quel est le plus grand volcan connu du système solaire ?",
+   "voice_r": "L'Olympus Mons ! Sur Mars !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

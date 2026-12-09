@@ -1,0 +1,161 @@
+{
+ "title": "DEVINETTES",
+ "logo": "🌿",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌿",
+   "🌳",
+   "🌸",
+   "🍄",
+   "🌙"
+  ]
+ },
+ "accroche_screen": "10 DEVINETTES\nNATURE !",
+ "accroche_voice": "Dix devinettes nature. Ouvre grand les yeux !",
+ "default_qtext": "QUI SUIS-JE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "Je tombe en automne et je craque sous tes pieds.",
+    "reveal_emoji": "🍂",
+    "size": 56
+   },
+   "short": "Une feuille",
+   "big": "UNE FEUILLE",
+   "voice_q": "Je tombe en automne et je craque sous tes pieds.",
+   "voice_r": "Une feuille morte ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je brille la nuit, mais je ne suis pas une étoile. Je change de forme chaque soir.",
+    "reveal_emoji": "🌙",
+    "size": 56
+   },
+   "short": "La Lune",
+   "big": "LA LUNE",
+   "voice_q": "Je brille la nuit, mais je ne suis pas une étoile. Je change de forme chaque soir.",
+   "voice_r": "La Lune !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je pousse après la pluie, j'ai un chapeau mais pas de tête.",
+    "reveal_emoji": "🍄",
+    "size": 56
+   },
+   "short": "Champignon",
+   "big": "UN CHAMPIGNON",
+   "voice_q": "Je pousse après la pluie, j'ai un chapeau mais pas de tête.",
+   "voice_r": "Un champignon ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je suis blanche, je tombe du ciel en hiver.",
+    "reveal_emoji": "❄️",
+    "size": 56
+   },
+   "short": "La neige",
+   "big": "LA NEIGE",
+   "voice_q": "Je suis blanche, et je tombe du ciel en hiver.",
+   "voice_r": "La neige !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'ai des épines, mais je sens bon.",
+    "reveal_emoji": "🌹",
+    "size": 56
+   },
+   "short": "Une rose",
+   "big": "UNE ROSE",
+   "voice_q": "J'ai des épines, mais je sens bon.",
+   "voice_r": "Une rose !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je suis un arbre qui garde ses aiguilles en hiver.",
+    "reveal_emoji": "🌲",
+    "size": 56
+   },
+   "short": "Un sapin",
+   "big": "UN SAPIN",
+   "voice_q": "Je suis un arbre qui garde ses aiguilles en hiver.",
+   "voice_r": "Un sapin ! Bravo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je souffle sans bouche et je fais danser les arbres.",
+    "reveal_emoji": "🌬️",
+    "size": 56
+   },
+   "short": "Le vent",
+   "big": "LE VENT",
+   "voice_q": "Je souffle sans bouche et je fais danser les arbres.",
+   "voice_r": "Le vent !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je suis un fruit, et je donne mon nom à une couleur.",
+    "reveal_emoji": "🍊",
+    "size": 56
+   },
+   "short": "L'orange",
+   "big": "L'ORANGE",
+   "voice_q": "Je suis un fruit, et je donne mon nom à une couleur.",
+   "voice_r": "L'orange !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je suis un tapis vert qui pousse à l'ombre, sur les pierres et les arbres.",
+    "reveal_emoji": "🪨",
+    "size": 56
+   },
+   "short": "La mousse",
+   "big": "LA MOUSSE",
+   "voice_q": "Je suis un tapis vert qui pousse à l'ombre, sur les pierres et les arbres.",
+   "voice_r": "La mousse !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je dors tout l'hiver dans une grotte, et j'adore le miel.",
+    "reveal_emoji": "🐻",
+    "size": 56
+   },
+   "short": "L'ours",
+   "big": "L'OURS",
+   "voice_q": "Le dernier ! Je dors tout l'hiver dans une grotte, et j'adore le miel.",
+   "voice_r": "L'ours !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
