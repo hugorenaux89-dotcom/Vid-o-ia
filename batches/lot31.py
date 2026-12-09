@@ -51,7 +51,7 @@ txt("dictons", "DICTONS", "🌦️", ["🌦️", "🌱", "❄️", "🌞", "📜
     ("Pluie du matin\nn'arrête pas\nle…", "Pluie du matin n'arrête pas le…", "🚶", "Pèlerin", "PÈLERIN", "Pèlerin !", None),
     ("Qui sème le vent\nrécolte la…", "Qui sème le vent récolte la…", "🌪️", "Tempête", "TEMPÊTE", "Tempête !", None),
     ("Mieux vaut\ntard que…", "Mieux vaut tard que…", "⏰", "Jamais", "JAMAIS", "Jamais !", None),
-    ("L'habit ne fait\npas le…", "L'habit ne fait pas le…", "⛪", "Moine", "MOINE", "Moine !", None),
+    ("Tel père,\ntel…", "Tel père, tel…", "👦", "Fils", "FILS", "Fils !", None),
     ("Qui va à la chasse\nperd sa…", "Qui va à la chasse perd sa…", "🪑", "Place", "PLACE", "Place !", None),
     ("Les chiens\nne font pas\ndes…", "Les chiens ne font pas des…", "🐱", "Chats", "CHATS", "Chats !", None),
     ("Rien ne sert\nde courir, il faut\npartir à…", "Le dernier ! Rien ne sert de courir, il faut partir à…", "🐢", "Point", "POINT", "Point !", None),
