@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nQUI FAIT 10/10 ?",
+ "accroche_voice": "Capitales ! Qui fait dix sur dix ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇦"
+   },
+   "qtext": "CAPITALE\nDU MAROC ?",
+   "short": "Rabat",
+   "big": "RABAT",
+   "voice_q": "Quelle est la capitale du Maroc ?",
+   "voice_r": "Rabat !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇬"
+   },
+   "qtext": "CAPITALE\nDE L'ÉGYPTE ?",
+   "short": "Le Caire",
+   "big": "LE CAIRE",
+   "voice_q": "Capitale de l'Égypte ?",
+   "voice_r": "Le Caire !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇮"
+   },
+   "qtext": "CAPITALE\nDE LA CÔTE D'IVOIRE ?",
+   "short": "Yamoussoukro",
+   "big": "YAMOUSSOUKRO",
+   "voice_q": "Capitale de la Côte d'Ivoire ?",
+   "voice_r": "Yamoussoukro !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇳"
+   },
+   "qtext": "CAPITALE\nDE LA TUNISIE ?",
+   "short": "Tunis",
+   "big": "TUNIS",
+   "voice_q": "Capitale de la Tunisie ?",
+   "voice_r": "Tunis !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇲"
+   },
+   "qtext": "CAPITALE\nDE LA JAMAÏQUE ?",
+   "short": "Kingston",
+   "big": "KINGSTON",
+   "voice_q": "Capitale de la Jamaïque ?",
+   "voice_r": "Kingston !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇪"
+   },
+   "qtext": "CAPITALE\nDU PÉROU ?",
+   "short": "Lima",
+   "big": "LIMA",
+   "voice_q": "Capitale du Pérou ?",
+   "voice_r": "Lima !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇸"
+   },
+   "qtext": "CAPITALE\nDE L'ISLANDE ?",
+   "short": "Reykjavik",
+   "big": "REYKJAVIK",
+   "voice_q": "Capitale de l'Islande ?",
+   "voice_r": "Reykjavik !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇰"
+   },
+   "qtext": "CAPITALE\nDE LA SLOVAQUIE ?",
+   "short": "Bratislava",
+   "big": "BRATISLAVA",
+   "voice_q": "Capitale de la Slovaquie ?",
+   "voice_r": "Bratislava !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇩"
+   },
+   "qtext": "CAPITALE\nDU TCHAD ?",
+   "short": "N'Djaména",
+   "big": "N'DJAMÉNA",
+   "voice_q": "Capitale du Tchad ?",
+   "voice_r": "N'Djaména !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇾"
+   },
+   "qtext": "CAPITALE\nDE L'URUGUAY ?",
+   "short": "Montevideo",
+   "big": "MONTEVIDEO",
+   "voice_q": "Capitale de l'Uruguay ?",
+   "voice_r": "Montevideo !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

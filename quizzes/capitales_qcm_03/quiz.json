@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇷",
+    "prompt": "Quelle est la capitale de la Grèce ?",
+    "options": [
+     "Lisbonne",
+     "Londres",
+     "Athènes",
+     "Vienne"
+    ],
+    "answer": 2
+   },
+   "short": "Athènes",
+   "big": "C. ATHÈNES",
+   "voice_q": "Quelle est la capitale de la Grèce ?",
+   "voice_r": "Athènes !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇽",
+    "prompt": "Quelle est la capitale du Mexique ?",
+    "options": [
+     "Panama",
+     "Mexico",
+     "Brasilia",
+     "Caracas"
+    ],
+    "answer": 1
+   },
+   "short": "Mexico",
+   "big": "B. MEXICO",
+   "voice_q": "Quelle est la capitale du Mexique ?",
+   "voice_r": "Mexico !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇰",
+    "prompt": "Quelle est la capitale du Danemark ?",
+    "options": [
+     "Belgrade",
+     "Copenhague",
+     "Oslo",
+     "Athènes"
+    ],
+    "answer": 1
+   },
+   "short": "Copenhague",
+   "big": "B. COPENHAGUE",
+   "voice_q": "Quelle est la capitale du Danemark ?",
+   "voice_r": "Copenhague !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇳",
+    "prompt": "Quelle est la capitale du Sénégal ?",
+    "options": [
+     "Dakar",
+     "Yaoundé",
+     "Antananarivo",
+     "Yamoussoukro"
+    ],
+    "answer": 0
+   },
+   "short": "Dakar",
+   "big": "A. DAKAR",
+   "voice_q": "Quelle est la capitale du Sénégal ?",
+   "voice_r": "Dakar !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "Quelle est la capitale de l'Argentine ?",
+    "options": [
+     "Brasilia",
+     "Bogota",
+     "Caracas",
+     "Buenos Aires"
+    ],
+    "answer": 3
+   },
+   "short": "Buenos Aires",
+   "big": "D. BUENOS AIRES",
+   "voice_q": "Quelle est la capitale de l'Argentine ?",
+   "voice_r": "Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇸",
+    "prompt": "Quelle est la capitale de l'Islande ?",
+    "options": [
+     "Reykjavik",
+     "Riga",
+     "Rome",
+     "Bucarest"
+    ],
+    "answer": 0
+   },
+   "short": "Reykjavik",
+   "big": "A. REYKJAVIK",
+   "voice_q": "Quelle est la capitale de l'Islande ?",
+   "voice_r": "Reykjavik !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇬",
+    "prompt": "Quelle est la capitale de Singapour ?",
+    "options": [
+     "Beyrouth",
+     "Singapour",
+     "Katmandou",
+     "Phnom Penh"
+    ],
+    "answer": 1
+   },
+   "short": "Singapour",
+   "big": "B. SINGAPOUR",
+   "voice_q": "Quelle est la capitale de Singapour ?",
+   "voice_r": "Singapour !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇩",
+    "prompt": "Quelle est la capitale du Tchad ?",
+    "options": [
+     "N'Djaména",
+     "Ouagadougou",
+     "Nouakchott",
+     "Kinshasa"
+    ],
+    "answer": 0
+   },
+   "short": "N'Djaména",
+   "big": "A. N'DJAMÉNA",
+   "voice_q": "Quelle est la capitale du Tchad ?",
+   "voice_r": "N'Djaména !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇯",
+    "prompt": "Quelle est la capitale des Fidji ?",
+    "options": [
+     "Port Moresby",
+     "Canberra",
+     "Suva",
+     "Wellington"
+    ],
+    "answer": 2
+   },
+   "short": "Suva",
+   "big": "C. SUVA",
+   "voice_q": "Quelle est la capitale des Fidji ?",
+   "voice_r": "Suva !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇭",
+    "prompt": "Quelle est la capitale du Cambodge ?",
+    "options": [
+     "Riyad",
+     "Kaboul",
+     "Phnom Penh",
+     "Islamabad"
+    ],
+    "answer": 2
+   },
+   "short": "Phnom Penh",
+   "big": "C. PHNOM PENH",
+   "voice_q": "Quelle est la capitale du Cambodge ?",
+   "voice_r": "Phnom Penh !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

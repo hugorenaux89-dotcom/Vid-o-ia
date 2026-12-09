@@ -1,0 +1,221 @@
+{
+ "title": "QUEL CONTINENT ?",
+ "logo": "🧭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧭",
+   "🌍",
+   "🌎",
+   "🌏",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "SUR QUEL CONTINENT ?\n10 PAYS !",
+ "accroche_voice": "Sur quel continent se trouvent ces dix pays ?",
+ "default_qtext": "QUEL\nCONTINENT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "Sur quel continent se trouve l'Allemagne ?",
+    "options": [
+     "Asie",
+     "Océanie",
+     "Europe",
+     "Amérique"
+    ],
+    "answer": 2
+   },
+   "short": "Europe",
+   "big": "C. EUROPE",
+   "voice_q": "Où se trouve l'Allemagne ?",
+   "voice_r": "En Europe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "Sur quel continent se trouve le Portugal ?",
+    "options": [
+     "Europe",
+     "Asie",
+     "Amérique",
+     "Océanie"
+    ],
+    "answer": 0
+   },
+   "short": "Europe",
+   "big": "A. EUROPE",
+   "voice_q": "Où se trouve le Portugal ?",
+   "voice_r": "En Europe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "Sur quel continent se trouve la Jamaïque ?",
+    "options": [
+     "Europe",
+     "Asie",
+     "Amérique",
+     "Océanie"
+    ],
+    "answer": 2
+   },
+   "short": "Amérique",
+   "big": "C. AMÉRIQUE",
+   "voice_q": "Où se trouve la Jamaïque ?",
+   "voice_r": "En Amérique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "Sur quel continent se trouve la Croatie ?",
+    "options": [
+     "Asie",
+     "Europe",
+     "Océanie",
+     "Amérique"
+    ],
+    "answer": 1
+   },
+   "short": "Europe",
+   "big": "B. EUROPE",
+   "voice_q": "Où se trouve la Croatie ?",
+   "voice_r": "En Europe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "Sur quel continent se trouve l'Ukraine ?",
+    "options": [
+     "Asie",
+     "Océanie",
+     "Amérique",
+     "Europe"
+    ],
+    "answer": 3
+   },
+   "short": "Europe",
+   "big": "D. EUROPE",
+   "voice_q": "Où se trouve l'Ukraine ?",
+   "voice_r": "En Europe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇺",
+    "prompt": "Sur quel continent se trouve Cuba ?",
+    "options": [
+     "Europe",
+     "Afrique",
+     "Amérique",
+     "Asie"
+    ],
+    "answer": 2
+   },
+   "short": "Amérique",
+   "big": "C. AMÉRIQUE",
+   "voice_q": "Où se trouve Cuba ?",
+   "voice_r": "En Amérique !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇩",
+    "prompt": "Sur quel continent se trouve la RD Congo ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Océanie",
+     "Amérique"
+    ],
+    "answer": 0
+   },
+   "short": "Afrique",
+   "big": "A. AFRIQUE",
+   "voice_q": "Où se trouve la RD Congo ?",
+   "voice_r": "En Afrique !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇳",
+    "prompt": "Sur quel continent se trouve la Guinée ?",
+    "options": [
+     "Europe",
+     "Asie",
+     "Amérique",
+     "Afrique"
+    ],
+    "answer": 3
+   },
+   "short": "Afrique",
+   "big": "D. AFRIQUE",
+   "voice_q": "Où se trouve la Guinée ?",
+   "voice_r": "En Afrique !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇫",
+    "prompt": "Sur quel continent se trouve l'Afghanistan ?",
+    "options": [
+     "Europe",
+     "Amérique",
+     "Asie",
+     "Océanie"
+    ],
+    "answer": 2
+   },
+   "short": "Asie",
+   "big": "C. ASIE",
+   "voice_q": "Où se trouve l'Afghanistan ?",
+   "voice_r": "En Asie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇰",
+    "prompt": "Sur quel continent se trouve la Macédoine du Nord ?",
+    "options": [
+     "Amérique",
+     "Asie",
+     "Europe",
+     "Afrique"
+    ],
+    "answer": 2
+   },
+   "short": "Europe",
+   "big": "C. EUROPE",
+   "voice_q": "Où se trouve la Macédoine du Nord ?",
+   "voice_r": "En Europe !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

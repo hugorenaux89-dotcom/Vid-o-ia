@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇷",
+    "prompt": "Quelle est la capitale du Brésil ?",
+    "options": [
+     "Caracas",
+     "Sucre",
+     "Brasilia",
+     "Panama"
+    ],
+    "answer": 2
+   },
+   "short": "Brasilia",
+   "big": "C. BRASILIA",
+   "voice_q": "Quelle est la capitale du Brésil ?",
+   "voice_r": "Brasilia !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "Quelle est la capitale de l'Inde ?",
+    "options": [
+     "Amman",
+     "Kuala Lumpur",
+     "Abou Dabi",
+     "New Delhi"
+    ],
+    "answer": 3
+   },
+   "short": "New Delhi",
+   "big": "D. NEW DELHI",
+   "voice_q": "Quelle est la capitale de l'Inde ?",
+   "voice_r": "New Delhi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "Quelle est la capitale de la Suisse ?",
+    "options": [
+     "Berne",
+     "Luxembourg",
+     "Madrid",
+     "Amsterdam"
+    ],
+    "answer": 0
+   },
+   "short": "Berne",
+   "big": "A. BERNE",
+   "voice_q": "Quelle est la capitale de la Suisse ?",
+   "voice_r": "Berne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇲",
+    "prompt": "Quelle est la capitale du Cameroun ?",
+    "options": [
+     "Yaoundé",
+     "Abuja",
+     "Alger",
+     "Conakry"
+    ],
+    "answer": 0
+   },
+   "short": "Yaoundé",
+   "big": "A. YAOUNDÉ",
+   "voice_q": "Quelle est la capitale du Cameroun ?",
+   "voice_r": "Yaoundé !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇹",
+    "prompt": "Quelle est la capitale de l'Autriche ?",
+    "options": [
+     "Lisbonne",
+     "Kiev",
+     "Ljubljana",
+     "Vienne"
+    ],
+    "answer": 3
+   },
+   "short": "Vienne",
+   "big": "D. VIENNE",
+   "voice_q": "Quelle est la capitale de l'Autriche ?",
+   "voice_r": "Vienne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇶",
+    "prompt": "Quelle est la capitale de l'Irak ?",
+    "options": [
+     "Bagdad",
+     "Beyrouth",
+     "Abou Dabi",
+     "Hanoï"
+    ],
+    "answer": 0
+   },
+   "short": "Bagdad",
+   "big": "A. BAGDAD",
+   "voice_q": "Quelle est la capitale de l'Irak ?",
+   "voice_r": "Bagdad !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇦",
+    "prompt": "Quelle est la capitale de l'Arabie saoudite ?",
+    "options": [
+     "Abou Dabi",
+     "Doha",
+     "Riyad",
+     "Kuala Lumpur"
+    ],
+    "answer": 2
+   },
+   "short": "Riyad",
+   "big": "C. RIYAD",
+   "voice_q": "Quelle est la capitale de l'Arabie saoudite ?",
+   "voice_r": "Riyad !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇩",
+    "prompt": "Quelle est la capitale du Bangladesh ?",
+    "options": [
+     "Abou Dabi",
+     "Dacca",
+     "Amman",
+     "Kaboul"
+    ],
+    "answer": 1
+   },
+   "short": "Dacca",
+   "big": "B. DACCA",
+   "voice_q": "Quelle est la capitale du Bangladesh ?",
+   "voice_r": "Dacca !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇩",
+    "prompt": "Quelle est la capitale de la Moldavie ?",
+    "options": [
+     "Zagreb",
+     "Dublin",
+     "Chisinau",
+     "Ljubljana"
+    ],
+    "answer": 2
+   },
+   "short": "Chisinau",
+   "big": "C. CHISINAU",
+   "voice_q": "Quelle est la capitale de la Moldavie ?",
+   "voice_r": "Chisinau !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇿",
+    "prompt": "Quelle est la capitale de l'Ouzbékistan ?",
+    "options": [
+     "Tachkent",
+     "Dacca",
+     "New Delhi",
+     "Doha"
+    ],
+    "answer": 0
+   },
+   "short": "Tachkent",
+   "big": "A. TACHKENT",
+   "voice_q": "Quelle est la capitale de l'Ouzbékistan ?",
+   "voice_r": "Tachkent !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

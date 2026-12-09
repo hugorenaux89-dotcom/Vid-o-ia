@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "10 CAPITALES :\nZÉRO FAUTE ?",
+ "accroche_voice": "Dix capitales. Zéro faute ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇹"
+   },
+   "qtext": "CAPITALE\nDU PORTUGAL ?",
+   "short": "Lisbonne",
+   "big": "LISBONNE",
+   "voice_q": "Quelle est la capitale du Portugal ?",
+   "voice_r": "Lisbonne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇳"
+   },
+   "qtext": "CAPITALE\nDE LA CHINE ?",
+   "short": "Pékin",
+   "big": "PÉKIN",
+   "voice_q": "Capitale de la Chine ?",
+   "voice_r": "Pékin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇭"
+   },
+   "qtext": "CAPITALE\nDE LA SUISSE ?",
+   "short": "Berne",
+   "big": "BERNE",
+   "voice_q": "Capitale de la Suisse ?",
+   "voice_r": "Berne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇴"
+   },
+   "qtext": "CAPITALE\nDE LA NORVÈGE ?",
+   "short": "Oslo",
+   "big": "OSLO",
+   "voice_q": "Capitale de la Norvège ?",
+   "voice_r": "Oslo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇻🇳"
+   },
+   "qtext": "CAPITALE\nDU VIETNAM ?",
+   "short": "Hanoï",
+   "big": "HANOÏ",
+   "voice_q": "Capitale du Vietnam ?",
+   "voice_r": "Hanoï !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇴"
+   },
+   "qtext": "CAPITALE\nDE LA ROUMANIE ?",
+   "short": "Bucarest",
+   "big": "BUCAREST",
+   "voice_q": "Capitale de la Roumanie ?",
+   "voice_r": "Bucarest !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇾"
+   },
+   "qtext": "CAPITALE\nDE LA MALAISIE ?",
+   "short": "Kuala Lumpur",
+   "big": "KUALA LUMPUR",
+   "voice_q": "Capitale de la Malaisie ?",
+   "voice_r": "Kuala Lumpur !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇪"
+   },
+   "qtext": "CAPITALE\nDE L'ESTONIE ?",
+   "short": "Tallinn",
+   "big": "TALLINN",
+   "voice_q": "Capitale de l'Estonie ?",
+   "voice_r": "Tallinn !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇯"
+   },
+   "qtext": "CAPITALE\nDU BÉNIN ?",
+   "short": "Porto-Novo",
+   "big": "PORTO-NOVO",
+   "voice_q": "Capitale du Bénin ?",
+   "voice_r": "Porto-Novo !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇺"
+   },
+   "qtext": "CAPITALE\nDE MAURICE ?",
+   "short": "Port-Louis",
+   "big": "PORT-LOUIS",
+   "voice_q": "Capitale de Maurice ?",
+   "voice_r": "Port-Louis !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

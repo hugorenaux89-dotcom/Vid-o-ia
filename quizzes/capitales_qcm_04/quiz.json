@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇦",
+    "prompt": "Quelle est la capitale du Maroc ?",
+    "options": [
+     "Rabat",
+     "Antananarivo",
+     "Port-Louis",
+     "Tripoli"
+    ],
+    "answer": 0
+   },
+   "short": "Rabat",
+   "big": "A. RABAT",
+   "voice_q": "Quelle est la capitale du Maroc ?",
+   "voice_r": "Rabat !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇿",
+    "prompt": "Quelle est la capitale de l'Algérie ?",
+    "options": [
+     "Alger",
+     "Rabat",
+     "Lomé",
+     "Dodoma"
+    ],
+    "answer": 0
+   },
+   "short": "Alger",
+   "big": "A. ALGER",
+   "voice_q": "Quelle est la capitale de l'Algérie ?",
+   "voice_r": "Alger !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "Quelle est la capitale de la Pologne ?",
+    "options": [
+     "Helsinki",
+     "Luxembourg",
+     "Tallinn",
+     "Varsovie"
+    ],
+    "answer": 3
+   },
+   "short": "Varsovie",
+   "big": "D. VARSOVIE",
+   "voice_q": "Quelle est la capitale de la Pologne ?",
+   "voice_r": "Varsovie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "Quelle est la capitale de la Nouvelle-Zélande ?",
+    "options": [
+     "Suva",
+     "Port Moresby",
+     "Wellington",
+     "Canberra"
+    ],
+    "answer": 2
+   },
+   "short": "Wellington",
+   "big": "C. WELLINGTON",
+   "voice_q": "Quelle est la capitale de la Nouvelle-Zélande ?",
+   "voice_r": "Wellington !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "Quelle est la capitale du Vietnam ?",
+    "options": [
+     "Astana",
+     "Manille",
+     "Doha",
+     "Hanoï"
+    ],
+    "answer": 3
+   },
+   "short": "Hanoï",
+   "big": "D. HANOÏ",
+   "voice_q": "Quelle est la capitale du Vietnam ?",
+   "voice_r": "Hanoï !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇪",
+    "prompt": "Quelle est la capitale du Kenya ?",
+    "options": [
+     "Accra",
+     "Tripoli",
+     "Dakar",
+     "Nairobi"
+    ],
+    "answer": 3
+   },
+   "short": "Nairobi",
+   "big": "D. NAIROBI",
+   "voice_q": "Quelle est la capitale du Kenya ?",
+   "voice_r": "Nairobi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇬",
+    "prompt": "Quelle est la capitale de Madagascar ?",
+    "options": [
+     "Kinshasa",
+     "Luanda",
+     "Accra",
+     "Antananarivo"
+    ],
+    "answer": 3
+   },
+   "short": "Antananarivo",
+   "big": "D. ANTANANARIVO",
+   "voice_q": "Quelle est la capitale de Madagascar ?",
+   "voice_r": "Antananarivo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇹",
+    "prompt": "Quelle est la capitale du Bhoutan ?",
+    "options": [
+     "Doha",
+     "Beyrouth",
+     "Thimphou",
+     "Séoul"
+    ],
+    "answer": 2
+   },
+   "short": "Thimphou",
+   "big": "C. THIMPHOU",
+   "voice_q": "Quelle est la capitale du Bhoutan ?",
+   "voice_r": "Thimphou !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇱",
+    "prompt": "Quelle est la capitale de l'Albanie ?",
+    "options": [
+     "Nicosie",
+     "Tirana",
+     "Monaco",
+     "Madrid"
+    ],
+    "answer": 1
+   },
+   "short": "Tirana",
+   "big": "B. TIRANA",
+   "voice_q": "Quelle est la capitale de l'Albanie ?",
+   "voice_r": "Tirana !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇬",
+    "prompt": "Quelle est la capitale du Togo ?",
+    "options": [
+     "Libreville",
+     "Addis-Abeba",
+     "Lomé",
+     "Antananarivo"
+    ],
+    "answer": 2
+   },
+   "short": "Lomé",
+   "big": "C. LOMÉ",
+   "voice_q": "Quelle est la capitale du Togo ?",
+   "voice_r": "Lomé !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

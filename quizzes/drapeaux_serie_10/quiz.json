@@ -1,0 +1,137 @@
+{
+ "title": "DRAPEAUX DU MONDE",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇪🇪",
+   "🇱🇰",
+   "🇨🇲",
+   "🇵🇪",
+   "🇦🇱"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nNIVEAU FACILE À EXTRÊME !",
+ "accroche_voice": "Dix drapeaux, du plus facile au plus dur !",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇦"
+   },
+   "short": "Canada",
+   "big": "CANADA",
+   "voice_r": "Le Canada !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇿"
+   },
+   "short": "Algérie",
+   "big": "ALGÉRIE",
+   "voice_r": "L'Algérie !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇹"
+   },
+   "short": "Autriche",
+   "big": "AUTRICHE",
+   "voice_r": "L'Autriche !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇷"
+   },
+   "short": "Argentine",
+   "big": "ARGENTINE",
+   "voice_r": "L'Argentine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇪"
+   },
+   "short": "Irlande",
+   "big": "IRLANDE",
+   "voice_r": "L'Irlande !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇹"
+   },
+   "short": "Éthiopie",
+   "big": "ÉTHIOPIE",
+   "voice_r": "L'Éthiopie !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇱"
+   },
+   "short": "Mali",
+   "big": "MALI",
+   "voice_r": "Le Mali !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇭"
+   },
+   "short": "Cambodge",
+   "big": "CAMBODGE",
+   "voice_r": "Le Cambodge !",
+   "voice_q": "Et celui-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇰"
+   },
+   "short": "Sri Lanka",
+   "big": "SRI LANKA",
+   "voice_r": "Le Sri Lanka !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇴"
+   },
+   "short": "Jordanie",
+   "big": "JORDANIE",
+   "voice_r": "La Jordanie !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

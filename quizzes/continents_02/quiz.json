@@ -1,0 +1,221 @@
+{
+ "title": "QUEL CONTINENT ?",
+ "logo": "🧭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧭",
+   "🌍",
+   "🌎",
+   "🌏",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "SUR QUEL CONTINENT ?\n10 PAYS !",
+ "accroche_voice": "Sur quel continent se trouvent ces dix pays ?",
+ "default_qtext": "QUEL\nCONTINENT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇽",
+    "prompt": "Sur quel continent se trouve le Mexique ?",
+    "options": [
+     "Asie",
+     "Europe",
+     "Amérique",
+     "Afrique"
+    ],
+    "answer": 2
+   },
+   "short": "Amérique",
+   "big": "C. AMÉRIQUE",
+   "voice_q": "Où se trouve le Mexique ?",
+   "voice_r": "En Amérique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇺",
+    "prompt": "Sur quel continent se trouve l'Australie ?",
+    "options": [
+     "Asie",
+     "Europe",
+     "Afrique",
+     "Océanie"
+    ],
+    "answer": 3
+   },
+   "short": "Océanie",
+   "big": "D. OCÉANIE",
+   "voice_q": "Où se trouve l'Australie ?",
+   "voice_r": "En Océanie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇭",
+    "prompt": "Sur quel continent se trouve la Thaïlande ?",
+    "options": [
+     "Europe",
+     "Asie",
+     "Amérique",
+     "Océanie"
+    ],
+    "answer": 1
+   },
+   "short": "Asie",
+   "big": "B. ASIE",
+   "voice_q": "Où se trouve la Thaïlande ?",
+   "voice_r": "En Asie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇷",
+    "prompt": "Sur quel continent se trouve la Corée du Sud ?",
+    "options": [
+     "Océanie",
+     "Europe",
+     "Asie",
+     "Afrique"
+    ],
+    "answer": 2
+   },
+   "short": "Asie",
+   "big": "C. ASIE",
+   "voice_q": "Où se trouve la Corée du Sud ?",
+   "voice_r": "En Asie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "Sur quel continent se trouve la Suisse ?",
+    "options": [
+     "Amérique",
+     "Afrique",
+     "Europe",
+     "Océanie"
+    ],
+    "answer": 2
+   },
+   "short": "Europe",
+   "big": "C. EUROPE",
+   "voice_q": "Où se trouve la Suisse ?",
+   "voice_r": "En Europe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇾",
+    "prompt": "Sur quel continent se trouve la Malaisie ?",
+    "options": [
+     "Afrique",
+     "Europe",
+     "Océanie",
+     "Asie"
+    ],
+    "answer": 3
+   },
+   "short": "Asie",
+   "big": "D. ASIE",
+   "voice_q": "Où se trouve la Malaisie ?",
+   "voice_r": "En Asie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇪",
+    "prompt": "Sur quel continent se trouve le Pérou ?",
+    "options": [
+     "Amérique",
+     "Europe",
+     "Océanie",
+     "Asie"
+    ],
+    "answer": 0
+   },
+   "short": "Amérique",
+   "big": "A. AMÉRIQUE",
+   "voice_q": "Où se trouve le Pérou ?",
+   "voice_r": "En Amérique !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇦",
+    "prompt": "Sur quel continent se trouve le Laos ?",
+    "options": [
+     "Asie",
+     "Europe",
+     "Océanie",
+     "Amérique"
+    ],
+    "answer": 0
+   },
+   "short": "Asie",
+   "big": "A. ASIE",
+   "voice_q": "Où se trouve le Laos ?",
+   "voice_r": "En Asie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇷",
+    "prompt": "Sur quel continent se trouve le Costa Rica ?",
+    "options": [
+     "Amérique",
+     "Asie",
+     "Europe",
+     "Afrique"
+    ],
+    "answer": 0
+   },
+   "short": "Amérique",
+   "big": "A. AMÉRIQUE",
+   "voice_q": "Où se trouve le Costa Rica ?",
+   "voice_r": "En Amérique !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇪",
+    "prompt": "Sur quel continent se trouve le Monténégro ?",
+    "options": [
+     "Europe",
+     "Asie",
+     "Amérique",
+     "Océanie"
+    ],
+    "answer": 0
+   },
+   "short": "Europe",
+   "big": "A. EUROPE",
+   "voice_q": "Où se trouve le Monténégro ?",
+   "voice_r": "En Europe !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

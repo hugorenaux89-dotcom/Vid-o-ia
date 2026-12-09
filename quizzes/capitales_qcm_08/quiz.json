@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇺",
+    "prompt": "Quelle est la capitale de l'Australie ?",
+    "options": [
+     "Suva",
+     "Canberra",
+     "Port Moresby",
+     "Wellington"
+    ],
+    "answer": 1
+   },
+   "short": "Canberra",
+   "big": "B. CANBERRA",
+   "voice_q": "Quelle est la capitale de l'Australie ?",
+   "voice_r": "Canberra !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "Quelle est la capitale des États-Unis ?",
+    "options": [
+     "Asuncion",
+     "Saint-Domingue",
+     "Lima",
+     "Washington"
+    ],
+    "answer": 3
+   },
+   "short": "Washington",
+   "big": "D. WASHINGTON",
+   "voice_q": "Quelle est la capitale des États-Unis ?",
+   "voice_r": "Washington !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "Quelle est la capitale de l'Ukraine ?",
+    "options": [
+     "Londres",
+     "Luxembourg",
+     "Kiev",
+     "Moscou"
+    ],
+    "answer": 2
+   },
+   "short": "Kiev",
+   "big": "C. KIEV",
+   "voice_q": "Quelle est la capitale de l'Ukraine ?",
+   "voice_r": "Kiev !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "Quelle est la capitale de la Suède ?",
+    "options": [
+     "Kiev",
+     "Stockholm",
+     "Dublin",
+     "Moscou"
+    ],
+    "answer": 1
+   },
+   "short": "Stockholm",
+   "big": "B. STOCKHOLM",
+   "voice_q": "Quelle est la capitale de la Suède ?",
+   "voice_r": "Stockholm !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "Quelle est la capitale de la Côte d'Ivoire ?",
+    "options": [
+     "Kinshasa",
+     "Dodoma",
+     "Addis-Abeba",
+     "Yamoussoukro"
+    ],
+    "answer": 3
+   },
+   "short": "Yamoussoukro",
+   "big": "D. YAMOUSSOUKRO",
+   "voice_q": "Quelle est la capitale de la Côte d'Ivoire ?",
+   "voice_r": "Yamoussoukro !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇪",
+    "prompt": "Quelle est la capitale des Émirats arabes unis ?",
+    "options": [
+     "Abou Dabi",
+     "Damas",
+     "Astana",
+     "Tokyo"
+    ],
+    "answer": 0
+   },
+   "short": "Abou Dabi",
+   "big": "A. ABOU DABI",
+   "voice_q": "Quelle est la capitale des Émirats arabes unis ?",
+   "voice_r": "Abou Dabi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇬",
+    "prompt": "Quelle est la capitale du Nigeria ?",
+    "options": [
+     "Lomé",
+     "N'Djaména",
+     "Yamoussoukro",
+     "Abuja"
+    ],
+    "answer": 3
+   },
+   "short": "Abuja",
+   "big": "D. ABUJA",
+   "voice_q": "Quelle est la capitale du Nigeria ?",
+   "voice_r": "Abuja !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇾",
+    "prompt": "Quelle est la capitale du Paraguay ?",
+    "options": [
+     "Asuncion",
+     "Kingston",
+     "Lima",
+     "Montevideo"
+    ],
+    "answer": 0
+   },
+   "short": "Asuncion",
+   "big": "A. ASUNCION",
+   "voice_q": "Quelle est la capitale du Paraguay ?",
+   "voice_r": "Asuncion !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇾",
+    "prompt": "Quelle est la capitale de la Libye ?",
+    "options": [
+     "Khartoum",
+     "Libreville",
+     "Tripoli",
+     "Antananarivo"
+    ],
+    "answer": 2
+   },
+   "short": "Tripoli",
+   "big": "C. TRIPOLI",
+   "voice_q": "Quelle est la capitale de la Libye ?",
+   "voice_r": "Tripoli !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇮",
+    "prompt": "Quelle est la capitale de la Slovénie ?",
+    "options": [
+     "Ljubljana",
+     "Prague",
+     "Berne",
+     "Budapest"
+    ],
+    "answer": 0
+   },
+   "short": "Ljubljana",
+   "big": "A. LJUBLJANA",
+   "voice_q": "Quelle est la capitale de la Slovénie ?",
+   "voice_r": "Ljubljana !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

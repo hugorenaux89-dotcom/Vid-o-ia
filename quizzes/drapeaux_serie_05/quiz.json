@@ -1,0 +1,137 @@
+{
+ "title": "QUIZ DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇲🇱",
+   "🇦🇹",
+   "🇩🇿",
+   "🇫🇮",
+   "🇧🇯"
+  ]
+ },
+ "accroche_screen": "SEULS LES EXPERTS\nFONT 10/10 !",
+ "accroche_voice": "Seuls les experts font dix sur dix !",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇸"
+   },
+   "short": "États-Unis",
+   "big": "ÉTATS-UNIS",
+   "voice_r": "Les États-Unis !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇳"
+   },
+   "short": "Inde",
+   "big": "INDE",
+   "voice_r": "L'Inde !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇲"
+   },
+   "short": "Cameroun",
+   "big": "CAMEROUN",
+   "voice_r": "Le Cameroun !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇷"
+   },
+   "short": "Croatie",
+   "big": "CROATIE",
+   "voice_r": "La Croatie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇮"
+   },
+   "short": "Finlande",
+   "big": "FINLANDE",
+   "voice_r": "La Finlande !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇺"
+   },
+   "short": "Luxembourg",
+   "big": "LUXEMBOURG",
+   "voice_r": "Le Luxembourg !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇾"
+   },
+   "short": "Malaisie",
+   "big": "MALAISIE",
+   "voice_r": "La Malaisie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇩"
+   },
+   "short": "Bangladesh",
+   "big": "BANGLADESH",
+   "voice_r": "Le Bangladesh !",
+   "voice_q": "Facile ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇦"
+   },
+   "short": "Laos",
+   "big": "LAOS",
+   "voice_r": "Le Laos !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇩"
+   },
+   "short": "Tchad",
+   "big": "TCHAD",
+   "voice_r": "Le Tchad !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

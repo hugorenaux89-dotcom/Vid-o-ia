@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "Quelle est la capitale du Royaume-Uni ?",
+    "options": [
+     "Madrid",
+     "Kiev",
+     "Bucarest",
+     "Londres"
+    ],
+    "answer": 3
+   },
+   "short": "Londres",
+   "big": "D. LONDRES",
+   "voice_q": "Quelle est la capitale du Royaume-Uni ?",
+   "voice_r": "Londres !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "Quelle est la capitale du Canada ?",
+    "options": [
+     "Ottawa",
+     "Saint-Domingue",
+     "Guatemala",
+     "Asuncion"
+    ],
+    "answer": 0
+   },
+   "short": "Ottawa",
+   "big": "A. OTTAWA",
+   "voice_q": "Quelle est la capitale du Canada ?",
+   "voice_r": "Ottawa !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "Quelle est la capitale de la Norvège ?",
+    "options": [
+     "Sofia",
+     "Oslo",
+     "Nicosie",
+     "Bruxelles"
+    ],
+    "answer": 1
+   },
+   "short": "Oslo",
+   "big": "B. OSLO",
+   "voice_q": "Quelle est la capitale de la Norvège ?",
+   "voice_r": "Oslo !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "Quelle est la capitale de la Croatie ?",
+    "options": [
+     "Zagreb",
+     "Athènes",
+     "Ljubljana",
+     "Chisinau"
+    ],
+    "answer": 0
+   },
+   "short": "Zagreb",
+   "big": "A. ZAGREB",
+   "voice_q": "Quelle est la capitale de la Croatie ?",
+   "voice_r": "Zagreb !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "Quelle est la capitale des Pays-Bas ?",
+    "options": [
+     "Copenhague",
+     "Amsterdam",
+     "Budapest",
+     "Moscou"
+    ],
+    "answer": 1
+   },
+   "short": "Amsterdam",
+   "big": "B. AMSTERDAM",
+   "voice_q": "Quelle est la capitale des Pays-Bas ?",
+   "voice_r": "Amsterdam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇭",
+    "prompt": "Quelle est la capitale du Ghana ?",
+    "options": [
+     "Accra",
+     "Pretoria",
+     "Niamey",
+     "Nouakchott"
+    ],
+    "answer": 0
+   },
+   "short": "Accra",
+   "big": "A. ACCRA",
+   "voice_q": "Quelle est la capitale du Ghana ?",
+   "voice_r": "Accra !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇷",
+    "prompt": "Quelle est la capitale de l'Iran ?",
+    "options": [
+     "Beyrouth",
+     "Kaboul",
+     "Téhéran",
+     "Islamabad"
+    ],
+    "answer": 2
+   },
+   "short": "Téhéran",
+   "big": "C. TÉHÉRAN",
+   "voice_q": "Quelle est la capitale de l'Iran ?",
+   "voice_r": "Téhéran !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇴",
+    "prompt": "Quelle est la capitale de la Bolivie ?",
+    "options": [
+     "La Havane",
+     "Buenos Aires",
+     "Kingston",
+     "Sucre"
+    ],
+    "answer": 3
+   },
+   "short": "Sucre",
+   "big": "D. SUCRE",
+   "voice_q": "Quelle est la capitale de la Bolivie ?",
+   "voice_r": "Sucre !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇪",
+    "prompt": "Quelle est la capitale de l'Estonie ?",
+    "options": [
+     "Moscou",
+     "Berne",
+     "Monaco",
+     "Tallinn"
+    ],
+    "answer": 3
+   },
+   "short": "Tallinn",
+   "big": "D. TALLINN",
+   "voice_q": "Quelle est la capitale de l'Estonie ?",
+   "voice_r": "Tallinn !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇾",
+    "prompt": "Quelle est la capitale de Chypre ?",
+    "options": [
+     "La Valette",
+     "Athènes",
+     "Nicosie",
+     "Monaco"
+    ],
+    "answer": 2
+   },
+   "short": "Nicosie",
+   "big": "C. NICOSIE",
+   "voice_q": "Quelle est la capitale de Chypre ?",
+   "voice_r": "Nicosie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

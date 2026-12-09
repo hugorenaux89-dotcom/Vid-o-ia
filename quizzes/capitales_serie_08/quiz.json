@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "TROUVE LA CAPITALE\nDE CES 10 PAYS !",
+ "accroche_voice": "Trouve la capitale de ces dix pays !",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇿"
+   },
+   "qtext": "CAPITALE\nDE L'ALGÉRIE ?",
+   "short": "Alger",
+   "big": "ALGER",
+   "voice_q": "Quelle est la capitale de l'Algérie ?",
+   "voice_r": "Alger !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇸"
+   },
+   "qtext": "CAPITALE\nDES ÉTATS-UNIS ?",
+   "short": "Washington",
+   "big": "WASHINGTON",
+   "voice_q": "Capitale des États-Unis ?",
+   "voice_r": "Washington !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇷"
+   },
+   "qtext": "CAPITALE\nDE LA CROATIE ?",
+   "short": "Zagreb",
+   "big": "ZAGREB",
+   "voice_q": "Capitale de la Croatie ?",
+   "voice_r": "Zagreb !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇮"
+   },
+   "qtext": "CAPITALE\nDE LA FINLANDE ?",
+   "short": "Helsinki",
+   "big": "HELSINKI",
+   "voice_q": "Capitale de la Finlande ?",
+   "voice_r": "Helsinki !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇰"
+   },
+   "qtext": "CAPITALE\nDU DANEMARK ?",
+   "short": "Copenhague",
+   "big": "COPENHAGUE",
+   "voice_q": "Capitale du Danemark ?",
+   "voice_r": "Copenhague !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇱"
+   },
+   "qtext": "CAPITALE\nDU MALI ?",
+   "short": "Bamako",
+   "big": "BAMAKO",
+   "voice_q": "Capitale du Mali ?",
+   "voice_r": "Bamako !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇬"
+   },
+   "qtext": "CAPITALE\nDE MADAGASCAR ?",
+   "short": "Antananarivo",
+   "big": "ANTANANARIVO",
+   "voice_q": "Capitale de Madagascar ?",
+   "voice_r": "Antananarivo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇰"
+   },
+   "qtext": "CAPITALE\nDE LA MACÉDOINE DU NORD ?",
+   "short": "Skopje",
+   "big": "SKOPJE",
+   "voice_q": "Capitale de la Macédoine du Nord ?",
+   "voice_r": "Skopje !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇳"
+   },
+   "qtext": "CAPITALE\nDE LA MONGOLIE ?",
+   "short": "Oulan-Bator",
+   "big": "OULAN-BATOR",
+   "voice_q": "Capitale de la Mongolie ?",
+   "voice_r": "Oulan-Bator !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇷"
+   },
+   "qtext": "CAPITALE\nDU COSTA RICA ?",
+   "short": "San José",
+   "big": "SAN JOSÉ",
+   "voice_q": "Capitale du Costa Rica ?",
+   "voice_r": "San José !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

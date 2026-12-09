@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "TROUVE LA CAPITALE\nDE CES 10 PAYS !",
+ "accroche_voice": "Trouve la capitale de ces dix pays !",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇸"
+   },
+   "qtext": "CAPITALE\nDE L'ESPAGNE ?",
+   "short": "Madrid",
+   "big": "MADRID",
+   "voice_q": "Quelle est la capitale de l'Espagne ?",
+   "voice_r": "Madrid !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇹"
+   },
+   "qtext": "CAPITALE\nDE L'ITALIE ?",
+   "short": "Rome",
+   "big": "ROME",
+   "voice_q": "Capitale de l'Italie ?",
+   "voice_r": "Rome !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇹"
+   },
+   "qtext": "CAPITALE\nDE L'AUTRICHE ?",
+   "short": "Vienne",
+   "big": "VIENNE",
+   "voice_q": "Capitale de l'Autriche ?",
+   "voice_r": "Vienne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇰"
+   },
+   "qtext": "CAPITALE\nDU DANEMARK ?",
+   "short": "Copenhague",
+   "big": "COPENHAGUE",
+   "voice_q": "Capitale du Danemark ?",
+   "voice_r": "Copenhague !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇪"
+   },
+   "qtext": "CAPITALE\nDE L'IRLANDE ?",
+   "short": "Dublin",
+   "big": "DUBLIN",
+   "voice_q": "Capitale de l'Irlande ?",
+   "voice_r": "Dublin !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇺"
+   },
+   "qtext": "CAPITALE\nDE CUBA ?",
+   "short": "La Havane",
+   "big": "LA HAVANE",
+   "voice_q": "Capitale de Cuba ?",
+   "voice_r": "La Havane !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇬"
+   },
+   "qtext": "CAPITALE\nDU NIGERIA ?",
+   "short": "Abuja",
+   "big": "ABUJA",
+   "voice_q": "Capitale du Nigeria ?",
+   "voice_r": "Abuja !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇹"
+   },
+   "qtext": "CAPITALE\nDE MALTE ?",
+   "short": "La Valette",
+   "big": "LA VALETTE",
+   "voice_q": "Capitale de Malte ?",
+   "voice_r": "La Valette !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇨"
+   },
+   "qtext": "CAPITALE\nDE L'ÉQUATEUR ?",
+   "short": "Quito",
+   "big": "QUITO",
+   "voice_q": "Capitale de l'Équateur ?",
+   "voice_r": "Quito !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇾"
+   },
+   "qtext": "CAPITALE\nDE LA LIBYE ?",
+   "short": "Tripoli",
+   "big": "TRIPOLI",
+   "voice_q": "Capitale de la Libye ?",
+   "voice_r": "Tripoli !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

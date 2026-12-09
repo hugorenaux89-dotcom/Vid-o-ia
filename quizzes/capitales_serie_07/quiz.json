@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nQUI FAIT 10/10 ?",
+ "accroche_voice": "Capitales ! Qui fait dix sur dix ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇽"
+   },
+   "qtext": "CAPITALE\nDU MEXIQUE ?",
+   "short": "Mexico",
+   "big": "MEXICO",
+   "voice_q": "Quelle est la capitale du Mexique ?",
+   "voice_r": "Mexico !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇺"
+   },
+   "qtext": "CAPITALE\nDE L'AUSTRALIE ?",
+   "short": "Canberra",
+   "big": "CANBERRA",
+   "voice_q": "Capitale de l'Australie ?",
+   "voice_r": "Canberra !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇿"
+   },
+   "qtext": "CAPITALE\nDE LA NOUVELLE-ZÉLANDE ?",
+   "short": "Wellington",
+   "big": "WELLINGTON",
+   "voice_q": "Capitale de la Nouvelle-Zélande ?",
+   "voice_r": "Wellington !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇿🇦"
+   },
+   "qtext": "CAPITALE\nDE L'AFRIQUE DU SUD ?",
+   "short": "Pretoria",
+   "big": "PRETORIA",
+   "voice_q": "Capitale de l'Afrique du Sud ?",
+   "voice_r": "Pretoria !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇳"
+   },
+   "qtext": "CAPITALE\nDU SÉNÉGAL ?",
+   "short": "Dakar",
+   "big": "DAKAR",
+   "voice_q": "Capitale du Sénégal ?",
+   "voice_r": "Dakar !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇹"
+   },
+   "qtext": "CAPITALE\nDE L'ÉTHIOPIE ?",
+   "short": "Addis-Abeba",
+   "big": "ADDIS-ABEBA",
+   "voice_q": "Capitale de l'Éthiopie ?",
+   "voice_r": "Addis-Abeba !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇪"
+   },
+   "qtext": "CAPITALE\nDES ÉMIRATS ARABES UNIS ?",
+   "short": "Abou Dabi",
+   "big": "ABOU DABI",
+   "voice_q": "Capitale des Émirats arabes unis ?",
+   "voice_r": "Abou Dabi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇷"
+   },
+   "qtext": "CAPITALE\nDE LA MAURITANIE ?",
+   "short": "Nouakchott",
+   "big": "NOUAKCHOTT",
+   "voice_q": "Capitale de la Mauritanie ?",
+   "voice_r": "Nouakchott !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇱"
+   },
+   "qtext": "CAPITALE\nDE L'ALBANIE ?",
+   "short": "Tirana",
+   "big": "TIRANA",
+   "voice_q": "Capitale de l'Albanie ?",
+   "voice_r": "Tirana !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇦"
+   },
+   "qtext": "CAPITALE\nDE LA BOSNIE-HERZÉGOVINE ?",
+   "short": "Sarajevo",
+   "big": "SARAJEVO",
+   "voice_q": "Capitale de la Bosnie-Herzégovine ?",
+   "voice_r": "Sarajevo !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

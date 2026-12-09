@@ -1,0 +1,137 @@
+{
+ "title": "DRAPEAUX DU MONDE",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇮🇸",
+   "🇷🇼",
+   "🇪🇹",
+   "🇸🇪",
+   "🇧🇴"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nNIVEAU FACILE À EXTRÊME !",
+ "accroche_voice": "Dix drapeaux, du plus facile au plus dur !",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇷"
+   },
+   "short": "Brésil",
+   "big": "BRÉSIL",
+   "voice_r": "Le Brésil !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇦"
+   },
+   "short": "Maroc",
+   "big": "MAROC",
+   "voice_r": "Le Maroc !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇦"
+   },
+   "short": "Ukraine",
+   "big": "UKRAINE",
+   "voice_r": "L'Ukraine !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇷"
+   },
+   "short": "Corée du Sud",
+   "big": "CORÉE DU SUD",
+   "voice_r": "La Corée du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇹"
+   },
+   "short": "Autriche",
+   "big": "AUTRICHE",
+   "voice_r": "L'Autriche !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇴"
+   },
+   "short": "Colombie",
+   "big": "COLOMBIE",
+   "voice_r": "La Colombie !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇬"
+   },
+   "short": "Madagascar",
+   "big": "MADAGASCAR",
+   "voice_r": "Madagascar !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇹"
+   },
+   "short": "Guatemala",
+   "big": "GUATEMALA",
+   "voice_r": "Le Guatemala !",
+   "voice_q": "Le suivant !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇰"
+   },
+   "short": "Slovaquie",
+   "big": "SLOVAQUIE",
+   "voice_r": "La Slovaquie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇩"
+   },
+   "short": "Soudan",
+   "big": "SOUDAN",
+   "voice_r": "Le Soudan !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

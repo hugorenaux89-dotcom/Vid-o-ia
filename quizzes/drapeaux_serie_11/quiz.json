@@ -1,0 +1,137 @@
+{
+ "title": "100 % DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇳🇱",
+   "🇱🇰",
+   "🇫🇯",
+   "🇸🇮",
+   "🇵🇪"
+  ]
+ },
+ "accroche_screen": "TU RECONNAIS\nCES 10 DRAPEAUX ?",
+ "accroche_voice": "Tu reconnais ces dix drapeaux ?",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇦"
+   },
+   "short": "Canada",
+   "big": "CANADA",
+   "voice_r": "Le Canada !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇷"
+   },
+   "short": "Brésil",
+   "big": "BRÉSIL",
+   "voice_r": "Le Brésil !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇳"
+   },
+   "short": "Sénégal",
+   "big": "SÉNÉGAL",
+   "voice_r": "Le Sénégal !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇿"
+   },
+   "short": "Nouvelle-Zélan",
+   "big": "NOUVELLE-\nZÉLANDE",
+   "voice_r": "La Nouvelle-Zélande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇳"
+   },
+   "short": "Tunisie",
+   "big": "TUNISIE",
+   "voice_r": "La Tunisie !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇶🇦"
+   },
+   "short": "Qatar",
+   "big": "QATAR",
+   "voice_r": "Le Qatar !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇶"
+   },
+   "short": "Irak",
+   "big": "IRAK",
+   "voice_r": "L'Irak !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇪"
+   },
+   "short": "Estonie",
+   "big": "ESTONIE",
+   "voice_r": "L'Estonie !",
+   "voice_q": "Et celui-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇱"
+   },
+   "short": "Albanie",
+   "big": "ALBANIE",
+   "voice_r": "L'Albanie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇨"
+   },
+   "short": "Équateur",
+   "big": "ÉQUATEUR",
+   "voice_r": "L'Équateur !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

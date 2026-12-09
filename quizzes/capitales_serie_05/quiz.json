@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "TROUVE LA CAPITALE\nDE CES 10 PAYS !",
+ "accroche_voice": "Trouve la capitale de ces dix pays !",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇷"
+   },
+   "qtext": "CAPITALE\nDE LA GRÈCE ?",
+   "short": "Athènes",
+   "big": "ATHÈNES",
+   "voice_q": "Quelle est la capitale de la Grèce ?",
+   "voice_r": "Athènes !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇺"
+   },
+   "qtext": "CAPITALE\nDE LA RUSSIE ?",
+   "short": "Moscou",
+   "big": "MOSCOU",
+   "voice_q": "Capitale de la Russie ?",
+   "voice_r": "Moscou !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇭"
+   },
+   "qtext": "CAPITALE\nDE LA SUISSE ?",
+   "short": "Berne",
+   "big": "BERNE",
+   "voice_q": "Capitale de la Suisse ?",
+   "voice_r": "Berne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇷"
+   },
+   "qtext": "CAPITALE\nDE LA CORÉE DU SUD ?",
+   "short": "Séoul",
+   "big": "SÉOUL",
+   "voice_q": "Capitale de la Corée du Sud ?",
+   "voice_r": "Séoul !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇲"
+   },
+   "qtext": "CAPITALE\nDU CAMEROUN ?",
+   "short": "Yaoundé",
+   "big": "YAOUNDÉ",
+   "voice_q": "Capitale du Cameroun ?",
+   "voice_r": "Yaoundé !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇪"
+   },
+   "qtext": "CAPITALE\nDU KENYA ?",
+   "short": "Nairobi",
+   "big": "NAIROBI",
+   "voice_q": "Capitale du Kenya ?",
+   "voice_r": "Nairobi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇷"
+   },
+   "qtext": "CAPITALE\nDE L'IRAN ?",
+   "short": "Téhéran",
+   "big": "TÉHÉRAN",
+   "voice_q": "Capitale de l'Iran ?",
+   "voice_r": "Téhéran !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇾"
+   },
+   "qtext": "CAPITALE\nDE LA BIÉLORUSSIE ?",
+   "short": "Minsk",
+   "big": "MINSK",
+   "voice_q": "Capitale de la Biélorussie ?",
+   "voice_r": "Minsk !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇾"
+   },
+   "qtext": "CAPITALE\nDE LA SYRIE ?",
+   "short": "Damas",
+   "big": "DAMAS",
+   "voice_q": "Capitale de la Syrie ?",
+   "voice_r": "Damas !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇦"
+   },
+   "qtext": "CAPITALE\nDU GABON ?",
+   "short": "Libreville",
+   "big": "LIBREVILLE",
+   "voice_q": "Capitale du Gabon ?",
+   "voice_r": "Libreville !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

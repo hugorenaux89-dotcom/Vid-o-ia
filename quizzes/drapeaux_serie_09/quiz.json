@@ -1,0 +1,137 @@
+{
+ "title": "QUIZ DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇨🇱",
+   "🇩🇰",
+   "🇧🇴",
+   "🇨🇲",
+   "🇹🇬"
+  ]
+ },
+ "accroche_screen": "SEULS LES EXPERTS\nFONT 10/10 !",
+ "accroche_voice": "Seuls les experts font dix sur dix !",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇹"
+   },
+   "short": "Portugal",
+   "big": "PORTUGAL",
+   "voice_r": "Le Portugal !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇺"
+   },
+   "short": "Russie",
+   "big": "RUSSIE",
+   "voice_r": "La Russie !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇴"
+   },
+   "short": "Norvège",
+   "big": "NORVÈGE",
+   "voice_r": "La Norvège !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇦"
+   },
+   "short": "Ukraine",
+   "big": "UKRAINE",
+   "voice_r": "L'Ukraine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇱"
+   },
+   "short": "Pays-Bas",
+   "big": "PAYS-BAS",
+   "voice_r": "Les Pays-Bas !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇬"
+   },
+   "short": "Nigeria",
+   "big": "NIGERIA",
+   "voice_r": "Le Nigeria !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇱"
+   },
+   "short": "Chili",
+   "big": "CHILI",
+   "voice_r": "Le Chili !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇹"
+   },
+   "short": "Bhoutan",
+   "big": "BHOUTAN",
+   "voice_r": "Le Bhoutan !",
+   "voice_q": "Et celui-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇼"
+   },
+   "short": "Rwanda",
+   "big": "RWANDA",
+   "voice_r": "Le Rwanda !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇳"
+   },
+   "short": "Mongolie",
+   "big": "MONGOLIE",
+   "voice_r": "La Mongolie !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

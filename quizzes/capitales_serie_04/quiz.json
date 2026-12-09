@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nQUI FAIT 10/10 ?",
+ "accroche_voice": "Capitales ! Qui fait dix sur dix ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇧"
+   },
+   "qtext": "CAPITALE\nDU ROYAUME-UNI ?",
+   "short": "Londres",
+   "big": "LONDRES",
+   "voice_q": "Quelle est la capitale du Royaume-Uni ?",
+   "voice_r": "Londres !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇷"
+   },
+   "qtext": "CAPITALE\nDE LA FRANCE ?",
+   "short": "Paris",
+   "big": "PARIS",
+   "voice_q": "Capitale de la France ?",
+   "voice_r": "Paris !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇱"
+   },
+   "qtext": "CAPITALE\nDES PAYS-BAS ?",
+   "short": "Amsterdam",
+   "big": "AMSTERDAM",
+   "voice_q": "Capitale des Pays-Bas ?",
+   "voice_r": "Amsterdam !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇦"
+   },
+   "qtext": "CAPITALE\nDE L'UKRAINE ?",
+   "short": "Kiev",
+   "big": "KIEV",
+   "voice_q": "Capitale de l'Ukraine ?",
+   "voice_r": "Kiev !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇴"
+   },
+   "qtext": "CAPITALE\nDE LA NORVÈGE ?",
+   "short": "Oslo",
+   "big": "OSLO",
+   "voice_q": "Capitale de la Norvège ?",
+   "voice_r": "Oslo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇬"
+   },
+   "qtext": "CAPITALE\nDE LA BULGARIE ?",
+   "short": "Sofia",
+   "big": "SOFIA",
+   "voice_q": "Capitale de la Bulgarie ?",
+   "voice_r": "Sofia !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇺"
+   },
+   "qtext": "CAPITALE\nDE LA HONGRIE ?",
+   "short": "Budapest",
+   "big": "BUDAPEST",
+   "voice_q": "Capitale de la Hongrie ?",
+   "voice_r": "Budapest !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇬"
+   },
+   "qtext": "CAPITALE\nDE L'OUGANDA ?",
+   "short": "Kampala",
+   "big": "KAMPALA",
+   "voice_q": "Capitale de l'Ouganda ?",
+   "voice_r": "Kampala !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇬"
+   },
+   "qtext": "CAPITALE\nDE LA PAPOUASIE-NOUVELLE-GUINÉE ?",
+   "short": "Port Moresby",
+   "big": "PORT MORESBY",
+   "voice_q": "Capitale de la Papouasie-Nouvelle-Guinée ?",
+   "voice_r": "Port Moresby !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇴"
+   },
+   "qtext": "CAPITALE\nDE L'ANGOLA ?",
+   "short": "Luanda",
+   "big": "LUANDA",
+   "voice_q": "Capitale de l'Angola ?",
+   "voice_r": "Luanda !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

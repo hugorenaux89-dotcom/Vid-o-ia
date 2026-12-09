@@ -1,0 +1,221 @@
+{
+ "title": "QUEL CONTINENT ?",
+ "logo": "🧭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧭",
+   "🌍",
+   "🌎",
+   "🌏",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "SUR QUEL CONTINENT ?\n10 PAYS !",
+ "accroche_voice": "Sur quel continent se trouvent ces dix pays ?",
+ "default_qtext": "QUEL\nCONTINENT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇦",
+    "prompt": "Sur quel continent se trouve le Maroc ?",
+    "options": [
+     "Afrique",
+     "Amérique",
+     "Asie",
+     "Océanie"
+    ],
+    "answer": 0
+   },
+   "short": "Afrique",
+   "big": "A. AFRIQUE",
+   "voice_q": "Où se trouve le Maroc ?",
+   "voice_r": "En Afrique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "Sur quel continent se trouve l'Inde ?",
+    "options": [
+     "Asie",
+     "Europe",
+     "Afrique",
+     "Amérique"
+    ],
+    "answer": 0
+   },
+   "short": "Asie",
+   "big": "A. ASIE",
+   "voice_q": "Où se trouve l'Inde ?",
+   "voice_r": "En Asie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "Sur quel continent se trouve la Côte d'Ivoire ?",
+    "options": [
+     "Océanie",
+     "Afrique",
+     "Amérique",
+     "Europe"
+    ],
+    "answer": 1
+   },
+   "short": "Afrique",
+   "big": "B. AFRIQUE",
+   "voice_q": "Où se trouve la Côte d'Ivoire ?",
+   "voice_r": "En Afrique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇲",
+    "prompt": "Sur quel continent se trouve le Cameroun ?",
+    "options": [
+     "Asie",
+     "Afrique",
+     "Europe",
+     "Amérique"
+    ],
+    "answer": 1
+   },
+   "short": "Afrique",
+   "big": "B. AFRIQUE",
+   "voice_q": "Où se trouve le Cameroun ?",
+   "voice_r": "En Afrique !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "Sur quel continent se trouve le Vietnam ?",
+    "options": [
+     "Asie",
+     "Océanie",
+     "Afrique",
+     "Amérique"
+    ],
+    "answer": 0
+   },
+   "short": "Asie",
+   "big": "A. ASIE",
+   "voice_q": "Où se trouve le Vietnam ?",
+   "voice_r": "En Asie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇬",
+    "prompt": "Sur quel continent se trouve le Nigeria ?",
+    "options": [
+     "Océanie",
+     "Asie",
+     "Afrique",
+     "Amérique"
+    ],
+    "answer": 2
+   },
+   "short": "Afrique",
+   "big": "C. AFRIQUE",
+   "voice_q": "Où se trouve le Nigeria ?",
+   "voice_r": "En Afrique !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇸",
+    "prompt": "Sur quel continent se trouve l'Islande ?",
+    "options": [
+     "Océanie",
+     "Amérique",
+     "Asie",
+     "Europe"
+    ],
+    "answer": 3
+   },
+   "short": "Europe",
+   "big": "D. EUROPE",
+   "voice_q": "Où se trouve l'Islande ?",
+   "voice_r": "En Europe !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇯",
+    "prompt": "Sur quel continent se trouvent les Fidji ?",
+    "options": [
+     "Europe",
+     "Amérique",
+     "Océanie",
+     "Afrique"
+    ],
+    "answer": 2
+   },
+   "short": "Océanie",
+   "big": "C. OCÉANIE",
+   "voice_q": "Où se trouvent les Fidji ?",
+   "voice_r": "En Océanie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇳",
+    "prompt": "Sur quel continent se trouve la Mongolie ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Europe",
+     "Amérique"
+    ],
+    "answer": 1
+   },
+   "short": "Asie",
+   "big": "B. ASIE",
+   "voice_q": "Où se trouve la Mongolie ?",
+   "voice_r": "En Asie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇹",
+    "prompt": "Sur quel continent se trouve Malte ?",
+    "options": [
+     "Afrique",
+     "Océanie",
+     "Amérique",
+     "Europe"
+    ],
+    "answer": 3
+   },
+   "short": "Europe",
+   "big": "D. EUROPE",
+   "voice_q": "Où se trouve Malte ?",
+   "voice_r": "En Europe !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

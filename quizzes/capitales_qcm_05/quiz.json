@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "Quelle est la capitale de l'Italie ?",
+    "options": [
+     "Dublin",
+     "Rome",
+     "Minsk",
+     "Madrid"
+    ],
+    "answer": 1
+   },
+   "short": "Rome",
+   "big": "B. ROME",
+   "voice_q": "Quelle est la capitale de l'Italie ?",
+   "voice_r": "Rome !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "Quelle est la capitale de l'Allemagne ?",
+    "options": [
+     "Bruxelles",
+     "Varsovie",
+     "Rome",
+     "Berlin"
+    ],
+    "answer": 3
+   },
+   "short": "Berlin",
+   "big": "D. BERLIN",
+   "voice_q": "Quelle est la capitale de l'Allemagne ?",
+   "voice_r": "Berlin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "Quelle est la capitale de l'Afrique du Sud ?",
+    "options": [
+     "Porto-Novo",
+     "Accra",
+     "Bamako",
+     "Pretoria"
+    ],
+    "answer": 3
+   },
+   "short": "Pretoria",
+   "big": "D. PRETORIA",
+   "voice_q": "Quelle est la capitale de l'Afrique du Sud ?",
+   "voice_r": "Pretoria !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇪",
+    "prompt": "Quelle est la capitale de l'Irlande ?",
+    "options": [
+     "Sofia",
+     "Nicosie",
+     "Dublin",
+     "Luxembourg"
+    ],
+    "answer": 2
+   },
+   "short": "Dublin",
+   "big": "C. DUBLIN",
+   "voice_q": "Quelle est la capitale de l'Irlande ?",
+   "voice_r": "Dublin !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "Quelle est la capitale de la Turquie ?",
+    "options": [
+     "Beyrouth",
+     "Ankara",
+     "Phnom Penh",
+     "Hanoï"
+    ],
+    "answer": 1
+   },
+   "short": "Ankara",
+   "big": "B. ANKARA",
+   "voice_q": "Quelle est la capitale de la Turquie ?",
+   "voice_r": "Ankara !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇭",
+    "prompt": "Quelle est la capitale des Philippines ?",
+    "options": [
+     "Doha",
+     "Astana",
+     "Manille",
+     "Katmandou"
+    ],
+    "answer": 2
+   },
+   "short": "Manille",
+   "big": "C. MANILLE",
+   "voice_q": "Quelle est la capitale des Philippines ?",
+   "voice_r": "Manille !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇺",
+    "prompt": "Quelle est la capitale de la Hongrie ?",
+    "options": [
+     "Luxembourg",
+     "Budapest",
+     "Zagreb",
+     "Skopje"
+    ],
+    "answer": 1
+   },
+   "short": "Budapest",
+   "big": "B. BUDAPEST",
+   "voice_q": "Quelle est la capitale de la Hongrie ?",
+   "voice_r": "Budapest !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇫",
+    "prompt": "Quelle est la capitale de l'Afghanistan ?",
+    "options": [
+     "Bangkok",
+     "Kaboul",
+     "New Delhi",
+     "Oulan-Bator"
+    ],
+    "answer": 1
+   },
+   "short": "Kaboul",
+   "big": "B. KABOUL",
+   "voice_q": "Quelle est la capitale de l'Afghanistan ?",
+   "voice_r": "Kaboul !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇼",
+    "prompt": "Quelle est la capitale du Rwanda ?",
+    "options": [
+     "Kigali",
+     "Alger",
+     "Bamako",
+     "Nouakchott"
+    ],
+    "answer": 0
+   },
+   "short": "Kigali",
+   "big": "A. KIGALI",
+   "voice_q": "Quelle est la capitale du Rwanda ?",
+   "voice_r": "Kigali !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇯",
+    "prompt": "Quelle est la capitale du Bénin ?",
+    "options": [
+     "Porto-Novo",
+     "Bamako",
+     "Pretoria",
+     "Accra"
+    ],
+    "answer": 0
+   },
+   "short": "Porto-Novo",
+   "big": "A. PORTO-NOVO",
+   "voice_q": "Quelle est la capitale du Bénin ?",
+   "voice_r": "Porto-Novo !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
