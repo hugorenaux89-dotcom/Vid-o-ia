@@ -1,0 +1,221 @@
+{
+ "title": "GRÈCE ANTIQUE",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🏺",
+   "⚡",
+   "🦉",
+   "🫒"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS SUR\nLA GRÈCE ANTIQUE !",
+ "accroche_voice": "Dix questions sur la Grèce antique. En route pour l'Olympe !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏅",
+    "prompt": "Dans quel pays sont nés les Jeux olympiques ?",
+    "options": [
+     "Italie",
+     "Grèce",
+     "Égypte",
+     "Turquie"
+    ],
+    "answer": 1
+   },
+   "short": "Grèce",
+   "big": "B. GRÈCE",
+   "voice_q": "Dans quel pays sont nés les Jeux olympiques ?",
+   "voice_r": "La Grèce ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏛️",
+    "prompt": "Quel temple domine l'Acropole d'Athènes ?",
+    "options": [
+     "Le Parthénon",
+     "Le Colisée",
+     "Le Panthéon",
+     "Le Louvre"
+    ],
+    "answer": 0
+   },
+   "short": "Parthénon",
+   "big": "A. LE PARTHÉNON",
+   "voice_q": "Quel temple domine l'Acropole d'Athènes ?",
+   "voice_r": "Le Parthénon !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐴",
+    "prompt": "Quelle ruse a permis aux Grecs de prendre Troie ?",
+    "options": [
+     "Un tunnel",
+     "Un cheval de bois",
+     "Un pont",
+     "Une échelle"
+    ],
+    "answer": 1
+   },
+   "short": "Cheval de bois",
+   "big": "B. UN CHEVAL DE BOIS",
+   "voice_q": "Quelle ruse a permis aux Grecs de prendre Troie ?",
+   "voice_r": "Le cheval de Troie ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦉",
+    "prompt": "Quelle déesse avait la chouette pour symbole ?",
+    "options": [
+     "Aphrodite",
+     "Athéna",
+     "Héra",
+     "Artémis"
+    ],
+    "answer": 1
+   },
+   "short": "Athéna",
+   "big": "B. ATHÉNA",
+   "voice_q": "Quelle déesse avait la chouette pour symbole ?",
+   "voice_r": "Athéna !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗳️",
+    "prompt": "Quelle ville grecque a inventé la démocratie ?",
+    "options": [
+     "Sparte",
+     "Athènes",
+     "Corinthe",
+     "Thèbes"
+    ],
+    "answer": 1
+   },
+   "short": "Athènes",
+   "big": "B. ATHÈNES",
+   "voice_q": "Quelle ville grecque a inventé la démocratie ?",
+   "voice_r": "Athènes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛡️",
+    "prompt": "Quelle cité était célèbre pour ses guerriers ?",
+    "options": [
+     "Athènes",
+     "Sparte",
+     "Delphes",
+     "Olympie"
+    ],
+    "answer": 1
+   },
+   "short": "Sparte",
+   "big": "B. SPARTE",
+   "voice_q": "Quelle cité était célèbre pour ses guerriers ?",
+   "voice_r": "Sparte ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📐",
+    "prompt": "Quel mathématicien grec a donné son nom à un théorème sur les triangles ?",
+    "options": [
+     "Pythagore",
+     "Platon",
+     "Homère",
+     "Socrate"
+    ],
+    "answer": 0
+   },
+   "short": "Pythagore",
+   "big": "A. PYTHAGORE",
+   "voice_q": "Quel mathématicien grec a donné son nom à un théorème sur les triangles ?",
+   "voice_r": "Pythagore !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📖",
+    "prompt": "Qui a écrit l'Iliade et l'Odyssée, selon la tradition ?",
+    "options": [
+     "Homère",
+     "Sophocle",
+     "Aristote",
+     "Ésope"
+    ],
+    "answer": 0
+   },
+   "short": "Homère",
+   "big": "A. HOMÈRE",
+   "voice_q": "Qui a écrit l'Iliade et l'Odyssée, selon la tradition ?",
+   "voice_r": "Homère !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛁",
+    "prompt": "Qui aurait crié Eurêka dans son bain ?",
+    "options": [
+     "Archimède",
+     "Euclide",
+     "Thalès",
+     "Hippocrate"
+    ],
+    "answer": 0
+   },
+   "short": "Archimède",
+   "big": "A. ARCHIMÈDE",
+   "voice_q": "Qui aurait crié Eurêka dans son bain ?",
+   "voice_r": "Archimède !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👨‍⚕️",
+    "prompt": "Quel médecin grec a donné son nom au serment des médecins ?",
+    "options": [
+     "Galien",
+     "Hippocrate",
+     "Asclépios",
+     "Socrate"
+    ],
+    "answer": 1
+   },
+   "short": "Hippocrate",
+   "big": "B. HIPPOCRATE",
+   "voice_q": "Quel médecin grec a donné son nom au serment des médecins ?",
+   "voice_r": "Hippocrate !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

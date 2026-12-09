@@ -1,0 +1,137 @@
+{
+ "title": "MÉTIERS EN EMOJIS",
+ "logo": "🧑‍🔧",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧑‍🔧",
+   "🧑‍🍳",
+   "🧑‍🚒",
+   "🧑‍🏫",
+   "🧑‍🌾"
+  ]
+ },
+ "accroche_screen": "10 MÉTIERS\nEN EMOJIS !",
+ "accroche_voice": "Dix métiers cachés dans les émojis. Tu les trouves ?",
+ "default_qtext": "QUEL\nMÉTIER ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐄🌾🚜"
+   },
+   "short": "Agriculteur",
+   "big": "AGRICULTEUR",
+   "voice_r": "Agriculteur ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧵🪡👗"
+   },
+   "short": "Couturier",
+   "big": "COUTURIER",
+   "voice_r": "Couturier !",
+   "voice_q": "Et celle-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎨🖌️🖼️"
+   },
+   "short": "Peintre",
+   "big": "PEINTRE",
+   "voice_r": "Peintre ! Bien joué !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧱🏗️🏠"
+   },
+   "short": "Maçon",
+   "big": "MAÇON",
+   "voice_r": "Maçon !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📰🎤✍️"
+   },
+   "short": "Journaliste",
+   "big": "JOURNALISTE",
+   "voice_r": "Journaliste !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌹💐🌷"
+   },
+   "short": "Fleuriste",
+   "big": "FLEURISTE",
+   "voice_r": "Fleuriste ! Bravo !",
+   "voice_q": "Le suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎥🎬⭐"
+   },
+   "short": "Réalisateur",
+   "big": "RÉALISATEUR",
+   "voice_r": "Réalisateur !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐟🎣⛵"
+   },
+   "short": "Pêcheur",
+   "big": "PÊCHEUR",
+   "voice_r": "Pêcheur !",
+   "voice_q": "Allez !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛰️🌕🧑‍🚀"
+   },
+   "short": "Astronaute",
+   "big": "ASTRONAUTE",
+   "voice_r": "Astronaute !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎻🎹🎼"
+   },
+   "short": "Musicien",
+   "big": "MUSICIEN",
+   "voice_r": "Musicien !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

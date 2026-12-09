@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🍫",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🍫",
+   "🍬",
+   "🍭",
+   "🍩",
+   "🧁"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nCHOCOLAT ET BONBONS !",
+ "accroche_voice": "Vrai ou faux, chocolat et bonbons. Miam !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍫",
+    "text": "Le chocolat est fait à partir de fèves de cacao.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le chocolat est fait à partir de fèves de cacao.",
+   "voice_r": "Vrai ! Les fèves du cacaoyer !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐶",
+    "text": "Le chocolat est dangereux pour les chiens.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le chocolat est dangereux pour les chiens.",
+   "voice_r": "Vrai ! À cause de la théobromine !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌳",
+    "text": "Le cacao pousse en Europe.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le cacao pousse en Europe.",
+   "voice_r": "Faux ! Dans les pays chauds, près de l'équateur !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇮",
+    "text": "La Côte d'Ivoire est le premier producteur de cacao au monde.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La Côte d'Ivoire est le premier producteur de cacao au monde.",
+   "voice_r": "Vrai ! Le numéro un !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🤍",
+    "text": "Le chocolat blanc contient du cacao en poudre.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le chocolat blanc contient du cacao en poudre.",
+   "voice_r": "Faux ! Seulement du beurre de cacao !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍬",
+    "text": "La barbe à papa est faite presque uniquement de sucre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La barbe à papa est faite presque uniquement de sucre.",
+   "voice_r": "Vrai ! Du sucre filé !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍭",
+    "text": "Les Aztèques buvaient du chocolat.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les Aztèques buvaient du chocolat.",
+   "voice_r": "Vrai ! Une boisson amère et épicée !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦷",
+    "text": "Le sucre est le seul responsable des caries.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le sucre est le seul responsable des caries.",
+   "voice_r": "Faux ! Ce sont les bactéries qui s'en nourrissent !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍫",
+    "text": "Le chocolat fond à la température du corps humain.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le chocolat fond à la température du corps humain.",
+   "voice_r": "Vrai ! D'où le fondant en bouche !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐇",
+    "text": "Les lapins de Pâques en chocolat sont souvent creux.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les lapins de Pâques en chocolat sont souvent creux.",
+   "voice_r": "Vrai ! Pour être plus légers !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
