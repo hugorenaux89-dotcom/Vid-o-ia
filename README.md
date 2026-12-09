@@ -32,3 +32,31 @@ ffmpeg -framerate 30 -i /tmp/frames/f%05d.jpg -i /tmp/audio.wav \
 
 `SFX_DIR` contient `rain.wav`, `thunder.wav`, `impact.wav`, `whoosh.wav`, `hiss.wav`
 (générés avec l'API d'effets sonores ElevenLabs).
+
+## Scripts de vidéos texte
+
+`scripts/videos.txt` contient les scripts (une vidéo par ligne, écrans séparés par ` / `,
+mots-clés en couleur entre `*astérisques*`). Pour ajouter un lot en vérifiant le format et les doublons d'accroche :
+
+```bash
+python3 tools/merge_scripts.py mon_lot.txt          # fusionne
+python3 tools/merge_scripts.py mon_lot.txt --dry    # vérifie seulement
+```
+
+Thèmes ajoutés en plus des 15 de départ (fond / lueur / mots-clés) :
+
+| Clé | Titre | Fond | Lueur | Accent |
+|---|---|---|---|---|
+| course | LA COURSE | bleu nuit | orange | orange vif |
+| foot | LE FOOT | vert très sombre | vert gazon | jaune |
+| basket | LE BASKET | brun-noir | orange ballon | blanc chaud |
+| combat | SPORTS DE COMBAT | noir | rouge | rouge vif |
+| pdc | POIDS DU CORPS | gris anthracite | cyan | cyan |
+| natation | LA NATATION | bleu profond | turquoise | bleu clair |
+| velo | LE VÉLO | gris-bleu foncé | vert anis | jaune |
+| danse | LA DANSE | violet nuit | magenta | rose |
+| tennis | LE TENNIS | vert bouteille | jaune balle | jaune fluo |
+| escalade | L'ESCALADE | brun roche | ocre | orange |
+| recup | RÉCUPÉRATION | bleu ardoise | bleu ciel | menthe |
+| rugby | LE RUGBY | vert foncé | blanc | doré |
+| nutrition | BIEN MANGER | vert olive sombre | vert pomme | orange |
