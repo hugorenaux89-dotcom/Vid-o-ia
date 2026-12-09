@@ -1,0 +1,221 @@
+{
+ "title": "RECORDS ANIMAUX",
+ "logo": "🐆",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐆",
+   "🐋",
+   "🦅",
+   "🐢",
+   "🐘"
+  ]
+ },
+ "accroche_screen": "10 RECORDS\nDU MONDE ANIMAL !",
+ "accroche_voice": "Dix records du monde animal. Tu vas halluciner !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐆",
+    "prompt": "Quel est l'animal terrestre le plus rapide ?",
+    "options": [
+     "Le lion",
+     "Le guépard",
+     "L'antilope",
+     "Le cheval"
+    ],
+    "answer": 1
+   },
+   "short": "Guépard",
+   "big": "B. LE GUÉPARD",
+   "voice_q": "Quel est l'animal terrestre le plus rapide ?",
+   "voice_r": "Le guépard ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐋",
+    "prompt": "Quel est le plus gros animal du monde ?",
+    "options": [
+     "L'éléphant",
+     "Le requin-baleine",
+     "La baleine bleue",
+     "Le cachalot"
+    ],
+    "answer": 2
+   },
+   "short": "Baleine bleue",
+   "big": "C. LA BALEINE BLEUE",
+   "voice_q": "Quel est le plus gros animal du monde ?",
+   "voice_r": "La baleine bleue !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦅",
+    "prompt": "Quel oiseau est le plus rapide en piqué ?",
+    "options": [
+     "L'aigle",
+     "Le faucon pèlerin",
+     "Le vautour",
+     "Le martinet"
+    ],
+    "answer": 1
+   },
+   "short": "Faucon",
+   "big": "B. LE FAUCON PÈLERIN",
+   "voice_q": "Quel oiseau est le plus rapide en piqué ?",
+   "voice_r": "Le faucon pèlerin ! Plus de trois cents kilomètres-heure !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐢",
+    "prompt": "Quel animal peut vivre plus de cent cinquante ans ?",
+    "options": [
+     "Le perroquet",
+     "La tortue géante",
+     "L'éléphant",
+     "Le crocodile"
+    ],
+    "answer": 1
+   },
+   "short": "Tortue géante",
+   "big": "B. LA TORTUE GÉANTE",
+   "voice_q": "Quel animal peut vivre plus de cent cinquante ans ?",
+   "voice_r": "La tortue géante !",
+   "source": "Jonathan, ~190 ans.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐘",
+    "prompt": "Quel animal terrestre est le plus lourd ?",
+    "options": [
+     "L'hippopotame",
+     "Le rhinocéros",
+     "L'éléphant d'Afrique",
+     "La girafe"
+    ],
+    "answer": 2
+   },
+   "short": "Éléphant",
+   "big": "C. L'ÉLÉPHANT D'AFRIQUE",
+   "voice_q": "Quel animal terrestre est le plus lourd ?",
+   "voice_r": "L'éléphant d'Afrique !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦒",
+    "prompt": "Quel animal a la plus longue langue par rapport à son corps ?",
+    "options": [
+     "La girafe",
+     "Le caméléon",
+     "La grenouille",
+     "Le fourmilier"
+    ],
+    "answer": 1
+   },
+   "short": "Caméléon",
+   "big": "B. LE CAMÉLÉON",
+   "voice_q": "Quel animal a la plus longue langue par rapport à son corps ?",
+   "voice_r": "Le caméléon ! Bravo !",
+   "source": "Langue jusqu'à ~2 fois le corps.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦘",
+    "prompt": "Quel animal fait les plus grands sauts en longueur ?",
+    "options": [
+     "La grenouille",
+     "Le kangourou",
+     "Le lapin",
+     "La puce"
+    ],
+    "answer": 1
+   },
+   "short": "Kangourou",
+   "big": "B. LE KANGOUROU",
+   "voice_q": "Quel animal fait les plus grands sauts en longueur ?",
+   "voice_r": "Le kangourou ! Neuf mètres !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐟",
+    "prompt": "Quel poisson est le plus rapide ?",
+    "options": [
+     "Le requin",
+     "Le thon",
+     "Le voilier",
+     "Le saumon"
+    ],
+    "answer": 2
+   },
+   "short": "Voilier",
+   "big": "C. LE VOILIER",
+   "voice_q": "Quel poisson est le plus rapide ?",
+   "voice_r": "Le voilier !",
+   "source": "Istiophorus.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦉",
+    "prompt": "Quel animal dort le plus longtemps ?",
+    "options": [
+     "Le chat",
+     "Le koala",
+     "La paresseuse",
+     "Le lion"
+    ],
+    "answer": 1
+   },
+   "short": "Koala",
+   "big": "B. LE KOALA",
+   "voice_q": "Quel animal dort le plus longtemps ?",
+   "voice_r": "Le koala ! Jusqu'à vingt-deux heures !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐜",
+    "prompt": "Quel animal porte jusqu'à cinquante fois son poids ?",
+    "options": [
+     "Le scarabée",
+     "La fourmi",
+     "L'abeille",
+     "L'araignée"
+    ],
+    "answer": 1
+   },
+   "short": "La fourmi",
+   "big": "B. LA FOURMI",
+   "voice_q": "Quel animal porte jusqu'à cinquante fois son poids ?",
+   "voice_r": "La fourmi !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

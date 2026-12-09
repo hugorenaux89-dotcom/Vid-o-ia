@@ -1,0 +1,161 @@
+{
+ "title": "DEVINETTES",
+ "logo": "🔮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔮",
+   "🧩",
+   "❔",
+   "💭",
+   "🤔"
+  ]
+ },
+ "accroche_screen": "10 DEVINETTES :\nT'ES UN GÉNIE ?",
+ "accroche_voice": "Dix devinettes. On va voir si t'es un génie !",
+ "default_qtext": "QUI SUIS-JE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "Je suis blanc et je fonds au soleil.",
+    "reveal_emoji": "⛄",
+    "size": 54
+   },
+   "short": "La neige",
+   "big": "LA NEIGE",
+   "voice_q": "Je suis blanc et je fonds au soleil.",
+   "voice_r": "La neige ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "On me consulte pour connaître le sens des mots.",
+    "reveal_emoji": "📕",
+    "size": 54
+   },
+   "short": "Dictionnaire",
+   "big": "LE DICTIONNAIRE",
+   "voice_q": "On me consulte pour connaître le sens des mots.",
+   "voice_r": "Le dictionnaire !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je tombe du ciel, et tout le monde fuit quand j'arrive.",
+    "reveal_emoji": "🌧️",
+    "size": 54
+   },
+   "short": "La pluie",
+   "big": "LA PLUIE",
+   "voice_q": "Je tombe du ciel, et tout le monde fuit quand j'arrive.",
+   "voice_r": "La pluie ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'ai une bouche, mais je ne parle pas. J'ai un lit, mais je ne dors pas.",
+    "reveal_emoji": "🌊",
+    "size": 54
+   },
+   "short": "Un fleuve",
+   "big": "UN FLEUVE",
+   "voice_q": "J'ai une bouche, mais je ne parle pas. J'ai un lit, mais je ne dors pas.",
+   "voice_r": "Un fleuve !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je suis à toi, mais tu me donnes sans me perdre.",
+    "reveal_emoji": "🤝",
+    "size": 54
+   },
+   "short": "Ta parole",
+   "big": "TA PAROLE",
+   "voice_q": "Je suis à toi, mais tu peux me donner sans me perdre.",
+   "voice_r": "Ta parole !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je peux remplir une pièce sans prendre de place.",
+    "reveal_emoji": "💡",
+    "size": 54
+   },
+   "short": "La lumière",
+   "big": "LA LUMIÈRE",
+   "voice_q": "Je peux remplir une pièce sans prendre de place.",
+   "voice_r": "La lumière ! Bravo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Plus il y en a, moins on voit.",
+    "reveal_emoji": "🌑",
+    "size": 54
+   },
+   "short": "L'obscurité",
+   "big": "L'OBSCURITÉ",
+   "voice_q": "Plus il y en a, moins on voit.",
+   "voice_r": "L'obscurité !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'ai un cadran, mais pas de chiffres, et le soleil me fait marcher.",
+    "reveal_emoji": "☀️",
+    "size": 54
+   },
+   "short": "Cadran solaire",
+   "big": "UN CADRAN\nSOLAIRE",
+   "voice_q": "J'ai un cadran, mais pas de chiffres, et le soleil me fait marcher.",
+   "voice_r": "Un cadran solaire !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "J'ai des touches mais pas de serrure, et un espace mais pas de pièce.",
+    "reveal_emoji": "⌨️",
+    "size": 54
+   },
+   "short": "Un clavier",
+   "big": "UN CLAVIER",
+   "voice_q": "J'ai des touches mais pas de serrure, et un espace mais pas de pièce.",
+   "voice_r": "Un clavier !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "Je suis le jour d'après aujourd'hui, mais je n'arrive jamais.",
+    "reveal_emoji": "📆",
+    "size": 54
+   },
+   "short": "Demain",
+   "big": "DEMAIN",
+   "voice_q": "Le dernier ! Je suis le jour d'après aujourd'hui, mais je n'arrive jamais.",
+   "voice_r": "Demain !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

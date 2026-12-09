@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🇫🇷",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "🗼",
+   "🧀",
+   "🍷"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nSPÉCIAL FRANCE !",
+ "accroche_voice": "Vrai ou faux, spécial France. Cocorico !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🗼",
+    "text": "La tour Eiffel devait être démontée après vingt ans.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La tour Eiffel devait être démontée après vingt ans.",
+   "voice_r": "Vrai ! Sauvée par la radio !",
+   "source": "Concession de 20 ans.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧀",
+    "text": "La France produit plus de mille fromages.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La France produit plus de mille fromages.",
+   "voice_r": "Vrai ! Plus de mille !",
+   "source": "Selon les décomptes.",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐓",
+    "text": "Le coq est un symbole officiel de la République.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le coq est un symbole officiel de la République.",
+   "voice_r": "Faux ! C'est Marianne, le coq est officieux !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇷",
+    "text": "La France est le pays le plus visité du monde.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La France est le pays le plus visité du monde.",
+   "voice_r": "Vrai ! Depuis des années !",
+   "source": "OMT.",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏔️",
+    "text": "Le point culminant de la France est le mont Blanc.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le point culminant de la France est le mont Blanc.",
+   "voice_r": "Vrai ! Le mont Blanc !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥖",
+    "text": "La baguette est inscrite au patrimoine de l'UNESCO.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La baguette est inscrite au patrimoine de l'UNESCO.",
+   "voice_r": "Vrai ! Depuis deux mille vingt-deux !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🕐",
+    "text": "La France a le plus de fuseaux horaires au monde.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La France a le plus de fuseaux horaires au monde.",
+   "voice_r": "Vrai ! Douze, grâce à l'outre-mer !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍟",
+    "text": "Les frites ont été inventées en France.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les frites ont été inventées en France.",
+   "voice_r": "Faux ! La Belgique revendique leur invention !",
+   "source": "Origine disputée.",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏰",
+    "text": "Versailles a été construit sous Louis Quatorze.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Versailles a été construit sous Louis Quatorze.",
+   "voice_r": "Vrai ! Agrandi par le Roi-Soleil !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇷",
+    "text": "Le drapeau français a toujours été bleu, blanc, rouge.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le drapeau français a toujours été bleu, blanc, rouge.",
+   "voice_r": "Faux ! Il a été blanc sous la royauté !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
