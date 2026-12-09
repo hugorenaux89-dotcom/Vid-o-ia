@@ -7,7 +7,7 @@ qcm("rois_reines_qcm", "ROIS & REINES", "👑", ["👑", "🏰", "⚜️", "🗡
     ("🇬🇧", "Quelle reine a régné soixante-dix ans au Royaume-Uni ?", ["Victoria", "Élisabeth Deux", "Anne", "Marie"], 1, "Élisabeth II", "Élisabeth Deux !", "1952-2022."),
     ("🏰", "Qui a fait construire Versailles en grand ?", ["Louis Treize", "Louis Quatorze", "Louis Quinze", "François Premier"], 1, "Louis XIV", "Louis Quatorze !", ""),
     ("🐍", "Quelle reine d'Égypte est célèbre pour sa beauté ?", ["Néfertiti", "Cléopâtre", "Hatchepsout", "Isis"], 1, "Cléopâtre", "Cléopâtre !", ""),
-    ("🍰", "Quelle reine de France était autrichienne ?", ["Marie-Antoinette", "Catherine de Médicis", "Anne d'Autriche", "Les deux dernières"], 0, "Marie-Antoinette", "Marie-Antoinette !", "Anne d'Autriche était espagnole de naissance."),
+    ("🍰", "Quelle reine de France était autrichienne ?", ["Marie-Antoinette", "Catherine de Médicis", "Anne d'Autriche", "Aliénor d'Aquitaine"], 0, "Marie-Antoinette", "Marie-Antoinette !", "Anne d'Autriche était espagnole de naissance."),
     ("⚔️", "Quel roi est célèbre pour sa Table ronde ?", ["Richard Cœur de Lion", "Arthur", "Charlemagne", "Clovis"], 1, "Arthur", "Le roi Arthur !", ""),
     ("👑", "Qui a été sacré empereur en l'an huit cents ?", ["Clovis", "Charlemagne", "Pépin le Bref", "Hugues Capet"], 1, "Charlemagne", "Charlemagne !", ""),
     ("🐔", "Quel roi voulait « une poule au pot » chaque dimanche ?", ["Louis Quatorze", "Henri Quatre", "François Premier", "Saint Louis"], 1, "Henri IV", "Henri Quatre !", ""),
