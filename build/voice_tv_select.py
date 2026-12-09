@@ -40,7 +40,24 @@ def norm(s):
     return re.sub(r"[^a-z ]", " ", s).split()
 
 
+_ASR = None
+
+
+def _local_words(path):
+    """Transcription locale (Whisper small, gratuit, illimité) avec horodatage par mot."""
+    global _ASR
+    if _ASR is None:
+        import torch, transformers
+        transformers.logging.set_verbosity_error()
+        torch.set_num_threads(os.cpu_count() or 4)
+        _ASR = transformers.pipeline("automatic-speech-recognition", model="openai/whisper-small", device="cpu")
+    r = _ASR(path, return_timestamps="word", generate_kwargs={"language": "french", "task": "transcribe"})
+    return [dict(text=c["text"], end=c["timestamp"][1] or c["timestamp"][0], type="word") for c in r.get("chunks", [])]
+
+
 def stt_words(path):
+    if os.environ.get("STT", "local") == "local":
+        return _local_words(path)
     r = subprocess.run(["curl", "-s", "-m", "60", "-F", "model_id=scribe_v1", "-F", "language_code=fr",
                         "-F", "tag_audio_events=false", "-F", f"file=@{path}",
                         "https://api.elevenlabs.io/v1/speech-to-text"], capture_output=True, text=True).stdout
@@ -60,7 +77,7 @@ def cut_after_expected(path, text):
     acc = []
     for i, (toks, w) in enumerate(heard):
         acc += toks
-        sc = difflib.SequenceMatcher(None, exp, acc).ratio()
+        sc = difflib.SequenceMatcher(None, "".join(exp), "".join(acc)).ratio()  # comparaison lettre à lettre
         if sc > best_score + 1e-9:
             best_score, best_end, best_heard = sc, w["end"], " ".join(acc)
     if best_end is None:
