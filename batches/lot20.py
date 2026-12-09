@@ -24,7 +24,7 @@ qcm("records_humains_qcm", "RECORDS", "🥇", ["🥇", "🏆", "📏", "⏱️",
     ("🏊", "Combien de médailles d'or olympiques a Michael Phelps ?", ["Huit", "Quatorze", "Vingt-trois", "Trente"], 2, "23", "Vingt-trois !", ""),
     ("🧍", "Quelle taille faisait Robert Wadlow, l'homme le plus grand ?", ["Deux mètres quarante", "Deux mètres cinquante-cinq", "Deux mètres soixante-douze", "Trois mètres"], 2, "2,72 m", "Deux mètres soixante-douze !", ""),
     ("⛵", "Combien de temps pour le tour du monde à la voile le plus rapide en solitaire, environ ?", ["Quarante jours", "Quarante-deux jours", "Soixante jours", "Quatre-vingts jours"], 1, "42 jours", "Environ quarante-deux jours ! François Gabart !", "2017, 42 j 16 h."),
-    ("🎂", "Combien de pays pour la plus grande chaîne humaine ?", ["Un", "Trois", "Dix", "Cinquante"], 1, "Trois", "Trois ! La Voie balte !", "1989, Estonie-Lettonie-Lituanie."),
+    ("⚡", "Quelle vitesse de pointe Usain Bolt a-t-il atteinte ?", ["Vingt-cinq kilomètres-heure", "Trente-cinq kilomètres-heure", "Environ quarante-quatre kilomètres-heure", "Soixante kilomètres-heure"], 2, "~44 km/h", "Environ quarante-quatre kilomètres-heure !", "Berlin 2009."),
     ("🌊", "Quelle profondeur a atteint l'homme dans la fosse des Mariannes ?", ["Cinq mille mètres", "Huit mille mètres", "Près de onze mille mètres", "Quinze mille mètres"], 2, "~11 000 m", "Près de onze mille mètres !", ""),
     ("🧠", "Combien de décimales de pi le record de mémoire dépasse-t-il ?", ["Mille", "Dix mille", "Soixante-dix mille", "Un million"], 2, "70 000", "Plus de soixante-dix mille !", "Records Guinness ~70 000."),
 ])

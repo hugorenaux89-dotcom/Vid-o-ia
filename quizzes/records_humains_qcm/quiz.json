@@ -158,21 +158,21 @@
   {
    "media": {
     "type": "choices",
-    "emoji": "🎂",
-    "prompt": "Combien de pays pour la plus grande chaîne humaine ?",
+    "emoji": "⚡",
+    "prompt": "Quelle vitesse de pointe Usain Bolt a-t-il atteinte ?",
     "options": [
-     "Un",
-     "Trois",
-     "Dix",
-     "Cinquante"
+     "Vingt-cinq kilomètres-heure",
+     "Trente-cinq kilomètres-heure",
+     "Environ quarante-quatre kilomètres-heure",
+     "Soixante kilomètres-heure"
     ],
-    "answer": 1
+    "answer": 2
    },
-   "short": "Trois",
-   "big": "B. TROIS",
-   "voice_q": "Combien de pays pour la plus grande chaîne humaine ?",
-   "voice_r": "Trois ! La Voie balte !",
-   "source": "1989, Estonie-Lettonie-Lituanie.",
+   "short": "~44 km/h",
+   "big": "C. ENVIRON QUARANTE-QUATRE KILOMÈTRES-HEURE",
+   "voice_q": "Quelle vitesse de pointe Usain Bolt a-t-il atteinte ?",
+   "voice_r": "Environ quarante-quatre kilomètres-heure !",
+   "source": "Berlin 2009.",
    "level": "DIFFICILE"
   },
   {
