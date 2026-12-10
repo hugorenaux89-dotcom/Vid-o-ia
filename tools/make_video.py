@@ -17,6 +17,8 @@ import sys
 import tempfile
 import wave
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from fr_nombres import lire  # noqa: E402
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageEnhance
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -42,6 +44,7 @@ def run(cmd):
 
 
 def tts(text, path):
+    text = lire(text)  # nombres en toutes lettres pour la voix
     subprocess.run([sys.executable, "-m", "piper", "-m", VOICE, "-f", path,
                     "--sentence-silence", "0.2"],
                    input=text.encode("utf-8"), check=True,
@@ -168,7 +171,7 @@ def caption_png(text, path, accent):
     d = ImageDraw.Draw(img)
     f = ImageFont.truetype(FONT_BOLD, 64)
     lines = wrap(d, text, f, W - 140)
-    y = 1560 - len(lines) * 40
+    y = max(1490, 1560 - len(lines) * 40)  # jamais sur la légende
     for line in lines:
         tw = d.textlength(line, font=f)
         text_shadow(d, ((W - tw) / 2, y), line, f, (255, 255, 255), 8)

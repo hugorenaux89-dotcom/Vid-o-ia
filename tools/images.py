@@ -50,7 +50,8 @@ def search_loc(q):
         if not thumb:
             continue
         full = img.get("full", thumb)
-        big = [full.replace("r.jpg", "v.jpg"), full, thumb.replace("_150px.jpg", "v.jpg")]
+        big = [full.replace("r.jpg", "v.jpg"), full, thumb.replace("_150px.jpg", "v.jpg"),
+               thumb.replace("_150px.jpg", "r.jpg")]
         out.append({"title": r.get("title", "")[:200], "thumb": thumb, "big": big,
                     "credit": f"Library of Congress — {r.get('title','')[:120]} — {r['links']['item']}"})
     return out
@@ -139,7 +140,10 @@ def cmd_search(src, q, folder):
 def cmd_get(folder, n, out):
     c = json.load(open(os.path.join(folder, "candidates.json")))[int(n)]
     best = None
-    for url in c["big"]:
+    urls = list(c["big"])
+    if "_150px.jpg" in c["thumb"]:
+        urls.append(c["thumb"].replace("_150px.jpg", "r.jpg"))
+    for url in urls:
         try:
             im = load_img(url)
         except Exception:
