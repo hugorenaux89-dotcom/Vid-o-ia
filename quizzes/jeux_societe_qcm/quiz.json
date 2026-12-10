@@ -31,7 +31,7 @@
    "short": "Six",
    "big": "B. SIX",
    "voice_q": "Combien de faces a un dé classique ?",
-   "voice_r": "Six ! Trop facile !",
+   "voice_r": "Six faces ! Trop facile !",
    "source": "",
    "level": "FACILE"
   },
@@ -71,7 +71,7 @@
    "short": "52",
    "big": "B. CINQUANTE-DEUX",
    "voice_q": "Combien de cartes dans un jeu classique sans jokers ?",
-   "voice_r": "Cinquante-deux ! Bien joué !",
+   "voice_r": "Cinquante-deux cartes ! Bien joué !",
    "source": "",
    "level": "FACILE"
   },
@@ -91,7 +91,7 @@
    "short": "64",
    "big": "B. SOIXANTE-QUATRE",
    "voice_q": "Combien de cases sur un échiquier ?",
-   "voice_r": "Soixante-quatre !",
+   "voice_r": "Soixante-quatre cases !",
    "source": "",
    "level": "MOYEN"
   },
@@ -131,7 +131,7 @@
    "short": "Vingt",
    "big": "C. VINGT",
    "voice_q": "Combien de pions chaque joueur a-t-il aux dames, sur un damier de cent cases ?",
-   "voice_r": "Vingt ! Bravo !",
+   "voice_r": "Vingt pions ! Bravo !",
    "source": "",
    "level": "MOYEN"
   },
@@ -171,7 +171,7 @@
    "short": "50",
    "big": "B. CINQUANTE",
    "voice_q": "Combien vaut le centre d'une cible de fléchettes ?",
-   "voice_r": "Cinquante !",
+   "voice_r": "Cinquante points !",
    "source": "Bullseye.",
    "level": "DIFFICILE"
   },
