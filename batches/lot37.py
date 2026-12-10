@@ -37,7 +37,7 @@ emo("objets_emojis_2", "OBJETS EN EMOJIS", "🔦", ["🔦", "🔑", "📎", "�
     ("📺🕹️", "Télécommande", "TÉLÉCOMMANDE", "La télécommande !"),
     ("💡🔦", "Lampe de poche", "LAMPE\nDE POCHE", "La lampe de poche !"),
     ("✂️📄", "Ciseaux", "LES CISEAUX", "Ce sont les ciseaux !"),
-    ("🧲📎", "Aimant", "L'AIMANT", "C'est l'aimant !"),
+    ("🧲📎", "Aimant", "L'AIMANT", "Un aimant, qui attire le métal !"),
     ("🪞💄", "Miroir", "LE MIROIR", "C'est le miroir !"),
     ("🌡️🤒", "Thermomètre", "THERMOMÈTRE", "C'est le thermomètre !"),
     ("🔭🌙", "Télescope", "TÉLESCOPE", "C'est le télescope !"),
