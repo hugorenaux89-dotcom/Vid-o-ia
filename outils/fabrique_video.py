@@ -137,7 +137,7 @@ def fabrique(chemin_script, dossier_sortie="videos"):
                     f"{tmp}/voix.wav"], check=True)
     sortie = f"{dossier_sortie}/{nom}.mp4"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", f"{tmp}/images.txt",
-                    "-i", f"{tmp}/voix.wav", "-vf", "fps=30,format=yuv420p", "-c:v", "libx264",
+                    "-i", f"{tmp}/voix.wav", "-vf", "fps=30,format=yuv420p,setsar=1", "-c:v", "libx264",
                     "-preset", "medium", "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-shortest",
                     "-movflags", "+faststart", sortie], check=True)
     # fiche de publication
