@@ -70,7 +70,7 @@
    "ecran": [
     "À toi ! Ordre décroissant :",
     "{o}7 080 · 7 800 · 780 · 70 800",
-    "Mets pause ⏸"
+    "Mets pause !"
    ],
    "voix": "À toi. Range ces nombres du plus grand au plus petit : sept mille quatre-vingts, sept mille huit cents, sept cent quatre-vingts, et soixante-dix mille huit cents. Mets pause."
   },
@@ -85,9 +85,10 @@
    "ecran": [
     "1. Compte les chiffres",
     "2. Compare de gauche à droite",
-    "{o}Vidéo suivante : n° 4"
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
    ],
-   "voix": "Retiens les deux règles : compte les chiffres, puis compare de gauche à droite. Dis-moi en commentaire si tu as tout bon, et abonne-toi pour la suite des cinq cents vidéos. Prochaine vidéo : arrondir un nombre entier. Une vidéo par jour, et les maths deviennent faciles."
+   "voix": "Retiens les deux règles : compte les chiffres, puis compare de gauche à droite. Prochaine vidéo : arrondir un nombre entier. Abonne-toi et like pour voir les prochaines vidéos !"
   }
  ],
  "publication": {

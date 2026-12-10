@@ -68,7 +68,7 @@
     "0 ——————— 1 000",
     "{o}10 intervalles réguliers",
     "{o}Valeur de la 7e graduation ?",
-    "Mets pause ⏸"
+    "Mets pause !"
    ],
    "voix": "À toi. Entre zéro et mille, il y a dix intervalles réguliers. Quelle valeur se trouve sur la septième graduation ? Mets pause.",
    "chapitre": "À toi de jouer"
@@ -86,9 +86,10 @@
     "1. Compte les intervalles",
     "2. Calcule le pas",
     "3. Avance de pas en pas",
-    "{o}Vidéo suivante : n° 7"
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
    ],
-   "voix": "Retiens les trois étapes : compte les intervalles, calcule le pas, puis avance de pas en pas. Écris ta réponse en commentaire, et abonne-toi pour la suite. Prochaine vidéo : décomposer un nombre de plusieurs façons. Une vidéo par jour, et les maths deviennent faciles.",
+   "voix": "Retiens les trois étapes : compte les intervalles, calcule le pas, puis avance de pas en pas. Prochaine vidéo : décomposer un nombre de plusieurs façons. Abonne-toi et like pour voir les prochaines vidéos !",
    "chapitre": "Récap"
   }
  ],

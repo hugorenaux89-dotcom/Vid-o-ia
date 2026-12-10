@@ -76,7 +76,7 @@
    "ecran": [
     "À toi ! Complément à 100 de :",
     "{o}58  ·  24",
-    "Mets pause ⏸"
+    "Mets pause !"
    ],
    "voix": "À toi. Trouve le complément à cent de cinquante-huit, puis de vingt-quatre. Mets pause.",
    "chapitre": "À toi de jouer"
@@ -93,9 +93,10 @@
    "ecran": [
     "unités → 10 · dizaines → 9",
     "regroupe les paires de 10",
-    "{o}Vidéo suivante : n° 13"
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
    ],
-   "voix": "Retiens : les unités vont à dix, les dizaines vont à neuf. Écris tes réponses en commentaire, et abonne-toi. Prochaine vidéo : mes meilleures astuces pour additionner vite. Une vidéo par jour, et les maths deviennent faciles.",
+   "voix": "Retiens : les unités vont à dix, les dizaines vont à neuf. Prochaine vidéo : mes meilleures astuces pour additionner vite. Abonne-toi et like pour voir les prochaines vidéos !",
    "chapitre": "Récap"
   }
  ],

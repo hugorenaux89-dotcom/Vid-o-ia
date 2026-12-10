@@ -75,7 +75,7 @@
    "ecran": [
     "À toi !",
     "{o}36 + 19 + 64 + 1",
-    "Mets pause ⏸"
+    "Mets pause !"
    ],
    "voix": "À toi. Calcule astucieusement : trente-six plus dix-neuf plus soixante-quatre plus un. Mets pause.",
    "chapitre": "À toi de jouer"
@@ -92,9 +92,10 @@
    "ecran": [
     "Commutativité : l'ordre",
     "Associativité : les groupes",
-    "{o}Vidéo suivante : n° 15"
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
    ],
-   "voix": "Retiens : commutativité, on change l'ordre ; associativité, on change les groupes. Écris ta réponse en commentaire, et abonne-toi. Prochaine vidéo : additionner des grands nombres sans erreur. Une vidéo par jour, et les maths deviennent faciles.",
+   "voix": "Retiens : commutativité, on change l'ordre ; associativité, on change les groupes. Prochaine vidéo : additionner des grands nombres sans erreur. Abonne-toi et like pour voir les prochaines vidéos !",
    "chapitre": "Récap"
   }
  ],

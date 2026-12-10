@@ -80,7 +80,7 @@
     "À toi !",
     "{o}2 659 + 1 847",
     "(3 retenues !)",
-    "Mets pause ⏸"
+    "Mets pause !"
    ],
    "voix": "À toi. Pose deux mille six cent cinquante-neuf plus mille huit cent quarante-sept. Attention, il y a trois retenues ! Mets pause.",
    "chapitre": "À toi de jouer"
@@ -96,9 +96,10 @@
    "ecran": [
     "Aligne · commence à droite",
     "écris la retenue en haut",
-    "{o}Vidéo suivante : n° 12"
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
    ],
-   "voix": "Retiens : aligne les chiffres, commence par la droite, et écris toujours la retenue. Écris ta réponse en commentaire, et abonne-toi. Prochaine vidéo : additionner de tête avec les compléments. Une vidéo par jour, et les maths deviennent faciles.",
+   "voix": "Retiens : aligne les chiffres, commence par la droite, et écris toujours la retenue. Prochaine vidéo : additionner de tête avec les compléments. Abonne-toi et like pour voir les prochaines vidéos !",
    "chapitre": "Récap"
   }
  ],

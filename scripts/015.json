@@ -74,7 +74,7 @@
    "ecran": [
     "À toi !",
     "{o}4 068 + 795 + 23 147",
-    "Mets pause ⏸"
+    "Mets pause !"
    ],
    "voix": "À toi. Calcule quatre mille soixante-huit, plus sept cent quatre-vingt-quinze, plus vingt-trois mille cent quarante-sept. Mets pause.",
    "chapitre": "À toi de jouer"
@@ -92,9 +92,10 @@
     "Aligne à droite",
     "Colonne par colonne",
     "Vérifie l'ordre de grandeur",
-    "{o}Vidéo suivante : n° 16"
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
    ],
-   "voix": "Retiens : aligne à droite, additionne colonne par colonne, et vérifie l'ordre de grandeur. Écris ta réponse en commentaire, et abonne-toi pour la suite des cinq cents vidéos. Prochaine vidéo : vérifier une addition par l'estimation. Une vidéo par jour, et les maths deviennent faciles.",
+   "voix": "Retiens : aligne à droite, additionne colonne par colonne, et vérifie l'ordre de grandeur. Prochaine vidéo : vérifier une addition par l'estimation. Abonne-toi et like pour voir les prochaines vidéos !",
    "chapitre": "Récap"
   }
  ],

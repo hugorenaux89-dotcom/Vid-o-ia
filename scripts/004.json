@@ -69,7 +69,7 @@
     "À toi !",
     "{o}Arrondis 58 462",
     "{o}à la dizaine, puis au millier",
-    "Mets pause ⏸"
+    "Mets pause !"
    ],
    "voix": "À toi. Arrondis cinquante-huit mille quatre cent soixante-deux, d'abord à la dizaine, puis au millier. Mets pause.",
    "chapitre": "À toi de jouer"
@@ -86,9 +86,10 @@
    "ecran": [
     "Regarde le chiffre à droite",
     "0–4 : on garde · 5–9 : +1",
-    "{o}Vidéo suivante : n° 5"
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
    ],
-   "voix": "Retiens : on regarde toujours le chiffre juste à droite. De zéro à quatre, on garde. De cinq à neuf, on ajoute un. Écris tes réponses en commentaire, et abonne-toi pour la suite des cinq cents vidéos. Prochaine vidéo : les nombres pairs et impairs. Une vidéo par jour, et les maths deviennent faciles.",
+   "voix": "Retiens : on regarde toujours le chiffre juste à droite. De zéro à quatre, on garde. De cinq à neuf, on ajoute un. Prochaine vidéo : les nombres pairs et impairs. Abonne-toi et like pour voir les prochaines vidéos !",
    "chapitre": "Récap"
   }
  ],

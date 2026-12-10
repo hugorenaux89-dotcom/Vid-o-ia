@@ -64,7 +64,7 @@
     "À toi !",
     "{o}Écris en chiffres :",
     "{o}deux millions six cent mille cinq",
-    "Mets pause ⏸"
+    "Mets pause !"
    ],
    "voix": "À toi maintenant. Écris en chiffres : deux millions six cent mille cinq. Mets pause, et essaie."
   },
@@ -79,9 +79,10 @@
    "ecran": [
     "Groupes de 3 depuis la droite",
     "unités · mille · millions · milliards",
-    "{o}Vidéo suivante : n° 2"
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
    ],
-   "voix": "Pour résumer : des groupes de trois depuis la droite, puis on lit chaque groupe avec son nom. Écris ta réponse en commentaire, et abonne-toi pour ne rater aucune des cinq cents vidéos. Dans la prochaine, on découvre la valeur de position. Une vidéo par jour, et les maths deviennent faciles."
+   "voix": "Pour résumer : des groupes de trois depuis la droite, puis on lit chaque groupe avec son nom. Dans la prochaine, on découvre la valeur de position. Abonne-toi et like pour voir les prochaines vidéos !"
   }
  ],
  "publication": {

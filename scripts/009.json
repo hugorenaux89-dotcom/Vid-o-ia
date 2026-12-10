@@ -72,7 +72,7 @@
     "À toi !",
     "{o}Combien de millions",
     "{o}dans 5 milliards ?",
-    "Mets pause ⏸"
+    "Mets pause !"
    ],
    "voix": "À toi. Combien y a-t-il de millions dans cinq milliards ? Mets pause.",
    "chapitre": "À toi de jouer"
@@ -89,9 +89,10 @@
    "ecran": [
     "Million : 6 zéros",
     "Milliard : 9 zéros = 1 000 millions",
-    "{o}Vidéo suivante : n° 10"
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
    ],
-   "voix": "Retiens : un million a six zéros, un milliard en a neuf, et c'est mille fois plus. Écris ta réponse en commentaire, et abonne-toi pour la suite. Prochaine vidéo : on attaque l'addition ! Une vidéo par jour, et les maths deviennent faciles.",
+   "voix": "Retiens : un million a six zéros, un milliard en a neuf, et c'est mille fois plus. Prochaine vidéo : on attaque l'addition ! Abonne-toi et like pour voir les prochaines vidéos !",
    "chapitre": "Récap"
   }
  ],

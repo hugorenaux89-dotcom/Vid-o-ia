@@ -80,7 +80,7 @@
     "{o}a) 198 + 345",
     "{o}b) 37 + 45",
     "{o}c) 49 + 50",
-    "Mets pause ⏸"
+    "Mets pause !"
    ],
    "voix": "À toi. Calcule de tête : cent quatre-vingt-dix-huit plus trois cent quarante-cinq. Trente-sept plus quarante-cinq. Et quarante-neuf plus cinquante. Mets pause.",
    "chapitre": "À toi de jouer"
@@ -98,9 +98,10 @@
    "ecran": [
     "arrondir · décomposer",
     "passer par 10 · doubles",
-    "{o}Vidéo suivante : n° 14"
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
    ],
-   "voix": "Retiens les quatre astuces : arrondir, décomposer, passer par la dizaine, et les doubles. Écris ton score en commentaire, et abonne-toi. Prochaine vidéo : commutativité et associativité, deux mots compliqués pour des idées très simples. Une vidéo par jour, et les maths deviennent faciles.",
+   "voix": "Retiens les quatre astuces : arrondir, décomposer, passer par la dizaine, et les doubles. Prochaine vidéo : commutativité et associativité, deux mots compliqués pour des idées très simples. Abonne-toi et like pour voir les prochaines vidéos !",
    "chapitre": "Récap"
   }
  ],

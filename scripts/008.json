@@ -73,7 +73,7 @@
     "À toi !",
     "{o}Encadre 27 519",
     "{o}au millier, puis à la centaine",
-    "Mets pause ⏸"
+    "Mets pause !"
    ],
    "voix": "À toi. Encadre vingt-sept mille cinq cent dix-neuf au millier, puis à la centaine. Mets pause.",
    "chapitre": "À toi de jouer"
@@ -90,9 +90,10 @@
    "ecran": [
     "Garde jusqu'au chiffre demandé",
     "puis ajoute 1 à cette position",
-    "{o}Vidéo suivante : n° 9"
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
    ],
-   "voix": "Retiens : garde les chiffres jusqu'à la position demandée, mets des zéros, puis ajoute un à cette position pour la borne du haut. Écris ta réponse en commentaire, et abonne-toi. Prochaine vidéo : les millions et les milliards. Une vidéo par jour, et les maths deviennent faciles.",
+   "voix": "Retiens : garde les chiffres jusqu'à la position demandée, mets des zéros, puis ajoute un à cette position pour la borne du haut. Prochaine vidéo : les millions et les milliards. Abonne-toi et like pour voir les prochaines vidéos !",
    "chapitre": "Récap"
   }
  ],

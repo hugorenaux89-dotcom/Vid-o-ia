@@ -75,7 +75,7 @@
     "À toi !",
     "{o}Quelle est la somme",
     "{o}de 48 et de 16 ?",
-    "Mets pause ⏸"
+    "Mets pause !"
    ],
    "voix": "À toi. Quelle est la somme de quarante-huit et de seize ? Mets pause.",
    "chapitre": "À toi de jouer"
@@ -92,9 +92,10 @@
    "ecran": [
     "termes + termes = {v}somme",
     "Lis toute la phrase !",
-    "{o}Vidéo suivante : n° 11"
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
    ],
-   "voix": "Retiens : les nombres s'appellent les termes, le résultat la somme, et on lit toujours la phrase en entier. Écris ta réponse en commentaire, et abonne-toi pour la suite. Prochaine vidéo : poser une addition avec retenue. Une vidéo par jour, et les maths deviennent faciles.",
+   "voix": "Retiens : les nombres s'appellent les termes, le résultat la somme, et on lit toujours la phrase en entier. Prochaine vidéo : poser une addition avec retenue. Abonne-toi et like pour voir les prochaines vidéos !",
    "chapitre": "Récap"
   }
  ],

@@ -76,7 +76,7 @@
    "ecran": [
     "À toi ! Écris le nombre :",
     "{o}(7 × 10 000) + (3 × 100) + 9",
-    "Mets pause ⏸"
+    "Mets pause !"
    ],
    "voix": "À toi. Quel nombre s'écrit sept fois dix mille, plus trois fois cent, plus neuf ? Mets pause. Attention aux places vides !",
    "chapitre": "À toi de jouer"
@@ -93,9 +93,10 @@
    "ecran": [
     "additive · avec × 10",
     "regroupée · en lettres",
-    "{o}Vidéo suivante : n° 8"
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
    ],
-   "voix": "Retiens : un nombre a plusieurs écritures, et chacune peut t'aider à calculer. Écris ta réponse en commentaire, et abonne-toi pour la suite des cinq cents vidéos. Prochaine vidéo : encadrer un nombre entier. Une vidéo par jour, et les maths deviennent faciles.",
+   "voix": "Retiens : un nombre a plusieurs écritures, et chacune peut t'aider à calculer. Prochaine vidéo : encadrer un nombre entier. Abonne-toi et like pour voir les prochaines vidéos !",
    "chapitre": "Récap"
   }
  ],

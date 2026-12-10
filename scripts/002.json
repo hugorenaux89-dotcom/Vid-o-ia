@@ -65,7 +65,7 @@
     "À toi !",
     "{o}Dans 6 932 :",
     "{o}combien de dizaines ?",
-    "Mets pause ⏸"
+    "Mets pause !"
    ],
    "voix": "À toi. Dans six mille neuf cent trente-deux, combien y a-t-il de dizaines en tout ? Mets pause, et réfléchis."
   },
@@ -80,9 +80,10 @@
    "ecran": [
     "Chaque place vaut ×10",
     "chiffre ≠ nombre de…",
-    "{o}Vidéo suivante : n° 3"
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
    ],
-   "voix": "Retiens : chaque place vaut dix fois plus que celle de droite. Écris ta réponse en commentaire, et abonne-toi pour suivre les cinq cents vidéos. Prochaine vidéo : comparer et ranger des nombres entiers. Une vidéo par jour, et les maths deviennent faciles."
+   "voix": "Retiens : chaque place vaut dix fois plus que celle de droite. Prochaine vidéo : comparer et ranger des nombres entiers. Abonne-toi et like pour voir les prochaines vidéos !"
   }
  ],
  "publication": {
