@@ -25,7 +25,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "La girafe a autant de vertèbres dans le cou que l'humain.",
-   "voice_r": "Vrai ! Vrai ! Sept vertèbres, mais énormes !",
+   "voice_r": "Vrai ! Sept vertèbres, mais énormes !",
    "source": "",
    "level": "FACILE"
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "L'éléphant peut sauter.",
-   "voice_r": "Faux ! Faux ! Il est trop lourd pour décoller du sol !",
+   "voice_r": "Faux ! Il est trop lourd pour décoller du sol !",
    "source": "",
    "level": "FACILE"
   },
@@ -53,7 +53,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "L'escargot a des milliers de dents.",
-   "voice_r": "Vrai ! Vrai ! Des milliers de minuscules dents !",
+   "voice_r": "Vrai ! Des milliers de minuscules dents !",
    "source": "",
    "level": "FACILE"
   },
@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Les requins ont des os.",
-   "voice_r": "Faux ! Faux ! Leur squelette est en cartilage !",
+   "voice_r": "Faux ! Leur squelette est en cartilage !",
    "source": "",
    "level": "MOYEN"
   },
@@ -81,7 +81,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "La vache a quatre estomacs.",
-   "voice_r": "Vrai ! Vrai ! Enfin, un estomac en quatre parties !",
+   "voice_r": "Vrai ! Enfin, un estomac en quatre parties !",
    "source": "",
    "level": "MOYEN"
   },
@@ -95,7 +95,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "La chouette peut tourner la tête à presque trois quarts de tour.",
-   "voice_r": "Vrai ! Vrai ! Jusqu'à deux cent soixante-dix degrés !",
+   "voice_r": "Vrai ! Jusqu'à deux cent soixante-dix degrés !",
    "source": "",
    "level": "MOYEN"
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Les poissons n'ont pas de langue.",
-   "voice_r": "Faux ! Faux ! Beaucoup en ont une !",
+   "voice_r": "Faux ! Beaucoup en ont une !",
    "source": "",
    "level": "DIFFICILE"
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Le flamant rose naît rose.",
-   "voice_r": "Faux ! Faux ! Il naît gris, c'est son alimentation qui le rend rose !",
+   "voice_r": "Faux ! Il naît gris, c'est son alimentation qui le rend rose !",
    "source": "",
    "level": "DIFFICILE"
   },
@@ -137,7 +137,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "La pieuvre a le sang bleu.",
-   "voice_r": "Vrai ! Vrai ! À cause du cuivre !",
+   "voice_r": "Vrai ! À cause du cuivre !",
    "source": "",
    "level": "EXTREME"
   },
@@ -151,7 +151,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Le kangourou ne peut pas marcher à reculons facilement.",
-   "voice_r": "Vrai ! Vrai ! Sa queue et ses pattes l'en empêchent !",
+   "voice_r": "Vrai ! Sa queue et ses pattes l'en empêchent !",
    "source": "",
    "level": "EXTREME"
   }
