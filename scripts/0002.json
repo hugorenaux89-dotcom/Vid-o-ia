@@ -16,57 +16,100 @@
     {
       "type": "titre",
       "ecran": "4 sur 4 ?",
-      "voix": "Je te mets au défi : quatre affirmations sur Thalès. Si tu as quatre bonnes réponses, tu es prêt pour le Brevet."
+      "voix": "Je te mets au défi : quatre affirmations sur Thalès. Si tu as quatre bonnes réponses, tu es prêt pour le Brevet.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏆"
+      }
     },
     {
       "type": "texte",
       "ecran": "Vrai ou faux ? Note tes réponses",
-      "voix": "Pour chaque phrase, décide vrai ou faux avant la correction. Prends une feuille, c'est parti."
+      "voix": "Pour chaque phrase, décide vrai ou faux avant la correction. Prends une feuille, c'est parti.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✍️"
+      }
     },
     {
       "type": "texte",
       "ecran": "1. Thalès marche avec n'importe quelles droites",
-      "voix": "Affirmation numéro un. Le théorème de Thalès marche avec n'importe quelles droites."
+      "voix": "Affirmation numéro un. Le théorème de Thalès marche avec n'importe quelles droites.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❓"
+      }
     },
     {
       "type": "piege",
       "ecran": "FAUX : il faut deux droites parallèles",
-      "voix": "Faux ! Il faut deux droites sécantes, coupées par deux droites parallèles. Sans parallèles, pas de Thalès."
+      "voix": "Faux ! Il faut deux droites sécantes, coupées par deux droites parallèles. Sans parallèles, pas de Thalès.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌"
+      }
     },
     {
       "type": "formule",
       "ecran": "AM/AB = AN/AC = MN/BC",
-      "voix": "Affirmation numéro deux. Si M est sur le segment A B, N sur le segment A C, et que M N est parallèle à B C, alors A M sur A B égale A N sur A C égale M N sur B C."
+      "voix": "Affirmation numéro deux. Si M est sur le segment A B, N sur le segment A C, et que M N est parallèle à B C, alors A M sur A B égale A N sur A C égale M N sur B C.",
+      "illu": {
+        "type": "thales"
+      }
     },
     {
       "type": "titre",
       "ecran": "VRAI",
-      "voix": "Vrai ! C'est exactement l'énoncé. Le petit triangle est une réduction du grand, donc les longueurs sont proportionnelles."
+      "voix": "Vrai ! C'est exactement l'énoncé. Le petit triangle est une réduction du grand, donc les longueurs sont proportionnelles.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅"
+      }
     },
     {
       "type": "texte",
       "ecran": "3. Thalès prouve que des droites sont parallèles",
-      "voix": "Affirmation numéro trois. Le théorème de Thalès sert à prouver que deux droites sont parallèles."
+      "voix": "Affirmation numéro trois. Le théorème de Thalès sert à prouver que deux droites sont parallèles.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❓"
+      }
     },
     {
       "type": "piege",
       "ecran": "FAUX : c'est la réciproque",
-      "voix": "Faux ! Pour prouver un parallélisme, on utilise la réciproque de Thalès. Le théorème, lui, sert à calculer une longueur."
+      "voix": "Faux ! Pour prouver un parallélisme, on utilise la réciproque de Thalès. Le théorème, lui, sert à calculer une longueur.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌"
+      }
     },
     {
       "type": "texte",
       "ecran": "4. L'ordre des rapports n'a pas d'importance",
-      "voix": "Dernière affirmation. On peut écrire les rapports dans n'importe quel ordre, ça ne change rien."
+      "voix": "Dernière affirmation. On peut écrire les rapports dans n'importe quel ordre, ça ne change rien.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❓"
+      }
     },
     {
       "type": "piege",
       "ecran": "FAUX : petit triangle en haut, grand en bas",
-      "voix": "Faux ! Choisis une règle et garde-la : petit triangle au numérateur, grand triangle au dénominateur. Si tu mélanges, ton calcul est faux."
+      "voix": "Faux ! Choisis une règle et garde-la : petit triangle au numérateur, grand triangle au dénominateur. Si tu mélanges, ton calcul est faux.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌"
+      }
     },
     {
       "type": "texte",
       "ecran": "QUIZ : AM = 3, AB = 9, BC = 12. MN ?",
-      "voix": "Bonus. M N est parallèle à B C. A M vaut trois, A B vaut neuf, B C vaut douze. Combien vaut M N ?"
+      "voix": "Bonus. M N est parallèle à B C. A M vaut trois, A B vaut neuf, B C vaut douze. Combien vaut M N ?",
+      "illu": {
+        "type": "thales",
+        "info": "AM = 3 ; AB = 9 ; BC = 12"
+      }
     },
     {
       "type": "pause",
@@ -75,7 +118,11 @@
     {
       "type": "formule",
       "ecran": "3/9 = MN/12 → MN = 4",
-      "voix": "Trois sur neuf égale M N sur douze. Donc M N égale douze fois trois, divisé par neuf. M N vaut quatre."
+      "voix": "Trois sur neuf égale M N sur douze. Donc M N égale douze fois trois, divisé par neuf. M N vaut quatre.",
+      "illu": {
+        "type": "thales",
+        "info": "MN = 4"
+      }
     },
     {
       "type": "liste",
@@ -90,7 +137,11 @@
     {
       "type": "titre",
       "ecran": "Abonne-toi et like !",
-      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !"
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
     }
   ],
   "description": "Teste-toi sur le théorème de Thalès avec 4 vrai ou faux, puis un exercice corrigé type Brevet.\n\nChapitres :\n0:00 Le défi\n0:10 Affirmation 1\n0:25 Affirmation 2\n0:50 Affirmation 3\n1:05 Affirmation 4\n1:20 Exercice\n1:40 À retenir\n\nÀ retenir :\n1. Il faut deux droites parallèles.\n2. Garde toujours le même ordre : petit triangle en haut, grand en bas.\n3. Pour prouver un parallélisme, on utilise la réciproque.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",

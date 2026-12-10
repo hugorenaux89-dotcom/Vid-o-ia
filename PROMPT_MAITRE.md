@@ -125,9 +125,18 @@ Tableau noir à la craie, carnet dessiné à la main, néon futuriste, papier d�
 
 ---
 
-## Fabriquer les vidéos automatiquement
+## Fabriquer les vidéos automatiquement (format vertical)
 
 1. `bash production/installer.sh` (une seule fois)
-2. Écris le script de la vidéo dans `scripts/NNNN.json` (voir `scripts/0001.json` comme modèle).
-3. `python3 production/fabrique.py scripts/0001.json`
-4. Résultat dans `videos/0001/` : `video_16x9.mp4` (YouTube), `video_9x16.mp4` (Shorts/TikTok), `miniature.png`, `metadonnees.txt` (titres, description, tags, faits à vérifier).
+2. Écris le script de la vidéo dans `scripts/NNNN.json` (modèle : `scripts/0001.json`).
+   Chaque scène peut avoir une illustration `"illu"` :
+   - `{"type": "emoji", "emoji": "🍕 🔪"}` (1 à 3 emojis)
+   - `{"type": "triangle", "gauche": "3 cm", "bas": "4 cm", "hyp": "?"}`
+   - `{"type": "thales", "info": "(MN) // (BC)"}`
+   - `{"type": "fractions", "fractions": [[1, 2], [1, 3]], "ops": ["+"]}`
+   - `{"type": "frise", "evenements": [[1914, "Début"], [1918, "Armistice"]]}`
+   - `{"type": "vs", "gauche": "🐢", "droite": "🐇"}`
+3. `python3 production/fabrique_v2.py scripts/0001.json`
+4. Résultat dans `videos/0001/` : `short.mp4` (1080×1920, Shorts/TikTok/Reels), `miniature.png`, `metadonnees.txt`.
+
+La vidéo contient : voix off, sous-titres mot à mot, illustrations animées, musique de fond et bruitages générés par le programme (pas de droits d'auteur).

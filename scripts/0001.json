@@ -16,57 +16,115 @@
     {
       "type": "titre",
       "ecran": "Mesurer sans mètre ?",
-      "voix": "Et si je te disais que tu peux mesurer un côté sans jamais sortir ta règle ?"
+      "voix": "Et si je te disais que tu peux mesurer un côté sans jamais sortir ta règle ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📏 🤔"
+      }
     },
     {
       "type": "texte",
       "ecran": "Objectif : calculer un côté",
-      "voix": "À la fin de cette vidéo, tu sauras calculer n'importe quel côté d'un triangle rectangle. On y va."
+      "voix": "À la fin de cette vidéo, tu sauras calculer n'importe quel côté d'un triangle rectangle. On y va.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎯"
+      }
     },
     {
       "type": "texte",
       "ecran": "Il faut un angle droit",
-      "voix": "Première chose : Pythagore ne marche que dans un triangle rectangle. Donc il te faut un angle droit, sinon on oublie."
+      "voix": "Première chose : Pythagore ne marche que dans un triangle rectangle. Donc il te faut un angle droit, sinon on oublie.",
+      "illu": {
+        "type": "triangle",
+        "gauche": "",
+        "bas": "",
+        "hyp": ""
+      }
     },
     {
       "type": "texte",
       "ecran": "Hypoténuse = le plus long",
-      "voix": "Ensuite, repère l'hypoténuse. C'est le côté en face de l'angle droit. C'est aussi toujours le plus long des trois."
+      "voix": "Ensuite, repère l'hypoténuse. C'est le côté en face de l'angle droit. C'est aussi toujours le plus long des trois.",
+      "illu": {
+        "type": "triangle",
+        "gauche": "",
+        "bas": "",
+        "hyp": "le plus long"
+      }
     },
     {
       "type": "formule",
       "ecran": "BC² = AB² + AC²",
-      "voix": "Le théorème dit ceci : le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés."
+      "voix": "Le théorème dit ceci : le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés.",
+      "illu": {
+        "type": "triangle",
+        "gauche": "AB",
+        "bas": "AC",
+        "hyp": "BC"
+      }
     },
     {
       "type": "formule",
       "ecran": "3² + 4² = 9 + 16 = 25",
-      "voix": "Exemple. Les deux petits côtés mesurent trois et quatre centimètres. Trois au carré, neuf. Quatre au carré, seize. Neuf plus seize, vingt-cinq."
+      "voix": "Exemple. Les deux petits côtés mesurent trois et quatre centimètres. Trois au carré, neuf. Quatre au carré, seize. Neuf plus seize, vingt-cinq.",
+      "illu": {
+        "type": "triangle",
+        "gauche": "3 cm",
+        "bas": "4 cm",
+        "hyp": "?"
+      }
     },
     {
       "type": "formule",
       "ecran": "√25 = 5 cm",
-      "voix": "L'hypoténuse au carré vaut vingt-cinq. Donc l'hypoténuse mesure racine de vingt-cinq, c'est-à-dire cinq centimètres."
+      "voix": "L'hypoténuse au carré vaut vingt-cinq. Donc l'hypoténuse mesure racine de vingt-cinq, c'est-à-dire cinq centimètres.",
+      "illu": {
+        "type": "triangle",
+        "gauche": "3 cm",
+        "bas": "4 cm",
+        "hyp": "5 cm"
+      }
     },
     {
       "type": "texte",
       "ecran": "Comme une échelle contre un mur",
-      "voix": "Imagine une échelle posée contre un mur. Le mur et le sol forment l'angle droit. L'échelle, c'est l'hypoténuse."
+      "voix": "Imagine une échelle posée contre un mur. Le mur et le sol forment l'angle droit. L'échelle, c'est l'hypoténuse.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🪜 🧱"
+      }
     },
     {
       "type": "piege",
       "ecran": "Oublier la racine carrée",
-      "voix": "Le piège numéro un : t'arrêter à vingt-cinq. Vingt-cinq, c'est le carré de la longueur, pas la longueur. N'oublie jamais la racine carrée."
+      "voix": "Le piège numéro un : t'arrêter à vingt-cinq. Vingt-cinq, c'est le carré de la longueur, pas la longueur. N'oublie jamais la racine carrée.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
     },
     {
       "type": "piege",
       "ecran": "Petit côté = soustraction",
-      "voix": "Deuxième piège : si tu cherches un petit côté, tu soustrais. Hypoténuse au carré, moins l'autre côté au carré."
+      "voix": "Deuxième piège : si tu cherches un petit côté, tu soustrais. Hypoténuse au carré, moins l'autre côté au carré.",
+      "illu": {
+        "type": "triangle",
+        "gauche": "?",
+        "bas": "4 cm",
+        "hyp": "5 cm"
+      }
     },
     {
       "type": "texte",
       "ecran": "QUIZ : 6 cm et 8 cm",
-      "voix": "À toi. Un triangle rectangle a deux petits côtés de six et huit centimètres. Combien mesure l'hypoténuse ?"
+      "voix": "À toi. Un triangle rectangle a deux petits côtés de six et huit centimètres. Combien mesure l'hypoténuse ?",
+      "illu": {
+        "type": "triangle",
+        "gauche": "6 cm",
+        "bas": "8 cm",
+        "hyp": "?"
+      }
     },
     {
       "type": "pause",
@@ -75,7 +133,13 @@
     {
       "type": "formule",
       "ecran": "36 + 64 = 100 → 10 cm",
-      "voix": "Six au carré, trente-six. Huit au carré, soixante-quatre. Total, cent. Racine de cent : dix centimètres. Bravo si tu as trouvé !"
+      "voix": "Six au carré, trente-six. Huit au carré, soixante-quatre. Total, cent. Racine de cent : dix centimètres. Bravo si tu as trouvé !",
+      "illu": {
+        "type": "triangle",
+        "gauche": "6 cm",
+        "bas": "8 cm",
+        "hyp": "10 cm"
+      }
     },
     {
       "type": "liste",
@@ -90,7 +154,11 @@
     {
       "type": "titre",
       "ecran": "Abonne-toi et like !",
-      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !"
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
     }
   ],
   "description": "Le théorème de Pythagore expliqué simplement pour le Brevet. Tu apprends à repérer l'hypoténuse, à appliquer la formule, et à éviter les deux erreurs qui coûtent le plus de points.\n\nChapitres :\n0:00 Accroche\n0:08 Les conditions\n0:20 La formule\n0:30 Exemple 3-4-5\n0:50 Les pièges\n1:10 Quiz\n1:30 À retenir\n\nÀ retenir :\n1. Pythagore ne s'applique que dans un triangle rectangle.\n2. L'hypoténuse est en face de l'angle droit, c'est le côté le plus long.\n3. On termine toujours par la racine carrée.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",

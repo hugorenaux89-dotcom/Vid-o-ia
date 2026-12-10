@@ -16,52 +16,92 @@
     {
       "type": "titre",
       "ecran": "3(x + 2) = 3x + 2 ?",
-      "voix": "Léa est sûre d'elle. Au contrôle, elle écrit : trois fois, entre parenthèses, x plus deux, égale trois x plus deux. Et elle perd des points."
+      "voix": "Léa est sûre d'elle. Au contrôle, elle écrit : trois fois, entre parenthèses, x plus deux, égale trois x plus deux. Et elle perd des points.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "😰 📝"
+      }
     },
     {
       "type": "texte",
       "ecran": "Léa est fictive, son erreur est très courante",
-      "voix": "Léa n'existe pas, mais son erreur, beaucoup d'élèves la font. Aujourd'hui, on la répare ensemble."
+      "voix": "Léa n'existe pas, mais son erreur, beaucoup d'élèves la font. Aujourd'hui, on la répare ensemble.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👧"
+      }
     },
     {
       "type": "texte",
       "ecran": "Développer = produit → somme",
-      "voix": "Développer, c'est transformer une multiplication en addition. Le nombre devant la parenthèse doit multiplier tout ce qu'il y a dedans."
+      "voix": "Développer, c'est transformer une multiplication en addition. Le nombre devant la parenthèse doit multiplier tout ce qu'il y a dedans.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✖️ ➕"
+      }
     },
     {
       "type": "formule",
       "ecran": "3(x + 2) = 3x + 6",
-      "voix": "Trois fois x, trois x. Trois fois deux, six. Le bon résultat, c'est trois x plus six. Léa avait oublié de multiplier le deux."
+      "voix": "Trois fois x, trois x. Trois fois deux, six. Le bon résultat, c'est trois x plus six. Léa avait oublié de multiplier le deux.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅"
+      }
     },
     {
       "type": "texte",
       "ecran": "Comme un facteur qui distribue",
-      "voix": "Imagine le trois comme un facteur. Il doit distribuer une lettre à chaque maison de la parenthèse. Il n'en oublie aucune."
+      "voix": "Imagine le trois comme un facteur. Il doit distribuer une lettre à chaque maison de la parenthèse. Il n'en oublie aucune.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📮 🏠"
+      }
     },
     {
       "type": "formule",
       "ecran": "(x + 2)(x + 3) = x² + 5x + 6",
-      "voix": "Avec deux parenthèses, chaque terme de la première multiplie chaque terme de la seconde. x carré, plus trois x, plus deux x, plus six. Donc x carré plus cinq x plus six."
+      "voix": "Avec deux parenthèses, chaque terme de la première multiplie chaque terme de la seconde. x carré, plus trois x, plus deux x, plus six. Donc x carré plus cinq x plus six.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✖️"
+      }
     },
     {
       "type": "texte",
       "ecran": "Factoriser = somme → produit",
-      "voix": "La semaine suivante, Léa découvre l'inverse : factoriser. On part d'une addition, et on la transforme en multiplication."
+      "voix": "La semaine suivante, Léa découvre l'inverse : factoriser. On part d'une addition, et on la transforme en multiplication.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔄"
+      }
     },
     {
       "type": "formule",
       "ecran": "5x + 15 = 5(x + 3)",
-      "voix": "Cinq x plus quinze. Cinq est dans les deux termes : c'est le facteur commun. On le sort devant : cinq, entre parenthèses, x plus trois."
+      "voix": "Cinq x plus quinze. Cinq est dans les deux termes : c'est le facteur commun. On le sort devant : cinq, entre parenthèses, x plus trois.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎁"
+      }
     },
     {
       "type": "piege",
       "ecran": "−2(x − 5) = −2x + 10",
-      "voix": "Dernier piège : le signe moins. Moins deux fois moins cinq, ça fait plus dix. Moins par moins donne plus."
+      "voix": "Dernier piège : le signe moins. Moins deux fois moins cinq, ça fait plus dix. Moins par moins donne plus.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
     },
     {
       "type": "texte",
       "ecran": "QUIZ : développe 4(x − 3)",
-      "voix": "À toi d'aider Léa. Développe quatre fois, entre parenthèses, x moins trois."
+      "voix": "À toi d'aider Léa. Développe quatre fois, entre parenthèses, x moins trois.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
     },
     {
       "type": "pause",
@@ -70,7 +110,11 @@
     {
       "type": "formule",
       "ecran": "4(x − 3) = 4x − 12",
-      "voix": "Quatre fois x, quatre x. Quatre fois moins trois, moins douze. Réponse : quatre x moins douze. Léa a validé !"
+      "voix": "Quatre fois x, quatre x. Quatre fois moins trois, moins douze. Réponse : quatre x moins douze. Léa a validé !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
     },
     {
       "type": "liste",
@@ -85,7 +129,11 @@
     {
       "type": "titre",
       "ecran": "Abonne-toi et like !",
-      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !"
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
     }
   ],
   "description": "Développer et factoriser expliqués à travers l'histoire de Léa (personnage fictif), qui fait l'erreur la plus courante en calcul littéral.\n\nChapitres :\n0:00 L'erreur de Léa\n0:15 Développer\n0:40 Double distributivité\n0:55 Factoriser\n1:10 Le piège du signe\n1:20 Quiz\n1:40 À retenir\n\nÀ retenir :\n1. Développer : le facteur multiplie chaque terme de la parenthèse.\n2. Factoriser : on met le facteur commun devant.\n3. Moins par moins donne plus.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",

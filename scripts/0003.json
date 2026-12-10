@@ -16,52 +16,174 @@
     {
       "type": "titre",
       "ecran": "Une demi-pizza + un tiers ?",
-      "voix": "Tu manges une demi-pizza, puis un tiers de pizza. Tu as mangé combien de pizza en tout ?"
+      "voix": "Tu manges une demi-pizza, puis un tiers de pizza. Tu as mangé combien de pizza en tout ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🍕"
+      }
     },
     {
       "type": "piege",
       "ecran": "1/2 + 1/3 = 2/5",
-      "voix": "Sur cette copie, un élève a écrit : un demi plus un tiers égale deux cinquièmes. Il a additionné les numérateurs et les dénominateurs."
+      "voix": "Sur cette copie, un élève a écrit : un demi plus un tiers égale deux cinquièmes. Il a additionné les numérateurs et les dénominateurs.",
+      "illu": {
+        "type": "fractions",
+        "fractions": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "ops": [
+          "+",
+          "≠"
+        ]
+      }
     },
     {
       "type": "texte",
       "ecran": "2/5 < 1/2 : impossible !",
-      "voix": "Problème : deux cinquièmes, c'est moins qu'une demi-pizza. Tu as mangé plus, et ton résultat est plus petit. C'est forcément faux."
+      "voix": "Problème : deux cinquièmes, c'est moins qu'une demi-pizza. Tu as mangé plus, et ton résultat est plus petit. C'est forcément faux.",
+      "illu": {
+        "type": "fractions",
+        "fractions": [
+          [
+            2,
+            5
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "ops": [
+          "<"
+        ]
+      }
     },
     {
       "type": "texte",
       "ecran": "Même taille de parts",
-      "voix": "La vraie règle : on ne peut additionner que des parts de même taille. Donc il faut le même dénominateur."
+      "voix": "La vraie règle : on ne peut additionner que des parts de même taille. Donc il faut le même dénominateur.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🍕 🔪"
+      }
     },
     {
       "type": "formule",
       "ecran": "1/2 = 3/6   et   1/3 = 2/6",
-      "voix": "On coupe la pizza en six. Un demi, c'est trois sixièmes. Un tiers, c'est deux sixièmes."
+      "voix": "On coupe la pizza en six. Un demi, c'est trois sixièmes. Un tiers, c'est deux sixièmes.",
+      "illu": {
+        "type": "fractions",
+        "fractions": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        "ops": [
+          "="
+        ]
+      }
     },
     {
       "type": "formule",
       "ecran": "3/6 + 2/6 = 5/6",
-      "voix": "Maintenant les parts ont la même taille. Trois sixièmes plus deux sixièmes, cinq sixièmes. On garde le dénominateur."
+      "voix": "Maintenant les parts ont la même taille. Trois sixièmes plus deux sixièmes, cinq sixièmes. On garde le dénominateur.",
+      "illu": {
+        "type": "fractions",
+        "fractions": [
+          [
+            3,
+            6
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "ops": [
+          "+",
+          "="
+        ]
+      }
     },
     {
       "type": "texte",
       "ecran": "Simplifier = diviser en haut et en bas",
-      "voix": "Dernière étape : simplifier. On divise le numérateur et le dénominateur par le même nombre."
+      "voix": "Dernière étape : simplifier. On divise le numérateur et le dénominateur par le même nombre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "➗"
+      }
     },
     {
       "type": "formule",
       "ecran": "10/15 = (10÷5)/(15÷5) = 2/3",
-      "voix": "Par exemple, dix quinzièmes. Dix et quinze sont dans la table de cinq. On divise par cinq : deux tiers."
+      "voix": "Par exemple, dix quinzièmes. Dix et quinze sont dans la table de cinq. On divise par cinq : deux tiers.",
+      "illu": {
+        "type": "fractions",
+        "fractions": [
+          [
+            10,
+            15
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "ops": [
+          "="
+        ]
+      }
     },
     {
       "type": "piege",
       "ecran": "On ne barre pas des chiffres au hasard",
-      "voix": "Attention : simplifier, ce n'est pas barrer des chiffres. Seize soixante-quatrièmes, en barrant les six, donne un quart par hasard. Ce n'est pas une méthode."
+      "voix": "Attention : simplifier, ce n'est pas barrer des chiffres. Seize soixante-quatrièmes, en barrant les six, donne un quart par hasard. Ce n'est pas une méthode.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🚫"
+      }
     },
     {
       "type": "texte",
       "ecran": "QUIZ : 3/4 + 1/6 = ?",
-      "voix": "À toi. Combien font trois quarts plus un sixième ?"
+      "voix": "À toi. Combien font trois quarts plus un sixième ?",
+      "illu": {
+        "type": "fractions",
+        "fractions": [
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            6
+          ]
+        ],
+        "ops": [
+          "+"
+        ]
+      }
     },
     {
       "type": "pause",
@@ -70,7 +192,28 @@
     {
       "type": "formule",
       "ecran": "9/12 + 2/12 = 11/12",
-      "voix": "Dénominateur commun : douze. Trois quarts, neuf douzièmes. Un sixième, deux douzièmes. Total : onze douzièmes."
+      "voix": "Dénominateur commun : douze. Trois quarts, neuf douzièmes. Un sixième, deux douzièmes. Total : onze douzièmes.",
+      "illu": {
+        "type": "fractions",
+        "fractions": [
+          [
+            9,
+            12
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            11,
+            12
+          ]
+        ],
+        "ops": [
+          "+",
+          "="
+        ]
+      }
     },
     {
       "type": "liste",
@@ -85,7 +228,11 @@
     {
       "type": "titre",
       "ecran": "Abonne-toi et like !",
-      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !"
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
     }
   ],
   "description": "Pourquoi 1/2 + 1/3 ne fait pas 2/5 ? On corrige l'erreur la plus courante sur les fractions, puis on apprend à simplifier.\n\nChapitres :\n0:00 La pizza\n0:08 L'erreur\n0:25 La règle\n0:45 Simplifier\n1:10 Quiz\n1:30 À retenir\n\nÀ retenir :\n1. Même dénominateur avant d'additionner.\n2. On additionne seulement les numérateurs.\n3. Simplifier, c'est diviser le numérateur et le dénominateur par le même nombre.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",

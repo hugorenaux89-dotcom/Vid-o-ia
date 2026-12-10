@@ -16,52 +16,92 @@
     {
       "type": "formule",
       "ecran": "A = 10⁵ × 10⁻² ÷ 10⁴",
-      "voix": "Le jour du Brevet, tu tombes sur ça : calcule A, et donne le résultat sous forme d'une puissance de dix. Pas de panique."
+      "voix": "Le jour du Brevet, tu tombes sur ça : calcule A, et donne le résultat sous forme d'une puissance de dix. Pas de panique.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📝 ⏰"
+      }
     },
     {
       "type": "texte",
       "ecran": "3 règles, c'est tout",
-      "voix": "Avec trois règles, tu fais ce calcul en dix secondes, sans calculatrice. Je te les donne dans l'ordre."
+      "voix": "Avec trois règles, tu fais ce calcul en dix secondes, sans calculatrice. Je te les donne dans l'ordre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "3️⃣"
+      }
     },
     {
       "type": "formule",
       "ecran": "1. 10ᵃ × 10ᵇ = 10ᵃ⁺ᵇ",
-      "voix": "Étape un, la multiplication. Quand on multiplie deux puissances de dix, on additionne les exposants."
+      "voix": "Étape un, la multiplication. Quand on multiplie deux puissances de dix, on additionne les exposants.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✖️"
+      }
     },
     {
       "type": "formule",
       "ecran": "10⁵ × 10⁻² = 10³",
-      "voix": "Ici, dix puissance cinq fois dix puissance moins deux. Cinq plus moins deux, ça fait trois. On obtient dix puissance trois."
+      "voix": "Ici, dix puissance cinq fois dix puissance moins deux. Cinq plus moins deux, ça fait trois. On obtient dix puissance trois.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✖️"
+      }
     },
     {
       "type": "formule",
       "ecran": "2. 10ᵃ ÷ 10ᵇ = 10ᵃ⁻ᵇ",
-      "voix": "Étape deux, la division. Quand on divise, on soustrait les exposants : celui du haut moins celui du bas."
+      "voix": "Étape deux, la division. Quand on divise, on soustrait les exposants : celui du haut moins celui du bas.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "➗"
+      }
     },
     {
       "type": "formule",
       "ecran": "10³ ÷ 10⁴ = 10⁻¹",
-      "voix": "Dix puissance trois divisé par dix puissance quatre. Trois moins quatre, moins un. Donc A égale dix puissance moins un."
+      "voix": "Dix puissance trois divisé par dix puissance quatre. Trois moins quatre, moins un. Donc A égale dix puissance moins un.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "➗"
+      }
     },
     {
       "type": "formule",
       "ecran": "3. (10ᵃ)ᵇ = 10ᵃˣᵇ",
-      "voix": "Étape trois, la puissance d'une puissance. Là, on multiplie les exposants. Dix puissance deux, le tout au cube, donne dix puissance six."
+      "voix": "Étape trois, la puissance d'une puissance. Là, on multiplie les exposants. Dix puissance deux, le tout au cube, donne dix puissance six.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔁"
+      }
     },
     {
       "type": "texte",
       "ecran": "Comme des zéros qu'on compte",
-      "voix": "Astuce : dix puissance trois, c'est un suivi de trois zéros. Multiplier, c'est ajouter des zéros. Diviser, c'est en retirer."
+      "voix": "Astuce : dix puissance trois, c'est un suivi de trois zéros. Multiplier, c'est ajouter des zéros. Diviser, c'est en retirer.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔢"
+      }
     },
     {
       "type": "piege",
       "ecran": "10⁻¹ = 0,1 (pas un nombre négatif)",
-      "voix": "Le piège : croire qu'un exposant négatif donne un nombre négatif. Dix puissance moins un, c'est zéro virgule un. C'est petit, mais positif."
+      "voix": "Le piège : croire qu'un exposant négatif donne un nombre négatif. Dix puissance moins un, c'est zéro virgule un. C'est petit, mais positif.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
     },
     {
       "type": "texte",
       "ecran": "QUIZ : (10³)² × 10⁻⁴ = ?",
-      "voix": "À toi. Dix puissance trois, le tout au carré, fois dix puissance moins quatre. Sous forme de puissance de dix ?"
+      "voix": "À toi. Dix puissance trois, le tout au carré, fois dix puissance moins quatre. Sous forme de puissance de dix ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
     },
     {
       "type": "pause",
@@ -70,7 +110,11 @@
     {
       "type": "formule",
       "ecran": "10⁶ × 10⁻⁴ = 10²",
-      "voix": "Trois fois deux, six. Puis six plus moins quatre, deux. Réponse : dix puissance deux, c'est-à-dire cent."
+      "voix": "Trois fois deux, six. Puis six plus moins quatre, deux. Réponse : dix puissance deux, c'est-à-dire cent.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅"
+      }
     },
     {
       "type": "liste",
@@ -85,7 +129,11 @@
     {
       "type": "titre",
       "ecran": "Abonne-toi et like !",
-      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !"
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
     }
   ],
   "description": "Les puissances de 10 en 3 règles simples, avec un calcul type Brevet résolu pas à pas.\n\nChapitres :\n0:00 Le sujet\n0:12 Règle 1 : multiplier\n0:30 Règle 2 : diviser\n0:45 Règle 3 : puissance de puissance\n1:05 Le piège\n1:15 Quiz\n1:35 À retenir\n\nÀ retenir :\n1. 10^a × 10^b = 10^(a+b)\n2. 10^a ÷ 10^b = 10^(a−b)\n3. (10^a)^b = 10^(a×b)\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
