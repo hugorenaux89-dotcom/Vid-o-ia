@@ -9,7 +9,8 @@
     "Arrondi à la centaine ?"
    ],
    "voix": "Un vélo coûte quatre mille sept cent trente-neuf euros. Ton ami dit : environ quatre mille sept cents. Ta sœur dit : environ quatre mille huit cents. Qui a raison ?",
-   "chapitre": "Le défi"
+   "chapitre": "Le défi",
+   "image": "🚲"
   },
   {
    "ecran": [
@@ -17,7 +18,8 @@
     "{v}tu arrondiras à la dizaine,",
     "{v}la centaine ou le millier"
    ],
-   "voix": "À la fin de cette vidéo, tu sauras arrondir n'importe quel nombre entier, à la dizaine, à la centaine ou au millier."
+   "voix": "À la fin de cette vidéo, tu sauras arrondir n'importe quel nombre entier, à la dizaine, à la centaine ou au millier.",
+   "image": "🎯"
   },
   {
    "ecran": [
@@ -26,7 +28,8 @@
     "4 700  ←  4 739  →  4 800"
    ],
    "voix": "Arrondir, c'est remplacer un nombre par le nombre rond le plus proche. Quatre mille sept cent trente-neuf est entre quatre mille sept cents et quatre mille huit cents. Lequel est le plus proche ?",
-   "chapitre": "Arrondir, c'est quoi ?"
+   "chapitre": "Arrondir, c'est quoi ?",
+   "image": "📍"
   },
   {
    "ecran": [
@@ -36,7 +39,8 @@
     "{v}5 à 9 → on ajoute 1"
    ],
    "voix": "La méthode tient en deux étapes. Un : repère le chiffre de la position demandée. Deux : regarde le chiffre juste à sa droite. Si c'est zéro, un, deux, trois ou quatre, on garde. Si c'est cinq, six, sept, huit ou neuf, on ajoute un.",
-   "chapitre": "La méthode"
+   "chapitre": "La méthode",
+   "image": "🪜"
   },
   {
    "ecran": [
@@ -45,7 +49,8 @@
     "{v}4 739 ≈ 4 700"
    ],
    "voix": "Arrondissons à la centaine. Le chiffre des centaines est sept. Juste à droite, il y a trois. Trois, c'est moins que cinq, donc on garde le sept, et on remplace la suite par des zéros. Résultat : quatre mille sept cents. Ton ami avait raison !",
-   "chapitre": "Exemples"
+   "chapitre": "Exemples",
+   "image": "🔍"
   },
   {
    "ecran": [
@@ -53,7 +58,8 @@
     "7 ≥ 5 → le 4 devient 5",
     "{v}4 739 ≈ 5 000"
    ],
-   "voix": "Et au millier ? Le chiffre des milliers est quatre. Juste à droite, il y a sept. Sept, c'est cinq ou plus, donc le quatre devient cinq. Résultat : cinq mille."
+   "voix": "Et au millier ? Le chiffre des milliers est quatre. Juste à droite, il y a sept. Sept, c'est cinq ou plus, donc le quatre devient cinq. Résultat : cinq mille.",
+   "image": "⬆️"
   },
   {
    "ecran": [
@@ -62,7 +68,8 @@
     "{v}2 960 ≈ 3 000"
    ],
    "voix": "Le piège classique : quand le chiffre à arrondir est un neuf. Deux mille neuf cent soixante, à la centaine : le neuf doit augmenter de un. Il devient dix, donc on fait une retenue. Le résultat est trois mille.",
-   "chapitre": "Le piège"
+   "chapitre": "Le piège",
+   "image": "⚠️"
   },
   {
    "ecran": [
@@ -72,7 +79,8 @@
     "Mets pause !"
    ],
    "voix": "À toi. Arrondis cinquante-huit mille quatre cent soixante-deux, d'abord à la dizaine, puis au millier. Mets pause.",
-   "chapitre": "À toi de jouer"
+   "chapitre": "À toi de jouer",
+   "image": "✏️"
   },
   {
    "ecran": [
@@ -80,7 +88,8 @@
     "{v}Dizaine : 58 460",
     "{v}Millier : 58 000"
    ],
-   "voix": "Correction. À la dizaine : le chiffre à droite est deux, on garde, donc cinquante-huit mille quatre cent soixante. Au millier : le chiffre à droite est quatre, on garde, donc cinquante-huit mille."
+   "voix": "Correction. À la dizaine : le chiffre à droite est deux, on garde, donc cinquante-huit mille quatre cent soixante. Au millier : le chiffre à droite est quatre, on garde, donc cinquante-huit mille.",
+   "image": "✅"
   },
   {
    "ecran": [
@@ -90,7 +99,8 @@
     "{o}pour voir la suite !"
    ],
    "voix": "Retiens : on regarde toujours le chiffre juste à droite. De zéro à quatre, on garde. De cinq à neuf, on ajoute un. Prochaine vidéo : les nombres pairs et impairs. Abonne-toi et like pour voir les prochaines vidéos !",
-   "chapitre": "Récap"
+   "chapitre": "Récap",
+   "image": "👍🔔"
   }
  ],
  "publication": {

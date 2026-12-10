@@ -9,7 +9,8 @@
     "Tu poses sans te tromper ?"
    ],
    "voix": "Quatre cent soixante-dix-huit plus trois cent soixante-cinq. Tu sais poser cette addition sans oublier une seule retenue ? On va le faire ensemble, étape par étape.",
-   "chapitre": "Le défi"
+   "chapitre": "Le défi",
+   "image": "✍️"
   },
   {
    "ecran": [
@@ -17,7 +18,8 @@
     "{v}tu poseras n'importe quelle",
     "{v}addition avec retenues"
    ],
-   "voix": "À la fin de cette vidéo, tu poseras n'importe quelle addition avec des retenues, sans erreur."
+   "voix": "À la fin de cette vidéo, tu poseras n'importe quelle addition avec des retenues, sans erreur.",
+   "image": "🎯"
   },
   {
    "ecran": [
@@ -26,7 +28,8 @@
     "on commence par la {b}droite"
    ],
    "voix": "La règle d'or : aligne bien les chiffres. Les unités sous les unités, les dizaines sous les dizaines, les centaines sous les centaines. Et on commence toujours par la droite.",
-   "chapitre": "La règle d'or"
+   "chapitre": "La règle d'or",
+   "image": "📐"
   },
   {
    "ecran": [
@@ -34,21 +37,24 @@
     "on écrit {v}3{/}, on retient {o}1"
    ],
    "voix": "Étape un, les unités : huit plus cinq égale treize. Treize ne tient pas dans une seule case. On écrit trois, et on retient un, qu'on place en haut de la colonne des dizaines.",
-   "chapitre": "Pas à pas"
+   "chapitre": "Pas à pas",
+   "image": "🥇"
   },
   {
    "ecran": [
     "Dizaines : {o}1{/} + 7 + 6 = {o}14",
     "on écrit {v}4{/}, on retient {o}1"
    ],
-   "voix": "Étape deux, les dizaines : la retenue un, plus sept, plus six, égale quatorze. On écrit quatre, et on retient encore un."
+   "voix": "Étape deux, les dizaines : la retenue un, plus sept, plus six, égale quatorze. On écrit quatre, et on retient encore un.",
+   "image": "🥈"
   },
   {
    "ecran": [
     "Centaines : {o}1{/} + 4 + 3 = {v}8",
     "{v}478 + 365 = 843"
    ],
-   "voix": "Étape trois, les centaines : la retenue un, plus quatre, plus trois, égale huit. On écrit huit. Résultat : huit cent quarante-trois."
+   "voix": "Étape trois, les centaines : la retenue un, plus quatre, plus trois, égale huit. On écrit huit. Résultat : huit cent quarante-trois.",
+   "image": "🥉"
   },
   {
    "ecran": [
@@ -57,7 +63,8 @@
     "{v}la dizaine passe à la colonne suivante"
    ],
    "voix": "Pourquoi cette retenue ? Parce que treize unités, c'est une dizaine et trois unités. La dizaine part rejoindre sa colonne. C'est comme échanger dix pièces d'un euro contre un billet de dix.",
-   "chapitre": "Pourquoi une retenue ?"
+   "chapitre": "Pourquoi une retenue ?",
+   "image": "💶"
   },
   {
    "ecran": [
@@ -66,14 +73,16 @@
     "écris-la toujours en haut !"
    ],
    "voix": "Le piège classique : oublier la retenue. Sans elles, on trouve sept cent trente-trois, ce qui est faux. Écris toujours la retenue en petit, en haut de la colonne suivante.",
-   "chapitre": "Le piège"
+   "chapitre": "Le piège",
+   "image": "⚠️"
   },
   {
    "ecran": [
     "Vérifie : 480 + 370 ≈ 850",
     "{v}843 est proche → OK"
    ],
-   "voix": "Astuce : vérifie avec un ordre de grandeur. Quatre cent quatre-vingts plus trois cent soixante-dix, environ huit cent cinquante. Notre résultat, huit cent quarante-trois, est proche : c'est bon signe."
+   "voix": "Astuce : vérifie avec un ordre de grandeur. Quatre cent quatre-vingts plus trois cent soixante-dix, environ huit cent cinquante. Notre résultat, huit cent quarante-trois, est proche : c'est bon signe.",
+   "image": "🔍"
   },
   {
    "ecran": [
@@ -83,14 +92,16 @@
     "Mets pause !"
    ],
    "voix": "À toi. Pose deux mille six cent cinquante-neuf plus mille huit cent quarante-sept. Attention, il y a trois retenues ! Mets pause.",
-   "chapitre": "À toi de jouer"
+   "chapitre": "À toi de jouer",
+   "image": "✏️"
   },
   {
    "ecran": [
     "Correction",
     "{v}2 659 + 1 847 = 4 506"
    ],
-   "voix": "Correction : quatre mille cinq cent six. Si tu as trouvé ça, bravo, tu maîtrises les retenues !"
+   "voix": "Correction : quatre mille cinq cent six. Si tu as trouvé ça, bravo, tu maîtrises les retenues !",
+   "image": "✅"
   },
   {
    "ecran": [
@@ -100,7 +111,8 @@
     "{o}pour voir la suite !"
    ],
    "voix": "Retiens : aligne les chiffres, commence par la droite, et écris toujours la retenue. Prochaine vidéo : additionner de tête avec les compléments. Abonne-toi et like pour voir les prochaines vidéos !",
-   "chapitre": "Récap"
+   "chapitre": "Récap",
+   "image": "👍🔔"
   }
  ],
  "publication": {

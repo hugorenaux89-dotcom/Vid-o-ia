@@ -8,7 +8,9 @@
     "{o}1 250 000 000",
     "Tu sais lire ce nombre ?"
    ],
-   "voix": "Regarde ce nombre. Tu arrives à le lire en moins de trois secondes ? Si tu hésites, cette vidéo est faite pour toi."
+   "voix": "Regarde ce nombre. Tu arrives à le lire en moins de trois secondes ? Si tu hésites, cette vidéo est faite pour toi.",
+   "image": "🤯",
+   "chapitre": "Le défi"
   },
   {
    "ecran": [
@@ -16,7 +18,8 @@
     "{v}tu liras n'importe quel",
     "{v}grand nombre"
    ],
-   "voix": "Dans deux minutes, tu sauras lire et écrire n'importe quel grand nombre, sans jamais te tromper. Et la méthode tient en un seul geste."
+   "voix": "Dans deux minutes, tu sauras lire et écrire n'importe quel grand nombre, sans jamais te tromper. Et la méthode tient en un seul geste.",
+   "image": "🎯"
   },
   {
    "ecran": [
@@ -24,14 +27,18 @@
     "{b}1  250  000  000",
     "← en partant de la droite"
    ],
-   "voix": "Le secret, c'est de découper le nombre en groupes de trois chiffres, en partant de la droite. Comme des billes rangées dans des petits sachets de trois."
+   "voix": "Le secret, c'est de découper le nombre en groupes de trois chiffres, en partant de la droite. Comme des billes rangées dans des petits sachets de trois.",
+   "image": "📦",
+   "chapitre": "Les groupes de 3"
   },
   {
    "ecran": [
     "milliards | millions | mille | unités",
     "{b}1  |  250  |  000  |  000"
    ],
-   "voix": "Chaque groupe a un nom. De droite à gauche : les unités, les mille, les millions, puis les milliards. On appelle ces groupes des classes."
+   "voix": "Chaque groupe a un nom. De droite à gauche : les unités, les mille, les millions, puis les milliards. On appelle ces groupes des classes.",
+   "image": "🏷️",
+   "chapitre": "Les classes"
   },
   {
    "ecran": [
@@ -40,7 +47,9 @@
     "{b}000{/} mille → on ne dit rien",
     "{v}un milliard deux cent cinquante millions"
    ],
-   "voix": "Maintenant, on lit chaque groupe, suivi de son nom. Un milliard. Deux cent cinquante millions. Le groupe des mille vaut zéro, alors on ne le dit pas. Pareil pour les unités. Résultat : un milliard deux cent cinquante millions."
+   "voix": "Maintenant, on lit chaque groupe, suivi de son nom. Un milliard. Deux cent cinquante millions. Le groupe des mille vaut zéro, alors on ne le dit pas. Pareil pour les unités. Résultat : un milliard deux cent cinquante millions.",
+   "image": "📖",
+   "chapitre": "Lire un grand nombre"
   },
   {
    "ecran": [
@@ -49,7 +58,9 @@
     "{b}3{/}  |  {o}040{/}  |  {o}008",
     "{v}3 040 008"
    ],
-   "voix": "Et dans l'autre sens ? Écris : trois millions quarante mille huit. Trois pour les millions. Quarante pour les mille, mais un groupe a toujours trois chiffres, donc on écrit zéro, quatre, zéro. Huit pour les unités, donc zéro, zéro, huit. On obtient trois, espace, zéro quatre zéro, espace, zéro zéro huit."
+   "voix": "Et dans l'autre sens ? Écris : trois millions quarante mille huit. Trois pour les millions. Quarante pour les mille, mais un groupe a toujours trois chiffres, donc on écrit zéro, quatre, zéro. Huit pour les unités, donc zéro, zéro, huit. On obtient trois, espace, zéro quatre zéro, espace, zéro zéro huit.",
+   "image": "✍️",
+   "chapitre": "Écrire en chiffres"
   },
   {
    "ecran": [
@@ -57,7 +68,9 @@
     "{v}Bon :  3 040 008  ✓",
     "Chaque groupe = 3 chiffres"
    ],
-   "voix": "Le piège classique, c'est d'oublier ces zéros. Si tu écris trois, quarante, huit, tu obtiens un tout petit nombre ! Retiens bien : chaque groupe, sauf le premier à gauche, a toujours exactement trois chiffres."
+   "voix": "Le piège classique, c'est d'oublier ces zéros. Si tu écris trois, quarante, huit, tu obtiens un tout petit nombre ! Retiens bien : chaque groupe, sauf le premier à gauche, a toujours exactement trois chiffres.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
   },
   {
    "ecran": [
@@ -66,14 +79,18 @@
     "{o}deux millions six cent mille cinq",
     "Mets pause !"
    ],
-   "voix": "À toi maintenant. Écris en chiffres : deux millions six cent mille cinq. Mets pause, et essaie."
+   "voix": "À toi maintenant. Écris en chiffres : deux millions six cent mille cinq. Mets pause, et essaie.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
   },
   {
    "ecran": [
     "Correction",
     "{v}2 600 005"
    ],
-   "voix": "Correction : deux, espace, six cents, espace, zéro zéro cinq. Bravo si tu as trouvé !"
+   "voix": "Correction : deux, espace, six cents, espace, zéro zéro cinq. Bravo si tu as trouvé !",
+   "image": "✅",
+   "chapitre": "Correction"
   },
   {
    "ecran": [
@@ -82,7 +99,9 @@
     "{v}Abonne-toi + like",
     "{o}pour voir la suite !"
    ],
-   "voix": "Pour résumer : des groupes de trois depuis la droite, puis on lit chaque groupe avec son nom. Dans la prochaine, on découvre la valeur de position. Abonne-toi et like pour voir les prochaines vidéos !"
+   "voix": "Pour résumer : des groupes de trois depuis la droite, puis on lit chaque groupe avec son nom. Dans la prochaine, on découvre la valeur de position. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
   }
  ],
  "publication": {
@@ -91,7 +110,7 @@
    "Grands nombres : ne te trompe plus jamais",
    "Lire 1 250 000 000 facilement"
   ],
-  "description": "Tu bloques devant un nombre comme 1 250 000 000 ? Dans cette vidéo, tu apprends à lire et écrire n'importe quel grand nombre grâce à une seule méthode : découper le nombre en groupes de trois chiffres (les classes) en partant de la droite, puis lire chaque groupe avec son nom : unités, mille, millions, milliards. On voit aussi le piège des zéros oubliés quand on écrit un nombre en chiffres, et tu t'entraînes avec un mini-exercice corrigé.\n\nNiveau : CM2 – 6e. Vidéo n° 1 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.\n\n00:00 Le défi\n00:08 La méthode des groupes de 3\n00:25 Les classes : unités, mille, millions, milliards\n00:40 Lire un grand nombre\n00:58 Écrire un grand nombre en chiffres\n01:25 Le piège des zéros\n01:40 À toi de jouer\n01:52 Récap",
+  "description": "Tu bloques devant un nombre comme 1 250 000 000 ? Dans cette vidéo, tu apprends à lire et écrire n'importe quel grand nombre grâce à une seule méthode : découper le nombre en groupes de trois chiffres (les classes) en partant de la droite, puis lire chaque groupe avec son nom : unités, mille, millions, milliards. On voit aussi le piège des zéros oubliés quand on écrit un nombre en chiffres, et tu t'entraînes avec un mini-exercice corrigé.\n\nNiveau : CM2 – 6e. Vidéo n° 1 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
   "tiktok": "Lire n'importe quel grand nombre en 1 geste 🧮 Vidéo 1/500",
   "hashtags": [
    "#maths",

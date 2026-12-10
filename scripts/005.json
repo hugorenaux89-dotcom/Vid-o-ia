@@ -10,7 +10,8 @@
     "Réponds en 1 seconde !"
    ],
    "voix": "Un million un : pair ou impair ? Tu as une seconde. Pas besoin de calculer : il suffit de regarder un seul chiffre.",
-   "chapitre": "Le défi"
+   "chapitre": "Le défi",
+   "image": "⚡"
   },
   {
    "ecran": [
@@ -18,7 +19,8 @@
     "{v}tu reconnaîtras un nombre pair",
     "{v}en un coup d'œil"
    ],
-   "voix": "À la fin de cette vidéo, tu sauras reconnaître un nombre pair ou impair en un coup d'œil, et tu connaîtras leurs règles secrètes."
+   "voix": "À la fin de cette vidéo, tu sauras reconnaître un nombre pair ou impair en un coup d'œil, et tu connaîtras leurs règles secrètes.",
+   "image": "🎯"
   },
   {
    "ecran": [
@@ -27,7 +29,8 @@
     "{r}7 bonbons → 3 + 3, reste 1"
    ],
    "voix": "Un nombre pair, c'est un nombre qu'on peut partager en deux parts égales, sans reste. Huit bonbons pour deux amis : quatre chacun, parfait. Sept bonbons : trois chacun, et il en reste un. Sept est impair.",
-   "chapitre": "Pair, c'est quoi ?"
+   "chapitre": "Pair, c'est quoi ?",
+   "image": "🍬"
   },
   {
    "ecran": [
@@ -36,14 +39,16 @@
     "{o}impair : 1 · 3 · 5 · 7 · 9"
    ],
    "voix": "Le secret : regarde seulement le dernier chiffre, celui des unités. S'il vaut zéro, deux, quatre, six ou huit, le nombre est pair. S'il vaut un, trois, cinq, sept ou neuf, il est impair.",
-   "chapitre": "Le dernier chiffre"
+   "chapitre": "Le dernier chiffre",
+   "image": "👀"
   },
   {
    "ecran": [
     "1 000 00{o}1{/} → {o}impair",
     "4 75{v}6{/} → {v}pair"
    ],
-   "voix": "Donc un million un finit par un : il est impair. Et quatre mille sept cent cinquante-six finit par six : il est pair. Peu importe la taille du nombre, seul le dernier chiffre compte."
+   "voix": "Donc un million un finit par un : il est impair. Et quatre mille sept cent cinquante-six finit par six : il est pair. Peu importe la taille du nombre, seul le dernier chiffre compte.",
+   "image": "🔢"
   },
   {
    "ecran": [
@@ -52,7 +57,8 @@
     "pair + impair = {o}impair"
    ],
    "voix": "Maintenant, les règles secrètes. Pair plus pair donne pair. Impair plus impair donne aussi pair : par exemple, trois plus cinq égale huit. Et pair plus impair donne impair.",
-   "chapitre": "Les règles secrètes"
+   "chapitre": "Les règles secrètes",
+   "image": "🤫"
   },
   {
    "ecran": [
@@ -60,7 +66,8 @@
     "impair × impair = {o}impair",
     "un facteur pair → {v}pair"
    ],
-   "voix": "Pour la multiplication, c'est encore plus simple. Le produit est impair seulement si les deux nombres sont impairs. Dès qu'il y a un nombre pair dans une multiplication, le résultat est pair."
+   "voix": "Pour la multiplication, c'est encore plus simple. Le produit est impair seulement si les deux nombres sont impairs. Dès qu'il y a un nombre pair dans une multiplication, le résultat est pair.",
+   "image": "✖️"
   },
   {
    "ecran": [
@@ -69,7 +76,8 @@
     "{v}0 est pair"
    ],
    "voix": "Le piège classique : zéro. Beaucoup pensent qu'il n'est ni pair ni impair. En réalité, zéro est pair, car on peut le partager en deux parts égales : zéro et zéro.",
-   "chapitre": "Le piège"
+   "chapitre": "Le piège",
+   "image": "⚠️"
   },
   {
    "ecran": [
@@ -79,7 +87,8 @@
     "Mets pause !"
    ],
    "voix": "À toi. Sans calculer, dis si trente-sept fois vingt-cinq, plus un, est pair ou impair. Mets pause.",
-   "chapitre": "À toi de jouer"
+   "chapitre": "À toi de jouer",
+   "image": "✏️"
   },
   {
    "ecran": [
@@ -87,7 +96,8 @@
     "37 × 25 → impair × impair = impair",
     "{v}impair + 1 = pair"
    ],
-   "voix": "Correction. Trente-sept fois vingt-cinq, c'est impair fois impair, donc impair. Et impair plus un, c'est impair plus impair : le résultat est pair."
+   "voix": "Correction. Trente-sept fois vingt-cinq, c'est impair fois impair, donc impair. Et impair plus un, c'est impair plus impair : le résultat est pair.",
+   "image": "✅"
   },
   {
    "ecran": [
@@ -97,7 +107,8 @@
     "{o}pour voir la suite !"
    ],
    "voix": "Retiens : seul le dernier chiffre compte. Prochaine vidéo : placer des nombres sur une droite graduée. Abonne-toi et like pour voir les prochaines vidéos !",
-   "chapitre": "Récap"
+   "chapitre": "Récap",
+   "image": "👍🔔"
   }
  ],
  "publication": {

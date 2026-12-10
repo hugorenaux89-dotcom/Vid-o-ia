@@ -9,7 +9,8 @@
     "est entre … et … ?"
    ],
    "voix": "Trois mille huit cent quarante-six est entre quels nombres ? Entre trois mille et quatre mille ? Entre trois mille huit cents et trois mille neuf cents ? Les deux sont justes ! Tout dépend de la précision demandée.",
-   "chapitre": "Le défi"
+   "chapitre": "Le défi",
+   "image": "🤔"
   },
   {
    "ecran": [
@@ -17,7 +18,8 @@
     "{v}tu encadreras un nombre",
     "{v}à la dizaine, centaine, millier"
    ],
-   "voix": "À la fin de cette vidéo, tu sauras encadrer un nombre entier à la dizaine, à la centaine ou au millier, sans hésiter."
+   "voix": "À la fin de cette vidéo, tu sauras encadrer un nombre entier à la dizaine, à la centaine ou au millier, sans hésiter.",
+   "image": "🎯"
   },
   {
    "ecran": [
@@ -26,7 +28,8 @@
     "{b}deux nombres ronds qui se suivent"
    ],
    "voix": "Encadrer un nombre, c'est le coincer entre deux nombres ronds qui se suivent : un juste en dessous, et un juste au-dessus. Comme un livre rangé entre deux serre-livres.",
-   "chapitre": "Encadrer, c'est quoi ?"
+   "chapitre": "Encadrer, c'est quoi ?",
+   "image": "📚"
   },
   {
    "ecran": [
@@ -34,21 +37,24 @@
     "{v}3 000 < 3 846 < 4 000"
    ],
    "voix": "Encadrons trois mille huit cent quarante-six au millier. On garde le chiffre des milliers, trois, et on met des zéros : trois mille. Le millier suivant est quatre mille. Donc le nombre est entre trois mille et quatre mille.",
-   "chapitre": "La méthode"
+   "chapitre": "La méthode",
+   "image": "🏢"
   },
   {
    "ecran": [
     "À la centaine :",
     "{v}3 800 < 3 846 < 3 900"
    ],
-   "voix": "À la centaine, on garde trois mille huit cents. La centaine suivante est trois mille neuf cents. Donc le nombre est entre trois mille huit cents et trois mille neuf cents."
+   "voix": "À la centaine, on garde trois mille huit cents. La centaine suivante est trois mille neuf cents. Donc le nombre est entre trois mille huit cents et trois mille neuf cents.",
+   "image": "💯"
   },
   {
    "ecran": [
     "À la dizaine :",
     "{v}3 840 < 3 846 < 3 850"
    ],
-   "voix": "Et à la dizaine : entre trois mille huit cent quarante et trois mille huit cent cinquante. Plus on est précis, plus l'encadrement est serré."
+   "voix": "Et à la dizaine : entre trois mille huit cent quarante et trois mille huit cent cinquante. Plus on est précis, plus l'encadrement est serré.",
+   "image": "🔟"
   },
   {
    "ecran": [
@@ -57,7 +63,8 @@
     "{v}3 800 < 3 846 < 3 900 ✓"
    ],
    "voix": "Le piège classique : se tromper sur la borne du haut. À la centaine, on ajoute une centaine, et pas une dizaine. Trois mille huit cent dix serait faux : il est plus petit que notre nombre !",
-   "chapitre": "Le piège"
+   "chapitre": "Le piège",
+   "image": "⚠️"
   },
   {
    "ecran": [
@@ -66,7 +73,8 @@
     "{v}le plus proche : 3 850"
    ],
    "voix": "Bonus : l'encadrement t'aide à arrondir. Entre trois mille huit cent quarante et trois mille huit cent cinquante, trois mille huit cent quarante-six est plus proche de trois mille huit cent cinquante. C'est donc son arrondi à la dizaine.",
-   "chapitre": "Bonus"
+   "chapitre": "Bonus",
+   "image": "🎁"
   },
   {
    "ecran": [
@@ -76,7 +84,8 @@
     "Mets pause !"
    ],
    "voix": "À toi. Encadre vingt-sept mille cinq cent dix-neuf au millier, puis à la centaine. Mets pause.",
-   "chapitre": "À toi de jouer"
+   "chapitre": "À toi de jouer",
+   "image": "✏️"
   },
   {
    "ecran": [
@@ -84,7 +93,8 @@
     "{v}27 000 < 27 519 < 28 000",
     "{v}27 500 < 27 519 < 27 600"
    ],
-   "voix": "Correction. Au millier : entre vingt-sept mille et vingt-huit mille. À la centaine : entre vingt-sept mille cinq cents et vingt-sept mille six cents."
+   "voix": "Correction. Au millier : entre vingt-sept mille et vingt-huit mille. À la centaine : entre vingt-sept mille cinq cents et vingt-sept mille six cents.",
+   "image": "✅"
   },
   {
    "ecran": [
@@ -94,7 +104,8 @@
     "{o}pour voir la suite !"
    ],
    "voix": "Retiens : garde les chiffres jusqu'à la position demandée, mets des zéros, puis ajoute un à cette position pour la borne du haut. Prochaine vidéo : les millions et les milliards. Abonne-toi et like pour voir les prochaines vidéos !",
-   "chapitre": "Récap"
+   "chapitre": "Récap",
+   "image": "👍🔔"
   }
  ],
  "publication": {

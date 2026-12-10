@@ -8,7 +8,9 @@
     "{o}99 999{/}   ou   {o}100 000{/} ?",
     "Lequel est le plus grand ?"
    ],
-   "voix": "Quatre-vingt-dix-neuf mille neuf cent quatre-vingt-dix-neuf, ou cent mille ? Le premier est rempli de neuf, et pourtant c'est le plus petit. On va voir pourquoi."
+   "voix": "Quatre-vingt-dix-neuf mille neuf cent quatre-vingt-dix-neuf, ou cent mille ? Le premier est rempli de neuf, et pourtant c'est le plus petit. On va voir pourquoi.",
+   "image": "⚖️",
+   "chapitre": "Le défi"
   },
   {
    "ecran": [
@@ -16,7 +18,8 @@
     "{v}tu compareras et rangeras",
     "{v}n'importe quels nombres"
    ],
-   "voix": "À la fin de cette vidéo, tu sauras comparer deux nombres entiers, et ranger toute une liste, sans hésiter."
+   "voix": "À la fin de cette vidéo, tu sauras comparer deux nombres entiers, et ranger toute une liste, sans hésiter.",
+   "image": "🎯"
   },
   {
    "ecran": [
@@ -24,7 +27,9 @@
     "{b}Compte les chiffres",
     "Plus de chiffres → plus grand"
    ],
-   "voix": "Règle numéro un : compte les chiffres. Le nombre qui a le plus de chiffres est le plus grand. Cent mille a six chiffres, l'autre seulement cinq. Donc cent mille gagne."
+   "voix": "Règle numéro un : compte les chiffres. Le nombre qui a le plus de chiffres est le plus grand. Cent mille a six chiffres, l'autre seulement cinq. Donc cent mille gagne.",
+   "image": "🔢",
+   "chapitre": "Règle 1 : compter les chiffres"
   },
   {
    "ecran": [
@@ -32,7 +37,9 @@
     "Autant de chiffres ?",
     "{b}Compare de gauche à droite"
    ],
-   "voix": "Règle numéro deux : s'ils ont autant de chiffres, compare-les chiffre par chiffre, en partant de la gauche. Le premier chiffre différent décide de tout. C'est comme chercher un mot dans le dictionnaire."
+   "voix": "Règle numéro deux : s'ils ont autant de chiffres, compare-les chiffre par chiffre, en partant de la gauche. Le premier chiffre différent décide de tout. C'est comme chercher un mot dans le dictionnaire.",
+   "image": "📚",
+   "chapitre": "Règle 2 : de gauche à droite"
   },
   {
    "ecran": [
@@ -40,7 +47,9 @@
     "7 > 3",
     "{v}45 712 > 45 398"
    ],
-   "voix": "Exemple : quarante-cinq mille sept cent douze, et quarante-cinq mille trois cent quatre-vingt-dix-huit. Même nombre de chiffres. Quatre et quatre, égalité. Cinq et cinq, égalité. Puis sept contre trois : sept est plus grand. Donc le premier nombre est le plus grand."
+   "voix": "Exemple : quarante-cinq mille sept cent douze, et quarante-cinq mille trois cent quatre-vingt-dix-huit. Même nombre de chiffres. Quatre et quatre, égalité. Cinq et cinq, égalité. Puis sept contre trois : sept est plus grand. Donc le premier nombre est le plus grand.",
+   "image": "🥇",
+   "chapitre": "Exemple"
   },
   {
    "ecran": [
@@ -48,7 +57,9 @@
     "{b}>{/}  plus grand que",
     "{v}la pointe montre le plus petit"
    ],
-   "voix": "Pour l'écrire, on utilise les signes plus petit que et plus grand que. Astuce : la pointe du signe montre toujours le plus petit nombre."
+   "voix": "Pour l'écrire, on utilise les signes plus petit que et plus grand que. Astuce : la pointe du signe montre toujours le plus petit nombre.",
+   "image": "🐊",
+   "chapitre": "Les signes < et >"
   },
   {
    "ecran": [
@@ -56,7 +67,9 @@
     "3 050 · 305 · 3 500 · 30 500",
     "{v}305 < 3 050 < 3 500 < 30 500"
    ],
-   "voix": "Pour ranger une liste dans l'ordre croissant, du plus petit au plus grand, on applique les deux règles. Trois cent cinq n'a que trois chiffres : il passe en premier. Puis trois mille cinquante, puis trois mille cinq cents, et enfin trente mille cinq cents."
+   "voix": "Pour ranger une liste dans l'ordre croissant, du plus petit au plus grand, on applique les deux règles. Trois cent cinq n'a que trois chiffres : il passe en premier. Puis trois mille cinquante, puis trois mille cinq cents, et enfin trente mille cinq cents.",
+   "image": "📈",
+   "chapitre": "Ranger une liste"
   },
   {
    "ecran": [
@@ -64,7 +77,9 @@
     "{r}Le 1er chiffre ne suffit pas",
     "{v}Compte d'abord les chiffres !"
    ],
-   "voix": "Le piège classique : regarder seulement le premier chiffre. Neuf cent cinquante commence par un neuf, mais mille deux cents est plus grand ! Compte toujours les chiffres d'abord."
+   "voix": "Le piège classique : regarder seulement le premier chiffre. Neuf cent cinquante commence par un neuf, mais mille deux cents est plus grand ! Compte toujours les chiffres d'abord.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
   },
   {
    "ecran": [
@@ -72,14 +87,18 @@
     "{o}7 080 · 7 800 · 780 · 70 800",
     "Mets pause !"
    ],
-   "voix": "À toi. Range ces nombres du plus grand au plus petit : sept mille quatre-vingts, sept mille huit cents, sept cent quatre-vingts, et soixante-dix mille huit cents. Mets pause."
+   "voix": "À toi. Range ces nombres du plus grand au plus petit : sept mille quatre-vingts, sept mille huit cents, sept cent quatre-vingts, et soixante-dix mille huit cents. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
   },
   {
    "ecran": [
     "Correction",
     "{v}70 800 > 7 800 > 7 080 > 780"
    ],
-   "voix": "Correction : soixante-dix mille huit cents, puis sept mille huit cents, puis sept mille quatre-vingts, et enfin sept cent quatre-vingts."
+   "voix": "Correction : soixante-dix mille huit cents, puis sept mille huit cents, puis sept mille quatre-vingts, et enfin sept cent quatre-vingts.",
+   "image": "✅",
+   "chapitre": "Correction"
   },
   {
    "ecran": [
@@ -88,7 +107,9 @@
     "{v}Abonne-toi + like",
     "{o}pour voir la suite !"
    ],
-   "voix": "Retiens les deux règles : compte les chiffres, puis compare de gauche à droite. Prochaine vidéo : arrondir un nombre entier. Abonne-toi et like pour voir les prochaines vidéos !"
+   "voix": "Retiens les deux règles : compte les chiffres, puis compare de gauche à droite. Prochaine vidéo : arrondir un nombre entier. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
   }
  ],
  "publication": {
@@ -97,7 +118,7 @@
    "99 999 ou 100 000 : lequel est le plus grand ?",
    "Ordre croissant et décroissant facile"
   ],
-  "description": "99 999 ou 100 000 : lequel est le plus grand ? Dans cette vidéo, tu apprends à comparer et ranger des nombres entiers avec seulement deux règles : 1) compter les chiffres, 2) comparer chiffre par chiffre de gauche à droite. Tu sauras utiliser les signes < et >, ranger une liste dans l'ordre croissant ou décroissant, et éviter le piège du premier chiffre. Mini-exercice corrigé à la fin.\n\nNiveau : CM1 – 6e. Vidéo n° 3 d'une série de 500 vidéos pour réviser toutes les maths.\n\n00:00 Le défi\n00:12 Règle 1 : compter les chiffres\n00:25 Règle 2 : de gauche à droite\n00:38 Exemple\n00:58 Les signes < et >\n01:08 Ranger une liste\n01:28 Le piège\n01:40 À toi de jouer\n02:00 Récap",
+  "description": "99 999 ou 100 000 : lequel est le plus grand ? Dans cette vidéo, tu apprends à comparer et ranger des nombres entiers avec seulement deux règles : 1) compter les chiffres, 2) comparer chiffre par chiffre de gauche à droite. Tu sauras utiliser les signes < et >, ranger une liste dans l'ordre croissant ou décroissant, et éviter le piège du premier chiffre. Mini-exercice corrigé à la fin.\n\nNiveau : CM1 – 6e. Vidéo n° 3 d'une série de 500 vidéos pour réviser toutes les maths.",
   "tiktok": "99 999 ou 100 000 ? 2 règles pour ne plus te tromper ✅ Vidéo 3/500",
   "hashtags": [
    "#maths",

@@ -9,7 +9,8 @@
     "Où est {o}75{/} ?"
    ],
    "voix": "Sur cette droite, il y a zéro au début, et cent tout au bout. Où places-tu soixante-quinze ? Beaucoup d'élèves se trompent, parce qu'ils oublient une étape essentielle.",
-   "chapitre": "Le défi"
+   "chapitre": "Le défi",
+   "image": "📏"
   },
   {
    "ecran": [
@@ -17,7 +18,8 @@
     "{v}tu placeras et liras",
     "{v}n'importe quel point"
    ],
-   "voix": "À la fin de cette vidéo, tu sauras lire et placer n'importe quel nombre sur une droite graduée."
+   "voix": "À la fin de cette vidéo, tu sauras lire et placer n'importe quel nombre sur une droite graduée.",
+   "image": "🎯"
   },
   {
    "ecran": [
@@ -26,7 +28,8 @@
     "des graduations {b}régulières"
    ],
    "voix": "Une droite graduée, c'est comme une règle qui ne s'arrête jamais. Elle a une origine, souvent zéro, et des graduations régulièrement espacées, exactement comme sur ta règle.",
-   "chapitre": "La droite graduée"
+   "chapitre": "La droite graduée",
+   "image": "📏"
   },
   {
    "ecran": [
@@ -35,14 +38,16 @@
     "{v}pas = 100 ÷ 4 = 25"
    ],
    "voix": "L'étape clé, c'est de trouver le pas : la valeur d'un petit intervalle. Entre zéro et cent, compte les intervalles, pas les traits. Ici, il y en a quatre. Le pas vaut donc cent divisé par quatre, soit vingt-cinq.",
-   "chapitre": "Trouver le pas"
+   "chapitre": "Trouver le pas",
+   "image": "👣"
   },
   {
    "ecran": [
     "0 · 25 · 50 · {o}75{/} · 100",
     "{v}75 = 3e graduation"
    ],
-   "voix": "Maintenant c'est facile : on avance de vingt-cinq à chaque graduation. Vingt-cinq, cinquante, soixante-quinze. Soixante-quinze est donc sur la troisième graduation après zéro."
+   "voix": "Maintenant c'est facile : on avance de vingt-cinq à chaque graduation. Vingt-cinq, cinquante, soixante-quinze. Soixante-quinze est donc sur la troisième graduation après zéro.",
+   "image": "📍"
   },
   {
    "ecran": [
@@ -51,7 +56,8 @@
     "2e graduation → {v}540"
    ],
    "voix": "Pour lire un point, même méthode. Entre cinq cents et six cents, il y a cinq intervalles. Le pas vaut cent divisé par cinq, soit vingt. Un point sur la deuxième graduation après cinq cents correspond à cinq cent quarante.",
-   "chapitre": "Lire un point"
+   "chapitre": "Lire un point",
+   "image": "🔍"
   },
   {
    "ecran": [
@@ -60,7 +66,8 @@
     "{v}Compte les espaces !"
    ],
    "voix": "Le piège classique : compter les traits au lieu des espaces. Entre deux nombres, s'il y a quatre traits au milieu, il y a cinq espaces. Compte toujours les espaces entre les traits.",
-   "chapitre": "Le piège"
+   "chapitre": "Le piège",
+   "image": "⚠️"
   },
   {
    "ecran": [
@@ -71,7 +78,8 @@
     "Mets pause !"
    ],
    "voix": "À toi. Entre zéro et mille, il y a dix intervalles réguliers. Quelle valeur se trouve sur la septième graduation ? Mets pause.",
-   "chapitre": "À toi de jouer"
+   "chapitre": "À toi de jouer",
+   "image": "✏️"
   },
   {
    "ecran": [
@@ -79,7 +87,8 @@
     "pas = 1 000 ÷ 10 = 100",
     "{v}7e graduation → 700"
    ],
-   "voix": "Correction : le pas vaut mille divisé par dix, soit cent. La septième graduation correspond donc à sept cents."
+   "voix": "Correction : le pas vaut mille divisé par dix, soit cent. La septième graduation correspond donc à sept cents.",
+   "image": "✅"
   },
   {
    "ecran": [
@@ -90,7 +99,8 @@
     "{o}pour voir la suite !"
    ],
    "voix": "Retiens les trois étapes : compte les intervalles, calcule le pas, puis avance de pas en pas. Prochaine vidéo : décomposer un nombre de plusieurs façons. Abonne-toi et like pour voir les prochaines vidéos !",
-   "chapitre": "Récap"
+   "chapitre": "Récap",
+   "image": "👍🔔"
   }
  ],
  "publication": {

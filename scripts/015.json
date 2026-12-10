@@ -9,7 +9,8 @@
     "3 nombres de tailles différentes…"
    ],
    "voix": "Trois mille cinq cent sept, plus quatre-vingt-six, plus douze mille quatre cent quatre-vingt-dix. Trois nombres de tailles différentes : c'est là que les erreurs arrivent. Voici la méthode pour ne plus jamais se tromper.",
-   "chapitre": "Le défi"
+   "chapitre": "Le défi",
+   "image": "🏔️"
   },
   {
    "ecran": [
@@ -17,7 +18,8 @@
     "{v}tu additionneras plusieurs",
     "{v}grands nombres sans erreur"
    ],
-   "voix": "À la fin de cette vidéo, tu additionneras plusieurs grands nombres à la fois, sans erreur."
+   "voix": "À la fin de cette vidéo, tu additionneras plusieurs grands nombres à la fois, sans erreur.",
+   "image": "🎯"
   },
   {
    "ecran": [
@@ -26,7 +28,8 @@
     "{r}jamais à gauche !"
    ],
    "voix": "Étape un : aligne les nombres par la droite. Les unités sous les unités, même si les nombres n'ont pas la même longueur. L'erreur fréquente, c'est de les aligner à gauche, comme du texte.",
-   "chapitre": "Étape 1 : aligner"
+   "chapitre": "Étape 1 : aligner",
+   "image": "📐"
   },
   {
    "ecran": [
@@ -34,7 +37,8 @@
     "on écrit {v}3{/}, retenue {o}1"
    ],
    "voix": "Étape deux : on additionne colonne par colonne, en partant de la droite. Les unités : sept plus six plus zéro, treize. On écrit trois, on retient un.",
-   "chapitre": "Étape 2 : les colonnes"
+   "chapitre": "Étape 2 : les colonnes",
+   "image": "🧱"
   },
   {
    "ecran": [
@@ -43,7 +47,8 @@
     "Centaines : {o}1{/} + 5 + 4 = {o}10",
     "→ {v}0{/}, retenue {o}1"
    ],
-   "voix": "Les dizaines : la retenue un, plus zéro, plus huit, plus neuf, dix-huit. On écrit huit, on retient un. Les centaines : un, plus cinq, plus quatre, dix. On écrit zéro, on retient un."
+   "voix": "Les dizaines : la retenue un, plus zéro, plus huit, plus neuf, dix-huit. On écrit huit, on retient un. Les centaines : un, plus cinq, plus quatre, dix. On écrit zéro, on retient un.",
+   "image": "🧱"
   },
   {
    "ecran": [
@@ -51,7 +56,8 @@
     "Dizaines de mille : {v}1",
     "{v}= 16 083"
    ],
-   "voix": "Les milliers : un, plus trois, plus deux, six. Et pour finir, les dizaines de mille : le un de douze mille. Résultat : seize mille quatre-vingt-trois."
+   "voix": "Les milliers : un, plus trois, plus deux, six. Et pour finir, les dizaines de mille : le un de douze mille. Résultat : seize mille quatre-vingt-trois.",
+   "image": "🏁"
   },
   {
    "ecran": [
@@ -59,7 +65,8 @@
     "{v}16 083 ≈ 16 100 ✓"
    ],
    "voix": "Étape trois : vérifier avec un ordre de grandeur. Trois mille cinq cents, plus cent, plus douze mille cinq cents, environ seize mille cent. Notre résultat est très proche : parfait.",
-   "chapitre": "Étape 3 : vérifier"
+   "chapitre": "Étape 3 : vérifier",
+   "image": "🔍"
   },
   {
    "ecran": [
@@ -68,7 +75,8 @@
     "→ on écrit 4, on retient {r}2"
    ],
    "voix": "Le piège caché : quand on additionne beaucoup de nombres, la retenue peut valoir deux, ou plus ! Neuf plus huit plus sept, vingt-quatre : on écrit quatre et on retient deux.",
-   "chapitre": "Le piège"
+   "chapitre": "Le piège",
+   "image": "⚠️"
   },
   {
    "ecran": [
@@ -77,7 +85,8 @@
     "Mets pause !"
    ],
    "voix": "À toi. Calcule quatre mille soixante-huit, plus sept cent quatre-vingt-quinze, plus vingt-trois mille cent quarante-sept. Mets pause.",
-   "chapitre": "À toi de jouer"
+   "chapitre": "À toi de jouer",
+   "image": "✏️"
   },
   {
    "ecran": [
@@ -85,7 +94,8 @@
     "{v}= 28 010",
     "(deux retenues de 2 !)"
    ],
-   "voix": "Correction : vingt-huit mille dix. Dans les unités et les dizaines, il y avait même des retenues de deux : bravo si tu l'as eu !"
+   "voix": "Correction : vingt-huit mille dix. Dans les unités et les dizaines, il y avait même des retenues de deux : bravo si tu l'as eu !",
+   "image": "✅"
   },
   {
    "ecran": [
@@ -96,7 +106,8 @@
     "{o}pour voir la suite !"
    ],
    "voix": "Retiens : aligne à droite, additionne colonne par colonne, et vérifie l'ordre de grandeur. Prochaine vidéo : vérifier une addition par l'estimation. Abonne-toi et like pour voir les prochaines vidéos !",
-   "chapitre": "Récap"
+   "chapitre": "Récap",
+   "image": "👍🔔"
   }
  ],
  "publication": {

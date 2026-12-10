@@ -9,7 +9,8 @@
     "1 milliard de secondes ≈ {o}?"
    ],
    "voix": "Un million de secondes, ça fait combien de temps ? Et un milliard de secondes ? Tu vas être surpris : la différence est énorme.",
-   "chapitre": "Le défi"
+   "chapitre": "Le défi",
+   "image": "⏱️"
   },
   {
    "ecran": [
@@ -17,7 +18,8 @@
     "{v}tu comprendras vraiment",
     "{v}la taille des grands nombres"
    ],
-   "voix": "À la fin de cette vidéo, tu comprendras vraiment la taille d'un million et d'un milliard, et tu sauras passer de l'un à l'autre."
+   "voix": "À la fin de cette vidéo, tu comprendras vraiment la taille d'un million et d'un milliard, et tu sauras passer de l'un à l'autre.",
+   "image": "🎯"
   },
   {
    "ecran": [
@@ -26,14 +28,16 @@
     "1 000 000 000 = {b}un milliard{/} (9 zéros)"
    ],
    "voix": "Commençons par les écrire. Mille a trois zéros. Un million a six zéros : c'est mille fois mille. Un milliard a neuf zéros : c'est mille millions.",
-   "chapitre": "Million et milliard"
+   "chapitre": "Million et milliard",
+   "image": "🔢"
   },
   {
    "ecran": [
     "{b}× 1 000{/} à chaque étape",
     "mille → million → milliard"
    ],
-   "voix": "Retiens bien : à chaque étape, on multiplie par mille. Un million, c'est mille milliers. Un milliard, c'est mille millions. Ce n'est pas dix fois plus, c'est mille fois plus !"
+   "voix": "Retiens bien : à chaque étape, on multiplie par mille. Un million, c'est mille milliers. Un milliard, c'est mille millions. Ce n'est pas dix fois plus, c'est mille fois plus !",
+   "image": "🚀"
   },
   {
    "ecran": [
@@ -41,14 +45,16 @@
     "{v}≈ 11 jours et demi"
    ],
    "voix": "Revenons aux secondes. Un million de secondes, c'est environ onze jours et demi. Moins de deux semaines.",
-   "chapitre": "Les secondes"
+   "chapitre": "Les secondes",
+   "image": "📅"
   },
   {
    "ecran": [
     "1 milliard de secondes",
     "{o}≈ 31 ans et 8 mois"
    ],
-   "voix": "Et un milliard de secondes ? Environ trente et un ans et huit mois ! Tu vois l'écart : le million tient en deux semaines, le milliard dans une bonne partie d'une vie."
+   "voix": "Et un milliard de secondes ? Environ trente et un ans et huit mois ! Tu vois l'écart : le million tient en deux semaines, le milliard dans une bonne partie d'une vie.",
+   "image": "🎂"
   },
   {
    "ecran": [
@@ -57,7 +63,8 @@
     "{v}≈ 120 fois plus"
    ],
    "voix": "Pour te repérer : la France compte environ soixante-huit millions d'habitants. La Terre, environ huit milliards d'humains. C'est à peu près cent vingt fois plus.",
-   "chapitre": "Des repères"
+   "chapitre": "Des repères",
+   "image": "🌍"
   },
   {
    "ecran": [
@@ -65,7 +72,8 @@
     "{v}3 zéros de plus = × 1 000 !"
    ],
    "voix": "Le piège classique : croire qu'un milliard est juste un peu plus qu'un million, parce qu'il n'a que trois zéros de plus. Trois zéros de plus, c'est mille fois plus !",
-   "chapitre": "Le piège"
+   "chapitre": "Le piège",
+   "image": "⚠️"
   },
   {
    "ecran": [
@@ -75,7 +83,8 @@
     "Mets pause !"
    ],
    "voix": "À toi. Combien y a-t-il de millions dans cinq milliards ? Mets pause.",
-   "chapitre": "À toi de jouer"
+   "chapitre": "À toi de jouer",
+   "image": "✏️"
   },
   {
    "ecran": [
@@ -83,7 +92,8 @@
     "1 milliard = 1 000 millions",
     "{v}5 milliards = 5 000 millions"
    ],
-   "voix": "Correction : un milliard, c'est mille millions. Donc cinq milliards, c'est cinq mille millions."
+   "voix": "Correction : un milliard, c'est mille millions. Donc cinq milliards, c'est cinq mille millions.",
+   "image": "✅"
   },
   {
    "ecran": [
@@ -93,7 +103,8 @@
     "{o}pour voir la suite !"
    ],
    "voix": "Retiens : un million a six zéros, un milliard en a neuf, et c'est mille fois plus. Prochaine vidéo : on attaque l'addition ! Abonne-toi et like pour voir les prochaines vidéos !",
-   "chapitre": "Récap"
+   "chapitre": "Récap",
+   "image": "👍🔔"
   }
  ],
  "publication": {

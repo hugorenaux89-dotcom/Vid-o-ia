@@ -10,7 +10,8 @@
     "= 23 centaines + 5"
    ],
    "voix": "Deux mille trois cent cinq, c'est deux mille plus trois cents plus cinq. Mais c'est aussi vingt-trois centaines plus cinq. Un même nombre peut s'écrire de plein de façons. Et ça va te rendre très fort en calcul mental.",
-   "chapitre": "Le défi"
+   "chapitre": "Le défi",
+   "image": "🧩"
   },
   {
    "ecran": [
@@ -18,7 +19,8 @@
     "{v}tu sauras décomposer un nombre",
     "{v}de 4 façons différentes"
    ],
-   "voix": "À la fin de cette vidéo, tu sauras décomposer un nombre de quatre façons différentes, et tu sauras à quoi ça sert."
+   "voix": "À la fin de cette vidéo, tu sauras décomposer un nombre de quatre façons différentes, et tu sauras à quoi ça sert.",
+   "image": "🎯"
   },
   {
    "ecran": [
@@ -27,7 +29,8 @@
     "{b}6 000 + 400 + 80 + 2"
    ],
    "voix": "Façon numéro un : la décomposition additive. On écrit la valeur de chaque chiffre, puis on les additionne. Six mille quatre cent quatre-vingt-deux égale six mille, plus quatre cents, plus quatre-vingts, plus deux.",
-   "chapitre": "Les 4 façons"
+   "chapitre": "Les 4 façons",
+   "image": "➕"
   },
   {
    "ecran": [
@@ -36,7 +39,8 @@
     "{b}(6 × 1 000) + (4 × 100)",
     "{b}+ (8 × 10) + 2"
    ],
-   "voix": "Façon numéro deux : avec des multiplications. Six fois mille, plus quatre fois cent, plus huit fois dix, plus deux. C'est exactement la même chose, mais on voit mieux la place de chaque chiffre."
+   "voix": "Façon numéro deux : avec des multiplications. Six fois mille, plus quatre fois cent, plus huit fois dix, plus deux. C'est exactement la même chose, mais on voit mieux la place de chaque chiffre.",
+   "image": "✖️"
   },
   {
    "ecran": [
@@ -44,7 +48,8 @@
     "6 482 = {b}64{/} centaines + {b}82",
     "6 482 = {b}648{/} dizaines + {b}2"
    ],
-   "voix": "Façon numéro trois : en regroupant. Six mille quatre cent quatre-vingt-deux, c'est soixante-quatre centaines plus quatre-vingt-deux. Ou bien six cent quarante-huit dizaines plus deux."
+   "voix": "Façon numéro trois : en regroupant. Six mille quatre cent quatre-vingt-deux, c'est soixante-quatre centaines plus quatre-vingt-deux. Ou bien six cent quarante-huit dizaines plus deux.",
+   "image": "📦"
   },
   {
    "ecran": [
@@ -52,7 +57,8 @@
     "{v}six mille quatre cent",
     "{v}quatre-vingt-deux"
    ],
-   "voix": "Façon numéro quatre : en lettres. Six mille quatre cent quatre-vingt-deux. Attention à l'orthographe : on écrit quatre-vingt-deux avec des traits d'union."
+   "voix": "Façon numéro quatre : en lettres. Six mille quatre cent quatre-vingt-deux. Attention à l'orthographe : on écrit quatre-vingt-deux avec des traits d'union.",
+   "image": "🔤"
   },
   {
    "ecran": [
@@ -61,7 +67,8 @@
     "{v}= 535"
    ],
    "voix": "À quoi ça sert ? Au calcul mental ! Pour calculer quatre cent quatre-vingt-dix-huit plus trente-sept, vois quatre cent quatre-vingt-dix-huit comme cinq cents moins deux. Cinq cents plus trente-sept, cinq cent trente-sept, moins deux : cinq cent trente-cinq.",
-   "chapitre": "À quoi ça sert ?"
+   "chapitre": "À quoi ça sert ?",
+   "image": "🧠"
   },
   {
    "ecran": [
@@ -70,7 +77,8 @@
     "le 0 garde la place des centaines"
    ],
    "voix": "Le piège classique : le zéro. Dans quatre mille cinquante-deux, le cinq est le chiffre des dizaines, pas des centaines. Il vaut donc cinquante, et pas cinq cents. Le zéro sert à garder la place vide des centaines.",
-   "chapitre": "Le piège"
+   "chapitre": "Le piège",
+   "image": "⚠️"
   },
   {
    "ecran": [
@@ -79,7 +87,8 @@
     "Mets pause !"
    ],
    "voix": "À toi. Quel nombre s'écrit sept fois dix mille, plus trois fois cent, plus neuf ? Mets pause. Attention aux places vides !",
-   "chapitre": "À toi de jouer"
+   "chapitre": "À toi de jouer",
+   "image": "✏️"
   },
   {
    "ecran": [
@@ -87,7 +96,8 @@
     "70 000 + 300 + 9",
     "{v}= 70 309"
    ],
-   "voix": "Correction : soixante-dix mille, plus trois cents, plus neuf. Il n'y a ni milliers ni dizaines, donc on met des zéros. On obtient soixante-dix mille trois cent neuf."
+   "voix": "Correction : soixante-dix mille, plus trois cents, plus neuf. Il n'y a ni milliers ni dizaines, donc on met des zéros. On obtient soixante-dix mille trois cent neuf.",
+   "image": "✅"
   },
   {
    "ecran": [
@@ -97,7 +107,8 @@
     "{o}pour voir la suite !"
    ],
    "voix": "Retiens : un nombre a plusieurs écritures, et chacune peut t'aider à calculer. Prochaine vidéo : encadrer un nombre entier. Abonne-toi et like pour voir les prochaines vidéos !",
-   "chapitre": "Récap"
+   "chapitre": "Récap",
+   "image": "👍🔔"
   }
  ],
  "publication": {

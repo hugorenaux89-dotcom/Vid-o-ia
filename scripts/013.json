@@ -9,7 +9,8 @@
     "de tête en 3 secondes ?"
    ],
    "voix": "Deux cent quatre-vingt-dix-neuf plus quatre cent cinquante-sept. De tête, en trois secondes. Impossible ? Avec les bonnes astuces, c'est un jeu d'enfant.",
-   "chapitre": "Le défi"
+   "chapitre": "Le défi",
+   "image": "⚡"
   },
   {
    "ecran": [
@@ -17,7 +18,8 @@
     "{v}4 astuces pour additionner",
     "{v}de tête, très vite"
    ],
-   "voix": "À la fin de cette vidéo, tu connaîtras quatre astuces pour additionner de tête, beaucoup plus vite."
+   "voix": "À la fin de cette vidéo, tu connaîtras quatre astuces pour additionner de tête, beaucoup plus vite.",
+   "image": "🎯"
   },
   {
    "ecran": [
@@ -26,7 +28,8 @@
     "{v}= 756"
    ],
    "voix": "Astuce numéro un : arrondir, puis corriger. Deux cent quatre-vingt-dix-neuf, c'est presque trois cents. Trois cents plus quatre cent cinquante-sept, sept cent cinquante-sept. On avait ajouté un de trop, on l'enlève : sept cent cinquante-six.",
-   "chapitre": "Astuce 1 : arrondir"
+   "chapitre": "Astuce 1 : arrondir",
+   "image": "🔄"
   },
   {
    "ecran": [
@@ -35,7 +38,8 @@
     "= 70 + 14 = {v}84"
    ],
    "voix": "Astuce numéro deux : décomposer. Pour quarante-six plus trente-huit, on ajoute les dizaines, quarante plus trente, soixante-dix. Puis les unités, six plus huit, quatorze. Soixante-dix plus quatorze : quatre-vingt-quatre.",
-   "chapitre": "Astuce 2 : décomposer"
+   "chapitre": "Astuce 2 : décomposer",
+   "image": "✂️"
   },
   {
    "ecran": [
@@ -44,7 +48,8 @@
     "= 60 + 3 = {v}63"
    ],
    "voix": "Astuce numéro trois : passer par la dizaine. Pour cinquante-sept plus six, on coupe le six en trois plus trois. Cinquante-sept plus trois, soixante. Plus les trois qui restent : soixante-trois.",
-   "chapitre": "Astuce 3 : la dizaine"
+   "chapitre": "Astuce 3 : la dizaine",
+   "image": "🔟"
   },
   {
    "ecran": [
@@ -53,7 +58,8 @@
     "= 50 + 1 = {v}51"
    ],
    "voix": "Astuce numéro quatre : les doubles. Vingt-cinq plus vingt-six, c'est vingt-cinq plus vingt-cinq, plus un. Le double de vingt-cinq, cinquante. Plus un : cinquante et un.",
-   "chapitre": "Astuce 4 : les doubles"
+   "chapitre": "Astuce 4 : les doubles",
+   "image": "👯"
   },
   {
    "ecran": [
@@ -63,7 +69,8 @@
     "presque égaux → {o}4"
    ],
    "voix": "Le secret, c'est de choisir la bonne astuce. Un nombre proche d'un nombre rond ? Arrondis. Deux nombres moyens ? Décompose. Un petit nombre à ajouter ? Passe par la dizaine. Deux nombres presque égaux ? Utilise les doubles.",
-   "chapitre": "Quelle astuce choisir ?"
+   "chapitre": "Quelle astuce choisir ?",
+   "image": "🧰"
   },
   {
    "ecran": [
@@ -72,7 +79,8 @@
     "{v}→ on enlève 1 : 756 ✓"
    ],
    "voix": "Le piège classique avec l'astuce un : corriger dans le mauvais sens. On a remplacé deux cent quatre-vingt-dix-neuf par trois cents, donc on a ajouté un de trop. Il faut l'enlever, pas l'ajouter.",
-   "chapitre": "Le piège"
+   "chapitre": "Le piège",
+   "image": "⚠️"
   },
   {
    "ecran": [
@@ -83,7 +91,8 @@
     "Mets pause !"
    ],
    "voix": "À toi. Calcule de tête : cent quatre-vingt-dix-huit plus trois cent quarante-cinq. Trente-sept plus quarante-cinq. Et quarante-neuf plus cinquante. Mets pause.",
-   "chapitre": "À toi de jouer"
+   "chapitre": "À toi de jouer",
+   "image": "✏️"
   },
   {
    "ecran": [
@@ -92,7 +101,8 @@
     "{v}b) 70 + 12 = 82",
     "{v}c) 50 + 50 − 1 = 99"
    ],
-   "voix": "Correction. Deux cents plus trois cent quarante-cinq moins deux : cinq cent quarante-trois. Soixante-dix plus douze : quatre-vingt-deux. Et cinquante plus cinquante moins un : quatre-vingt-dix-neuf."
+   "voix": "Correction. Deux cents plus trois cent quarante-cinq moins deux : cinq cent quarante-trois. Soixante-dix plus douze : quatre-vingt-deux. Et cinquante plus cinquante moins un : quatre-vingt-dix-neuf.",
+   "image": "✅"
   },
   {
    "ecran": [
@@ -102,7 +112,8 @@
     "{o}pour voir la suite !"
    ],
    "voix": "Retiens les quatre astuces : arrondir, décomposer, passer par la dizaine, et les doubles. Prochaine vidéo : commutativité et associativité, deux mots compliqués pour des idées très simples. Abonne-toi et like pour voir les prochaines vidéos !",
-   "chapitre": "Récap"
+   "chapitre": "Récap",
+   "image": "👍🔔"
   }
  ],
  "publication": {

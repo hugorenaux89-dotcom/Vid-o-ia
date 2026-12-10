@@ -9,7 +9,8 @@
     "Par quoi commences-tu ?"
    ],
    "voix": "Dix-sept plus quarante-huit plus trois plus deux. Si tu calcules dans l'ordre, c'est long. Mais tu as le droit de changer l'ordre… et c'est totalement autorisé !",
-   "chapitre": "Le défi"
+   "chapitre": "Le défi",
+   "image": "🔄"
   },
   {
    "ecran": [
@@ -17,7 +18,8 @@
     "{v}tu réorganiseras une addition",
     "{v}pour la rendre facile"
    ],
-   "voix": "À la fin de cette vidéo, tu sauras réorganiser une addition pour la rendre facile, grâce à deux propriétés aux noms impressionnants."
+   "voix": "À la fin de cette vidéo, tu sauras réorganiser une addition pour la rendre facile, grâce à deux propriétés aux noms impressionnants.",
+   "image": "🎯"
   },
   {
    "ecran": [
@@ -26,7 +28,8 @@
     "{v}8 + 5 = 5 + 8 = 13"
    ],
    "voix": "Première propriété : la commutativité. Ça veut dire qu'on peut changer l'ordre des termes. Huit plus cinq, c'est pareil que cinq plus huit. Comme mettre ses chaussettes : gauche puis droite, ou droite puis gauche, le résultat est le même.",
-   "chapitre": "La commutativité"
+   "chapitre": "La commutativité",
+   "image": "🧦"
   },
   {
    "ecran": [
@@ -35,7 +38,8 @@
     "{v}(6 + 7) + 3 = 6 + (7 + 3) = 16"
    ],
    "voix": "Deuxième propriété : l'associativité. On peut regrouper les termes comme on veut. Six plus sept, puis plus trois, c'est pareil que six plus le groupe sept plus trois. Et sept plus trois, ça fait dix : beaucoup plus simple !",
-   "chapitre": "L'associativité"
+   "chapitre": "L'associativité",
+   "image": "🤝"
   },
   {
    "ecran": [
@@ -44,7 +48,8 @@
     "= 20 + 50 = {v}70"
    ],
    "voix": "Revenons à notre calcul. On rapproche dix-sept et trois, qui font vingt. Puis quarante-huit et deux, qui font cinquante. Vingt plus cinquante : soixante-dix. Trois secondes chrono.",
-   "chapitre": "En pratique"
+   "chapitre": "En pratique",
+   "image": "⏱️"
   },
   {
    "ecran": [
@@ -52,7 +57,8 @@
     "{o}cherche les paires qui font",
     "{o}10, 20, 50, 100…"
    ],
-   "voix": "La stratégie est toujours la même : cherche les paires de nombres qui forment un nombre rond, comme dix, vingt, cinquante ou cent. Regroupe-les d'abord."
+   "voix": "La stratégie est toujours la même : cherche les paires de nombres qui forment un nombre rond, comme dix, vingt, cinquante ou cent. Regroupe-les d'abord.",
+   "image": "🔍"
   },
   {
    "ecran": [
@@ -60,7 +66,8 @@
     "= ({b}25 + 75{/}) + ({b}64 + 36{/})",
     "= 100 + 100 = {v}200"
    ],
-   "voix": "Encore un exemple : vingt-cinq plus soixante-quatre plus soixante-quinze plus trente-six. Vingt-cinq plus soixante-quinze, cent. Soixante-quatre plus trente-six, cent. Total : deux cents."
+   "voix": "Encore un exemple : vingt-cinq plus soixante-quatre plus soixante-quinze plus trente-six. Vingt-cinq plus soixante-quinze, cent. Soixante-quatre plus trente-six, cent. Total : deux cents.",
+   "image": "💯"
   },
   {
    "ecran": [
@@ -69,7 +76,8 @@
     "10 − 3 = 7  mais  3 − 10 ≠ 7"
    ],
    "voix": "Attention, le piège : ces propriétés marchent pour l'addition et la multiplication, mais pas pour la soustraction ! Dix moins trois fait sept, mais trois moins dix, ce n'est pas du tout pareil.",
-   "chapitre": "Le piège"
+   "chapitre": "Le piège",
+   "image": "⚠️"
   },
   {
    "ecran": [
@@ -78,7 +86,8 @@
     "Mets pause !"
    ],
    "voix": "À toi. Calcule astucieusement : trente-six plus dix-neuf plus soixante-quatre plus un. Mets pause.",
-   "chapitre": "À toi de jouer"
+   "chapitre": "À toi de jouer",
+   "image": "✏️"
   },
   {
    "ecran": [
@@ -86,7 +95,8 @@
     "(36 + 64) + (19 + 1)",
     "{v}= 100 + 20 = 120"
    ],
-   "voix": "Correction : trente-six plus soixante-quatre, cent. Dix-neuf plus un, vingt. Total : cent vingt."
+   "voix": "Correction : trente-six plus soixante-quatre, cent. Dix-neuf plus un, vingt. Total : cent vingt.",
+   "image": "✅"
   },
   {
    "ecran": [
@@ -96,7 +106,8 @@
     "{o}pour voir la suite !"
    ],
    "voix": "Retiens : commutativité, on change l'ordre ; associativité, on change les groupes. Prochaine vidéo : additionner des grands nombres sans erreur. Abonne-toi et like pour voir les prochaines vidéos !",
-   "chapitre": "Récap"
+   "chapitre": "Récap",
+   "image": "👍🔔"
   }
  ],
  "publication": {
