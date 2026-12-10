@@ -31,7 +31,7 @@
    "short": "Zeus",
    "big": "B. ZEUS",
    "voice_q": "Qui est le roi des dieux grecs ?",
-   "voice_r": "Zeus ! Trop facile !",
+   "voice_r": "C'est Zeus ! Trop facile !",
    "source": "",
    "level": "FACILE"
   },
@@ -51,7 +51,7 @@
    "short": "Poséidon",
    "big": "A. POSÉIDON",
    "voice_q": "Qui est le dieu de la mer ?",
-   "voice_r": "Poséidon !",
+   "voice_r": "C'est Poséidon !",
    "source": "",
    "level": "FACILE"
   },
@@ -71,7 +71,7 @@
    "short": "Hadès",
    "big": "A. HADÈS",
    "voice_q": "Qui règne sur les Enfers ?",
-   "voice_r": "Hadès ! Bien joué !",
+   "voice_r": "C'est Hadès ! Bien joué !",
    "source": "",
    "level": "FACILE"
   },
@@ -91,7 +91,7 @@
    "short": "Athéna",
    "big": "C. ATHÉNA",
    "voice_q": "Quelle déesse a pour symbole la chouette ?",
-   "voice_r": "Athéna !",
+   "voice_r": "C'est Athéna !",
    "source": "",
    "level": "MOYEN"
   },
@@ -111,7 +111,7 @@
    "short": "Aphrodite",
    "big": "B. APHRODITE",
    "voice_q": "Qui est la déesse de l'amour ?",
-   "voice_r": "Aphrodite !",
+   "voice_r": "C'est Aphrodite !",
    "source": "",
    "level": "MOYEN"
   },
@@ -131,7 +131,7 @@
    "short": "Méduse",
    "big": "B. MÉDUSE",
    "voice_q": "Quel monstre avait des serpents à la place des cheveux ?",
-   "voice_r": "Méduse ! Bravo !",
+   "voice_r": "C'est Méduse ! Bravo !",
    "source": "",
    "level": "MOYEN"
   },
@@ -151,7 +151,7 @@
    "short": "Hermès",
    "big": "B. HERMÈS",
    "voice_q": "Quel dieu messager porte des sandales ailées ?",
-   "voice_r": "Hermès !",
+   "voice_r": "C'est Hermès !",
    "source": "",
    "level": "DIFFICILE"
   },
@@ -171,7 +171,7 @@
    "short": "Achille",
    "big": "C. ACHILLE",
    "voice_q": "Quel héros était invulnérable sauf au talon ?",
-   "voice_r": "Achille !",
+   "voice_r": "C'est Achille !",
    "source": "",
    "level": "DIFFICILE"
   },
@@ -211,7 +211,7 @@
    "short": "Pandore",
    "big": "A. PANDORE",
    "voice_q": "Qui a ouvert la boîte qui libéra tous les maux du monde ?",
-   "voice_r": "Pandore !",
+   "voice_r": "C'est Pandore !",
    "source": "",
    "level": "EXTREME"
   }

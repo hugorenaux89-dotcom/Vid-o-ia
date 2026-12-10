@@ -22,7 +22,7 @@
    },
    "short": "Dentiste",
    "big": "DENTISTE",
-   "voice_r": "Dentiste ! Trop facile !",
+   "voice_r": "C'est Dentiste ! Trop facile !",
    "level": "FACILE",
    "source": ""
   },
@@ -33,7 +33,7 @@
    },
    "short": "Boulanger",
    "big": "BOULANGER",
-   "voice_r": "Boulanger !",
+   "voice_r": "C'est Boulanger !",
    "voice_q": "Attention !",
    "level": "FACILE",
    "source": ""
@@ -45,7 +45,7 @@
    },
    "short": "Pompier",
    "big": "POMPIER",
-   "voice_r": "Pompier ! Bien joué !",
+   "voice_r": "C'est Pompier ! Bien joué !",
    "voice_q": "Au suivant !",
    "level": "FACILE",
    "source": ""
@@ -57,7 +57,7 @@
    },
    "short": "Vétérinaire",
    "big": "VÉTÉRINAIRE",
-   "voice_r": "Vétérinaire !",
+   "voice_r": "C'est Vétérinaire !",
    "level": "MOYEN",
    "source": ""
   },
@@ -68,7 +68,7 @@
    },
    "short": "Coiffeur",
    "big": "COIFFEUR",
-   "voice_r": "Coiffeur !",
+   "voice_r": "C'est Coiffeur !",
    "voice_q": "Attention !",
    "level": "MOYEN",
    "source": ""
@@ -92,7 +92,7 @@
    },
    "short": "Juge",
    "big": "JUGE",
-   "voice_r": "Juge !",
+   "voice_r": "C'est Juge !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -103,7 +103,7 @@
    },
    "short": "Apiculteur",
    "big": "APICULTEUR",
-   "voice_r": "Apiculteur !",
+   "voice_r": "C'est Apiculteur !",
    "voice_q": "Attention !",
    "level": "DIFFICILE",
    "source": ""
@@ -115,7 +115,7 @@
    },
    "short": "Astronome",
    "big": "ASTRONOME",
-   "voice_r": "Astronome !",
+   "voice_r": "C'est Astronome !",
    "level": "EXTREME",
    "source": ""
   },
@@ -126,7 +126,7 @@
    },
    "short": "Cartographe",
    "big": "CARTOGRAPHE",
-   "voice_r": "Cartographe !",
+   "voice_r": "C'est Cartographe !",
    "level": "EXTREME",
    "source": "",
    "voice_q": "Le dernier !"

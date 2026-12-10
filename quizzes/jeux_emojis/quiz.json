@@ -22,7 +22,7 @@
    },
    "short": "Cache-cache",
    "big": "CACHE-CACHE",
-   "voice_r": "Cache-cache ! Trop facile !",
+   "voice_r": "C'est Cache-cache ! Trop facile !",
    "level": "FACILE",
    "source": ""
   },
@@ -80,7 +80,7 @@
    },
    "short": "Tetris",
    "big": "TETRIS",
-   "voice_r": "Tetris ! Bravo !",
+   "voice_r": "C'est Tetris ! Bravo !",
    "voice_q": "Attention !",
    "level": "MOYEN",
    "source": ""
@@ -115,7 +115,7 @@
    },
    "short": "Pac-Man",
    "big": "PAC-MAN",
-   "voice_r": "Pac-Man !",
+   "voice_r": "C'est Pac-Man !",
    "level": "EXTREME",
    "source": ""
   },

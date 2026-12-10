@@ -51,7 +51,7 @@
    "short": "Hola",
    "big": "B. HOLA",
    "voice_q": "Comment dit-on bonjour en espagnol ?",
-   "voice_r": "Hola !",
+   "voice_r": "C'est Hola !",
    "source": "",
    "level": "FACILE"
   },
@@ -71,7 +71,7 @@
    "short": "Grazie",
    "big": "C. GRAZIE",
    "voice_q": "Comment dit-on merci en italien ?",
-   "voice_r": "Grazie ! Bien joué !",
+   "voice_r": "C'est Grazie ! Bien joué !",
    "source": "",
    "level": "FACILE"
   },
@@ -151,7 +151,7 @@
    "short": "Arabe",
    "big": "A. L'ARABE",
    "voice_q": "Quelle langue parle-t-on en Égypte ?",
-   "voice_r": "L'arabe !",
+   "voice_r": "C'est l'arabe !",
    "source": "",
    "level": "DIFFICILE"
   },
@@ -171,7 +171,7 @@
    "short": "Danke",
    "big": "A. DANKE",
    "voice_q": "Comment dit-on merci en allemand ?",
-   "voice_r": "Danke !",
+   "voice_r": "C'est Danke !",
    "source": "",
    "level": "DIFFICILE"
   },
@@ -211,7 +211,7 @@
    "short": "Arigato",
    "big": "A. ARIGATO",
    "voice_q": "Comment dit-on merci en japonais ?",
-   "voice_r": "Arigato !",
+   "voice_r": "C'est Arigato !",
    "source": "",
    "level": "EXTREME"
   }

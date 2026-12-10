@@ -91,7 +91,7 @@
    "short": "Athéna",
    "big": "B. ATHÉNA",
    "voice_q": "Quelle déesse avait la chouette pour symbole ?",
-   "voice_r": "Athéna !",
+   "voice_r": "C'est Athéna !",
    "source": "",
    "level": "MOYEN"
   },
@@ -111,7 +111,7 @@
    "short": "Athènes",
    "big": "B. ATHÈNES",
    "voice_q": "Quelle ville grecque a inventé la démocratie ?",
-   "voice_r": "Athènes !",
+   "voice_r": "C'est Athènes !",
    "source": "",
    "level": "MOYEN"
   },
@@ -131,7 +131,7 @@
    "short": "Sparte",
    "big": "B. SPARTE",
    "voice_q": "Quelle cité était célèbre pour ses guerriers ?",
-   "voice_r": "Sparte ! Bravo !",
+   "voice_r": "C'est Sparte ! Bravo !",
    "source": "",
    "level": "MOYEN"
   },
@@ -151,7 +151,7 @@
    "short": "Pythagore",
    "big": "A. PYTHAGORE",
    "voice_q": "Quel mathématicien grec a donné son nom à un théorème sur les triangles ?",
-   "voice_r": "Pythagore !",
+   "voice_r": "C'est Pythagore !",
    "source": "",
    "level": "DIFFICILE"
   },
@@ -171,7 +171,7 @@
    "short": "Homère",
    "big": "A. HOMÈRE",
    "voice_q": "Qui a écrit l'Iliade et l'Odyssée, selon la tradition ?",
-   "voice_r": "Homère !",
+   "voice_r": "C'est Homère !",
    "source": "",
    "level": "DIFFICILE"
   },
@@ -191,7 +191,7 @@
    "short": "Archimède",
    "big": "A. ARCHIMÈDE",
    "voice_q": "Qui aurait crié Eurêka dans son bain ?",
-   "voice_r": "Archimède !",
+   "voice_r": "C'est Archimède !",
    "source": "",
    "level": "EXTREME"
   },
@@ -211,7 +211,7 @@
    "short": "Hippocrate",
    "big": "B. HIPPOCRATE",
    "voice_q": "Quel médecin grec a donné son nom au serment des médecins ?",
-   "voice_r": "Hippocrate !",
+   "voice_r": "C'est Hippocrate !",
    "source": "",
    "level": "EXTREME"
   }

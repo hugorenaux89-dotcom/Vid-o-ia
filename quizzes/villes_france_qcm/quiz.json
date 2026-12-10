@@ -31,7 +31,7 @@
    "short": "Paris",
    "big": "B. PARIS",
    "voice_q": "Dans quelle ville se trouve la tour Eiffel ?",
-   "voice_r": "Paris ! Trop facile !",
+   "voice_r": "C'est Paris ! Trop facile !",
    "source": "",
    "level": "FACILE"
   },
@@ -51,7 +51,7 @@
    "short": "Marseille",
    "big": "A. MARSEILLE",
    "voice_q": "Quelle ville est le plus grand port de France sur la Méditerranée ?",
-   "voice_r": "Marseille !",
+   "voice_r": "C'est Marseille !",
    "source": "",
    "level": "FACILE"
   },
@@ -71,7 +71,7 @@
    "short": "Bordeaux",
    "big": "A. BORDEAUX",
    "voice_q": "Quelle ville est célèbre pour son vin et sa place de la Bourse ?",
-   "voice_r": "Bordeaux ! Bien joué !",
+   "voice_r": "C'est Bordeaux ! Bien joué !",
    "source": "",
    "level": "FACILE"
   },
@@ -91,7 +91,7 @@
    "short": "Lyon",
    "big": "A. LYON",
    "voice_q": "Quelle ville organise la fête des Lumières ?",
-   "voice_r": "Lyon !",
+   "voice_r": "C'est Lyon !",
    "source": "",
    "level": "MOYEN"
   },
@@ -111,7 +111,7 @@
    "short": "Toulouse",
    "big": "A. TOULOUSE",
    "voice_q": "Quelle ville est surnommée la ville rose ?",
-   "voice_r": "Toulouse !",
+   "voice_r": "C'est Toulouse !",
    "source": "",
    "level": "MOYEN"
   },
@@ -131,7 +131,7 @@
    "short": "Strasbourg",
    "big": "A. STRASBOURG",
    "voice_q": "Quelle ville accueille le Parlement européen ?",
-   "voice_r": "Strasbourg ! Bravo !",
+   "voice_r": "C'est Strasbourg ! Bravo !",
    "source": "",
    "level": "MOYEN"
   },
@@ -151,7 +151,7 @@
    "short": "Reims",
    "big": "A. REIMS",
    "voice_q": "Quelle ville est la capitale du champagne ?",
-   "voice_r": "Reims !",
+   "voice_r": "C'est Reims !",
    "source": "",
    "level": "DIFFICILE"
   },
@@ -171,7 +171,7 @@
    "short": "Nantes",
    "big": "A. NANTES",
    "voice_q": "Dans quelle ville se trouve le Grand Éléphant mécanique ?",
-   "voice_r": "Nantes !",
+   "voice_r": "C'est Nantes !",
    "source": "",
    "level": "DIFFICILE"
   },
@@ -211,7 +211,7 @@
    "short": "Marseille",
    "big": "B. MARSEILLE",
    "voice_q": "Quelle ville a le plus d'habitants après Paris ?",
-   "voice_r": "Marseille !",
+   "voice_r": "C'est Marseille !",
    "source": "",
    "level": "EXTREME"
   }

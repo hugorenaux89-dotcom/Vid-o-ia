@@ -91,7 +91,7 @@
    "short": "Cléopâtre",
    "big": "B. CLÉOPÂTRE",
    "voice_q": "Quelle reine d'Égypte est célèbre pour sa beauté ?",
-   "voice_r": "Cléopâtre !",
+   "voice_r": "C'est Cléopâtre !",
    "source": "",
    "level": "MOYEN"
   },
@@ -111,7 +111,7 @@
    "short": "Marie-Antoinet",
    "big": "A. MARIE-ANTOINETTE",
    "voice_q": "Quelle reine de France était autrichienne ?",
-   "voice_r": "Marie-Antoinette !",
+   "voice_r": "C'est Marie-Antoinette !",
    "source": "Anne d'Autriche était espagnole de naissance.",
    "level": "MOYEN"
   },
@@ -151,7 +151,7 @@
    "short": "Charlemagne",
    "big": "B. CHARLEMAGNE",
    "voice_q": "Qui a été sacré empereur en l'an huit cents ?",
-   "voice_r": "Charlemagne !",
+   "voice_r": "C'est Charlemagne !",
    "source": "",
    "level": "DIFFICILE"
   },
@@ -211,7 +211,7 @@
    "short": "Louis-Philippe",
    "big": "C. LOUIS-PHILIPPE",
    "voice_q": "Qui fut le dernier roi des Français ?",
-   "voice_r": "Louis-Philippe !",
+   "voice_r": "C'est Louis-Philippe !",
    "source": "1830-1848.",
    "level": "EXTREME"
   }

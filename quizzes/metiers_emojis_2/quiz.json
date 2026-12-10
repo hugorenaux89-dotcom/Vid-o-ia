@@ -22,7 +22,7 @@
    },
    "short": "Agriculteur",
    "big": "AGRICULTEUR",
-   "voice_r": "Agriculteur ! Trop facile !",
+   "voice_r": "C'est Agriculteur ! Trop facile !",
    "level": "FACILE",
    "source": ""
   },
@@ -33,7 +33,7 @@
    },
    "short": "Couturier",
    "big": "COUTURIER",
-   "voice_r": "Couturier !",
+   "voice_r": "C'est Couturier !",
    "voice_q": "Et celle-là ?",
    "level": "FACILE",
    "source": ""
@@ -45,7 +45,7 @@
    },
    "short": "Peintre",
    "big": "PEINTRE",
-   "voice_r": "Peintre ! Bien joué !",
+   "voice_r": "C'est Peintre ! Bien joué !",
    "voice_q": "Attention !",
    "level": "FACILE",
    "source": ""
@@ -57,7 +57,7 @@
    },
    "short": "Maçon",
    "big": "MAÇON",
-   "voice_r": "Maçon !",
+   "voice_r": "C'est Maçon !",
    "level": "MOYEN",
    "source": ""
   },
@@ -68,7 +68,7 @@
    },
    "short": "Journaliste",
    "big": "JOURNALISTE",
-   "voice_r": "Journaliste !",
+   "voice_r": "C'est Journaliste !",
    "voice_q": "Et maintenant ?",
    "level": "MOYEN",
    "source": ""
@@ -80,7 +80,7 @@
    },
    "short": "Fleuriste",
    "big": "FLEURISTE",
-   "voice_r": "Fleuriste ! Bravo !",
+   "voice_r": "C'est Fleuriste ! Bravo !",
    "voice_q": "Le suivant !",
    "level": "MOYEN",
    "source": ""
@@ -92,7 +92,7 @@
    },
    "short": "Réalisateur",
    "big": "RÉALISATEUR",
-   "voice_r": "Réalisateur !",
+   "voice_r": "C'est Réalisateur !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -103,7 +103,7 @@
    },
    "short": "Pêcheur",
    "big": "PÊCHEUR",
-   "voice_r": "Pêcheur !",
+   "voice_r": "C'est Pêcheur !",
    "voice_q": "Allez !",
    "level": "DIFFICILE",
    "source": ""
@@ -115,7 +115,7 @@
    },
    "short": "Astronaute",
    "big": "ASTRONAUTE",
-   "voice_r": "Astronaute !",
+   "voice_r": "C'est Astronaute !",
    "level": "EXTREME",
    "source": ""
   },
@@ -126,7 +126,7 @@
    },
    "short": "Musicien",
    "big": "MUSICIEN",
-   "voice_r": "Musicien !",
+   "voice_r": "C'est Musicien !",
    "level": "EXTREME",
    "source": "",
    "voice_q": "Le dernier !"

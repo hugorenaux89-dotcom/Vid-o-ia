@@ -22,7 +22,7 @@
    },
    "short": "Hôpital",
    "big": "HÔPITAL",
-   "voice_r": "L'hôpital ! Trop facile !",
+   "voice_r": "C'est l'hôpital ! Trop facile !",
    "level": "FACILE",
    "source": ""
   },
@@ -33,7 +33,7 @@
    },
    "short": "École",
    "big": "ÉCOLE",
-   "voice_r": "L'école !",
+   "voice_r": "C'est l'école !",
    "voice_q": "Et celle-là ?",
    "level": "FACILE",
    "source": ""
@@ -68,7 +68,7 @@
    },
    "short": "Aéroport",
    "big": "AÉROPORT",
-   "voice_r": "L'aéroport !",
+   "voice_r": "C'est l'aéroport !",
    "voice_q": "Et maintenant ?",
    "level": "MOYEN",
    "source": ""
@@ -103,7 +103,7 @@
    },
    "short": "Observatoire",
    "big": "OBSERVATOIRE",
-   "voice_r": "L'observatoire !",
+   "voice_r": "C'est l'observatoire !",
    "voice_q": "Et celle-là ?",
    "level": "DIFFICILE",
    "source": ""
@@ -126,7 +126,7 @@
    },
    "short": "Aquarium",
    "big": "AQUARIUM",
-   "voice_r": "L'aquarium !",
+   "voice_r": "C'est l'aquarium !",
    "level": "EXTREME",
    "source": "",
    "voice_q": "Le dernier !"
