@@ -32,7 +32,7 @@ qcm("pirates_qcm", "PIRATES", "🏴‍☠️", ["🏴‍☠️", "⚓", "🦜", 
 qcm("fetes_monde_qcm", "FÊTES DU MONDE", "🎉", ["🎉", "🎆", "🏮", "🎃", "🥳"], "10 FÊTES\nDU MONDE !",
     "Dix questions sur les fêtes du monde. C'est la fête !", [
     ("🎃", "Quelle fête se célèbre le trente et un octobre ?", ["Pâques", "Halloween", "Noël", "Carnaval"], 1, "Halloween", "Halloween !", ""),
-    ("🥚", "À quelle fête cache-t-on des œufs en chocolat ?", ["Pâques", "Noël", "Halloween", "Nouvel An"], 0, "Pâques", "Pâques !", ""),
+    ("🥚", "À quelle fête cache-t-on des œufs en chocolat ?", ["Pâques", "Noël", "Halloween", "Nouvel An"], 0, "Pâques", "C'est à Pâques, bien sûr !", ""),
     ("🇫🇷", "Que fête-t-on en France le quatorze juillet ?", ["La Toussaint", "La fête nationale", "L'Armistice", "La fête du travail"], 1, "Fête nationale", "La fête nationale !", ""),
     ("🏮", "Dans quel pays le Nouvel An lunaire est-il la plus grande fête ?", ["Japon", "Chine", "Brésil", "Inde"], 1, "Chine", "La Chine !", ""),
     ("🎭", "Quelle ville du Brésil est célèbre pour son carnaval ?", ["São Paulo", "Rio de Janeiro", "Brasília", "Salvador"], 1, "Rio", "Rio de Janeiro !", ""),
