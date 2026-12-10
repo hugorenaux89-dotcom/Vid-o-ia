@@ -113,11 +113,13 @@ class Story:
         extra = self.extra_glow(t, cam)
         if self.title_t is not None and t >= self.title_t:
             a = smooth(seg(t, self.title_t, self.title_t + 0.7))
-            text_layer_lines(timg, self.title_lines, 860, 128 if max(len(x) for x in self.title_lines) <= 12 else 100,
+            tsz = 128 if max(len(x) for x in self.title_lines) <= 12 else 100
+            sub_y = max(1080, 860 + tsz * 1.3 * (len(self.title_lines) - 1) / 2 + tsz / 2 + 75)
+            text_layer_lines(timg, self.title_lines, 860, tsz,
                              alpha=a, line_h=1.1)
             a2 = smooth(seg(t, self.title_t + 1.4, self.title_t + 2.1))
             if self.title_sub:
-                text_layer_lines(timg, [self.title_sub], 1080, 40, col=(190, 190, 190), weight="Medium", alpha=a2)
+                text_layer_lines(timg, [self.title_sub], sub_y, 40, col=(190, 190, 190), weight="Medium", alpha=a2)
             k = 1 - 0.75 * smooth(seg(t, self.title_t - 0.2, self.title_t + 0.8))
             fg = Image.eval(fg, lambda v: int(v * k))
             if extra is not None:
@@ -152,8 +154,8 @@ def render(story, out_path, jobs=None, seed=0):
     wav = os.path.join(tmp, "audio.wav")
     make_soundtrack(story, wav, seed)
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-           "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "9M",
-           "-bufsize", "18M", "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac",
+           "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-maxrate", "6M",
+           "-bufsize", "12M", "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac",
            "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart", out_path]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     with Pool(jobs or os.cpu_count(), initializer=_init, initargs=(story,)) as pool:

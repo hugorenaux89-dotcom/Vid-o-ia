@@ -82,3 +82,8 @@ add("poids_01_lache", Weight,
 from stories.variants import register  # noqa: E402
 
 register(add)
+
+# ------------------------------------------------------------------ PRODUCTION DE MASSE
+from stories import bank  # noqa: E402
+
+bank.register(add)
