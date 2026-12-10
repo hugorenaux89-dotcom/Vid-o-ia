@@ -271,7 +271,7 @@ def illu_barres(p, th):
         y = B - v / vmax * (B - T)
         for x in range(int(L), int(R), 40 * S):
             d.line([(x, y), (x + 22 * S, y)], fill=(200, 30, 60, 255), width=5 * S)
-        texte_c(d, (R, y - 30 * S), f"{lib} = {v}", pol("sans", 36 * S), (200, 30, 60, 255), ancre="rm")
+        texte_c(d, (L + 10 * S, y - 30 * S), f"{lib} = {v}", pol("sans", 36 * S), (200, 30, 60, 255), ancre="lm")
     for i, lib in enumerate(p.get("etiquettes", [])):
         texte_c(d, (L + pas * (i + 0.5), B + 45 * S), lib, pol("sansr", 32 * S), enc)
     return im.resize((w, h), Image.LANCZOS)
@@ -333,7 +333,7 @@ def calque_ecran(sc, th):
         coul = "#111111" if clair(acc) else "#ffffff"
         cont = None
     elif typ == "piege":
-        coul, cont = "#ffffff", "#c0392b"
+        coul, cont = ("#c0392b", "#ffffff") if clair(fond) else ("#ffffff", "#c0392b")
     elif typ == "titre":
         coul, cont = acc, "#000000"
     else:
@@ -390,7 +390,7 @@ def calque_st(mots, groupe, actif, acc):
         y = 60 + li * 100
         for i, lw in ligne:
             ff = fa if i == actif else f
-            coul = acc if i == actif else "#ffffff"
+            coul = "#ffe14d" if i == actif else "#ffffff"
             d.text((x, y), mots[i]["mot"], font=ff, fill=coul, stroke_width=8, stroke_fill="#000000")
             x += lw + esp
     _cache_st[k] = im
