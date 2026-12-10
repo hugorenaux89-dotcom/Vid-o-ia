@@ -603,8 +603,8 @@ def weight(t, p):
         ["COUPE", "LES", "CORDES."], "Ce qui te freine n'est pas toi."
 
 
-def register(add):
-    for t in THEMES:
+def register(add, themes=None):
+    for t in (themes or THEMES):
         k = t["key"]
         for p in "abc":
             c, ti, sub = miner(t, p)

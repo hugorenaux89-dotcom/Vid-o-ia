@@ -94,7 +94,15 @@ class Weight(Story):
             cv.rect_outline(bx - BAG_W / 2, 0, bx + BAG_W / 2, BAG_H + jig, (o, o, o), width=4)
             cv.rect_outline(bx - 18, BAG_H + jig, bx + 18, BAG_H + 16 + jig, (o, o, o), width=4)
             tc = int(235 * dim)
-            cv.text_world(bx, BAG_H / 2 + jig, lab, min(19, BAG_W * 0.92 / (0.66 * len(lab))), (tc, tc, tc), spacing=0.06)
+            lines = [lab]
+            if len(lab) > 13 and " " in lab:
+                sp = [q for q, ch in enumerate(lab) if ch == " "]
+                cp = min(sp, key=lambda q: abs(q - len(lab) / 2))
+                lines = [lab[:cp], lab[cp + 1:]]
+            sz = min(19, BAG_W * 0.92 / (0.66 * max(len(x) for x in lines)))
+            for j, ln in enumerate(lines):
+                yy = BAG_H / 2 + jig + (len(lines) - 1) * sz * 0.65 - j * sz * 1.3
+                cv.text_world(bx, yy, ln, sz, (tc, tc, tc), spacing=0.06)
             if not cut:
                 knot = (bx + BAG_W / 2 - 10, BAG_H - 10)
                 mid = ((knot[0] + hand[0]) / 2, (knot[1] + hand[1]) / 2 - (10 if t < self.stop_t else -25))

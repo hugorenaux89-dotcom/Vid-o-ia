@@ -87,3 +87,6 @@ register(add)
 from stories import bank  # noqa: E402
 
 bank.register(add)
+from stories.bank2 import THEMES2  # noqa: E402
+
+bank.register(add, THEMES2)
