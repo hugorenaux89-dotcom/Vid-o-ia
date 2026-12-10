@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🎬",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎬",
+   "🍿",
+   "🎥",
+   "🎞️",
+   "⭐"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLE CINÉMA !",
+ "accroche_voice": "Vrai ou faux, spécial cinéma. Moteur, action !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇷",
+    "text": "Le cinéma a été inventé en France par les frères Lumière.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le cinéma a été inventé en France par les frères Lumière.",
+   "voice_r": "Vrai ! En mille huit cent quatre-vingt-quinze !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍿",
+    "text": "Le pop-corn est vendu au cinéma depuis plus de cent ans.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le pop-corn est vendu au cinéma depuis plus de cent ans.",
+   "voice_r": "Faux ! Il s'est répandu dans les années trente !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎞️",
+    "text": "Les premiers films étaient muets.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les premiers films étaient muets.",
+   "voice_r": "Vrai ! Le son est arrivé vers mille neuf cent vingt-sept !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏆",
+    "text": "La récompense la plus célèbre du cinéma américain s'appelle l'Oscar.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La récompense la plus célèbre du cinéma américain s'appelle l'Oscar.",
+   "voice_r": "Vrai ! Une statuette dorée !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌴",
+    "text": "Le Festival de Cannes donne la Palme d'or.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le Festival de Cannes donne la Palme d'or.",
+   "voice_r": "Vrai ! La récompense suprême à Cannes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎥",
+    "text": "Un film est une suite d'images fixes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un film est une suite d'images fixes.",
+   "voice_r": "Vrai ! Vingt-quatre images par seconde !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇳",
+    "text": "L'Inde produit plus de films que n'importe quel autre pays.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'Inde produit plus de films que n'importe quel autre pays.",
+   "voice_r": "Vrai ! Grâce à Bollywood et ses voisins !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦖",
+    "text": "Les dinosaures des films sont toujours de vrais robots.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les dinosaures des films sont toujours de vrais robots.",
+   "voice_r": "Faux ! Ce sont souvent des images de synthèse !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎭",
+    "text": "Un cascadeur remplace parfois l'acteur dans les scènes dangereuses.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un cascadeur remplace parfois l'acteur dans les scènes dangereuses.",
+   "voice_r": "Vrai ! Pour éviter les blessures !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📽️",
+    "text": "La 3D au cinéma existe depuis les années cinquante.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La 3D au cinéma existe depuis les années cinquante.",
+   "voice_r": "Vrai ! Avec des lunettes bleues et rouges !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

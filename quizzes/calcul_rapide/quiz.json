@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL RAPIDE",
+ "logo": "⚡",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "⚡",
+   "🧮",
+   "🧠",
+   "➕",
+   "✖️"
+  ]
+ },
+ "accroche_screen": "10 CALCULS\nÉCLAIR !",
+ "accroche_voice": "Dix calculs éclair. Tu as cinq secondes à chaque fois !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "25 + 25 = ?",
+    "reveal_emoji": "✅",
+    "size": 110,
+    "reveal_text": "25 + 25 = 50"
+   },
+   "short": "50",
+   "big": "50",
+   "voice_q": "Vingt-cinq plus vingt-cinq ?",
+   "voice_r": "Ça fait cinquante ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "6 × 7 = ?",
+    "reveal_emoji": "✅",
+    "size": 110,
+    "reveal_text": "6 × 7 = 42"
+   },
+   "short": "42",
+   "big": "42",
+   "voice_q": "Six fois sept ?",
+   "voice_r": "Ça fait quarante-deux !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "100 − 37 = ?",
+    "reveal_emoji": "✅",
+    "size": 110,
+    "reveal_text": "100 − 37 = 63"
+   },
+   "short": "63",
+   "big": "63",
+   "voice_q": "Cent moins trente-sept ?",
+   "voice_r": "Ça fait soixante-trois ! Bien joué !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "12 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 110,
+    "reveal_text": "12 × 5 = 60"
+   },
+   "short": "60",
+   "big": "60",
+   "voice_q": "Douze fois cinq ?",
+   "voice_r": "Ça fait soixante !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "81 ÷ 9 = ?",
+    "reveal_emoji": "✅",
+    "size": 110,
+    "reveal_text": "81 ÷ 9 = 9"
+   },
+   "short": "9",
+   "big": "9",
+   "voice_q": "Quatre-vingt-un divisé par neuf ?",
+   "voice_r": "Ça fait neuf !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "15 × 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 110,
+    "reveal_text": "15 × 4 = 60"
+   },
+   "short": "60",
+   "big": "60",
+   "voice_q": "Quinze fois quatre ?",
+   "voice_r": "Ça fait soixante ! Bravo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "250 + 375 = ?",
+    "reveal_emoji": "✅",
+    "size": 110,
+    "reveal_text": "250 + 375 = 625"
+   },
+   "short": "625",
+   "big": "625",
+   "voice_q": "Deux cent cinquante plus trois cent soixante-quinze ?",
+   "voice_r": "Ça fait six cent vingt-cinq !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "13 × 13 = ?",
+    "reveal_emoji": "✅",
+    "size": 110,
+    "reveal_text": "13 × 13 = 169"
+   },
+   "short": "169",
+   "big": "169",
+   "voice_q": "Treize fois treize ?",
+   "voice_r": "Ça fait cent soixante-neuf !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1000 ÷ 8 = ?",
+    "reveal_emoji": "✅",
+    "size": 110,
+    "reveal_text": "1000 ÷ 8 = 125"
+   },
+   "short": "125",
+   "big": "125",
+   "voice_q": "Mille divisé par huit ?",
+   "voice_r": "Ça fait cent vingt-cinq !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "17 × 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 110,
+    "reveal_text": "17 × 6 = 102"
+   },
+   "short": "102",
+   "big": "102",
+   "voice_q": "Le dernier ! Dix-sept fois six ?",
+   "voice_r": "Ça fait cent deux !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

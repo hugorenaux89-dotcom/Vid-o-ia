@@ -1,0 +1,221 @@
+{
+ "title": "LA FERME",
+ "logo": "🐓",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐓",
+   "🐄",
+   "🐖",
+   "🐑",
+   "🚜"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LA FERME !",
+ "accroche_voice": "Dix questions sur les animaux de la ferme. Bottes aux pieds !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐄",
+    "prompt": "Quel animal nous donne la majorité du lait ?",
+    "options": [
+     "La chèvre",
+     "La vache",
+     "La brebis",
+     "La jument"
+    ],
+    "answer": 1
+   },
+   "short": "La vache",
+   "big": "B. LA VACHE",
+   "voice_q": "Quel animal nous donne la majorité du lait ?",
+   "voice_r": "C'est la vache ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐓",
+    "prompt": "Comment s'appelle le mâle de la poule ?",
+    "options": [
+     "Le coq",
+     "Le dindon",
+     "Le jars",
+     "Le canard"
+    ],
+    "answer": 0
+   },
+   "short": "Le coq",
+   "big": "A. LE COQ",
+   "voice_q": "Comment s'appelle le mâle de la poule ?",
+   "voice_r": "C'est le coq !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐖",
+    "prompt": "Comment s'appelle la femelle du cochon ?",
+    "options": [
+     "La truie",
+     "La laie",
+     "La jument",
+     "La génisse"
+    ],
+    "answer": 0
+   },
+   "short": "La truie",
+   "big": "A. LA TRUIE",
+   "voice_q": "Comment s'appelle la femelle du cochon ?",
+   "voice_r": "C'est la truie ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐑",
+    "prompt": "Que tond-on sur le mouton ?",
+    "options": [
+     "Sa corne",
+     "Sa laine",
+     "Ses sabots",
+     "Sa queue"
+    ],
+    "answer": 1
+   },
+   "short": "Sa laine",
+   "big": "B. SA LAINE",
+   "voice_q": "Que tond-on sur le mouton ?",
+   "voice_r": "On tond sa laine !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦆",
+    "prompt": "Comment s'appelle le mâle de l'oie ?",
+    "options": [
+     "Le jars",
+     "Le canard",
+     "Le dindon",
+     "Le coq"
+    ],
+    "answer": 0
+   },
+   "short": "Le jars",
+   "big": "A. LE JARS",
+   "voice_q": "Comment s'appelle le mâle de l'oie ?",
+   "voice_r": "C'est le jars !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐴",
+    "prompt": "Comment s'appelle la femelle du cheval ?",
+    "options": [
+     "La jument",
+     "L'ânesse",
+     "La pouliche",
+     "La truie"
+    ],
+    "answer": 0
+   },
+   "short": "La jument",
+   "big": "A. LA JUMENT",
+   "voice_q": "Comment s'appelle la femelle du cheval ?",
+   "voice_r": "C'est la jument ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥚",
+    "prompt": "Combien de jours met un œuf de poule pour éclore ?",
+    "options": [
+     "7 jours",
+     "21 jours",
+     "40 jours",
+     "60 jours"
+    ],
+    "answer": 1
+   },
+   "short": "21 jours",
+   "big": "B. 21 JOURS",
+   "voice_q": "Combien de jours met un œuf de poule pour éclore ?",
+   "voice_r": "Environ vingt et un jours !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐐",
+    "prompt": "Avec le lait de quel animal fait-on le crottin de Chavignol ?",
+    "options": [
+     "Vache",
+     "Chèvre",
+     "Brebis",
+     "Bufflonne"
+    ],
+    "answer": 1
+   },
+   "short": "Chèvre",
+   "big": "B. CHÈVRE",
+   "voice_q": "Avec le lait de quel animal fait-on le crottin de Chavignol ?",
+   "voice_r": "Avec du lait de chèvre !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐮",
+    "prompt": "Comment appelle-t-on une jeune vache qui n'a pas eu de veau ?",
+    "options": [
+     "Une génisse",
+     "Une taure",
+     "Une brebis",
+     "Une ânesse"
+    ],
+    "answer": 0
+   },
+   "short": "Génisse",
+   "big": "A. UNE GÉNISSE",
+   "voice_q": "Comment appelle-t-on une jeune vache qui n'a pas eu de veau ?",
+   "voice_r": "Une génisse !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐷",
+    "prompt": "Le cochon se roule dans la boue pour...",
+    "options": [
+     "S'amuser",
+     "Se rafraîchir",
+     "Se nourrir",
+     "Dormir"
+    ],
+    "answer": 1
+   },
+   "short": "Se rafraîchir",
+   "big": "B. SE RAFRAÎCHIR",
+   "voice_q": "Le cochon se roule dans la boue pour...",
+   "voice_r": "Pour se rafraîchir, il ne transpire presque pas !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
