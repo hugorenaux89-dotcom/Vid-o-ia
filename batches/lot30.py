@@ -25,7 +25,7 @@ txt("couleurs_melanges", "MÉLANGE DE COULEURS", "🎨", ["🎨", "🖌️", "�
     ("🟦 + ⬜", "Bleu plus blanc ?", "💧", "Bleu clair", "BLEU CLAIR", "Bleu clair !", "Bleu + Blanc = Bleu clair"),
     ("🟧 + ⬛", "Orange plus noir ?", "🟫", "Marron", "MARRON", "Marron !", "Orange + Noir = Marron"),
     ("🟥 + 🟩", "Rouge plus vert ?", "🟫", "Marron", "MARRON", "Marron ! Des couleurs complémentaires !", "Rouge + Vert = Marron"),
-    ("🟨 + ⬜", "Jaune plus blanc ?", "🟨", "Jaune pâle", "JAUNE PÂLE", "Jaune pâle !", "Jaune + Blanc = Jaune pâle"),
+    ("🟨 + ⬜", "Jaune plus blanc ?", "🟨", "Jaune pâle", "JAUNE PÂLE", "Ça donne un jaune tout pâle, presque crème !", "Jaune + Blanc = Jaune pâle"),
     ("🟦 + 🟨 + 🟥", "Le dernier ! Les trois couleurs primaires ?", "🟫", "Marron", "MARRON", "Un marron foncé, presque noir !", "Les 3 primaires = Marron foncé"),
 ], size=110)
 
