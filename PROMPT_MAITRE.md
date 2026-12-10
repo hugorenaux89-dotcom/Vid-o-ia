@@ -39,14 +39,14 @@ Respecte cette ossature, mais habille-la selon le FORMAT imposé (le format chan
 3. CŒUR DE LA NOTION (10 s à ~60 %) — l'explication, découpée en 2 à 4 étapes courtes. Au moins UN exemple concret et UNE analogie tirée de la vie quotidienne d'un ado.
 4. LE PIÈGE (~60 à 75 %) — l'erreur la plus fréquente des élèves sur ce sujet, et comment l'éviter.
 5. MINI-QUIZ (~75 à 90 %) — une question type examen. Affiche « Mets pause et réponds ! », laisse 3 secondes, puis donne la correction.
-6. RÉCAP + APPEL À L'ACTION (dernières 10 s) — 3 points clés maximum, puis une invitation naturelle (s'abonner, commenter sa réponse au quiz, ou regarder la vidéo liée). Pas de supplication.
+6. RÉCAP + APPEL À L'ACTION (dernières 10 s) — 3 points clés maximum, puis termine UNIQUEMENT par : « Abonne-toi et like la vidéo pour ne pas rater les prochaines ! »
 
 === EXIGENCES DE QUALITÉ (pour la monétisation) ===
 - 100 % original : n'utilise aucune phrase recopiée d'un manuel, d'un site ou d'une autre vidéo.
 - Exactitude absolue : chaque date, formule, définition et chiffre doit être correct et conforme au programme officiel français en vigueur. Si un point est discuté ou varie selon les programmes, dis-le.
 - Valeur ajoutée humaine visible : un exemple inédit, une astuce mnémotechnique personnelle et un point de vue de prof.
 - Aucun contenu choquant, aucune insulte, aucun clickbait mensonger, aucune marque citée, aucune musique ou image protégée par droit d'auteur.
-- Pas de répétition de la même formule d'accroche ou de conclusion d'une vidéo à l'autre : varie le vocabulaire.
+- Pas de répétition de la même formule d'accroche d'une vidéo à l'autre (seule la phrase finale « Abonne-toi et like… » est identique) : varie le vocabulaire.
 
 === CE QUE TU DOIS ME RENDRE (dans cet ordre, avec ces titres) ===
 
@@ -70,7 +70,7 @@ Le même script condensé entre 65 et 90 secondes, accroche en moins de 2 second
 - Un prompt d'image en anglais pour la générer.
 
 ## 6. MÉTADONNÉES YOUTUBE
-- Description (150 à 250 mots) : résumé, chapitres horodatés, 3 points clés, appel à l'action. Ajoute à la fin : « Voix et/ou visuels créés avec l'aide d'outils d'IA. »
+- Description (150 à 250 mots) : résumé, chapitres horodatés, 3 points clés, puis « Abonne-toi et like la vidéo pour ne pas rater les prochaines ! ». Ajoute à la fin : « Voix et/ou visuels créés avec l'aide d'outils d'IA. »
 - 15 tags séparés par des virgules.
 - 3 hashtags.
 - Une idée de playlist dans laquelle ranger la vidéo.
