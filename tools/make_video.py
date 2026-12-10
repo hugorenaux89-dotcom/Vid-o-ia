@@ -19,7 +19,9 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VOICE = os.path.join(ROOT, "tools", "voices", "fr_FR-siwis-medium.onnx")
 OUT_DIR = os.path.join(ROOT, "videos")
-CHANNEL = "FIL D'HISTOIRE"
+CHANNEL = ""  # nom de chaîne : à remplir quand il sera choisi
+CTA = {"dit": "Abonne-toi pour voir les prochaines vidéos, et laisse un like si tu as appris quelque chose.",
+       "ecran": "Abonne-toi", "sous": "et like pour la suite !"}
 W, H = 1080, 1920
 FPS = 30
 FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
@@ -96,8 +98,9 @@ def scene_image(spec, seg, idx, total, path):
     img = background(theme, idx)
     d = ImageDraw.Draw(img, "RGBA")
     # En-tête
-    d.text((60, 90), CHANNEL, font=ImageFont.truetype(FONT_BOLD, 38), fill=accent)
-    d.text((60, 145), spec["serie"].upper(), font=ImageFont.truetype(FONT_REG, 30),
+    if CHANNEL:
+        d.text((60, 90), CHANNEL, font=ImageFont.truetype(FONT_BOLD, 38), fill=accent)
+    d.text((60, 145 if CHANNEL else 100), spec["serie"].upper(), font=ImageFont.truetype(FONT_REG, 30),
            fill=(255, 255, 255, 170))
     # Grand visuel (date, chiffre, mot-clé)
     big = seg.get("ecran", "")
@@ -137,7 +140,7 @@ def build(json_path):
     spec = json.load(open(json_path, encoding="utf-8"))
     os.makedirs(OUT_DIR, exist_ok=True)
     out = os.path.join(OUT_DIR, f"{spec['id']:03d}_{spec['slug']}.mp4")
-    segs = spec["segments"]
+    segs = spec["segments"] + [CTA]  # appel à l'abonnement ajouté à chaque vidéo
     with tempfile.TemporaryDirectory() as tmp:
         clips = []
         for i, seg in enumerate(segs):

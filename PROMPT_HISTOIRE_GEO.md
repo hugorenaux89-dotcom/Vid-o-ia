@@ -25,7 +25,7 @@ jamais moins de 65 s), captivantes, exactes et assez originales pour être
 =====================================================================
 1. IDENTITÉ DE LA CHAÎNE
 =====================================================================
-- Nom de travail : [NOM DE LA CHAÎNE — à remplir]
+- Nom de la chaîne : pas encore choisi (n'en invente pas, ne l'écris pas)
 - Public : 16-45 ans, curieux, francophone, pas spécialiste.
 - Promesse : « Chaque jour, une histoire vraie ou un lieu du monde que tu
   ne regarderas plus jamais pareil. »
@@ -81,6 +81,9 @@ Structure obligatoire :
   [55-75 s] RÉVÉLATION / CHUTE : le fait le plus surprenant, gardé pour la fin.
   [75-90 s] CONCLUSION : lien avec aujourd'hui + phrase-signature +
             question ouverte au public.
+  [fin]     APPEL À L'ACTION (obligatoire, toutes les vidéos) :
+            « Abonne-toi pour voir les prochaines vidéos, et laisse un like
+            si tu as appris quelque chose. »
 
 Rétention : phrases courtes, verbes d'action, chiffres concrets, pas de
 liste sèche de dates. Boucle possible : la dernière phrase peut faire
