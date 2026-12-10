@@ -11,7 +11,7 @@ txt("chiffres_romains", "CHIFFRES ROMAINS", "🏛️", ["🏛️", "📜", "🔢
     ("L", "Une seule lettre !", "✅", "50", "50", "Cinquante !", "L = 50"),
     ("XL", "Et celui-ci ?", "✅", "40", "40", "Quarante !", "XL = 40"),
     ("C", "Facile ou pas ?", "✅", "100", "100", "Cent !", "C = 100"),
-    ("MD", "Ça se corse !", "✅", "1500", "1500", "Mille cinq cents !", "MD = 1500"),
+    ("MD", "Ça se corse !", "✅", "1500", "1500", "M, c'est mille, et D, cinq cents. Ça fait mille cinq cents !", "MD = 1500"),
     ("MCMXC", "Le dernier ! Celui-là est terrible !", "✅", "1990", "1990", "Mille neuf cent quatre-vingt-dix !", "MCMXC = 1990"),
 ], size=150)
 
