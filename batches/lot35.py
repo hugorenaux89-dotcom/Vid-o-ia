@@ -17,16 +17,16 @@ qcm("geometrie_qcm", "GÉOMÉTRIE", "📐", ["📐", "🔺", "⭕", "🟦", "�
 
 vf("jeux_video_vf", "VRAI OU FAUX", "🎮", ["🎮", "🕹️", "👾", "🏆", "💾"], "VRAI OU FAUX :\nLES JEUX VIDÉO !",
    "Vrai ou faux, spécial jeux vidéo. Appuie sur start !", [
-    ("🕹️", "Les premiers jeux vidéo datent des années cinquante.", True, "Vrai ! Dès la fin des années cinquante !", ""),
-    ("🏓", "L'un des premiers jeux d'arcade célèbres imitait le tennis de table.", True, "Vrai ! Un simple jeu de raquettes !", ""),
-    ("🏆", "Il existe des compétitions de jeux vidéo avec des millions de dollars à gagner.", True, "Vrai ! C'est l'e-sport !", ""),
-    ("👀", "Jouer aux jeux vidéo rend forcément aveugle.", False, "Faux ! Mais il faut faire des pauses pour les yeux !", ""),
-    ("🎮", "La manette a été inventée avant le jeu vidéo.", False, "Faux ! Elle est arrivée avec les consoles !", ""),
-    ("💾", "Les anciennes cartouches de jeu ne contenaient presque pas de mémoire.", True, "Vrai ! Quelques kilo-octets seulement !", ""),
-    ("🧠", "Certains jeux vidéo peuvent améliorer les réflexes.", True, "Vrai ! Selon plusieurs études !", ""),
-    ("🇯🇵", "Le Japon est un grand pays du jeu vidéo.", True, "Vrai ! De nombreuses consoles y sont nées !", ""),
-    ("📱", "Aujourd'hui, la majorité des joueurs jouent sur téléphone.", True, "Vrai ! Le mobile est numéro un !", ""),
-    ("👾", "Le mot pixel vient de l'anglais picture element.", True, "Vrai ! Élément d'image !", ""),
+    ("🕹️", "Les premiers jeux vidéo datent des années cinquante.", True, "Dès la fin des années cinquante !", ""),
+    ("🏓", "L'un des premiers jeux d'arcade célèbres imitait le tennis de table.", True, "Un simple jeu de raquettes !", ""),
+    ("🏆", "Il existe des compétitions de jeux vidéo avec des millions de dollars à gagner.", True, "C'est l'e-sport !", ""),
+    ("👀", "Jouer aux jeux vidéo rend forcément aveugle.", False, "Mais il faut faire des pauses pour les yeux !", ""),
+    ("🎮", "La manette a été inventée avant le jeu vidéo.", False, "Elle est arrivée avec les consoles !", ""),
+    ("💾", "Les anciennes cartouches de jeu ne contenaient presque pas de mémoire.", True, "Quelques kilo-octets seulement !", ""),
+    ("🧠", "Certains jeux vidéo peuvent améliorer les réflexes.", True, "Selon plusieurs études !", ""),
+    ("🇯🇵", "Le Japon est un grand pays du jeu vidéo.", True, "De nombreuses consoles y sont nées !", ""),
+    ("📱", "Aujourd'hui, la majorité des joueurs jouent sur téléphone.", True, "Le mobile est numéro un !", ""),
+    ("👾", "Le mot pixel vient de l'anglais picture element.", True, "Élément d'image !", ""),
 ])
 
 qcm("ecole_qcm", "SPÉCIAL ÉCOLE", "🏫", ["🏫", "✏️", "📚", "🎒", "📏"], "T'AS BIEN SUIVI\nÀ L'ÉCOLE ?",

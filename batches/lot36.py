@@ -17,16 +17,16 @@ qcm("dinosaures_qcm", "DINOSAURES", "🦖", ["🦖", "🦕", "🌋", "🦴", "�
 
 vf("corps_animaux_vf", "VRAI OU FAUX", "🐾", ["🐾", "🦒", "🐘", "🦈", "🐌"], "VRAI OU FAUX :\nLE CORPS DES ANIMAUX !",
    "Vrai ou faux, le corps étonnant des animaux. C'est parti !", [
-    ("🦒", "La girafe a autant de vertèbres dans le cou que l'humain.", True, "Vrai ! Sept vertèbres, mais énormes !", ""),
-    ("🐘", "L'éléphant peut sauter.", False, "Faux ! Il est trop lourd pour décoller du sol !", ""),
-    ("🐌", "L'escargot a des milliers de dents.", True, "Vrai ! Des milliers de minuscules dents !", ""),
-    ("🦈", "Les requins ont des os.", False, "Faux ! Leur squelette est en cartilage !", ""),
-    ("🐄", "La vache a quatre estomacs.", True, "Vrai ! Enfin, un estomac en quatre parties !", ""),
-    ("🦉", "La chouette peut tourner la tête à presque trois quarts de tour.", True, "Vrai ! Jusqu'à deux cent soixante-dix degrés !", ""),
-    ("🐟", "Les poissons n'ont pas de langue.", False, "Faux ! Beaucoup en ont une !", ""),
-    ("🦩", "Le flamant rose naît rose.", False, "Faux ! Il naît gris, c'est son alimentation qui le rend rose !", ""),
-    ("🐙", "La pieuvre a le sang bleu.", True, "Vrai ! À cause du cuivre !", ""),
-    ("🦘", "Le kangourou ne peut pas marcher à reculons facilement.", True, "Vrai ! Sa queue et ses pattes l'en empêchent !", ""),
+    ("🦒", "La girafe a autant de vertèbres dans le cou que l'humain.", True, "Sept vertèbres, mais énormes !", ""),
+    ("🐘", "L'éléphant peut sauter.", False, "Il est trop lourd pour décoller du sol !", ""),
+    ("🐌", "L'escargot a des milliers de dents.", True, "Des milliers de minuscules dents !", ""),
+    ("🦈", "Les requins ont des os.", False, "Leur squelette est en cartilage !", ""),
+    ("🐄", "La vache a quatre estomacs.", True, "Enfin, un estomac en quatre parties !", ""),
+    ("🦉", "La chouette peut tourner la tête à presque trois quarts de tour.", True, "Jusqu'à deux cent soixante-dix degrés !", ""),
+    ("🐟", "Les poissons n'ont pas de langue.", False, "Beaucoup en ont une !", ""),
+    ("🦩", "Le flamant rose naît rose.", False, "Il naît gris, c'est son alimentation qui le rend rose !", ""),
+    ("🐙", "La pieuvre a le sang bleu.", True, "À cause du cuivre !", ""),
+    ("🦘", "Le kangourou ne peut pas marcher à reculons facilement.", True, "Sa queue et ses pattes l'en empêchent !", ""),
 ])
 
 emo("vacances_emojis", "VACANCES EN EMOJIS", "🏖️", ["🏖️", "⛱️", "✈️", "🏔️", "🧳"], "10 MOTS DE VACANCES\nEN EMOJIS !",
