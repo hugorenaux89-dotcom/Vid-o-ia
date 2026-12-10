@@ -1,0 +1,157 @@
+{
+  "numero": 24,
+  "matiere": "Physique-Chimie",
+  "niveau": "Brevet",
+  "notion": "Vitesse et mouvement",
+  "format": "Méthode en 3 étapes",
+  "accroche": "Situation d'examen",
+  "ambiance": "Carnet dessiné à la main",
+  "miniature": "1 h 30 ≠ 1,30 h",
+  "titres": [
+    "Calculer une vitesse : méthode en 3 étapes (Brevet)",
+    "1 h 30 = 1,30 h ? Le piège du Brevet",
+    "Vitesse et mouvement : l'exercice type corrigé"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "45 km en 1 h 30 ?",
+      "voix": "Sujet du Brevet : un cycliste parcourt quarante-cinq kilomètres en une heure trente. Quelle est sa vitesse moyenne ? Méthode en trois étapes.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🚴 📝"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "v = d ÷ t",
+      "voix": "La formule : la vitesse, c'est la distance divisée par la durée.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✏️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 1 : repérer d et t",
+      "voix": "Étape un : repérer la distance et la durée. Ici, d égale quarante-cinq kilomètres, t égale une heure trente.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔍"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "1 h 30 ≠ 1,30 h",
+      "voix": "Étape deux, convertir. Et voici le piège : une heure trente, ce n'est pas un virgule trente heure ! Trente minutes, c'est une demi-heure.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️ ⏰"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "1 h 30 = 1,5 h",
+      "voix": "Donc une heure trente égale un virgule cinq heure.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🕐"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "v = 45 ÷ 1,5 = 30 km/h",
+      "voix": "Étape trois, calculer : quarante-cinq divisé par un virgule cinq, trente kilomètres par heure.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🚴"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "km/h ÷ 3,6 = m/s",
+      "voix": "Bonus : pour passer des kilomètres par heure aux mètres par seconde, on divise par trois virgule six. Trente-six kilomètres par heure, c'est dix mètres par seconde.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔄"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Uniforme, accéléré, ralenti",
+      "voix": "Le mouvement est uniforme si la vitesse est constante, accéléré si elle augmente, ralenti si elle diminue.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏎️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : 100 m en 10 s. En km/h ?",
+      "voix": "À toi. Un sprinteur court cent mètres en dix secondes. Sa vitesse moyenne en kilomètres par heure ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏃 🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "10 m/s × 3,6 = 36 km/h",
+      "voix": "Cent divisé par dix : dix mètres par seconde. Fois trois virgule six : trente-six kilomètres par heure.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "v = d ÷ t",
+        "Convertir : 1 h 30 = 1,5 h",
+        "m/s × 3,6 = km/h"
+      ],
+      "voix": "Retiens : v égale d sur t. Convertis les durées en heures décimales. Et mètres par seconde fois trois virgule six, kilomètres par heure."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Calculer une vitesse moyenne en 3 étapes, avec le piège des durées (1 h 30 = 1,5 h) et la conversion km/h ↔ m/s.\n\nÀ retenir :\n1. v = d ÷ t.\n2. 1 h 30 = 1,5 h (et non 1,30 h).\n3. Pour passer de m/s à km/h, on multiplie par 3,6.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "vitesse",
+    "vitesse moyenne",
+    "calculer une vitesse",
+    "conversion km/h m/s",
+    "mouvement",
+    "physique chimie",
+    "brevet physique",
+    "révision brevet",
+    "physique 4e",
+    "physique 3e",
+    "exercice corrigé",
+    "cours physique",
+    "brevet 2027",
+    "méthode brevet",
+    "réviser la physique"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#PhysiqueChimie",
+    "#Révision"
+  ],
+  "commentaire": "Quiz : 100 m en 10 s, ça fait combien en km/h ?",
+  "verification": [
+    "45 ÷ 1,5 = 30 km/h ; 36 km/h = 10 m/s ; 10 m/s = 36 km/h."
+  ]
+}

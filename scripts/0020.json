@@ -1,0 +1,157 @@
+{
+  "numero": 20,
+  "matiere": "Maths",
+  "niveau": "Bac",
+  "notion": "Probabilités conditionnelles",
+  "format": "Défi chrono",
+  "accroche": "Mythe à casser",
+  "ambiance": "Papier découpé",
+  "miniature": "P(A|B) ≠ P(B|A)",
+  "titres": [
+    "Probabilités conditionnelles : le mythe à casser (Bac)",
+    "P(A sachant B) en 60 secondes chrono",
+    "Arbre de probabilités : la méthode express"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "P(A|B) = P(B|A) ?",
+      "voix": "Mythe à casser : la probabilité de A sachant B, c'est la même que celle de B sachant A. C'est faux ! Défi : comprendre pourquoi en une minute.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Exemple : pluie et parapluie",
+      "voix": "Sachant qu'il pleut, la probabilité de voir un parapluie est très forte. Mais sachant que tu vois un parapluie, il ne pleut pas forcément : il peut faire soleil.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌧️ ☂️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "P_B(A) = P(A ∩ B) ÷ P(B)",
+      "voix": "La formule : la probabilité de A sachant B, c'est la probabilité de A et B, divisée par la probabilité de B.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✏️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "L'arbre : on multiplie les branches",
+      "voix": "En pratique, on utilise un arbre. Règle un : pour un chemin, on multiplie les probabilités sur les branches.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌳"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "P(A ∩ B) = 0,4 × 0,5 = 0,2",
+      "voix": "Exemple : P de A vaut zéro virgule quatre, et P de B sachant A vaut zéro virgule cinq. Alors P de A et B, c'est zéro virgule quatre fois zéro virgule cinq, zéro virgule deux.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✖️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "P(B) = P(A ∩ B) + P(Ā ∩ B)",
+      "voix": "Règle deux, les probabilités totales : pour trouver P de B, on additionne tous les chemins qui mènent à B.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "➕"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Branches d'un nœud : somme = 1",
+      "voix": "Règle trois : les probabilités des branches qui partent d'un même nœud font toujours un au total.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "1️⃣"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Test positif ≠ forcément malade",
+      "voix": "Le piège, dans la vraie vie : un test fiable positif ne veut pas dire qu'on est forcément malade. Probabilité d'être malade sachant positif, et positif sachant malade, sont différentes.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️ 🧪"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : P(A) = 0,3 · P_A(B) = 0,6",
+      "voix": "À toi. P de A vaut zéro virgule trois, P de B sachant A vaut zéro virgule six. Combien vaut P de A et B ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "0,3 × 0,6 = 0,18",
+      "voix": "On multiplie le long du chemin : zéro virgule trois fois zéro virgule six, zéro virgule dix-huit.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "P_B(A) = P(A ∩ B) ÷ P(B)",
+        "Arbre : on multiplie sur un chemin",
+        "Probabilités totales : on additionne les chemins"
+      ],
+      "voix": "Retiens : A sachant B, c'est A et B divisé par B. Dans un arbre, on multiplie sur un chemin, et on additionne les chemins."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Les probabilités conditionnelles au Bac : on casse le mythe P(A|B) = P(B|A), puis on maîtrise l'arbre et les probabilités totales.\n\nÀ retenir :\n1. P_B(A) = P(A ∩ B) ÷ P(B).\n2. Sur un arbre, on multiplie les probabilités d'un chemin.\n3. Probabilités totales : on additionne les chemins menant à l'événement.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "probabilités conditionnelles",
+    "arbre de probabilités",
+    "probabilités totales",
+    "p sachant",
+    "bac maths",
+    "spé maths",
+    "maths première",
+    "maths terminale",
+    "révision bac",
+    "intersection",
+    "cours maths",
+    "bac 2027",
+    "défi maths",
+    "réviser les maths",
+    "probabilités bac"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Maths",
+    "#Probabilités"
+  ],
+  "commentaire": "Quiz : P(A ∩ B) avec 0,3 et 0,6 ?",
+  "verification": [
+    "0,4 × 0,5 = 0,2 ; 0,3 × 0,6 = 0,18. Exemple du test médical : qualitatif, sans chiffres."
+  ]
+}

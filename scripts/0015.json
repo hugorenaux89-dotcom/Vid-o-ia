@@ -1,0 +1,166 @@
+{
+  "numero": 15,
+  "matiere": "Maths",
+  "niveau": "Bac",
+  "notion": "Raisonnement par récurrence",
+  "format": "Histoire / storytelling",
+  "accroche": "Erreur que beaucoup d'élèves font",
+  "ambiance": "Bureau d'étudiant vu de haut",
+  "miniature": "LA RÉCURRENCE = DOMINOS",
+  "titres": [
+    "Raisonnement par récurrence : l'histoire des dominos (Bac)",
+    "Récurrence : l'étape que tout le monde oublie",
+    "Comprendre la récurrence en 2 minutes"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Sami a oublié une étape",
+      "voix": "Sami rend sa copie de Bac, fier de sa récurrence. Mais il a oublié une étape, et toute sa démonstration s'effondre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "😰 📝"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Sami est fictif, l'erreur est réelle",
+      "voix": "Sami n'existe pas. Mais son erreur, beaucoup d'élèves la font. On va la comprendre avec des dominos.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👦"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Une file de dominos infinie",
+      "voix": "Imagine une file infinie de dominos. Pour être sûr qu'ils tombent tous, il faut deux choses.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🃏 🃏 🃏"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1. Initialisation",
+      "voix": "Un : le premier domino tombe. C'est l'initialisation. On vérifie la propriété pour le premier rang.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👉"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2. Hérédité",
+      "voix": "Deux : si un domino tombe, il fait tomber le suivant. C'est l'hérédité. On suppose la propriété vraie au rang n, et on la prouve au rang n plus un.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔗"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Pour tout n ≥ 0 : 2ⁿ ≥ n + 1",
+      "voix": "Exemple. Montrons que pour tout entier n positif, deux puissance n est supérieur ou égal à n plus un.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✏️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "n = 0 : 2⁰ = 1 ≥ 1",
+      "voix": "Initialisation. Pour n égal zéro, deux puissance zéro vaut un, et un est bien supérieur ou égal à un.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "2ⁿ⁺¹ = 2 × 2ⁿ ≥ 2n + 2 ≥ n + 2",
+      "voix": "Hérédité. On suppose deux puissance n supérieur ou égal à n plus un. Alors deux puissance n plus un égale deux fois deux puissance n, supérieur ou égal à deux n plus deux, lui-même supérieur ou égal à n plus deux.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔗"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Sans initialisation, rien ne tombe",
+      "voix": "L'erreur de Sami : il n'a pas fait l'initialisation. Sans premier domino qui tombe, l'hérédité ne sert à rien. Rien ne tombe.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : quelle étape = 1er domino ?",
+      "voix": "À toi. Quelle étape correspond au premier domino qui tombe ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "titre",
+      "ecran": "L'initialisation",
+      "voix": "L'initialisation ! Sans elle, la récurrence est fausse, même si l'hérédité est parfaite.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Initialisation : le 1er domino",
+        "Hérédité : rang n ⇒ rang n + 1",
+        "Conclusion : vrai pour tout n"
+      ],
+      "voix": "Retiens les trois étapes : initialisation, hérédité, conclusion. Et n'oublie jamais le premier domino."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Le raisonnement par récurrence expliqué avec des dominos, et l'erreur de Sami (personnage fictif) : oublier l'initialisation.\n\nÀ retenir :\n1. Initialisation : on vérifie la propriété au premier rang.\n2. Hérédité : si elle est vraie au rang n, elle l'est au rang n + 1.\n3. Conclusion : elle est vraie pour tout n.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "récurrence",
+    "raisonnement par récurrence",
+    "initialisation",
+    "hérédité",
+    "bac maths",
+    "spé maths",
+    "maths terminale",
+    "révision bac",
+    "démonstration",
+    "suites",
+    "cours maths",
+    "bac 2027",
+    "méthode bac",
+    "réviser les maths",
+    "dominos récurrence"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Maths",
+    "#Récurrence"
+  ],
+  "commentaire": "Tu avais déjà oublié l'initialisation ?",
+  "verification": [
+    "2⁰ = 1 ≥ 1 ; 2 × 2ⁿ ≥ 2n + 2 ≥ n + 2 pour n ≥ 0."
+  ]
+}

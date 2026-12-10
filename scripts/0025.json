@@ -1,0 +1,166 @@
+{
+  "numero": 25,
+  "matiere": "Physique-Chimie",
+  "niveau": "Brevet",
+  "notion": "Atomes, molécules et ions",
+  "format": "Histoire / storytelling",
+  "accroche": "Erreur que beaucoup d'élèves font",
+  "ambiance": "Bureau d'étudiant vu de haut",
+  "miniature": "ION + = PERDU DES ÉLECTRONS",
+  "titres": [
+    "Atomes, molécules et ions : l'histoire d'Inès (Brevet)",
+    "Un ion positif a gagné des protons ? FAUX",
+    "Atome, molécule, ion : enfin la différence"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Na⁺ a gagné un proton ?",
+      "voix": "Inès est sûre d'elle : l'ion sodium est positif parce qu'il a gagné un proton. Beaucoup d'élèves le pensent. Et c'est faux.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🤔 ➕"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Inès est fictive, l'erreur est courante",
+      "voix": "Inès n'existe pas, mais son erreur est très courante. On reprend tout depuis le début.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👧"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Atome : noyau + électrons",
+      "voix": "Un atome, c'est un noyau, avec des protons positifs et des neutrons, entouré d'électrons négatifs.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚛️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Atome : nb protons = nb électrons",
+      "voix": "Un atome est électriquement neutre : il a autant de protons que d'électrons. Le fer, par exemple, a vingt-six protons et vingt-six électrons.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚖️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "H₂O : 2 H + 1 O",
+      "voix": "Une molécule, c'est un assemblage d'atomes. La molécule d'eau contient deux atomes d'hydrogène et un atome d'oxygène.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💧"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Ion : électrons gagnés ou perdus",
+      "voix": "Un ion, c'est un atome, ou un groupe d'atomes, qui a gagné ou perdu des électrons. Le noyau, lui, ne change jamais.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔋"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Na⁺ : 1 électron perdu",
+      "voix": "Retour à Inès. L'ion sodium est positif car il a perdu un électron. Il lui manque une charge négative.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "➖"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Cl⁻ : 1 électron gagné",
+      "voix": "À l'inverse, l'ion chlorure est négatif : il a gagné un électron.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "➕"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Positif = électrons perdus",
+      "voix": "Le piège : un ion positif a perdu des électrons, il n'a jamais gagné de protons. Les protons restent dans le noyau.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : Fe²⁺ a gagné ou perdu ?",
+      "voix": "À toi d'aider Inès. L'ion fer deux plus a-t-il gagné ou perdu des électrons ? Combien en a-t-il ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "Fe²⁺ : 2 perdus → 24 électrons",
+      "voix": "Il a perdu deux électrons. Vingt-six moins deux : il lui en reste vingt-quatre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Atome : neutre, autant de p⁺ que d'e⁻",
+        "Molécule : assemblage d'atomes",
+        "Ion + : électrons perdus · Ion − : gagnés"
+      ],
+      "voix": "Retiens : l'atome est neutre. La molécule est un assemblage d'atomes. Ion positif, électrons perdus. Ion négatif, électrons gagnés."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Atomes, molécules et ions expliqués avec l'histoire d'Inès (personnage fictif) et l'erreur la plus courante sur les ions.\n\nÀ retenir :\n1. Un atome est neutre : autant de protons que d'électrons.\n2. Une molécule est un assemblage d'atomes.\n3. Un ion positif a perdu des électrons ; un ion négatif en a gagné.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "atome",
+    "molécule",
+    "ion",
+    "électrons",
+    "protons",
+    "physique chimie",
+    "brevet physique",
+    "révision brevet",
+    "chimie 3e",
+    "chimie 4e",
+    "ion positif",
+    "cours chimie",
+    "brevet 2027",
+    "formule chimique",
+    "réviser la chimie"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#PhysiqueChimie",
+    "#Chimie"
+  ],
+  "commentaire": "Quiz : combien d'électrons pour Fe²⁺ ?",
+  "verification": [
+    "Fe : Z = 26 ; Fe²⁺ : 24 électrons ; Na⁺ et Cl⁻."
+  ]
+}

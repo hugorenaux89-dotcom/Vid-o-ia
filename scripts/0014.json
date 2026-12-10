@@ -1,0 +1,160 @@
+{
+  "numero": 14,
+  "matiere": "Maths",
+  "niveau": "Bac",
+  "notion": "Suites arithmétiques et géométriques",
+  "format": "Méthode en 3 étapes",
+  "accroche": "Situation d'examen",
+  "ambiance": "Carnet dessiné à la main",
+  "miniature": "SUITES EN 3 ÉTAPES",
+  "titres": [
+    "Suites arithmétiques et géométriques : méthode en 3 étapes (Bac)",
+    "Reconnaître une suite en 10 secondes",
+    "Suites : la formule explicite sans erreur"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "+2 % par an pendant 10 ans ?",
+      "voix": "Sujet de Bac : un abonnement augmente de deux pour cent par an. Combien coûtera-t-il dans dix ans ? Avec une méthode en trois étapes, c'est simple.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📝 📈"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 1 : quel type de suite ?",
+      "voix": "Étape un : reconnaître la suite. On regarde comment on passe d'un terme au suivant.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔍"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "On ajoute r → arithmétique",
+      "voix": "Si on ajoute toujours le même nombre r, c'est une suite arithmétique de raison r.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "➕"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "On multiplie par q → géométrique",
+      "voix": "Si on multiplie toujours par le même nombre q, c'est une suite géométrique de raison q. Augmenter de deux pour cent, c'est multiplier par un virgule zéro deux.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✖️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "uₙ = u₀ + n × r",
+      "voix": "Étape deux : la formule explicite. Pour une suite arithmétique, u indice n égale u zéro plus n fois r.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✏️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "vₙ = v₀ × qⁿ",
+      "voix": "Pour une suite géométrique, v indice n égale v zéro fois q puissance n.",
+      "illu": {
+        "type": "courbe",
+        "f": "2*3**x",
+        "xmin": 0,
+        "xmax": 4,
+        "nom": "géométrique"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "u₀ = 3, r = 4 → u₁₀ = 43",
+      "voix": "Étape trois : calculer. Si u zéro vaut trois et r vaut quatre, u dix égale trois plus dix fois quatre, quarante-trois.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧮"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Si on part de u₁ : uₙ = u₁ + (n − 1) r",
+      "voix": "Le piège : le premier terme. Si la suite commence à u un, la formule devient u un plus n moins un, fois r.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : u₀ = 5, r = −2. u₂₀ ?",
+      "voix": "À toi. u zéro vaut cinq, la raison vaut moins deux. Combien vaut u vingt ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "u₂₀ = 5 + 20 × (−2) = −35",
+      "voix": "Cinq plus vingt fois moins deux, cinq moins quarante, moins trente-cinq.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "+ r : arithmétique, uₙ = u₀ + nr",
+        "× q : géométrique, vₙ = v₀ × qⁿ",
+        "Attention au premier indice"
+      ],
+      "voix": "Retiens : on ajoute r, arithmétique. On multiplie par q, géométrique. Et regarde toujours à quel indice la suite commence."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Suites arithmétiques et géométriques en 3 étapes : reconnaître la suite, écrire la formule explicite, calculer.\n\nÀ retenir :\n1. Arithmétique : uₙ = u₀ + n × r.\n2. Géométrique : vₙ = v₀ × qⁿ.\n3. Si la suite commence à u₁ : uₙ = u₁ + (n − 1) r.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "suites",
+    "suite arithmétique",
+    "suite géométrique",
+    "formule explicite",
+    "raison d'une suite",
+    "bac maths",
+    "spé maths",
+    "maths première",
+    "révision bac",
+    "méthode bac",
+    "cours maths",
+    "bac 2027",
+    "exercice suites",
+    "réviser les maths",
+    "pourcentage suite"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Maths",
+    "#Suites"
+  ],
+  "commentaire": "Quiz : u₂₀ avec u₀ = 5 et r = −2 ?",
+  "verification": [
+    "u₁₀ = 3 + 40 = 43 ; u₂₀ = 5 − 40 = −35 ; +2 % ↔ × 1,02."
+  ]
+}

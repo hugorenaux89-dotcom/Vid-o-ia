@@ -1,0 +1,173 @@
+{
+  "numero": 16,
+  "matiere": "Maths",
+  "niveau": "Bac",
+  "notion": "Limites de fonctions",
+  "format": "Comparaison",
+  "accroche": "Si tu ne retiens qu'une chose",
+  "ambiance": "Infographie minimaliste",
+  "miniature": "LIMITES : LE PLUS FORT GAGNE",
+  "titres": [
+    "Limites de fonctions : la seule règle à retenir (Bac)",
+    "Limite en l'infini : le terme le plus fort gagne",
+    "Limites : en l'infini ou en zéro, quelle différence ?"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Le plus fort gagne",
+      "voix": "Si tu ne retiens qu'une chose sur les limites en l'infini : c'est toujours le terme le plus fort qui gagne.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💪"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Limite en +∞ vs limite en 0",
+      "voix": "Mais d'abord, comparons deux situations : chercher une limite quand x devient immense, et quand x se rapproche de zéro.",
+      "illu": {
+        "type": "vs",
+        "gauche": "♾️",
+        "droite": "0️⃣"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "lim 1/x = 0 en +∞",
+      "voix": "Prends un sur x. Quand x devient immense, un sur x devient minuscule. La limite en plus l'infini vaut zéro.",
+      "illu": {
+        "type": "courbe",
+        "f": "1/x",
+        "xmin": -4,
+        "xmax": 4,
+        "ymin": -5,
+        "ymax": 5,
+        "nom": "1/x"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "lim 1/x = +∞ en 0⁺",
+      "voix": "Mais quand x se rapproche de zéro par la droite, un sur x explose. La limite vaut plus l'infini.",
+      "illu": {
+        "type": "courbe",
+        "f": "1/x",
+        "xmin": -4,
+        "xmax": 4,
+        "ymin": -5,
+        "ymax": 5,
+        "nom": "1/x"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "3x² − 5x + 1 → +∞",
+      "voix": "Pour un polynôme en l'infini, le terme de plus haut degré gagne. Trois x carré écrase tout le reste : la limite vaut plus l'infini.",
+      "illu": {
+        "type": "courbe",
+        "f": "3*x**2-5*x+1",
+        "xmin": -2,
+        "xmax": 4
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "(2x² + 1) / (x² − 3) → 2",
+      "voix": "Pour un quotient, on garde les termes les plus forts en haut et en bas. Deux x carré sur x carré : la limite vaut deux.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "➗"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "eˣ / x → +∞",
+      "voix": "Et entre exponentielle et puissance de x, c'est toujours l'exponentielle qui gagne. Ce sont les croissances comparées.",
+      "illu": {
+        "type": "courbe",
+        "f": "exp(x)",
+        "xmin": -1,
+        "xmax": 3,
+        "nom": "exp"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "∞ − ∞ : forme indéterminée",
+      "voix": "Le piège : x carré moins x. Plus l'infini moins plus l'infini, ce n'est pas zéro ! C'est une forme indéterminée. On factorise par le terme le plus fort.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : (5x³ − x) / (2x³ + 7) en +∞",
+      "voix": "À toi. Quelle est la limite en plus l'infini de cinq x cube moins x, sur deux x cube plus sept ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "→ 5x³ / 2x³ = 5/2",
+      "voix": "On garde les termes les plus forts : cinq x cube sur deux x cube. La limite vaut cinq demis.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "En l'infini : le terme le plus fort gagne",
+        "1/x → 0 en +∞, → +∞ en 0⁺",
+        "∞ − ∞ et ∞/∞ : on factorise"
+      ],
+      "voix": "Retiens : en l'infini, le terme le plus fort gagne. Un sur x tend vers zéro en l'infini, vers l'infini en zéro. Et une forme indéterminée, on factorise."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Les limites de fonctions au Bac : en l'infini, en zéro, polynômes, quotients, croissances comparées et formes indéterminées.\n\nÀ retenir :\n1. En l'infini, le terme de plus haut degré l'emporte.\n2. lim 1/x = 0 en +∞ et +∞ en 0⁺.\n3. Devant une forme indéterminée, on factorise.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "limites",
+    "limite de fonction",
+    "forme indéterminée",
+    "croissances comparées",
+    "bac maths",
+    "spé maths",
+    "maths terminale",
+    "révision bac",
+    "limite en l'infini",
+    "asymptote",
+    "cours maths",
+    "bac 2027",
+    "méthode bac",
+    "réviser les maths",
+    "polynôme limite"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Maths",
+    "#Limites"
+  ],
+  "commentaire": "Quiz : la limite de (5x³ − x)/(2x³ + 7) ?",
+  "verification": [
+    "lim (2x²+1)/(x²−3) = 2 ; lim (5x³−x)/(2x³+7) = 5/2 ; lim eˣ/x = +∞."
+  ]
+}

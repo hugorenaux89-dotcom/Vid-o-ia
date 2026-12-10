@@ -1,0 +1,189 @@
+{
+  "numero": 11,
+  "matiere": "Maths",
+  "niveau": "Bac",
+  "notion": "Dérivée et tableau de variations",
+  "format": "Explication express",
+  "accroche": "Question choc",
+  "ambiance": "Tableau noir à la craie",
+  "miniature": "DÉRIVÉE → VARIATIONS",
+  "titres": [
+    "Dérivée et tableau de variations en 2 minutes (Bac)",
+    "Le signe de la dérivée : la seule chose à comprendre",
+    "Tableau de variations : la méthode express"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Une courbe sans la tracer ?",
+      "voix": "Et si tu pouvais savoir quand une courbe monte ou descend, sans jamais la tracer ? C'est exactement le rôle de la dérivée.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📈 🤯"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Signe de f' → sens de f",
+      "voix": "La règle d'or : si la dérivée est positive, la fonction est croissante. Si elle est négative, la fonction est décroissante.",
+      "illu": {
+        "type": "courbe",
+        "f": "x**2-4*x+1",
+        "xmin": -0.5,
+        "xmax": 4.5
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "f(x) = x² − 4x + 1",
+      "voix": "Exemple. f de x égale x carré moins quatre x plus un.",
+      "illu": {
+        "type": "courbe",
+        "f": "x**2-4*x+1",
+        "xmin": -0.5,
+        "xmax": 4.5,
+        "nom": "f"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "f'(x) = 2x − 4",
+      "voix": "Étape un : dériver. La dérivée de x carré, c'est deux x. Celle de moins quatre x, moins quatre. Celle de un, zéro. Donc f prime de x égale deux x moins quatre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✏️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "2x − 4 = 0 ⇔ x = 2",
+      "voix": "Étape deux : trouver où la dérivée s'annule. Deux x moins quatre égale zéro, donc x égale deux.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎯"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "x < 2 : f' < 0 · x > 2 : f' > 0",
+      "voix": "Étape trois : le signe. Avant deux, la dérivée est négative, f descend. Après deux, elle est positive, f monte.",
+      "illu": {
+        "type": "courbe",
+        "f": "x**2-4*x+1",
+        "xmin": -0.5,
+        "xmax": 4.5,
+        "points": [
+          [
+            2,
+            -3,
+            "x = 2"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Minimum : f(2) = −3",
+      "voix": "Le minimum est atteint en deux. f de deux égale quatre moins huit plus un, moins trois.",
+      "illu": {
+        "type": "courbe",
+        "f": "x**2-4*x+1",
+        "xmin": -0.5,
+        "xmax": 4.5,
+        "points": [
+          [
+            2,
+            -3,
+            "min : −3"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Signe de f' ≠ signe de f",
+      "voix": "Le piège : confondre le signe de f prime et le signe de f. Ici f est négative autour de deux, mais elle remonte quand même. Ce qui compte pour les variations, c'est f prime.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : g(x) = −x² + 6x",
+      "voix": "À toi. g de x égale moins x carré plus six x. Où g atteint-elle son maximum, et combien vaut-il ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "g'(x) = −2x + 6 → max g(3) = 9",
+      "voix": "g prime de x égale moins deux x plus six, qui s'annule en trois. g monte puis descend. Le maximum vaut g de trois, moins neuf plus dix-huit, neuf.",
+      "illu": {
+        "type": "courbe",
+        "f": "-x**2+6*x",
+        "xmin": -0.5,
+        "xmax": 6.5,
+        "points": [
+          [
+            3,
+            9,
+            "max : 9"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "f' > 0 : f croissante",
+        "f' < 0 : f décroissante",
+        "f' s'annule et change de signe : extremum"
+      ],
+      "voix": "Retiens : f prime positive, f croissante. f prime négative, f décroissante. Quand f prime s'annule en changeant de signe, il y a un extremum."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Dériver une fonction, étudier le signe de la dérivée et dresser le tableau de variations, sur un exemple corrigé.\n\nÀ retenir :\n1. f' > 0 ⇒ f croissante.\n2. f' < 0 ⇒ f décroissante.\n3. f' s'annule en changeant de signe ⇒ maximum ou minimum.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "dérivée",
+    "tableau de variations",
+    "signe de la dérivée",
+    "bac maths",
+    "spé maths",
+    "maths première",
+    "maths terminale",
+    "révision bac",
+    "fonction dérivée",
+    "extremum",
+    "cours maths",
+    "bac 2027",
+    "méthode bac",
+    "réviser les maths",
+    "étude de fonction"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Maths",
+    "#Dérivée"
+  ],
+  "commentaire": "Quiz : le maximum de g(x) = −x² + 6x ? Réponds !",
+  "verification": [
+    "f'(x) = 2x − 4 ; f(2) = −3 ; g'(x) = −2x + 6 ; g(3) = 9."
+  ]
+}

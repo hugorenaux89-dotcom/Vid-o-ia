@@ -1,0 +1,157 @@
+{
+  "numero": 7,
+  "matiere": "Maths",
+  "niveau": "Brevet",
+  "notion": "Proportionnalité et pourcentages",
+  "format": "Question d'examen corrigée",
+  "accroche": "Compte à rebours",
+  "ambiance": "Néon futuriste",
+  "miniature": "−25 % : COMBIEN ?",
+  "titres": [
+    "Pourcentages : l'exercice du Brevet corrigé en 1 minute",
+    "Proportionnalité et pourcentages : la méthode d'examen",
+    "Soldes à −25 % : calcule le prix en 10 secondes"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "10 secondes chrono",
+      "voix": "Dix secondes. C'est le temps qu'il te faudra pour calculer un prix soldé après cette vidéo. Compte à rebours lancé.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⏱️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Sujet : jean à 60 €, −25 %",
+      "voix": "Voici le sujet. Un jean coûte soixante euros. Il est soldé à moins vingt-cinq pour cent. Quel est son nouveau prix ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👖 🏷️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "25 % de 60 = 60 × 25 ÷ 100",
+      "voix": "Méthode un : calculer la réduction. Vingt-cinq pour cent de soixante, c'est soixante fois vingt-cinq, divisé par cent.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧮"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "= 15 € → 60 − 15 = 45 €",
+      "voix": "Ça fait quinze euros de réduction. Soixante moins quinze : le jean coûte quarante-cinq euros.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💶"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "60 × 0,75 = 45 €",
+      "voix": "Méthode deux, plus rapide : baisser de vingt-cinq pour cent, c'est garder soixante-quinze pour cent. Soixante fois zéro virgule soixante-quinze, quarante-cinq.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚡"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Proportionnalité : 3 cahiers = 4,50 €",
+      "voix": "Autre question classique. Trois cahiers coûtent quatre euros cinquante. Combien coûtent cinq cahiers ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📓"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "4,50 ÷ 3 = 1,50 → 5 × 1,50 = 7,50 €",
+      "voix": "On passe par l'unité : un cahier coûte un euro cinquante. Cinq cahiers coûtent donc sept euros cinquante.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📓 📓"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "+10 % puis −10 % ≠ prix de départ",
+      "voix": "Le piège de l'examen : augmenter de dix pour cent puis baisser de dix pour cent. Cent devient cent dix, puis quatre-vingt-dix-neuf. On ne revient pas à cent !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : 80 € augmenté de 10 %",
+      "voix": "À toi. Un article à quatre-vingts euros augmente de dix pour cent. Nouveau prix ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "80 × 1,10 = 88 €",
+      "voix": "Augmenter de dix pour cent, c'est multiplier par un virgule dix. Quatre-vingts fois un virgule dix : quatre-vingt-huit euros.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Baisse de t % : × (1 − t/100)",
+        "Hausse de t % : × (1 + t/100)",
+        "Proportionnalité : passer par l'unité"
+      ],
+      "voix": "Retiens : une baisse, on multiplie par un moins le taux. Une hausse, par un plus le taux. Et en proportionnalité, passe par l'unité."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Un exercice type Brevet sur les pourcentages et la proportionnalité, corrigé pas à pas, avec le coefficient multiplicateur.\n\nÀ retenir :\n1. Baisser de t %, c'est multiplier par (1 − t/100).\n2. Augmenter de t %, c'est multiplier par (1 + t/100).\n3. +10 % puis −10 % ne ramène pas au prix de départ.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "pourcentages",
+    "proportionnalité",
+    "coefficient multiplicateur",
+    "calculer une réduction",
+    "brevet maths",
+    "maths 4e",
+    "maths 3e",
+    "révision brevet",
+    "soldes pourcentage",
+    "produit en croix",
+    "cours maths",
+    "brevet 2027",
+    "exercice corrigé",
+    "maths facile",
+    "réviser les maths"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Maths",
+    "#Pourcentages"
+  ],
+  "commentaire": "Quiz : 80 € + 10 % = ? Réponds avant la correction !",
+  "verification": [
+    "60 × 0,75 = 45 ; 4,50 ÷ 3 × 5 = 7,50 ; 100 × 1,1 × 0,9 = 99 ; 80 × 1,1 = 88."
+  ]
+}

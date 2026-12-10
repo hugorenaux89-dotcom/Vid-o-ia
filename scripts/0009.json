@@ -1,0 +1,181 @@
+{
+  "numero": 9,
+  "matiere": "Maths",
+  "niveau": "Brevet",
+  "notion": "Probabilités simples",
+  "format": "Fiche flash",
+  "accroche": "Mini-histoire",
+  "ambiance": "Pixel art rétro",
+  "miniature": "PROBAS : LA FICHE",
+  "titres": [
+    "Probabilités : la fiche de révision en 2 minutes (Brevet)",
+    "Probabilités simples : tout comprendre avec un dé",
+    "Pile 3 fois de suite… face est plus probable ? NON"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Pile, pile, pile… et après ?",
+      "voix": "Tom lance une pièce. Pile. Pile. Encore pile. Il est sûr que le prochain sera face. Il a tort, et on va voir pourquoi.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🪙"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Fiche flash : les probabilités",
+      "voix": "On construit ensemble la fiche de révision des probabilités. Prends une feuille.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📝"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Probabilité : entre 0 et 1",
+      "voix": "Ligne un. Une probabilité est toujours comprise entre zéro et un. Zéro, c'est impossible. Un, c'est certain.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "0️⃣ 1️⃣"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "P = cas favorables ÷ cas possibles",
+      "voix": "Ligne deux. Quand les issues ont toutes la même chance, la probabilité, c'est le nombre de cas favorables divisé par le nombre de cas possibles.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎲"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "P(6) = 1/6",
+      "voix": "Exemple avec un dé équilibré. Six faces, une seule est un six. La probabilité d'obtenir six est un sixième.",
+      "illu": {
+        "type": "fractions",
+        "fractions": [
+          [
+            1,
+            6
+          ]
+        ],
+        "ops": []
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "P(pair) = 3/6 = 1/2",
+      "voix": "Obtenir un nombre pair : deux, quatre ou six. Trois cas sur six, donc un demi.",
+      "illu": {
+        "type": "fractions",
+        "fractions": [
+          [
+            3,
+            6
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "ops": [
+          "="
+        ]
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "P(non A) = 1 − P(A)",
+      "voix": "Ligne trois, l'événement contraire. La probabilité que A ne se réalise pas, c'est un moins la probabilité de A.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔄"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Le hasard n'a pas de mémoire",
+      "voix": "Retour à Tom. Chaque lancer est indépendant. Après trois piles, face a toujours une chance sur deux. Le hasard n'a pas de mémoire.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🪙 🧠"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : P(ne pas faire 6) ?",
+      "voix": "À toi. Avec un dé équilibré, quelle est la probabilité de ne pas obtenir six ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎲"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "1 − 1/6 = 5/6",
+      "voix": "Événement contraire : un moins un sixième, cinq sixièmes.",
+      "illu": {
+        "type": "fractions",
+        "fractions": [
+          [
+            5,
+            6
+          ]
+        ],
+        "ops": []
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Une probabilité est entre 0 et 1",
+        "Favorables ÷ possibles",
+        "Contraire : 1 − P(A)"
+      ],
+      "voix": "Ta fiche : une probabilité est entre zéro et un. Cas favorables sur cas possibles. Et l'événement contraire, un moins P de A."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La fiche flash des probabilités du Brevet : définition, calcul avec un dé, événement contraire, et pourquoi le hasard n'a pas de mémoire. Tom est un personnage fictif.\n\nÀ retenir :\n1. Une probabilité est comprise entre 0 et 1.\n2. P = cas favorables ÷ cas possibles (issues équiprobables).\n3. P(non A) = 1 − P(A).\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "probabilités",
+    "probabilité brevet",
+    "événement contraire",
+    "lancer de dé",
+    "pile ou face",
+    "brevet maths",
+    "maths 3e",
+    "révision brevet",
+    "fiche de révision",
+    "hasard",
+    "cours maths",
+    "brevet 2027",
+    "maths facile",
+    "réviser les maths",
+    "équiprobabilité"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Maths",
+    "#Probabilités"
+  ],
+  "commentaire": "Toi aussi tu pensais que face « devait » tomber ?",
+  "verification": [
+    "P(6) = 1/6 ; P(pair) = 1/2 ; P(non 6) = 5/6 ; indépendance des lancers."
+  ]
+}

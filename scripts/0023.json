@@ -1,0 +1,166 @@
+{
+  "numero": 23,
+  "matiere": "Physique-Chimie",
+  "niveau": "Brevet",
+  "notion": "Circuit électrique et loi d'Ohm",
+  "format": "Erreur classique",
+  "accroche": "Comparaison du quotidien",
+  "ambiance": "Style manga",
+  "miniature": "mA : L'ERREUR À 2 000 V",
+  "titres": [
+    "Loi d'Ohm : l'erreur des milliampères (Brevet)",
+    "U = R × I sans erreur d'unité",
+    "Circuit électrique : la comparaison avec l'eau"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "L'électricité = de l'eau ?",
+      "voix": "Imagine l'électricité comme de l'eau dans un tuyau. Cette comparaison va te faire comprendre toute la loi d'Ohm.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💧 🔌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Tension = pression · Intensité = débit",
+      "voix": "La tension, c'est comme la pression qui pousse l'eau. L'intensité, c'est le débit. Et la résistance, c'est un tuyau étroit qui freine.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚡"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "U = R × I",
+      "voix": "La loi d'Ohm : U égale R fois I. U en volts, R en ohms, I en ampères.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✏️"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "R = 100 Ω, I = 20 mA → U = 2 000 V ?",
+      "voix": "Sur cette copie : R égale cent ohms, I égale vingt milliampères. L'élève calcule cent fois vingt, et trouve deux mille volts !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌ 😱"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "20 mA = 0,02 A",
+      "voix": "L'erreur : il n'a pas converti. Vingt milliampères, c'est zéro virgule zéro deux ampère.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔄"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "U = 100 × 0,02 = 2 V",
+      "voix": "Le bon calcul : cent fois zéro virgule zéro deux, deux volts. Mille fois moins !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Série : même intensité partout",
+      "voix": "Deux règles de circuit. En série, l'intensité est la même partout dans la boucle.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔗"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Dérivation : même tension aux bornes",
+      "voix": "En dérivation, les branches ont la même tension à leurs bornes.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔀"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Ampèremètre en série, voltmètre en dérivation",
+      "voix": "Et pour mesurer : l'ampèremètre se branche en série, le voltmètre en dérivation.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📟"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : U = 6 V, R = 200 Ω. I ?",
+      "voix": "À toi. La tension vaut six volts, la résistance deux cents ohms. Quelle est l'intensité ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "I = 6 ÷ 200 = 0,03 A = 30 mA",
+      "voix": "I égale U divisé par R. Six divisé par deux cents : zéro virgule zéro trois ampère, soit trente milliampères.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "U = R × I (V, Ω, A)",
+        "Convertir les mA en A",
+        "Série : même I · Dérivation : même U"
+      ],
+      "voix": "Retiens : U égale R fois I, en volts, ohms et ampères. Convertis toujours les milliampères. Série, même intensité. Dérivation, même tension."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La loi d'Ohm et l'erreur classique des milliampères non convertis, avec la comparaison du circuit électrique et de l'eau.\n\nÀ retenir :\n1. U = R × I, avec U en V, R en Ω et I en A.\n2. 1 mA = 0,001 A.\n3. En série, même intensité ; en dérivation, même tension.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "loi d'ohm",
+    "circuit électrique",
+    "tension",
+    "intensité",
+    "résistance",
+    "physique chimie",
+    "brevet physique",
+    "révision brevet",
+    "physique 4e",
+    "physique 3e",
+    "série dérivation",
+    "cours physique",
+    "brevet 2027",
+    "électricité",
+    "milliampère"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#PhysiqueChimie",
+    "#Électricité"
+  ],
+  "commentaire": "Tu avais déjà oublié de convertir les mA ?",
+  "verification": [
+    "100 × 0,02 = 2 V ; 6/200 = 0,03 A. Comparaison eau/électricité : simple analogie."
+  ]
+}

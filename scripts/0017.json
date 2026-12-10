@@ -1,0 +1,184 @@
+{
+  "numero": 17,
+  "matiere": "Maths",
+  "niveau": "Bac",
+  "notion": "Intégrales et primitives",
+  "format": "Question d'examen corrigée",
+  "accroche": "Compte à rebours",
+  "ambiance": "Néon futuriste",
+  "miniature": "INTÉGRALE EN 60 S",
+  "titres": [
+    "Intégrales et primitives : exercice de Bac corrigé",
+    "Calculer une intégrale en 60 secondes",
+    "Intégrale = aire sous la courbe : la preuve"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "60 secondes",
+      "voix": "Soixante secondes. C'est le temps qu'il te faut pour calculer une intégrale après cette vidéo. Le compte à rebours commence.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⏱️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Calculer ∫₀³ 2x dx",
+      "voix": "Sujet de Bac : calcule l'intégrale de zéro à trois de deux x d x.",
+      "illu": {
+        "type": "courbe",
+        "f": "2*x",
+        "xmin": -0.5,
+        "xmax": 3.5,
+        "aire": [
+          0,
+          3
+        ],
+        "nom": "f(x) = 2x"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "F' = f",
+      "voix": "Étape un : trouver une primitive. Une primitive de f, c'est une fonction F dont la dérivée est f.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔁"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "f(x) = 2x → F(x) = x²",
+      "voix": "Quelle fonction a pour dérivée deux x ? C'est x carré. Donc F de x égale x carré.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✏️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "∫ₐᵇ f = F(b) − F(a)",
+      "voix": "Étape deux : la formule. L'intégrale de a à b, c'est F de b moins F de a.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📐"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "3² − 0² = 9",
+      "voix": "Ici : trois au carré moins zéro au carré. L'intégrale vaut neuf.",
+      "illu": {
+        "type": "courbe",
+        "f": "2*x",
+        "xmin": -0.5,
+        "xmax": 3.5,
+        "aire": [
+          0,
+          3
+        ],
+        "nom": "f(x) = 2x"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Aire du triangle : 3 × 6 ÷ 2 = 9",
+      "voix": "Vérification : quand f est positive, l'intégrale est l'aire sous la courbe. Ici c'est un triangle de base trois et de hauteur six. Aire : neuf. Ça colle !",
+      "illu": {
+        "type": "courbe",
+        "f": "2*x",
+        "xmin": -0.5,
+        "xmax": 3.5,
+        "aire": [
+          0,
+          3
+        ],
+        "nom": "f(x) = 2x"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "F(b) − F(a), pas l'inverse",
+      "voix": "Le piège : inverser l'ordre. C'est toujours F de la borne du haut, moins F de la borne du bas.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : ∫₀¹ 3x² dx",
+      "voix": "À toi. Calcule l'intégrale de zéro à un de trois x carré.",
+      "illu": {
+        "type": "courbe",
+        "f": "3*x**2",
+        "xmin": -0.2,
+        "xmax": 1.3,
+        "aire": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "[x³] de 0 à 1 = 1 − 0 = 1",
+      "voix": "Une primitive de trois x carré, c'est x cube. Un cube moins zéro cube : l'intégrale vaut un.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Primitive : F' = f",
+        "∫ₐᵇ f = F(b) − F(a)",
+        "f ≥ 0 : intégrale = aire sous la courbe"
+      ],
+      "voix": "Retiens : une primitive vérifie F prime égale f. L'intégrale, c'est F de b moins F de a. Et si f est positive, c'est l'aire sous la courbe."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Un exercice de Bac sur les intégrales corrigé en une minute : primitive, formule F(b) − F(a) et interprétation en aire.\n\nÀ retenir :\n1. Une primitive F de f vérifie F' = f.\n2. ∫ de a à b de f = F(b) − F(a).\n3. Si f ≥ 0, l'intégrale est l'aire sous la courbe.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "intégrale",
+    "primitive",
+    "calcul intégral",
+    "aire sous la courbe",
+    "bac maths",
+    "spé maths",
+    "maths terminale",
+    "révision bac",
+    "exercice corrigé",
+    "méthode bac",
+    "cours maths",
+    "bac 2027",
+    "intégrale bac",
+    "réviser les maths",
+    "F(b)-F(a)"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Maths",
+    "#Intégrales"
+  ],
+  "commentaire": "Quiz : ∫₀¹ 3x² dx = ? Réponds !",
+  "verification": [
+    "∫₀³ 2x dx = 9 ; ∫₀¹ 3x² dx = 1 ; aire triangle 3 × 6 ÷ 2 = 9."
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "numero": 6,
+  "matiere": "Maths",
+  "niveau": "Brevet",
+  "notion": "Équations du premier degré",
+  "format": "Comparaison",
+  "accroche": "Si tu ne retiens qu'une chose",
+  "ambiance": "Infographie minimaliste",
+  "miniature": "ÉQUATION : LA SEULE RÈGLE",
+  "titres": [
+    "Équations : la seule règle à retenir (Brevet)",
+    "Résoudre une équation du premier degré sans se tromper",
+    "Expression ou équation ? Enfin la différence"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Une seule règle",
+      "voix": "Si tu ne retiens qu'une chose sur les équations, retiens celle-ci : ce que tu fais d'un côté, tu le fais de l'autre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚖️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Expression ≠ équation",
+      "voix": "Mais d'abord, une comparaison. Une expression, c'est un calcul. Une équation, c'est une égalité avec une inconnue à trouver.",
+      "illu": {
+        "type": "vs",
+        "gauche": "🧮",
+        "droite": "⚖️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "3x + 5",
+      "voix": "Trois x plus cinq, c'est une expression. On peut la calculer, mais il n'y a rien à résoudre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧮"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "3x + 5 = 20",
+      "voix": "Trois x plus cinq égale vingt, c'est une équation. On cherche la valeur de x qui rend l'égalité vraie.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔍"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Comme une balance",
+      "voix": "Imagine une balance en équilibre. Si tu enlèves cinq d'un côté, tu dois enlever cinq de l'autre, sinon elle penche.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚖️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "3x = 20 − 5 = 15",
+      "voix": "Première étape : on enlève cinq des deux côtés. Il reste trois x égale quinze.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "➖"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "x = 15 ÷ 3 = 5",
+      "voix": "Deuxième étape : on divise les deux côtés par trois. Donc x égale cinq.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "➗"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Vérifie : 3 × 5 + 5 = 20",
+      "voix": "Toujours vérifier : trois fois cinq, quinze, plus cinq, vingt. C'est juste.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Diviser un seul côté",
+      "voix": "Le piège : diviser seulement un côté. Ou changer un signe sans raison. La balance ne pardonne pas.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : 2x − 7 = 9",
+      "voix": "À toi. Résous deux x moins sept égale neuf.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "2x = 16 → x = 8",
+      "voix": "On ajoute sept des deux côtés : deux x égale seize. On divise par deux : x égale huit.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Même opération des deux côtés",
+        "D'abord + et −, puis × et ÷",
+        "Toujours vérifier à la fin"
+      ],
+      "voix": "Retiens : la même opération des deux côtés. D'abord les additions et soustractions, puis les multiplications et divisions. Et tu vérifies."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Résoudre une équation du premier degré avec une seule règle : ce que tu fais d'un côté, tu le fais de l'autre. Avec la différence entre expression et équation.\n\nÀ retenir :\n1. Une équation est une égalité avec une inconnue.\n2. On fait la même opération des deux côtés.\n3. On vérifie toujours la solution.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "équation",
+    "équation du premier degré",
+    "résoudre une équation",
+    "brevet maths",
+    "maths 4e",
+    "maths 3e",
+    "révision brevet",
+    "inconnue",
+    "calcul littéral",
+    "méthode maths",
+    "cours maths",
+    "brevet 2027",
+    "maths facile",
+    "réviser les maths",
+    "algèbre"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Maths",
+    "#Équations"
+  ],
+  "commentaire": "Quiz : 2x − 7 = 9. Tu as trouvé combien ?",
+  "verification": [
+    "3x + 5 = 20 → x = 5 ; 2x − 7 = 9 → x = 8."
+  ]
+}

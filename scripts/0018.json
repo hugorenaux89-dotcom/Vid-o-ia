@@ -1,0 +1,225 @@
+{
+  "numero": 18,
+  "matiere": "Maths",
+  "niveau": "Bac",
+  "notion": "Loi binomiale",
+  "format": "Astuce mnémotechnique",
+  "accroche": "Fait surprenant",
+  "ambiance": "Blueprint technique",
+  "miniature": "LES 3 I DE LA BINOMIALE",
+  "titres": [
+    "Loi binomiale : l'astuce des 3 I pour la reconnaître (Bac)",
+    "10 lancers de pièce : 5 piles, ce n'est que 25 % !",
+    "Loi binomiale : formule et espérance en 2 minutes"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "5 piles sur 10 : 50 % ?",
+      "voix": "Fait surprenant : si tu lances dix fois une pièce, la probabilité d'avoir exactement cinq piles n'est que d'environ vingt-cinq pour cent.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🪙 😮"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Loi binomiale",
+      "voix": "Pour le calculer, on utilise la loi binomiale. Et pour savoir quand l'utiliser, il y a une astuce : les trois I.",
+      "illu": {
+        "type": "barres",
+        "valeurs": [
+          0,
+          1,
+          4,
+          12,
+          21,
+          25,
+          21,
+          12,
+          4,
+          1,
+          0
+        ],
+        "etiquettes": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "I comme Issues : 2 seulement",
+      "voix": "Premier I : deux Issues. Chaque épreuve a seulement deux résultats : succès ou échec.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅ ❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "I comme Identiques",
+      "voix": "Deuxième I : Identiques. On répète la même épreuve, avec la même probabilité de succès p.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔁"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "I comme Indépendantes",
+      "voix": "Troisième I : Indépendantes. Le résultat d'une épreuve n'influence pas les autres.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔓"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "X ~ B(n ; p)",
+      "voix": "Si les trois I sont là, et qu'on répète n fois, le nombre de succès X suit la loi binomiale de paramètres n et p.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📊"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "P(X = k) = C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ",
+      "voix": "La formule : P de X égale k, égale k parmi n, fois p puissance k, fois un moins p puissance n moins k.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✏️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "C(10, 5) ÷ 2¹⁰ = 252 ÷ 1024 ≈ 24,6 %",
+      "voix": "Pour nos dix lancers : cinq parmi dix, deux cent cinquante-deux, divisé par mille vingt-quatre. Environ vingt-quatre virgule six pour cent.",
+      "illu": {
+        "type": "barres",
+        "valeurs": [
+          0,
+          1,
+          4,
+          12,
+          21,
+          25,
+          21,
+          12,
+          4,
+          1,
+          0
+        ],
+        "etiquettes": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ]
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "E(X) = n × p",
+      "voix": "Et l'espérance, le nombre moyen de succès, c'est simplement n fois p.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎯"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Tirages sans remise : pas indépendants",
+      "voix": "Le piège : des tirages sans remise. Les épreuves ne sont plus indépendantes, donc ce n'est pas une loi binomiale.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : n = 50, p = 0,2. E(X) ?",
+      "voix": "À toi. X suit la loi binomiale de paramètres cinquante et zéro virgule deux. Quelle est son espérance ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "E(X) = 50 × 0,2 = 10",
+      "voix": "Cinquante fois zéro virgule deux : l'espérance vaut dix.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Les 3 I : 2 Issues, Identiques, Indépendantes",
+        "P(X = k) = C(n,k) pᵏ (1−p)ⁿ⁻ᵏ",
+        "Espérance : E(X) = np"
+      ],
+      "voix": "Retiens les trois I : deux issues, identiques, indépendantes. La formule avec k parmi n. Et l'espérance, n fois p."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La loi binomiale avec l'astuce des 3 I pour la reconnaître, la formule de P(X = k) et l'espérance.\n\nÀ retenir :\n1. Schéma de Bernoulli : 2 issues, épreuves identiques et indépendantes.\n2. P(X = k) = C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ.\n3. E(X) = np.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "loi binomiale",
+    "schéma de bernoulli",
+    "espérance",
+    "coefficient binomial",
+    "bac maths",
+    "spé maths",
+    "maths première",
+    "maths terminale",
+    "révision bac",
+    "probabilités bac",
+    "astuce maths",
+    "cours maths",
+    "bac 2027",
+    "réviser les maths",
+    "k parmi n"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Maths",
+    "#Probabilités"
+  ],
+  "commentaire": "Tu pensais que 5 piles sur 10, c'était 50 % ?",
+  "verification": [
+    "C(10,5) = 252 ; 252/1024 ≈ 0,246 ; E(X) = 50 × 0,2 = 10."
+  ]
+}

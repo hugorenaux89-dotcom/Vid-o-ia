@@ -1,0 +1,170 @@
+{
+  "numero": 13,
+  "matiere": "Maths",
+  "niveau": "Bac",
+  "notion": "Logarithme népérien",
+  "format": "Erreur classique",
+  "accroche": "Comparaison du quotidien",
+  "ambiance": "Style manga",
+  "miniature": "ln(a+b) = ln a + ln b ???",
+  "titres": [
+    "ln(a+b) = ln(a) + ln(b) ? L'erreur à ne pas faire (Bac)",
+    "Logarithme népérien : les propriétés sans erreur",
+    "ln, le traducteur des multiplications"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Un traducteur de calculs",
+      "voix": "Imagine un traducteur qui transforme les multiplications en additions. Ce traducteur existe : c'est le logarithme népérien.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔤 ➡️ ➕"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "ln(a + b) = ln a + ln b",
+      "voix": "Sur cette copie, un élève a écrit : ln de a plus b, égale ln de a plus ln de b. C'est l'erreur la plus fréquente sur ln.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "ln(a × b) = ln a + ln b",
+      "voix": "La vraie propriété : c'est le produit qui devient une somme. ln de a fois b, égale ln de a plus ln de b.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✖️ ➡️ ➕"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "ln(1 + 1) = ln 2 ≈ 0,69",
+      "voix": "Vérifie avec des nombres. ln de un plus un, c'est ln de deux, environ zéro virgule soixante-neuf. Mais ln un plus ln un, ça fait zéro. Impossible.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔍"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "ln(1) = 0 · ln(e) = 1",
+      "voix": "Deux valeurs à connaître : ln de un vaut zéro, et ln de e vaut un.",
+      "illu": {
+        "type": "courbe",
+        "f": "log(x)",
+        "xmin": 0.05,
+        "xmax": 6,
+        "points": [
+          [
+            1,
+            0,
+            "(1 ; 0)"
+          ]
+        ],
+        "nom": "ln"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "ln(aⁿ) = n ln a",
+      "voix": "Autre propriété utile : ln de a puissance n, égale n fois ln de a. La puissance descend devant.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⬇️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "ln défini pour x > 0",
+      "voix": "Attention, ln n'est défini que pour les nombres strictement positifs. ln de zéro ou d'un nombre négatif n'existe pas.",
+      "illu": {
+        "type": "courbe",
+        "f": "log(x)",
+        "xmin": 0.05,
+        "xmax": 6,
+        "nom": "ln"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "e^x = 5 ⇔ x = ln 5",
+      "voix": "Et surtout, ln est la réciproque de l'exponentielle. C'est ce qui permet de résoudre les équations avec des exponentielles.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔁"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : résous e^x = 5",
+      "voix": "À toi. Résous e puissance x égale cinq, et donne une valeur approchée.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "x = ln 5 ≈ 1,61",
+      "voix": "On applique ln des deux côtés : x égale ln de cinq, environ un virgule soixante et un.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "ln(ab) = ln a + ln b",
+        "ln(a + b) : aucune formule !",
+        "ln défini seulement pour x > 0"
+      ],
+      "voix": "Retiens : ln transforme un produit en somme. Pour ln de a plus b, il n'y a aucune formule. Et ln n'existe que pour x strictement positif."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "L'erreur classique ln(a+b) = ln(a) + ln(b), corrigée, avec les vraies propriétés du logarithme népérien.\n\nÀ retenir :\n1. ln(ab) = ln a + ln b.\n2. Il n'existe pas de formule pour ln(a + b).\n3. ln est défini sur ]0 ; +∞[ et ln(e^x) = x.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "logarithme népérien",
+    "ln",
+    "propriétés ln",
+    "bac maths",
+    "spé maths",
+    "maths terminale",
+    "révision bac",
+    "fonction ln",
+    "équation exponentielle",
+    "erreur classique maths",
+    "cours maths",
+    "bac 2027",
+    "méthode bac",
+    "réviser les maths",
+    "logarithme"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Maths",
+    "#Logarithme"
+  ],
+  "commentaire": "Tu avais déjà écrit ln(a+b) = ln a + ln b ? Avoue !",
+  "verification": [
+    "ln 2 ≈ 0,693 ; ln 5 ≈ 1,609 ; ln(ab) = ln a + ln b ; ln(aⁿ) = n ln a."
+  ]
+}

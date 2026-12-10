@@ -1,0 +1,190 @@
+{
+  "numero": 10,
+  "matiere": "Maths",
+  "niveau": "Brevet",
+  "notion": "Statistiques : moyenne, médiane, étendue",
+  "format": "Défi chrono",
+  "accroche": "Mythe à casser",
+  "ambiance": "Papier découpé",
+  "miniature": "MOYENNE ≠ MILIEU",
+  "titres": [
+    "Moyenne, médiane, étendue : le défi 60 secondes (Brevet)",
+    "La moyenne, c'est la valeur du milieu ? FAUX",
+    "Statistiques du Brevet : 3 calculs à connaître"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "La moyenne = le milieu ?",
+      "voix": "On entend souvent que la moyenne, c'est la valeur du milieu. C'est faux ! Défi : tout comprendre en une minute.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Série : 5, 7, 8, 9, 21",
+      "voix": "Voici les notes de cinq élèves : cinq, sept, huit, neuf et vingt et un.",
+      "illu": {
+        "type": "barres",
+        "valeurs": [
+          5,
+          7,
+          8,
+          9,
+          21
+        ]
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Moyenne = 50 ÷ 5 = 10",
+      "voix": "La moyenne : on additionne tout, cinquante, et on divise par le nombre de valeurs, cinq. La moyenne vaut dix.",
+      "illu": {
+        "type": "barres",
+        "valeurs": [
+          5,
+          7,
+          8,
+          9,
+          21
+        ],
+        "ligne": [
+          10,
+          "moyenne"
+        ]
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Médiane = 8",
+      "voix": "La médiane : on range les valeurs dans l'ordre, et on prend celle du milieu. Ici, c'est huit. Voilà la vraie valeur du milieu.",
+      "illu": {
+        "type": "barres",
+        "valeurs": [
+          5,
+          7,
+          8,
+          9,
+          21
+        ],
+        "ligne": [
+          8,
+          "médiane"
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Moyenne ≠ médiane",
+      "voix": "Tu vois ? Le vingt et un tire la moyenne vers le haut. La médiane, elle, ne bouge pas. C'est pour ça qu'on parle de salaire médian.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💰"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Étendue = 21 − 5 = 16",
+      "voix": "L'étendue : la plus grande valeur moins la plus petite. Vingt et un moins cinq, seize. Elle mesure la dispersion.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "↔️"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Nombre pair : moyenne des 2 du milieu",
+      "voix": "Attention : avec un nombre pair de valeurs, la médiane, c'est la moyenne des deux valeurs du milieu. Et on range toujours avant !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : 4, 6, 6, 10, 14",
+      "voix": "À toi. Série : quatre, six, six, dix, quatorze. Moyenne, médiane, étendue ?",
+      "illu": {
+        "type": "barres",
+        "valeurs": [
+          4,
+          6,
+          6,
+          10,
+          14
+        ]
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "Moyenne 8 · Médiane 6 · Étendue 10",
+      "voix": "Somme quarante, divisée par cinq : moyenne huit. Valeur du milieu : six. Quatorze moins quatre : étendue dix.",
+      "illu": {
+        "type": "barres",
+        "valeurs": [
+          4,
+          6,
+          6,
+          10,
+          14
+        ],
+        "ligne": [
+          8,
+          "moyenne"
+        ]
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Moyenne : somme ÷ effectif",
+        "Médiane : valeur du milieu, série rangée",
+        "Étendue : max − min"
+      ],
+      "voix": "Retiens : la moyenne, somme divisée par l'effectif. La médiane, valeur du milieu de la série rangée. L'étendue, max moins min."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Moyenne, médiane et étendue : on casse le mythe « la moyenne c'est le milieu » et on calcule les trois indicateurs sur un exemple.\n\nÀ retenir :\n1. Moyenne = somme ÷ nombre de valeurs.\n2. Médiane = valeur du milieu de la série rangée.\n3. Étendue = plus grande valeur − plus petite valeur.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "statistiques",
+    "moyenne",
+    "médiane",
+    "étendue",
+    "brevet maths",
+    "maths 4e",
+    "maths 3e",
+    "révision brevet",
+    "calculer une médiane",
+    "série statistique",
+    "cours maths",
+    "brevet 2027",
+    "maths facile",
+    "réviser les maths",
+    "défi maths"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Maths",
+    "#Statistiques"
+  ],
+  "commentaire": "Quiz : moyenne, médiane, étendue de 4, 6, 6, 10, 14 ?",
+  "verification": [
+    "5+7+8+9+21 = 50 → 10 ; médiane 8 ; étendue 16. 4+6+6+10+14 = 40 → 8 ; médiane 6 ; étendue 10."
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "numero": 21,
+  "matiere": "Physique-Chimie",
+  "niveau": "Brevet",
+  "notion": "Les états de la matière",
+  "format": "Explication express",
+  "accroche": "Question choc",
+  "ambiance": "Tableau noir à la craie",
+  "miniature": "LA BUÉE, C'EST QUOI ?",
+  "titres": [
+    "Les états de la matière expliqués en 2 minutes (Brevet)",
+    "La buée, c'est de la vapeur ? Non !",
+    "Fusion, vaporisation, liquéfaction : tous les noms"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "La buée = de la vapeur ?",
+      "voix": "La buée sur ta fenêtre, c'est de la vapeur d'eau ? Non ! La vapeur d'eau est invisible. Alors, c'est quoi ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🪟 💨"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "3 états : solide, liquide, gaz",
+      "voix": "La matière existe sous trois états : solide, liquide et gazeux. L'eau peut être glace, eau liquide ou vapeur.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧊 💧 ☁️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Solide : forme propre",
+      "voix": "Un solide a une forme propre : il garde sa forme. Un liquide prend la forme du récipient. Un gaz occupe tout l'espace disponible.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧊"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Fusion : solide → liquide",
+      "voix": "Les changements d'état ont des noms. La fusion : de solide à liquide. La solidification : de liquide à solide.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧊 ➡️ 💧"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Vaporisation : liquide → gaz",
+      "voix": "La vaporisation : de liquide à gaz. La liquéfaction : de gaz à liquide.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💧 ➡️ ☁️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Sublimation : solide → gaz",
+      "voix": "Plus rares : la sublimation, de solide à gaz directement. Et la condensation, de gaz à solide, comme le givre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❄️"
+      }
+    },
+    {
+      "type": "titre",
+      "ecran": "Buée = liquéfaction",
+      "voix": "La buée, c'est donc de l'eau liquide ! La vapeur invisible de l'air se refroidit sur la vitre froide et se liquéfie.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💧"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Eau : fusion à 0 °C, ébullition à 100 °C",
+      "voix": "Pour l'eau pure, à pression normale : la glace fond à zéro degré, et l'eau bout à cent degrés. Pendant un changement d'état d'un corps pur, la température reste constante.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌡️"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "La masse se conserve, pas le volume",
+      "voix": "Le piège : pendant un changement d'état, la masse se conserve. Mais le volume change. L'eau qui gèle prend plus de place, c'est pour ça que la glace flotte.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️ ⚖️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : gaz → liquide = ?",
+      "voix": "À toi. Comment s'appelle le passage de l'état gazeux à l'état liquide ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "titre",
+      "ecran": "La liquéfaction !",
+      "voix": "C'est la liquéfaction. Comme la buée sur ta fenêtre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "3 états : solide, liquide, gaz",
+        "Fusion, vaporisation, liquéfaction…",
+        "Masse conservée, volume modifié"
+      ],
+      "voix": "Retiens : trois états. Les noms des changements d'état. Et pendant un changement d'état, la masse se conserve, mais pas le volume."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Les trois états de la matière et les noms des changements d'état, avec la vraie explication de la buée.\n\nÀ retenir :\n1. La matière existe à l'état solide, liquide ou gazeux.\n2. Fusion, solidification, vaporisation, liquéfaction, sublimation, condensation.\n3. Lors d'un changement d'état, la masse se conserve mais le volume change.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "états de la matière",
+    "changements d'état",
+    "fusion",
+    "vaporisation",
+    "liquéfaction",
+    "physique chimie",
+    "brevet physique",
+    "révision brevet",
+    "physique 5e",
+    "physique 4e",
+    "buée",
+    "cours physique",
+    "brevet 2027",
+    "eau",
+    "sublimation"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#PhysiqueChimie",
+    "#Révision"
+  ],
+  "commentaire": "Tu pensais aussi que la buée était de la vapeur ?",
+  "verification": [
+    "Vocabulaire du programme de cycle 4 : condensation = gaz → solide, liquéfaction = gaz → liquide.",
+    "Eau : 0 °C et 100 °C à pression atmosphérique normale."
+  ]
+}

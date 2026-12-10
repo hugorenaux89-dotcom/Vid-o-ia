@@ -1,0 +1,181 @@
+{
+  "numero": 12,
+  "matiere": "Maths",
+  "niveau": "Bac",
+  "notion": "Fonction exponentielle",
+  "format": "Vrai ou Faux",
+  "accroche": "Défi direct",
+  "ambiance": "Aquarelle douce",
+  "miniature": "EXPONENTIELLE : 4 PIÈGES",
+  "titres": [
+    "Fonction exponentielle : 4 vrai ou faux (Bac)",
+    "Exponentielle : teste-toi en 2 minutes",
+    "exp(a+b) = exp(a) + exp(b) ? Vrai ou faux"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "4 sur 4 ?",
+      "voix": "Défi : quatre affirmations sur la fonction exponentielle. Note vrai ou faux pour chacune. Quatre sur quatre, tu es prêt pour le Bac.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏆"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1. exp(x) peut être négatif",
+      "voix": "Affirmation un. L'exponentielle d'un nombre peut être négative.",
+      "illu": {
+        "type": "courbe",
+        "f": "exp(x)",
+        "xmin": -3,
+        "xmax": 2,
+        "nom": "exp"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "FAUX : exp(x) > 0 pour tout x",
+      "voix": "Faux ! Pour tout réel x, l'exponentielle de x est strictement positive. La courbe reste toujours au-dessus de l'axe.",
+      "illu": {
+        "type": "courbe",
+        "f": "exp(x)",
+        "xmin": -3,
+        "xmax": 2,
+        "nom": "exp"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2. exp' = exp",
+      "voix": "Affirmation deux. La dérivée de l'exponentielle, c'est l'exponentielle elle-même.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❓"
+      }
+    },
+    {
+      "type": "titre",
+      "ecran": "VRAI",
+      "voix": "Vrai ! C'est même sa définition : la seule fonction égale à sa dérivée, qui vaut un en zéro.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "3. e^(a+b) = e^a + e^b",
+      "voix": "Affirmation trois. e puissance a plus b, égale e puissance a, plus e puissance b.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❓"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "FAUX : e^(a+b) = e^a × e^b",
+      "voix": "Faux ! L'exponentielle transforme une somme en produit. e puissance a plus b, égale e puissance a, fois e puissance b.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "4. e⁰ = 0",
+      "voix": "Dernière affirmation. e puissance zéro, égale zéro.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❓"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "FAUX : e⁰ = 1",
+      "voix": "Faux ! Comme tout nombre non nul à la puissance zéro, e puissance zéro vaut un. La courbe passe par le point zéro, un.",
+      "illu": {
+        "type": "courbe",
+        "f": "exp(x)",
+        "xmin": -3,
+        "xmax": 2,
+        "points": [
+          [
+            0,
+            1,
+            "(0 ; 1)"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : dérivée de e^(3x) ?",
+      "voix": "Bonus. Quelle est la dérivée de e puissance trois x ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "(e^(3x))' = 3e^(3x)",
+      "voix": "La dérivée de e puissance u, c'est u prime fois e puissance u. Ici u prime vaut trois. Donc trois e puissance trois x.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "exp(x) > 0 pour tout x",
+        "exp' = exp et e⁰ = 1",
+        "e^(a+b) = e^a × e^b"
+      ],
+      "voix": "Retiens : l'exponentielle est toujours positive. Sa dérivée, c'est elle-même, et e puissance zéro vaut un. Une somme devient un produit."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Quatre vrai ou faux pour maîtriser la fonction exponentielle au Bac, avec un bonus sur la dérivée de e^(u).\n\nÀ retenir :\n1. exp(x) > 0 pour tout réel x.\n2. exp' = exp et e⁰ = 1.\n3. e^(a+b) = e^a × e^b.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "exponentielle",
+    "fonction exponentielle",
+    "dérivée exponentielle",
+    "bac maths",
+    "spé maths",
+    "maths première",
+    "maths terminale",
+    "révision bac",
+    "propriétés exponentielle",
+    "vrai ou faux maths",
+    "cours maths",
+    "bac 2027",
+    "quiz maths",
+    "réviser les maths",
+    "e puissance x"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Maths",
+    "#Exponentielle"
+  ],
+  "commentaire": "Ton score sur 4 ?",
+  "verification": [
+    "exp(x) > 0 ; exp' = exp ; e^(a+b) = e^a e^b ; e⁰ = 1 ; (e^(3x))' = 3e^(3x)."
+  ]
+}

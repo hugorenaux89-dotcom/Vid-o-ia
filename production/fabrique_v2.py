@@ -51,7 +51,9 @@ def emoji(car, taille):
     f = ImageFont.truetype(EMOJI, 109)
     im = Image.new("RGBA", (160, 160), (0, 0, 0, 0))
     ImageDraw.Draw(im).text((80, 80), car, font=f, embedded_color=True, anchor="mm")
-    bb = im.getbbox() or (0, 0, 160, 160)
+    bb = im.getbbox()
+    if bb is None:  # caractère absent de la police emoji
+        return emoji("💡", taille)
     im = im.crop(bb)
     k = taille / max(im.size)
     return im.resize((max(1, int(im.width * k)), max(1, int(im.height * k))), Image.LANCZOS)
@@ -198,7 +200,84 @@ def illu_vs(p, th):
     return out
 
 
-ILLUS = {"triangle": illu_triangle, "thales": illu_thales, "fractions": illu_fractions,
+def illu_courbe(p, th):
+    """{"type":"courbe","f":"x**2-4*x+1","xmin":-1,"xmax":5,"aire":[0,3],"points":[[2,-3,"min"]]}"""
+    S = 2
+    w, h = 880, 740
+    im = carte(w * S, h * S, th)
+    d = ImageDraw.Draw(im)
+    acc, enc = acc_carte(th), (35, 40, 55, 255)
+    ns = {"exp": np.exp, "log": np.log, "ln": np.log, "sqrt": np.sqrt, "sin": np.sin, "cos": np.cos}
+    x0, x1 = p.get("xmin", -3), p.get("xmax", 3)
+    xs = np.linspace(x0, x1, 600)
+    with np.errstate(all="ignore"):
+        ys = eval(p["f"], {"__builtins__": {}}, {**ns, "x": xs})
+    ok = np.isfinite(ys)
+    y0, y1 = p.get("ymin", float(np.nanmin(ys[ok]))), p.get("ymax", float(np.nanmax(ys[ok])))
+    y0, y1 = min(y0, 0), max(y1, 0)
+    pad = (y1 - y0) * 0.08 or 1
+    y0, y1 = y0 - pad, y1 + pad
+    L, R, T, B = 80 * S, (w - 70) * S, 70 * S, (h - 80) * S
+    X = lambda x: L + (x - x0) / (x1 - x0) * (R - L)
+    Y = lambda y: B - (y - y0) / (y1 - y0) * (B - T)
+    if "aire" in p:
+        a, b = p["aire"]
+        m = (xs >= a) & (xs <= b) & ok
+        poly = [(X(a), Y(0))] + [(X(x), Y(y)) for x, y in zip(xs[m], ys[m])] + [(X(b), Y(0))]
+        d.polygon(poly, fill=acc[:3] + (90,))
+    d.line([(L, Y(0)), (R, Y(0))], fill=enc, width=4 * S)
+    if x0 <= 0 <= x1:
+        d.line([(X(0), T), (X(0), B)], fill=enc, width=4 * S)
+    seg = []
+    for x, y, k in zip(xs, ys, ok):
+        if k and y0 <= y <= y1:
+            seg.append((X(x), Y(y)))
+        elif seg:
+            if len(seg) > 1:
+                d.line(seg, fill=acc, width=9 * S, joint="curve")
+            seg = []
+    if len(seg) > 1:
+        d.line(seg, fill=acc, width=9 * S, joint="curve")
+    f = pol("sans", 44 * S)
+    for px, py, lib in p.get("points", []):
+        d.ellipse([X(px) - 14 * S, Y(py) - 14 * S, X(px) + 14 * S, Y(py) + 14 * S], fill=enc)
+        texte_c(d, (X(px), Y(py) + (55 if py <= (y0 + y1) / 2 else -55) * S), lib, f, enc)
+    if p.get("nom"):
+        texte_c(d, (R - 20 * S, T + 10 * S), p["nom"], f, acc, ancre="rm")
+    return im.resize((w, h), Image.LANCZOS)
+
+
+def illu_barres(p, th):
+    """{"type":"barres","valeurs":[5,7,8,9,21],"ligne":[10,"moyenne"]}"""
+    S = 2
+    w, h = 880, 700
+    im = carte(w * S, h * S, th)
+    d = ImageDraw.Draw(im)
+    acc, enc = acc_carte(th), (35, 40, 55, 255)
+    vals = p["valeurs"]
+    vmax = max(vals + [p.get("ligne", [0])[0]]) * 1.15
+    L, R, T, B = 70 * S, (w - 70) * S, 70 * S, (h - 110) * S
+    n = len(vals)
+    pas = (R - L) / n
+    f = pol("sans", 40 * S)
+    for i, v in enumerate(vals):
+        x = L + pas * i + pas * 0.18
+        y = B - v / vmax * (B - T)
+        d.rounded_rectangle([x, y, x + pas * 0.64, B], 12 * S, fill=acc)
+        texte_c(d, (x + pas * 0.32, y - 30 * S), str(v), f, enc)
+    d.line([(L, B), (R, B)], fill=enc, width=5 * S)
+    if "ligne" in p:
+        v, lib = p["ligne"]
+        y = B - v / vmax * (B - T)
+        for x in range(int(L), int(R), 40 * S):
+            d.line([(x, y), (x + 22 * S, y)], fill=(200, 30, 60, 255), width=5 * S)
+        texte_c(d, (R, y - 30 * S), f"{lib} = {v}", pol("sans", 36 * S), (200, 30, 60, 255), ancre="rm")
+    for i, lib in enumerate(p.get("etiquettes", [])):
+        texte_c(d, (L + pas * (i + 0.5), B + 45 * S), lib, pol("sansr", 32 * S), enc)
+    return im.resize((w, h), Image.LANCZOS)
+
+
+ILLUS = {"courbe": illu_courbe, "barres": illu_barres, "triangle": illu_triangle, "thales": illu_thales, "fractions": illu_fractions,
          "frise": illu_frise, "emoji": illu_emoji, "vs": illu_vs}
 
 

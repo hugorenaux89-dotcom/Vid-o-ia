@@ -1,0 +1,157 @@
+{
+  "numero": 19,
+  "matiere": "Maths",
+  "niveau": "Bac",
+  "notion": "Produit scalaire",
+  "format": "Fiche flash",
+  "accroche": "Mini-histoire",
+  "ambiance": "Pixel art rétro",
+  "miniature": "PRODUIT SCALAIRE : LA FICHE",
+  "titres": [
+    "Produit scalaire : la fiche de révision en 2 minutes (Bac)",
+    "Deux droites perpendiculaires ? Le produit scalaire répond",
+    "Produit scalaire : 3 formules à connaître"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Ces routes se croisent-elles à angle droit ?",
+      "voix": "Lina dessine les trajets de son drone. Elle veut savoir si deux trajets se croisent à angle droit, sans rapporteur.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🛸 📐"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Fiche flash : le produit scalaire",
+      "voix": "Pour l'aider, on construit la fiche du produit scalaire. Lina est fictive, la méthode est bien réelle.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📝"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "u · v = ‖u‖ × ‖v‖ × cos θ",
+      "voix": "Formule un : avec les normes et l'angle. u scalaire v égale norme de u, fois norme de v, fois cosinus de l'angle entre eux.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📐"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "u · v = xx' + yy'",
+      "voix": "Formule deux, en repère orthonormé : avec les coordonnées. x fois x prime, plus y fois y prime.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧮"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "u · v = 0 ⇔ u ⊥ v",
+      "voix": "Formule trois, la plus utile : deux vecteurs non nuls sont orthogonaux si et seulement si leur produit scalaire est nul.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "u(2 ; 3) · v(3 ; −2) = 6 − 6 = 0",
+      "voix": "Les trajets de Lina : u de coordonnées deux, trois, et v de coordonnées trois, moins deux. Deux fois trois, plus trois fois moins deux. Zéro !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🛸"
+      }
+    },
+    {
+      "type": "titre",
+      "ecran": "Angle droit !",
+      "voix": "Le produit scalaire est nul : les trajets se croisent à angle droit. Sans rapporteur.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎯"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Le produit scalaire est un nombre",
+      "voix": "Le piège : croire que le produit scalaire est un vecteur. Non, c'est un nombre, qui peut être positif, négatif ou nul.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : u(1 ; 4) · v(2 ; −1) ?",
+      "voix": "À toi. Calcule le produit scalaire de u un, quatre, et v deux, moins un.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "1 × 2 + 4 × (−1) = −2",
+      "voix": "Un fois deux, plus quatre fois moins un. Deux moins quatre : moins deux. Pas orthogonaux.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "u · v = ‖u‖‖v‖ cos θ",
+        "Repère orthonormé : xx' + yy'",
+        "u · v = 0 ⇔ orthogonaux"
+      ],
+      "voix": "Ta fiche : norme fois norme fois cosinus. En coordonnées, x x prime plus y y prime. Et produit scalaire nul, vecteurs orthogonaux."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La fiche flash du produit scalaire : les 3 formules à connaître et comment prouver que deux vecteurs sont orthogonaux. Lina est un personnage fictif.\n\nÀ retenir :\n1. u · v = ‖u‖ × ‖v‖ × cos θ.\n2. En repère orthonormé : u · v = xx' + yy'.\n3. u · v = 0 ⇔ u et v orthogonaux.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "produit scalaire",
+    "vecteurs orthogonaux",
+    "géométrie vectorielle",
+    "bac maths",
+    "spé maths",
+    "maths première",
+    "révision bac",
+    "fiche de révision",
+    "coordonnées",
+    "cosinus",
+    "cours maths",
+    "bac 2027",
+    "méthode bac",
+    "réviser les maths",
+    "perpendiculaire"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Maths",
+    "#ProduitScalaire"
+  ],
+  "commentaire": "Quiz : u(1 ; 4) · v(2 ; −1) = ?",
+  "verification": [
+    "2×3 + 3×(−2) = 0 ; 1×2 + 4×(−1) = −2."
+  ]
+}

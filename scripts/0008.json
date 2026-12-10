@@ -1,0 +1,178 @@
+{
+  "numero": 8,
+  "matiere": "Maths",
+  "niveau": "Brevet",
+  "notion": "Trigonométrie dans le triangle rectangle",
+  "format": "Astuce mnémotechnique",
+  "accroche": "Fait surprenant",
+  "ambiance": "Blueprint technique",
+  "miniature": "CAH SOH TOA",
+  "titres": [
+    "Trigonométrie : l'astuce CAH SOH TOA pour ne plus jamais oublier",
+    "Cosinus, sinus, tangente : la phrase magique (Brevet)",
+    "Mesurer un arbre sans grimper : la trigonométrie"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Mesurer un arbre sans grimper",
+      "voix": "Fait surprenant : tu peux mesurer la hauteur d'un arbre sans grimper dessus. Il te suffit d'un angle et d'une distance.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌳 📐"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Le secret : la trigonométrie",
+      "voix": "Le secret, c'est la trigonométrie. Trois formules, et une astuce pour ne jamais les mélanger.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔐"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Opposé, adjacent, hypoténuse",
+      "voix": "D'abord, on se place sur un angle du triangle rectangle. Le côté adjacent touche l'angle. Le côté opposé est en face. L'hypoténuse est en face de l'angle droit.",
+      "illu": {
+        "type": "triangle",
+        "gauche": "opposé",
+        "bas": "adjacent",
+        "hyp": ""
+      }
+    },
+    {
+      "type": "titre",
+      "ecran": "CAH SOH TOA",
+      "voix": "L'astuce : CAH SOH TOA. Prononce-le à voix haute, ça sonne comme « casse-toi ». Impossible à oublier.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🗣️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "CAH : cos = Adjacent ÷ Hypoténuse",
+      "voix": "CAH : le cosinus, c'est l'adjacent divisé par l'hypoténuse.",
+      "illu": {
+        "type": "triangle",
+        "gauche": "",
+        "bas": "adjacent",
+        "hyp": ""
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "SOH : sin = Opposé ÷ Hypoténuse",
+      "voix": "SOH : le sinus, c'est l'opposé divisé par l'hypoténuse.",
+      "illu": {
+        "type": "triangle",
+        "gauche": "opposé",
+        "bas": "",
+        "hyp": ""
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "TOA : tan = Opposé ÷ Adjacent",
+      "voix": "TOA : la tangente, c'est l'opposé divisé par l'adjacent.",
+      "illu": {
+        "type": "triangle",
+        "gauche": "opposé",
+        "bas": "adjacent",
+        "hyp": ""
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "hauteur = 10 × tan(30°) ≈ 5,8 m",
+      "voix": "Pour l'arbre : tu es à dix mètres, tu vois le sommet sous un angle de trente degrés. Hauteur égale dix fois tangente de trente degrés, environ cinq virgule huit mètres.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌳"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Calculatrice en mode degrés !",
+      "voix": "Le piège : la calculatrice en mode radian. Au Brevet, vérifie qu'elle est en degrés, sinon tous tes résultats sont faux.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️ 🧮"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : hyp = 10 cm, angle 60°, adjacent ?",
+      "voix": "À toi. L'hypoténuse mesure dix centimètres, l'angle vaut soixante degrés. Combien mesure le côté adjacent ?",
+      "illu": {
+        "type": "triangle",
+        "gauche": "",
+        "bas": "?",
+        "hyp": "10 cm"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "10 × cos(60°) = 5 cm",
+      "voix": "Adjacent et hypoténuse : c'est CAH, le cosinus. Dix fois cosinus de soixante degrés, ça fait cinq centimètres.",
+      "illu": {
+        "type": "triangle",
+        "gauche": "",
+        "bas": "5 cm",
+        "hyp": "10 cm"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "CAH : cos = adj ÷ hyp",
+        "SOH : sin = opp ÷ hyp",
+        "TOA : tan = opp ÷ adj"
+      ],
+      "voix": "Retiens CAH SOH TOA. Cosinus, adjacent sur hypoténuse. Sinus, opposé sur hypoténuse. Tangente, opposé sur adjacent."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Cosinus, sinus et tangente avec l'astuce CAH SOH TOA, et un exemple concret : mesurer la hauteur d'un arbre.\n\nÀ retenir :\n1. cos = adjacent ÷ hypoténuse\n2. sin = opposé ÷ hypoténuse\n3. tan = opposé ÷ adjacent\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "trigonométrie",
+    "cah soh toa",
+    "cosinus",
+    "sinus",
+    "tangente",
+    "brevet maths",
+    "maths 3e",
+    "révision brevet",
+    "triangle rectangle",
+    "astuce maths",
+    "moyen mnémotechnique",
+    "cours maths",
+    "brevet 2027",
+    "calculatrice degrés",
+    "réviser les maths"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Maths",
+    "#Trigonométrie"
+  ],
+  "commentaire": "Tu connaissais CAH SOH TOA ? Tu as une autre astuce ?",
+  "verification": [
+    "10 × tan(30°) ≈ 5,77 m ; 10 × cos(60°) = 5 cm."
+  ]
+}
