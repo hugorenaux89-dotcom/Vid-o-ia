@@ -1,0 +1,109 @@
+{
+ "numero": 2,
+ "titre": "La valeur de position : unités, dizaines, centaines, milliers",
+ "niveau": "Niveau : CP – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}5{/}   et   {o}5{/}00",
+    "Même chiffre…",
+    "valeur différente ?"
+   ],
+   "voix": "Pourquoi le chiffre cinq vaut cinq dans un nombre, et cinq cents dans un autre ? C'est le même chiffre, pourtant ! La réponse tient en un mot : la position."
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu sauras ce que vaut",
+    "{v}chaque chiffre"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras dire exactement ce que vaut chaque chiffre dans un nombre."
+  },
+  {
+   "ecran": [
+    "centaines | dizaines | unités",
+    "{b}3   |   4   |   7"
+   ],
+   "voix": "Prends le nombre trois cent quarante-sept. Chaque chiffre occupe une place. Le sept est à la place des unités, le quatre à la place des dizaines, et le trois à la place des centaines."
+  },
+  {
+   "ecran": [
+    "1 dizaine = 10 unités",
+    "1 centaine = 10 dizaines",
+    "1 millier = 10 centaines",
+    "{v}chaque place vaut ×10"
+   ],
+   "voix": "Et chaque place vaut dix fois plus que celle de droite. C'est comme l'argent : dix pièces d'un euro font un billet de dix, et dix billets de dix font cent euros."
+  },
+  {
+   "ecran": [
+    "347 = {b}300{/} + {b}40{/} + {b}7",
+    "{v}3 centaines + 4 dizaines",
+    "{v}+ 7 unités"
+   ],
+   "voix": "Donc trois cent quarante-sept, c'est trois centaines, plus quatre dizaines, plus sept unités. Autrement dit : trois cents, plus quarante, plus sept."
+  },
+  {
+   "ecran": [
+    "Dans {b}8 526",
+    "chiffre des centaines : {o}5",
+    "nombre de centaines : {v}85"
+   ],
+   "voix": "Un deuxième exemple, un peu plus fort. Dans huit mille cinq cent vingt-six, quel est le chiffre des centaines ? C'est cinq. Mais combien y a-t-il de centaines en tout ? On prend tout ce qui est à gauche, chiffre des centaines compris : quatre-vingt-cinq centaines. Car huit mille, c'est déjà quatre-vingts centaines."
+  },
+  {
+   "ecran": [
+    "{r}Piège :",
+    "{r}chiffre des centaines",
+    "{r}≠ nombre de centaines",
+    "5  ≠  85"
+   ],
+   "voix": "Voilà le piège classique : confondre le chiffre des centaines et le nombre de centaines. Le chiffre, c'est un seul chiffre. Le nombre, c'est tout ce qui est à gauche, en s'arrêtant à cette position."
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}Dans 6 932 :",
+    "{o}combien de dizaines ?",
+    "Mets pause ⏸"
+   ],
+   "voix": "À toi. Dans six mille neuf cent trente-deux, combien y a-t-il de dizaines en tout ? Mets pause, et réfléchis."
+  },
+  {
+   "ecran": [
+    "Correction",
+    "{v}693 dizaines"
+   ],
+   "voix": "Réponse : six cent quatre-vingt-treize dizaines. On garde tout ce qui est à gauche du chiffre des unités."
+  },
+  {
+   "ecran": [
+    "Chaque place vaut ×10",
+    "chiffre ≠ nombre de…",
+    "{o}Vidéo suivante : n° 3"
+   ],
+   "voix": "Retiens : chaque place vaut dix fois plus que celle de droite. Écris ta réponse en commentaire, et abonne-toi pour suivre les cinq cents vidéos. Prochaine vidéo : comparer et ranger des nombres entiers. Une vidéo par jour, et les maths deviennent faciles."
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Valeur de position : unités, dizaines, centaines",
+   "Chiffre ou nombre de centaines ? Le piège",
+   "Pourquoi 5 peut valoir 500"
+  ],
+  "description": "Pourquoi le chiffre 5 vaut 5 dans un nombre et 500 dans un autre ? Grâce à la valeur de position ! Dans cette vidéo, tu apprends à reconnaître les unités, les dizaines, les centaines et les milliers, à décomposer un nombre (347 = 300 + 40 + 7), et surtout à ne plus confondre le chiffre des centaines et le nombre de centaines, le piège le plus fréquent en primaire et en 6e. Un mini-exercice corrigé t'attend à la fin.\n\nNiveau : CP – 6e. Vidéo n° 2 d'une série de 500 vidéos pour réviser toutes les maths.\n\n00:00 Le mystère du 5\n00:10 Chaque chiffre a une place\n00:22 Chaque place vaut ×10\n00:35 Décomposer un nombre\n00:48 Chiffre ou nombre de centaines ?\n01:12 Le piège\n01:27 À toi de jouer\n01:38 Récap",
+  "tiktok": "Chiffre des centaines ou nombre de centaines ? Le piège 🤯 Vidéo 2/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#primaire",
+   "#6eme",
+   "#numeration",
+   "#dizaines",
+   "#apprendre"
+  ],
+  "miniature": "5 OU 500 ?",
+  "commentaire": "Dans 6 932, combien de dizaines en tout ? Réponds ici 👇"
+ }
+}
