@@ -122,3 +122,12 @@ Tableau noir à la craie, carnet dessiné à la main, néon futuriste, papier d�
 - **Contenu modifié ou synthétique** : si une vidéo contient des éléments réalistes générés par IA, coche la case de déclaration dans YouTube Studio.
 - **Rythme conseillé** : 1 à 2 vidéos par jour, plutôt que les 500 d'un coup. Publier en masse peut ressembler à du spam.
 - **Organisation** : une playlist par matière et par niveau, et chaque vidéo renvoie à une autre vidéo de la même notion (dans un autre format).
+
+---
+
+## Fabriquer les vidéos automatiquement
+
+1. `bash production/installer.sh` (une seule fois)
+2. Écris le script de la vidéo dans `scripts/NNNN.json` (voir `scripts/0001.json` comme modèle).
+3. `python3 production/fabrique.py scripts/0001.json`
+4. Résultat dans `videos/0001/` : `video_16x9.mp4` (YouTube), `video_9x16.mp4` (Shorts/TikTok), `miniature.png`, `metadonnees.txt` (titres, description, tags, faits à vérifier).

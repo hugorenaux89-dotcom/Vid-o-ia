@@ -1,0 +1,41 @@
+{
+  "numero": 2,
+  "matiere": "Maths",
+  "niveau": "Brevet",
+  "notion": "Théorème de Thalès",
+  "format": "Vrai ou Faux",
+  "accroche": "Défi direct",
+  "ambiance": "Aquarelle douce",
+  "miniature": "THALÈS : VRAI OU FAUX ?",
+  "titres": [
+    "Thalès : 4 vrai ou faux pour ne plus jamais se tromper",
+    "Théorème de Thalès : teste-toi en 2 minutes (Brevet)",
+    "Thalès au Brevet : tu as 4 bonnes réponses ?"
+  ],
+  "scenes": [
+    {"type": "titre", "ecran": "4 sur 4 ?", "voix": "Je te mets au défi : quatre affirmations sur Thalès. Si tu as quatre bonnes réponses, tu es prêt pour le Brevet."},
+    {"type": "texte", "ecran": "Vrai ou faux ? Note tes réponses", "voix": "Pour chaque phrase, décide vrai ou faux avant la correction. Prends une feuille, c'est parti."},
+    {"type": "texte", "ecran": "1. Thalès marche avec n'importe quelles droites", "voix": "Affirmation numéro un. Le théorème de Thalès marche avec n'importe quelles droites."},
+    {"type": "piege", "ecran": "FAUX : il faut deux droites parallèles", "voix": "Faux ! Il faut deux droites sécantes, coupées par deux droites parallèles. Sans parallèles, pas de Thalès."},
+    {"type": "formule", "ecran": "AM/AB = AN/AC = MN/BC", "voix": "Affirmation numéro deux. Si M est sur le segment A B, N sur le segment A C, et que M N est parallèle à B C, alors A M sur A B égale A N sur A C égale M N sur B C."},
+    {"type": "titre", "ecran": "VRAI", "voix": "Vrai ! C'est exactement l'énoncé. Le petit triangle est une réduction du grand, donc les longueurs sont proportionnelles."},
+    {"type": "texte", "ecran": "3. Thalès prouve que des droites sont parallèles", "voix": "Affirmation numéro trois. Le théorème de Thalès sert à prouver que deux droites sont parallèles."},
+    {"type": "piege", "ecran": "FAUX : c'est la réciproque", "voix": "Faux ! Pour prouver un parallélisme, on utilise la réciproque de Thalès. Le théorème, lui, sert à calculer une longueur."},
+    {"type": "texte", "ecran": "4. L'ordre des rapports n'a pas d'importance", "voix": "Dernière affirmation. On peut écrire les rapports dans n'importe quel ordre, ça ne change rien."},
+    {"type": "piege", "ecran": "FAUX : petit triangle en haut, grand en bas", "voix": "Faux ! Choisis une règle et garde-la : petit triangle au numérateur, grand triangle au dénominateur. Si tu mélanges, ton calcul est faux."},
+    {"type": "texte", "ecran": "QUIZ : AM = 3, AB = 9, BC = 12. MN ?", "voix": "Bonus. M N est parallèle à B C. A M vaut trois, A B vaut neuf, B C vaut douze. Combien vaut M N ?"},
+    {"type": "pause", "ecran": ""},
+    {"type": "formule", "ecran": "3/9 = MN/12 → MN = 4", "voix": "Trois sur neuf égale M N sur douze. Donc M N égale douze fois trois, divisé par neuf. M N vaut quatre."},
+    {"type": "liste", "ecran": "À retenir", "items": ["Deux droites parallèles obligatoires", "Petit triangle en haut, grand en bas", "Réciproque = prouver le parallélisme"], "voix": "Retiens : deux parallèles obligatoires, le petit triangle en haut, et la réciproque pour prouver un parallélisme."},
+    {"type": "titre", "ecran": "Ton score en commentaire", "voix": "Alors, quel est ton score sur quatre ? Dis-le en commentaire, et abonne-toi pour le prochain défi."}
+  ],
+  "description": "Teste-toi sur le théorème de Thalès avec 4 vrai ou faux, puis un exercice corrigé type Brevet.\n\nChapitres :\n0:00 Le défi\n0:10 Affirmation 1\n0:25 Affirmation 2\n0:50 Affirmation 3\n1:05 Affirmation 4\n1:20 Exercice\n1:40 À retenir\n\nÀ retenir :\n1. Il faut deux droites parallèles.\n2. Garde toujours le même ordre : petit triangle en haut, grand en bas.\n3. Pour prouver un parallélisme, on utilise la réciproque.\n\nDonne ton score en commentaire !",
+  "tags": ["thalès", "théorème de thalès", "réciproque de thalès", "brevet maths", "révision brevet", "maths 3e", "proportionnalité", "triangles", "vrai ou faux maths", "quiz maths", "géométrie 3e", "cours maths", "brevet 2027", "exercice thalès", "méthode brevet"],
+  "hashtags": ["#Brevet", "#Maths", "#Thalès"],
+  "commentaire": "Ton score sur 4 ? Et laquelle t'a piégé ?",
+  "verification": [
+    "Énoncé du théorème et de la réciproque : programme de 3e.",
+    "Calcul : 3/9 = MN/12 → MN = 4.",
+    "Le chapitrage de la description doit correspondre aux minutages réels."
+  ]
+}

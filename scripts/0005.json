@@ -1,0 +1,40 @@
+{
+  "numero": 5,
+  "matiere": "Maths",
+  "niveau": "Brevet",
+  "notion": "Calcul littéral : développer et factoriser",
+  "format": "Histoire / storytelling",
+  "accroche": "Erreur que beaucoup d'élèves font",
+  "ambiance": "Bureau d'étudiant vu de haut",
+  "miniature": "DÉVELOPPER SANS ERREUR",
+  "titres": [
+    "Développer et factoriser : l'histoire de Léa (Brevet)",
+    "Calcul littéral : l'erreur qui a coûté 2 points à Léa",
+    "Développer, factoriser : enfin la différence"
+  ],
+  "scenes": [
+    {"type": "titre", "ecran": "3(x + 2) = 3x + 2 ?", "voix": "Léa est sûre d'elle. Au contrôle, elle écrit : trois fois, entre parenthèses, x plus deux, égale trois x plus deux. Et elle perd des points."},
+    {"type": "texte", "ecran": "Léa est fictive, son erreur est très courante", "voix": "Léa n'existe pas, mais son erreur, beaucoup d'élèves la font. Aujourd'hui, on la répare ensemble."},
+    {"type": "texte", "ecran": "Développer = produit → somme", "voix": "Développer, c'est transformer une multiplication en addition. Le nombre devant la parenthèse doit multiplier tout ce qu'il y a dedans."},
+    {"type": "formule", "ecran": "3(x + 2) = 3x + 6", "voix": "Trois fois x, trois x. Trois fois deux, six. Le bon résultat, c'est trois x plus six. Léa avait oublié de multiplier le deux."},
+    {"type": "texte", "ecran": "Comme un facteur qui distribue", "voix": "Imagine le trois comme un facteur. Il doit distribuer une lettre à chaque maison de la parenthèse. Il n'en oublie aucune."},
+    {"type": "formule", "ecran": "(x + 2)(x + 3) = x² + 5x + 6", "voix": "Avec deux parenthèses, chaque terme de la première multiplie chaque terme de la seconde. x carré, plus trois x, plus deux x, plus six. Donc x carré plus cinq x plus six."},
+    {"type": "texte", "ecran": "Factoriser = somme → produit", "voix": "La semaine suivante, Léa découvre l'inverse : factoriser. On part d'une addition, et on la transforme en multiplication."},
+    {"type": "formule", "ecran": "5x + 15 = 5(x + 3)", "voix": "Cinq x plus quinze. Cinq est dans les deux termes : c'est le facteur commun. On le sort devant : cinq, entre parenthèses, x plus trois."},
+    {"type": "piege", "ecran": "−2(x − 5) = −2x + 10", "voix": "Dernier piège : le signe moins. Moins deux fois moins cinq, ça fait plus dix. Moins par moins donne plus."},
+    {"type": "texte", "ecran": "QUIZ : développe 4(x − 3)", "voix": "À toi d'aider Léa. Développe quatre fois, entre parenthèses, x moins trois."},
+    {"type": "pause", "ecran": ""},
+    {"type": "formule", "ecran": "4(x − 3) = 4x − 12", "voix": "Quatre fois x, quatre x. Quatre fois moins trois, moins douze. Réponse : quatre x moins douze. Léa a validé !"},
+    {"type": "liste", "ecran": "À retenir", "items": ["Développer : on multiplie tout", "Factoriser : on sort le facteur commun", "Moins par moins donne plus"], "voix": "Retiens : développer, on multiplie chaque terme. Factoriser, on sort le facteur commun. Et moins par moins donne plus."},
+    {"type": "titre", "ecran": "Et toi, quelle erreur ?", "voix": "Quelle erreur de calcul littéral fais-tu le plus souvent ? Raconte-la en commentaire, et abonne-toi pour la suite."}
+  ],
+  "description": "Développer et factoriser expliqués à travers l'histoire de Léa (personnage fictif), qui fait l'erreur la plus courante en calcul littéral.\n\nChapitres :\n0:00 L'erreur de Léa\n0:15 Développer\n0:40 Double distributivité\n0:55 Factoriser\n1:10 Le piège du signe\n1:20 Quiz\n1:40 À retenir\n\nÀ retenir :\n1. Développer : le facteur multiplie chaque terme de la parenthèse.\n2. Factoriser : on met le facteur commun devant.\n3. Moins par moins donne plus.\n\nAbonne-toi pour réviser tout le Brevet !",
+  "tags": ["calcul littéral", "développer", "factoriser", "distributivité", "double distributivité", "brevet maths", "maths 4e", "maths 3e", "révision brevet", "facteur commun", "erreur calcul littéral", "cours maths", "brevet 2027", "méthode maths", "réviser les maths"],
+  "hashtags": ["#Brevet", "#Maths", "#CalculLittéral"],
+  "commentaire": "Ton erreur la plus fréquente en calcul littéral ? Raconte !",
+  "verification": [
+    "3(x+2)=3x+6 ; (x+2)(x+3)=x²+5x+6 ; 5x+15=5(x+3) ; −2(x−5)=−2x+10 ; 4(x−3)=4x−12.",
+    "Léa est un personnage fictif (l'écran l'indique).",
+    "Le chapitrage de la description doit correspondre aux minutages réels."
+  ]
+}
