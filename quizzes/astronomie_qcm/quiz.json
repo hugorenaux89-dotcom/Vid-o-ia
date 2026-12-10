@@ -1,0 +1,221 @@
+{
+ "title": "ASTRONOMIE",
+ "logo": "🔭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔭",
+   "🌌",
+   "⭐",
+   "🌙",
+   "☄️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES ÉTOILES !",
+ "accroche_voice": "Dix questions sur les étoiles et le ciel. Lève les yeux !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☀️",
+    "prompt": "Le Soleil est...",
+    "options": [
+     "Une planète",
+     "Une étoile",
+     "Une comète",
+     "Un satellite"
+    ],
+    "answer": 1
+   },
+   "short": "Une étoile",
+   "big": "B. UNE ÉTOILE",
+   "voice_q": "Le Soleil est...",
+   "voice_r": "Le Soleil est une étoile ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌌",
+    "prompt": "Comment s'appelle notre galaxie ?",
+    "options": [
+     "Andromède",
+     "La Voie lactée",
+     "Orion",
+     "Le Nuage"
+    ],
+    "answer": 1
+   },
+   "short": "Voie lactée",
+   "big": "B. LA VOIE LACTÉE",
+   "voice_q": "Comment s'appelle notre galaxie ?",
+   "voice_r": "C'est la Voie lactée !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌙",
+    "prompt": "Combien de temps met la lumière du Soleil pour arriver sur Terre ?",
+    "options": [
+     "8 secondes",
+     "8 minutes",
+     "8 heures",
+     "8 jours"
+    ],
+    "answer": 1
+   },
+   "short": "8 minutes",
+   "big": "B. 8 MINUTES",
+   "voice_q": "Combien de temps met la lumière du Soleil pour arriver sur Terre ?",
+   "voice_r": "Environ huit minutes ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⭐",
+    "prompt": "Quelle étoile indique le nord ?",
+    "options": [
+     "Sirius",
+     "L'étoile Polaire",
+     "Véga",
+     "Bételgeuse"
+    ],
+    "answer": 1
+   },
+   "short": "Polaire",
+   "big": "B. L'ÉTOILE POLAIRE",
+   "voice_q": "Quelle étoile indique le nord ?",
+   "voice_r": "C'est l'étoile Polaire !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐻",
+    "prompt": "Dans quelle constellation trouve-t-on la casserole ?",
+    "options": [
+     "Orion",
+     "La Grande Ourse",
+     "Le Cygne",
+     "Cassiopée"
+    ],
+    "answer": 1
+   },
+   "short": "Grande Ourse",
+   "big": "B. LA GRANDE OURSE",
+   "voice_q": "Dans quelle constellation trouve-t-on la casserole ?",
+   "voice_r": "Dans la Grande Ourse !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☄️",
+    "prompt": "Comment appelle-t-on une étoile filante ?",
+    "options": [
+     "Une comète",
+     "Un météore",
+     "Une nova",
+     "Un quasar"
+    ],
+    "answer": 1
+   },
+   "short": "Un météore",
+   "big": "B. UN MÉTÉORE",
+   "voice_q": "Comment appelle-t-on une étoile filante ?",
+   "voice_r": "C'est un météore ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕳️",
+    "prompt": "Comment s'appelle un objet dont même la lumière ne peut s'échapper ?",
+    "options": [
+     "Un trou noir",
+     "Une naine blanche",
+     "Un pulsar",
+     "Une nébuleuse"
+    ],
+    "answer": 0
+   },
+   "short": "Trou noir",
+   "big": "A. UN TROU NOIR",
+   "voice_q": "Comment s'appelle un objet dont même la lumière ne peut s'échapper ?",
+   "voice_r": "C'est un trou noir !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔴",
+    "prompt": "De quelle couleur sont les étoiles les plus chaudes ?",
+    "options": [
+     "Rouges",
+     "Jaunes",
+     "Bleues",
+     "Orange"
+    ],
+    "answer": 2
+   },
+   "short": "Bleues",
+   "big": "C. BLEUES",
+   "voice_q": "De quelle couleur sont les étoiles les plus chaudes ?",
+   "voice_r": "Les étoiles les plus chaudes sont bleues !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👨‍🚀",
+    "prompt": "En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?",
+    "options": [
+     "1959",
+     "1969",
+     "1979",
+     "1989"
+    ],
+    "answer": 1
+   },
+   "short": "1969",
+   "big": "B. 1969",
+   "voice_q": "En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?",
+   "voice_r": "En mille neuf cent soixante-neuf !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌠",
+    "prompt": "Quelle est l'étoile la plus brillante du ciel nocturne ?",
+    "options": [
+     "Sirius",
+     "Polaris",
+     "Rigel",
+     "Antarès"
+    ],
+    "answer": 0
+   },
+   "short": "Sirius",
+   "big": "A. SIRIUS",
+   "voice_q": "Quelle est l'étoile la plus brillante du ciel nocturne ?",
+   "voice_r": "C'est Sirius !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

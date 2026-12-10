@@ -1,0 +1,137 @@
+{
+ "title": "OBJETS EN EMOJIS",
+ "logo": "🔦",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔦",
+   "🔑",
+   "📎",
+   "🧲",
+   "🪑"
+  ]
+ },
+ "accroche_screen": "10 OBJETS CACHÉS\nEN EMOJIS !",
+ "accroche_voice": "Dix objets cachés dans les émojis. Ouvre bien les yeux !",
+ "default_qtext": "QUEL\nOBJET ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔨🪵"
+   },
+   "short": "Marteau",
+   "big": "LE MARTEAU",
+   "voice_r": "C'est le marteau ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦷🪥"
+   },
+   "short": "Brosse à dents",
+   "big": "BROSSE\nÀ DENTS",
+   "voice_r": "La brosse à dents !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔑🚪"
+   },
+   "short": "Clé",
+   "big": "LA CLÉ",
+   "voice_r": "C'est la clé ! Bien joué !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📺🕹️"
+   },
+   "short": "Télécommande",
+   "big": "TÉLÉCOMMANDE",
+   "voice_r": "La télécommande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💡🔦"
+   },
+   "short": "Lampe de poche",
+   "big": "LAMPE\nDE POCHE",
+   "voice_r": "La lampe de poche !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "✂️📄"
+   },
+   "short": "Ciseaux",
+   "big": "LES CISEAUX",
+   "voice_r": "Ce sont les ciseaux ! Bravo !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧲📎"
+   },
+   "short": "Aimant",
+   "big": "L'AIMANT",
+   "voice_r": "C'est l'aimant !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪞💄"
+   },
+   "short": "Miroir",
+   "big": "LE MIROIR",
+   "voice_r": "C'est le miroir !",
+   "voice_q": "Concentre-toi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌡️🤒"
+   },
+   "short": "Thermomètre",
+   "big": "THERMOMÈTRE",
+   "voice_r": "C'est le thermomètre !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔭🌙"
+   },
+   "short": "Télescope",
+   "big": "TÉLESCOPE",
+   "voice_r": "C'est le télescope !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

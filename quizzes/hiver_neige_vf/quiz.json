@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "❄️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "❄️",
+   "⛄",
+   "🧊",
+   "🎿",
+   "🧣"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nL'HIVER !",
+ "accroche_voice": "Vrai ou faux, spécial hiver. Couvre-toi bien !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "❄️",
+    "text": "Il n'existe jamais deux flocons de neige parfaitement identiques.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il n'existe jamais deux flocons de neige parfaitement identiques.",
+   "voice_r": "Vrai ! C'est ce qu'on pense, ils sont tous uniques !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧊",
+    "text": "L'eau salée gèle plus facilement que l'eau douce.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "L'eau salée gèle plus facilement que l'eau douce.",
+   "voice_r": "Faux ! C'est l'inverse, le sel empêche de geler !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐻",
+    "text": "Certains animaux dorment tout l'hiver.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certains animaux dorment tout l'hiver.",
+   "voice_r": "Vrai ! Ça s'appelle l'hibernation !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "Quand c'est l'hiver en France, c'est l'été en Australie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Quand c'est l'hiver en France, c'est l'été en Australie.",
+   "voice_r": "Vrai ! Les saisons sont inversées !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧠",
+    "text": "On perd la majorité de sa chaleur par la tête.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "On perd la majorité de sa chaleur par la tête.",
+   "voice_r": "Faux ! C'est un mythe, la tête n'en perd pas plus qu'ailleurs !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⛄",
+    "text": "La neige est blanche car elle reflète toute la lumière.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La neige est blanche car elle reflète toute la lumière.",
+   "voice_r": "Vrai ! Elle renvoie toutes les couleurs !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏔️",
+    "text": "Il peut neiger dans le désert du Sahara.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il peut neiger dans le désert du Sahara.",
+   "voice_r": "Vrai ! C'est rare, mais c'est déjà arrivé !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐧",
+    "text": "Les manchots vivent au pôle Nord.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les manchots vivent au pôle Nord.",
+   "voice_r": "Faux ! Ils vivent dans l'hémisphère Sud !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌡️",
+    "text": "La température la plus basse mesurée sur Terre est d'environ moins quatre-vingt-neuf degrés.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La température la plus basse mesurée sur Terre est d'environ moins quatre-vingt-neuf degrés.",
+   "voice_r": "Vrai ! En Antarctique !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎿",
+    "text": "Le ski existe depuis des milliers d'années.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le ski existe depuis des milliers d'années.",
+   "voice_r": "Vrai ! Plus de cinq mille ans !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

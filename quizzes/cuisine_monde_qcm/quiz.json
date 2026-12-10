@@ -1,0 +1,221 @@
+{
+ "title": "CUISINE DU MONDE",
+ "logo": "🍜",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🍜",
+   "🍣",
+   "🌮",
+   "🍕",
+   "🥘"
+  ]
+ },
+ "accroche_screen": "10 PLATS\nDU MONDE !",
+ "accroche_voice": "Dix questions sur les plats du monde. Bon appétit !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍣",
+    "prompt": "De quel pays viennent les sushis ?",
+    "options": [
+     "Chine",
+     "Japon",
+     "Corée",
+     "Thaïlande"
+    ],
+    "answer": 1
+   },
+   "short": "Japon",
+   "big": "B. JAPON",
+   "voice_q": "De quel pays viennent les sushis ?",
+   "voice_r": "Les sushis viennent du Japon !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌮",
+    "prompt": "De quel pays viennent les tacos ?",
+    "options": [
+     "Espagne",
+     "Mexique",
+     "Brésil",
+     "Argentine"
+    ],
+    "answer": 1
+   },
+   "short": "Mexique",
+   "big": "B. MEXIQUE",
+   "voice_q": "De quel pays viennent les tacos ?",
+   "voice_r": "Les tacos viennent du Mexique !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥘",
+    "prompt": "Quel plat espagnol est fait de riz et de fruits de mer ?",
+    "options": [
+     "La paella",
+     "Le risotto",
+     "Le couscous",
+     "Le chili"
+    ],
+    "answer": 0
+   },
+   "short": "Paella",
+   "big": "A. LA PAELLA",
+   "voice_q": "Quel plat espagnol est fait de riz et de fruits de mer ?",
+   "voice_r": "C'est la paella ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍝",
+    "prompt": "Dans quel pays les pâtes carbonara sont-elles nées ?",
+    "options": [
+     "France",
+     "Italie",
+     "Grèce",
+     "Suisse"
+    ],
+    "answer": 1
+   },
+   "short": "Italie",
+   "big": "B. ITALIE",
+   "voice_q": "Dans quel pays les pâtes carbonara sont-elles nées ?",
+   "voice_r": "En Italie, à Rome !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥙",
+    "prompt": "Quel plat est fait de couches de viande grillée sur une broche verticale ?",
+    "options": [
+     "Le kebab",
+     "Le burger",
+     "Le hot-dog",
+     "Le taco"
+    ],
+    "answer": 0
+   },
+   "short": "Kebab",
+   "big": "A. LE KEBAB",
+   "voice_q": "Quel plat est fait de couches de viande grillée sur une broche verticale ?",
+   "voice_r": "C'est le kebab !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍲",
+    "prompt": "Le couscous est un plat traditionnel...",
+    "options": [
+     "D'Afrique du Nord",
+     "D'Asie",
+     "D'Amérique",
+     "D'Europe du Nord"
+    ],
+    "answer": 0
+   },
+   "short": "Afrique du",
+   "big": "A. D'AFRIQUE DU NORD",
+   "voice_q": "Le couscous est un plat traditionnel...",
+   "voice_r": "D'Afrique du Nord ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥟",
+    "prompt": "Comment s'appellent les raviolis chinois cuits à la vapeur ?",
+    "options": [
+     "Les dim sum",
+     "Les tapas",
+     "Les nems",
+     "Les samoussas"
+    ],
+    "answer": 0
+   },
+   "short": "Dim sum",
+   "big": "A. LES DIM SUM",
+   "voice_q": "Comment s'appellent les raviolis chinois cuits à la vapeur ?",
+   "voice_r": "Ce sont les dim sum !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧀",
+    "prompt": "De quel pays vient la fondue au fromage ?",
+    "options": [
+     "Suisse",
+     "Belgique",
+     "Pays-Bas",
+     "Danemark"
+    ],
+    "answer": 0
+   },
+   "short": "Suisse",
+   "big": "A. SUISSE",
+   "voice_q": "De quel pays vient la fondue au fromage ?",
+   "voice_r": "La fondue vient de Suisse !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍛",
+    "prompt": "Quel mélange d'épices est typique de la cuisine indienne ?",
+    "options": [
+     "Le curry",
+     "Le pesto",
+     "La harissa",
+     "Le wasabi"
+    ],
+    "answer": 0
+   },
+   "short": "Curry",
+   "big": "A. LE CURRY",
+   "voice_q": "Quel mélange d'épices est typique de la cuisine indienne ?",
+   "voice_r": "C'est le curry !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍔",
+    "prompt": "Le hamburger tient son nom de quelle ville ?",
+    "options": [
+     "Hambourg",
+     "Hamilton",
+     "Hanovre",
+     "Amsterdam"
+    ],
+    "answer": 0
+   },
+   "short": "Hambourg",
+   "big": "A. HAMBOURG",
+   "voice_q": "Le hamburger tient son nom de quelle ville ?",
+   "voice_r": "De Hambourg, en Allemagne !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
