@@ -11,7 +11,7 @@ qcm("egypte_antique_qcm", "ÉGYPTE ANTIQUE", "🐫", ["🐫", "🔺", "🏺", "�
     ("👑", "Quel pharaon a été retrouvé avec un trésor intact en mille neuf cent vingt-deux ?", ["Ramsès Deux", "Toutânkhamon", "Khéops", "Akhenaton"], 1, "Toutânkhamon", "Toutânkhamon !", ""),
     ("🔑", "Quelle pierre a permis de déchiffrer les hiéroglyphes ?", ["La pierre de Rosette", "La pierre philosophale", "La pierre de lune", "Le menhir"], 0, "Rosette", "La pierre de Rosette ! Grâce à Champollion !", ""),
     ("🐈", "Quel animal était sacré en Égypte ?", ["Le chien", "Le chat", "Le cheval", "Le lapin"], 1, "Le chat", "Le chat !", ""),
-    ("🔺", "Pour quel pharaon a été construite la grande pyramide ?", ["Toutânkhamon", "Khéops", "Ramsès", "Cléopâtre"], 1, "Khéops", "Khéops !", ""),
+    ("🔺", "Pour quel pharaon a été construite la grande pyramide ?", ["Toutânkhamon", "Khéops", "Ramsès", "Cléopâtre"], 1, "Khéops", "Pour le pharaon Khéops !", ""),
     ("🐺", "Quel dieu à tête de chacal guidait les morts ?", ["Râ", "Anubis", "Horus", "Osiris"], 1, "Anubis", "Anubis !", ""),
 ])
 
