@@ -9,7 +9,7 @@ emo("drapeaux_europe_2", "DRAPEAUX D'EUROPE", "🏳️", ["🇪🇺", "🇳🇴"
     ("🇦🇹", "Autriche", "AUTRICHE", "L'Autriche !"),
     ("🇩🇰", "Danemark", "DANEMARK", "Le Danemark !"),
     ("🇫🇮", "Finlande", "FINLANDE", "La Finlande !"),
-    ("🇨🇿", "Tchéquie", "TCHÉQUIE", "La Tchéquie !"),
+    ("🇨🇿", "Tchéquie", "TCHÉQUIE", "C'est la République tchèque !"),
     ("🇸🇰", "Slovaquie", "SLOVAQUIE", "La Slovaquie !"),
     ("🇪🇪", "Estonie", "ESTONIE", "L'Estonie !"),
     ("🇲🇪", "Monténégro", "MONTÉNÉGRO", "Le Monténégro !"),
