@@ -1,0 +1,121 @@
+{
+ "numero": 14,
+ "titre": "Commutativité et associativité de l'addition",
+ "niveau": "Niveau : CM2 – 5e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}17 + 48 + 3 + 2",
+    "Par quoi commences-tu ?"
+   ],
+   "voix": "Dix-sept plus quarante-huit plus trois plus deux. Si tu calcules dans l'ordre, c'est long. Mais tu as le droit de changer l'ordre… et c'est totalement autorisé !",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu réorganiseras une addition",
+    "{v}pour la rendre facile"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras réorganiser une addition pour la rendre facile, grâce à deux propriétés aux noms impressionnants."
+  },
+  {
+   "ecran": [
+    "Commutativité :",
+    "{b}a + b = b + a",
+    "{v}8 + 5 = 5 + 8 = 13"
+   ],
+   "voix": "Première propriété : la commutativité. Ça veut dire qu'on peut changer l'ordre des termes. Huit plus cinq, c'est pareil que cinq plus huit. Comme mettre ses chaussettes : gauche puis droite, ou droite puis gauche, le résultat est le même.",
+   "chapitre": "La commutativité"
+  },
+  {
+   "ecran": [
+    "Associativité :",
+    "{b}(a + b) + c = a + (b + c)",
+    "{v}(6 + 7) + 3 = 6 + (7 + 3) = 16"
+   ],
+   "voix": "Deuxième propriété : l'associativité. On peut regrouper les termes comme on veut. Six plus sept, puis plus trois, c'est pareil que six plus le groupe sept plus trois. Et sept plus trois, ça fait dix : beaucoup plus simple !",
+   "chapitre": "L'associativité"
+  },
+  {
+   "ecran": [
+    "17 + 48 + 3 + 2",
+    "= ({b}17 + 3{/}) + ({b}48 + 2{/})",
+    "= 20 + 50 = {v}70"
+   ],
+   "voix": "Revenons à notre calcul. On rapproche dix-sept et trois, qui font vingt. Puis quarante-huit et deux, qui font cinquante. Vingt plus cinquante : soixante-dix. Trois secondes chrono.",
+   "chapitre": "En pratique"
+  },
+  {
+   "ecran": [
+    "La stratégie :",
+    "{o}cherche les paires qui font",
+    "{o}10, 20, 50, 100…"
+   ],
+   "voix": "La stratégie est toujours la même : cherche les paires de nombres qui forment un nombre rond, comme dix, vingt, cinquante ou cent. Regroupe-les d'abord."
+  },
+  {
+   "ecran": [
+    "25 + 64 + 75 + 36",
+    "= ({b}25 + 75{/}) + ({b}64 + 36{/})",
+    "= 100 + 100 = {v}200"
+   ],
+   "voix": "Encore un exemple : vingt-cinq plus soixante-quatre plus soixante-quinze plus trente-six. Vingt-cinq plus soixante-quinze, cent. Soixante-quatre plus trente-six, cent. Total : deux cents."
+  },
+  {
+   "ecran": [
+    "{r}Ça ne marche pas",
+    "{r}avec la soustraction !",
+    "10 − 3 = 7  mais  3 − 10 ≠ 7"
+   ],
+   "voix": "Attention, le piège : ces propriétés marchent pour l'addition et la multiplication, mais pas pour la soustraction ! Dix moins trois fait sept, mais trois moins dix, ce n'est pas du tout pareil.",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}36 + 19 + 64 + 1",
+    "Mets pause ⏸"
+   ],
+   "voix": "À toi. Calcule astucieusement : trente-six plus dix-neuf plus soixante-quatre plus un. Mets pause.",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "Correction",
+    "(36 + 64) + (19 + 1)",
+    "{v}= 100 + 20 = 120"
+   ],
+   "voix": "Correction : trente-six plus soixante-quatre, cent. Dix-neuf plus un, vingt. Total : cent vingt."
+  },
+  {
+   "ecran": [
+    "Commutativité : l'ordre",
+    "Associativité : les groupes",
+    "{o}Vidéo suivante : n° 15"
+   ],
+   "voix": "Retiens : commutativité, on change l'ordre ; associativité, on change les groupes. Écris ta réponse en commentaire, et abonne-toi. Prochaine vidéo : additionner des grands nombres sans erreur. Une vidéo par jour, et les maths deviennent faciles.",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Commutativité et associativité : simple !",
+   "Additionner malin : change l'ordre",
+   "17 + 48 + 3 + 2 en 3 secondes"
+  ],
+  "description": "Commutativité et associativité : deux mots compliqués pour deux idées très simples ! Dans une addition, on peut changer l'ordre des termes et les regrouper comme on veut. Tu apprends à chercher les paires qui font 10, 20, 50 ou 100 pour calculer beaucoup plus vite, et pourquoi ça ne marche pas avec la soustraction. Exercice corrigé à la fin.\n\nNiveau : CM2 – 5e.\n\nVidéo n° 14 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac. Abonne-toi pour ne rien rater !",
+  "tiktok": "Change l'ordre, calcule plus vite 🔄 Vidéo 14/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CM2",
+   "#6eme",
+   "#5eme",
+   "#calculmental"
+  ],
+  "miniature": "CHANGE L'ORDRE !",
+  "commentaire": "36 + 19 + 64 + 1 = ? Calcule malin 👇"
+ }
+}

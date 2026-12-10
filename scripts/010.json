@@ -1,0 +1,121 @@
+{
+ "numero": 10,
+ "titre": "L'addition : le sens et le vocabulaire (somme, termes)",
+ "niveau": "Niveau : CP – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}somme · terme · total",
+    "Tu connais ces mots ?"
+   ],
+   "voix": "Somme, terme, total… Ces mots apparaissent dans tous les exercices. Si tu ne les connais pas, tu peux rater un problème simplement parce que tu n'as pas compris la question.",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu sauras quand additionner",
+    "{v}et avec les bons mots"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras ce qu'est vraiment une addition, quand l'utiliser, et le bon vocabulaire."
+  },
+  {
+   "ecran": [
+    "Additionner =",
+    "{b}réunir{/} ou {b}ajouter",
+    "{v}5 billes + 3 billes = 8 billes"
+   ],
+   "voix": "Additionner, c'est réunir des quantités, ou ajouter quelque chose. Tu as cinq billes, on t'en donne trois : tu en as maintenant huit. Cinq plus trois égale huit.",
+   "chapitre": "Additionner, c'est quoi ?"
+  },
+  {
+   "ecran": [
+    "{b}5{/} + {b}3{/} = {v}8",
+    "5 et 3 : les {b}termes",
+    "8 : la {v}somme"
+   ],
+   "voix": "Dans cinq plus trois égale huit, les nombres qu'on additionne s'appellent les termes. Le résultat s'appelle la somme. Donc la somme de cinq et de trois, c'est huit.",
+   "chapitre": "Le vocabulaire"
+  },
+  {
+   "ecran": [
+    "Les mots qui annoncent souvent +",
+    "{o}en tout · au total · de plus",
+    "{o}ensemble · ajoute · gagne"
+   ],
+   "voix": "Dans un problème, certains mots annoncent souvent une addition : en tout, au total, de plus, ensemble, on ajoute, il gagne. Repère-les !"
+  },
+  {
+   "ecran": [
+    "Léa a 12 €, elle gagne 25 €.",
+    "Combien a-t-elle {o}au total{/} ?",
+    "{v}12 + 25 = 37 €"
+   ],
+   "voix": "Exemple. Léa a douze euros. Elle gagne vingt-cinq euros. Combien a-t-elle au total ? On réunit les deux quantités : douze plus vingt-cinq, trente-sept. Elle a trente-sept euros.",
+   "chapitre": "Exemple"
+  },
+  {
+   "ecran": [
+    "L'ordre ne compte pas",
+    "{b}12 + 25 = 25 + 12 = 37"
+   ],
+   "voix": "Une propriété très pratique : dans une addition, l'ordre ne change pas le résultat. Douze plus vingt-cinq, c'est pareil que vingt-cinq plus douze. On peut donc commencer par le nombre le plus facile."
+  },
+  {
+   "ecran": [
+    "Léa a 12 €, c'est {o}5 € de plus{/} que Tom.",
+    "{r}Tom a 17 € ?  ✗",
+    "{v}Tom a 12 − 5 = 7 € ✓"
+   ],
+   "voix": "Attention au piège ! Léa a douze euros, c'est cinq euros de plus que Tom. Combien a Tom ? Le mot plus apparaît, mais Tom a moins que Léa ! Il a douze moins cinq, soit sept euros. Lis toujours la phrase en entier.",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}Quelle est la somme",
+    "{o}de 48 et de 16 ?",
+    "Mets pause ⏸"
+   ],
+   "voix": "À toi. Quelle est la somme de quarante-huit et de seize ? Mets pause.",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "Correction",
+    "48 + 16 = 48 + 2 + 14",
+    "{v}= 50 + 14 = 64"
+   ],
+   "voix": "Correction : quarante-huit plus deux font cinquante, et il reste quatorze à ajouter. Cinquante plus quatorze, soixante-quatre."
+  },
+  {
+   "ecran": [
+    "termes + termes = {v}somme",
+    "Lis toute la phrase !",
+    "{o}Vidéo suivante : n° 11"
+   ],
+   "voix": "Retiens : les nombres s'appellent les termes, le résultat la somme, et on lit toujours la phrase en entier. Écris ta réponse en commentaire, et abonne-toi pour la suite. Prochaine vidéo : poser une addition avec retenue. Une vidéo par jour, et les maths deviennent faciles.",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "L'addition : somme, termes, total",
+   "Addition : le piège du mot « plus »",
+   "Quand faut-il additionner ?"
+  ],
+  "description": "Somme, termes, total : maîtrise le vocabulaire de l'addition ! Dans cette vidéo, tu comprends ce que veut dire additionner (réunir, ajouter), comment s'appellent les nombres d'une addition, quels mots annoncent une addition dans un problème… et le piège du mot « plus » qui cache parfois une soustraction. Exercice corrigé à la fin.\n\nNiveau : CP – 6e.\n\nVidéo n° 10 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac. Abonne-toi pour ne rien rater !",
+  "tiktok": "Le piège du mot « plus » 😱 Vidéo 10/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#primaire",
+   "#6eme",
+   "#addition",
+   "#vocabulaire"
+  ],
+  "miniature": "SOMME OU TERME ?",
+  "commentaire": "Quelle est la somme de 48 et de 16 ? 👇"
+ }
+}

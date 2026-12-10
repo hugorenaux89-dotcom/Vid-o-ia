@@ -1,0 +1,115 @@
+{
+ "numero": 6,
+ "titre": "Placer des nombres sur une droite graduée",
+ "niveau": "Niveau : CE2 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "0 ——|——|——|—— 100",
+    "Où est {o}75{/} ?"
+   ],
+   "voix": "Sur cette droite, il y a zéro au début, et cent tout au bout. Où places-tu soixante-quinze ? Beaucoup d'élèves se trompent, parce qu'ils oublient une étape essentielle.",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu placeras et liras",
+    "{v}n'importe quel point"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras lire et placer n'importe quel nombre sur une droite graduée."
+  },
+  {
+   "ecran": [
+    "Une droite graduée =",
+    "une {b}origine{/} (souvent 0)",
+    "des graduations {b}régulières"
+   ],
+   "voix": "Une droite graduée, c'est comme une règle qui ne s'arrête jamais. Elle a une origine, souvent zéro, et des graduations régulièrement espacées, exactement comme sur ta règle.",
+   "chapitre": "La droite graduée"
+  },
+  {
+   "ecran": [
+    "Étape clé : le {o}pas",
+    "Entre 0 et 100 : 4 intervalles",
+    "{v}pas = 100 ÷ 4 = 25"
+   ],
+   "voix": "L'étape clé, c'est de trouver le pas : la valeur d'un petit intervalle. Entre zéro et cent, compte les intervalles, pas les traits. Ici, il y en a quatre. Le pas vaut donc cent divisé par quatre, soit vingt-cinq.",
+   "chapitre": "Trouver le pas"
+  },
+  {
+   "ecran": [
+    "0 · 25 · 50 · {o}75{/} · 100",
+    "{v}75 = 3e graduation"
+   ],
+   "voix": "Maintenant c'est facile : on avance de vingt-cinq à chaque graduation. Vingt-cinq, cinquante, soixante-quinze. Soixante-quinze est donc sur la troisième graduation après zéro."
+  },
+  {
+   "ecran": [
+    "500 —|—|—|—|— 600",
+    "5 intervalles → pas = {b}20",
+    "2e graduation → {v}540"
+   ],
+   "voix": "Pour lire un point, même méthode. Entre cinq cents et six cents, il y a cinq intervalles. Le pas vaut cent divisé par cinq, soit vingt. Un point sur la deuxième graduation après cinq cents correspond à cinq cent quarante.",
+   "chapitre": "Lire un point"
+  },
+  {
+   "ecran": [
+    "{r}Piège : compter les traits",
+    "{r}4 traits au milieu = 5 espaces",
+    "{v}Compte les espaces !"
+   ],
+   "voix": "Le piège classique : compter les traits au lieu des espaces. Entre deux nombres, s'il y a quatre traits au milieu, il y a cinq espaces. Compte toujours les espaces entre les traits.",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "0 ——————— 1 000",
+    "{o}10 intervalles réguliers",
+    "{o}Valeur de la 7e graduation ?",
+    "Mets pause ⏸"
+   ],
+   "voix": "À toi. Entre zéro et mille, il y a dix intervalles réguliers. Quelle valeur se trouve sur la septième graduation ? Mets pause.",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "Correction",
+    "pas = 1 000 ÷ 10 = 100",
+    "{v}7e graduation → 700"
+   ],
+   "voix": "Correction : le pas vaut mille divisé par dix, soit cent. La septième graduation correspond donc à sept cents."
+  },
+  {
+   "ecran": [
+    "1. Compte les intervalles",
+    "2. Calcule le pas",
+    "3. Avance de pas en pas",
+    "{o}Vidéo suivante : n° 7"
+   ],
+   "voix": "Retiens les trois étapes : compte les intervalles, calcule le pas, puis avance de pas en pas. Écris ta réponse en commentaire, et abonne-toi pour la suite. Prochaine vidéo : décomposer un nombre de plusieurs façons. Une vidéo par jour, et les maths deviennent faciles.",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Droite graduée : trouver le pas facilement",
+   "Placer un nombre sur une droite graduée",
+   "Droite graduée : le piège des traits"
+  ],
+  "description": "Comment placer ou lire un nombre sur une droite graduée ? Tout repose sur le pas : la valeur d'un intervalle. Dans cette vidéo, tu apprends à compter les intervalles (et pas les traits !), à calculer le pas, puis à avancer de graduation en graduation. Exercice corrigé à la fin.\n\nNiveau : CE2 – 6e.\n\nVidéo n° 6 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac. Abonne-toi pour ne rien rater !",
+  "tiktok": "Droite graduée : la méthode du pas 📏 Vidéo 6/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#primaire",
+   "#6eme",
+   "#droitegraduee",
+   "#numeration"
+  ],
+  "miniature": "TROUVE LE PAS !",
+  "commentaire": "0 à 1 000 en 10 intervalles : quelle valeur à la 7e graduation ? 👇"
+ }
+}

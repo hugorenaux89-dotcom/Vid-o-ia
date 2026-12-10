@@ -1,0 +1,118 @@
+{
+ "numero": 9,
+ "titre": "Les millions et les milliards : comprendre les ordres de grandeur",
+ "niveau": "Niveau : CM2 – 5e",
+ "scenes": [
+  {
+   "ecran": [
+    "1 million de secondes ≈ {o}?",
+    "1 milliard de secondes ≈ {o}?"
+   ],
+   "voix": "Un million de secondes, ça fait combien de temps ? Et un milliard de secondes ? Tu vas être surpris : la différence est énorme.",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu comprendras vraiment",
+    "{v}la taille des grands nombres"
+   ],
+   "voix": "À la fin de cette vidéo, tu comprendras vraiment la taille d'un million et d'un milliard, et tu sauras passer de l'un à l'autre."
+  },
+  {
+   "ecran": [
+    "1 000 = mille",
+    "1 000 000 = {b}un million{/} (6 zéros)",
+    "1 000 000 000 = {b}un milliard{/} (9 zéros)"
+   ],
+   "voix": "Commençons par les écrire. Mille a trois zéros. Un million a six zéros : c'est mille fois mille. Un milliard a neuf zéros : c'est mille millions.",
+   "chapitre": "Million et milliard"
+  },
+  {
+   "ecran": [
+    "{b}× 1 000{/} à chaque étape",
+    "mille → million → milliard"
+   ],
+   "voix": "Retiens bien : à chaque étape, on multiplie par mille. Un million, c'est mille milliers. Un milliard, c'est mille millions. Ce n'est pas dix fois plus, c'est mille fois plus !"
+  },
+  {
+   "ecran": [
+    "1 million de secondes",
+    "{v}≈ 11 jours et demi"
+   ],
+   "voix": "Revenons aux secondes. Un million de secondes, c'est environ onze jours et demi. Moins de deux semaines.",
+   "chapitre": "Les secondes"
+  },
+  {
+   "ecran": [
+    "1 milliard de secondes",
+    "{o}≈ 31 ans et 8 mois"
+   ],
+   "voix": "Et un milliard de secondes ? Environ trente et un ans et huit mois ! Tu vois l'écart : le million tient en deux semaines, le milliard dans une bonne partie d'une vie."
+  },
+  {
+   "ecran": [
+    "France : {b}≈ 68 millions{/} d'habitants",
+    "Terre : {b}≈ 8 milliards{/} d'humains",
+    "{v}≈ 120 fois plus"
+   ],
+   "voix": "Pour te repérer : la France compte environ soixante-huit millions d'habitants. La Terre, environ huit milliards d'humains. C'est à peu près cent vingt fois plus.",
+   "chapitre": "Des repères"
+  },
+  {
+   "ecran": [
+    "{r}« Juste 3 zéros de plus »",
+    "{v}3 zéros de plus = × 1 000 !"
+   ],
+   "voix": "Le piège classique : croire qu'un milliard est juste un peu plus qu'un million, parce qu'il n'a que trois zéros de plus. Trois zéros de plus, c'est mille fois plus !",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}Combien de millions",
+    "{o}dans 5 milliards ?",
+    "Mets pause ⏸"
+   ],
+   "voix": "À toi. Combien y a-t-il de millions dans cinq milliards ? Mets pause.",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "Correction",
+    "1 milliard = 1 000 millions",
+    "{v}5 milliards = 5 000 millions"
+   ],
+   "voix": "Correction : un milliard, c'est mille millions. Donc cinq milliards, c'est cinq mille millions."
+  },
+  {
+   "ecran": [
+    "Million : 6 zéros",
+    "Milliard : 9 zéros = 1 000 millions",
+    "{o}Vidéo suivante : n° 10"
+   ],
+   "voix": "Retiens : un million a six zéros, un milliard en a neuf, et c'est mille fois plus. Écris ta réponse en commentaire, et abonne-toi pour la suite. Prochaine vidéo : on attaque l'addition ! Une vidéo par jour, et les maths deviennent faciles.",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "1 milliard de secondes = combien d'années ?",
+   "Million et milliard : la vraie différence",
+   "Comprendre les très grands nombres"
+  ],
+  "description": "Un million de secondes, c'est environ 11 jours et demi. Un milliard de secondes, c'est plus de 31 ans ! Dans cette vidéo, tu comprends enfin la taille des grands nombres : combien de zéros dans un million et un milliard, pourquoi on multiplie par 1 000 à chaque étape, et des repères concrets (population de la France et de la Terre). Exercice corrigé à la fin.\n\nNiveau : CM2 – 5e.\n\nVidéo n° 9 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac. Abonne-toi pour ne rien rater !",
+  "tiktok": "1 milliard de secondes = 31 ans 🤯 Vidéo 9/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CM2",
+   "#6eme",
+   "#grandsnombres",
+   "#culturegenerale"
+  ],
+  "miniature": "1 MILLIARD DE SECONDES ?",
+  "commentaire": "Combien de millions dans 5 milliards ? 👇"
+ }
+}

@@ -105,7 +105,10 @@ def fabrique(chemin_script, dossier_sortie="videos"):
     tmp = tempfile.mkdtemp(prefix=f"video{nom}_")
     morceaux, total = [], 0.0
     k = 0
+    chapitres = []
     for scene in video["scenes"]:
+        if scene.get("chapitre"):
+            chapitres.append((total, scene["chapitre"]))
         for p in phrases(scene["voix"]):
             k += 1
             wav = f"{tmp}/{k:03d}.wav"
@@ -141,7 +144,10 @@ def fabrique(chemin_script, dossier_sortie="videos"):
     pub = video["publication"]
     with open(f"{dossier_sortie}/{nom}-publication.txt", "w", encoding="utf-8") as f:
         f.write(f"TITRES :\n- " + "\n- ".join(pub["titres"]) + "\n\n")
-        f.write(f"DESCRIPTION YOUTUBE :\n{pub['description']}\n\n")
+        desc = pub["description"]
+        if chapitres:
+            desc += "\n\n" + "\n".join(f"{int(t)//60:02d}:{int(t)%60:02d} {c}" for t, c in chapitres)
+        f.write(f"DESCRIPTION YOUTUBE :\n{desc}\n\n")
         f.write(f"LÉGENDE TIKTOK :\n{pub['tiktok']}\n\n")
         f.write(f"HASHTAGS :\n{' '.join(pub['hashtags'])}\n\n")
         f.write(f"TEXTE MINIATURE :\n{pub['miniature']}\n\n")

@@ -1,0 +1,115 @@
+{
+ "numero": 4,
+ "titre": "Arrondir un nombre entier à la dizaine, centaine, millier",
+ "niveau": "Niveau : CM2 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}4 739 €",
+    "Arrondi à la centaine ?"
+   ],
+   "voix": "Un vélo coûte quatre mille sept cent trente-neuf euros. Ton ami dit : environ quatre mille sept cents. Ta sœur dit : environ quatre mille huit cents. Qui a raison ?",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu arrondiras à la dizaine,",
+    "{v}la centaine ou le millier"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras arrondir n'importe quel nombre entier, à la dizaine, à la centaine ou au millier."
+  },
+  {
+   "ecran": [
+    "Arrondir = trouver",
+    "{b}le nombre rond le plus proche",
+    "4 700  ←  4 739  →  4 800"
+   ],
+   "voix": "Arrondir, c'est remplacer un nombre par le nombre rond le plus proche. Quatre mille sept cent trente-neuf est entre quatre mille sept cents et quatre mille huit cents. Lequel est le plus proche ?",
+   "chapitre": "Arrondir, c'est quoi ?"
+  },
+  {
+   "ecran": [
+    "1. Repère le chiffre demandé",
+    "2. Regarde {o}le chiffre à sa droite",
+    "{v}0 à 4 → on garde",
+    "{v}5 à 9 → on ajoute 1"
+   ],
+   "voix": "La méthode tient en deux étapes. Un : repère le chiffre de la position demandée. Deux : regarde le chiffre juste à sa droite. Si c'est zéro, un, deux, trois ou quatre, on garde. Si c'est cinq, six, sept, huit ou neuf, on ajoute un.",
+   "chapitre": "La méthode"
+  },
+  {
+   "ecran": [
+    "À la centaine : 4 {b}7{o}3{/}9",
+    "3 < 5 → on garde le 7",
+    "{v}4 739 ≈ 4 700"
+   ],
+   "voix": "Arrondissons à la centaine. Le chiffre des centaines est sept. Juste à droite, il y a trois. Trois, c'est moins que cinq, donc on garde le sept, et on remplace la suite par des zéros. Résultat : quatre mille sept cents. Ton ami avait raison !",
+   "chapitre": "Exemples"
+  },
+  {
+   "ecran": [
+    "Au millier : {b}4{o}7{/}39",
+    "7 ≥ 5 → le 4 devient 5",
+    "{v}4 739 ≈ 5 000"
+   ],
+   "voix": "Et au millier ? Le chiffre des milliers est quatre. Juste à droite, il y a sept. Sept, c'est cinq ou plus, donc le quatre devient cinq. Résultat : cinq mille."
+  },
+  {
+   "ecran": [
+    "{r}Piège : 2 960 à la centaine",
+    "9 + 1 = 10 → retenue !",
+    "{v}2 960 ≈ 3 000"
+   ],
+   "voix": "Le piège classique : quand le chiffre à arrondir est un neuf. Deux mille neuf cent soixante, à la centaine : le neuf doit augmenter de un. Il devient dix, donc on fait une retenue. Le résultat est trois mille.",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}Arrondis 58 462",
+    "{o}à la dizaine, puis au millier",
+    "Mets pause ⏸"
+   ],
+   "voix": "À toi. Arrondis cinquante-huit mille quatre cent soixante-deux, d'abord à la dizaine, puis au millier. Mets pause.",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "Correction",
+    "{v}Dizaine : 58 460",
+    "{v}Millier : 58 000"
+   ],
+   "voix": "Correction. À la dizaine : le chiffre à droite est deux, on garde, donc cinquante-huit mille quatre cent soixante. Au millier : le chiffre à droite est quatre, on garde, donc cinquante-huit mille."
+  },
+  {
+   "ecran": [
+    "Regarde le chiffre à droite",
+    "0–4 : on garde · 5–9 : +1",
+    "{o}Vidéo suivante : n° 5"
+   ],
+   "voix": "Retiens : on regarde toujours le chiffre juste à droite. De zéro à quatre, on garde. De cinq à neuf, on ajoute un. Écris tes réponses en commentaire, et abonne-toi pour la suite des cinq cents vidéos. Prochaine vidéo : les nombres pairs et impairs. Une vidéo par jour, et les maths deviennent faciles.",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Arrondir un nombre : la méthode en 2 étapes",
+   "Arrondir à la centaine sans se tromper",
+   "4 739 : 4 700 ou 4 800 ?"
+  ],
+  "description": "Comment arrondir un nombre entier à la dizaine, à la centaine ou au millier ? Une méthode en deux étapes : repérer le chiffre demandé, puis regarder le chiffre juste à sa droite (de 0 à 4 on garde, de 5 à 9 on ajoute 1). On voit aussi le piège du 9 qui crée une retenue, avec un exercice corrigé.\n\nNiveau : CM2 – 6e.\n\nVidéo n° 4 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac. Abonne-toi pour ne rien rater !",
+  "tiktok": "Arrondir un nombre en 2 étapes, sans piège 🎯 Vidéo 4/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#6eme",
+   "#CM2",
+   "#arrondir",
+   "#calcul"
+  ],
+  "miniature": "ARRONDIR SANS ERREUR",
+  "commentaire": "Arrondis 58 462 à la dizaine puis au millier 👇"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "numero": 7,
+ "titre": "Décomposer un nombre de plusieurs façons",
+ "niveau": "Niveau : CE2 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}2 305",
+    "= 2 000 + 300 + 5",
+    "= 23 centaines + 5"
+   ],
+   "voix": "Deux mille trois cent cinq, c'est deux mille plus trois cents plus cinq. Mais c'est aussi vingt-trois centaines plus cinq. Un même nombre peut s'écrire de plein de façons. Et ça va te rendre très fort en calcul mental.",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu sauras décomposer un nombre",
+    "{v}de 4 façons différentes"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras décomposer un nombre de quatre façons différentes, et tu sauras à quoi ça sert."
+  },
+  {
+   "ecran": [
+    "Façon 1 : additive",
+    "6 482 =",
+    "{b}6 000 + 400 + 80 + 2"
+   ],
+   "voix": "Façon numéro un : la décomposition additive. On écrit la valeur de chaque chiffre, puis on les additionne. Six mille quatre cent quatre-vingt-deux égale six mille, plus quatre cents, plus quatre-vingts, plus deux.",
+   "chapitre": "Les 4 façons"
+  },
+  {
+   "ecran": [
+    "Façon 2 : avec × 10, × 100…",
+    "6 482 =",
+    "{b}(6 × 1 000) + (4 × 100)",
+    "{b}+ (8 × 10) + 2"
+   ],
+   "voix": "Façon numéro deux : avec des multiplications. Six fois mille, plus quatre fois cent, plus huit fois dix, plus deux. C'est exactement la même chose, mais on voit mieux la place de chaque chiffre."
+  },
+  {
+   "ecran": [
+    "Façon 3 : en regroupant",
+    "6 482 = {b}64{/} centaines + {b}82",
+    "6 482 = {b}648{/} dizaines + {b}2"
+   ],
+   "voix": "Façon numéro trois : en regroupant. Six mille quatre cent quatre-vingt-deux, c'est soixante-quatre centaines plus quatre-vingt-deux. Ou bien six cent quarante-huit dizaines plus deux."
+  },
+  {
+   "ecran": [
+    "Façon 4 : en lettres",
+    "{v}six mille quatre cent",
+    "{v}quatre-vingt-deux"
+   ],
+   "voix": "Façon numéro quatre : en lettres. Six mille quatre cent quatre-vingt-deux. Attention à l'orthographe : on écrit quatre-vingt-deux avec des traits d'union."
+  },
+  {
+   "ecran": [
+    "498 + 37",
+    "= 500 + 37 {o}− 2",
+    "{v}= 535"
+   ],
+   "voix": "À quoi ça sert ? Au calcul mental ! Pour calculer quatre cent quatre-vingt-dix-huit plus trente-sept, vois quatre cent quatre-vingt-dix-huit comme cinq cents moins deux. Cinq cents plus trente-sept, cinq cent trente-sept, moins deux : cinq cent trente-cinq.",
+   "chapitre": "À quoi ça sert ?"
+  },
+  {
+   "ecran": [
+    "{r}4 052 = 4 000 + 500 + 2  ✗",
+    "{v}4 052 = 4 000 + 50 + 2  ✓",
+    "le 0 garde la place des centaines"
+   ],
+   "voix": "Le piège classique : le zéro. Dans quatre mille cinquante-deux, le cinq est le chiffre des dizaines, pas des centaines. Il vaut donc cinquante, et pas cinq cents. Le zéro sert à garder la place vide des centaines.",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi ! Écris le nombre :",
+    "{o}(7 × 10 000) + (3 × 100) + 9",
+    "Mets pause ⏸"
+   ],
+   "voix": "À toi. Quel nombre s'écrit sept fois dix mille, plus trois fois cent, plus neuf ? Mets pause. Attention aux places vides !",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "Correction",
+    "70 000 + 300 + 9",
+    "{v}= 70 309"
+   ],
+   "voix": "Correction : soixante-dix mille, plus trois cents, plus neuf. Il n'y a ni milliers ni dizaines, donc on met des zéros. On obtient soixante-dix mille trois cent neuf."
+  },
+  {
+   "ecran": [
+    "additive · avec × 10",
+    "regroupée · en lettres",
+    "{o}Vidéo suivante : n° 8"
+   ],
+   "voix": "Retiens : un nombre a plusieurs écritures, et chacune peut t'aider à calculer. Écris ta réponse en commentaire, et abonne-toi pour la suite des cinq cents vidéos. Prochaine vidéo : encadrer un nombre entier. Une vidéo par jour, et les maths deviennent faciles.",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Décomposer un nombre : 4 méthodes",
+   "6 482 = ? Décomposer un nombre facilement",
+   "Décomposer pour calculer plus vite"
+  ],
+  "description": "Un même nombre peut s'écrire de plusieurs façons ! Dans cette vidéo : la décomposition additive, la décomposition avec des multiplications par 10, 100, 1 000, le regroupement en centaines ou dizaines, et l'écriture en lettres. Tu verras aussi comment la décomposition aide en calcul mental, et le piège du zéro. Exercice corrigé à la fin.\n\nNiveau : CE2 – 6e.\n\nVidéo n° 7 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac. Abonne-toi pour ne rien rater !",
+  "tiktok": "4 façons d'écrire le même nombre 🔢 Vidéo 7/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#primaire",
+   "#6eme",
+   "#decomposer",
+   "#calculmental"
+  ],
+  "miniature": "1 NOMBRE, 4 ÉCRITURES",
+  "commentaire": "Quel nombre fait (7 × 10 000) + (3 × 100) + 9 ? 👇"
+ }
+}

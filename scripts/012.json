@@ -1,0 +1,122 @@
+{
+ "numero": 12,
+ "titre": "Additionner de tête : les compléments à 10 et à 100",
+ "niveau": "Niveau : CP – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}37 + ? = 100",
+    "en 2 secondes ?"
+   ],
+   "voix": "Trente-sept plus combien égale cent ? Si tu as besoin de poser le calcul, cette vidéo va changer ta façon de calculer.",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu trouveras les compléments",
+    "{v}à 10 et à 100 de tête"
+   ],
+   "voix": "À la fin de cette vidéo, tu trouveras de tête les compléments à dix et à cent, et tu sauras t'en servir pour additionner vite."
+  },
+  {
+   "ecran": [
+    "Les paires magiques de 10",
+    "{b}1 + 9 · 2 + 8 · 3 + 7",
+    "{b}4 + 6 · 5 + 5"
+   ],
+   "voix": "Tout commence par les paires magiques de dix : un et neuf, deux et huit, trois et sept, quatre et six, cinq et cinq. Ce sont les compléments à dix. Il faut les connaître par cœur, comme les doigts de tes deux mains.",
+   "chapitre": "Les paires de 10"
+  },
+  {
+   "ecran": [
+    "Complément à 100 :",
+    "unités → complément à {o}10",
+    "dizaines → complément à {o}9"
+   ],
+   "voix": "Pour le complément à cent, voici l'astuce. Pour les unités, on cherche le complément à dix. Pour les dizaines, on cherche le complément à neuf. Pourquoi neuf ? Parce que les unités fabriquent déjà une dizaine de plus.",
+   "chapitre": "Le complément à 100"
+  },
+  {
+   "ecran": [
+    "37 → 3 et 7",
+    "7 → {o}3{/} (pour faire 10)",
+    "3 → {o}6{/} (pour faire 9)",
+    "{v}37 + 63 = 100"
+   ],
+   "voix": "Pour trente-sept : le sept des unités appelle trois, pour faire dix. Le trois des dizaines appelle six, pour faire neuf. Le complément est donc soixante-trois. Trente-sept plus soixante-trois égale cent."
+  },
+  {
+   "ecran": [
+    "Vérifions : 37 + 63",
+    "7 + 3 = 10 → 0, retenue 1",
+    "{v}3 + 6 + 1 = 10 → 100 ✓"
+   ],
+   "voix": "Vérifions. Sept plus trois, dix : on écrit zéro et on retient un. Trois plus six plus un, dix. On obtient bien cent."
+  },
+  {
+   "ecran": [
+    "8 + 7 + 2 + 3",
+    "= ({b}8 + 2{/}) + ({b}7 + 3{/})",
+    "{v}= 10 + 10 = 20"
+   ],
+   "voix": "À quoi ça sert ? À additionner plus vite ! Dans huit plus sept plus deux plus trois, regroupe les paires magiques : huit plus deux, dix. Sept plus trois, dix. Total : vingt. Sans effort.",
+   "chapitre": "À quoi ça sert ?"
+  },
+  {
+   "ecran": [
+    "{r}Piège : les nombres ronds",
+    "40 → {r}50 ?  ✗",
+    "{v}40 + 60 = 100 ✓"
+   ],
+   "voix": "Le piège : les nombres ronds. Pour quarante, l'astuce du neuf ne marche pas, car il n'y a pas d'unités. On cherche directement le complément à dix des dizaines : quatre appelle six. Quarante plus soixante égale cent.",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi ! Complément à 100 de :",
+    "{o}58  ·  24",
+    "Mets pause ⏸"
+   ],
+   "voix": "À toi. Trouve le complément à cent de cinquante-huit, puis de vingt-quatre. Mets pause.",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "Correction",
+    "{v}58 + 42 = 100",
+    "{v}24 + 76 = 100"
+   ],
+   "voix": "Correction. Pour cinquante-huit : huit appelle deux, cinq appelle quatre, donc quarante-deux. Pour vingt-quatre : quatre appelle six, deux appelle sept, donc soixante-seize."
+  },
+  {
+   "ecran": [
+    "unités → 10 · dizaines → 9",
+    "regroupe les paires de 10",
+    "{o}Vidéo suivante : n° 13"
+   ],
+   "voix": "Retiens : les unités vont à dix, les dizaines vont à neuf. Écris tes réponses en commentaire, et abonne-toi. Prochaine vidéo : mes meilleures astuces pour additionner vite. Une vidéo par jour, et les maths deviennent faciles.",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Complément à 100 : l'astuce du 9 et du 10",
+   "37 + ? = 100 en 2 secondes",
+   "Calcul mental : les compléments"
+  ],
+  "description": "Trouver le complément à 100 de tête en 2 secondes ? Facile avec l'astuce : les unités vont à 10, les dizaines vont à 9 ! Dans cette vidéo : les paires magiques de 10, la méthode pour les compléments à 100, comment regrouper les paires pour additionner plus vite, et le piège des nombres ronds. Exercice corrigé à la fin.\n\nNiveau : CP – 6e.\n\nVidéo n° 12 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac. Abonne-toi pour ne rien rater !",
+  "tiktok": "Complément à 100 en 2 secondes ⏱️ Vidéo 12/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#primaire",
+   "#calculmental",
+   "#addition",
+   "#astuce"
+  ],
+  "miniature": "37 + ? = 100",
+  "commentaire": "Complément à 100 de 58 et de 24 ? 👇"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "numero": 11,
+ "titre": "Poser une addition avec retenue",
+ "niveau": "Niveau : CE1 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}478 + 365",
+    "Tu poses sans te tromper ?"
+   ],
+   "voix": "Quatre cent soixante-dix-huit plus trois cent soixante-cinq. Tu sais poser cette addition sans oublier une seule retenue ? On va le faire ensemble, étape par étape.",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu poseras n'importe quelle",
+    "{v}addition avec retenues"
+   ],
+   "voix": "À la fin de cette vidéo, tu poseras n'importe quelle addition avec des retenues, sans erreur."
+  },
+  {
+   "ecran": [
+    "Règle d'or :",
+    "{b}aligne les chiffres",
+    "on commence par la {b}droite"
+   ],
+   "voix": "La règle d'or : aligne bien les chiffres. Les unités sous les unités, les dizaines sous les dizaines, les centaines sous les centaines. Et on commence toujours par la droite.",
+   "chapitre": "La règle d'or"
+  },
+  {
+   "ecran": [
+    "Unités : 8 + 5 = {o}13",
+    "on écrit {v}3{/}, on retient {o}1"
+   ],
+   "voix": "Étape un, les unités : huit plus cinq égale treize. Treize ne tient pas dans une seule case. On écrit trois, et on retient un, qu'on place en haut de la colonne des dizaines.",
+   "chapitre": "Pas à pas"
+  },
+  {
+   "ecran": [
+    "Dizaines : {o}1{/} + 7 + 6 = {o}14",
+    "on écrit {v}4{/}, on retient {o}1"
+   ],
+   "voix": "Étape deux, les dizaines : la retenue un, plus sept, plus six, égale quatorze. On écrit quatre, et on retient encore un."
+  },
+  {
+   "ecran": [
+    "Centaines : {o}1{/} + 4 + 3 = {v}8",
+    "{v}478 + 365 = 843"
+   ],
+   "voix": "Étape trois, les centaines : la retenue un, plus quatre, plus trois, égale huit. On écrit huit. Résultat : huit cent quarante-trois."
+  },
+  {
+   "ecran": [
+    "13 unités =",
+    "{b}1 dizaine{/} + 3 unités",
+    "{v}la dizaine passe à la colonne suivante"
+   ],
+   "voix": "Pourquoi cette retenue ? Parce que treize unités, c'est une dizaine et trois unités. La dizaine part rejoindre sa colonne. C'est comme échanger dix pièces d'un euro contre un billet de dix.",
+   "chapitre": "Pourquoi une retenue ?"
+  },
+  {
+   "ecran": [
+    "{r}Sans retenue : 733  ✗",
+    "{v}Avec retenues : 843 ✓",
+    "écris-la toujours en haut !"
+   ],
+   "voix": "Le piège classique : oublier la retenue. Sans elles, on trouve sept cent trente-trois, ce qui est faux. Écris toujours la retenue en petit, en haut de la colonne suivante.",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "Vérifie : 480 + 370 ≈ 850",
+    "{v}843 est proche → OK"
+   ],
+   "voix": "Astuce : vérifie avec un ordre de grandeur. Quatre cent quatre-vingts plus trois cent soixante-dix, environ huit cent cinquante. Notre résultat, huit cent quarante-trois, est proche : c'est bon signe."
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}2 659 + 1 847",
+    "(3 retenues !)",
+    "Mets pause ⏸"
+   ],
+   "voix": "À toi. Pose deux mille six cent cinquante-neuf plus mille huit cent quarante-sept. Attention, il y a trois retenues ! Mets pause.",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "Correction",
+    "{v}2 659 + 1 847 = 4 506"
+   ],
+   "voix": "Correction : quatre mille cinq cent six. Si tu as trouvé ça, bravo, tu maîtrises les retenues !"
+  },
+  {
+   "ecran": [
+    "Aligne · commence à droite",
+    "écris la retenue en haut",
+    "{o}Vidéo suivante : n° 12"
+   ],
+   "voix": "Retiens : aligne les chiffres, commence par la droite, et écris toujours la retenue. Écris ta réponse en commentaire, et abonne-toi. Prochaine vidéo : additionner de tête avec les compléments. Une vidéo par jour, et les maths deviennent faciles.",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Poser une addition avec retenue (pas à pas)",
+   "Addition posée : ne plus oublier la retenue",
+   "478 + 365 : la retenue expliquée"
+  ],
+  "description": "Comment poser une addition avec retenue sans se tromper ? On aligne les chiffres, on commence par la droite, et on écrit chaque retenue en haut de la colonne suivante. Tu comprends aussi POURQUOI on fait une retenue (10 unités = 1 dizaine) et comment vérifier ton résultat avec un ordre de grandeur. Exercice corrigé à la fin.\n\nNiveau : CE1 – 6e.\n\nVidéo n° 11 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac. Abonne-toi pour ne rien rater !",
+  "tiktok": "La retenue enfin expliquée ✍️ Vidéo 11/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#primaire",
+   "#CE2",
+   "#addition",
+   "#retenue"
+  ],
+  "miniature": "LA RETENUE EXPLIQUÉE",
+  "commentaire": "Combien fait 2 659 + 1 847 ? Ta réponse 👇"
+ }
+}

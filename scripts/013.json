@@ -1,0 +1,127 @@
+{
+ "numero": 13,
+ "titre": "Astuces de calcul mental pour additionner vite",
+ "niveau": "Niveau : CE2 – 5e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}299 + 457",
+    "de tête en 3 secondes ?"
+   ],
+   "voix": "Deux cent quatre-vingt-dix-neuf plus quatre cent cinquante-sept. De tête, en trois secondes. Impossible ? Avec les bonnes astuces, c'est un jeu d'enfant.",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}4 astuces pour additionner",
+    "{v}de tête, très vite"
+   ],
+   "voix": "À la fin de cette vidéo, tu connaîtras quatre astuces pour additionner de tête, beaucoup plus vite."
+  },
+  {
+   "ecran": [
+    "Arrondir puis corriger",
+    "299 + 457 = {b}300{/} + 457 {o}− 1",
+    "{v}= 756"
+   ],
+   "voix": "Astuce numéro un : arrondir, puis corriger. Deux cent quatre-vingt-dix-neuf, c'est presque trois cents. Trois cents plus quatre cent cinquante-sept, sept cent cinquante-sept. On avait ajouté un de trop, on l'enlève : sept cent cinquante-six.",
+   "chapitre": "Astuce 1 : arrondir"
+  },
+  {
+   "ecran": [
+    "Décomposer",
+    "46 + 38 = {b}40 + 30{/} + {b}6 + 8",
+    "= 70 + 14 = {v}84"
+   ],
+   "voix": "Astuce numéro deux : décomposer. Pour quarante-six plus trente-huit, on ajoute les dizaines, quarante plus trente, soixante-dix. Puis les unités, six plus huit, quatorze. Soixante-dix plus quatorze : quatre-vingt-quatre.",
+   "chapitre": "Astuce 2 : décomposer"
+  },
+  {
+   "ecran": [
+    "Passer par la dizaine",
+    "57 + 6 = 57 {b}+ 3{/} {b}+ 3",
+    "= 60 + 3 = {v}63"
+   ],
+   "voix": "Astuce numéro trois : passer par la dizaine. Pour cinquante-sept plus six, on coupe le six en trois plus trois. Cinquante-sept plus trois, soixante. Plus les trois qui restent : soixante-trois.",
+   "chapitre": "Astuce 3 : la dizaine"
+  },
+  {
+   "ecran": [
+    "Les doubles",
+    "25 + 26 = {b}25 + 25{/} + 1",
+    "= 50 + 1 = {v}51"
+   ],
+   "voix": "Astuce numéro quatre : les doubles. Vingt-cinq plus vingt-six, c'est vingt-cinq plus vingt-cinq, plus un. Le double de vingt-cinq, cinquante. Plus un : cinquante et un.",
+   "chapitre": "Astuce 4 : les doubles"
+  },
+  {
+   "ecran": [
+    "proche d'un nombre rond → {o}1",
+    "deux nombres moyens → {o}2",
+    "petit nombre à ajouter → {o}3",
+    "presque égaux → {o}4"
+   ],
+   "voix": "Le secret, c'est de choisir la bonne astuce. Un nombre proche d'un nombre rond ? Arrondis. Deux nombres moyens ? Décompose. Un petit nombre à ajouter ? Passe par la dizaine. Deux nombres presque égaux ? Utilise les doubles.",
+   "chapitre": "Quelle astuce choisir ?"
+  },
+  {
+   "ecran": [
+    "{r}300 + 457 + 1  ✗",
+    "on a ajouté 1 de trop",
+    "{v}→ on enlève 1 : 756 ✓"
+   ],
+   "voix": "Le piège classique avec l'astuce un : corriger dans le mauvais sens. On a remplacé deux cent quatre-vingt-dix-neuf par trois cents, donc on a ajouté un de trop. Il faut l'enlever, pas l'ajouter.",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}a) 198 + 345",
+    "{o}b) 37 + 45",
+    "{o}c) 49 + 50",
+    "Mets pause ⏸"
+   ],
+   "voix": "À toi. Calcule de tête : cent quatre-vingt-dix-huit plus trois cent quarante-cinq. Trente-sept plus quarante-cinq. Et quarante-neuf plus cinquante. Mets pause.",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "Correction",
+    "{v}a) 200 + 345 − 2 = 543",
+    "{v}b) 70 + 12 = 82",
+    "{v}c) 50 + 50 − 1 = 99"
+   ],
+   "voix": "Correction. Deux cents plus trois cent quarante-cinq moins deux : cinq cent quarante-trois. Soixante-dix plus douze : quatre-vingt-deux. Et cinquante plus cinquante moins un : quatre-vingt-dix-neuf."
+  },
+  {
+   "ecran": [
+    "arrondir · décomposer",
+    "passer par 10 · doubles",
+    "{o}Vidéo suivante : n° 14"
+   ],
+   "voix": "Retiens les quatre astuces : arrondir, décomposer, passer par la dizaine, et les doubles. Écris ton score en commentaire, et abonne-toi. Prochaine vidéo : commutativité et associativité, deux mots compliqués pour des idées très simples. Une vidéo par jour, et les maths deviennent faciles.",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "4 astuces pour additionner de tête",
+   "299 + 457 de tête en 3 secondes",
+   "Calcul mental : additionner vite"
+  ],
+  "description": "Additionner de tête beaucoup plus vite, c'est possible ! Dans cette vidéo, 4 astuces de calcul mental : arrondir puis corriger, décomposer en dizaines et unités, passer par la dizaine, et utiliser les doubles. Tu apprends aussi à choisir la bonne astuce et à éviter le piège de la correction dans le mauvais sens. 3 exercices corrigés à la fin.\n\nNiveau : CE2 – 5e.\n\nVidéo n° 13 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac. Abonne-toi pour ne rien rater !",
+  "tiktok": "4 astuces de calcul mental 🧠 Vidéo 13/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#calculmental",
+   "#astuce",
+   "#addition",
+   "#college"
+  ],
+  "miniature": "4 ASTUCES DE TÊTE",
+  "commentaire": "Ton score sur les 3 calculs ? 👇"
+ }
+}

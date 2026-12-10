@@ -1,0 +1,121 @@
+{
+ "numero": 15,
+ "titre": "Additionner des nombres à plusieurs chiffres sans erreur",
+ "niveau": "Niveau : CE2 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}3 507 + 86 + 12 490",
+    "3 nombres de tailles différentes…"
+   ],
+   "voix": "Trois mille cinq cent sept, plus quatre-vingt-six, plus douze mille quatre cent quatre-vingt-dix. Trois nombres de tailles différentes : c'est là que les erreurs arrivent. Voici la méthode pour ne plus jamais se tromper.",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu additionneras plusieurs",
+    "{v}grands nombres sans erreur"
+   ],
+   "voix": "À la fin de cette vidéo, tu additionneras plusieurs grands nombres à la fois, sans erreur."
+  },
+  {
+   "ecran": [
+    "Étape 1 : aligne {b}à droite",
+    "unités sous unités",
+    "{r}jamais à gauche !"
+   ],
+   "voix": "Étape un : aligne les nombres par la droite. Les unités sous les unités, même si les nombres n'ont pas la même longueur. L'erreur fréquente, c'est de les aligner à gauche, comme du texte.",
+   "chapitre": "Étape 1 : aligner"
+  },
+  {
+   "ecran": [
+    "Unités : 7 + 6 + 0 = {o}13",
+    "on écrit {v}3{/}, retenue {o}1"
+   ],
+   "voix": "Étape deux : on additionne colonne par colonne, en partant de la droite. Les unités : sept plus six plus zéro, treize. On écrit trois, on retient un.",
+   "chapitre": "Étape 2 : les colonnes"
+  },
+  {
+   "ecran": [
+    "Dizaines : {o}1{/} + 0 + 8 + 9 = {o}18",
+    "→ {v}8{/}, retenue {o}1",
+    "Centaines : {o}1{/} + 5 + 4 = {o}10",
+    "→ {v}0{/}, retenue {o}1"
+   ],
+   "voix": "Les dizaines : la retenue un, plus zéro, plus huit, plus neuf, dix-huit. On écrit huit, on retient un. Les centaines : un, plus cinq, plus quatre, dix. On écrit zéro, on retient un."
+  },
+  {
+   "ecran": [
+    "Milliers : {o}1{/} + 3 + 2 = {v}6",
+    "Dizaines de mille : {v}1",
+    "{v}= 16 083"
+   ],
+   "voix": "Les milliers : un, plus trois, plus deux, six. Et pour finir, les dizaines de mille : le un de douze mille. Résultat : seize mille quatre-vingt-trois."
+  },
+  {
+   "ecran": [
+    "3 500 + 100 + 12 500 ≈ {b}16 100",
+    "{v}16 083 ≈ 16 100 ✓"
+   ],
+   "voix": "Étape trois : vérifier avec un ordre de grandeur. Trois mille cinq cents, plus cent, plus douze mille cinq cents, environ seize mille cent. Notre résultat est très proche : parfait.",
+   "chapitre": "Étape 3 : vérifier"
+  },
+  {
+   "ecran": [
+    "{r}Piège : une retenue de 2",
+    "9 + 8 + 7 = {o}24",
+    "→ on écrit 4, on retient {r}2"
+   ],
+   "voix": "Le piège caché : quand on additionne beaucoup de nombres, la retenue peut valoir deux, ou plus ! Neuf plus huit plus sept, vingt-quatre : on écrit quatre et on retient deux.",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}4 068 + 795 + 23 147",
+    "Mets pause ⏸"
+   ],
+   "voix": "À toi. Calcule quatre mille soixante-huit, plus sept cent quatre-vingt-quinze, plus vingt-trois mille cent quarante-sept. Mets pause.",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "Correction",
+    "{v}= 28 010",
+    "(deux retenues de 2 !)"
+   ],
+   "voix": "Correction : vingt-huit mille dix. Dans les unités et les dizaines, il y avait même des retenues de deux : bravo si tu l'as eu !"
+  },
+  {
+   "ecran": [
+    "Aligne à droite",
+    "Colonne par colonne",
+    "Vérifie l'ordre de grandeur",
+    "{o}Vidéo suivante : n° 16"
+   ],
+   "voix": "Retiens : aligne à droite, additionne colonne par colonne, et vérifie l'ordre de grandeur. Écris ta réponse en commentaire, et abonne-toi pour la suite des cinq cents vidéos. Prochaine vidéo : vérifier une addition par l'estimation. Une vidéo par jour, et les maths deviennent faciles.",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Additionner de grands nombres sans erreur",
+   "Addition de 3 nombres : la méthode",
+   "La retenue de 2 : le piège caché"
+  ],
+  "description": "Additionner plusieurs grands nombres de tailles différentes sans se tromper : aligne à droite, additionne colonne par colonne, puis vérifie avec un ordre de grandeur. Tu découvres aussi le piège caché des additions de plusieurs nombres : la retenue qui vaut 2 (ou plus) ! Exercice corrigé à la fin.\n\nNiveau : CE2 – 6e.\n\nVidéo n° 15 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac. Abonne-toi pour ne rien rater !",
+  "tiktok": "Le piège de la retenue de 2 🤫 Vidéo 15/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CE2",
+   "#6eme",
+   "#addition",
+   "#methode"
+  ],
+  "miniature": "RETENUE DE 2 ?!",
+  "commentaire": "4 068 + 795 + 23 147 = ? 👇"
+ }
+}
