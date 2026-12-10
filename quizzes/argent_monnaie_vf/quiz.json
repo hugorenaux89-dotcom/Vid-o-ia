@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🪙",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🪙",
+   "💶",
+   "🏦",
+   "💳",
+   "🐷"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLA MONNAIE !",
+ "accroche_voice": "Vrai ou faux, spécial pièces et billets. C'est parti !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐚",
+    "text": "Autrefois, on payait parfois avec des coquillages.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Autrefois, on payait parfois avec des coquillages.",
+   "voice_r": "Vrai ! Les cauris, en Afrique et en Asie !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇳",
+    "text": "Les premiers billets de banque sont apparus en Chine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les premiers billets de banque sont apparus en Chine.",
+   "voice_r": "Vrai ! Il y a plus de mille ans !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💶",
+    "text": "L'euro est arrivé dans les poches des Français en deux mille deux.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'euro est arrivé dans les poches des Français en deux mille deux.",
+   "voice_r": "Vrai ! Le premier janvier deux mille deux !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇬🇧",
+    "text": "Le Royaume-Uni utilise l'euro.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le Royaume-Uni utilise l'euro.",
+   "voice_r": "Faux ! Il utilise la livre sterling !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐷",
+    "text": "La tirelire en forme de cochon est une tradition très ancienne.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La tirelire en forme de cochon est une tradition très ancienne.",
+   "voice_r": "Vrai ! Elle existe depuis des siècles !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💳",
+    "text": "La carte bancaire a été inventée avant la télévision.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La carte bancaire a été inventée avant la télévision.",
+   "voice_r": "Faux ! La télévision est arrivée bien avant !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪙",
+    "text": "Une pièce de un euro a deux couleurs.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une pièce de un euro a deux couleurs.",
+   "voice_r": "Vrai ! Doré au centre, argenté autour !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇺🇸",
+    "text": "La monnaie des États-Unis est le dollar.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La monnaie des États-Unis est le dollar.",
+   "voice_r": "Vrai ! Le dollar américain !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧈",
+    "text": "Le sel a déjà servi de monnaie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le sel a déjà servi de monnaie.",
+   "voice_r": "Vrai ! D'où le mot salaire !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇯🇵",
+    "text": "La monnaie du Japon est le yuan.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La monnaie du Japon est le yuan.",
+   "voice_r": "Faux ! C'est le yen ! Le yuan, c'est la Chine !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

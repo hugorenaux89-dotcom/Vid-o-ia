@@ -1,0 +1,221 @@
+{
+ "title": "CORPS HUMAIN",
+ "logo": "🫀",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🫀",
+   "🧠",
+   "🦴",
+   "👁️",
+   "🫁"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS SUR\nTON CORPS !",
+ "accroche_voice": "Dix questions sur ton corps. Tu te connais bien ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦴",
+    "prompt": "Quel est l'os le plus long du corps ?",
+    "options": [
+     "Le tibia",
+     "Le fémur",
+     "L'humérus",
+     "Le radius"
+    ],
+    "answer": 1
+   },
+   "short": "Le fémur",
+   "big": "B. LE FÉMUR",
+   "voice_q": "Quel est l'os le plus long du corps ?",
+   "voice_r": "C'est le fémur, dans la cuisse !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👂",
+    "prompt": "Où se trouve le plus petit os du corps ?",
+    "options": [
+     "Dans le nez",
+     "Dans l'oreille",
+     "Dans le pied",
+     "Dans la main"
+    ],
+    "answer": 1
+   },
+   "short": "L'oreille",
+   "big": "B. DANS L'OREILLE",
+   "voice_q": "Où se trouve le plus petit os du corps ?",
+   "voice_r": "Dans l'oreille, c'est l'étrier !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🫀",
+    "prompt": "Combien de cavités a le cœur humain ?",
+    "options": [
+     "Deux",
+     "Trois",
+     "Quatre",
+     "Six"
+    ],
+    "answer": 2
+   },
+   "short": "Quatre",
+   "big": "C. QUATRE",
+   "voice_q": "Combien de cavités a le cœur humain ?",
+   "voice_r": "Quatre cavités, deux oreillettes et deux ventricules !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🩸",
+    "prompt": "Quelle est la couleur du sang dans le corps ?",
+    "options": [
+     "Bleu",
+     "Rouge",
+     "Vert",
+     "Violet"
+    ],
+    "answer": 1
+   },
+   "short": "Rouge",
+   "big": "B. ROUGE",
+   "voice_q": "Quelle est la couleur du sang dans le corps ?",
+   "voice_r": "Toujours rouge, même dans les veines !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🫁",
+    "prompt": "Quel organe nous permet de respirer ?",
+    "options": [
+     "Le foie",
+     "Les poumons",
+     "Les reins",
+     "L'estomac"
+    ],
+    "answer": 1
+   },
+   "short": "Poumons",
+   "big": "B. LES POUMONS",
+   "voice_q": "Quel organe nous permet de respirer ?",
+   "voice_r": "Ce sont les poumons !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦷",
+    "prompt": "Combien de dents a un adulte, dents de sagesse comprises ?",
+    "options": [
+     "28",
+     "30",
+     "32",
+     "36"
+    ],
+    "answer": 2
+   },
+   "short": "32",
+   "big": "C. 32",
+   "voice_q": "Combien de dents a un adulte, dents de sagesse comprises ?",
+   "voice_r": "Trente-deux dents ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧠",
+    "prompt": "Quel organe contrôle tout le corps ?",
+    "options": [
+     "Le cœur",
+     "Le cerveau",
+     "Le foie",
+     "La rate"
+    ],
+    "answer": 1
+   },
+   "short": "Cerveau",
+   "big": "B. LE CERVEAU",
+   "voice_q": "Quel organe contrôle tout le corps ?",
+   "voice_r": "C'est le cerveau !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👃",
+    "prompt": "Quel sens est lié au nez ?",
+    "options": [
+     "Le goût",
+     "L'odorat",
+     "Le toucher",
+     "L'ouïe"
+    ],
+    "answer": 1
+   },
+   "short": "Odorat",
+   "big": "B. L'ODORAT",
+   "voice_q": "Quel sens est lié au nez ?",
+   "voice_r": "C'est l'odorat !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💪",
+    "prompt": "Quel est le muscle le plus puissant par rapport à sa taille ?",
+    "options": [
+     "Le biceps",
+     "Le masséter, de la mâchoire",
+     "Le mollet",
+     "Le cœur"
+    ],
+    "answer": 1
+   },
+   "short": "Masséter",
+   "big": "B. LE MASSÉTER, DE LA MÂCHOIRE",
+   "voice_q": "Quel est le muscle le plus puissant par rapport à sa taille ?",
+   "voice_r": "Le masséter, le muscle de la mâchoire !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧬",
+    "prompt": "Combien de chromosomes a un humain ?",
+    "options": [
+     "23",
+     "46",
+     "64",
+     "92"
+    ],
+    "answer": 1
+   },
+   "short": "46",
+   "big": "B. 46",
+   "voice_q": "Combien de chromosomes a un humain ?",
+   "voice_r": "Quarante-six chromosomes !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

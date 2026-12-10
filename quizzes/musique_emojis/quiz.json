@@ -1,0 +1,137 @@
+{
+ "title": "MUSIQUE EN EMOJIS",
+ "logo": "🎵",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎵",
+   "🎸",
+   "🥁",
+   "🎹",
+   "🎤"
+  ]
+ },
+ "accroche_screen": "10 MOTS DE MUSIQUE\nEN EMOJIS !",
+ "accroche_voice": "Dix mots de musique cachés dans les émojis. Monte le son !",
+ "default_qtext": "QU'EST-CE\nQUE C'EST ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎤⭐"
+   },
+   "short": "Chanteur",
+   "big": "CHANTEUR",
+   "voice_r": "Un chanteur ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎸⚡"
+   },
+   "short": "Guitare",
+   "big": "GUITARE\nÉLECTRIQUE",
+   "voice_r": "La guitare électrique !",
+   "voice_q": "Et celle-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥁🥁"
+   },
+   "short": "Batterie",
+   "big": "LA BATTERIE",
+   "voice_r": "C'est la batterie ! Bien joué !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎹🎼"
+   },
+   "short": "Piano",
+   "big": "LE PIANO",
+   "voice_r": "C'est le piano !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎧🎶"
+   },
+   "short": "Casque",
+   "big": "LE CASQUE",
+   "voice_r": "C'est le casque !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💃🕺🎶"
+   },
+   "short": "Danse",
+   "big": "LA DANSE",
+   "voice_r": "C'est la danse ! Bravo !",
+   "voice_q": "Le suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎻🎻🎻🎺"
+   },
+   "short": "Orchestre",
+   "big": "L'ORCHESTRE",
+   "voice_r": "C'est l'orchestre !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎤👥🎶"
+   },
+   "short": "Chorale",
+   "big": "LA CHORALE",
+   "voice_r": "C'est la chorale !",
+   "voice_q": "Allez !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎪🎸🎤🌙"
+   },
+   "short": "Concert",
+   "big": "LE CONCERT",
+   "voice_r": "C'est un concert !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📻🎵"
+   },
+   "short": "Radio",
+   "big": "LA RADIO",
+   "voice_r": "C'est la radio !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
