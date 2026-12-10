@@ -119,7 +119,8 @@ class Story:
                              alpha=a, line_h=1.1)
             a2 = smooth(seg(t, self.title_t + 1.4, self.title_t + 2.1))
             if self.title_sub:
-                text_layer_lines(timg, [self.title_sub], sub_y, 40, col=(190, 190, 190), weight="Medium", alpha=a2)
+                sl = wrap(self.title_sub, 34)
+                text_layer_lines(timg, sl, sub_y + 26 * (len(sl) - 1), 40, col=(190, 190, 190), weight="Medium", alpha=a2)
             k = 1 - 0.75 * smooth(seg(t, self.title_t - 0.2, self.title_t + 0.8))
             fg = Image.eval(fg, lambda v: int(v * k))
             if extra is not None:
