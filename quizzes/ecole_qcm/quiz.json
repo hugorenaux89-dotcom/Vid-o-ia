@@ -1,0 +1,221 @@
+{
+ "title": "SPÉCIAL ÉCOLE",
+ "logo": "🏫",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏫",
+   "✏️",
+   "📚",
+   "🎒",
+   "📏"
+  ]
+ },
+ "accroche_screen": "T'AS BIEN SUIVI\nÀ L'ÉCOLE ?",
+ "accroche_voice": "Dix questions de l'école primaire. T'avais bien suivi ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📏",
+    "prompt": "Combien de centimètres dans un mètre ?",
+    "options": [
+     "10",
+     "100",
+     "1000",
+     "50"
+    ],
+    "answer": 1
+   },
+   "short": "100",
+   "big": "B. 100",
+   "voice_q": "Combien de centimètres dans un mètre ?",
+   "voice_r": "Cent centimètres ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚖️",
+    "prompt": "Combien de grammes dans un kilogramme ?",
+    "options": [
+     "100",
+     "500",
+     "1000",
+     "10000"
+    ],
+    "answer": 2
+   },
+   "short": "1000",
+   "big": "C. 1000",
+   "voice_q": "Combien de grammes dans un kilogramme ?",
+   "voice_r": "Mille grammes !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔤",
+    "prompt": "Combien de lettres compte l'alphabet français ?",
+    "options": [
+     "24",
+     "25",
+     "26",
+     "28"
+    ],
+    "answer": 2
+   },
+   "short": "26",
+   "big": "C. 26",
+   "voice_q": "Combien de lettres compte l'alphabet français ?",
+   "voice_r": "Vingt-six lettres ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🅰️",
+    "prompt": "Combien de voyelles dans l'alphabet, avec le Y ?",
+    "options": [
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "answer": 1
+   },
+   "short": "6",
+   "big": "B. 6",
+   "voice_q": "Combien de voyelles dans l'alphabet, avec le Y ?",
+   "voice_r": "Six voyelles, avec le Y !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✖️",
+    "prompt": "Combien font sept fois huit ?",
+    "options": [
+     "54",
+     "56",
+     "58",
+     "64"
+    ],
+    "answer": 1
+   },
+   "short": "56",
+   "big": "B. 56",
+   "voice_q": "Combien font sept fois huit ?",
+   "voice_r": "Cinquante-six !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌍",
+    "prompt": "Quel est le plus grand océan du monde ?",
+    "options": [
+     "Atlantique",
+     "Indien",
+     "Pacifique",
+     "Arctique"
+    ],
+    "answer": 2
+   },
+   "short": "Pacifique",
+   "big": "C. PACIFIQUE",
+   "voice_q": "Quel est le plus grand océan du monde ?",
+   "voice_r": "L'océan Pacifique ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📖",
+    "prompt": "Comment appelle-t-on un mot qui veut dire le contraire ?",
+    "options": [
+     "Un synonyme",
+     "Un antonyme",
+     "Un homonyme",
+     "Un pronom"
+    ],
+    "answer": 1
+   },
+   "short": "Antonyme",
+   "big": "B. UN ANTONYME",
+   "voice_q": "Comment appelle-t-on un mot qui veut dire le contraire ?",
+   "voice_r": "Un antonyme !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧪",
+    "prompt": "À quelle température l'eau bout-elle au niveau de la mer ?",
+    "options": [
+     "50°",
+     "90°",
+     "100°",
+     "120°"
+    ],
+    "answer": 2
+   },
+   "short": "100°",
+   "big": "C. 100°",
+   "voice_q": "À quelle température l'eau bout-elle au niveau de la mer ?",
+   "voice_r": "Cent degrés !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗺️",
+    "prompt": "Combien de continents compte-t-on habituellement en France ?",
+    "options": [
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "answer": 1
+   },
+   "short": "5",
+   "big": "B. 5",
+   "voice_q": "Combien de continents compte-t-on habituellement en France ?",
+   "voice_r": "Cinq continents, comme les anneaux olympiques !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⏳",
+    "prompt": "Combien d'années dans un siècle ?",
+    "options": [
+     "10",
+     "50",
+     "100",
+     "1000"
+    ],
+    "answer": 2
+   },
+   "short": "100",
+   "big": "C. 100",
+   "voice_q": "Combien d'années dans un siècle ?",
+   "voice_r": "Cent ans !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

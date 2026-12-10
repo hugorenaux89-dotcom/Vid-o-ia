@@ -1,0 +1,137 @@
+{
+ "title": "SPORTS EN EMOJIS",
+ "logo": "🏅",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏅",
+   "⚽",
+   "🏀",
+   "🎾",
+   "🥊"
+  ]
+ },
+ "accroche_screen": "10 SPORTS\nEN EMOJIS !",
+ "accroche_voice": "Dix sports cachés dans les émojis. À toi de jouer !",
+ "default_qtext": "QUEL\nSPORT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏊‍♂️🚴‍♂️🏃‍♂️"
+   },
+   "short": "Triathlon",
+   "big": "LE TRIATHLON",
+   "voice_r": "C'est le triathlon ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏓🏠"
+   },
+   "short": "Ping-pong",
+   "big": "TENNIS\nDE TABLE",
+   "voice_r": "C'est le tennis de table !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏔️🎿"
+   },
+   "short": "Ski",
+   "big": "LE SKI",
+   "voice_r": "C'est le ski ! Bien joué !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪂☁️"
+   },
+   "short": "Parachutisme",
+   "big": "PARACHUTISME",
+   "voice_r": "C'est le parachutisme !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥋🤼"
+   },
+   "short": "Judo",
+   "big": "LE JUDO",
+   "voice_r": "C'est le judo !",
+   "voice_q": "Le suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⛸️💃"
+   },
+   "short": "Patinage",
+   "big": "PATINAGE\nARTISTIQUE",
+   "voice_r": "Le patinage artistique ! Bravo !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏋️💪"
+   },
+   "short": "Haltérophilie",
+   "big": "HALTÉROPHILIE",
+   "voice_r": "C'est l'haltérophilie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧗🪨"
+   },
+   "short": "Escalade",
+   "big": "L'ESCALADE",
+   "voice_r": "C'est l'escalade !",
+   "voice_q": "Allez !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏉🥚"
+   },
+   "short": "Rugby",
+   "big": "LE RUGBY",
+   "voice_r": "C'est le rugby, avec son ballon ovale !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛹🛣️"
+   },
+   "short": "Skateboard",
+   "big": "LE SKATE",
+   "voice_r": "C'est le skateboard !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

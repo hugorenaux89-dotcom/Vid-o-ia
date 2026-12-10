@@ -1,0 +1,221 @@
+{
+ "title": "GÉOMÉTRIE",
+ "logo": "📐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📐",
+   "🔺",
+   "⭕",
+   "🟦",
+   "📏"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nDE GÉOMÉTRIE !",
+ "accroche_voice": "Dix questions de géométrie. Sors ton compas !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔺",
+    "prompt": "Combien de côtés a un triangle ?",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "answer": 1
+   },
+   "short": "3",
+   "big": "B. 3",
+   "voice_q": "Combien de côtés a un triangle ?",
+   "voice_r": "Trois côtés, évidemment ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🟦",
+    "prompt": "Combien d'angles droits a un carré ?",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "0"
+    ],
+    "answer": 2
+   },
+   "short": "4",
+   "big": "C. 4",
+   "voice_q": "Combien d'angles droits a un carré ?",
+   "voice_r": "Quatre angles droits !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⬡",
+    "prompt": "Combien de côtés a un hexagone ?",
+    "options": [
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "answer": 1
+   },
+   "short": "6",
+   "big": "B. 6",
+   "voice_q": "Combien de côtés a un hexagone ?",
+   "voice_r": "Six côtés, comme les alvéoles des abeilles !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛑",
+    "prompt": "Quelle forme a le panneau stop ?",
+    "options": [
+     "Hexagone",
+     "Octogone",
+     "Cercle",
+     "Losange"
+    ],
+    "answer": 1
+   },
+   "short": "Octogone",
+   "big": "B. OCTOGONE",
+   "voice_q": "Quelle forme a le panneau stop ?",
+   "voice_r": "C'est un octogone, huit côtés !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📐",
+    "prompt": "Combien mesure un angle droit ?",
+    "options": [
+     "45°",
+     "90°",
+     "180°",
+     "360°"
+    ],
+    "answer": 1
+   },
+   "short": "90°",
+   "big": "B. 90°",
+   "voice_q": "Combien mesure un angle droit ?",
+   "voice_r": "Quatre-vingt-dix degrés !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⭕",
+    "prompt": "Comment s'appelle la distance du centre au bord d'un cercle ?",
+    "options": [
+     "Le diamètre",
+     "Le rayon",
+     "Le périmètre",
+     "L'arc"
+    ],
+    "answer": 1
+   },
+   "short": "Le rayon",
+   "big": "B. LE RAYON",
+   "voice_q": "Comment s'appelle la distance du centre au bord d'un cercle ?",
+   "voice_r": "C'est le rayon ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔺",
+    "prompt": "Quelle est la somme des angles d'un triangle ?",
+    "options": [
+     "90°",
+     "180°",
+     "270°",
+     "360°"
+    ],
+    "answer": 1
+   },
+   "short": "180°",
+   "big": "B. 180°",
+   "voice_q": "Quelle est la somme des angles d'un triangle ?",
+   "voice_r": "Cent quatre-vingts degrés, toujours !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎲",
+    "prompt": "Combien de faces a un cube ?",
+    "options": [
+     "4",
+     "6",
+     "8",
+     "12"
+    ],
+    "answer": 1
+   },
+   "short": "6",
+   "big": "B. 6",
+   "voice_q": "Combien de faces a un cube ?",
+   "voice_r": "Six faces, comme un dé !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔷",
+    "prompt": "Combien de sommets a un cube ?",
+    "options": [
+     "6",
+     "8",
+     "10",
+     "12"
+    ],
+    "answer": 1
+   },
+   "short": "8",
+   "big": "B. 8",
+   "voice_q": "Combien de sommets a un cube ?",
+   "voice_r": "Huit sommets !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥧",
+    "prompt": "Quel nombre utilise-t-on pour calculer le périmètre d'un cercle ?",
+    "options": [
+     "Pi",
+     "Phi",
+     "Zéro",
+     "Dix"
+    ],
+    "answer": 0
+   },
+   "short": "Pi",
+   "big": "A. PI",
+   "voice_q": "Quel nombre utilise-t-on pour calculer le périmètre d'un cercle ?",
+   "voice_r": "Le nombre pi, environ trois virgule quatorze !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
