@@ -1,0 +1,137 @@
+{
+ "title": "VACANCES EN EMOJIS",
+ "logo": "🏖️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏖️",
+   "⛱️",
+   "✈️",
+   "🏔️",
+   "🧳"
+  ]
+ },
+ "accroche_screen": "10 MOTS DE VACANCES\nEN EMOJIS !",
+ "accroche_voice": "Dix mots de vacances cachés dans les émojis. Prêt à partir ?",
+ "default_qtext": "QU'EST-CE\nQUE C'EST ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "☀️🧴"
+   },
+   "short": "Crème solaire",
+   "big": "CRÈME\nSOLAIRE",
+   "voice_r": "C'est la crème solaire ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏰🏖️"
+   },
+   "short": "Château de",
+   "big": "CHÂTEAU\nDE SABLE",
+   "voice_r": "Un château de sable !",
+   "voice_q": "Au suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⛺🔥"
+   },
+   "short": "Camping",
+   "big": "LE CAMPING",
+   "voice_r": "C'est le camping ! Bien joué !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧳✈️"
+   },
+   "short": "Valise",
+   "big": "LA VALISE",
+   "voice_r": "C'est la valise !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍦🌞"
+   },
+   "short": "Glace",
+   "big": "UNE GLACE",
+   "voice_r": "Une bonne glace !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🤿🐠"
+   },
+   "short": "Plongée",
+   "big": "LA PLONGÉE",
+   "voice_r": "C'est la plongée ! Bravo !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📮✉️🏝️"
+   },
+   "short": "Carte postale",
+   "big": "CARTE\nPOSTALE",
+   "voice_r": "Une carte postale !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚗🛣️🧳"
+   },
+   "short": "Road trip",
+   "big": "ROAD TRIP",
+   "voice_r": "Un road trip !",
+   "voice_q": "Le suivant !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏔️🚡"
+   },
+   "short": "Téléphérique",
+   "big": "TÉLÉPHÉRIQUE",
+   "voice_r": "Le téléphérique !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛏️🏨🔑"
+   },
+   "short": "Hôtel",
+   "big": "L'HÔTEL",
+   "voice_r": "C'est l'hôtel !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

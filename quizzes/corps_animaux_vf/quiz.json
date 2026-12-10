@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐾",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐾",
+   "🦒",
+   "🐘",
+   "🦈",
+   "🐌"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLE CORPS DES ANIMAUX !",
+ "accroche_voice": "Vrai ou faux, le corps étonnant des animaux. C'est parti !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦒",
+    "text": "La girafe a autant de vertèbres dans le cou que l'humain.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La girafe a autant de vertèbres dans le cou que l'humain.",
+   "voice_r": "Vrai ! Vrai ! Sept vertèbres, mais énormes !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐘",
+    "text": "L'éléphant peut sauter.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "L'éléphant peut sauter.",
+   "voice_r": "Faux ! Faux ! Il est trop lourd pour décoller du sol !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐌",
+    "text": "L'escargot a des milliers de dents.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'escargot a des milliers de dents.",
+   "voice_r": "Vrai ! Vrai ! Des milliers de minuscules dents !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦈",
+    "text": "Les requins ont des os.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les requins ont des os.",
+   "voice_r": "Faux ! Faux ! Leur squelette est en cartilage !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐄",
+    "text": "La vache a quatre estomacs.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La vache a quatre estomacs.",
+   "voice_r": "Vrai ! Vrai ! Enfin, un estomac en quatre parties !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦉",
+    "text": "La chouette peut tourner la tête à presque trois quarts de tour.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La chouette peut tourner la tête à presque trois quarts de tour.",
+   "voice_r": "Vrai ! Vrai ! Jusqu'à deux cent soixante-dix degrés !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐟",
+    "text": "Les poissons n'ont pas de langue.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les poissons n'ont pas de langue.",
+   "voice_r": "Faux ! Faux ! Beaucoup en ont une !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦩",
+    "text": "Le flamant rose naît rose.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le flamant rose naît rose.",
+   "voice_r": "Faux ! Faux ! Il naît gris, c'est son alimentation qui le rend rose !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐙",
+    "text": "La pieuvre a le sang bleu.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La pieuvre a le sang bleu.",
+   "voice_r": "Vrai ! Vrai ! À cause du cuivre !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦘",
+    "text": "Le kangourou ne peut pas marcher à reculons facilement.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le kangourou ne peut pas marcher à reculons facilement.",
+   "voice_r": "Vrai ! Vrai ! Sa queue et ses pattes l'en empêchent !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

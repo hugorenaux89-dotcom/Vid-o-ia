@@ -1,0 +1,221 @@
+{
+ "title": "DINOSAURES",
+ "logo": "🦖",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦖",
+   "🦕",
+   "🌋",
+   "🦴",
+   "🥚"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS SUR\nLES DINOSAURES !",
+ "accroche_voice": "Dix questions sur les dinosaures. Attention aux crocs !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦖",
+    "prompt": "Quel dinosaure est surnommé le roi des lézards tyrans ?",
+    "options": [
+     "Le T-rex",
+     "Le vélociraptor",
+     "Le diplodocus",
+     "Le tricératops"
+    ],
+    "answer": 0
+   },
+   "short": "T-rex",
+   "big": "A. LE T-REX",
+   "voice_q": "Quel dinosaure est surnommé le roi des lézards tyrans ?",
+   "voice_r": "C'est le Tyrannosaurus rex ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦕",
+    "prompt": "Le diplodocus mangeait surtout...",
+    "options": [
+     "De la viande",
+     "Des plantes",
+     "Des poissons",
+     "Des insectes"
+    ],
+    "answer": 1
+   },
+   "short": "Des plantes",
+   "big": "B. DES PLANTES",
+   "voice_q": "Le diplodocus mangeait surtout...",
+   "voice_r": "Des plantes, c'était un herbivore !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦏",
+    "prompt": "Combien de cornes avait le tricératops ?",
+    "options": [
+     "Une",
+     "Deux",
+     "Trois",
+     "Quatre"
+    ],
+    "answer": 2
+   },
+   "short": "Trois",
+   "big": "C. TROIS",
+   "voice_q": "Combien de cornes avait le tricératops ?",
+   "voice_r": "Trois cornes, comme son nom l'indique !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☄️",
+    "prompt": "Quel événement a causé la disparition des dinosaures ?",
+    "options": [
+     "Une glaciation",
+     "Une météorite",
+     "Une épidémie",
+     "Les humains"
+    ],
+    "answer": 1
+   },
+   "short": "Météorite",
+   "big": "B. UNE MÉTÉORITE",
+   "voice_q": "Quel événement a causé la disparition des dinosaures ?",
+   "voice_r": "Une énorme météorite, il y a soixante-six millions d'années !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧑",
+    "prompt": "Les humains ont-ils vécu en même temps que les dinosaures ?",
+    "options": [
+     "Oui",
+     "Non",
+     "Un peu",
+     "En Afrique seulement"
+    ],
+    "answer": 1
+   },
+   "short": "Non",
+   "big": "B. NON",
+   "voice_q": "Les humains ont-ils vécu en même temps que les dinosaures ?",
+   "voice_r": "Non, des millions d'années les séparent !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐦",
+    "prompt": "Quels animaux actuels descendent des dinosaures ?",
+    "options": [
+     "Les lézards",
+     "Les oiseaux",
+     "Les crocodiles",
+     "Les serpents"
+    ],
+    "answer": 1
+   },
+   "short": "Les oiseaux",
+   "big": "B. LES OISEAUX",
+   "voice_q": "Quels animaux actuels descendent des dinosaures ?",
+   "voice_r": "Les oiseaux, ce sont des dinosaures !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦴",
+    "prompt": "Comment appelle-t-on un scientifique qui étudie les fossiles ?",
+    "options": [
+     "Un archéologue",
+     "Un paléontologue",
+     "Un géologue",
+     "Un biologiste"
+    ],
+    "answer": 1
+   },
+   "short": "Paléontologue",
+   "big": "B. UN PALÉONTOLOGUE",
+   "voice_q": "Comment appelle-t-on un scientifique qui étudie les fossiles ?",
+   "voice_r": "Un paléontologue !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛡️",
+    "prompt": "Quel dinosaure avait une queue en forme de massue ?",
+    "options": [
+     "L'ankylosaure",
+     "Le stégosaure",
+     "Le brachiosaure",
+     "Le spinosaure"
+    ],
+    "answer": 0
+   },
+   "short": "Ankylosaure",
+   "big": "A. L'ANKYLOSAURE",
+   "voice_q": "Quel dinosaure avait une queue en forme de massue ?",
+   "voice_r": "C'est l'ankylosaure, un vrai tank !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪨",
+    "prompt": "Quel dinosaure avait de grandes plaques sur le dos ?",
+    "options": [
+     "Le stégosaure",
+     "Le T-rex",
+     "Le raptor",
+     "Le ptéranodon"
+    ],
+    "answer": 0
+   },
+   "short": "Stégosaure",
+   "big": "A. LE STÉGOSAURE",
+   "voice_q": "Quel dinosaure avait de grandes plaques sur le dos ?",
+   "voice_r": "C'est le stégosaure !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪽",
+    "prompt": "Le ptéranodon était-il un dinosaure ?",
+    "options": [
+     "Oui",
+     "Non, un reptile volant",
+     "Non, un oiseau",
+     "Non, un poisson"
+    ],
+    "answer": 1
+   },
+   "short": "Reptile volant",
+   "big": "B. NON, UN REPTILE VOLANT",
+   "voice_q": "Le ptéranodon était-il un dinosaure ?",
+   "voice_r": "Non ! C'était un reptile volant, un ptérosaure !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
