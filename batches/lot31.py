@@ -24,7 +24,7 @@ qcm("cris_animaux_qcm", "CRIS DES ANIMAUX", "🦁", ["🦁", "🐘", "🐸", "�
     ("🐘", "L'éléphant...", ["rugit", "barrit", "beugle", "siffle"], 1, "Barrit", "Il barrit !", ""),
     ("🐍", "Le serpent...", ["siffle", "coasse", "croasse", "hulule"], 0, "Siffle", "Il siffle !", ""),
     ("🐸", "La grenouille...", ["croasse", "coasse", "caquette", "glapit"], 1, "Coasse", "Elle coasse !", ""),
-    ("🐦", "Le corbeau...", ["coasse", "croasse", "roucoule", "piaille"], 1, "Croasse", "Il croasse !", ""),
+    ("🐦", "Le corbeau...", ["coasse", "croasse", "roucoule", "piaille"], 1, "Croasse", "Le corbeau croasse ! Croâ, croâ !", ""),
     ("🦌", "Le cerf...", ["brame", "barrit", "bêle", "grogne"], 0, "Brame", "Il brame !", ""),
     ("🐄", "La vache...", ["meugle", "bêle", "brait", "hennit"], 0, "Meugle", "Elle meugle !", ""),
 ])
