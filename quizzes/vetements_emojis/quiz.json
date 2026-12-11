@@ -1,0 +1,137 @@
+{
+ "title": "VÊTEMENTS",
+ "logo": "👕",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "👕",
+   "👗",
+   "🧢",
+   "🧣",
+   "👟"
+  ]
+ },
+ "accroche_screen": "10 VÊTEMENTS\nEN EMOJIS !",
+ "accroche_voice": "Dix vêtements et accessoires cachés dans les émojis. Habille-toi bien !",
+ "default_qtext": "QUEL\nVÊTEMENT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧣❄️"
+   },
+   "short": "Écharpe",
+   "big": "L'ÉCHARPE",
+   "voice_r": "C'est l'écharpe pour l'hiver !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧢⚾"
+   },
+   "short": "Casquette",
+   "big": "LA\nCASQUETTE",
+   "voice_r": "C'est la casquette !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👗💃"
+   },
+   "short": "Robe",
+   "big": "LA ROBE",
+   "voice_r": "C'est la robe ! Bien joué !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧤🧤"
+   },
+   "short": "Gants",
+   "big": "LES GANTS",
+   "voice_r": "Ce sont les gants !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👟🏃"
+   },
+   "short": "Baskets",
+   "big": "LES BASKETS",
+   "voice_r": "Ce sont les baskets !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🩳☀️"
+   },
+   "short": "Short",
+   "big": "LE SHORT",
+   "voice_r": "C'est le short ! Bravo !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥾⛰️"
+   },
+   "short": "Chaussures de",
+   "big": "LES\nCHAUSSURES",
+   "voice_r": "Ce sont les chaussures de randonnée !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👒🌻"
+   },
+   "short": "Chapeau de",
+   "big": "LE CHAPEAU",
+   "voice_r": "C'est le chapeau de paille !",
+   "voice_q": "Et maintenant ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧥🌧️"
+   },
+   "short": "Imperméable",
+   "big": "L'IMPER-\nMÉABLE",
+   "voice_r": "C'est l'imperméable contre la pluie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🩱🏊"
+   },
+   "short": "Maillot de",
+   "big": "LE MAILLOT\nDE BAIN",
+   "voice_r": "C'est le maillot de bain !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

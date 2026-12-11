@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🦉",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦉",
+   "🌙",
+   "🦇",
+   "⭐",
+   "🌲"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES ANIMAUX\nDE LA NUIT !",
+ "accroche_voice": "Vrai ou faux, spécial animaux de la nuit. Ouvre bien les yeux !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦉",
+    "text": "Le hibou mange surtout des légumes.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le hibou mange surtout des légumes.",
+   "voice_r": "Faux ! Il chasse des petits rongeurs et des insectes !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦇",
+    "text": "Les chauves-souris sont aveugles.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les chauves-souris sont aveugles.",
+   "voice_r": "Faux ! Elles voient, et utilisent aussi l'écho des sons !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦔",
+    "text": "Le hérisson est surtout actif la nuit.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le hérisson est surtout actif la nuit.",
+   "voice_r": "Vrai ! Il chasse les insectes et les limaces le soir !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦉",
+    "text": "Le vol de la chouette est presque silencieux.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le vol de la chouette est presque silencieux.",
+   "voice_r": "Vrai ! Ses plumes sont faites pour étouffer le bruit !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦊",
+    "text": "Le renard ne sort jamais la journée.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le renard ne sort jamais la journée.",
+   "voice_r": "Faux ! Il peut aussi sortir le jour !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐱",
+    "text": "Les yeux des chats brillent dans le noir grâce à une couche qui reflète la lumière.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les yeux des chats brillent dans le noir grâce à une couche qui reflète la lumière.",
+   "voice_r": "Vrai ! C'est le tapis clair au fond de leurs yeux !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪲",
+    "text": "La luciole produit sa propre lumière.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La luciole produit sa propre lumière.",
+   "voice_r": "Vrai ! C'est la bioluminescence !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦡",
+    "text": "Le blaireau vit dans un terrier.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le blaireau vit dans un terrier.",
+   "voice_r": "Vrai ! Il creuse de grands terriers avec plusieurs sorties !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦉",
+    "text": "Le hibou et la chouette sont exactement le même animal.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le hibou et la chouette sont exactement le même animal.",
+   "voice_r": "Faux ! Le hibou a des aigrettes sur la tête, pas la chouette !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐭",
+    "text": "Les souris sortent plutôt la nuit.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les souris sortent plutôt la nuit.",
+   "voice_r": "Vrai ! Elles sont plus discrètes dans l'obscurité !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

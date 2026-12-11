@@ -1,0 +1,221 @@
+{
+ "title": "SOURIRE",
+ "logo": "🦷",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦷",
+   "🪥",
+   "😁",
+   "🍎",
+   "🦷"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES DENTS !",
+ "accroche_voice": "Dix questions sur les dents et le sourire. Montre tes dents !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦷",
+    "prompt": "Combien de dents de lait a un enfant ?",
+    "options": [
+     "Vingt",
+     "Dix",
+     "Trente-deux",
+     "Cinquante"
+    ],
+    "answer": 0
+   },
+   "short": "Vingt",
+   "big": "A. VINGT",
+   "voice_q": "Combien de dents de lait a un enfant ?",
+   "voice_r": "Un enfant a vingt dents de lait !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧑",
+    "prompt": "Combien de dents a un adulte, avec les dents de sagesse ?",
+    "options": [
+     "Trente-deux",
+     "Vingt",
+     "Quarante",
+     "Douze"
+    ],
+    "answer": 0
+   },
+   "short": "Trente-deux",
+   "big": "A. TRENTE-DEUX",
+   "voice_q": "Combien de dents a un adulte, avec les dents de sagesse ?",
+   "voice_r": "Trente-deux dents en tout !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪥",
+    "prompt": "Combien de fois par jour conseille-t-on de se brosser les dents ?",
+    "options": [
+     "Deux fois",
+     "Une fois par semaine",
+     "Dix fois",
+     "Jamais"
+    ],
+    "answer": 0
+   },
+   "short": "Deux fois",
+   "big": "A. DEUX FOIS",
+   "voice_q": "Combien de fois par jour conseille-t-on de se brosser les dents ?",
+   "voice_r": "Au moins deux fois par jour ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⏱️",
+    "prompt": "Combien de temps doit durer un bon brossage de dents ?",
+    "options": [
+     "Deux minutes",
+     "Dix secondes",
+     "Une heure",
+     "Une seconde"
+    ],
+    "answer": 0
+   },
+   "short": "Deux minutes",
+   "big": "A. DEUX MINUTES",
+   "voice_q": "Combien de temps doit durer un bon brossage de dents ?",
+   "voice_r": "Environ deux minutes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐭",
+    "prompt": "Quel petit animal passe chercher les dents de lait en France ?",
+    "options": [
+     "La petite souris",
+     "Le lapin",
+     "Le hibou",
+     "Le chat"
+    ],
+    "answer": 0
+   },
+   "short": "Petite souris",
+   "big": "A. LA PETITE SOURIS",
+   "voice_q": "Quel petit animal passe chercher les dents de lait en France ?",
+   "voice_r": "C'est la petite souris !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😁",
+    "prompt": "Comment appelle-t-on les dents pointues sur les côtés de la bouche ?",
+    "options": [
+     "Les canines",
+     "Les molaires",
+     "Les incisives",
+     "Les gencives"
+    ],
+    "answer": 0
+   },
+   "short": "Canines",
+   "big": "A. LES CANINES",
+   "voice_q": "Comment appelle-t-on les dents pointues sur les côtés de la bouche ?",
+   "voice_r": "Ce sont les canines ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦷",
+    "prompt": "Comment s'appellent les grosses dents du fond qui écrasent la nourriture ?",
+    "options": [
+     "Les molaires",
+     "Les canines",
+     "Les incisives",
+     "Les crocs"
+    ],
+    "answer": 0
+   },
+   "short": "Molaires",
+   "big": "A. LES MOLAIRES",
+   "voice_q": "Comment s'appellent les grosses dents du fond qui écrasent la nourriture ?",
+   "voice_r": "Ce sont les molaires !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌱",
+    "prompt": "Vers quel âge les enfants commencent-ils à perdre leurs dents de lait ?",
+    "options": [
+     "Six ans",
+     "Un an",
+     "Quinze ans",
+     "Trente ans"
+    ],
+    "answer": 0
+   },
+   "short": "Six ans",
+   "big": "A. SIX ANS",
+   "voice_q": "Vers quel âge les enfants commencent-ils à perdre leurs dents de lait ?",
+   "voice_r": "Vers six ans !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦈",
+    "prompt": "Quel animal peut avoir des milliers de dents au cours de sa vie ?",
+    "options": [
+     "Le requin",
+     "La vache",
+     "Le poisson rouge",
+     "La tortue"
+    ],
+    "answer": 0
+   },
+   "short": "Requin",
+   "big": "A. LE REQUIN",
+   "voice_q": "Quel animal peut avoir des milliers de dents au cours de sa vie ?",
+   "voice_r": "C'est le requin, ses dents repoussent sans arrêt !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧵",
+    "prompt": "Quel fil sert à nettoyer entre les dents ?",
+    "options": [
+     "Le fil dentaire",
+     "Le fil à coudre",
+     "Le fil de fer",
+     "Le fil électrique"
+    ],
+    "answer": 0
+   },
+   "short": "Fil dentaire",
+   "big": "A. LE FIL DENTAIRE",
+   "voice_q": "Quel fil sert à nettoyer entre les dents ?",
+   "voice_r": "C'est le fil dentaire !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "ESPAGNE",
+ "logo": "🇪🇸",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇪🇸",
+   "💃",
+   "🥘",
+   "☀️",
+   "🎸"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR L'ESPAGNE !",
+ "accroche_voice": "Dix questions sur l'Espagne. Olé, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💃",
+    "prompt": "Quelle danse espagnole se danse avec des claquements de talons ?",
+    "options": [
+     "Le flamenco",
+     "La valse",
+     "Le tango",
+     "Le rock"
+    ],
+    "answer": 0
+   },
+   "short": "Flamenco",
+   "big": "A. LE FLAMENCO",
+   "voice_q": "Quelle danse espagnole se danse avec des claquements de talons ?",
+   "voice_r": "C'est le flamenco ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏙️",
+    "prompt": "Quelle est la capitale de la Catalogne, en Espagne ?",
+    "options": [
+     "Barcelone",
+     "Séville",
+     "Bilbao",
+     "Valence"
+    ],
+    "answer": 0
+   },
+   "short": "Barcelone",
+   "big": "A. BARCELONE",
+   "voice_q": "Quelle est la capitale de la Catalogne, en Espagne ?",
+   "voice_r": "C'est Barcelone !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍅",
+    "prompt": "Comment s'appelle la fête espagnole où l'on se lance des tomates ?",
+    "options": [
+     "La Tomatina",
+     "La Feria",
+     "La Fiesta",
+     "Le Carnaval"
+    ],
+    "answer": 0
+   },
+   "short": "La Tomatina",
+   "big": "A. LA TOMATINA",
+   "voice_q": "Comment s'appelle la fête espagnole où l'on se lance des tomates ?",
+   "voice_r": "C'est la Tomatina ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥣",
+    "prompt": "Quelle soupe de tomates espagnole se mange froide ?",
+    "options": [
+     "Le gaspacho",
+     "La minestrone",
+     "Le velouté",
+     "Le pot-au-feu"
+    ],
+    "answer": 0
+   },
+   "short": "Gaspacho",
+   "big": "A. LE GASPACHO",
+   "voice_q": "Quelle soupe de tomates espagnole se mange froide ?",
+   "voice_r": "C'est le gaspacho !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎨",
+    "prompt": "Quel peintre espagnol célèbre a peint des montres molles ?",
+    "options": [
+     "Salvador Dalí",
+     "Monet",
+     "Rembrandt",
+     "Botticelli"
+    ],
+    "answer": 0
+   },
+   "short": "Dalí",
+   "big": "A. SALVADOR DALÍ",
+   "voice_q": "Quel peintre espagnol célèbre a peint des montres molles ?",
+   "voice_r": "C'est Salvador Dalí !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏝️",
+    "prompt": "Quel archipel espagnol se trouve au large de l'Afrique ?",
+    "options": [
+     "Les Canaries",
+     "Les Baléares",
+     "La Corse",
+     "Les Açores"
+    ],
+    "answer": 0
+   },
+   "short": "Canaries",
+   "big": "A. LES CANARIES",
+   "voice_q": "Quel archipel espagnol se trouve au large de l'Afrique ?",
+   "voice_r": "Ce sont les îles Canaries ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍫",
+    "prompt": "Quels beignets espagnols trempe-t-on dans du chocolat chaud ?",
+    "options": [
+     "Les churros",
+     "Les crêpes",
+     "Les gaufres",
+     "Les donuts"
+    ],
+    "answer": 0
+   },
+   "short": "Churros",
+   "big": "A. LES CHURROS",
+   "voice_q": "Quels beignets espagnols trempe-t-on dans du chocolat chaud ?",
+   "voice_r": "Ce sont les churros !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐂",
+    "prompt": "Quel animal est un symbole très connu sur les routes d'Espagne ?",
+    "options": [
+     "Le taureau",
+     "Le coq",
+     "L'aigle",
+     "Le lion"
+    ],
+    "answer": 0
+   },
+   "short": "Taureau",
+   "big": "A. LE TAUREAU",
+   "voice_q": "Quel animal est un symbole très connu sur les routes d'Espagne ?",
+   "voice_r": "C'est le taureau noir !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Quelle mer borde l'est de l'Espagne ?",
+    "options": [
+     "La Méditerranée",
+     "La mer du Nord",
+     "La mer Baltique",
+     "La mer Rouge"
+    ],
+    "answer": 0
+   },
+   "short": "Méditerranée",
+   "big": "A. LA MÉDITERRANÉE",
+   "voice_q": "Quelle mer borde l'est de l'Espagne ?",
+   "voice_r": "C'est la mer Méditerranée !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏔️",
+    "prompt": "Quelles montagnes séparent l'Espagne de la France ?",
+    "options": [
+     "Les Pyrénées",
+     "Les Alpes",
+     "Les Vosges",
+     "Le Jura"
+    ],
+    "answer": 0
+   },
+   "short": "Pyrénées",
+   "big": "A. LES PYRÉNÉES",
+   "voice_q": "Quelles montagnes séparent l'Espagne de la France ?",
+   "voice_r": "Ce sont les Pyrénées !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
