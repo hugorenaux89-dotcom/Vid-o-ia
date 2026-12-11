@@ -4,7 +4,7 @@ from authoring import qcm, vf, emo, txt
 qcm("rome_antique_qcm", "ROME ANTIQUE", "🏛️", ["🏛️", "⚔️", "🛡️", "🏟️", "🍇"], "10 QUESTIONS SUR\nLA ROME ANTIQUE !",
     "Dix questions sur la Rome antique. Ave !", [
     ("🐺", "Quel animal a nourri Romulus et Rémus ?", ["Une ourse", "Une louve", "Une chèvre", "Une lionne"], 1, "Une louve", "Une louve !", ""),
-    ("🏟️", "Où combattaient les gladiateurs à Rome ?", ["Au Panthéon", "Au Colisée", "Au Forum", "Aux thermes"], 1, "Colisée", "Au Colisée !", ""),
+    ("🏟️", "Où combattaient les gladiateurs à Rome ?", ["Au Panthéon", "Au Colisée", "Au Forum", "Aux thermes"], 1, "Colisée", "Ils combattaient au Colisée, à Rome !", ""),
     ("🔢", "Comment écrit-on dix en chiffres romains ?", ["V", "X", "L", "C"], 1, "X", "X !", ""),
     ("🛁", "Comment s'appelaient les bains publics romains ?", ["Les thermes", "Les arènes", "Les aqueducs", "Les villas"], 0, "Thermes", "Les thermes !", ""),
     ("🌋", "Quelle ville a été ensevelie par le Vésuve ?", ["Naples", "Pompéi", "Ostie", "Capoue"], 1, "Pompéi", "Pompéi !", ""),
