@@ -26,7 +26,7 @@
    "short": "25",
    "big": "25",
    "voice_q": "Cinq, dix, quinze, vingt...",
-   "voice_r": "Vingt-cinq !",
+   "voice_r": "La réponse, c'est vingt-cinq !",
    "level": "FACILE",
    "source": ""
   },
@@ -41,7 +41,7 @@
    "short": "22",
    "big": "22",
    "voice_q": "Six, dix, quatorze, dix-huit...",
-   "voice_r": "Vingt-deux !",
+   "voice_r": "La réponse, c'est vingt-deux !",
    "level": "FACILE",
    "source": ""
   },
@@ -56,7 +56,7 @@
    "short": "57",
    "big": "57",
    "voice_q": "Soixante-neuf, soixante-six, soixante-trois, soixante...",
-   "voice_r": "Cinquante-sept !",
+   "voice_r": "La réponse, c'est cinquante-sept !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "21",
    "big": "21",
    "voice_q": "Cinq, neuf, treize, dix-sept...",
-   "voice_r": "Vingt et un !",
+   "voice_r": "La réponse, c'est vingt et un !",
    "level": "MOYEN",
    "source": ""
   },
@@ -86,7 +86,7 @@
    "short": "48",
    "big": "48",
    "voice_q": "Trois, six, douze, vingt-quatre...",
-   "voice_r": "Quarante-huit !",
+   "voice_r": "La réponse, c'est quarante-huit !",
    "level": "MOYEN",
    "source": ""
   },
@@ -101,7 +101,7 @@
    "short": "20",
    "big": "20",
    "voice_q": "Deux, cinq, neuf, quatorze...",
-   "voice_r": "Vingt !",
+   "voice_r": "La réponse, c'est vingt !",
    "level": "MOYEN",
    "source": ""
   },
@@ -116,7 +116,7 @@
    "short": "25",
    "big": "25",
    "voice_q": "Un, quatre, neuf, seize...",
-   "voice_r": "Vingt-cinq !",
+   "voice_r": "La réponse, c'est vingt-cinq !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "324",
    "big": "324",
    "voice_q": "Quatre, douze, trente-six, cent huit...",
-   "voice_r": "Trois cent vingt-quatre !",
+   "voice_r": "La réponse, c'est trois cent vingt-quatre !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -146,7 +146,7 @@
    "short": "23",
    "big": "23",
    "voice_q": "Un, quatre, cinq, neuf, quatorze...",
-   "voice_r": "Vingt-trois !",
+   "voice_r": "La réponse, c'est vingt-trois !",
    "level": "EXTREME",
    "source": ""
   },
@@ -161,7 +161,7 @@
    "short": "22",
    "big": "22",
    "voice_q": "Le dernier ! Quatre, sept, onze, seize...",
-   "voice_r": "Vingt-deux !",
+   "voice_r": "La réponse, c'est vingt-deux !",
    "level": "EXTREME",
    "source": ""
   }
