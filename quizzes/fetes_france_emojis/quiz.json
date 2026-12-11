@@ -1,0 +1,137 @@
+{
+ "title": "FÊTES",
+ "logo": "🎉",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎉",
+   "🎆",
+   "🥞",
+   "🐟",
+   "💝"
+  ]
+ },
+ "accroche_screen": "10 FÊTES\nEN EMOJIS !",
+ "accroche_voice": "Dix fêtes et traditions cachées dans les émojis. Que la fête commence !",
+ "default_qtext": "QUELLE\nFÊTE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥞🕯️"
+   },
+   "short": "La Chandeleur",
+   "big": "LA\nCHANDELEUR",
+   "voice_r": "C'est la Chandeleur ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💝🌹💌"
+   },
+   "short": "La",
+   "big": "SAINT-\nVALENTIN",
+   "voice_r": "C'est la Saint-Valentin !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐟📄😜"
+   },
+   "short": "Poisson",
+   "big": "POISSON\nD'AVRIL",
+   "voice_r": "C'est le poisson d'avril ! Bien joué !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎸🎤☀️"
+   },
+   "short": "Fête de la",
+   "big": "FÊTE DE LA\nMUSIQUE",
+   "voice_r": "C'est la fête de la musique !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇷🎆🎖️"
+   },
+   "short": "Le 14 juillet",
+   "big": "LE 14\nJUILLET",
+   "voice_r": "C'est le quatorze juillet !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥚🐰🍫"
+   },
+   "short": "Pâques",
+   "big": "PÂQUES",
+   "voice_r": "C'est Pâques ! Bravo !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👑🥧🫘"
+   },
+   "short": "Galette des",
+   "big": "GALETTE\nDES ROIS",
+   "voice_r": "C'est la galette des rois !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌼🔔"
+   },
+   "short": "Le 1er mai",
+   "big": "LE 1ER MAI",
+   "voice_r": "C'est le premier mai, avec le muguet !",
+   "voice_q": "Et celui-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👩💐🎁"
+   },
+   "short": "Fête des mères",
+   "big": "FÊTE DES\nMÈRES",
+   "voice_r": "C'est la fête des mères !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎭🎊🤡"
+   },
+   "short": "Mardi gras",
+   "big": "MARDI\nGRAS",
+   "voice_r": "C'est Mardi gras !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "VIKINGS",
+ "logo": "⚔️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "⚔️",
+   "🛡️",
+   "⛵",
+   "🪓",
+   "❄️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES VIKINGS !",
+ "accroche_voice": "Dix questions sur les Vikings. Hissez la voile, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛵",
+    "prompt": "Comment s'appelle le célèbre bateau long des Vikings, à tête de dragon ?",
+    "options": [
+     "Le drakkar",
+     "La caravelle",
+     "Le galion",
+     "La gondole"
+    ],
+    "answer": 0
+   },
+   "short": "Drakkar",
+   "big": "A. LE DRAKKAR",
+   "voice_q": "Comment s'appelle le célèbre bateau long des Vikings, à tête de dragon ?",
+   "voice_r": "C'est le drakkar ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗺️",
+    "prompt": "De quelle région d'Europe venaient les Vikings ?",
+    "options": [
+     "La Scandinavie",
+     "L'Italie",
+     "La Grèce",
+     "L'Espagne"
+    ],
+    "answer": 0
+   },
+   "short": "Scandinavie",
+   "big": "A. LA SCANDINAVIE",
+   "voice_q": "De quelle région d'Europe venaient les Vikings ?",
+   "voice_r": "De Scandinavie !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚡",
+    "prompt": "Quel dieu viking au marteau magique commandait le tonnerre ?",
+    "options": [
+     "Thor",
+     "Zeus",
+     "Apollon",
+     "Mars"
+    ],
+    "answer": 0
+   },
+   "short": "Thor",
+   "big": "A. THOR",
+   "voice_q": "Quel dieu viking au marteau magique commandait le tonnerre ?",
+   "voice_r": "C'est Thor ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👁️",
+    "prompt": "Quel dieu viking, chef des dieux, n'avait qu'un seul œil ?",
+    "options": [
+     "Odin",
+     "Hermès",
+     "Poséidon",
+     "Râ"
+    ],
+    "answer": 0
+   },
+   "short": "Odin",
+   "big": "A. ODIN",
+   "voice_q": "Quel dieu viking, chef des dieux, n'avait qu'un seul œil ?",
+   "voice_r": "C'est Odin !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏛️",
+    "prompt": "Comment s'appelle le paradis des guerriers vikings ?",
+    "options": [
+     "Le Valhalla",
+     "L'Olympe",
+     "Le Nirvana",
+     "L'Atlantide"
+    ],
+    "answer": 0
+   },
+   "short": "Valhalla",
+   "big": "A. LE VALHALLA",
+   "voice_q": "Comment s'appelle le paradis des guerriers vikings ?",
+   "voice_r": "C'est le Valhalla !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧭",
+    "prompt": "Quel Viking aurait atteint l'Amérique bien avant Christophe Colomb ?",
+    "options": [
+     "Leif Erikson",
+     "Marco Polo",
+     "Magellan",
+     "Jacques Cartier"
+    ],
+    "answer": 0
+   },
+   "short": "Leif Erikson",
+   "big": "A. LEIF ERIKSON",
+   "voice_q": "Quel Viking aurait atteint l'Amérique bien avant Christophe Colomb ?",
+   "voice_r": "C'est Leif Erikson ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Quelle région française porte le nom des Vikings, les hommes du Nord ?",
+    "options": [
+     "La Normandie",
+     "La Bretagne",
+     "L'Alsace",
+     "La Provence"
+    ],
+    "answer": 0
+   },
+   "short": "Normandie",
+   "big": "A. LA NORMANDIE",
+   "voice_q": "Quelle région française porte le nom des Vikings, les hommes du Nord ?",
+   "voice_r": "C'est la Normandie !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📅",
+    "prompt": "Quel jour de la semaine en anglais, Thursday, porte le nom d'un dieu viking ?",
+    "options": [
+     "Jeudi",
+     "Lundi",
+     "Mardi",
+     "Samedi"
+    ],
+    "answer": 0
+   },
+   "short": "Jeudi",
+   "big": "A. JEUDI",
+   "voice_q": "Quel jour de la semaine en anglais, Thursday, porte le nom d'un dieu viking ?",
+   "voice_r": "Jeudi, le jour de Thor !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛡️",
+    "prompt": "De quelle forme était le bouclier typique des Vikings ?",
+    "options": [
+     "Rond",
+     "Carré",
+     "Triangulaire",
+     "En étoile"
+    ],
+    "answer": 0
+   },
+   "short": "Rond",
+   "big": "A. ROND",
+   "voice_q": "De quelle forme était le bouclier typique des Vikings ?",
+   "voice_r": "Il était rond !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌋",
+    "prompt": "Quelle île volcanique les Vikings ont-ils colonisée au neuvième siècle ?",
+    "options": [
+     "L'Islande",
+     "La Sicile",
+     "Hawaï",
+     "La Réunion"
+    ],
+    "answer": 0
+   },
+   "short": "Islande",
+   "big": "A. L'ISLANDE",
+   "voice_q": "Quelle île volcanique les Vikings ont-ils colonisée au neuvième siècle ?",
+   "voice_r": "C'est l'Islande !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

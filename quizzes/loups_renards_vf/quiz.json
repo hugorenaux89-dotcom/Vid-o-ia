@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐺",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐺",
+   "🦊",
+   "🌲",
+   "🌕",
+   "🐾"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLOUPS ET RENARDS !",
+ "accroche_voice": "Vrai ou faux, spécial loups et renards. Ouvre l'œil !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐺",
+    "text": "Les loups vivent en groupe, appelé une meute.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les loups vivent en groupe, appelé une meute.",
+   "voice_r": "Vrai ! La meute chasse et élève les petits ensemble !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌕",
+    "text": "Les loups hurlent parce qu'ils sont en colère contre la Lune.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les loups hurlent parce qu'ils sont en colère contre la Lune.",
+   "voice_r": "Faux ! Ils hurlent pour communiquer avec leur meute !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦊",
+    "text": "Le renard fait partie de la même famille que le chien.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le renard fait partie de la même famille que le chien.",
+   "voice_r": "Vrai ! C'est un canidé, comme le loup et le chien !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "❄️",
+    "text": "Le renard arctique devient blanc en hiver.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le renard arctique devient blanc en hiver.",
+   "voice_r": "Vrai ! Son pelage se camoufle dans la neige !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐭",
+    "text": "Le renard saute en piqué dans la neige pour attraper des souris.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le renard saute en piqué dans la neige pour attraper des souris.",
+   "voice_r": "Vrai ! Il entend les souris cachées sous la neige !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👃",
+    "text": "Le loup a un odorat bien moins bon que le nôtre.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le loup a un odorat bien moins bon que le nôtre.",
+   "voice_r": "Faux ! Son flair est cent fois meilleur que le nôtre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇷",
+    "text": "Il n'y a plus aucun loup sauvage en France.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Il n'y a plus aucun loup sauvage en France.",
+   "voice_r": "Faux ! Les loups sont revenus, surtout dans les Alpes !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍇",
+    "text": "Le renard mange aussi des fruits et des baies.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le renard mange aussi des fruits et des baies.",
+   "voice_r": "Vrai ! Il est omnivore et pas difficile !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏠",
+    "text": "La maison du renard s'appelle un terrier.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La maison du renard s'appelle un terrier.",
+   "voice_r": "Vrai ! Il creuse ou emprunte celui d'un autre animal !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏃",
+    "text": "Un loup peut parcourir plus de cinquante kilomètres en une seule nuit.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un loup peut parcourir plus de cinquante kilomètres en une seule nuit.",
+   "voice_r": "Vrai ! C'est un marcheur infatigable !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

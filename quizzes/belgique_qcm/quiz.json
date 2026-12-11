@@ -1,0 +1,221 @@
+{
+ "title": "BELGIQUE",
+ "logo": "🇧🇪",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇧🇪",
+   "🍫",
+   "🍟",
+   "🧇",
+   "🏰"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LA BELGIQUE !",
+ "accroche_voice": "Dix questions sur la Belgique. Allez, une fois, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚛️",
+    "prompt": "Quel monument de Bruxelles a la forme d'un atome géant ?",
+    "options": [
+     "L'Atomium",
+     "La tour Eiffel",
+     "Le Colisée",
+     "Big Ben"
+    ],
+    "answer": 0
+   },
+   "short": "Atomium",
+   "big": "A. L'ATOMIUM",
+   "voice_q": "Quel monument de Bruxelles a la forme d'un atome géant ?",
+   "voice_r": "C'est l'Atomium ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧒",
+    "prompt": "Comment s'appelle la petite statue d'un garçon qui fait pipi, à Bruxelles ?",
+    "options": [
+     "Manneken-Pis",
+     "Petit Prince",
+     "Pinocchio",
+     "Peter Pan"
+    ],
+    "answer": 0
+   },
+   "short": "Manneken-Pis",
+   "big": "A. MANNEKEN-PIS",
+   "voice_q": "Comment s'appelle la petite statue d'un garçon qui fait pipi, à Bruxelles ?",
+   "voice_r": "C'est Manneken-Pis !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍫",
+    "prompt": "Quel bonbon au chocolat fourré a été inventé en Belgique ?",
+    "options": [
+     "La praline",
+     "La guimauve",
+     "Le caramel",
+     "La réglisse"
+    ],
+    "answer": 0
+   },
+   "short": "Praline",
+   "big": "A. LA PRALINE",
+   "voice_q": "Quel bonbon au chocolat fourré a été inventé en Belgique ?",
+   "voice_r": "C'est la praline ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔍",
+    "prompt": "Quel célèbre reporter de bande dessinée, avec son chien Milou, est belge ?",
+    "options": [
+     "Tintin",
+     "Astérix",
+     "Spirou",
+     "Lucky Luke"
+    ],
+    "answer": 0
+   },
+   "short": "Tintin",
+   "big": "A. TINTIN",
+   "voice_q": "Quel célèbre reporter de bande dessinée, avec son chien Milou, est belge ?",
+   "voice_r": "C'est Tintin !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔵",
+    "prompt": "Quels petits personnages bleus de bande dessinée ont été créés en Belgique ?",
+    "options": [
+     "Les Schtroumpfs",
+     "Les Minions",
+     "Les Lapins crétins",
+     "Les Barbapapa"
+    ],
+    "answer": 0
+   },
+   "short": "Schtroumpfs",
+   "big": "A. LES SCHTROUMPFS",
+   "voice_q": "Quels petits personnages bleus de bande dessinée ont été créés en Belgique ?",
+   "voice_r": "Ce sont les Schtroumpfs !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚔️",
+    "prompt": "Quelle célèbre bataille perdue par Napoléon a eu lieu en Belgique ?",
+    "options": [
+     "Waterloo",
+     "Austerlitz",
+     "Verdun",
+     "Marignan"
+    ],
+    "answer": 0
+   },
+   "short": "Waterloo",
+   "big": "A. WATERLOO",
+   "voice_q": "Quelle célèbre bataille perdue par Napoléon a eu lieu en Belgique ?",
+   "voice_r": "C'est Waterloo ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛶",
+    "prompt": "Quelle ville belge aux canaux est surnommée la Venise du Nord ?",
+    "options": [
+     "Bruges",
+     "Liège",
+     "Namur",
+     "Charleroi"
+    ],
+    "answer": 0
+   },
+   "short": "Bruges",
+   "big": "A. BRUGES",
+   "voice_q": "Quelle ville belge aux canaux est surnommée la Venise du Nord ?",
+   "voice_r": "C'est Bruges !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦪",
+    "prompt": "Quel plat belge associe des moules et des frites ?",
+    "options": [
+     "Les moules-frites",
+     "Le waterzooi",
+     "La carbonade",
+     "Le stoemp"
+    ],
+    "answer": 0
+   },
+   "short": "Moules-frites",
+   "big": "A. LES MOULES-FRITES",
+   "voice_q": "Quel plat belge associe des moules et des frites ?",
+   "voice_r": "Ce sont les moules-frites !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏁",
+    "prompt": "Quel célèbre circuit de Formule 1 se trouve en Belgique ?",
+    "options": [
+     "Spa-Francorchamps",
+     "Monaco",
+     "Le Mans",
+     "Silverstone"
+    ],
+    "answer": 0
+   },
+   "short": "Spa",
+   "big": "A. SPA-FRANCORCHAMPS",
+   "voice_q": "Quel célèbre circuit de Formule 1 se trouve en Belgique ?",
+   "voice_r": "C'est Spa-Francorchamps !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👑",
+    "prompt": "Quel type de régime politique a la Belgique ?",
+    "options": [
+     "Une monarchie avec un roi",
+     "Une république avec un président",
+     "Un empire",
+     "Une dictature"
+    ],
+    "answer": 0
+   },
+   "short": "Monarchie",
+   "big": "A. UNE MONARCHIE AVEC UN ROI",
+   "voice_q": "Quel type de régime politique a la Belgique ?",
+   "voice_r": "Une monarchie, avec un roi !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
