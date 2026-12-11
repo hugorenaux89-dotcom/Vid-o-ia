@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🦋",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦋",
+   "🐛",
+   "🌸",
+   "🌈",
+   "🍃"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES PAPILLONS !",
+ "accroche_voice": "Vrai ou faux, spécial papillons. Ouvre grand tes ailes !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦋",
+    "text": "Les papillons ont quatre ailes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les papillons ont quatre ailes.",
+   "voice_r": "Vrai ! Deux grandes à l'avant et deux à l'arrière !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👅",
+    "text": "Le papillon goûte avec ses pattes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le papillon goûte avec ses pattes.",
+   "voice_r": "Vrai ! Il a des capteurs de goût au bout des pattes !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌈",
+    "text": "Les ailes des papillons sont couvertes de minuscules écailles.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les ailes des papillons sont couvertes de minuscules écailles.",
+   "voice_r": "Vrai ! Ce sont elles qui donnent les couleurs !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍽️",
+    "text": "Les papillons mangent des feuilles avec des dents.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les papillons mangent des feuilles avec des dents.",
+   "voice_r": "Faux ! Ils aspirent le nectar avec une trompe !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌙",
+    "text": "Les papillons de nuit sont plus nombreux que ceux de jour.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les papillons de nuit sont plus nombreux que ceux de jour.",
+   "voice_r": "Vrai ! Il en existe beaucoup plus d'espèces !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇽",
+    "text": "Le papillon monarque peut voyager des milliers de kilomètres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le papillon monarque peut voyager des milliers de kilomètres.",
+   "voice_r": "Vrai ! Il migre entre le Canada et le Mexique !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👀",
+    "text": "Les papillons voient des couleurs invisibles pour nous.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les papillons voient des couleurs invisibles pour nous.",
+   "voice_r": "Vrai ! Ils voient les ultraviolets !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⏳",
+    "text": "Tous les papillons adultes vivent plusieurs années.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Tous les papillons adultes vivent plusieurs années.",
+   "voice_r": "Faux ! La plupart ne vivent que quelques semaines !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌡️",
+    "text": "Un papillon a besoin de chaleur pour pouvoir voler.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un papillon a besoin de chaleur pour pouvoir voler.",
+   "voice_r": "Vrai ! Il se réchauffe souvent au soleil !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦋",
+    "text": "Toucher les ailes d'un papillon peut les abîmer.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Toucher les ailes d'un papillon peut les abîmer.",
+   "voice_r": "Vrai ! On peut arracher ses écailles fragiles !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

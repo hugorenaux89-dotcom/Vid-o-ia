@@ -1,0 +1,221 @@
+{
+ "title": "SECOURS",
+ "logo": "🚒",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🚒",
+   "🚑",
+   "🧯",
+   "🚨",
+   "⛑️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES SECOURS !",
+ "accroche_voice": "Dix questions sur les pompiers et les secours. Pin-pon, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☎️",
+    "prompt": "Quel numéro appelle-t-on pour les urgences partout en Europe ?",
+    "options": [
+     "Le cent douze",
+     "Le trois mille",
+     "Le zéro zéro",
+     "Le neuf cent"
+    ],
+    "answer": 0
+   },
+   "short": "Le 112",
+   "big": "A. LE CENT DOUZE",
+   "voice_q": "Quel numéro appelle-t-on pour les urgences partout en Europe ?",
+   "voice_r": "C'est le cent douze ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚒",
+    "prompt": "Quel numéro appelle-t-on pour joindre les pompiers en France ?",
+    "options": [
+     "Le dix-huit",
+     "Le douze",
+     "Le cinquante",
+     "Le quatre-vingt-dix-neuf"
+    ],
+    "answer": 0
+   },
+   "short": "Le 18",
+   "big": "A. LE DIX-HUIT",
+   "voice_q": "Quel numéro appelle-t-on pour joindre les pompiers en France ?",
+   "voice_r": "C'est le dix-huit !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚑",
+    "prompt": "Quel numéro appelle-t-on pour le SAMU en France ?",
+    "options": [
+     "Le quinze",
+     "Le dix-neuf",
+     "Le trente",
+     "Le quarante"
+    ],
+    "answer": 0
+   },
+   "short": "Le 15",
+   "big": "A. LE QUINZE",
+   "voice_q": "Quel numéro appelle-t-on pour le SAMU en France ?",
+   "voice_r": "C'est le quinze, pour le SAMU !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦺",
+    "prompt": "De quelle couleur sont souvent les camions de pompiers en France ?",
+    "options": [
+     "Rouges",
+     "Verts",
+     "Violets",
+     "Marron"
+    ],
+    "answer": 0
+   },
+   "short": "Rouges",
+   "big": "A. ROUGES",
+   "voice_q": "De quelle couleur sont souvent les camions de pompiers en France ?",
+   "voice_r": "Ils sont rouges !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔥",
+    "prompt": "Que ne faut-il jamais jeter sur une poêle d'huile en feu ?",
+    "options": [
+     "De l'eau",
+     "Un couvercle",
+     "Un linge mouillé",
+     "Rien du tout"
+    ],
+    "answer": 0
+   },
+   "short": "De l'eau",
+   "big": "A. DE L'EAU",
+   "voice_q": "Que ne faut-il jamais jeter sur une poêle d'huile en feu ?",
+   "voice_r": "Jamais d'eau, ça fait exploser les flammes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪜",
+    "prompt": "Quel équipement permet aux pompiers d'atteindre les étages élevés ?",
+    "options": [
+     "La grande échelle",
+     "Le toboggan",
+     "Le trampoline",
+     "L'ascenseur"
+    ],
+    "answer": 0
+   },
+   "short": "Grande échelle",
+   "big": "A. LA GRANDE ÉCHELLE",
+   "voice_q": "Quel équipement permet aux pompiers d'atteindre les étages élevés ?",
+   "voice_r": "C'est la grande échelle ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💨",
+    "prompt": "Lors d'un incendie, pourquoi faut-il se baisser ?",
+    "options": [
+     "La fumée monte",
+     "Pour se cacher",
+     "Pour courir plus vite",
+     "Pour avoir chaud"
+    ],
+    "answer": 0
+   },
+   "short": "La fumée monte",
+   "big": "A. LA FUMÉE MONTE",
+   "voice_q": "Lors d'un incendie, pourquoi faut-il se baisser ?",
+   "voice_r": "Parce que la fumée toxique monte vers le plafond !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔔",
+    "prompt": "Quel appareil sonne dans une maison quand il détecte de la fumée ?",
+    "options": [
+     "Le détecteur de fumée",
+     "Le réveil",
+     "La sonnette",
+     "Le micro-ondes"
+    ],
+    "answer": 0
+   },
+   "short": "Détecteur de",
+   "big": "A. LE DÉTECTEUR DE FUMÉE",
+   "voice_q": "Quel appareil sonne dans une maison quand il détecte de la fumée ?",
+   "voice_r": "C'est le détecteur de fumée !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🩹",
+    "prompt": "Comment s'appellent les gestes qui aident un blessé en attendant les secours ?",
+    "options": [
+     "Les premiers secours",
+     "Les derniers secours",
+     "Les gestes magiques",
+     "Les premiers pas"
+    ],
+    "answer": 0
+   },
+   "short": "Premiers",
+   "big": "A. LES PREMIERS SECOURS",
+   "voice_q": "Comment s'appellent les gestes qui aident un blessé en attendant les secours ?",
+   "voice_r": "Ce sont les gestes de premiers secours !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚁",
+    "prompt": "Quel engin aérien peut secourir des gens en montagne ou en mer ?",
+    "options": [
+     "L'hélicoptère",
+     "Le planeur",
+     "Le cerf-volant",
+     "La montgolfière"
+    ],
+    "answer": 0
+   },
+   "short": "Hélicoptère",
+   "big": "A. L'HÉLICOPTÈRE",
+   "voice_q": "Quel engin aérien peut secourir des gens en montagne ou en mer ?",
+   "voice_r": "C'est l'hélicoptère de secours !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

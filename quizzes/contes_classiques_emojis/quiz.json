@@ -1,0 +1,137 @@
+{
+ "title": "PERSONNAGES",
+ "logo": "🧚",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧚",
+   "🧙",
+   "👸",
+   "🐉",
+   "🏰"
+  ]
+ },
+ "accroche_screen": "10 PERSONNAGES\nEN EMOJIS !",
+ "accroche_voice": "Dix personnages de légendes et de contes cachés dans les émojis. À toi de jouer !",
+ "default_qtext": "QUI\nEST-CE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧚✨"
+   },
+   "short": "Fée",
+   "big": "LA FÉE",
+   "voice_r": "C'est la fée avec sa baguette magique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧙‍♂️🪄"
+   },
+   "short": "Magicien",
+   "big": "LE MAGICIEN",
+   "voice_r": "C'est le magicien !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧛🌙"
+   },
+   "short": "Vampire",
+   "big": "LE VAMPIRE",
+   "voice_r": "C'est le vampire ! Bien joué !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧜‍♀️🌊"
+   },
+   "short": "Sirène",
+   "big": "LA SIRÈNE",
+   "voice_r": "C'est la sirène !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐉🔥"
+   },
+   "short": "Dragon",
+   "big": "LE DRAGON",
+   "voice_r": "C'est le dragon qui crache du feu !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧞💨"
+   },
+   "short": "Génie",
+   "big": "LE GÉNIE",
+   "voice_r": "C'est le génie de la lampe ! Bravo !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👻🏚️"
+   },
+   "short": "Fantôme",
+   "big": "LE FANTÔME",
+   "voice_r": "C'est le fantôme de la maison hantée !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦄🌈"
+   },
+   "short": "Licorne",
+   "big": "LA LICORNE",
+   "voice_r": "C'est la licorne !",
+   "voice_q": "Allez !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧝🏹"
+   },
+   "short": "Elfe",
+   "big": "L'ELFE",
+   "voice_r": "C'est l'elfe avec son arc !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧌🌉"
+   },
+   "short": "Troll",
+   "big": "LE TROLL",
+   "voice_r": "C'est le troll caché sous le pont !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

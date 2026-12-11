@@ -1,0 +1,221 @@
+{
+ "title": "ITALIE",
+ "logo": "🇮🇹",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇮🇹",
+   "🍕",
+   "🛵",
+   "🏛️",
+   "🍝"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR L'ITALIE !",
+ "accroche_voice": "Dix questions sur l'Italie. Andiamo, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👢",
+    "prompt": "À quoi ressemble la forme de l'Italie sur une carte ?",
+    "options": [
+     "Une botte",
+     "Un chapeau",
+     "Un poisson",
+     "Une étoile"
+    ],
+    "answer": 0
+   },
+   "short": "Une botte",
+   "big": "A. UNE BOTTE",
+   "voice_q": "À quoi ressemble la forme de l'Italie sur une carte ?",
+   "voice_r": "À une botte ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗼",
+    "prompt": "Quelle tour italienne est célèbre parce qu'elle penche ?",
+    "options": [
+     "La tour de Pise",
+     "La tour Eiffel",
+     "Big Ben",
+     "La tour de Londres"
+    ],
+    "answer": 0
+   },
+   "short": "Tour de Pise",
+   "big": "A. LA TOUR DE PISE",
+   "voice_q": "Quelle tour italienne est célèbre parce qu'elle penche ?",
+   "voice_r": "C'est la tour de Pise !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍨",
+    "prompt": "Comment s'appelle la glace italienne ?",
+    "options": [
+     "Le gelato",
+     "Le sorbet russe",
+     "Le milkshake",
+     "Le frappé"
+    ],
+    "answer": 0
+   },
+   "short": "Gelato",
+   "big": "A. LE GELATO",
+   "voice_q": "Comment s'appelle la glace italienne ?",
+   "voice_r": "C'est le gelato ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌋",
+    "prompt": "Quel volcan italien est encore actif en Sicile ?",
+    "options": [
+     "L'Etna",
+     "Le Fuji",
+     "Le Kilimandjaro",
+     "Le mont Blanc"
+    ],
+    "answer": 0
+   },
+   "short": "Etna",
+   "big": "A. L'ETNA",
+   "voice_q": "Quel volcan italien est encore actif en Sicile ?",
+   "voice_r": "C'est l'Etna, en Sicile !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏎️",
+    "prompt": "Quelle marque de voitures de course italienne a un cheval cabré comme logo ?",
+    "options": [
+     "Ferrari",
+     "Renault",
+     "Volvo",
+     "Toyota"
+    ],
+    "answer": 0
+   },
+   "short": "Ferrari",
+   "big": "A. FERRARI",
+   "voice_q": "Quelle marque de voitures de course italienne a un cheval cabré comme logo ?",
+   "voice_r": "C'est Ferrari !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛵",
+    "prompt": "Quel scooter italien est devenu un symbole des années cinquante ?",
+    "options": [
+     "La Vespa",
+     "La Harley",
+     "Le Solex",
+     "La Trottinette"
+    ],
+    "answer": 0
+   },
+   "short": "Vespa",
+   "big": "A. LA VESPA",
+   "voice_q": "Quel scooter italien est devenu un symbole des années cinquante ?",
+   "voice_r": "C'est la Vespa ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧀",
+    "prompt": "Quel fromage italien râpé met-on souvent sur les pâtes ?",
+    "options": [
+     "Le parmesan",
+     "Le camembert",
+     "Le roquefort",
+     "Le gouda"
+    ],
+    "answer": 0
+   },
+   "short": "Parmesan",
+   "big": "A. LE PARMESAN",
+   "voice_q": "Quel fromage italien râpé met-on souvent sur les pâtes ?",
+   "voice_r": "C'est le parmesan !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚽",
+    "prompt": "Quelle est la couleur du maillot de l'équipe d'Italie de football ?",
+    "options": [
+     "Bleu",
+     "Rouge",
+     "Jaune",
+     "Orange"
+    ],
+    "answer": 0
+   },
+   "short": "Bleu",
+   "big": "A. BLEU",
+   "voice_q": "Quelle est la couleur du maillot de l'équipe d'Italie de football ?",
+   "voice_r": "Bleu, on les appelle la Squadra Azzurra !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍅",
+    "prompt": "Quelle pizza porte les couleurs du drapeau italien : tomate, mozzarella et basilic ?",
+    "options": [
+     "La margherita",
+     "La quatre fromages",
+     "L'hawaïenne",
+     "La calzone"
+    ],
+    "answer": 0
+   },
+   "short": "Margherita",
+   "big": "A. LA MARGHERITA",
+   "voice_q": "Quelle pizza porte les couleurs du drapeau italien : tomate, mozzarella et basilic ?",
+   "voice_r": "C'est la margherita !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☕",
+    "prompt": "Quel café italien est très court et très fort ?",
+    "options": [
+     "L'expresso",
+     "Le latte",
+     "Le café filtre",
+     "Le café au lait"
+    ],
+    "answer": 0
+   },
+   "short": "Expresso",
+   "big": "A. L'EXPRESSO",
+   "voice_q": "Quel café italien est très court et très fort ?",
+   "voice_r": "C'est l'expresso !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
