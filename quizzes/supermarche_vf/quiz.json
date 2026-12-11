@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🛒",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🛒",
+   "🥖",
+   "🧾",
+   "🍎",
+   "🥛"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nAU SUPERMARCHÉ !",
+ "accroche_voice": "Vrai ou faux, spécial courses et supermarché. Prends ton caddie !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍌",
+    "text": "La banane continue de mûrir après avoir été cueillie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La banane continue de mûrir après avoir été cueillie.",
+   "voice_r": "Vrai ! C'est pour ça qu'on la cueille verte !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥫",
+    "text": "La boîte de conserve a été inventée avant l'ouvre-boîte.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La boîte de conserve a été inventée avant l'ouvre-boîte.",
+   "voice_r": "Vrai ! Au début, on l'ouvrait au marteau et au burin !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧾",
+    "text": "Le code-barres a été inventé avant la télévision.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le code-barres a été inventé avant la télévision.",
+   "voice_r": "Faux ! Il date des années soixante-dix pour les magasins !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥑",
+    "text": "L'avocat mûrit plus vite s'il est placé à côté d'une banane.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'avocat mûrit plus vite s'il est placé à côté d'une banane.",
+   "voice_r": "Vrai ! La banane libère un gaz qui accélère la maturation !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍎",
+    "text": "Une pomme flotte dans l'eau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une pomme flotte dans l'eau.",
+   "voice_r": "Vrai ! Elle contient environ un quart d'air !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥛",
+    "text": "Le lait de vache est naturellement bleu.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le lait de vache est naturellement bleu.",
+   "voice_r": "Faux ! Il est blanc, à cause de ses graisses et protéines !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥒",
+    "text": "Le cornichon et le concombre sont de la même famille.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le cornichon et le concombre sont de la même famille.",
+   "voice_r": "Vrai ! Le cornichon est un petit concombre cueilli jeune !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍍",
+    "text": "L'ananas pousse en haut d'un grand arbre.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "L'ananas pousse en haut d'un grand arbre.",
+   "voice_r": "Faux ! Il pousse au milieu d'une plante basse, au ras du sol !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🛒",
+    "text": "Le chariot de supermarché a été inventé aux États-Unis.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le chariot de supermarché a été inventé aux États-Unis.",
+   "voice_r": "Vrai ! Dans les années mille neuf cent trente !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧂",
+    "text": "Le sel de table vient uniquement de la mer.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le sel de table vient uniquement de la mer.",
+   "voice_r": "Faux ! On l'extrait aussi de mines sous la terre !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

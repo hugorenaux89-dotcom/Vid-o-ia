@@ -1,0 +1,221 @@
+{
+ "title": "CHIENS",
+ "logo": "🐕",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐕",
+   "🦴",
+   "🐾",
+   "🐩",
+   "🎾"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES CHIENS !",
+ "accroche_voice": "Dix questions sur les chiens et leurs races. Ouaf ouaf, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐩",
+    "prompt": "Quelle race de chien a des poils frisés et est souvent toilettée en pompons ?",
+    "options": [
+     "Le caniche",
+     "Le dalmatien",
+     "Le boxer",
+     "Le husky"
+    ],
+    "answer": 0
+   },
+   "short": "Caniche",
+   "big": "A. LE CANICHE",
+   "voice_q": "Quelle race de chien a des poils frisés et est souvent toilettée en pompons ?",
+   "voice_r": "C'est le caniche ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚫",
+    "prompt": "Quel chien blanc est couvert de taches noires ?",
+    "options": [
+     "Le dalmatien",
+     "Le labrador",
+     "Le carlin",
+     "Le teckel"
+    ],
+    "answer": 0
+   },
+   "short": "Dalmatien",
+   "big": "A. LE DALMATIEN",
+   "voice_q": "Quel chien blanc est couvert de taches noires ?",
+   "voice_r": "C'est le dalmatien !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌭",
+    "prompt": "Quel chien très allongé est surnommé le chien saucisse ?",
+    "options": [
+     "Le teckel",
+     "Le chihuahua",
+     "Le lévrier",
+     "Le beagle"
+    ],
+    "answer": 0
+   },
+   "short": "Teckel",
+   "big": "A. LE TECKEL",
+   "voice_q": "Quel chien très allongé est surnommé le chien saucisse ?",
+   "voice_r": "C'est le teckel, le chien saucisse !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛷",
+    "prompt": "Quel chien aux yeux souvent bleus tire les traîneaux ?",
+    "options": [
+     "Le husky",
+     "Le bouledogue",
+     "Le cocker",
+     "Le yorkshire"
+    ],
+    "answer": 0
+   },
+   "short": "Husky",
+   "big": "A. LE HUSKY",
+   "voice_q": "Quel chien aux yeux souvent bleus tire les traîneaux ?",
+   "voice_r": "C'est le husky sibérien !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏔️",
+    "prompt": "Quel grand chien est célèbre pour secourir les gens en montagne ?",
+    "options": [
+     "Le saint-bernard",
+     "Le carlin",
+     "Le shih tzu",
+     "Le basset"
+    ],
+    "answer": 0
+   },
+   "short": "Saint-bernard",
+   "big": "A. LE SAINT-BERNARD",
+   "voice_q": "Quel grand chien est célèbre pour secourir les gens en montagne ?",
+   "voice_r": "C'est le saint-bernard !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐑",
+    "prompt": "Quel chien est connu pour garder les troupeaux de moutons ?",
+    "options": [
+     "Le border collie",
+     "Le chihuahua",
+     "Le pékinois",
+     "Le carlin"
+    ],
+    "answer": 0
+   },
+   "short": "Border collie",
+   "big": "A. LE BORDER COLLIE",
+   "voice_q": "Quel chien est connu pour garder les troupeaux de moutons ?",
+   "voice_r": "C'est le border collie, un super berger !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐕",
+    "prompt": "Que fait souvent un chien content avec sa queue ?",
+    "options": [
+     "Il la remue",
+     "Il la cache",
+     "Il la mord",
+     "Il la lèche"
+    ],
+    "answer": 0
+   },
+   "short": "Il la remue",
+   "big": "A. IL LA REMUE",
+   "voice_q": "Que fait souvent un chien content avec sa queue ?",
+   "voice_r": "Il remue la queue quand il est content !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Quel grand chien noir est un excellent nageur et sauveteur dans l'eau ?",
+    "options": [
+     "Le terre-neuve",
+     "Le carlin",
+     "Le teckel",
+     "Le chihuahua"
+    ],
+    "answer": 0
+   },
+   "short": "Terre-neuve",
+   "big": "A. LE TERRE-NEUVE",
+   "voice_q": "Quel grand chien noir est un excellent nageur et sauveteur dans l'eau ?",
+   "voice_r": "C'est le terre-neuve, un champion de natation !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👶",
+    "prompt": "Comment appelle-t-on un bébé chien ?",
+    "options": [
+     "Un chiot",
+     "Un chaton",
+     "Un poulain",
+     "Un louveteau"
+    ],
+    "answer": 0
+   },
+   "short": "Chiot",
+   "big": "A. UN CHIOT",
+   "voice_q": "Comment appelle-t-on un bébé chien ?",
+   "voice_r": "C'est un chiot !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇽",
+    "prompt": "Quelle est l'une des plus petites races de chien du monde ?",
+    "options": [
+     "Le chihuahua",
+     "Le dogue allemand",
+     "Le rottweiler",
+     "Le berger allemand"
+    ],
+    "answer": 0
+   },
+   "short": "Chihuahua",
+   "big": "A. LE CHIHUAHUA",
+   "voice_q": "Quelle est l'une des plus petites races de chien du monde ?",
+   "voice_r": "C'est le chihuahua !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

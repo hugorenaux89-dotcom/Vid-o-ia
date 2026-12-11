@@ -1,0 +1,137 @@
+{
+ "title": "LIEUX",
+ "logo": "📍",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📍",
+   "🏫",
+   "🏥",
+   "🏦",
+   "🏟️"
+  ]
+ },
+ "accroche_screen": "10 LIEUX\nEN EMOJIS !",
+ "accroche_voice": "Dix lieux de la ville cachés dans les émojis. À toi de trouver où on est !",
+ "default_qtext": "QUEL\nLIEU ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📚🤫"
+   },
+   "short": "Bibliothèque",
+   "big": "LA\nBIBLIOTHÈQUE",
+   "voice_r": "C'est la bibliothèque ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎬🍿"
+   },
+   "short": "Cinéma",
+   "big": "LE CINÉMA",
+   "voice_r": "C'est le cinéma !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏊💦"
+   },
+   "short": "Piscine",
+   "big": "LA PISCINE",
+   "voice_r": "C'est la piscine ! Bien joué !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🩺🛏️"
+   },
+   "short": "Hôpital",
+   "big": "L'HÔPITAL",
+   "voice_r": "C'est l'hôpital !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦁🦓"
+   },
+   "short": "Zoo",
+   "big": "LE ZOO",
+   "voice_r": "C'est le zoo !",
+   "voice_q": "Facile ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "✉️📦"
+   },
+   "short": "Bureau de",
+   "big": "LA POSTE",
+   "voice_r": "C'est la poste ! Bravo !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌳🛝"
+   },
+   "short": "Parc",
+   "big": "LE PARC",
+   "voice_r": "C'est le parc avec son toboggan !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎢🎡"
+   },
+   "short": "Parc",
+   "big": "LE PARC\nD'ATTRACTIONS",
+   "voice_r": "C'est le parc d'attractions !",
+   "voice_q": "On enchaîne !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚒🔥"
+   },
+   "short": "Caserne de",
+   "big": "LA CASERNE",
+   "voice_r": "C'est la caserne des pompiers !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⛪🔔"
+   },
+   "short": "Église",
+   "big": "L'ÉGLISE",
+   "voice_r": "C'est l'église avec sa cloche !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

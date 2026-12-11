@@ -1,0 +1,221 @@
+{
+ "title": "CÉRÉALES",
+ "logo": "🌾",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌾",
+   "🍞",
+   "🥣",
+   "🌽",
+   "🍚"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES CÉRÉALES !",
+ "accroche_voice": "Dix questions sur les céréales du monde entier. À table !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥖",
+    "prompt": "Avec quelle céréale fait-on la farine de la baguette ?",
+    "options": [
+     "Le blé tendre",
+     "Le riz",
+     "Le maïs",
+     "Le quinoa"
+    ],
+    "answer": 0
+   },
+   "short": "Blé tendre",
+   "big": "A. LE BLÉ TENDRE",
+   "voice_q": "Avec quelle céréale fait-on la farine de la baguette ?",
+   "voice_r": "Avec le blé tendre ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥣",
+    "prompt": "Quelle céréale sert à faire les flocons du porridge ?",
+    "options": [
+     "L'avoine",
+     "Le millet",
+     "Le sarrasin",
+     "Le sorgho"
+    ],
+    "answer": 0
+   },
+   "short": "L'avoine",
+   "big": "A. L'AVOINE",
+   "voice_q": "Quelle céréale sert à faire les flocons du porridge ?",
+   "voice_r": "C'est l'avoine !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍣",
+    "prompt": "Quelle céréale est indispensable pour faire des sushis ?",
+    "options": [
+     "Le riz",
+     "Le blé",
+     "L'orge",
+     "Le maïs"
+    ],
+    "answer": 0
+   },
+   "short": "Le riz",
+   "big": "A. LE RIZ",
+   "voice_q": "Quelle céréale est indispensable pour faire des sushis ?",
+   "voice_r": "C'est le riz ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍺",
+    "prompt": "Quelle céréale est souvent utilisée pour fabriquer la bière ?",
+    "options": [
+     "L'orge",
+     "Le riz sauvage",
+     "Le quinoa",
+     "Le millet"
+    ],
+    "answer": 0
+   },
+   "short": "L'orge",
+   "big": "A. L'ORGE",
+   "voice_q": "Quelle céréale est souvent utilisée pour fabriquer la bière ?",
+   "voice_r": "C'est l'orge !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥞",
+    "prompt": "Avec quelle farine fait-on les galettes bretonnes ?",
+    "options": [
+     "Le sarrasin",
+     "Le maïs",
+     "Le riz",
+     "L'avoine"
+    ],
+    "answer": 0
+   },
+   "short": "Sarrasin",
+   "big": "A. LE SARRASIN",
+   "voice_q": "Avec quelle farine fait-on les galettes bretonnes ?",
+   "voice_r": "Avec la farine de sarrasin, le blé noir !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌮",
+    "prompt": "Avec quelle céréale fait-on les tortillas mexicaines traditionnelles ?",
+    "options": [
+     "Le maïs",
+     "L'orge",
+     "Le seigle",
+     "Le sarrasin"
+    ],
+    "answer": 0
+   },
+   "short": "Le maïs",
+   "big": "A. LE MAÏS",
+   "voice_q": "Avec quelle céréale fait-on les tortillas mexicaines traditionnelles ?",
+   "voice_r": "C'est avec le maïs ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍝",
+    "prompt": "Avec quel blé fabrique-t-on les pâtes ?",
+    "options": [
+     "Le blé dur",
+     "Le blé noir",
+     "Le blé tendre",
+     "Le riz"
+    ],
+    "answer": 0
+   },
+   "short": "Blé dur",
+   "big": "A. LE BLÉ DUR",
+   "voice_q": "Avec quel blé fabrique-t-on les pâtes ?",
+   "voice_r": "Avec le blé dur !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇪",
+    "prompt": "Quelle petite graine des Andes est souvent appelée une super céréale ?",
+    "options": [
+     "Le quinoa",
+     "Le pavot",
+     "Le sésame",
+     "Le lin"
+    ],
+    "answer": 0
+   },
+   "short": "Quinoa",
+   "big": "A. LE QUINOA",
+   "voice_q": "Quelle petite graine des Andes est souvent appelée une super céréale ?",
+   "voice_r": "C'est le quinoa !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍞",
+    "prompt": "Quel pain allemand très sombre est fait au seigle ?",
+    "options": [
+     "Le pumpernickel",
+     "La baguette",
+     "La ciabatta",
+     "Le naan"
+    ],
+    "answer": 0
+   },
+   "short": "Pumpernickel",
+   "big": "A. LE PUMPERNICKEL",
+   "voice_q": "Quel pain allemand très sombre est fait au seigle ?",
+   "voice_r": "C'est le pumpernickel, un pain noir au seigle !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🫓",
+    "prompt": "Comment s'appelle le pain plat indien cuit dans un four tandoor ?",
+    "options": [
+     "Le naan",
+     "La focaccia",
+     "Le bagel",
+     "Le bretzel"
+    ],
+    "answer": 0
+   },
+   "short": "Naan",
+   "big": "A. LE NAAN",
+   "voice_q": "Comment s'appelle le pain plat indien cuit dans un four tandoor ?",
+   "voice_r": "C'est le naan !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
