@@ -1,0 +1,221 @@
+{
+ "title": "FLEUVES",
+ "logo": "🏞️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏞️",
+   "🌊",
+   "🚣",
+   "🐟",
+   "🌉"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES FLEUVES !",
+ "accroche_voice": "Dix questions sur les fleuves et les rivières du monde. Embarque avec nous !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦁",
+    "prompt": "Quel fleuve passe par la ville de Lyon avec la Saône ?",
+    "options": [
+     "Le Rhône",
+     "La Seine",
+     "La Loire",
+     "La Garonne"
+    ],
+    "answer": 0
+   },
+   "short": "Le Rhône",
+   "big": "A. LE RHÔNE",
+   "voice_q": "Quel fleuve passe par la ville de Lyon avec la Saône ?",
+   "voice_r": "C'est le Rhône, qui rejoint la Saône à Lyon !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗼",
+    "prompt": "Quel fleuve traverse Paris ?",
+    "options": [
+     "La Seine",
+     "La Loire",
+     "Le Rhin",
+     "La Dordogne"
+    ],
+    "answer": 0
+   },
+   "short": "La Seine",
+   "big": "A. LA SEINE",
+   "voice_q": "Quel fleuve traverse Paris ?",
+   "voice_r": "C'est la Seine qui traverse Paris !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇺",
+    "prompt": "Quel est le plus long fleuve d'Europe ?",
+    "options": [
+     "La Volga",
+     "Le Rhin",
+     "La Seine",
+     "Le Tage"
+    ],
+    "answer": 0
+   },
+   "short": "La Volga",
+   "big": "A. LA VOLGA",
+   "voice_q": "Quel est le plus long fleuve d'Europe ?",
+   "voice_r": "C'est la Volga, en Russie ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐊",
+    "prompt": "Quel grand fleuve traverse l'Égypte ?",
+    "options": [
+     "Le Nil",
+     "Le Congo",
+     "Le Niger",
+     "Le Zambèze"
+    ],
+    "answer": 0
+   },
+   "short": "Le Nil",
+   "big": "A. LE NIL",
+   "voice_q": "Quel grand fleuve traverse l'Égypte ?",
+   "voice_r": "C'est le Nil, qui traverse l'Égypte !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛕",
+    "prompt": "Quel fleuve est sacré pour les hindous en Inde ?",
+    "options": [
+     "Le Gange",
+     "Le Mékong",
+     "L'Indus",
+     "Le Yangtsé"
+    ],
+    "answer": 0
+   },
+   "short": "Le Gange",
+   "big": "A. LE GANGE",
+   "voice_q": "Quel fleuve est sacré pour les hindous en Inde ?",
+   "voice_r": "C'est le Gange, le fleuve sacré !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚢",
+    "prompt": "Comment appelle-t-on l'endroit où un fleuve se jette dans la mer ?",
+    "options": [
+     "L'embouchure",
+     "La source",
+     "Le méandre",
+     "Le barrage"
+    ],
+    "answer": 0
+   },
+   "short": "Embouchure",
+   "big": "A. L'EMBOUCHURE",
+   "voice_q": "Comment appelle-t-on l'endroit où un fleuve se jette dans la mer ?",
+   "voice_r": "C'est l'embouchure du fleuve !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛰️",
+    "prompt": "Comment appelle-t-on l'endroit où naît une rivière ?",
+    "options": [
+     "La source",
+     "Le delta",
+     "L'estuaire",
+     "La crue"
+    ],
+    "answer": 0
+   },
+   "short": "La source",
+   "big": "A. LA SOURCE",
+   "voice_q": "Comment appelle-t-on l'endroit où naît une rivière ?",
+   "voice_r": "C'est la source de la rivière !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "Quel est le plus long fleuve de Chine ?",
+    "options": [
+     "Le Yangtsé",
+     "Le fleuve Jaune",
+     "Le Mékong",
+     "L'Amour"
+    ],
+    "answer": 0
+   },
+   "short": "Yangtsé",
+   "big": "A. LE YANGTSÉ",
+   "voice_q": "Quel est le plus long fleuve de Chine ?",
+   "voice_r": "C'est le Yangtsé, le fleuve Bleu !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌀",
+    "prompt": "Comment appelle-t-on les grandes boucles que fait une rivière ?",
+    "options": [
+     "Des méandres",
+     "Des cascades",
+     "Des vagues",
+     "Des marées"
+    ],
+    "answer": 0
+   },
+   "short": "Méandres",
+   "big": "A. DES MÉANDRES",
+   "voice_q": "Comment appelle-t-on les grandes boucles que fait une rivière ?",
+   "voice_r": "Ce sont des méandres !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "Quel fleuve forme une partie de la frontière entre la France et l'Allemagne ?",
+    "options": [
+     "Le Rhin",
+     "Le Danube",
+     "La Meuse",
+     "La Moselle"
+    ],
+    "answer": 0
+   },
+   "short": "Le Rhin",
+   "big": "A. LE RHIN",
+   "voice_q": "Quel fleuve forme une partie de la frontière entre la France et l'Allemagne ?",
+   "voice_r": "C'est le Rhin qui sépare les deux pays !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

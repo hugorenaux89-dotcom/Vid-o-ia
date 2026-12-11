@@ -1,0 +1,221 @@
+{
+ "title": "DÉSERTS",
+ "logo": "🏜️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏜️",
+   "🐪",
+   "🌵",
+   "☀️",
+   "🦂"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES DÉSERTS !",
+ "accroche_voice": "Dix questions sur les déserts du monde. Prends ta gourde !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇺",
+    "prompt": "Comment appelle-t-on l'immense région sèche au centre de l'Australie ?",
+    "options": [
+     "L'Outback",
+     "La pampa",
+     "La taïga",
+     "La savane"
+    ],
+    "answer": 0
+   },
+   "short": "Outback",
+   "big": "A. L'OUTBACK",
+   "voice_q": "Comment appelle-t-on l'immense région sèche au centre de l'Australie ?",
+   "voice_r": "C'est l'Outback australien ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐪",
+    "prompt": "Combien de bosses a un dromadaire ?",
+    "options": [
+     "Une",
+     "Deux",
+     "Trois",
+     "Aucune"
+    ],
+    "answer": 0
+   },
+   "short": "Une bosse",
+   "big": "A. UNE",
+   "voice_q": "Combien de bosses a un dromadaire ?",
+   "voice_r": "Le dromadaire a une seule bosse !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌵",
+    "prompt": "Quelle plante stocke l'eau dans ses tiges épaisses ?",
+    "options": [
+     "Le cactus",
+     "Le sapin",
+     "Le nénuphar",
+     "Le bambou"
+    ],
+    "answer": 0
+   },
+   "short": "Cactus",
+   "big": "A. LE CACTUS",
+   "voice_q": "Quelle plante stocke l'eau dans ses tiges épaisses ?",
+   "voice_r": "C'est le cactus, une vraie réserve d'eau !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💧",
+    "prompt": "Comment s'appelle un point d'eau avec des palmiers dans le désert ?",
+    "options": [
+     "Une oasis",
+     "Un lagon",
+     "Un fjord",
+     "Une mangrove"
+    ],
+    "answer": 0
+   },
+   "short": "Oasis",
+   "big": "A. UNE OASIS",
+   "voice_q": "Comment s'appelle un point d'eau avec des palmiers dans le désert ?",
+   "voice_r": "C'est une oasis !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦂",
+    "prompt": "Quel animal du désert porte un dard venimeux au bout de sa queue ?",
+    "options": [
+     "Le scorpion",
+     "La fourmi",
+     "Le lézard",
+     "Le hérisson"
+    ],
+    "answer": 0
+   },
+   "short": "Scorpion",
+   "big": "A. LE SCORPION",
+   "voice_q": "Quel animal du désert porte un dard venimeux au bout de sa queue ?",
+   "voice_r": "C'est le scorpion !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌙",
+    "prompt": "Comment est la température dans le désert la nuit ?",
+    "options": [
+     "Elle peut être très froide",
+     "Toujours brûlante",
+     "Toujours tiède",
+     "Elle ne change jamais"
+    ],
+    "answer": 0
+   },
+   "short": "Très froide",
+   "big": "A. ELLE PEUT ÊTRE TRÈS FROIDE",
+   "voice_q": "Comment est la température dans le désert la nuit ?",
+   "voice_r": "La nuit, il peut faire très froid dans le désert !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏔️",
+    "prompt": "Comment s'appellent les collines de sable formées par le vent ?",
+    "options": [
+     "Les dunes",
+     "Les falaises",
+     "Les volcans",
+     "Les récifs"
+    ],
+    "answer": 0
+   },
+   "short": "Dunes",
+   "big": "A. LES DUNES",
+   "voice_q": "Comment s'appellent les collines de sable formées par le vent ?",
+   "voice_r": "Ce sont les dunes de sable !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👁️",
+    "prompt": "Comment appelle-t-on l'illusion d'eau qu'on croit voir au loin dans le désert ?",
+    "options": [
+     "Un mirage",
+     "Un arc-en-ciel",
+     "Une aurore",
+     "Un éclair"
+    ],
+    "answer": 0
+   },
+   "short": "Mirage",
+   "big": "A. UN MIRAGE",
+   "voice_q": "Comment appelle-t-on l'illusion d'eau qu'on croit voir au loin dans le désert ?",
+   "voice_r": "C'est un mirage !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦊",
+    "prompt": "Quel petit renard aux grandes oreilles vit dans le Sahara ?",
+    "options": [
+     "Le fennec",
+     "Le renard roux",
+     "Le renard polaire",
+     "Le loup"
+    ],
+    "answer": 0
+   },
+   "short": "Fennec",
+   "big": "A. LE FENNEC",
+   "voice_q": "Quel petit renard aux grandes oreilles vit dans le Sahara ?",
+   "voice_r": "C'est le fennec !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇳",
+    "prompt": "Dans quels pays se trouve le désert de Gobi ?",
+    "options": [
+     "La Mongolie et la Chine",
+     "Le Maroc et l'Algérie",
+     "L'Australie",
+     "Le Mexique"
+    ],
+    "answer": 0
+   },
+   "short": "Mongolie et",
+   "big": "A. LA MONGOLIE ET LA CHINE",
+   "voice_q": "Dans quels pays se trouve le désert de Gobi ?",
+   "voice_r": "Il s'étend sur la Mongolie et la Chine !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

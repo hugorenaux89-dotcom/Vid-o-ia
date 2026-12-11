@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐴",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐴",
+   "🐎",
+   "🥕",
+   "🏇",
+   "🌾"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES CHEVAUX !",
+ "accroche_voice": "Vrai ou faux, spécial chevaux. En selle !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐴",
+    "text": "Un cheval a besoin de se coucher pour avoir un sommeil profond.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un cheval a besoin de se coucher pour avoir un sommeil profond.",
+   "voice_r": "Vrai ! Il somnole debout, mais rêve couché !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👀",
+    "text": "Les yeux du cheval sont parmi les plus grands des animaux terrestres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les yeux du cheval sont parmi les plus grands des animaux terrestres.",
+   "voice_r": "Vrai ! Ils lui permettent de voir presque tout autour !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦷",
+    "text": "On peut estimer l'âge d'un cheval en regardant ses dents.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On peut estimer l'âge d'un cheval en regardant ses dents.",
+   "voice_r": "Vrai ! Elles s'usent avec les années !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🤮",
+    "text": "Le cheval peut vomir facilement.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le cheval peut vomir facilement.",
+   "voice_r": "Faux ! Il en est presque incapable !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐎",
+    "text": "Un poulain peut se tenir debout peu après sa naissance.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un poulain peut se tenir debout peu après sa naissance.",
+   "voice_r": "Vrai ! En général en moins d'une heure !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌈",
+    "text": "Les chevaux voient toutes les couleurs exactement comme nous.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les chevaux voient toutes les couleurs exactement comme nous.",
+   "voice_r": "Faux ! Ils voient moins bien le rouge !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦶",
+    "text": "Le sabot du cheval correspond à un seul doigt.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le sabot du cheval correspond à un seul doigt.",
+   "voice_r": "Vrai ! Il marche sur le bout d'un doigt !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🫁",
+    "text": "Le cheval respire uniquement par le nez.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le cheval respire uniquement par le nez.",
+   "voice_r": "Vrai ! Il ne respire pas par la bouche !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦓",
+    "text": "Le zèbre est un cousin du cheval.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le zèbre est un cousin du cheval.",
+   "voice_r": "Vrai ! Ils font partie de la même famille !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧲",
+    "text": "Le fer à cheval sert à porter bonheur aux chevaux.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le fer à cheval sert à porter bonheur aux chevaux.",
+   "voice_r": "Faux ! Il protège leurs sabots de l'usure !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

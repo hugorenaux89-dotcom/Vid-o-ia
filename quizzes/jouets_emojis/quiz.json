@@ -1,0 +1,137 @@
+{
+ "title": "JOUETS",
+ "logo": "🧸",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧸",
+   "🪀",
+   "🪁",
+   "🎲",
+   "🚂"
+  ]
+ },
+ "accroche_screen": "10 JOUETS\nEN EMOJIS !",
+ "accroche_voice": "Dix jouets cachés dans les émojis. Retour en enfance !",
+ "default_qtext": "QUEL\nJOUET ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧸🛏️"
+   },
+   "short": "Nounours",
+   "big": "LE NOUNOURS",
+   "voice_r": "C'est le nounours, l'ours en peluche !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪁🌬️"
+   },
+   "short": "Cerf-volant",
+   "big": "LE\nCERF-VOLANT",
+   "voice_r": "C'est le cerf-volant !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪀↕️"
+   },
+   "short": "Yoyo",
+   "big": "LE YOYO",
+   "voice_r": "C'est le yoyo ! Bien joué !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚂🛤️"
+   },
+   "short": "Train",
+   "big": "LE TRAIN\nÉLECTRIQUE",
+   "voice_r": "C'est le train électrique !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧱🏠"
+   },
+   "short": "Briques de",
+   "big": "LES BRIQUES",
+   "voice_r": "Ce sont les briques de construction !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪆🪆"
+   },
+   "short": "Poupées russes",
+   "big": "LES POUPÉES\nRUSSES",
+   "voice_r": "Ce sont les poupées russes ! Bravo !",
+   "voice_q": "Facile ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛹🛞"
+   },
+   "short": "Skateboard",
+   "big": "LE SKATE",
+   "voice_r": "C'est le skateboard !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🫧💨"
+   },
+   "short": "Bulles de",
+   "big": "LES BULLES",
+   "voice_r": "Ce sont les bulles de savon !",
+   "voice_q": "Au suivant !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎈🐶"
+   },
+   "short": "Ballon sculpté",
+   "big": "LE BALLON\nSCULPTÉ",
+   "voice_r": "C'est le ballon sculpté en forme de chien !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔫💦"
+   },
+   "short": "Pistolet à eau",
+   "big": "LE PISTOLET\nÀ EAU",
+   "voice_r": "C'est le pistolet à eau !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
