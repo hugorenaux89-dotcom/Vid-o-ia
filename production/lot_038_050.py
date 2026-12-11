@@ -301,7 +301,7 @@ video(49, "TOTALITARISME : LA FICHE", [
     S("texte", "À l'école, à la radio, partout", "À l'école, à la radio, au cinéma, on lui répète la même idéologie. C'est le quotidien dans un régime totalitaire.", E("📻")),
     S("texte", "Totalitarisme : contrôler TOUT", "Un régime totalitaire veut contrôler totalement la société, et même la pensée des individus.", E("👁️")),
     S("texte", "3 exemples", "Trois exemples au programme : l'URSS de Staline, l'Allemagne nazie d'Hitler, et l'Italie fasciste de Mussolini.", E("🏛️")),
-    L("Les 5 points communs", ["Un parti unique", "Un chef tout-puissant (culte)", "Une idéologie imposée", "La propagande", "La terreur (police politique, camps)"],
+    L("Les 5 points communs", ["Parti unique", "Chef tout-puissant", "Idéologie imposée", "Propagande", "Terreur"],
       "Les cinq points communs : un parti unique, un chef tout-puissant avec un culte de la personnalité, une idéologie imposée, la propagande, et la terreur."),
     S("texte", "Embrigader la jeunesse", "Et la jeunesse est embrigadée : Jeunesses hitlériennes en Allemagne, Komsomol en URSS.", E("🎖️")),
     S("texte", "La terreur : goulag et camps", "La terreur frappe les opposants : le goulag en URSS, les camps de concentration en Allemagne, dès mille neuf cent trente-trois.", E("⛓️")),
