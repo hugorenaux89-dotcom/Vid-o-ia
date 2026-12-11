@@ -17,3 +17,4 @@ build/mix.wav
 quizzes/*/voice/*.wav
 quizzes/*/voice/*.json
 assets/voice_cache/
+drive_queue/
