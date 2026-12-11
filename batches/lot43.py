@@ -34,7 +34,7 @@ emo("contes_emojis_2", "CONTES", "📖", ["📖", "🧚", "🏰", "🐺", "👑"
     ("🐢🐇🏁", "Le Lièvre et la Tortue", "LE LIÈVRE\nET LA TORTUE", "C'est Le Lièvre et la Tortue !"),
     ("🦊🧀🐦", "Le Corbeau et le Renard", "LE CORBEAU\nET LE RENARD", "C'est Le Corbeau et le Renard !"),
     ("🐜🦗❄️", "La Cigale et la Fourmi", "LA CIGALE\nET LA FOURMI", "C'est La Cigale et la Fourmi !"),
-    ("🧜‍♀️🌊👑", "La Petite Sirène", "LA PETITE\nSIRÈNE", "C'est La Petite Sirène !"),
+    ("👦🍞🌲🪨", "Le Petit Poucet", "LE PETIT\nPOUCET", "C'est Le Petit Poucet et ses cailloux !"),
     ("🦆😢🦢", "Le Vilain Petit Canard", "LE VILAIN\nPETIT CANARD", "C'est Le Vilain Petit Canard !"),
     ("🫛👸🛏️", "La Princesse au petit pois", "LA PRINCESSE\nAU PETIT POIS", "C'est La Princesse au petit pois !"),
     ("🧞🪔", "Aladin et la lampe merveilleuse", "ALADIN", "C'est Aladin et la lampe merveilleuse !"),
