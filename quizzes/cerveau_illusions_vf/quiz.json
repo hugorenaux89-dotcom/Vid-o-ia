@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "👁️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "👁️",
+   "🧠",
+   "🌀",
+   "🎭",
+   "🔍"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nTES SENS !",
+ "accroche_voice": "Vrai ou faux, sur nos cinq sens. Ouvre grand les yeux !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👃",
+    "text": "Le nez peut reconnaître des milliers d'odeurs différentes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le nez peut reconnaître des milliers d'odeurs différentes.",
+   "voice_r": "Vrai ! Et même beaucoup plus !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👃",
+    "text": "Les humains ont un meilleur odorat que les chiens.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les humains ont un meilleur odorat que les chiens.",
+   "voice_r": "Faux ! Le chien a un odorat bien plus puissant !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👂",
+    "text": "L'oreille sert aussi à garder l'équilibre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'oreille sert aussi à garder l'équilibre.",
+   "voice_r": "Vrai ! Grâce à l'oreille interne !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👁️",
+    "text": "On cligne des yeux plus de dix mille fois par jour.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On cligne des yeux plus de dix mille fois par jour.",
+   "voice_r": "Vrai ! Sans même y penser !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🖐️",
+    "text": "Le bout des doigts est très sensible au toucher.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le bout des doigts est très sensible au toucher.",
+   "voice_r": "Vrai ! C'est plein de capteurs !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌈",
+    "text": "Tous les animaux voient les mêmes couleurs que nous.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Tous les animaux voient les mêmes couleurs que nous.",
+   "voice_r": "Faux ! Certains en voient moins, d'autres plus !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍋",
+    "text": "Le goût et l'odorat sont liés.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le goût et l'odorat sont liés.",
+   "voice_r": "Vrai ! Quand on a le nez bouché, tout a moins de goût !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔊",
+    "text": "Les chiens entendent des sons que nous n'entendons pas.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les chiens entendent des sons que nous n'entendons pas.",
+   "voice_r": "Vrai ! Comme les ultrasons !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😴",
+    "text": "On n'entend plus rien du tout quand on dort.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "On n'entend plus rien du tout quand on dort.",
+   "voice_r": "Faux ! Le cerveau écoute toujours un peu !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👀",
+    "text": "Nos deux yeux voient chacun une image un peu différente.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Nos deux yeux voient chacun une image un peu différente.",
+   "voice_r": "Vrai ! Le cerveau les assemble pour voir en relief !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

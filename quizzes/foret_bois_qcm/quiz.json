@@ -1,0 +1,221 @@
+{
+ "title": "FORÊT",
+ "logo": "🌲",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌲",
+   "🍄",
+   "🦌",
+   "🌰",
+   "🍂"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LA FORÊT !",
+ "accroche_voice": "Dix questions sur la forêt. Respire l'air frais !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌰",
+    "prompt": "Quel arbre donne les glands ?",
+    "options": [
+     "Le chêne",
+     "Le sapin",
+     "Le bouleau",
+     "Le saule"
+    ],
+    "answer": 0
+   },
+   "short": "Chêne",
+   "big": "A. LE CHÊNE",
+   "voice_q": "Quel arbre donne les glands ?",
+   "voice_r": "C'est le chêne ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍂",
+    "prompt": "Comment appelle-t-on un arbre qui perd ses feuilles en automne ?",
+    "options": [
+     "Un arbre à feuilles caduques",
+     "Un conifère",
+     "Un palmier",
+     "Un cactus"
+    ],
+    "answer": 0
+   },
+   "short": "Feuilles",
+   "big": "A. UN ARBRE À FEUILLES CADUQUES",
+   "voice_q": "Comment appelle-t-on un arbre qui perd ses feuilles en automne ?",
+   "voice_r": "Un arbre à feuilles caduques !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦌",
+    "prompt": "Que perd le cerf chaque année à la fin de l'hiver ?",
+    "options": [
+     "Ses bois",
+     "Ses dents",
+     "Sa queue",
+     "Ses sabots"
+    ],
+    "answer": 0
+   },
+   "short": "Ses bois",
+   "big": "A. SES BOIS",
+   "voice_q": "Que perd le cerf chaque année à la fin de l'hiver ?",
+   "voice_r": "Il perd ses bois, qui repoussent ensuite !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍁",
+    "prompt": "Quel arbre a des feuilles en forme de main et donne du sirop au Canada ?",
+    "options": [
+     "L'érable",
+     "Le pin",
+     "Le hêtre",
+     "Le peuplier"
+    ],
+    "answer": 0
+   },
+   "short": "Érable",
+   "big": "A. L'ÉRABLE",
+   "voice_q": "Quel arbre a des feuilles en forme de main et donne du sirop au Canada ?",
+   "voice_r": "C'est l'érable !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐿️",
+    "prompt": "Quel petit animal roux cache des noisettes pour l'hiver ?",
+    "options": [
+     "L'écureuil",
+     "Le hérisson",
+     "Le blaireau",
+     "La taupe"
+    ],
+    "answer": 0
+   },
+   "short": "Écureuil",
+   "big": "A. L'ÉCUREUIL",
+   "voice_q": "Quel petit animal roux cache des noisettes pour l'hiver ?",
+   "voice_r": "C'est l'écureuil !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍄",
+    "prompt": "Comment s'appelle la partie souterraine d'un champignon ?",
+    "options": [
+     "Le mycélium",
+     "La racine",
+     "Le tronc",
+     "Le pollen"
+    ],
+    "answer": 0
+   },
+   "short": "Mycélium",
+   "big": "A. LE MYCÉLIUM",
+   "voice_q": "Comment s'appelle la partie souterraine d'un champignon ?",
+   "voice_r": "C'est le mycélium ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦉",
+    "prompt": "Quel oiseau de nuit hulule dans les bois ?",
+    "options": [
+     "La chouette",
+     "Le moineau",
+     "La pie",
+     "Le pigeon"
+    ],
+    "answer": 0
+   },
+   "short": "Chouette",
+   "big": "A. LA CHOUETTE",
+   "voice_q": "Quel oiseau de nuit hulule dans les bois ?",
+   "voice_r": "C'est la chouette hulotte !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌳",
+    "prompt": "Quelle est la plus grande forêt tropicale du monde ?",
+    "options": [
+     "L'Amazonie",
+     "La forêt de Brocéliande",
+     "La forêt noire",
+     "La taïga"
+    ],
+    "answer": 0
+   },
+   "short": "Amazonie",
+   "big": "A. L'AMAZONIE",
+   "voice_q": "Quelle est la plus grande forêt tropicale du monde ?",
+   "voice_r": "C'est la forêt amazonienne !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐗",
+    "prompt": "Quel animal sauvage fouille le sol avec son groin ?",
+    "options": [
+     "Le sanglier",
+     "Le renard",
+     "Le loup",
+     "Le lynx"
+    ],
+    "answer": 0
+   },
+   "short": "Sanglier",
+   "big": "A. LE SANGLIER",
+   "voice_q": "Quel animal sauvage fouille le sol avec son groin ?",
+   "voice_r": "C'est le sanglier !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧙",
+    "prompt": "Quelle forêt de Bretagne est liée à la légende de Merlin ?",
+    "options": [
+     "Brocéliande",
+     "Fontainebleau",
+     "Les Landes",
+     "Tronçais"
+    ],
+    "answer": 0
+   },
+   "short": "Brocéliande",
+   "big": "A. BROCÉLIANDE",
+   "voice_q": "Quelle forêt de Bretagne est liée à la légende de Merlin ?",
+   "voice_r": "C'est la forêt de Brocéliande !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

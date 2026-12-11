@@ -1,0 +1,221 @@
+{
+ "title": "VOYAGE",
+ "logo": "✈️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "✈️",
+   "🧳",
+   "🛂",
+   "🌍",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES VOYAGES !",
+ "accroche_voice": "Dix questions pour les voyageurs. Attache ta ceinture !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛂",
+    "prompt": "Quel document faut-il souvent pour voyager hors de l'Europe ?",
+    "options": [
+     "Un passeport",
+     "Un ticket de cinéma",
+     "Un carnet de notes",
+     "Un permis de pêche"
+    ],
+    "answer": 0
+   },
+   "short": "Passeport",
+   "big": "A. UN PASSEPORT",
+   "voice_q": "Quel document faut-il souvent pour voyager hors de l'Europe ?",
+   "voice_r": "Il faut un passeport ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✈️",
+    "prompt": "Comment s'appelle la personne qui pilote un avion ?",
+    "options": [
+     "Le pilote",
+     "Le chauffeur",
+     "Le capitaine de port",
+     "Le contrôleur"
+    ],
+    "answer": 0
+   },
+   "short": "Pilote",
+   "big": "A. LE PILOTE",
+   "voice_q": "Comment s'appelle la personne qui pilote un avion ?",
+   "voice_r": "C'est le pilote !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕐",
+    "prompt": "Quand on voyage loin vers l'est ou l'ouest, on peut ressentir...",
+    "options": [
+     "Le décalage horaire",
+     "Le mal de dents",
+     "Le hoquet",
+     "La varicelle"
+    ],
+    "answer": 0
+   },
+   "short": "Décalage",
+   "big": "A. LE DÉCALAGE HORAIRE",
+   "voice_q": "Quand on voyage loin vers l'est ou l'ouest, on peut ressentir...",
+   "voice_r": "Le décalage horaire ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗺️",
+    "prompt": "Comment s'appelle un livre rempli de cartes du monde ?",
+    "options": [
+     "Un atlas",
+     "Un dictionnaire",
+     "Un roman",
+     "Un agenda"
+    ],
+    "answer": 0
+   },
+   "short": "Atlas",
+   "big": "A. UN ATLAS",
+   "voice_q": "Comment s'appelle un livre rempli de cartes du monde ?",
+   "voice_r": "C'est un atlas !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗼",
+    "prompt": "Quel monument parisien accueille des millions de visiteurs chaque année ?",
+    "options": [
+     "La tour Eiffel",
+     "Le Colisée",
+     "Big Ben",
+     "La statue de la Liberté"
+    ],
+    "answer": 0
+   },
+   "short": "Tour Eiffel",
+   "big": "A. LA TOUR EIFFEL",
+   "voice_q": "Quel monument parisien accueille des millions de visiteurs chaque année ?",
+   "voice_r": "C'est la tour Eiffel !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧳",
+    "prompt": "Comment s'appelle le bagage qu'on garde avec soi dans l'avion ?",
+    "options": [
+     "Le bagage cabine",
+     "La soute",
+     "Le coffre",
+     "Le conteneur"
+    ],
+    "answer": 0
+   },
+   "short": "Bagage cabine",
+   "big": "A. LE BAGAGE CABINE",
+   "voice_q": "Comment s'appelle le bagage qu'on garde avec soi dans l'avion ?",
+   "voice_r": "C'est le bagage cabine ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎟️",
+    "prompt": "Comment s'appelle la carte qui permet de monter dans l'avion ?",
+    "options": [
+     "La carte d'embarquement",
+     "La carte vitale",
+     "La carte postale",
+     "La carte bleue"
+    ],
+    "answer": 0
+   },
+   "short": "Carte",
+   "big": "A. LA CARTE D'EMBARQUEMENT",
+   "voice_q": "Comment s'appelle la carte qui permet de monter dans l'avion ?",
+   "voice_r": "C'est la carte d'embarquement !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚢",
+    "prompt": "Comment appelle-t-on un grand bateau de vacances avec piscine ?",
+    "options": [
+     "Un paquebot de croisière",
+     "Un chalutier",
+     "Un pédalo",
+     "Un radeau"
+    ],
+    "answer": 0
+   },
+   "short": "Paquebot",
+   "big": "A. UN PAQUEBOT DE CROISIÈRE",
+   "voice_q": "Comment appelle-t-on un grand bateau de vacances avec piscine ?",
+   "voice_r": "C'est un paquebot de croisière !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏨",
+    "prompt": "Comment s'appelle un hôtel pour les jeunes voyageurs à petit prix ?",
+    "options": [
+     "Une auberge de jeunesse",
+     "Un palace",
+     "Un château",
+     "Un manoir"
+    ],
+    "answer": 0
+   },
+   "short": "Auberge de",
+   "big": "A. UNE AUBERGE DE JEUNESSE",
+   "voice_q": "Comment s'appelle un hôtel pour les jeunes voyageurs à petit prix ?",
+   "voice_r": "C'est une auberge de jeunesse !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛫",
+    "prompt": "Comment s'appelle la piste où les avions décollent ?",
+    "options": [
+     "La piste de décollage",
+     "Le quai",
+     "Le parking",
+     "La gare"
+    ],
+    "answer": 0
+   },
+   "short": "Piste",
+   "big": "A. LA PISTE DE DÉCOLLAGE",
+   "voice_q": "Comment s'appelle la piste où les avions décollent ?",
+   "voice_r": "C'est la piste de décollage !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

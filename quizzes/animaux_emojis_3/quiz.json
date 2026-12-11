@@ -1,0 +1,137 @@
+{
+ "title": "ANIMAUX",
+ "logo": "🐾",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐾",
+   "🦊",
+   "🦉",
+   "🐻",
+   "🦔"
+  ]
+ },
+ "accroche_screen": "10 ANIMAUX\nEN EMOJIS !",
+ "accroche_voice": "Dix animaux cachés dans les émojis. Ouvre l'œil !",
+ "default_qtext": "QUEL\nANIMAL ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌙🐺🎵"
+   },
+   "short": "Loup",
+   "big": "LE LOUP",
+   "voice_r": "C'est le loup, qui hurle à la lune !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐝🐻🍯"
+   },
+   "short": "Ours brun",
+   "big": "L'OURS\nBRUN",
+   "voice_r": "C'est l'ours brun, qui adore le miel !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌿🐨"
+   },
+   "short": "Koala",
+   "big": "LE KOALA",
+   "voice_r": "C'est le koala, qui mange de l'eucalyptus !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌊🦦"
+   },
+   "short": "Loutre",
+   "big": "LA LOUTRE",
+   "voice_r": "C'est la loutre, qui adore nager !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍌🐒"
+   },
+   "short": "Singe",
+   "big": "LE SINGE",
+   "voice_r": "C'est le singe !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌵🦎"
+   },
+   "short": "Lézard",
+   "big": "LE LÉZARD",
+   "voice_r": "C'est le lézard du désert ! Bravo !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦴🐕‍🦺"
+   },
+   "short": "Chien",
+   "big": "LE CHIEN",
+   "voice_r": "C'est le chien, avec son os !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦡🌙"
+   },
+   "short": "Blaireau",
+   "big": "LE BLAIREAU",
+   "voice_r": "C'est le blaireau, qui sort la nuit !",
+   "voice_q": "Au suivant !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌳🦥"
+   },
+   "short": "Paresseux",
+   "big": "LE\nPARESSEUX",
+   "voice_r": "C'est le paresseux, accroché à son arbre !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪵🦫"
+   },
+   "short": "Castor",
+   "big": "LE CASTOR",
+   "voice_r": "C'est le castor, qui construit des barrages !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
