@@ -1,0 +1,221 @@
+{
+ "title": "MEXIQUE",
+ "logo": "🇲🇽",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇲🇽",
+   "🌮",
+   "🌵",
+   "🌶️",
+   "🎺"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LE MEXIQUE !",
+ "accroche_voice": "Dix questions sur le Mexique. Vamos, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗣️",
+    "prompt": "Quelle est la langue la plus parlée au Mexique ?",
+    "options": [
+     "L'espagnol",
+     "Le portugais",
+     "L'anglais",
+     "Le français"
+    ],
+    "answer": 0
+   },
+   "short": "Espagnol",
+   "big": "A. L'ESPAGNOL",
+   "voice_q": "Quelle est la langue la plus parlée au Mexique ?",
+   "voice_r": "C'est l'espagnol ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦅",
+    "prompt": "Quel oiseau figure au centre du drapeau mexicain, avec un serpent dans le bec ?",
+    "options": [
+     "Un aigle",
+     "Un perroquet",
+     "Un hibou",
+     "Un colibri"
+    ],
+    "answer": 0
+   },
+   "short": "Un aigle",
+   "big": "A. UN AIGLE",
+   "voice_q": "Quel oiseau figure au centre du drapeau mexicain, avec un serpent dans le bec ?",
+   "voice_r": "C'est un aigle !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎺",
+    "prompt": "Comment s'appellent les musiciens mexicains en grand chapeau et costume brodé ?",
+    "options": [
+     "Les mariachis",
+     "Les gondoliers",
+     "Les troubadours",
+     "Les cow-boys"
+    ],
+    "answer": 0
+   },
+   "short": "Mariachis",
+   "big": "A. LES MARIACHIS",
+   "voice_q": "Comment s'appellent les musiciens mexicains en grand chapeau et costume brodé ?",
+   "voice_r": "Ce sont les mariachis ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪅",
+    "prompt": "Quel objet rempli de bonbons les enfants cassent-ils avec un bâton pendant les fêtes ?",
+    "options": [
+     "La piñata",
+     "Le piñon",
+     "La pinça",
+     "La paella"
+    ],
+    "answer": 0
+   },
+   "short": "Piñata",
+   "big": "A. LA PIÑATA",
+   "voice_q": "Quel objet rempli de bonbons les enfants cassent-ils avec un bâton pendant les fêtes ?",
+   "voice_r": "C'est la piñata !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛕",
+    "prompt": "Quelle cité maya possède une célèbre pyramide à escaliers ?",
+    "options": [
+     "Chichén Itzá",
+     "Machu Picchu",
+     "Angkor",
+     "Pétra"
+    ],
+    "answer": 0
+   },
+   "short": "Chichén Itzá",
+   "big": "A. CHICHÉN ITZÁ",
+   "voice_q": "Quelle cité maya possède une célèbre pyramide à escaliers ?",
+   "voice_r": "C'est Chichén Itzá !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤼",
+    "prompt": "Comment s'appelle la lutte mexicaine où les combattants portent des masques ?",
+    "options": [
+     "La lucha libre",
+     "Le sumo",
+     "Le judo",
+     "La boxe thaï"
+    ],
+    "answer": 0
+   },
+   "short": "Lucha libre",
+   "big": "A. LA LUCHA LIBRE",
+   "voice_q": "Comment s'appelle la lutte mexicaine où les combattants portent des masques ?",
+   "voice_r": "C'est la lucha libre ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌶️",
+    "prompt": "Quel petit piment vert porte le nom d'une ville mexicaine ?",
+    "options": [
+     "Le jalapeño",
+     "Le poivron",
+     "Le paprika",
+     "Le wasabi"
+    ],
+    "answer": 0
+   },
+   "short": "Jalapeño",
+   "big": "A. LE JALAPEÑO",
+   "voice_q": "Quel petit piment vert porte le nom d'une ville mexicaine ?",
+   "voice_r": "C'est le jalapeño !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎨",
+    "prompt": "Quelle peintre mexicaine est célèbre pour ses autoportraits et ses sourcils ?",
+    "options": [
+     "Frida Kahlo",
+     "Mona Lisa",
+     "Coco Chanel",
+     "Marie Curie"
+    ],
+    "answer": 0
+   },
+   "short": "Frida Kahlo",
+   "big": "A. FRIDA KAHLO",
+   "voice_q": "Quelle peintre mexicaine est célèbre pour ses autoportraits et ses sourcils ?",
+   "voice_r": "C'est Frida Kahlo !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏖️",
+    "prompt": "Quelle station balnéaire mexicaine borde la mer des Caraïbes ?",
+    "options": [
+     "Cancún",
+     "Nice",
+     "Miami",
+     "Ibiza"
+    ],
+    "answer": 0
+   },
+   "short": "Cancún",
+   "big": "A. CANCÚN",
+   "voice_q": "Quelle station balnéaire mexicaine borde la mer des Caraïbes ?",
+   "voice_r": "C'est Cancún !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "Quel grand pays se trouve juste au nord du Mexique ?",
+    "options": [
+     "Les États-Unis",
+     "Le Brésil",
+     "Le Canada",
+     "Cuba"
+    ],
+    "answer": 0
+   },
+   "short": "États-Unis",
+   "big": "A. LES ÉTATS-UNIS",
+   "voice_q": "Quel grand pays se trouve juste au nord du Mexique ?",
+   "voice_r": "Ce sont les États-Unis !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

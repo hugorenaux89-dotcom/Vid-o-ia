@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🕷️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🕷️",
+   "🕸️",
+   "🌙",
+   "🦗",
+   "🍂"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES ARAIGNÉES !",
+ "accroche_voice": "Vrai ou faux, spécial araignées. N'aie pas peur !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🕸️",
+    "text": "Le fil d'araignée est plus solide que l'acier, à épaisseur égale.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le fil d'araignée est plus solide que l'acier, à épaisseur égale.",
+   "voice_r": "Vrai ! C'est un des matériaux les plus résistants de la nature !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👀",
+    "text": "La plupart des araignées ont huit yeux.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La plupart des araignées ont huit yeux.",
+   "voice_r": "Vrai ! Même si beaucoup voient assez mal !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🕷️",
+    "text": "Toutes les araignées tissent une toile.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Toutes les araignées tissent une toile.",
+   "voice_r": "Faux ! Certaines chassent en sautant ou en courant sur leurs proies !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦟",
+    "text": "Les araignées nous aident en mangeant des moustiques et des mouches.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les araignées nous aident en mangeant des moustiques et des mouches.",
+   "voice_r": "Vrai ! Ce sont de super chasseuses d'insectes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦷",
+    "text": "Les araignées mâchent leur nourriture avec des dents.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les araignées mâchent leur nourriture avec des dents.",
+   "voice_r": "Faux ! Elles n'ont pas de dents, elles aspirent leur repas !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "On trouve des araignées sur tous les continents sauf l'Antarctique.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On trouve des araignées sur tous les continents sauf l'Antarctique.",
+   "voice_r": "Vrai ! Il fait trop froid pour elles là-bas !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🕷️",
+    "text": "La mygale est une araignée géante et poilue.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La mygale est une araignée géante et poilue.",
+   "voice_r": "Vrai ! Certaines sont aussi grandes qu'une assiette !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎈",
+    "text": "Certaines petites araignées voyagent dans les airs grâce à leur fil.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certaines petites araignées voyagent dans les airs grâce à leur fil.",
+   "voice_r": "Vrai ! Le vent les emporte comme des montgolfières !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🛌",
+    "text": "On avale plusieurs araignées par an en dormant.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "On avale plusieurs araignées par an en dormant.",
+   "voice_r": "Faux ! C'est une légende, elles évitent notre bouche !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔄",
+    "text": "Les araignées muent pour grandir.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les araignées muent pour grandir.",
+   "voice_r": "Vrai ! Elles quittent leur vieille peau devenue trop petite !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

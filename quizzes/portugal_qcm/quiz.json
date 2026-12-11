@@ -1,0 +1,221 @@
+{
+ "title": "PORTUGAL",
+ "logo": "🇵🇹",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇵🇹",
+   "🐓",
+   "🌊",
+   "🚋",
+   "🏰"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LE PORTUGAL !",
+ "accroche_voice": "Dix questions sur le Portugal. Bora, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥮",
+    "prompt": "Quel petit flan en pâte feuilletée est la pâtisserie star du Portugal ?",
+    "options": [
+     "Le pastel de nata",
+     "Le macaron",
+     "Le cannoli",
+     "Le churros"
+    ],
+    "answer": 0
+   },
+   "short": "Pastel de nata",
+   "big": "A. LE PASTEL DE NATA",
+   "voice_q": "Quel petit flan en pâte feuilletée est la pâtisserie star du Portugal ?",
+   "voice_r": "C'est le pastel de nata ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐓",
+    "prompt": "Quel animal coloré est un symbole porte-bonheur du Portugal ?",
+    "options": [
+     "Le coq de Barcelos",
+     "Le taureau",
+     "Le lion",
+     "Le dauphin"
+    ],
+    "answer": 0
+   },
+   "short": "Coq de",
+   "big": "A. LE COQ DE BARCELOS",
+   "voice_q": "Quel animal coloré est un symbole porte-bonheur du Portugal ?",
+   "voice_r": "C'est le coq de Barcelos !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎤",
+    "prompt": "Comment s'appelle la chanson traditionnelle portugaise, souvent mélancolique ?",
+    "options": [
+     "Le fado",
+     "Le flamenco",
+     "Le reggae",
+     "Le rap"
+    ],
+    "answer": 0
+   },
+   "short": "Fado",
+   "big": "A. LE FADO",
+   "voice_q": "Comment s'appelle la chanson traditionnelle portugaise, souvent mélancolique ?",
+   "voice_r": "C'est le fado ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐟",
+    "prompt": "Quel poisson salé et séché est le plat préféré des Portugais ?",
+    "options": [
+     "La morue",
+     "Le saumon",
+     "Le thon",
+     "La sardine fraîche"
+    ],
+    "answer": 0
+   },
+   "short": "La morue",
+   "big": "A. LA MORUE",
+   "voice_q": "Quel poisson salé et séché est le plat préféré des Portugais ?",
+   "voice_r": "C'est la morue, le bacalhau !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚽",
+    "prompt": "Quel célèbre footballeur portugais porte souvent le numéro sept ?",
+    "options": [
+     "Cristiano Ronaldo",
+     "Lionel Messi",
+     "Neymar",
+     "Kylian Mbappé"
+    ],
+    "answer": 0
+   },
+   "short": "Ronaldo",
+   "big": "A. CRISTIANO RONALDO",
+   "voice_q": "Quel célèbre footballeur portugais porte souvent le numéro sept ?",
+   "voice_r": "C'est Cristiano Ronaldo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧱",
+    "prompt": "Comment s'appellent les carreaux de faïence bleus et blancs qui décorent les façades ?",
+    "options": [
+     "Les azulejos",
+     "Les mosaïques",
+     "Les vitraux",
+     "Les tomettes"
+    ],
+    "answer": 0
+   },
+   "short": "Azulejos",
+   "big": "A. LES AZULEJOS",
+   "voice_q": "Comment s'appellent les carreaux de faïence bleus et blancs qui décorent les façades ?",
+   "voice_r": "Ce sont les azulejos ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍷",
+    "prompt": "Quelle ville du nord du Portugal a donné son nom à un vin célèbre ?",
+    "options": [
+     "Porto",
+     "Faro",
+     "Braga",
+     "Coimbra"
+    ],
+    "answer": 0
+   },
+   "short": "Porto",
+   "big": "A. PORTO",
+   "voice_q": "Quelle ville du nord du Portugal a donné son nom à un vin célèbre ?",
+   "voice_r": "C'est Porto !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏖️",
+    "prompt": "Comment s'appelle la région ensoleillée du sud du Portugal, célèbre pour ses plages ?",
+    "options": [
+     "L'Algarve",
+     "La Provence",
+     "La Toscane",
+     "L'Andalousie"
+    ],
+    "answer": 0
+   },
+   "short": "L'Algarve",
+   "big": "A. L'ALGARVE",
+   "voice_q": "Comment s'appelle la région ensoleillée du sud du Portugal, célèbre pour ses plages ?",
+   "voice_r": "C'est l'Algarve !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏝️",
+    "prompt": "Quelle île portugaise de l'Atlantique est la ville natale de Ronaldo ?",
+    "options": [
+     "Madère",
+     "La Corse",
+     "La Sicile",
+     "La Crète"
+    ],
+    "answer": 0
+   },
+   "short": "Madère",
+   "big": "A. MADÈRE",
+   "voice_q": "Quelle île portugaise de l'Atlantique est la ville natale de Ronaldo ?",
+   "voice_r": "C'est Madère !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗺️",
+    "prompt": "Avec quel seul pays le Portugal a-t-il une frontière terrestre ?",
+    "options": [
+     "L'Espagne",
+     "La France",
+     "L'Italie",
+     "Le Maroc"
+    ],
+    "answer": 0
+   },
+   "short": "L'Espagne",
+   "big": "A. L'ESPAGNE",
+   "voice_q": "Avec quel seul pays le Portugal a-t-il une frontière terrestre ?",
+   "voice_r": "C'est l'Espagne !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
