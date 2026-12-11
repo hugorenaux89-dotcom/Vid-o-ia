@@ -1,0 +1,136 @@
+{
+ "numero": 21,
+ "titre": "La soustraction par la méthode du « cassage »",
+ "niveau": "Niveau : CE2 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}63 − 27",
+    "Et si on cassait une dizaine ?"
+   ],
+   "voix": "Soixante-trois moins vingt-sept. Trois moins sept, c'est impossible. Et si on cassait une dizaine pour avoir plus d'unités ? C'est la méthode du cassage, et elle est très logique.",
+   "image": "🔨",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu sauras utiliser",
+    "{v}la méthode du cassage"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras utiliser la méthode du cassage, aussi appelée méthode de l'emprunt.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "Casser = échanger",
+    "{b}1 dizaine = 10 unités",
+    "1 billet de 10 € → 10 pièces"
+   ],
+   "voix": "L'idée : casser une dizaine, c'est l'échanger contre dix unités. Comme quand tu échanges un billet de dix euros contre dix pièces d'un euro. Tu as toujours la même somme, mais en petite monnaie.",
+   "image": "💶",
+   "chapitre": "L'idée"
+  },
+  {
+   "ecran": [
+    "63 = {b}6 dizaines{/} + {b}3 unités",
+    "on casse 1 dizaine :",
+    "{o}5 dizaines{/} + {o}13 unités"
+   ],
+   "voix": "Soixante-trois, c'est six dizaines et trois unités. On casse une dizaine : il reste cinq dizaines, et on a maintenant treize unités.",
+   "image": "🧱",
+   "chapitre": "Pas à pas"
+  },
+  {
+   "ecran": [
+    "Unités : 13 − 7 = {v}6",
+    "Dizaines : 5 − 2 = {v}3",
+    "{v}63 − 27 = 36"
+   ],
+   "voix": "Maintenant, tout devient possible. Unités : treize moins sept, six. Dizaines : cinq moins deux, trois. Résultat : trente-six.",
+   "image": "🧮"
+  },
+  {
+   "ecran": [
+    "On barre le 6, on écrit {o}5",
+    "un petit {o}1{/} devant le 3 → {o}13",
+    "{v}même résultat : 36"
+   ],
+   "voix": "Quand on pose l'opération, on barre le six et on écrit cinq au-dessus. Puis on écrit un petit un devant le trois, qui devient treize. Le résultat est le même : trente-six.",
+   "image": "✍️",
+   "chapitre": "Posée"
+  },
+  {
+   "ecran": [
+    "{o}402 − 158",
+    "0 dizaine → on casse une {b}centaine",
+    "3 c · 9 d · 12 u → {v}244"
+   ],
+   "voix": "Plus fort : quatre cent deux moins cent cinquante-huit. Il n'y a pas de dizaine à casser ! On casse donc une centaine : trois centaines, neuf dizaines, et douze unités. Douze moins huit, quatre. Neuf moins cinq, quatre. Trois moins un, deux. Résultat : deux cent quarante-quatre.",
+   "image": "🕳️",
+   "chapitre": "Avec un zéro"
+  },
+  {
+   "ecran": [
+    "{r}Piège : oublier de barrer",
+    "{r}63 − 27 = 46 ?  ✗",
+    "{v}la dizaine cassée a disparu !"
+   ],
+   "voix": "Le piège : casser la dizaine mais oublier de la retirer. On trouve quarante-six au lieu de trente-six. La dizaine cassée n'existe plus en dizaine : barre-la toujours !",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}84 − 39",
+    "{o}avec le cassage",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Calcule quatre-vingt-quatre moins trente-neuf avec la méthode du cassage. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "84 → 7 dizaines + 14 unités",
+    "14 − 9 = 5 · 7 − 3 = 4",
+    "{v}84 − 39 = 45"
+   ],
+   "voix": "Correction : on casse une dizaine, il reste sept dizaines et quatorze unités. Quatorze moins neuf, cinq. Sept moins trois, quatre. Résultat : quarante-cinq.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "1 dizaine cassée = 10 unités",
+    "et on barre la dizaine !",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : casser une dizaine, c'est obtenir dix unités de plus, et une dizaine de moins. Prochaine vidéo : soustraire neuf, dix-neuf et quatre-vingt-dix-neuf de tête. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Soustraction : la méthode du cassage",
+   "Casser une dizaine pour soustraire",
+   "Méthode de l'emprunt expliquée"
+  ],
+  "description": "La méthode du cassage (ou de l'emprunt) pour poser une soustraction : on casse une dizaine en 10 unités, comme on échange un billet de 10 € contre des pièces. Tu verras aussi le cas difficile avec un zéro (402 − 158) et le piège de la dizaine qu'on oublie de barrer. Exercice corrigé à la fin.\n\nNiveau : CE2 – 6e.\n\nVidéo n° 21 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "Casse une dizaine, c'est magique 🔨 Vidéo 21/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CE2",
+   "#6eme",
+   "#soustraction",
+   "#methode"
+  ],
+  "miniature": "CASSE LA DIZAINE !",
+  "commentaire": "Calcule 84 − 39 avec le cassage 👇"
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "numero": 17,
+ "titre": "Problèmes d'addition : bien lire l'énoncé",
+ "niveau": "Niveau : CE1 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "Un bus transporte 27 élèves.",
+    "Au 1er arrêt, 15 montent.",
+    "{o}L'âge du chauffeur ?"
+   ],
+   "voix": "Un bus transporte vingt-sept élèves. Au premier arrêt, quinze montent. Quel est l'âge du chauffeur ? Impossible à savoir ! Et pourtant, beaucoup d'élèves additionnent les nombres sans réfléchir. Aujourd'hui, on apprend à lire un énoncé.",
+   "image": "🚌",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu résoudras un problème",
+    "{v}en 4 étapes"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras résoudre un problème d'addition en quatre étapes, sans tomber dans les pièges.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "Étape 1 :",
+    "{b}lis la question en premier",
+    "Qu'est-ce qu'on cherche ?"
+   ],
+   "voix": "Étape un : lis d'abord la question. Qu'est-ce qu'on te demande exactement ? C'est comme connaître la destination avant de partir en voyage.",
+   "image": "❓",
+   "chapitre": "Étape 1 : la question"
+  },
+  {
+   "ecran": [
+    "Étape 2 :",
+    "{v}repère les données utiles",
+    "{r}barre les données inutiles"
+   ],
+   "voix": "Étape deux : repère les informations utiles, et barre celles qui ne servent à rien. Dans un énoncé, il y a parfois des nombres pièges.",
+   "image": "🔦",
+   "chapitre": "Étape 2 : les données"
+  },
+  {
+   "ecran": [
+    "Inès achète un livre à {b}12 €",
+    "et un stylo à {b}3 €{/}. Elle a {r}20 €{/}.",
+    "{o}Combien dépense-t-elle ?"
+   ],
+   "voix": "Exemple. Inès achète un livre à douze euros et un stylo à trois euros. Elle a vingt euros dans son porte-monnaie. Combien dépense-t-elle ?",
+   "image": "🛒",
+   "chapitre": "Exemple"
+  },
+  {
+   "ecran": [
+    "On cherche ce qu'elle {o}dépense",
+    "{v}12 + 3 = 15 €",
+    "{r}les 20 € ne servent pas ici !"
+   ],
+   "voix": "Étape trois : choisis l'opération. On cherche ce qu'elle dépense en tout : on additionne les prix. Douze plus trois, quinze euros. Les vingt euros ne servent pas pour cette question : c'est une donnée inutile.",
+   "image": "➕",
+   "chapitre": "Étape 3 : l'opération"
+  },
+  {
+   "ecran": [
+    "Étape 4 : une phrase réponse",
+    "{v}« Inès dépense 15 €. »"
+   ],
+   "voix": "Étape quatre : écris une phrase réponse, avec l'unité. Inès dépense quinze euros. Sans phrase, le correcteur ne sait pas ce que représente ton nombre.",
+   "image": "📝",
+   "chapitre": "Étape 4 : la phrase réponse"
+  },
+  {
+   "ecran": [
+    "{r}Piège : additionner tous",
+    "{r}les nombres de l'énoncé",
+    "12 + 3 + 20 = 35  ✗"
+   ],
+   "voix": "Le piège classique : additionner tous les nombres de l'énoncé. Douze plus trois plus vingt, trente-cinq : ça n'a aucun sens ici ! Chaque nombre doit avoir une raison d'être dans ton calcul.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "Un fermier a 48 poules et 3 chiens.",
+    "Il achète 25 poules.",
+    "{o}Combien de poules a-t-il ?",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Un fermier a quarante-huit poules et trois chiens. Il achète vingt-cinq poules. Combien de poules a-t-il maintenant ? Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "{v}48 + 25 = 73",
+    "{v}« Le fermier a 73 poules. »",
+    "{r}les 3 chiens ne comptent pas !"
+   ],
+   "voix": "Correction : quarante-huit plus vingt-cinq égale soixante-treize. Le fermier a soixante-treize poules. Les trois chiens ne comptent pas : ce ne sont pas des poules !",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "Question · données",
+    "opération · phrase",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens les quatre étapes : la question, les données utiles, l'opération, et la phrase réponse. Prochaine vidéo : additionner des durées. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Problèmes de maths : la méthode en 4 étapes",
+   "L'âge du chauffeur ? Le piège des énoncés",
+   "Bien lire un énoncé de problème"
+  ],
+  "description": "Résoudre un problème d'addition sans se tromper : lis la question, repère les données utiles (et barre les inutiles !), choisis l'opération, puis écris une phrase réponse. Tu verras aussi le piège qui consiste à additionner tous les nombres de l'énoncé. Exercice corrigé à la fin.\n\nNiveau : CE1 – 6e.\n\nVidéo n° 17 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "Quel est l'âge du chauffeur ? 🚌🤔 Vidéo 17/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#primaire",
+   "#6eme",
+   "#probleme",
+   "#methode"
+  ],
+  "miniature": "L'ÂGE DU CHAUFFEUR ?",
+  "commentaire": "48 poules, 3 chiens, il achète 25 poules : combien de poules ? 👇"
+ }
+}

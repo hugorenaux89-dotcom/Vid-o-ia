@@ -1,0 +1,138 @@
+{
+ "numero": 22,
+ "titre": "Calcul mental : soustraire 9, 19, 99 rapidement",
+ "niveau": "Niveau : CE2 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}347 − 99",
+    "de tête en 2 secondes ?"
+   ],
+   "voix": "Trois cent quarante-sept moins quatre-vingt-dix-neuf. De tête, en deux secondes. Avec une seule astuce, tu vas y arriver à chaque fois.",
+   "image": "⚡",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu soustrairas 9, 19, 99",
+    "{v}instantanément"
+   ],
+   "voix": "À la fin de cette vidéo, tu soustrairas neuf, dix-neuf ou quatre-vingt-dix-neuf instantanément.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "Soustraire {b}9{/} =",
+    "soustraire {b}10{/}",
+    "puis {o}rajouter 1"
+   ],
+   "voix": "L'astuce : soustraire neuf, c'est soustraire dix, puis rajouter un. Car neuf, c'est dix moins un. Et soustraire dix, c'est facile : le chiffre des dizaines baisse de un.",
+   "image": "💡",
+   "chapitre": "L'astuce"
+  },
+  {
+   "ecran": [
+    "53 − 9",
+    "= 53 − {b}10{/} {o}+ 1",
+    "= 43 + 1 = {v}44"
+   ],
+   "voix": "Exemple : cinquante-trois moins neuf. Cinquante-trois moins dix, quarante-trois. Plus un : quarante-quatre.",
+   "image": "🔟",
+   "chapitre": "Avec 9"
+  },
+  {
+   "ecran": [
+    "86 − 19",
+    "= 86 − {b}20{/} {o}+ 1",
+    "= 66 + 1 = {v}67"
+   ],
+   "voix": "Même idée avec dix-neuf : c'est vingt moins un. Quatre-vingt-six moins vingt, soixante-six. Plus un : soixante-sept.",
+   "image": "🎳",
+   "chapitre": "Avec 19"
+  },
+  {
+   "ecran": [
+    "347 − 99",
+    "= 347 − {b}100{/} {o}+ 1",
+    "= 247 + 1 = {v}248"
+   ],
+   "voix": "Et avec quatre-vingt-dix-neuf : c'est cent moins un. Trois cent quarante-sept moins cent, deux cent quarante-sept. Plus un : deux cent quarante-huit. Deux secondes chrono !",
+   "image": "💯",
+   "chapitre": "Avec 99"
+  },
+  {
+   "ecran": [
+    "− 8 = − 10 {o}+ 2",
+    "− 98 = − 100 {o}+ 2",
+    "− 197 = − 200 {o}+ 3"
+   ],
+   "voix": "L'astuce marche pour tous les nombres proches d'un nombre rond. Moins huit, c'est moins dix plus deux. Moins quatre-vingt-dix-huit, moins cent plus deux. Moins cent quatre-vingt-dix-sept, moins deux cents plus trois.",
+   "image": "🧠",
+   "chapitre": "Et pour 8, 98…"
+  },
+  {
+   "ecran": [
+    "{r}53 − 10 − 1  ✗",
+    "on a enlevé {b}1 de trop",
+    "{v}→ on le rend : + 1"
+   ],
+   "voix": "Le piège : enlever un au lieu de le rajouter. En soustrayant dix au lieu de neuf, on a enlevé un de trop. Il faut donc le rendre : on ajoute un.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}a) 72 − 9",
+    "{o}b) 145 − 19",
+    "{o}c) 512 − 99",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Calcule de tête : soixante-douze moins neuf, cent quarante-cinq moins dix-neuf, et cinq cent douze moins quatre-vingt-dix-neuf. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "{v}a) 62 + 1 = 63",
+    "{v}b) 125 + 1 = 126",
+    "{v}c) 412 + 1 = 413"
+   ],
+   "voix": "Correction. Soixante-deux plus un, soixante-trois. Cent vingt-cinq plus un, cent vingt-six. Quatre cent douze plus un, quatre cent treize.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "− 9 = − 10 + 1",
+    "− 99 = − 100 + 1",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : pour soustraire un nombre proche d'un nombre rond, enlève le nombre rond, puis rajoute la différence. Prochaine vidéo : vérifier une soustraction avec une addition. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Soustraire 9, 19, 99 de tête",
+   "347 − 99 en 2 secondes",
+   "L'astuce de calcul mental à connaître"
+  ],
+  "description": "Soustraire 9, 19 ou 99 de tête en 2 secondes ? Facile : on enlève 10, 20 ou 100, puis on rajoute 1 ! L'astuce marche pour tous les nombres proches d'un nombre rond (8, 98, 197…). Tu verras aussi le piège de la correction dans le mauvais sens. 3 exercices corrigés à la fin.\n\nNiveau : CE2 – 6e.\n\nVidéo n° 22 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "347 − 99 en 2 secondes ⚡ Vidéo 22/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#calculmental",
+   "#astuce",
+   "#soustraction",
+   "#primaire"
+  ],
+  "miniature": "− 99 EN 2 SECONDES",
+  "commentaire": "Ton score sur les 3 calculs ? 👇"
+ }
+}

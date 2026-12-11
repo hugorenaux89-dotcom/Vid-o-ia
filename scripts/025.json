@@ -1,0 +1,126 @@
+{
+ "numero": 25,
+ "titre": "Soustraire des durées",
+ "niveau": "Niveau : CM1 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "Le film commence à {b}20 h 45",
+    "et finit à {b}22 h 10",
+    "{o}Combien de temps dure-t-il ?"
+   ],
+   "voix": "Un film commence à vingt heures quarante-cinq et se termine à vingt-deux heures dix. Combien de temps dure-t-il ? Dix moins quarante-cinq, c'est impossible… Voici comment faire.",
+   "image": "⏰",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu calculeras une durée",
+    "{v}entre deux horaires"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras soustraire des durées et calculer le temps entre deux horaires.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "22 h 10 = {b}21 h 70",
+    "(on casse 1 h en 60 min)"
+   ],
+   "voix": "Première méthode : emprunter une heure. Vingt-deux heures dix, c'est pareil que vingt et une heures soixante-dix minutes. On a cassé une heure en soixante minutes, plus les dix qu'on avait déjà.",
+   "image": "🔄",
+   "chapitre": "Méthode 1 : emprunter 1 h"
+  },
+  {
+   "ecran": [
+    "21 h 70 − 20 h 45",
+    "{v}= 1 h 25 min"
+   ],
+   "voix": "Maintenant, on peut soustraire. Soixante-dix moins quarante-cinq, vingt-cinq minutes. Vingt et une moins vingt, une heure. Le film dure une heure vingt-cinq.",
+   "image": "🧮"
+  },
+  {
+   "ecran": [
+    "20 h 45 → 21 h : {b}15 min",
+    "21 h → 22 h : {b}1 h",
+    "22 h → 22 h 10 : {b}10 min",
+    "{v}Total : 1 h 25 min"
+   ],
+   "voix": "Deuxième méthode : avancer par étapes, comme sur une horloge. De vingt heures quarante-cinq à vingt et une heures : quinze minutes. Puis une heure jusqu'à vingt-deux heures. Puis dix minutes. Total : une heure vingt-cinq. Même résultat !",
+   "image": "🪜",
+   "chapitre": "Méthode 2 : par étapes"
+  },
+  {
+   "ecran": [
+    "Emprunter → calcul posé",
+    "Par étapes → calcul de tête",
+    "{v}les deux marchent !"
+   ],
+   "voix": "Les deux méthodes marchent. L'emprunt est pratique pour poser le calcul. Les étapes sont idéales pour calculer de tête. Choisis celle que tu préfères.",
+   "image": "🤝",
+   "chapitre": "Quelle méthode ?"
+  },
+  {
+   "ecran": [
+    "{r}22 h 10 = 21 h 110  ✗",
+    "{v}1 h = 60 min",
+    "{v}→ 21 h 70 ✓"
+   ],
+   "voix": "Le piège classique : emprunter cent minutes au lieu de soixante. Une heure vaut toujours soixante minutes ! Vingt-deux heures dix devient vingt et une heures soixante-dix, pas cent dix.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "Départ : {b}9 h 50",
+    "Arrivée : {b}12 h 15",
+    "{o}Durée du trajet ?",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Un train part à neuf heures cinquante et arrive à douze heures quinze. Combien de temps dure le trajet ? Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "12 h 15 = 11 h 75",
+    "11 h 75 − 9 h 50",
+    "{v}= 2 h 25 min"
+   ],
+   "voix": "Correction : douze heures quinze, c'est onze heures soixante-quinze. Moins neuf heures cinquante : deux heures vingt-cinq minutes.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "Emprunte 1 h = 60 min",
+    "ou avance par étapes",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : pour soustraire des durées, emprunte une heure, qui vaut soixante minutes, ou avance par étapes jusqu'à l'heure ronde. Prochaine vidéo : pourquoi cinq moins trois n'est pas trois moins cinq. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Calculer une durée entre 2 horaires",
+   "Soustraire des heures et minutes",
+   "20 h 45 → 22 h 10 : combien de temps ?"
+  ],
+  "description": "Comment calculer la durée entre deux horaires ? Deux méthodes : emprunter une heure (qui vaut 60 minutes, pas 100 !) ou avancer par étapes jusqu'à l'heure ronde. Tu verras aussi le piège de l'emprunt de 100 minutes. Exercice corrigé à la fin.\n\nNiveau : CM1 – 6e.\n\nVidéo n° 25 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "Combien de temps dure le film ? 🎬⏰ Vidéo 25/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CM1",
+   "#6eme",
+   "#durees",
+   "#heures"
+  ],
+  "miniature": "COMBIEN DE TEMPS ?",
+  "commentaire": "Départ 9 h 50, arrivée 12 h 15 : durée ? 👇"
+ }
+}

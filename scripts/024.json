@@ -1,0 +1,136 @@
+{
+ "numero": 24,
+ "titre": "Problèmes de soustraction : écart, ce qui reste, ce qui manque",
+ "niveau": "Niveau : CE2 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "reste ? · écart ? · manque ?",
+    "{o}1 seule opération !"
+   ],
+   "voix": "Il reste combien ? Quel est l'écart ? Combien il manque ? Trois questions différentes… et pourtant, une seule opération pour les résoudre. Voyons comment la reconnaître à chaque fois.",
+   "image": "🧩",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu reconnaîtras les 3 types",
+    "{v}de problèmes de soustraction"
+   ],
+   "voix": "À la fin de cette vidéo, tu reconnaîtras les trois types de problèmes de soustraction.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "Une pizza de {b}8 parts",
+    "on en mange {b}5",
+    "{v}il reste 8 − 5 = 3 parts"
+   ],
+   "voix": "Type un : ce qui reste. Une pizza a huit parts, on en mange cinq. Il en reste huit moins cinq, soit trois parts. On part d'une quantité, et on en enlève une partie.",
+   "image": "🍕",
+   "chapitre": "Ce qui reste"
+  },
+  {
+   "ecran": [
+    "Lucas mesure {b}152 cm",
+    "sa sœur {b}128 cm",
+    "{v}écart : 152 − 128 = 24 cm"
+   ],
+   "voix": "Type deux : l'écart, ou la comparaison. Lucas mesure cent cinquante-deux centimètres, sa sœur cent vingt-huit. L'écart, c'est cent cinquante-deux moins cent vingt-huit, soit vingt-quatre centimètres. Rien n'est enlevé : on compare deux quantités.",
+   "image": "📏",
+   "chapitre": "L'écart"
+  },
+  {
+   "ecran": [
+    "Un jeu coûte {b}65 €",
+    "Sarah a {b}48 €",
+    "{v}il manque 65 − 48 = 17 €"
+   ],
+   "voix": "Type trois : ce qui manque. Un jeu coûte soixante-cinq euros, Sarah a quarante-huit euros. Il lui manque soixante-cinq moins quarante-huit, soit dix-sept euros. On cherche ce qu'il faut ajouter pour atteindre un but.",
+   "image": "🎮",
+   "chapitre": "Ce qui manque"
+  },
+  {
+   "ecran": [
+    "Toujours :",
+    "{b}grand nombre − petit nombre",
+    "{v}= la réponse"
+   ],
+   "voix": "Le point commun des trois types : on calcule toujours le grand nombre moins le petit. Seule la façon de poser la question change.",
+   "image": "🔗",
+   "chapitre": "Le point commun"
+  },
+  {
+   "ecran": [
+    "Dessine 2 barres",
+    "la grande = {b}le grand nombre",
+    "{o}ce qui dépasse{/} = la réponse"
+   ],
+   "voix": "Astuce : dessine deux barres. La grande représente le plus grand nombre, la petite le plus petit. Le morceau qui dépasse, c'est la réponse. Ça marche pour les trois types.",
+   "image": "📊",
+   "chapitre": "L'astuce du schéma"
+  },
+  {
+   "ecran": [
+    "Tom a 30 €, c'est",
+    "{o}12 € de plus{/} que Léa.",
+    "{v}Léa : 30 − 12 = 18 €"
+   ],
+   "voix": "Le piège : certains mots trompent. Tom a trente euros, c'est douze euros de plus que Léa. Combien a Léa ? Malgré le mot plus, on fait une soustraction : trente moins douze, dix-huit euros.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "Un trajet fait {b}240 km{/}.",
+    "On a roulé {b}165 km{/}.",
+    "{o}Combien reste-t-il ?",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Un trajet fait deux cent quarante kilomètres. On a déjà roulé cent soixante-cinq kilomètres. Combien en reste-t-il ? Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "240 − 165 = {v}75",
+    "{v}« Il reste 75 km. »"
+   ],
+   "voix": "Correction : deux cent quarante moins cent soixante-cinq égale soixante-quinze. Il reste soixante-quinze kilomètres à parcourir.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "reste · écart · manque",
+    "= grand − petit",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : ce qui reste, l'écart et ce qui manque se calculent tous avec une soustraction, le grand nombre moins le petit. Prochaine vidéo : soustraire des durées. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Problèmes de soustraction : les 3 types",
+   "Reste, écart, manque : même calcul !",
+   "Reconnaître une soustraction"
+  ],
+  "description": "Ce qui reste, l'écart, ce qui manque : trois questions différentes, une seule opération ! Dans cette vidéo, tu apprends à reconnaître les trois types de problèmes de soustraction, l'astuce du schéma en barres, et le piège du mot « de plus » qui cache une soustraction. Exercice corrigé à la fin.\n\nNiveau : CE2 – 6e.\n\nVidéo n° 24 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "3 questions, 1 seule opération 🧩 Vidéo 24/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CE2",
+   "#6eme",
+   "#probleme",
+   "#soustraction"
+  ],
+  "miniature": "RESTE, ÉCART, MANQUE",
+  "commentaire": "240 km, 165 km déjà faits : il reste combien ? 👇"
+ }
+}

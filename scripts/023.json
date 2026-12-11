@@ -1,0 +1,132 @@
+{
+ "numero": 23,
+ "titre": "Vérifier une soustraction avec une addition",
+ "niveau": "Niveau : CE2 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}724 − 386 = 348 ?",
+    "Comment en être sûr ?"
+   ],
+   "voix": "Sept cent vingt-quatre moins trois cent quatre-vingt-six égale trois cent quarante-huit. Tu es sûr ? Il existe une vérification imparable, et elle prend dix secondes.",
+   "image": "🕵️",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu vérifieras chaque",
+    "{v}soustraction en 10 secondes"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras vérifier n'importe quelle soustraction avec une addition.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "Si {b}a − b = c",
+    "alors {v}c + b = a"
+   ],
+   "voix": "Le secret : l'addition et la soustraction sont des opérations inverses. Si a moins b égale c, alors c plus b égale a. L'une défait ce que fait l'autre, comme monter puis descendre un escalier.",
+   "image": "🔗",
+   "chapitre": "Le lien"
+  },
+  {
+   "ecran": [
+    "10 − 4 = 6",
+    "{v}6 + 4 = 10 ✓"
+   ],
+   "voix": "Exemple simple : dix moins quatre égale six. Vérification : six plus quatre égale dix. On retombe sur le nombre de départ : c'est juste.",
+   "image": "🍎",
+   "chapitre": "Exemple simple"
+  },
+  {
+   "ecran": [
+    "348 + 386 = {r}734",
+    "{r}734 ≠ 724 → erreur !"
+   ],
+   "voix": "Vérifions notre calcul. Trois cent quarante-huit plus trois cent quatre-vingt-six égale sept cent trente-quatre. Mais on devait retrouver sept cent vingt-quatre ! Il y a donc une erreur.",
+   "image": "🔍",
+   "chapitre": "On vérifie"
+  },
+  {
+   "ecran": [
+    "Le bon résultat :",
+    "{v}724 − 386 = 338",
+    "{v}338 + 386 = 724 ✓"
+   ],
+   "voix": "Le bon résultat est trois cent trente-huit. Vérification : trois cent trente-huit plus trois cent quatre-vingt-six égale bien sept cent vingt-quatre. Cette fois, c'est parfait.",
+   "image": "🛠️"
+  },
+  {
+   "ecran": [
+    "Autre possibilité :",
+    "{b}a − c = b",
+    "{v}724 − 338 = 386 ✓"
+   ],
+   "voix": "Il existe une deuxième vérification : a moins c égale b. Sept cent vingt-quatre moins trois cent trente-huit doit donner trois cent quatre-vingt-six. C'est bien le cas.",
+   "image": "🔄",
+   "chapitre": "Une 2e vérification"
+  },
+  {
+   "ecran": [
+    "{r}338 + 724  ✗",
+    "{v}résultat + nombre enlevé ✓",
+    "= nombre de départ"
+   ],
+   "voix": "Le piège : additionner les mauvais nombres. On additionne le résultat et le nombre qu'on a enlevé, jamais le résultat et le grand nombre de départ.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi ! Vrai ou faux ?",
+    "{o}915 − 478 = 437",
+    "Vérifie avec une addition !",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Neuf cent quinze moins quatre cent soixante-dix-huit égale quatre cent trente-sept. Vrai ou faux ? Vérifie avec une addition. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "437 + 478 = {v}915",
+    "{v}VRAI ✓"
+   ],
+   "voix": "Correction : quatre cent trente-sept plus quatre cent soixante-dix-huit égale neuf cent quinze. On retrouve le nombre de départ : c'est vrai !",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "résultat + nombre enlevé",
+    "= nombre de départ",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : le résultat plus le nombre enlevé doit redonner le nombre de départ. Prochaine vidéo : les problèmes de soustraction. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Vérifier une soustraction en 10 secondes",
+   "La preuve par l'addition",
+   "724 − 386 = 348 ? Vérifions !"
+  ],
+  "description": "Comment être sûr qu'une soustraction est juste ? Avec l'addition, son opération inverse ! Si a − b = c, alors c + b = a. Dans cette vidéo, tu apprends à vérifier n'importe quelle soustraction, une deuxième méthode de vérification, et le piège des mauvais nombres. Exercice corrigé à la fin.\n\nNiveau : CE2 – 6e.\n\nVidéo n° 23 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "La vérif imparable de la soustraction 🕵️ Vidéo 23/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CE2",
+   "#6eme",
+   "#soustraction",
+   "#methode"
+  ],
+  "miniature": "TU ES SÛR ?",
+  "commentaire": "915 − 478 = 437 : vrai ou faux ? 👇"
+ }
+}

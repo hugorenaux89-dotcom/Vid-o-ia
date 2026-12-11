@@ -1,0 +1,137 @@
+{
+ "numero": 30,
+ "titre": "Multiplier par 10, 100, 1000",
+ "niveau": "Niveau : CM1 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}47 × 1 000",
+    "en 1 seconde ?"
+   ],
+   "voix": "Quarante-sept fois mille. Si tu poses la multiplication, tu perds ton temps ! Il existe une règle qui donne le résultat en une seconde.",
+   "image": "🚀",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu multiplieras par 10, 100, 1 000",
+    "{v}entiers et décimaux"
+   ],
+   "voix": "À la fin de cette vidéo, tu multiplieras n'importe quel nombre par dix, cent ou mille, même les nombres à virgule.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "× 10 → on ajoute {b}1 zéro",
+    "× 100 → {b}2 zéros",
+    "× 1 000 → {b}3 zéros"
+   ],
+   "voix": "Pour un nombre entier, c'est simple. Fois dix, on ajoute un zéro. Fois cent, deux zéros. Fois mille, trois zéros. Quarante-sept fois mille : quarante-sept mille.",
+   "image": "🔢",
+   "chapitre": "Avec les entiers"
+  },
+  {
+   "ecran": [
+    "35 × 10 = {v}350",
+    "35 × 100 = {v}3 500",
+    "35 × 1 000 = {v}35 000"
+   ],
+   "voix": "Exemples. Trente-cinq fois dix, trois cent cinquante. Fois cent, trois mille cinq cents. Fois mille, trente-cinq mille.",
+   "image": "🧮"
+  },
+  {
+   "ecran": [
+    "× 10 : chaque chiffre",
+    "{b}glisse d'un rang à gauche",
+    "unités → dizaines"
+   ],
+   "voix": "Pourquoi ça marche ? Quand on multiplie par dix, chaque chiffre glisse d'un rang vers la gauche : les unités deviennent des dizaines, les dizaines des centaines. Le zéro vient simplement remplir la place vide des unités.",
+   "image": "🏠",
+   "chapitre": "Pourquoi ?"
+  },
+  {
+   "ecran": [
+    "× 10 → virgule {b}1 rang à droite",
+    "{v}3,45 × 10 = 34,5",
+    "{v}3,45 × 100 = 345"
+   ],
+   "voix": "Avec un nombre à virgule, on n'ajoute pas de zéro : on décale la virgule vers la droite. D'un rang pour fois dix, de deux rangs pour fois cent, de trois rangs pour fois mille. Trois virgule quarante-cinq fois dix, trente-quatre virgule cinq. Fois cent, trois cent quarante-cinq.",
+   "image": "🔀",
+   "chapitre": "Avec les décimaux"
+  },
+  {
+   "ecran": [
+    "2,7 × 1 000",
+    "il manque des chiffres :",
+    "{o}on complète avec des zéros",
+    "{v}= 2 700"
+   ],
+   "voix": "Et s'il n'y a pas assez de chiffres ? Deux virgule sept fois mille : la virgule doit avancer de trois rangs, mais il n'y a qu'un chiffre après elle. On complète avec des zéros : deux mille sept cents.",
+   "image": "➕"
+  },
+  {
+   "ecran": [
+    "{r}3,45 × 10 = 3,450 ?  ✗",
+    "{r}c'est le même nombre !",
+    "{v}3,45 × 10 = 34,5 ✓"
+   ],
+   "voix": "Le piège classique : ajouter un zéro à un nombre décimal. Trois virgule quatre cent cinquante, c'est exactement le même nombre que trois virgule quarante-cinq ! Avec la virgule, on la déplace, on n'ajoute pas de zéro.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}a) 608 × 100",
+    "{o}b) 5,2 × 10",
+    "{o}c) 0,36 × 1 000",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Calcule six cent huit fois cent, cinq virgule deux fois dix, et zéro virgule trente-six fois mille. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "{v}a) 60 800",
+    "{v}b) 52",
+    "{v}c) 360"
+   ],
+   "voix": "Correction. Six cent huit fois cent, soixante mille huit cents. Cinq virgule deux fois dix, cinquante-deux. Zéro virgule trente-six fois mille, trois cent soixante.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "Entier : on ajoute des zéros",
+    "Décimal : la virgule avance",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : pour un entier, on ajoute des zéros. Pour un décimal, on décale la virgule vers la droite. Prochaine vidéo : poser une multiplication à un chiffre. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Multiplier par 10, 100, 1000 facilement",
+   "3,45 × 10 = 3,450 ? Le piège !",
+   "Décaler la virgule : la règle"
+  ],
+  "description": "Multiplier par 10, 100 ou 1 000 en une seconde : pour un entier, on ajoute des zéros ; pour un nombre décimal, on décale la virgule vers la droite. Tu comprends aussi pourquoi ça marche (les chiffres glissent d'un rang), quoi faire quand il manque des chiffres, et le piège du zéro ajouté à un décimal. Exercice corrigé à la fin.\n\nNiveau : CM1 – 6e.\n\nVidéo n° 30 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "× 1 000 en 1 seconde 🚀 Vidéo 30/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CM1",
+   "#6eme",
+   "#multiplication",
+   "#decimaux"
+  ],
+  "miniature": "3,45 × 10 = ?",
+  "commentaire": "608 × 100, 5,2 × 10, 0,36 × 1 000 ? 👇"
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "numero": 19,
+ "titre": "La soustraction : sens et vocabulaire (différence)",
+ "niveau": "Niveau : CP – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}différence · reste · écart",
+    "Tu connais ces mots ?"
+   ],
+   "voix": "Différence, reste, écart… Ces trois mots cachent tous la même opération : la soustraction. Si tu les reconnais, tu ne te tromperas plus d'opération.",
+   "image": "🤔",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu sauras quand soustraire",
+    "{v}et avec les bons mots"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras ce que veut dire soustraire, quand l'utiliser, et le bon vocabulaire.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "Soustraire =",
+    "{b}enlever{/} ou {b}chercher un écart",
+    "{v}10 biscuits − 4 mangés = 6"
+   ],
+   "voix": "Soustraire, c'est enlever une quantité, ou chercher l'écart entre deux nombres. Tu as dix biscuits, tu en manges quatre : il en reste six. Dix moins quatre égale six.",
+   "image": "🍪",
+   "chapitre": "Soustraire, c'est quoi ?"
+  },
+  {
+   "ecran": [
+    "{b}10{/} − {b}4{/} = {v}6",
+    "le résultat : la {v}différence"
+   ],
+   "voix": "Dans dix moins quatre égale six, le résultat s'appelle la différence. On dit : la différence entre dix et quatre est six.",
+   "image": "🏷️",
+   "chapitre": "Le vocabulaire"
+  },
+  {
+   "ecran": [
+    "{b}Enlever{/} : combien il reste ?",
+    "{b}Comparer{/} : quel écart ?",
+    "{b}Compléter{/} : combien il manque ?"
+   ],
+   "voix": "La soustraction a trois sens. Enlever : combien il reste ? Comparer : quel est l'écart entre deux nombres ? Et compléter : combien manque-t-il pour atteindre un nombre ?",
+   "image": "🧭",
+   "chapitre": "Les 3 sens"
+  },
+  {
+   "ecran": [
+    "Tom a 15 €, Léa a 9 €.",
+    "{o}Écart ?{/} 15 − 9 = {v}6 €",
+    "Il veut 20 €, il a 15 €.",
+    "{o}Manque ?{/} 20 − 15 = {v}5 €"
+   ],
+   "voix": "Exemples. Tom a quinze euros, Léa en a neuf. Quel est l'écart ? Quinze moins neuf, six euros. Tom veut un jeu à vingt euros, il en a quinze. Combien lui manque-t-il ? Vingt moins quinze, cinq euros.",
+   "image": "💶",
+   "chapitre": "Exemples"
+  },
+  {
+   "ecran": [
+    "Les mots qui annoncent souvent −",
+    "{o}reste · perd · dépense",
+    "{o}de moins · écart · manque"
+   ],
+   "voix": "Les mots qui annoncent souvent une soustraction : il reste, il perd, il dépense, de moins, l'écart, il manque. Repère-les dans les énoncés.",
+   "image": "🔎"
+  },
+  {
+   "ecran": [
+    "{r}On enlève toujours",
+    "{r}le petit du grand",
+    "{v}15 − 9 ✓   9 − 15 ✗"
+   ],
+   "voix": "Le piège : dans ces problèmes, on enlève toujours le plus petit nombre du plus grand. Pour l'écart entre neuf et quinze, on calcule quinze moins neuf, et pas neuf moins quinze.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}Quelle est la différence",
+    "{o}entre 63 et 28 ?",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Quelle est la différence entre soixante-trois et vingt-huit ? Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "63 − 28 = 63 − 30 + 2",
+    "{v}= 33 + 2 = 35"
+   ],
+   "voix": "Correction : soixante-trois moins trente, trente-trois. On a enlevé deux de trop, on les rajoute : trente-cinq.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "enlever · comparer · compléter",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens les trois sens : enlever, comparer et compléter. Le résultat s'appelle la différence. Prochaine vidéo : poser une soustraction avec retenue. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "La soustraction : les 3 sens à connaître",
+   "Différence, reste, écart : c'est quoi ?",
+   "Quand faut-il soustraire ?"
+  ],
+  "description": "Différence, reste, écart : trois mots pour une seule opération, la soustraction ! Dans cette vidéo, tu découvres les trois sens de la soustraction (enlever, comparer, compléter), le vocabulaire, les mots qui l'annoncent dans un problème, et pourquoi on enlève toujours le petit nombre du grand. Exercice corrigé à la fin.\n\nNiveau : CP – 6e.\n\nVidéo n° 19 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "Les 3 sens de la soustraction ➖ Vidéo 19/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#primaire",
+   "#6eme",
+   "#soustraction",
+   "#vocabulaire"
+  ],
+  "miniature": "3 SENS, 1 OPÉRATION",
+  "commentaire": "Différence entre 63 et 28 ? 👇"
+ }
+}

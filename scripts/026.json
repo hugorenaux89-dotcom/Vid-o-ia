@@ -1,0 +1,135 @@
+{
+ "numero": 26,
+ "titre": "L'ordre compte : pourquoi 5 – 3 n'est pas 3 – 5",
+ "niveau": "Niveau : CE2 – 5e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}5 − 3   et   3 − 5",
+    "C'est pareil ?"
+   ],
+   "voix": "Cinq moins trois, et trois moins cinq. On a les mêmes nombres, alors c'est pareil ? Pas du tout ! Et comprendre pourquoi va t'éviter beaucoup d'erreurs.",
+   "image": "🔄",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu sauras quand l'ordre",
+    "{v}compte vraiment"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras pourquoi l'ordre compte dans une soustraction, et pas dans une addition.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "{b}5 + 3 = 3 + 5 = 8",
+    "{v}on peut échanger"
+   ],
+   "voix": "Rappel : dans une addition, l'ordre ne compte pas. Cinq plus trois, c'est pareil que trois plus cinq. On dit que l'addition est commutative.",
+   "image": "➕",
+   "chapitre": "L'addition"
+  },
+  {
+   "ecran": [
+    "{b}5 − 3 = 2",
+    "{r}3 − 5 ≠ 2"
+   ],
+   "voix": "Mais dans une soustraction, l'ordre compte. Cinq moins trois égale deux. Trois moins cinq, ce n'est pas deux. La soustraction n'est pas commutative.",
+   "image": "➖",
+   "chapitre": "La soustraction"
+  },
+  {
+   "ecran": [
+    "5 bonbons, j'en donne 3",
+    "{v}→ il en reste 2",
+    "3 bonbons, j'en donne 5",
+    "{r}→ impossible !"
+   ],
+   "voix": "Avec des objets, c'est évident. J'ai cinq bonbons, j'en donne trois : il m'en reste deux. Mais si j'ai trois bonbons, je ne peux pas en donner cinq ! Il m'en manquerait deux.",
+   "image": "🍬",
+   "chapitre": "Avec des objets"
+  },
+  {
+   "ecran": [
+    "3 − 5 = {o}−2",
+    "3 °C qui baisse de 5 °C",
+    "{o}→ −2 °C"
+   ],
+   "voix": "Plus tard, au collège, tu découvriras que trois moins cinq existe quand même : ça fait moins deux. Comme une température de trois degrés qui baisse de cinq degrés : il fait moins deux degrés.",
+   "image": "🌡️",
+   "chapitre": "Les nombres négatifs"
+  },
+  {
+   "ecran": [
+    "Dans un problème :",
+    "{b}le grand nombre en premier",
+    "{v}10 − 4 ✓   4 − 10 ✗"
+   ],
+   "voix": "Dans les problèmes de primaire, on écrit donc toujours le plus grand nombre en premier. Dix moins quatre, et jamais quatre moins dix.",
+   "image": "🧭",
+   "chapitre": "Le bon ordre"
+  },
+  {
+   "ecran": [
+    "{r}Soustraction posée :",
+    "{r}2 − 7 → « 7 − 2 = 5 »  ✗",
+    "{v}on utilise une retenue !"
+   ],
+   "voix": "Le piège classique : dans une soustraction posée, quand le chiffre du haut est plus petit, certains inversent. Deux moins sept devient sept moins deux. C'est faux ! Il faut utiliser une retenue.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "Vrai ou faux ?",
+    "{o}a) 12 + 7 = 7 + 12",
+    "{o}b) 12 − 7 = 7 − 12",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Vrai ou faux ? Douze plus sept égale sept plus douze. Et douze moins sept égale sept moins douze. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "{v}a) VRAI : 19 = 19",
+    "{r}b) FAUX : 5 ≠ −5"
+   ],
+   "voix": "Correction. La première est vraie : les deux font dix-neuf. La deuxième est fausse : douze moins sept fait cinq, alors que sept moins douze fait moins cinq.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "+ : l'ordre ne compte pas",
+    "− : l'ordre compte !",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : dans une addition, l'ordre ne compte pas. Dans une soustraction, il compte toujours ! Prochaine vidéo : on attaque la multiplication ! Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "5 − 3 ou 3 − 5 : pourquoi l'ordre compte",
+   "Soustraction : l'ordre a son importance",
+   "3 − 5 = ? La réponse surprenante"
+  ],
+  "description": "5 − 3 et 3 − 5, c'est pareil ? Non ! Dans une addition, on peut échanger les nombres, mais pas dans une soustraction. Dans cette vidéo, tu comprends pourquoi avec des objets et des températures, tu découvres les nombres négatifs, et tu évites le piège de l'inversion dans la soustraction posée. Exercice corrigé à la fin.\n\nNiveau : CE2 – 5e.\n\nVidéo n° 26 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "5 − 3 = 3 − 5 ? 🤔 Vidéo 26/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CE2",
+   "#6eme",
+   "#soustraction",
+   "#logique"
+  ],
+  "miniature": "5 − 3 = 3 − 5 ?",
+  "commentaire": "12 − 7 = 7 − 12 : vrai ou faux ? 👇"
+ }
+}

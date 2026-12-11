@@ -1,0 +1,148 @@
+{
+ "numero": 28,
+ "titre": "Apprendre les tables de multiplication facilement",
+ "niveau": "Niveau : CE1 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}100 résultats",
+    "à apprendre par cœur ?"
+   ],
+   "voix": "Les tables de multiplication de un à dix, ça fait cent résultats à apprendre. Ça fait peur ! Mais en réalité, il en reste beaucoup moins. Je te montre.",
+   "image": "😱",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}il ne te restera que",
+    "{v}quelques calculs à retenir"
+   ],
+   "voix": "À la fin de cette vidéo, tu n'auras plus que quelques calculs à retenir, et des astuces pour tout le reste.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "× 1 : rien ne change",
+    "× 10 : on ajoute un {b}0",
+    "{v}7 × 1 = 7 · 7 × 10 = 70"
+   ],
+   "voix": "Commençons par les cadeaux. Fois un : le nombre ne change pas. Fois dix : on ajoute un zéro. Sept fois un, sept. Sept fois dix, soixante-dix. Ces deux tables sont déjà sues !",
+   "image": "🎁",
+   "chapitre": "Les tables cadeaux"
+  },
+  {
+   "ecran": [
+    "{b}3 × 8 = 8 × 3",
+    "{v}presque la moitié",
+    "{v}des calculs disparaît !"
+   ],
+   "voix": "Ensuite, l'ordre ne compte pas. Trois fois huit, c'est huit fois trois. Si tu connais l'un, tu connais l'autre. Ça divise presque par deux le travail !",
+   "image": "🔄",
+   "chapitre": "L'ordre ne compte pas"
+  },
+  {
+   "ecran": [
+    "× 2 = le double",
+    "× 4 = le double du double",
+    "{v}6 × 4 → 12 → 24"
+   ],
+   "voix": "La table de deux, ce sont les doubles. Et la table de quatre, c'est le double du double. Six fois quatre : le double de six, douze, puis le double de douze, vingt-quatre.",
+   "image": "👯",
+   "chapitre": "Les doubles"
+  },
+  {
+   "ecran": [
+    "× 5 = la moitié de × 10",
+    "{v}8 × 5 = 80 ÷ 2 = 40",
+    "finit par 0 ou 5"
+   ],
+   "voix": "La table de cinq, c'est la moitié de la table de dix. Huit fois cinq : huit fois dix, quatre-vingts, divisé par deux, quarante. Et les résultats finissent toujours par zéro ou par cinq.",
+   "image": "🖐️",
+   "chapitre": "La table de 5"
+  },
+  {
+   "ecran": [
+    "Il ne reste que :",
+    "{o}6×6 · 6×7 · 6×8 · 7×7",
+    "{o}7×8 · 8×8 · 3×6 · 3×7…"
+   ],
+   "voix": "Avec ces astuces, et celles de la table de neuf qu'on verra dans la prochaine vidéo, il ne reste qu'une poignée de calculs difficiles. Six fois sept, sept fois huit, huit fois huit… Ceux-là, on les apprend par cœur.",
+   "image": "🧠",
+   "chapitre": "Ce qu'il reste"
+  },
+  {
+   "ecran": [
+    "{b}5 · 6 · 7 · 8",
+    "{v}56 = 7 × 8",
+    "les chiffres se suivent !"
+   ],
+   "voix": "Une astuce pour le plus redouté : sept fois huit. Écris cinq, six, sept, huit. Cinquante-six égale sept fois huit ! Les quatre chiffres se suivent dans l'ordre.",
+   "image": "🎵",
+   "chapitre": "L'astuce mémoire"
+  },
+  {
+   "ecran": [
+    "{r}Réciter toute la table",
+    "{r}pour trouver 7 × 6",
+    "{v}entraîne-toi dans le désordre"
+   ],
+   "voix": "Le piège : réciter toute la table depuis le début pour trouver un seul résultat. C'est lent et on se perd. Entraîne-toi plutôt sur des calculs mélangés, dans le désordre.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}a) 9 × 4",
+    "{o}b) 6 × 5",
+    "{o}c) 8 × 7",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Calcule : neuf fois quatre, six fois cinq, et huit fois sept. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "{v}a) 18 × 2 = 36",
+    "{v}b) 60 ÷ 2 = 30",
+    "{v}c) 5, 6, 7, 8 → 56"
+   ],
+   "voix": "Correction. Neuf fois quatre : le double de dix-huit, trente-six. Six fois cinq : la moitié de soixante, trente. Et huit fois sept : cinq, six, sept, huit, cinquante-six.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "× 1 · × 10 · doubles · moitiés",
+    "+ quelques-uns par cœur",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : grâce aux tables faciles, aux doubles et aux moitiés, il ne reste que quelques résultats à apprendre par cœur. Prochaine vidéo : les astuces magiques de la table de neuf. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Apprendre les tables de multiplication vite",
+   "Tables de multiplication : les astuces",
+   "7 × 8 = 56 : l'astuce 5-6-7-8"
+  ],
+  "description": "Les tables de multiplication, ce n'est pas 100 résultats à apprendre ! Avec les tables cadeaux (× 1, × 10), l'ordre qui ne compte pas, les doubles (× 2, × 4) et les moitiés (× 5), il ne reste qu'une poignée de calculs. Bonus : l'astuce 5-6-7-8 pour retenir 7 × 8. Exercice corrigé à la fin.\n\nNiveau : CE1 – 6e.\n\nVidéo n° 28 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "Les tables en 2 minutes chrono 🧠 Vidéo 28/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#primaire",
+   "#CE1",
+   "#tablesdemultiplication",
+   "#astuce"
+  ],
+  "miniature": "100 RÉSULTATS ? NON !",
+  "commentaire": "9 × 4, 6 × 5, 8 × 7 : ton score ? 👇"
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "numero": 18,
+ "titre": "Additionner des durées (heures et minutes)",
+ "niveau": "Niveau : CM1 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}1 h 45 min + 30 min",
+    "= 1 h 75 min ?"
+   ],
+   "voix": "Un film dure une heure quarante-cinq. On ajoute trente minutes de publicités. Ça fait une heure soixante-quinze ? Non ! Avec les durées, les règles changent.",
+   "image": "🎬",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu additionneras des durées",
+    "{v}sans te tromper"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras additionner des heures et des minutes sans te tromper.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "{b}1 h = 60 min",
+    "{b}1 min = 60 s",
+    "{r}pas 100 !"
+   ],
+   "voix": "La règle d'or : une heure, c'est soixante minutes, et une minute, c'est soixante secondes. Pas cent ! C'est pour ça qu'on ne peut pas calculer les durées comme des nombres ordinaires.",
+   "image": "🕐",
+   "chapitre": "La règle d'or"
+  },
+  {
+   "ecran": [
+    "1. Heures et minutes {b}à part",
+    "2. Si minutes ≥ 60 :",
+    "{o}− 60 min et + 1 h"
+   ],
+   "voix": "La méthode : additionne les heures ensemble, et les minutes ensemble. Puis, si tu as soixante minutes ou plus, tu enlèves soixante minutes et tu ajoutes une heure.",
+   "image": "🔍",
+   "chapitre": "La méthode"
+  },
+  {
+   "ecran": [
+    "45 min + 30 min = {o}75 min",
+    "75 min = {b}1 h{/} + {b}15 min",
+    "{v}1 h 45 + 30 min = 2 h 15"
+   ],
+   "voix": "Pour notre film : quarante-cinq minutes plus trente minutes, soixante-quinze minutes. Soixante-quinze minutes, c'est une heure et quinze minutes. Donc une heure plus une heure quinze : deux heures quinze.",
+   "image": "🍿",
+   "chapitre": "Exemples"
+  },
+  {
+   "ecran": [
+    "2 h 50 min + 1 h 25 min",
+    "= 3 h {o}75 min",
+    "{v}= 4 h 15 min"
+   ],
+   "voix": "Un deuxième exemple. Deux heures cinquante plus une heure vingt-cinq. Les heures : deux plus un, trois. Les minutes : cinquante plus vingt-cinq, soixante-quinze. On convertit : trois heures plus une heure quinze, quatre heures quinze.",
+   "image": "🚴"
+  },
+  {
+   "ecran": [
+    "Départ : {b}14 h 40",
+    "+ 35 min",
+    "{v}Arrivée : 15 h 15"
+   ],
+   "voix": "Ça marche aussi avec une heure de départ. Un train part à quatorze heures quarante et roule trente-cinq minutes. Quarante plus trente-cinq, soixante-quinze minutes, soit une heure et quinze minutes. Il arrive à quinze heures quinze.",
+   "image": "🚆",
+   "chapitre": "Avec une horloge"
+  },
+  {
+   "ecran": [
+    "{r}1 h 75 min  ✗",
+    "{r}2 h 15 min = 2,15 h ?  ✗",
+    "{v}2 h 15 min = 2,25 h"
+   ],
+   "voix": "Deux pièges classiques. Un : garder soixante-quinze minutes sans convertir. Deux : écrire deux heures quinze comme deux virgule quinze heures. C'est faux, car quinze minutes, c'est un quart d'heure, soit zéro virgule vingt-cinq heure.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}3 h 35 min + 2 h 40 min",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Calcule trois heures trente-cinq plus deux heures quarante. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "5 h + 75 min",
+    "75 min = 1 h 15 min",
+    "{v}= 6 h 15 min"
+   ],
+   "voix": "Correction : trois plus deux, cinq heures. Trente-cinq plus quarante, soixante-quinze minutes, soit une heure quinze. Total : six heures quinze minutes.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "1 h = 60 min, pas 100",
+    "60 min ou plus → + 1 h",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : une heure, c'est soixante minutes. Dès que tu dépasses soixante minutes, tu les transformes en heure. Prochaine vidéo : on attaque la soustraction ! Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Additionner des heures et des minutes",
+   "1 h 45 + 30 min = 1 h 75 ? NON !",
+   "Calculer avec les durées facilement"
+  ],
+  "description": "Additionner des durées, ce n'est pas comme additionner des nombres : 1 heure = 60 minutes, pas 100 ! Dans cette vidéo : la méthode pour additionner heures et minutes, la conversion quand on dépasse 60 minutes, le calcul d'une heure d'arrivée, et le piège des heures décimales (2 h 15 ≠ 2,15 h). Exercice corrigé à la fin.\n\nNiveau : CM1 – 6e.\n\nVidéo n° 18 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "1 h 45 + 30 min = 1 h 75 ? ❌⏰ Vidéo 18/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CM1",
+   "#6eme",
+   "#durees",
+   "#heures"
+  ],
+  "miniature": "1 H 75 MIN ?!",
+  "commentaire": "Combien font 3 h 35 + 2 h 40 ? 👇"
+ }
+}

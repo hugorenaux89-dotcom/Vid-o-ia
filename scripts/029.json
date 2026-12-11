@@ -1,0 +1,139 @@
+{
+ "numero": 29,
+ "titre": "Les astuces de la table de 9",
+ "niveau": "Niveau : CE2 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}9 × 7 = ?",
+    "Tes doigts connaissent",
+    "la réponse !"
+   ],
+   "voix": "Neuf fois sept. Tu hésites ? Tes dix doigts connaissent la réponse ! La table de neuf cache plusieurs astuces magiques.",
+   "image": "🪄",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu connaîtras la table de 9",
+    "{v}grâce à 3 astuces"
+   ],
+   "voix": "À la fin de cette vidéo, tu connaîtras toute la table de neuf, grâce à trois astuces.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "9 × 7 : baisse le {o}7e doigt",
+    "{b}6 doigts{/} à gauche → 6 dizaines",
+    "{b}3 doigts{/} à droite → 3 unités",
+    "{v}= 63"
+   ],
+   "voix": "Astuce numéro un : les doigts. Pose tes dix doigts devant toi. Pour neuf fois sept, baisse le septième doigt en partant de la gauche. Il reste six doigts à gauche : ce sont les dizaines. Et trois doigts à droite : ce sont les unités. Neuf fois sept, soixante-trois !",
+   "image": "🖐️",
+   "chapitre": "Astuce 1 : les doigts"
+  },
+  {
+   "ecran": [
+    "9 × 7 = {b}10 × 7{/} {o}− 7",
+    "= 70 − 7",
+    "{v}= 63"
+   ],
+   "voix": "Astuce numéro deux : neuf, c'est dix moins un. Donc neuf fois sept, c'est dix fois sept, moins sept. Soixante-dix moins sept, soixante-trois.",
+   "image": "🔟",
+   "chapitre": "Astuce 2 : × 10 − 1 fois"
+  },
+  {
+   "ecran": [
+    "9 × 7 = 63 → {b}6 + 3 = 9",
+    "dizaines : 7 − 1 = {o}6",
+    "unités : 9 − 6 = {o}3"
+   ],
+   "voix": "Astuce numéro trois : jusqu'à neuf fois dix, la somme des chiffres du résultat fait toujours neuf. Et le chiffre des dizaines, c'est le nombre multiplié moins un. Pour neuf fois sept : sept moins un, six. Puis six plus combien fait neuf ? Trois. Soixante-trois !",
+   "image": "✨",
+   "chapitre": "Astuce 3 : la somme fait 9"
+  },
+  {
+   "ecran": [
+    "09 · 18 · 27 · 36 · 45",
+    "54 · 63 · 72 · 81 · 90",
+    "{v}dizaines ↑  unités ↓"
+   ],
+   "voix": "Regarde la table entière : neuf, dix-huit, vingt-sept, trente-six, quarante-cinq, cinquante-quatre, soixante-trois, soixante-douze, quatre-vingt-un, quatre-vingt-dix. Les dizaines montent de un, et les unités descendent de un. Magique !",
+   "image": "📋",
+   "chapitre": "La table complète"
+  },
+  {
+   "ecran": [
+    "{b}18{/} ↔ {b}81   {b}27{/} ↔ {b}72",
+    "{b}36{/} ↔ {b}63   {b}45{/} ↔ {b}54"
+   ],
+   "voix": "Encore plus fort : la table est un miroir. Dix-huit et quatre-vingt-un, vingt-sept et soixante-douze, trente-six et soixante-trois, quarante-cinq et cinquante-quatre. Les chiffres s'inversent deux à deux.",
+   "image": "🪞",
+   "chapitre": "Le miroir"
+  },
+  {
+   "ecran": [
+    "{r}9 × 6 = 45 ?  4 + 5 = 9… mais ✗",
+    "dizaines : 6 − 1 = 5",
+    "{v}9 × 6 = 54"
+   ],
+   "voix": "Le piège : la somme des chiffres qui fait neuf ne suffit pas. Quarante-cinq a bien une somme de neuf, mais neuf fois six, c'est cinquante-quatre. N'oublie pas la règle des dizaines : six moins un, cinq.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}a) 9 × 8",
+    "{o}b) 9 × 3",
+    "{o}c) 9 × 6",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Avec l'astuce de ton choix, calcule neuf fois huit, neuf fois trois, et neuf fois six. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "{v}a) 72  (7 + 2 = 9)",
+    "{v}b) 27  (2 + 7 = 9)",
+    "{v}c) 54  (5 + 4 = 9)"
+   ],
+   "voix": "Correction. Neuf fois huit, soixante-douze. Neuf fois trois, vingt-sept. Neuf fois six, cinquante-quatre. À chaque fois, la somme des chiffres fait bien neuf.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "doigts · × 10 moins 1 fois",
+    "somme des chiffres = 9",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens les trois astuces : les doigts, fois dix moins une fois, et la somme des chiffres qui fait neuf. Prochaine vidéo : multiplier par dix, cent et mille. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Table de 9 : 3 astuces magiques",
+   "9 × 7 avec tes doigts !",
+   "La table de 9 en 2 minutes"
+  ],
+  "description": "La table de 9 cache des astuces magiques ! Dans cette vidéo : l'astuce des doigts, le calcul « × 10 moins une fois », la somme des chiffres qui fait toujours 9, et l'effet miroir de la table (18 ↔ 81). Tu verras aussi le piège à éviter avec la somme des chiffres. Exercice corrigé à la fin.\n\nNiveau : CE2 – 6e.\n\nVidéo n° 29 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "La table de 9 avec tes doigts 🖐️🪄 Vidéo 29/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#primaire",
+   "#tablede9",
+   "#astuce",
+   "#multiplication"
+  ],
+  "miniature": "9 × 7 AVEC TES DOIGTS",
+  "commentaire": "9 × 8, 9 × 3, 9 × 6 : ton score ? 👇"
+ }
+}

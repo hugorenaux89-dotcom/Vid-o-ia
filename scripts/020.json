@@ -1,0 +1,143 @@
+{
+ "numero": 20,
+ "titre": "Poser une soustraction avec retenue",
+ "niveau": "Niveau : CE1 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}532 − 178",
+    "2 − 8 : impossible ?"
+   ],
+   "voix": "Cinq cent trente-deux moins cent soixante-dix-huit. Dès la première colonne, deux moins huit, ça semble impossible. Voici la méthode pour s'en sortir à chaque fois.",
+   "image": "✍️",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu poseras n'importe quelle",
+    "{v}soustraction avec retenue"
+   ],
+   "voix": "À la fin de cette vidéo, tu poseras n'importe quelle soustraction avec des retenues, sans te tromper.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "{b}le grand nombre en haut",
+    "chiffres bien alignés",
+    "on commence par la {b}droite"
+   ],
+   "voix": "La règle d'or : le plus grand nombre en haut, les chiffres bien alignés, et on commence toujours par la droite, par les unités.",
+   "image": "📐",
+   "chapitre": "La règle d'or"
+  },
+  {
+   "ecran": [
+    "Unités : 2 − 8 impossible",
+    "→ {o}12{/} − 8 = {v}4",
+    "retenue {o}1{/} en bas, aux dizaines"
+   ],
+   "voix": "Unités : deux moins huit, impossible. On ajoute dix en haut : douze moins huit, quatre. Pour compenser, on ajoute une retenue de un en bas, dans la colonne des dizaines.",
+   "image": "🥇",
+   "chapitre": "Pas à pas"
+  },
+  {
+   "ecran": [
+    "Dizaines : 7 + {o}1{/} = 8",
+    "3 − 8 impossible → {o}13{/} − 8 = {v}5",
+    "retenue {o}1{/} aux centaines"
+   ],
+   "voix": "Dizaines : en bas, sept plus la retenue, huit. Trois moins huit, impossible. On ajoute dix en haut : treize moins huit, cinq. Et on pose une retenue de un aux centaines.",
+   "image": "🥈"
+  },
+  {
+   "ecran": [
+    "Centaines : 1 + {o}1{/} = 2",
+    "5 − 2 = {v}3",
+    "{v}532 − 178 = 354"
+   ],
+   "voix": "Centaines : en bas, un plus la retenue, deux. Cinq moins deux, trois. Résultat : trois cent cinquante-quatre.",
+   "image": "🥉"
+  },
+  {
+   "ecran": [
+    "+ {b}10 unités{/} en haut",
+    "+ {b}1 dizaine{/} en bas",
+    "{v}l'écart ne change pas !"
+   ],
+   "voix": "Pourquoi ça marche ? On a ajouté dix unités en haut et une dizaine en bas, donc la même quantité aux deux nombres. Et quand on ajoute la même chose aux deux nombres, l'écart entre eux ne change pas.",
+   "image": "⚖️",
+   "chapitre": "Pourquoi ça marche ?"
+  },
+  {
+   "ecran": [
+    "{r}Piège : faire 8 − 2",
+    "{r}au lieu de 2 − 8",
+    "{r}532 − 178 = 446 ?  ✗"
+   ],
+   "voix": "Le piège classique : inverser les chiffres quand celui du haut est plus petit. Huit moins deux, sept moins trois… On trouve quatre cent quarante-six, ce qui est faux. On fait toujours le chiffre du haut moins celui du bas.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "Vérifie : 354 + 178",
+    "{v}= 532 ✓"
+   ],
+   "voix": "Vérifie toujours avec une addition : trois cent cinquante-quatre plus cent soixante-dix-huit égale bien cinq cent trente-deux.",
+   "image": "🔍",
+   "chapitre": "Vérifier"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}805 − 267",
+    "(attention au zéro !)",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Pose huit cent cinq moins deux cent soixante-sept. Attention au zéro ! Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "{v}805 − 267 = 538",
+    "Vérif : 538 + 267 = 805 ✓"
+   ],
+   "voix": "Correction : cinq cent trente-huit. Et la vérification : cinq cent trente-huit plus deux cent soixante-sept, huit cent cinq.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "Impossible ? + 10 en haut,",
+    "+ 1 en bas à gauche",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : quand c'est impossible, on ajoute dix en haut, et une retenue de un en bas dans la colonne suivante. Prochaine vidéo : la soustraction par la méthode du cassage. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Poser une soustraction avec retenue",
+   "2 − 8 impossible ? La méthode",
+   "Soustraction posée sans erreur"
+  ],
+  "description": "Comment poser une soustraction avec retenue ? Quand le chiffre du haut est trop petit, on ajoute 10 en haut et une retenue de 1 en bas dans la colonne suivante. Tu comprends aussi POURQUOI ça marche (l'écart ne change pas), le piège de l'inversion des chiffres, et comment vérifier avec une addition. Exercice corrigé à la fin.\n\nNiveau : CE1 – 6e.\n\nVidéo n° 20 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "2 − 8 impossible ? Voici l'astuce ✍️ Vidéo 20/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#primaire",
+   "#CE2",
+   "#soustraction",
+   "#retenue"
+  ],
+  "miniature": "2 − 8 = ?",
+  "commentaire": "Combien font 805 − 267 ? 👇"
+ }
+}

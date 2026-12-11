@@ -1,0 +1,135 @@
+{
+ "numero": 27,
+ "titre": "La multiplication : une addition répétée",
+ "niveau": "Niveau : CE1 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}6 boîtes de 4 œufs",
+    "4 + 4 + 4 + 4 + 4 + 4 = ?"
+   ],
+   "voix": "Six boîtes de quatre œufs. Tu peux calculer quatre plus quatre plus quatre plus quatre plus quatre plus quatre. C'est long ! Heureusement, il existe un raccourci : la multiplication.",
+   "image": "🥚",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu comprendras vraiment",
+    "{v}ce qu'est une multiplication"
+   ],
+   "voix": "À la fin de cette vidéo, tu comprendras vraiment ce qu'est une multiplication, et le vocabulaire qui va avec.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "4 + 4 + 4 + 4 + 4 + 4",
+    "= {b}6 fois 4",
+    "= {v}6 × 4 = 24"
+   ],
+   "voix": "Multiplier, c'est additionner plusieurs fois le même nombre. Quatre ajouté six fois, c'est six fois quatre. On écrit six, le signe fois, quatre. Et ça fait vingt-quatre œufs.",
+   "image": "➕",
+   "chapitre": "L'idée"
+  },
+  {
+   "ecran": [
+    "{b}6{/} × {b}4{/} = {v}24",
+    "6 et 4 : les {b}facteurs",
+    "24 : le {v}produit"
+   ],
+   "voix": "Dans six fois quatre égale vingt-quatre, les nombres qu'on multiplie s'appellent les facteurs. Le résultat s'appelle le produit. Le produit de six par quatre est vingt-quatre.",
+   "image": "🏷️",
+   "chapitre": "Le vocabulaire"
+  },
+  {
+   "ecran": [
+    "Une tablette de chocolat :",
+    "{b}3 rangées{/} de {b}5 carrés",
+    "{v}3 × 5 = 15 carrés"
+   ],
+   "voix": "On peut aussi voir une multiplication comme un rectangle. Une tablette de chocolat a trois rangées de cinq carrés. Trois fois cinq, quinze carrés. Pas besoin de les compter un par un !",
+   "image": "🍫",
+   "chapitre": "En rectangle"
+  },
+  {
+   "ecran": [
+    "{b}3 × 5 = 5 × 3 = 15",
+    "{v}tourne la tablette !"
+   ],
+   "voix": "Et si on tourne la tablette ? On a cinq rangées de trois carrés. Cinq fois trois, toujours quinze. Dans une multiplication, l'ordre ne compte pas.",
+   "image": "🔄",
+   "chapitre": "L'ordre ne compte pas"
+  },
+  {
+   "ecran": [
+    "Les mots qui annoncent ×",
+    "{o}fois · chacun · par paquets de",
+    "{o}le double · le triple"
+   ],
+   "voix": "Dans un problème, certains mots annoncent une multiplication : fois, chacun, par paquets de, le double, le triple. Le double, c'est fois deux, et le triple, fois trois.",
+   "image": "🔎",
+   "chapitre": "Les mots-clés"
+  },
+  {
+   "ecran": [
+    "{r}6 × 4 ≠ 6 + 4",
+    "6 + 4 = 10",
+    "{v}6 × 4 = 24"
+   ],
+   "voix": "Le piège classique : confondre fois et plus. Six plus quatre égale dix, mais six fois quatre égale vingt-quatre. Fois, c'est répéter, pas ajouter une seule fois.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}7 sacs de 5 billes",
+    "{o}Combien de billes en tout ?",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Sept sacs contiennent chacun cinq billes. Combien de billes y a-t-il en tout ? Écris la multiplication. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "{v}7 × 5 = 35",
+    "5, 10, 15, 20, 25, 30, 35"
+   ],
+   "voix": "Correction : sept fois cinq égale trente-cinq. On peut vérifier en comptant de cinq en cinq : cinq, dix, quinze, vingt, vingt-cinq, trente, trente-cinq.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "× = addition répétée",
+    "facteurs → produit",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : multiplier, c'est additionner plusieurs fois le même nombre. Les nombres sont les facteurs, le résultat le produit. Prochaine vidéo : apprendre les tables de multiplication facilement. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "La multiplication expliquée simplement",
+   "Multiplier = additionner plusieurs fois",
+   "Facteurs et produit : le vocabulaire"
+  ],
+  "description": "Qu'est-ce qu'une multiplication ? Une addition répétée ! Dans cette vidéo : le sens de la multiplication avec des œufs et une tablette de chocolat, le vocabulaire (facteurs, produit), pourquoi l'ordre ne compte pas, les mots qui annoncent une multiplication et le piège « fois » / « plus ». Exercice corrigé à la fin.\n\nNiveau : CE1 – 6e.\n\nVidéo n° 27 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "La multiplication, c'est quoi vraiment ? 🍫 Vidéo 27/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#primaire",
+   "#CE1",
+   "#multiplication",
+   "#comprendre"
+  ],
+  "miniature": "6 × 4 OU 6 + 4 ?",
+  "commentaire": "7 sacs de 5 billes : combien en tout ? 👇"
+ }
+}

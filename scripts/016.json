@@ -1,0 +1,134 @@
+{
+ "numero": 16,
+ "titre": "Vérifier une addition par l'estimation",
+ "niveau": "Niveau : CE2 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}2 487 + 3 619 = 5 106 ?",
+    "Vrai ou faux ?"
+   ],
+   "voix": "Ton camarade a trouvé que deux mille quatre cent quatre-vingt-sept plus trois mille six cent dix-neuf font cinq mille cent six. Sans refaire le calcul, tu peux savoir en trois secondes s'il s'est trompé.",
+   "image": "🧐",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu repéreras une erreur",
+    "{v}en 3 secondes"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras vérifier n'importe quelle addition grâce à l'estimation, sans tout recalculer.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "Estimer =",
+    "calculer avec des {b}nombres arrondis",
+    "pour avoir un {b}ordre de grandeur"
+   ],
+   "voix": "Estimer, c'est faire le calcul avec des nombres arrondis, plus simples. On n'obtient pas le résultat exact, mais un ordre de grandeur : une valeur proche du vrai résultat. Comme quand tu dis qu'un trajet dure environ une heure.",
+   "image": "🔭",
+   "chapitre": "Estimer, c'est quoi ?"
+  },
+  {
+   "ecran": [
+    "2 487 ≈ {b}2 500",
+    "3 619 ≈ {b}3 600",
+    "{v}2 500 + 3 600 = 6 100"
+   ],
+   "voix": "Arrondissons. Deux mille quatre cent quatre-vingt-sept, c'est environ deux mille cinq cents. Trois mille six cent dix-neuf, environ trois mille six cents. Deux mille cinq cents plus trois mille six cents : six mille cent.",
+   "image": "🔍",
+   "chapitre": "La méthode"
+  },
+  {
+   "ecran": [
+    "Estimation : {v}≈ 6 100",
+    "Résultat proposé : {r}5 106",
+    "{r}trop loin → erreur !"
+   ],
+   "voix": "Le résultat devrait donc être proche de six mille cent. Or ton camarade a trouvé cinq mille cent six : c'est mille de moins ! Il y a forcément une erreur, sûrement une retenue oubliée dans les milliers.",
+   "image": "🚨"
+  },
+  {
+   "ecran": [
+    "Le bon résultat :",
+    "{v}2 487 + 3 619 = 6 106",
+    "6 106 ≈ 6 100 ✓"
+   ],
+   "voix": "Le vrai résultat est six mille cent six. Cette fois, il est très proche de notre estimation : c'est cohérent.",
+   "image": "✅"
+  },
+  {
+   "ecran": [
+    "Arrondis au rang le plus utile",
+    "à la centaine → {b}assez précis",
+    "au millier → {b}plus rapide"
+   ],
+   "voix": "Astuce : choisis bien ton arrondi. À la centaine, l'estimation est précise. Au millier, elle est plus rapide, mais plus grossière. Pour vérifier une addition, la centaine est souvent le bon choix.",
+   "image": "🎚️",
+   "chapitre": "Bien choisir l'arrondi"
+  },
+  {
+   "ecran": [
+    "{r}Estimation proche ≠ calcul juste",
+    "6 105 ≈ 6 100 aussi…",
+    "{v}l'estimation repère les grosses erreurs"
+   ],
+   "voix": "Attention au piège : si le résultat est proche de l'estimation, ça ne prouve pas qu'il est exact ! Six mille cent cinq serait aussi proche, et pourtant faux. L'estimation repère les grosses erreurs, pas les petites.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}4 812 + 1 297 = 5 109 ?",
+    "{o}Vrai ou faux ? Estime !",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Quatre mille huit cent douze plus mille deux cent quatre-vingt-dix-sept égale cinq mille cent neuf. Vrai ou faux ? Estime, puis mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "4 800 + 1 300 = {b}6 100",
+    "{r}5 109 est trop loin → faux",
+    "{v}Le bon résultat : 6 109"
+   ],
+   "voix": "Correction : quatre mille huit cents plus mille trois cents, environ six mille cent. Cinq mille cent neuf est trop loin : c'est faux. Le bon résultat est six mille cent neuf.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "Arrondis · calcule · compare",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : arrondis, calcule l'estimation, puis compare avec ton résultat. Prochaine vidéo : bien lire l'énoncé d'un problème d'addition. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Vérifier une addition en 3 secondes",
+   "L'estimation : repère les erreurs",
+   "2 487 + 3 619 = 5 106 ? Vrai ou faux"
+  ],
+  "description": "Comment savoir si une addition est fausse sans refaire tout le calcul ? Grâce à l'estimation ! On arrondit les nombres, on calcule un ordre de grandeur, puis on compare. Tu apprends aussi à choisir le bon arrondi et pourquoi une estimation proche ne prouve pas qu'un calcul est juste. Exercice corrigé à la fin.\n\nNiveau : CE2 – 6e.\n\nVidéo n° 16 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "Repère une erreur de calcul en 3 secondes 🔍 Vidéo 16/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CE2",
+   "#6eme",
+   "#estimation",
+   "#calculmental"
+  ],
+  "miniature": "VRAI OU FAUX ?",
+  "commentaire": "4 812 + 1 297 = 5 109 : vrai ou faux ? 👇"
+ }
+}
