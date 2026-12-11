@@ -1,0 +1,137 @@
+{
+ "title": "SPORTS",
+ "logo": "🏐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏐",
+   "🏀",
+   "🏈",
+   "🎾",
+   "🏓"
+  ]
+ },
+ "accroche_screen": "10 SPORTS\nEN EMOJIS !",
+ "accroche_voice": "Dix sports cachés dans les émojis. Échauffe-toi bien !",
+ "default_qtext": "QUEL\nSPORT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🤽🏊"
+   },
+   "short": "Water-polo",
+   "big": "LE\nWATER-POLO",
+   "voice_r": "C'est le water-polo ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⚾🧢"
+   },
+   "short": "Baseball",
+   "big": "LE BASEBALL",
+   "voice_r": "C'est le baseball !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏈🇺🇸"
+   },
+   "short": "Football",
+   "big": "FOOT\nAMÉRICAIN",
+   "voice_r": "C'est le football américain ! Bien joué !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎱🟢"
+   },
+   "short": "Billard",
+   "big": "LE BILLARD",
+   "voice_r": "C'est le billard !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎳🎳"
+   },
+   "short": "Bowling",
+   "big": "LE BOWLING",
+   "voice_r": "C'est le bowling !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⚪🔴"
+   },
+   "short": "Pétanque",
+   "big": "LA\nPÉTANQUE",
+   "voice_r": "C'est la pétanque, avec ses boules !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏸🪶"
+   },
+   "short": "Badminton",
+   "big": "LE\nBADMINTON",
+   "voice_r": "C'est le badminton !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🤾🥅"
+   },
+   "short": "Handball",
+   "big": "LE HANDBALL",
+   "voice_r": "C'est le handball !",
+   "voice_q": "Concentre-toi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥏🐕"
+   },
+   "short": "Frisbee",
+   "big": "LE FRISBEE",
+   "voice_r": "C'est le frisbee !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎯🍺"
+   },
+   "short": "Fléchettes",
+   "big": "LES\nFLÉCHETTES",
+   "voice_r": "Ce sont les fléchettes !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

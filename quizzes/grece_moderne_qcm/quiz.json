@@ -1,0 +1,221 @@
+{
+ "title": "GRÈCE",
+ "logo": "🇬🇷",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇬🇷",
+   "🏛️",
+   "🫒",
+   "⛵",
+   "☀️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LA GRÈCE !",
+ "accroche_voice": "Dix questions sur la Grèce d'aujourd'hui. Kalimera, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍯",
+    "prompt": "Quel yaourt épais est une spécialité grecque, souvent servi avec du miel ?",
+    "options": [
+     "Le yaourt grec",
+     "Le yaourt bulgare",
+     "Le skyr",
+     "Le kéfir"
+    ],
+    "answer": 0
+   },
+   "short": "Yaourt grec",
+   "big": "A. LE YAOURT GREC",
+   "voice_q": "Quel yaourt épais est une spécialité grecque, souvent servi avec du miel ?",
+   "voice_r": "C'est le yaourt grec ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🫒",
+    "prompt": "Quel arbre est très présent en Grèce et donne une huile célèbre ?",
+    "options": [
+     "L'olivier",
+     "Le sapin",
+     "Le bouleau",
+     "Le baobab"
+    ],
+    "answer": 0
+   },
+   "short": "Olivier",
+   "big": "A. L'OLIVIER",
+   "voice_q": "Quel arbre est très présent en Grèce et donne une huile célèbre ?",
+   "voice_r": "C'est l'olivier !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥗",
+    "prompt": "Quel fromage blanc et salé met-on dans la salade grecque ?",
+    "options": [
+     "La feta",
+     "Le camembert",
+     "Le comté",
+     "La mozzarella"
+    ],
+    "answer": 0
+   },
+   "short": "Feta",
+   "big": "A. LA FETA",
+   "voice_q": "Quel fromage blanc et salé met-on dans la salade grecque ?",
+   "voice_r": "C'est la feta ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏝️",
+    "prompt": "Quelle île grecque est célèbre pour ses maisons blanches aux toits bleus ?",
+    "options": [
+     "Santorin",
+     "La Sicile",
+     "Malte",
+     "Majorque"
+    ],
+    "answer": 0
+   },
+   "short": "Santorin",
+   "big": "A. SANTORIN",
+   "voice_q": "Quelle île grecque est célèbre pour ses maisons blanches aux toits bleus ?",
+   "voice_r": "C'est Santorin !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇷",
+    "prompt": "Quelles sont les couleurs du drapeau grec ?",
+    "options": [
+     "Bleu et blanc",
+     "Rouge et vert",
+     "Jaune et noir",
+     "Orange et violet"
+    ],
+    "answer": 0
+   },
+   "short": "Bleu et blanc",
+   "big": "A. BLEU ET BLANC",
+   "voice_q": "Quelles sont les couleurs du drapeau grec ?",
+   "voice_r": "Bleu et blanc !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥙",
+    "prompt": "Quel sandwich grec contient de la viande grillée et de la sauce tzatziki ?",
+    "options": [
+     "Le gyros",
+     "Le hot-dog",
+     "Le croque-monsieur",
+     "Le burrito"
+    ],
+    "answer": 0
+   },
+   "short": "Gyros",
+   "big": "A. LE GYROS",
+   "voice_q": "Quel sandwich grec contient de la viande grillée et de la sauce tzatziki ?",
+   "voice_r": "C'est le gyros ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏃",
+    "prompt": "Dans quel pays ont eu lieu les premiers Jeux olympiques modernes en 1896 ?",
+    "options": [
+     "La Grèce",
+     "La France",
+     "Les États-Unis",
+     "L'Angleterre"
+    ],
+    "answer": 0
+   },
+   "short": "La Grèce",
+   "big": "A. LA GRÈCE",
+   "voice_q": "Dans quel pays ont eu lieu les premiers Jeux olympiques modernes en 1896 ?",
+   "voice_r": "En Grèce, à Athènes !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔤",
+    "prompt": "Quelle est la première lettre de l'alphabet grec ?",
+    "options": [
+     "Alpha",
+     "Oméga",
+     "Bêta",
+     "Delta"
+    ],
+    "answer": 0
+   },
+   "short": "Alpha",
+   "big": "A. ALPHA",
+   "voice_q": "Quelle est la première lettre de l'alphabet grec ?",
+   "voice_r": "C'est alpha !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🫓",
+    "prompt": "Comment s'appelle le pain plat et rond utilisé pour le gyros ?",
+    "options": [
+     "La pita",
+     "La baguette",
+     "Le croissant",
+     "La brioche"
+    ],
+    "answer": 0
+   },
+   "short": "Pita",
+   "big": "A. LA PITA",
+   "voice_q": "Comment s'appelle le pain plat et rond utilisé pour le gyros ?",
+   "voice_r": "C'est la pita !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💃",
+    "prompt": "Quelle danse grecque célèbre se danse en ligne en se tenant par les épaules ?",
+    "options": [
+     "Le sirtaki",
+     "La salsa",
+     "Le tango",
+     "La polka"
+    ],
+    "answer": 0
+   },
+   "short": "Sirtaki",
+   "big": "A. LE SIRTAKI",
+   "voice_q": "Quelle danse grecque célèbre se danse en ligne en se tenant par les épaules ?",
+   "voice_r": "C'est le sirtaki !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

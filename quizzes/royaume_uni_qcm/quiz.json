@@ -1,0 +1,221 @@
+{
+ "title": "ROYAUME-UNI",
+ "logo": "🇬🇧",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇬🇧",
+   "☕",
+   "🚌",
+   "💂",
+   "🏰"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LE ROYAUME-UNI !",
+ "accroche_voice": "Dix questions sur le Royaume-Uni. Let's go, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚌",
+    "prompt": "De quelle couleur sont les célèbres bus à étage de Londres ?",
+    "options": [
+     "Rouges",
+     "Jaunes",
+     "Verts",
+     "Bleus"
+    ],
+    "answer": 0
+   },
+   "short": "Rouges",
+   "big": "A. ROUGES",
+   "voice_q": "De quelle couleur sont les célèbres bus à étage de Londres ?",
+   "voice_r": "Ils sont rouges ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💂",
+    "prompt": "Quel chapeau noir et très haut portent les gardes devant Buckingham ?",
+    "options": [
+     "Le bonnet en poil d'ours",
+     "Le béret",
+     "Le sombrero",
+     "La casquette"
+    ],
+    "answer": 0
+   },
+   "short": "Bonnet en poil",
+   "big": "A. LE BONNET EN POIL D'OURS",
+   "voice_q": "Quel chapeau noir et très haut portent les gardes devant Buckingham ?",
+   "voice_r": "Un grand bonnet en poil d'ours !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☕",
+    "prompt": "Quelle boisson chaude les Britanniques boivent-ils souvent à cinq heures ?",
+    "options": [
+     "Le thé",
+     "Le chocolat",
+     "Le café",
+     "La soupe"
+    ],
+    "answer": 0
+   },
+   "short": "Le thé",
+   "big": "A. LE THÉ",
+   "voice_q": "Quelle boisson chaude les Britanniques boivent-ils souvent à cinq heures ?",
+   "voice_r": "C'est le thé de cinq heures ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+    "prompt": "Quel pays du Royaume-Uni est célèbre pour ses kilts et ses cornemuses ?",
+    "options": [
+     "L'Écosse",
+     "Le pays de Galles",
+     "L'Angleterre",
+     "L'Irlande du Nord"
+    ],
+    "answer": 0
+   },
+   "short": "Écosse",
+   "big": "A. L'ÉCOSSE",
+   "voice_q": "Quel pays du Royaume-Uni est célèbre pour ses kilts et ses cornemuses ?",
+   "voice_r": "C'est l'Écosse !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐉",
+    "prompt": "Quel animal figure sur le drapeau du pays de Galles ?",
+    "options": [
+     "Un dragon rouge",
+     "Un lion",
+     "Un aigle",
+     "Une licorne"
+    ],
+    "answer": 0
+   },
+   "short": "Dragon rouge",
+   "big": "A. UN DRAGON ROUGE",
+   "voice_q": "Quel animal figure sur le drapeau du pays de Galles ?",
+   "voice_r": "Un dragon rouge !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚇",
+    "prompt": "Comment surnomme-t-on le métro de Londres ?",
+    "options": [
+     "Le Tube",
+     "Le Rail",
+     "Le Train",
+     "La Ligne"
+    ],
+    "answer": 0
+   },
+   "short": "Le Tube",
+   "big": "A. LE TUBE",
+   "voice_q": "Comment surnomme-t-on le métro de Londres ?",
+   "voice_r": "On l'appelle le Tube ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Quel tunnel relie la France à l'Angleterre sous la mer ?",
+    "options": [
+     "Le tunnel sous la Manche",
+     "Le tunnel du Mont-Blanc",
+     "Le tunnel du Gothard",
+     "Le tunnel de Fréjus"
+    ],
+    "answer": 0
+   },
+   "short": "Tunnel sous la",
+   "big": "A. LE TUNNEL SOUS LA MANCHE",
+   "voice_q": "Quel tunnel relie la France à l'Angleterre sous la mer ?",
+   "voice_r": "C'est le tunnel sous la Manche !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪨",
+    "prompt": "Quel mystérieux cercle de pierres géantes se trouve en Angleterre ?",
+    "options": [
+     "Stonehenge",
+     "Carnac",
+     "Uluru",
+     "Les pyramides"
+    ],
+    "answer": 0
+   },
+   "short": "Stonehenge",
+   "big": "A. STONEHENGE",
+   "voice_q": "Quel mystérieux cercle de pierres géantes se trouve en Angleterre ?",
+   "voice_r": "C'est Stonehenge !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎡",
+    "prompt": "Comment s'appelle la grande roue au bord de la Tamise à Londres ?",
+    "options": [
+     "Le London Eye",
+     "La Grande Roue de Vienne",
+     "Le Ferris",
+     "La Roue de Paris"
+    ],
+    "answer": 0
+   },
+   "short": "London Eye",
+   "big": "A. LE LONDON EYE",
+   "voice_q": "Comment s'appelle la grande roue au bord de la Tamise à Londres ?",
+   "voice_r": "C'est le London Eye !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐟",
+    "prompt": "Quel fleuve traverse Londres ?",
+    "options": [
+     "La Tamise",
+     "La Seine",
+     "Le Rhin",
+     "Le Danube"
+    ],
+    "answer": 0
+   },
+   "short": "La Tamise",
+   "big": "A. LA TAMISE",
+   "voice_q": "Quel fleuve traverse Londres ?",
+   "voice_r": "C'est la Tamise !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

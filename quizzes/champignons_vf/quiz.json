@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🍄",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🍄",
+   "🌲",
+   "🍂",
+   "🧺",
+   "🌧️"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES CHAMPIGNONS !",
+ "accroche_voice": "Vrai ou faux, spécial champignons. Prends ton panier !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍄",
+    "text": "Le champignon qu'on cueille n'est qu'une petite partie de l'organisme.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le champignon qu'on cueille n'est qu'une petite partie de l'organisme.",
+   "voice_r": "Vrai ! Le reste vit sous terre, en filaments !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "☀️",
+    "text": "Les champignons ont besoin de soleil pour pousser.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les champignons ont besoin de soleil pour pousser.",
+   "voice_r": "Faux ! Ils n'ont pas de chlorophylle et poussent souvent à l'ombre !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐌",
+    "text": "Les limaces aiment manger des champignons.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les limaces aiment manger des champignons.",
+   "voice_r": "Vrai ! Elles en raffolent dans les sous-bois !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧊",
+    "text": "Les champignons frais se conservent mieux dans un sac en plastique fermé.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les champignons frais se conservent mieux dans un sac en plastique fermé.",
+   "voice_r": "Faux ! Mieux vaut un sac en papier, sinon ils pourrissent !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧀",
+    "text": "Certains fromages contiennent des champignons.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certains fromages contiennent des champignons.",
+   "voice_r": "Vrai ! Comme les moisissures bleues du roquefort !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌲",
+    "text": "Le plus grand être vivant connu est un champignon souterrain.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le plus grand être vivant connu est un champignon souterrain.",
+   "voice_r": "Vrai ! Il s'étend sur des kilomètres sous une forêt américaine !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⚠️",
+    "text": "On peut manger tous les champignons qu'on trouve en forêt.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "On peut manger tous les champignons qu'on trouve en forêt.",
+   "voice_r": "Faux ! Certains sont mortels, il faut les faire vérifier !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💡",
+    "text": "Certains champignons brillent dans le noir.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certains champignons brillent dans le noir.",
+   "voice_r": "Vrai ! Ils sont bioluminescents !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌧️",
+    "text": "Les champignons poussent souvent après la pluie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les champignons poussent souvent après la pluie.",
+   "voice_r": "Vrai ! Ils aiment l'humidité !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐷",
+    "text": "On utilise parfois des cochons pour chercher les truffes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On utilise parfois des cochons pour chercher les truffes.",
+   "voice_r": "Vrai ! Leur flair est excellent, comme celui des chiens !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
