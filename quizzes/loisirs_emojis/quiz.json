@@ -1,0 +1,137 @@
+{
+ "title": "LOISIRS",
+ "logo": "🎨",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎨",
+   "🎣",
+   "🧩",
+   "📚",
+   "🎸"
+  ]
+ },
+ "accroche_screen": "10 LOISIRS\nEN EMOJIS !",
+ "accroche_voice": "Dix loisirs et passe-temps cachés dans les émojis. Trouve ta passion !",
+ "default_qtext": "QUEL\nLOISIR ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎣🐟"
+   },
+   "short": "Pêche",
+   "big": "LA PÊCHE",
+   "voice_r": "C'est la pêche ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧶🪡"
+   },
+   "short": "Tricot",
+   "big": "LE TRICOT",
+   "voice_r": "C'est le tricot !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📷🌄"
+   },
+   "short": "Photographie",
+   "big": "LA PHOTO",
+   "voice_r": "C'est la photographie ! Bien joué !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏕️🔥"
+   },
+   "short": "Camping",
+   "big": "LE CAMPING",
+   "voice_r": "C'est le camping !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎤🎶"
+   },
+   "short": "Karaoké",
+   "big": "LE KARAOKÉ",
+   "voice_r": "C'est le karaoké !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌱🪴"
+   },
+   "short": "Jardinage",
+   "big": "LE\nJARDINAGE",
+   "voice_r": "C'est le jardinage ! Bravo !",
+   "voice_q": "Le suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧩🖼️"
+   },
+   "short": "Puzzle",
+   "big": "LE PUZZLE",
+   "voice_r": "C'est le puzzle !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥾⛰️"
+   },
+   "short": "Randonnée",
+   "big": "LA\nRANDONNÉE",
+   "voice_r": "C'est la randonnée !",
+   "voice_q": "Concentre-toi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍳👨‍🍳"
+   },
+   "short": "Cuisine",
+   "big": "LA CUISINE",
+   "voice_r": "C'est la cuisine !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔭🌌"
+   },
+   "short": "Astronomie",
+   "big": "L'ASTRONOMIE",
+   "voice_r": "C'est l'astronomie, pour observer les étoiles !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

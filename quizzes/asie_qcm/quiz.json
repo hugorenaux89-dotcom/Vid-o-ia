@@ -1,0 +1,221 @@
+{
+ "title": "ASIE",
+ "logo": "🌏",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌏",
+   "🏯",
+   "🐼",
+   "🍜",
+   "🎋"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR L'ASIE !",
+ "accroche_voice": "Dix questions sur l'Asie, le plus grand continent. C'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦢",
+    "prompt": "Comment s'appelle l'art japonais de plier du papier ?",
+    "options": [
+     "L'origami",
+     "Le judo",
+     "Le karaoké",
+     "Le manga"
+    ],
+    "answer": 0
+   },
+   "short": "Origami",
+   "big": "A. L'ORIGAMI",
+   "voice_q": "Comment s'appelle l'art japonais de plier du papier ?",
+   "voice_r": "C'est l'origami ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥢",
+    "prompt": "Avec quoi mange-t-on traditionnellement en Chine ?",
+    "options": [
+     "Des baguettes",
+     "Une fourchette",
+     "Une louche",
+     "Les mains seulement"
+    ],
+    "answer": 0
+   },
+   "short": "Baguettes",
+   "big": "A. DES BAGUETTES",
+   "voice_q": "Avec quoi mange-t-on traditionnellement en Chine ?",
+   "voice_r": "Avec des baguettes !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐘",
+    "prompt": "Quel animal est un symbole de la Thaïlande ?",
+    "options": [
+     "L'éléphant",
+     "Le kangourou",
+     "L'ours polaire",
+     "Le lama"
+    ],
+    "answer": 0
+   },
+   "short": "Éléphant",
+   "big": "A. L'ÉLÉPHANT",
+   "voice_q": "Quel animal est un symbole de la Thaïlande ?",
+   "voice_r": "C'est l'éléphant ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎬",
+    "prompt": "Comment s'appelle le cinéma populaire de l'Inde ?",
+    "options": [
+     "Bollywood",
+     "Hollywood",
+     "Nollywood",
+     "Cinécittà"
+    ],
+    "answer": 0
+   },
+   "short": "Bollywood",
+   "big": "A. BOLLYWOOD",
+   "voice_q": "Comment s'appelle le cinéma populaire de l'Inde ?",
+   "voice_r": "C'est Bollywood !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌾",
+    "prompt": "Quelle céréale pousse dans les rizières en terrasses ?",
+    "options": [
+     "Le riz",
+     "Le blé",
+     "Le maïs",
+     "L'orge"
+    ],
+    "answer": 0
+   },
+   "short": "Le riz",
+   "big": "A. LE RIZ",
+   "voice_q": "Quelle céréale pousse dans les rizières en terrasses ?",
+   "voice_r": "C'est le riz !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏮",
+    "prompt": "Quel nouvel an se fête avec des dragons et des lanternes rouges ?",
+    "options": [
+     "Le Nouvel An chinois",
+     "Le Nouvel An russe",
+     "Le Nouvel An grec",
+     "Le Nouvel An inca"
+    ],
+    "answer": 0
+   },
+   "short": "Nouvel An",
+   "big": "A. LE NOUVEL AN CHINOIS",
+   "voice_q": "Quel nouvel an se fête avec des dragons et des lanternes rouges ?",
+   "voice_r": "C'est le Nouvel An chinois ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐎",
+    "prompt": "Quel pays d'Asie est connu pour ses steppes et ses yourtes ?",
+    "options": [
+     "La Mongolie",
+     "Le Japon",
+     "Singapour",
+     "Les Philippines"
+    ],
+    "answer": 0
+   },
+   "short": "Mongolie",
+   "big": "A. LA MONGOLIE",
+   "voice_q": "Quel pays d'Asie est connu pour ses steppes et ses yourtes ?",
+   "voice_r": "C'est la Mongolie !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍵",
+    "prompt": "Quelle boisson chaude est très populaire en Chine et au Japon ?",
+    "options": [
+     "Le thé",
+     "Le café",
+     "Le chocolat",
+     "La soupe"
+    ],
+    "answer": 0
+   },
+   "short": "Le thé",
+   "big": "A. LE THÉ",
+   "voice_q": "Quelle boisson chaude est très populaire en Chine et au Japon ?",
+   "voice_r": "C'est le thé !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧧",
+    "prompt": "Que reçoivent les enfants au Nouvel An chinois ?",
+    "options": [
+     "Des enveloppes rouges",
+     "Des œufs en chocolat",
+     "Des citrouilles",
+     "Des sapins"
+    ],
+    "answer": 0
+   },
+   "short": "Enveloppes",
+   "big": "A. DES ENVELOPPES ROUGES",
+   "voice_q": "Que reçoivent les enfants au Nouvel An chinois ?",
+   "voice_r": "Des enveloppes rouges avec de l'argent !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌶️",
+    "prompt": "Quel pays d'Asie est célèbre pour son kimchi épicé ?",
+    "options": [
+     "La Corée du Sud",
+     "Le Vietnam",
+     "L'Inde",
+     "Le Japon"
+    ],
+    "answer": 0
+   },
+   "short": "Corée du Sud",
+   "big": "A. LA CORÉE DU SUD",
+   "voice_q": "Quel pays d'Asie est célèbre pour son kimchi épicé ?",
+   "voice_r": "C'est la Corée du Sud !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

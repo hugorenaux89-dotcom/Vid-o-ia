@@ -1,0 +1,221 @@
+{
+ "title": "AFRIQUE",
+ "logo": "🌍",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌍",
+   "🦁",
+   "🏜️",
+   "🥁",
+   "🌴"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR L'AFRIQUE !",
+ "accroche_voice": "Dix questions sur le continent africain. En route !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌍",
+    "prompt": "Combien de pays compte l'Afrique, environ ?",
+    "options": [
+     "Vingt",
+     "Cinquante-quatre",
+     "Cent",
+     "Dix"
+    ],
+    "answer": 1
+   },
+   "short": "54",
+   "big": "B. CINQUANTE-QUATRE",
+   "voice_q": "Combien de pays compte l'Afrique, environ ?",
+   "voice_r": "Environ cinquante-quatre pays !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗼",
+    "prompt": "Dans quelle ville d'Égypte se dressait un phare, merveille du monde antique ?",
+    "options": [
+     "Alexandrie",
+     "Le Caire",
+     "Louxor",
+     "Assouan"
+    ],
+    "answer": 0
+   },
+   "short": "Alexandrie",
+   "big": "A. ALEXANDRIE",
+   "voice_q": "Dans quelle ville d'Égypte se dressait un phare, merveille du monde antique ?",
+   "voice_r": "C'est à Alexandrie !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💧",
+    "prompt": "Quelles chutes géantes se trouvent entre la Zambie et le Zimbabwe ?",
+    "options": [
+     "Les chutes Victoria",
+     "Les chutes du Niagara",
+     "Les chutes d'Iguazu",
+     "Les chutes du Rhin"
+    ],
+    "answer": 0
+   },
+   "short": "Victoria",
+   "big": "A. LES CHUTES VICTORIA",
+   "voice_q": "Quelles chutes géantes se trouvent entre la Zambie et le Zimbabwe ?",
+   "voice_r": "Ce sont les chutes Victoria ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏝️",
+    "prompt": "Quelle grande île se trouve à l'est de l'Afrique ?",
+    "options": [
+     "Madagascar",
+     "La Sicile",
+     "Cuba",
+     "L'Islande"
+    ],
+    "answer": 0
+   },
+   "short": "Madagascar",
+   "big": "A. MADAGASCAR",
+   "voice_q": "Quelle grande île se trouve à l'est de l'Afrique ?",
+   "voice_r": "C'est Madagascar !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐒",
+    "prompt": "Quel animal à queue annelée ne vit qu'à Madagascar ?",
+    "options": [
+     "Le lémurien",
+     "Le gorille",
+     "Le koala",
+     "Le panda"
+    ],
+    "answer": 0
+   },
+   "short": "Lémurien",
+   "big": "A. LE LÉMURIEN",
+   "voice_q": "Quel animal à queue annelée ne vit qu'à Madagascar ?",
+   "voice_r": "C'est le lémurien, le maki !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✊",
+    "prompt": "Quel célèbre président sud-africain a lutté contre l'apartheid ?",
+    "options": [
+     "Nelson Mandela",
+     "Martin Luther King",
+     "Gandhi",
+     "Lincoln"
+    ],
+    "answer": 0
+   },
+   "short": "Mandela",
+   "big": "A. NELSON MANDELA",
+   "voice_q": "Quel célèbre président sud-africain a lutté contre l'apartheid ?",
+   "voice_r": "C'est Nelson Mandela ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥁",
+    "prompt": "Quel grand tambour africain se joue avec les mains ?",
+    "options": [
+     "Le djembé",
+     "La batterie",
+     "Le tambourin",
+     "Le xylophone"
+    ],
+    "answer": 0
+   },
+   "short": "Djembé",
+   "big": "A. LE DJEMBÉ",
+   "voice_q": "Quel grand tambour africain se joue avec les mains ?",
+   "voice_r": "C'est le djembé !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Quel lac africain est le plus grand du continent ?",
+    "options": [
+     "Le lac Victoria",
+     "Le lac Léman",
+     "Le lac Titicaca",
+     "Le lac Baïkal"
+    ],
+    "answer": 0
+   },
+   "short": "Lac Victoria",
+   "big": "A. LE LAC VICTORIA",
+   "voice_q": "Quel lac africain est le plus grand du continent ?",
+   "voice_r": "C'est le lac Victoria !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦍",
+    "prompt": "Quel grand singe vit dans les forêts d'Afrique centrale ?",
+    "options": [
+     "Le gorille",
+     "L'orang-outan",
+     "Le gibbon",
+     "Le macaque"
+    ],
+    "answer": 0
+   },
+   "short": "Gorille",
+   "big": "A. LE GORILLE",
+   "voice_q": "Quel grand singe vit dans les forêts d'Afrique centrale ?",
+   "voice_r": "C'est le gorille !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☕",
+    "prompt": "Quel pays d'Afrique est considéré comme le berceau du café ?",
+    "options": [
+     "L'Éthiopie",
+     "Le Maroc",
+     "Le Sénégal",
+     "L'Égypte"
+    ],
+    "answer": 0
+   },
+   "short": "Éthiopie",
+   "big": "A. L'ÉTHIOPIE",
+   "voice_q": "Quel pays d'Afrique est considéré comme le berceau du café ?",
+   "voice_r": "C'est l'Éthiopie !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

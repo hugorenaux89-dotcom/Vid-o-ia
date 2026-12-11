@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏖️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏖️",
+   "☀️",
+   "🌊",
+   "🐚",
+   "🍦"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLA PLAGE !",
+ "accroche_voice": "Vrai ou faux, spécial plage et été. Sors ta serviette !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "☀️",
+    "text": "On peut attraper un coup de soleil même quand il y a des nuages.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On peut attraper un coup de soleil même quand il y a des nuages.",
+   "voice_r": "Vrai ! Les rayons traversent les nuages !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌊",
+    "text": "La marée monte et descend environ deux fois par jour.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La marée monte et descend environ deux fois par jour.",
+   "voice_r": "Vrai ! À cause de la Lune !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏰",
+    "text": "Un château de sable tient mieux avec du sable mouillé.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un château de sable tient mieux avec du sable mouillé.",
+   "voice_r": "Vrai ! L'eau colle les grains entre eux !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏖️",
+    "text": "Le sable est fait de petits morceaux de roche et de coquillages.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le sable est fait de petits morceaux de roche et de coquillages.",
+   "voice_r": "Vrai ! Usés par les vagues pendant très longtemps !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍦",
+    "text": "La glace à l'eau fond plus vite que la glace à la crème.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La glace à l'eau fond plus vite que la glace à la crème.",
+   "voice_r": "Vrai ! La crème la protège un peu !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦀",
+    "text": "Le crabe marche souvent de côté.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le crabe marche souvent de côté.",
+   "voice_r": "Vrai ! C'est sa façon de se déplacer !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧴",
+    "text": "La crème solaire protège aussi quand on est dans l'eau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La crème solaire protège aussi quand on est dans l'eau.",
+   "voice_r": "Vrai ! Mais il faut en remettre souvent !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪼",
+    "text": "Toutes les méduses sont dangereuses pour l'homme.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Toutes les méduses sont dangereuses pour l'homme.",
+   "voice_r": "Faux ! Beaucoup sont inoffensives !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌅",
+    "text": "Le soleil se couche toujours exactement à l'ouest.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le soleil se couche toujours exactement à l'ouest.",
+   "voice_r": "Faux ! Seulement aux équinoxes, au printemps et en automne !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🩴",
+    "text": "Les tongs existaient déjà dans l'Égypte antique.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les tongs existaient déjà dans l'Égypte antique.",
+   "voice_r": "Vrai ! On en a retrouvé de plus de trois mille ans !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
