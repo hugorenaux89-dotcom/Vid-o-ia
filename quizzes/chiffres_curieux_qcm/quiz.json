@@ -58,20 +58,20 @@
   {
    "media": {
     "type": "choices",
-    "emoji": "🎹",
-    "prompt": "Combien de touches a un piano classique ?",
+    "emoji": "🦀",
+    "prompt": "Combien de pattes a un crabe, pinces comprises ?",
     "options": [
-     "Cinquante-deux",
-     "Quatre-vingt-huit",
-     "Cent",
-     "Soixante-quatre"
+     "Six",
+     "Huit",
+     "Dix",
+     "Douze"
     ],
-    "answer": 1
+    "answer": 2
    },
-   "short": "88",
-   "big": "B. QUATRE-VINGT-HUIT",
-   "voice_q": "Combien de touches a un piano classique ?",
-   "voice_r": "Un piano a quatre-vingt-huit touches !",
+   "short": "Dix",
+   "big": "C. DIX",
+   "voice_q": "Combien de pattes a un crabe, pinces comprises ?",
+   "voice_r": "Le crabe a dix pattes, pinces comprises !",
    "source": "",
    "level": "FACILE"
   },
@@ -138,60 +138,60 @@
   {
    "media": {
     "type": "choices",
-    "emoji": "🐙",
-    "prompt": "Combien de cœurs possède une pieuvre ?",
-    "options": [
-     "Un",
-     "Deux",
-     "Trois",
-     "Quatre"
-    ],
-    "answer": 2
-   },
-   "short": "Trois",
-   "big": "C. TROIS",
-   "voice_q": "Combien de cœurs possède une pieuvre ?",
-   "voice_r": "La pieuvre a trois cœurs !",
-   "source": "",
-   "level": "DIFFICILE"
-  },
-  {
-   "media": {
-    "type": "choices",
-    "emoji": "🌈",
-    "prompt": "Combien de couleurs compte-t-on dans un arc-en-ciel ?",
+    "emoji": "🏀",
+    "prompt": "Combien de joueurs y a-t-il dans une équipe de basket sur le terrain ?",
     "options": [
      "Cinq",
      "Six",
      "Sept",
-     "Huit"
+     "Onze"
     ],
-    "answer": 2
+    "answer": 0
    },
-   "short": "Sept",
-   "big": "C. SEPT",
-   "voice_q": "Combien de couleurs compte-t-on dans un arc-en-ciel ?",
-   "voice_r": "On compte sept couleurs !",
+   "short": "Cinq",
+   "big": "A. CINQ",
+   "voice_q": "Combien de joueurs y a-t-il dans une équipe de basket sur le terrain ?",
+   "voice_r": "Il y a cinq joueurs sur le terrain !",
    "source": "",
    "level": "DIFFICILE"
   },
   {
    "media": {
     "type": "choices",
-    "emoji": "♟️",
-    "prompt": "Combien de cases a un échiquier ?",
+    "emoji": "⭐",
+    "prompt": "Combien d'étoiles y a-t-il sur le drapeau européen ?",
     "options": [
-     "Quarante-neuf",
-     "Soixante-quatre",
-     "Cent",
-     "Trente-six"
+     "Dix",
+     "Douze",
+     "Quinze",
+     "Vingt-sept"
     ],
     "answer": 1
    },
-   "short": "64",
-   "big": "B. SOIXANTE-QUATRE",
-   "voice_q": "Combien de cases a un échiquier ?",
-   "voice_r": "Un échiquier a soixante-quatre cases !",
+   "short": "Douze",
+   "big": "B. DOUZE",
+   "voice_q": "Combien d'étoiles y a-t-il sur le drapeau européen ?",
+   "voice_r": "Il y a douze étoiles !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎲",
+    "prompt": "Combien de points y a-t-il en tout sur un dé classique ?",
+    "options": [
+     "Dix-huit",
+     "Vingt et un",
+     "Vingt-quatre",
+     "Trente"
+    ],
+    "answer": 1
+   },
+   "short": "21",
+   "big": "B. VINGT ET UN",
+   "voice_q": "Combien de points y a-t-il en tout sur un dé classique ?",
+   "voice_r": "Il y a vingt et un points en tout !",
    "source": "",
    "level": "EXTREME"
   },
