@@ -1,0 +1,137 @@
+{
+ "title": "CONTES",
+ "logo": "📖",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📖",
+   "🧚",
+   "🏰",
+   "🐺",
+   "👑"
+  ]
+ },
+ "accroche_screen": "10 CONTES\nEN EMOJIS !",
+ "accroche_voice": "Dix contes et histoires cachés dans les émojis. Il était une fois...",
+ "default_qtext": "QUEL\nCONTE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐢🐇🏁"
+   },
+   "short": "Le Lièvre et",
+   "big": "LE LIÈVRE\nET LA TORTUE",
+   "voice_r": "C'est Le Lièvre et la Tortue !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦊🧀🐦"
+   },
+   "short": "Le Corbeau et",
+   "big": "LE CORBEAU\nET LE RENARD",
+   "voice_r": "C'est Le Corbeau et le Renard !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐜🦗❄️"
+   },
+   "short": "La Cigale et",
+   "big": "LA CIGALE\nET LA FOURMI",
+   "voice_r": "C'est La Cigale et la Fourmi !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧜‍♀️🌊👑"
+   },
+   "short": "La Petite",
+   "big": "LA PETITE\nSIRÈNE",
+   "voice_r": "C'est La Petite Sirène !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦆😢🦢"
+   },
+   "short": "Le Vilain",
+   "big": "LE VILAIN\nPETIT CANARD",
+   "voice_r": "C'est Le Vilain Petit Canard !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🫛👸🛏️"
+   },
+   "short": "La Princesse",
+   "big": "LA PRINCESSE\nAU PETIT POIS",
+   "voice_r": "C'est La Princesse au petit pois !",
+   "voice_q": "Le suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧞🪔"
+   },
+   "short": "Aladin et la",
+   "big": "ALADIN",
+   "voice_r": "C'est Aladin et la lampe merveilleuse !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐀🎶🪈"
+   },
+   "short": "Le Joueur de",
+   "big": "LE JOUEUR\nDE FLÛTE",
+   "voice_r": "C'est Le Joueur de flûte de Hamelin !",
+   "voice_q": "Concentre-toi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👑👕❌"
+   },
+   "short": "Les Habits",
+   "big": "LES HABITS\nNEUFS DE\nL'EMPEREUR",
+   "voice_r": "Ce sont Les Habits neufs de l'empereur !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐻🐻🐻👧🥣"
+   },
+   "short": "Boucle d'or et",
+   "big": "BOUCLE D'OR",
+   "voice_r": "C'est Boucle d'or et les trois ours !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

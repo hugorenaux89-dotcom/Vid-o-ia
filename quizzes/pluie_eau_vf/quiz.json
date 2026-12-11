@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "💧",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "💧",
+   "🌧️",
+   "🌊",
+   "🧊",
+   "☁️"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nL'EAU !",
+ "accroche_voice": "Vrai ou faux, tout sur l'eau. Plonge !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "L'eau recouvre environ soixante-dix pour cent de la Terre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'eau recouvre environ soixante-dix pour cent de la Terre.",
+   "voice_r": "Vrai ! Notre planète est bleue !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧊",
+    "text": "La glace flotte sur l'eau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La glace flotte sur l'eau.",
+   "voice_r": "Vrai ! Elle est moins dense que l'eau liquide !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧂",
+    "text": "La plus grande partie de l'eau sur Terre est salée.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La plus grande partie de l'eau sur Terre est salée.",
+   "voice_r": "Vrai ! Presque toute l'eau est dans les océans !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "☁️",
+    "text": "Les nuages sont faits de fumée.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les nuages sont faits de fumée.",
+   "voice_r": "Faux ! Ils sont faits de minuscules gouttes d'eau !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🫗",
+    "text": "L'eau bout à cent degrés au niveau de la mer.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'eau bout à cent degrés au niveau de la mer.",
+   "voice_r": "Vrai ! Cent degrés Celsius !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏔️",
+    "text": "En haute montagne, l'eau bout à une température plus basse.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "En haute montagne, l'eau bout à une température plus basse.",
+   "voice_r": "Vrai ! Car la pression de l'air est plus faible !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💧",
+    "text": "Une goutte de pluie a la forme d'une larme.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Une goutte de pluie a la forme d'une larme.",
+   "voice_r": "Faux ! Elle ressemble plutôt à un petit pain rond !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧍",
+    "text": "Le corps humain est composé d'environ soixante pour cent d'eau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le corps humain est composé d'environ soixante pour cent d'eau.",
+   "voice_r": "Vrai ! Il faut bien boire !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐪",
+    "text": "Un chameau stocke de l'eau dans ses bosses.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Un chameau stocke de l'eau dans ses bosses.",
+   "voice_r": "Faux ! Ses bosses contiennent de la graisse !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌧️",
+    "text": "Il peut pleuvoir des grenouilles.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il peut pleuvoir des grenouilles.",
+   "voice_r": "Vrai ! C'est rare, mais une tornade peut les emporter !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "EUROPE",
+ "logo": "🇪🇺",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇪🇺",
+   "🗺️",
+   "🏛️",
+   "🚆",
+   "🏰"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR L'EUROPE !",
+ "accroche_voice": "Dix questions sur les pays d'Europe. Prêt pour le voyage ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗺️",
+    "prompt": "Quel est le plus grand pays entièrement situé en Europe ?",
+    "options": [
+     "La France",
+     "L'Ukraine",
+     "L'Espagne",
+     "La Pologne"
+    ],
+    "answer": 1
+   },
+   "short": "Ukraine",
+   "big": "B. L'UKRAINE",
+   "voice_q": "Quel est le plus grand pays entièrement situé en Europe ?",
+   "voice_r": "C'est l'Ukraine ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏝️",
+    "prompt": "Quelle île de la Méditerranée est un pays indépendant ?",
+    "options": [
+     "La Corse",
+     "Malte",
+     "La Sicile",
+     "La Sardaigne"
+    ],
+    "answer": 1
+   },
+   "short": "Malte",
+   "big": "B. MALTE",
+   "voice_q": "Quelle île de la Méditerranée est un pays indépendant ?",
+   "voice_r": "C'est l'île de Malte !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌷",
+    "prompt": "Quel pays est célèbre pour ses tulipes et ses moulins ?",
+    "options": [
+     "Les Pays-Bas",
+     "La Grèce",
+     "Le Portugal",
+     "L'Irlande"
+    ],
+    "answer": 0
+   },
+   "short": "Pays-Bas",
+   "big": "A. LES PAYS-BAS",
+   "voice_q": "Quel pays est célèbre pour ses tulipes et ses moulins ?",
+   "voice_r": "Ce sont les Pays-Bas ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Quel pays européen compte des milliers d'îles en mer Égée ?",
+    "options": [
+     "La Grèce",
+     "La Suisse",
+     "L'Autriche",
+     "La Hongrie"
+    ],
+    "answer": 0
+   },
+   "short": "Grèce",
+   "big": "A. LA GRÈCE",
+   "voice_q": "Quel pays européen compte des milliers d'îles en mer Égée ?",
+   "voice_r": "C'est la Grèce !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏔️",
+    "prompt": "Quel pays n'a aucun accès à la mer ?",
+    "options": [
+     "L'Italie",
+     "La Suisse",
+     "La Croatie",
+     "La Norvège"
+    ],
+    "answer": 1
+   },
+   "short": "Suisse",
+   "big": "B. LA SUISSE",
+   "voice_q": "Quel pays n'a aucun accès à la mer ?",
+   "voice_r": "C'est la Suisse !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌌",
+    "prompt": "Dans quel pays peut-on voir des aurores boréales et des fjords ?",
+    "options": [
+     "La Norvège",
+     "Le Portugal",
+     "L'Italie",
+     "La Belgique"
+    ],
+    "answer": 0
+   },
+   "short": "Norvège",
+   "big": "A. LA NORVÈGE",
+   "voice_q": "Dans quel pays peut-on voir des aurores boréales et des fjords ?",
+   "voice_r": "C'est en Norvège ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍀",
+    "prompt": "Quel pays a pour symbole le trèfle ?",
+    "options": [
+     "L'Irlande",
+     "L'Écosse",
+     "Le Danemark",
+     "La Suède"
+    ],
+    "answer": 0
+   },
+   "short": "Irlande",
+   "big": "A. L'IRLANDE",
+   "voice_q": "Quel pays a pour symbole le trèfle ?",
+   "voice_r": "C'est l'Irlande !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌉",
+    "prompt": "Quelle ville est traversée par le Danube et divisée en Buda et Pest ?",
+    "options": [
+     "Vienne",
+     "Budapest",
+     "Prague",
+     "Bratislava"
+    ],
+    "answer": 1
+   },
+   "short": "Budapest",
+   "big": "B. BUDAPEST",
+   "voice_q": "Quelle ville est traversée par le Danube et divisée en Buda et Pest ?",
+   "voice_r": "C'est Budapest, en Hongrie !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💶",
+    "prompt": "Comment s'appelle la monnaie commune de nombreux pays européens ?",
+    "options": [
+     "Le dollar",
+     "L'euro",
+     "La livre",
+     "Le franc"
+    ],
+    "answer": 1
+   },
+   "short": "Euro",
+   "big": "B. L'EURO",
+   "voice_q": "Comment s'appelle la monnaie commune de nombreux pays européens ?",
+   "voice_r": "C'est l'euro !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎡",
+    "prompt": "Dans quelle ville se trouve le grand parc d'attractions du Prater, avec sa grande roue ?",
+    "options": [
+     "Vienne",
+     "Madrid",
+     "Lisbonne",
+     "Oslo"
+    ],
+    "answer": 0
+   },
+   "short": "Vienne",
+   "big": "A. VIENNE",
+   "voice_q": "Dans quelle ville se trouve le grand parc d'attractions du Prater, avec sa grande roue ?",
+   "voice_r": "C'est à Vienne, en Autriche !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

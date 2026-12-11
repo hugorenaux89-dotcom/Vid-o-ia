@@ -1,0 +1,221 @@
+{
+ "title": "CHÂTEAUX",
+ "logo": "🏰",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏰",
+   "👑",
+   "🗝️",
+   "🛡️",
+   "⚜️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES CHÂTEAUX !",
+ "accroche_voice": "Dix questions sur les châteaux de France. Baisse le pont-levis !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦎",
+    "prompt": "Quel roi avait pour emblème une salamandre, visible à Chambord ?",
+    "options": [
+     "François Premier",
+     "Louis Seize",
+     "Charlemagne",
+     "Henri Quatre"
+    ],
+    "answer": 0
+   },
+   "short": "François Ier",
+   "big": "A. FRANÇOIS PREMIER",
+   "voice_q": "Quel roi avait pour emblème une salamandre, visible à Chambord ?",
+   "voice_r": "C'est François Premier ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏰",
+    "prompt": "Dans quelle vallée trouve-t-on de nombreux châteaux célèbres ?",
+    "options": [
+     "La vallée de la Loire",
+     "La vallée du Rhin",
+     "La vallée de la Mort",
+     "La vallée des Rois"
+    ],
+    "answer": 0
+   },
+   "short": "Vallée de la",
+   "big": "A. LA VALLÉE DE LA LOIRE",
+   "voice_q": "Dans quelle vallée trouve-t-on de nombreux châteaux célèbres ?",
+   "voice_r": "Dans la vallée de la Loire !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌉",
+    "prompt": "Quel château enjambe la rivière du Cher ?",
+    "options": [
+     "Chenonceau",
+     "Versailles",
+     "Fontainebleau",
+     "Vincennes"
+    ],
+    "answer": 0
+   },
+   "short": "Chenonceau",
+   "big": "A. CHENONCEAU",
+   "voice_q": "Quel château enjambe la rivière du Cher ?",
+   "voice_r": "C'est le château de Chenonceau !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌀",
+    "prompt": "Le château de Chambord est célèbre pour son escalier...",
+    "options": [
+     "En bois",
+     "À double révolution",
+     "Mécanique",
+     "En verre"
+    ],
+    "answer": 1
+   },
+   "short": "Double",
+   "big": "B. À DOUBLE RÉVOLUTION",
+   "voice_q": "Le château de Chambord est célèbre pour son escalier...",
+   "voice_r": "Son escalier à double révolution !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪞",
+    "prompt": "Quelle célèbre galerie trouve-t-on à Versailles ?",
+    "options": [
+     "La galerie des Glaces",
+     "La galerie des Rois",
+     "La galerie d'Or",
+     "La galerie des Fleurs"
+    ],
+    "answer": 0
+   },
+   "short": "Galerie des",
+   "big": "A. LA GALERIE DES GLACES",
+   "voice_q": "Quelle célèbre galerie trouve-t-on à Versailles ?",
+   "voice_r": "La galerie des Glaces !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Quel monument est construit sur un îlot entre Normandie et Bretagne ?",
+    "options": [
+     "Le Mont-Saint-Michel",
+     "Le château d'If",
+     "Carcassonne",
+     "Le Louvre"
+    ],
+    "answer": 0
+   },
+   "short": "Mont-Saint-Mic",
+   "big": "A. LE MONT-SAINT-MICHEL",
+   "voice_q": "Quel monument est construit sur un îlot entre Normandie et Bretagne ?",
+   "voice_r": "C'est le Mont-Saint-Michel ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏝️",
+    "prompt": "Quel château sur une île au large de Marseille apparaît dans Le Comte de Monte-Cristo ?",
+    "options": [
+     "Le château d'If",
+     "Le château de Pau",
+     "Le château d'Amboise",
+     "Le château de Blois"
+    ],
+    "answer": 0
+   },
+   "short": "Château d'If",
+   "big": "A. LE CHÂTEAU D'IF",
+   "voice_q": "Quel château sur une île au large de Marseille apparaît dans Le Comte de Monte-Cristo ?",
+   "voice_r": "C'est le château d'If !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐎",
+    "prompt": "Quel château abrite de grandes écuries et un musée du cheval ?",
+    "options": [
+     "Chantilly",
+     "Chenonceau",
+     "Azay-le-Rideau",
+     "Pierrefonds"
+    ],
+    "answer": 0
+   },
+   "short": "Chantilly",
+   "big": "A. CHANTILLY",
+   "voice_q": "Quel château abrite de grandes écuries et un musée du cheval ?",
+   "voice_r": "C'est le château de Chantilly !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏯",
+    "prompt": "Quelle cité médiévale du sud de la France a une double enceinte de remparts ?",
+    "options": [
+     "Carcassonne",
+     "Lille",
+     "Brest",
+     "Nancy"
+    ],
+    "answer": 0
+   },
+   "short": "Carcassonne",
+   "big": "A. CARCASSONNE",
+   "voice_q": "Quelle cité médiévale du sud de la France a une double enceinte de remparts ?",
+   "voice_r": "C'est la cité de Carcassonne !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🖼️",
+    "prompt": "Avant d'être un musée, le Louvre était...",
+    "options": [
+     "Une gare",
+     "Un palais royal",
+     "Une prison",
+     "Un hôpital"
+    ],
+    "answer": 1
+   },
+   "short": "Un palais",
+   "big": "B. UN PALAIS ROYAL",
+   "voice_q": "Avant d'être un musée, le Louvre était...",
+   "voice_r": "C'était un palais royal !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
