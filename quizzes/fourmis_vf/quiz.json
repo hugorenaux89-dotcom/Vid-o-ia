@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐜",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐜",
+   "🌿",
+   "🍂",
+   "🏔️",
+   "🍯"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES FOURMIS !",
+ "accroche_voice": "Vrai ou faux, spécial fourmis. Petites mais costaudes !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💪",
+    "text": "Une fourmi peut porter plusieurs fois son propre poids.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une fourmi peut porter plusieurs fois son propre poids.",
+   "voice_r": "Vrai ! Certaines soulèvent jusqu'à cinquante fois leur poids !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👑",
+    "text": "Dans une fourmilière, c'est la reine qui pond les œufs.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Dans une fourmilière, c'est la reine qui pond les œufs.",
+   "voice_r": "Vrai ! Elle peut pondre des milliers d'œufs !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👂",
+    "text": "Les fourmis ont des oreilles comme nous.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les fourmis ont des oreilles comme nous.",
+   "voice_r": "Faux ! Elles sentent les vibrations avec leurs pattes !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👃",
+    "text": "Les fourmis communiquent grâce à des odeurs.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les fourmis communiquent grâce à des odeurs.",
+   "voice_r": "Vrai ! Elles laissent des pistes parfumées pour guider les autres !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍄",
+    "text": "Certaines fourmis cultivent des champignons pour se nourrir.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certaines fourmis cultivent des champignons pour se nourrir.",
+   "voice_r": "Vrai ! Ce sont les fourmis champignonnistes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦵",
+    "text": "Les fourmis ont huit pattes.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les fourmis ont huit pattes.",
+   "voice_r": "Faux ! Elles en ont six, comme tous les insectes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪽",
+    "text": "Certaines fourmis ont des ailes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certaines fourmis ont des ailes.",
+   "voice_r": "Vrai ! Les jeunes reines et les mâles volent pour fonder une colonie !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌉",
+    "text": "Certaines fourmis forment des ponts avec leur corps.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certaines fourmis forment des ponts avec leur corps.",
+   "voice_r": "Vrai ! Elles s'accrochent les unes aux autres pour traverser !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⏳",
+    "text": "Une reine fourmi ne vit que quelques jours.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Une reine fourmi ne vit que quelques jours.",
+   "voice_r": "Faux ! Certaines reines vivent plus de vingt ans !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐛",
+    "text": "Certaines fourmis élèvent des pucerons comme des vaches.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certaines fourmis élèvent des pucerons comme des vaches.",
+   "voice_r": "Vrai ! Elles boivent le liquide sucré qu'ils produisent !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "IRLANDE",
+ "logo": "🇮🇪",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇮🇪",
+   "☘️",
+   "🌈",
+   "🎻",
+   "🐑"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR L'IRLANDE !",
+ "accroche_voice": "Dix questions sur l'Irlande. Sláinte, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🟢",
+    "prompt": "Quelle couleur porte-t-on pour fêter la Saint-Patrick ?",
+    "options": [
+     "Le vert",
+     "Le rouge",
+     "Le bleu",
+     "Le violet"
+    ],
+    "answer": 0
+   },
+   "short": "Le vert",
+   "big": "A. LE VERT",
+   "voice_q": "Quelle couleur porte-t-on pour fêter la Saint-Patrick ?",
+   "voice_r": "Le vert ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📅",
+    "prompt": "Quel mois a lieu la Saint-Patrick ?",
+    "options": [
+     "En mars",
+     "En juillet",
+     "En octobre",
+     "En décembre"
+    ],
+    "answer": 0
+   },
+   "short": "Mars",
+   "big": "A. EN MARS",
+   "voice_q": "Quel mois a lieu la Saint-Patrick ?",
+   "voice_r": "Le dix-sept mars !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧚",
+    "prompt": "Comment s'appelle le petit lutin irlandais qui cache un chaudron d'or ?",
+    "options": [
+     "Le leprechaun",
+     "Le farfadet de Noël",
+     "Le troll",
+     "Le gnome"
+    ],
+    "answer": 0
+   },
+   "short": "Leprechaun",
+   "big": "A. LE LEPRECHAUN",
+   "voice_q": "Comment s'appelle le petit lutin irlandais qui cache un chaudron d'or ?",
+   "voice_r": "C'est le leprechaun ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌈",
+    "prompt": "Selon la légende, où le leprechaun cache-t-il son trésor ?",
+    "options": [
+     "Au pied de l'arc-en-ciel",
+     "Dans une grotte",
+     "Sous un pont",
+     "Dans un arbre"
+    ],
+    "answer": 0
+   },
+   "short": "Arc-en-ciel",
+   "big": "A. AU PIED DE L'ARC-EN-CIEL",
+   "voice_q": "Selon la légende, où le leprechaun cache-t-il son trésor ?",
+   "voice_r": "Au pied de l'arc-en-ciel !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪨",
+    "prompt": "Quelle chaussée de roches hexagonales est une merveille naturelle d'Irlande du Nord ?",
+    "options": [
+     "La Chaussée des Géants",
+     "Le Grand Canyon",
+     "Les Dolomites",
+     "Le Mont-Blanc"
+    ],
+    "answer": 0
+   },
+   "short": "Chaussée des",
+   "big": "A. LA CHAUSSÉE DES GÉANTS",
+   "voice_q": "Quelle chaussée de roches hexagonales est une merveille naturelle d'Irlande du Nord ?",
+   "voice_r": "C'est la Chaussée des Géants !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎻",
+    "prompt": "Quel instrument à cordes est le symbole officiel de l'Irlande ?",
+    "options": [
+     "La harpe",
+     "Le violon",
+     "La guitare",
+     "Le piano"
+    ],
+    "answer": 0
+   },
+   "short": "La harpe",
+   "big": "A. LA HARPE",
+   "voice_q": "Quel instrument à cordes est le symbole officiel de l'Irlande ?",
+   "voice_r": "C'est la harpe ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧛",
+    "prompt": "Quel écrivain irlandais a inventé le vampire Dracula ?",
+    "options": [
+     "Bram Stoker",
+     "Victor Hugo",
+     "Jules Verne",
+     "Charles Perrault"
+    ],
+    "answer": 0
+   },
+   "short": "Bram Stoker",
+   "big": "A. BRAM STOKER",
+   "voice_q": "Quel écrivain irlandais a inventé le vampire Dracula ?",
+   "voice_r": "C'est Bram Stoker !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💚",
+    "prompt": "Quel surnom donne-t-on à l'Irlande pour ses paysages très verts ?",
+    "options": [
+     "L'île d'Émeraude",
+     "L'île de Beauté",
+     "L'île aux Trésors",
+     "L'île Rouge"
+    ],
+    "answer": 0
+   },
+   "short": "Île d'Émeraude",
+   "big": "A. L'ÎLE D'ÉMERAUDE",
+   "voice_q": "Quel surnom donne-t-on à l'Irlande pour ses paysages très verts ?",
+   "voice_r": "L'île d'Émeraude !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎃",
+    "prompt": "Quelle fête, née chez les Celtes d'Irlande, se célèbre le trente et un octobre ?",
+    "options": [
+     "Halloween",
+     "Noël",
+     "Pâques",
+     "Carnaval"
+    ],
+    "answer": 0
+   },
+   "short": "Halloween",
+   "big": "A. HALLOWEEN",
+   "voice_q": "Quelle fête, née chez les Celtes d'Irlande, se célèbre le trente et un octobre ?",
+   "voice_r": "C'est Halloween !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐑",
+    "prompt": "Quel animal croise-t-on partout dans les prés irlandais ?",
+    "options": [
+     "Le mouton",
+     "Le kangourou",
+     "Le chameau",
+     "Le zèbre"
+    ],
+    "answer": 0
+   },
+   "short": "Le mouton",
+   "big": "A. LE MOUTON",
+   "voice_q": "Quel animal croise-t-on partout dans les prés irlandais ?",
+   "voice_r": "Le mouton !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

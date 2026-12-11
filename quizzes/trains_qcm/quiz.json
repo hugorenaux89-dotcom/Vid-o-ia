@@ -1,0 +1,221 @@
+{
+ "title": "TRAINS",
+ "logo": "🚂",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🚂",
+   "🚆",
+   "🛤️",
+   "🚉",
+   "🎫"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES TRAINS !",
+ "accroche_voice": "Dix questions sur les trains. En voiture, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💨",
+    "prompt": "Avec quoi fonctionnaient les premières locomotives ?",
+    "options": [
+     "La vapeur",
+     "L'électricité",
+     "L'essence",
+     "Le vent"
+    ],
+    "answer": 0
+   },
+   "short": "La vapeur",
+   "big": "A. LA VAPEUR",
+   "voice_q": "Avec quoi fonctionnaient les premières locomotives ?",
+   "voice_r": "À la vapeur ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👷",
+    "prompt": "Comment s'appelle la personne qui conduit un train ?",
+    "options": [
+     "Le conducteur",
+     "Le pilote",
+     "Le capitaine",
+     "Le cocher"
+    ],
+    "answer": 0
+   },
+   "short": "Conducteur",
+   "big": "A. LE CONDUCTEUR",
+   "voice_q": "Comment s'appelle la personne qui conduit un train ?",
+   "voice_r": "C'est le conducteur de train !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎫",
+    "prompt": "Que faut-il faire avec son billet avant de monter dans certains trains ?",
+    "options": [
+     "Le composter",
+     "Le plier",
+     "Le manger",
+     "Le colorier"
+    ],
+    "answer": 0
+   },
+   "short": "Composter",
+   "big": "A. LE COMPOSTER",
+   "voice_q": "Que faut-il faire avec son billet avant de monter dans certains trains ?",
+   "voice_r": "Il faut le composter ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚊",
+    "prompt": "Comment s'appelle le train urbain qui roule sur des rails au milieu des rues ?",
+    "options": [
+     "Le tramway",
+     "Le TGV",
+     "Le téléphérique",
+     "Le bateau-mouche"
+    ],
+    "answer": 0
+   },
+   "short": "Tramway",
+   "big": "A. LE TRAMWAY",
+   "voice_q": "Comment s'appelle le train urbain qui roule sur des rails au milieu des rues ?",
+   "voice_r": "C'est le tramway !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇺",
+    "prompt": "Quel train traverse toute la Russie, sur plus de neuf mille kilomètres ?",
+    "options": [
+     "Le Transsibérien",
+     "Le TGV",
+     "L'Orient-Express",
+     "Le Glacier Express"
+    ],
+    "answer": 0
+   },
+   "short": "Transsibérien",
+   "big": "A. LE TRANSSIBÉRIEN",
+   "voice_q": "Quel train traverse toute la Russie, sur plus de neuf mille kilomètres ?",
+   "voice_r": "C'est le Transsibérien !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧲",
+    "prompt": "Comment s'appelle un train qui flotte au-dessus des rails grâce à des aimants ?",
+    "options": [
+     "Le Maglev",
+     "Le trolleybus",
+     "Le funiculaire",
+     "Le monorail"
+    ],
+    "answer": 0
+   },
+   "short": "Maglev",
+   "big": "A. LE MAGLEV",
+   "voice_q": "Comment s'appelle un train qui flotte au-dessus des rails grâce à des aimants ?",
+   "voice_r": "C'est le Maglev, à sustentation magnétique !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛰️",
+    "prompt": "Quel train tiré par un câble grimpe les pentes très raides ?",
+    "options": [
+     "Le funiculaire",
+     "Le métro",
+     "Le RER",
+     "Le Maglev"
+    ],
+    "answer": 0
+   },
+   "short": "Funiculaire",
+   "big": "A. LE FUNICULAIRE",
+   "voice_q": "Quel train tiré par un câble grimpe les pentes très raides ?",
+   "voice_r": "C'est le funiculaire !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚃",
+    "prompt": "Comment appelle-t-on chaque partie d'un train où s'assoient les passagers ?",
+    "options": [
+     "Un wagon",
+     "Une cabine",
+     "Une soute",
+     "Un cockpit"
+    ],
+    "answer": 0
+   },
+   "short": "Wagon",
+   "big": "A. UN WAGON",
+   "voice_q": "Comment appelle-t-on chaque partie d'un train où s'assoient les passagers ?",
+   "voice_r": "C'est un wagon !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "Dans quel pays a roulé le premier train à vapeur pour passagers ?",
+    "options": [
+     "L'Angleterre",
+     "La France",
+     "Le Japon",
+     "Les États-Unis"
+    ],
+    "answer": 0
+   },
+   "short": "Angleterre",
+   "big": "A. L'ANGLETERRE",
+   "voice_q": "Dans quel pays a roulé le premier train à vapeur pour passagers ?",
+   "voice_r": "En Angleterre, en mille huit cent vingt-cinq !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛏️",
+    "prompt": "Comment s'appelle le wagon où l'on dort pendant un long voyage de nuit ?",
+    "options": [
+     "La voiture-lit",
+     "Le wagon-restaurant",
+     "La locomotive",
+     "Le fourgon"
+    ],
+    "answer": 0
+   },
+   "short": "Voiture-lit",
+   "big": "A. LA VOITURE-LIT",
+   "voice_q": "Comment s'appelle le wagon où l'on dort pendant un long voyage de nuit ?",
+   "voice_r": "C'est la voiture-lit !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
