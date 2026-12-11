@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🦅",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦅",
+   "🦜",
+   "🐧",
+   "🦉",
+   "🕊️"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES OISEAUX !",
+ "accroche_voice": "Vrai ou faux, encore des oiseaux. Envole-toi !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐦",
+    "text": "Le colibri peut voler en marche arrière.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le colibri peut voler en marche arrière.",
+   "voice_r": "Vrai ! C'est le seul oiseau à le faire vraiment !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦅",
+    "text": "L'aigle voit beaucoup mieux que l'humain.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'aigle voit beaucoup mieux que l'humain.",
+   "voice_r": "Vrai ! Jusqu'à quatre fois plus loin !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐧",
+    "text": "Le manchot empereur couve son œuf sur ses pattes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le manchot empereur couve son œuf sur ses pattes.",
+   "voice_r": "Vrai ! Sous un repli de peau, pendant des semaines !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦜",
+    "text": "Les perroquets peuvent vivre plus de cinquante ans.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les perroquets peuvent vivre plus de cinquante ans.",
+   "voice_r": "Vrai ! Certains dépassent même quatre-vingts ans !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦢",
+    "text": "Le cygne noir n'existe pas.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le cygne noir n'existe pas.",
+   "voice_r": "Faux ! Il existe, en Australie !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦃",
+    "text": "Le dindon peut voler.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le dindon peut voler.",
+   "voice_r": "Vrai ! Le dindon sauvage vole sur de courtes distances !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐔",
+    "text": "La poule descend des dinosaures.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La poule descend des dinosaures.",
+   "voice_r": "Vrai ! Comme tous les oiseaux !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦉",
+    "text": "La chouette peut voir dans le noir complet.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La chouette peut voir dans le noir complet.",
+   "voice_r": "Faux ! Il lui faut un tout petit peu de lumière !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🕊️",
+    "text": "Le pigeon voyageur retrouve son chemin sur des centaines de kilomètres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le pigeon voyageur retrouve son chemin sur des centaines de kilomètres.",
+   "voice_r": "Vrai ! Grâce au soleil et au champ magnétique !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦩",
+    "text": "Le flamant rose dort souvent sur une seule patte.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le flamant rose dort souvent sur une seule patte.",
+   "voice_r": "Vrai ! Pour garder sa chaleur !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

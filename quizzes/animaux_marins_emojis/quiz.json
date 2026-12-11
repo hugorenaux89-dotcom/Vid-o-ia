@@ -1,0 +1,137 @@
+{
+ "title": "ANIMAUX MARINS",
+ "logo": "🐳",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐳",
+   "🐙",
+   "🦀",
+   "🐠",
+   "🦈"
+  ]
+ },
+ "accroche_screen": "10 ANIMAUX MARINS\nEN EMOJIS !",
+ "accroche_voice": "Dix animaux marins cachés dans les émojis. Plonge !",
+ "default_qtext": "QUEL\nANIMAL ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐎🌊"
+   },
+   "short": "Hippocampe",
+   "big": "L'HIPPOCAMPE",
+   "voice_r": "C'est l'hippocampe, le cheval de mer !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⭐🌊"
+   },
+   "short": "Étoile de mer",
+   "big": "ÉTOILE\nDE MER",
+   "voice_r": "C'est l'étoile de mer !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🗡️🐟"
+   },
+   "short": "Espadon",
+   "big": "L'ESPADON",
+   "voice_r": "C'est l'espadon ! Bien joué !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐮🌊"
+   },
+   "short": "Lamantin",
+   "big": "LE LAMANTIN",
+   "voice_r": "C'est le lamantin, la vache de mer !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦷🦄🐋"
+   },
+   "short": "Narval",
+   "big": "LE NARVAL",
+   "voice_r": "C'est le narval, la licorne des mers !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎈🐡"
+   },
+   "short": "Poisson-globe",
+   "big": "POISSON-GLOBE",
+   "voice_r": "C'est le poisson-globe ! Bravo !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦭❄️"
+   },
+   "short": "Phoque",
+   "big": "LE PHOQUE",
+   "voice_r": "C'est le phoque !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐢🌊"
+   },
+   "short": "Tortue de mer",
+   "big": "TORTUE\nDE MER",
+   "voice_r": "La tortue de mer !",
+   "voice_q": "Facile ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔨🦈"
+   },
+   "short": "Requin-marteau",
+   "big": "REQUIN-\nMARTEAU",
+   "voice_r": "Le requin-marteau !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦐🦐"
+   },
+   "short": "Crevette",
+   "big": "LA CREVETTE",
+   "voice_r": "C'est la crevette !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

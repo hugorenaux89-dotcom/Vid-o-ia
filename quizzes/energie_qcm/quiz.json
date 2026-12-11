@@ -1,0 +1,221 @@
+{
+ "title": "ÉNERGIE",
+ "logo": "⚡",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "⚡",
+   "☀️",
+   "💨",
+   "🔋",
+   "💧"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR L'ÉNERGIE !",
+ "accroche_voice": "Dix questions sur l'énergie. Branche ton cerveau !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☀️",
+    "prompt": "Quelle énergie produisent les panneaux solaires ?",
+    "options": [
+     "De la chaleur seulement",
+     "De l'électricité",
+     "Du gaz",
+     "Du pétrole"
+    ],
+    "answer": 1
+   },
+   "short": "Électricité",
+   "big": "B. DE L'ÉLECTRICITÉ",
+   "voice_q": "Quelle énergie produisent les panneaux solaires ?",
+   "voice_r": "De l'électricité grâce au soleil !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💨",
+    "prompt": "Comment s'appelle une machine qui produit de l'électricité avec le vent ?",
+    "options": [
+     "Une éolienne",
+     "Un barrage",
+     "Une turbine à gaz",
+     "Un moulin à eau"
+    ],
+    "answer": 0
+   },
+   "short": "Éolienne",
+   "big": "A. UNE ÉOLIENNE",
+   "voice_q": "Comment s'appelle une machine qui produit de l'électricité avec le vent ?",
+   "voice_r": "C'est une éolienne !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💧",
+    "prompt": "Un barrage produit de l'énergie grâce...",
+    "options": [
+     "Au vent",
+     "À l'eau",
+     "Au soleil",
+     "Au charbon"
+    ],
+    "answer": 1
+   },
+   "short": "À l'eau",
+   "big": "B. À L'EAU",
+   "voice_q": "Un barrage produit de l'énergie grâce...",
+   "voice_r": "Grâce à la force de l'eau ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔋",
+    "prompt": "Quel métal est très utilisé dans les batteries de téléphone ?",
+    "options": [
+     "Le lithium",
+     "L'or",
+     "Le plomb",
+     "Le zinc"
+    ],
+    "answer": 0
+   },
+   "short": "Lithium",
+   "big": "A. LE LITHIUM",
+   "voice_q": "Quel métal est très utilisé dans les batteries de téléphone ?",
+   "voice_r": "C'est le lithium !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💡",
+    "prompt": "Quel type d'ampoule consomme le moins ?",
+    "options": [
+     "Halogène",
+     "LED",
+     "À incandescence",
+     "Néon"
+    ],
+    "answer": 1
+   },
+   "short": "LED",
+   "big": "B. LED",
+   "voice_q": "Quel type d'ampoule consomme le moins ?",
+   "voice_r": "L'ampoule LED !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚛️",
+    "prompt": "Quelle est la principale source d'électricité en France ?",
+    "options": [
+     "Le charbon",
+     "Le nucléaire",
+     "Le vent",
+     "Le soleil"
+    ],
+    "answer": 1
+   },
+   "short": "Nucléaire",
+   "big": "B. LE NUCLÉAIRE",
+   "voice_q": "Quelle est la principale source d'électricité en France ?",
+   "voice_r": "C'est le nucléaire ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌋",
+    "prompt": "Comment s'appelle l'énergie qui vient de la chaleur de la Terre ?",
+    "options": [
+     "Solaire",
+     "Géothermie",
+     "Biomasse",
+     "Marémotrice"
+    ],
+    "answer": 1
+   },
+   "short": "Géothermie",
+   "big": "B. GÉOTHERMIE",
+   "voice_q": "Comment s'appelle l'énergie qui vient de la chaleur de la Terre ?",
+   "voice_r": "C'est la géothermie !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Quelle énergie utilise les marées ?",
+    "options": [
+     "L'énergie marémotrice",
+     "L'énergie éolienne",
+     "L'énergie fossile",
+     "L'énergie solaire"
+    ],
+    "answer": 0
+   },
+   "short": "Marémotrice",
+   "big": "A. L'ÉNERGIE MARÉMOTRICE",
+   "voice_q": "Quelle énergie utilise les marées ?",
+   "voice_r": "L'énergie marémotrice !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛽",
+    "prompt": "Le pétrole est une énergie...",
+    "options": [
+     "Renouvelable",
+     "Fossile",
+     "Solaire",
+     "Infinie"
+    ],
+    "answer": 1
+   },
+   "short": "Fossile",
+   "big": "B. FOSSILE",
+   "voice_q": "Le pétrole est une énergie...",
+   "voice_r": "Une énergie fossile, qui s'épuise !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔌",
+    "prompt": "En quelle unité mesure-t-on la puissance électrique ?",
+    "options": [
+     "Le volt",
+     "Le watt",
+     "Le mètre",
+     "Le litre"
+    ],
+    "answer": 1
+   },
+   "short": "Le watt",
+   "big": "B. LE WATT",
+   "voice_q": "En quelle unité mesure-t-on la puissance électrique ?",
+   "voice_r": "En watts !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
