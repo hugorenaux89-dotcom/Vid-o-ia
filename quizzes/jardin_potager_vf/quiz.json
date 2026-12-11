@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🥕",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🥕",
+   "🍅",
+   "🌱",
+   "🐝",
+   "🥔"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLE JARDIN !",
+ "accroche_voice": "Vrai ou faux, spécial jardin et potager. Sors ta pelle !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍅",
+    "text": "La tomate est un fruit.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La tomate est un fruit.",
+   "voice_r": "Vrai ! Pour les botanistes, c'est bien un fruit !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥔",
+    "text": "On mange les feuilles de la pomme de terre.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "On mange les feuilles de la pomme de terre.",
+   "voice_r": "Faux ! Ses feuilles sont toxiques, on mange le tubercule !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐝",
+    "text": "Les abeilles aident les fleurs à faire des fruits.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les abeilles aident les fleurs à faire des fruits.",
+   "voice_r": "Vrai ! Elles transportent le pollen !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪱",
+    "text": "Les vers de terre sont mauvais pour le jardin.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les vers de terre sont mauvais pour le jardin.",
+   "voice_r": "Faux ! Ils aèrent et enrichissent la terre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥕",
+    "text": "Les premières carottes n'étaient pas orange.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les premières carottes n'étaient pas orange.",
+   "voice_r": "Vrai ! Elles étaient violettes ou jaunes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌻",
+    "text": "Le tournesol suit le soleil quand il est jeune.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le tournesol suit le soleil quand il est jeune.",
+   "voice_r": "Vrai ! Ses jeunes fleurs tournent avec le soleil !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍓",
+    "text": "Les graines de la fraise sont à l'intérieur.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les graines de la fraise sont à l'intérieur.",
+   "voice_r": "Faux ! Elles sont sur sa peau, à l'extérieur !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐌",
+    "text": "L'escargot adore manger les salades.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'escargot adore manger les salades.",
+   "voice_r": "Vrai ! C'est le cauchemar des jardiniers !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌱",
+    "text": "Une plante peut pousser sans aucune lumière.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Une plante peut pousser sans aucune lumière.",
+   "voice_r": "Faux ! Il lui faut de la lumière pour vivre longtemps !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎃",
+    "text": "La citrouille pousse sur un arbre.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La citrouille pousse sur un arbre.",
+   "voice_r": "Faux ! Elle pousse au sol, sur une plante rampante !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

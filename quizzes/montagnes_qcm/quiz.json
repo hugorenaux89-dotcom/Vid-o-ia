@@ -1,0 +1,221 @@
+{
+ "title": "MONTAGNES",
+ "logo": "🏔️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏔️",
+   "⛰️",
+   "🧗",
+   "🏕️",
+   "❄️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES MONTAGNES !",
+ "accroche_voice": "Dix questions sur les montagnes. Accroche-toi !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏔️",
+    "prompt": "Quelle est la plus haute montagne du monde ?",
+    "options": [
+     "Le mont Blanc",
+     "L'Everest",
+     "Le Kilimandjaro",
+     "L'Aconcagua"
+    ],
+    "answer": 1
+   },
+   "short": "Everest",
+   "big": "B. L'EVEREST",
+   "voice_q": "Quelle est la plus haute montagne du monde ?",
+   "voice_r": "C'est l'Everest, en Asie ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Quel est le plus haut sommet de France ?",
+    "options": [
+     "Le mont Blanc",
+     "Le Vignemale",
+     "Le mont Ventoux",
+     "Le puy de Dôme"
+    ],
+    "answer": 0
+   },
+   "short": "Mont Blanc",
+   "big": "A. LE MONT BLANC",
+   "voice_q": "Quel est le plus haut sommet de France ?",
+   "voice_r": "C'est le mont Blanc, dans les Alpes !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌍",
+    "prompt": "Le Kilimandjaro se trouve sur quel continent ?",
+    "options": [
+     "L'Asie",
+     "L'Afrique",
+     "L'Europe",
+     "L'Amérique"
+    ],
+    "answer": 1
+   },
+   "short": "Afrique",
+   "big": "B. L'AFRIQUE",
+   "voice_q": "Le Kilimandjaro se trouve sur quel continent ?",
+   "voice_r": "Le Kilimandjaro est en Afrique !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛰️",
+    "prompt": "Quelle chaîne de montagnes sépare la France et l'Espagne ?",
+    "options": [
+     "Les Alpes",
+     "Les Pyrénées",
+     "Le Jura",
+     "Les Vosges"
+    ],
+    "answer": 1
+   },
+   "short": "Pyrénées",
+   "big": "B. LES PYRÉNÉES",
+   "voice_q": "Quelle chaîne de montagnes sépare la France et l'Espagne ?",
+   "voice_r": "Ce sont les Pyrénées !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌎",
+    "prompt": "Quelle est la plus longue chaîne de montagnes du monde, à l'air libre ?",
+    "options": [
+     "L'Himalaya",
+     "Les Andes",
+     "Les Rocheuses",
+     "L'Oural"
+    ],
+    "answer": 1
+   },
+   "short": "Andes",
+   "big": "B. LES ANDES",
+   "voice_q": "Quelle est la plus longue chaîne de montagnes du monde, à l'air libre ?",
+   "voice_r": "Ce sont les Andes, en Amérique du Sud !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧗",
+    "prompt": "Comment appelle-t-on une personne qui grimpe les sommets ?",
+    "options": [
+     "Un alpiniste",
+     "Un spéléologue",
+     "Un plongeur",
+     "Un navigateur"
+    ],
+    "answer": 0
+   },
+   "short": "Alpiniste",
+   "big": "A. UN ALPINISTE",
+   "voice_q": "Comment appelle-t-on une personne qui grimpe les sommets ?",
+   "voice_r": "C'est un alpiniste ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "❄️",
+    "prompt": "Comment s'appelle une énorme masse de glace qui descend lentement de la montagne ?",
+    "options": [
+     "Un iceberg",
+     "Un glacier",
+     "Une avalanche",
+     "Une banquise"
+    ],
+    "answer": 1
+   },
+   "short": "Glacier",
+   "big": "B. UN GLACIER",
+   "voice_q": "Comment s'appelle une énorme masse de glace qui descend lentement de la montagne ?",
+   "voice_r": "C'est un glacier !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐐",
+    "prompt": "Quel animal grimpe avec agilité sur les rochers des Alpes ?",
+    "options": [
+     "Le bouquetin",
+     "Le sanglier",
+     "Le blaireau",
+     "Le lièvre"
+    ],
+    "answer": 0
+   },
+   "short": "Bouquetin",
+   "big": "A. LE BOUQUETIN",
+   "voice_q": "Quel animal grimpe avec agilité sur les rochers des Alpes ?",
+   "voice_r": "C'est le bouquetin, avec ses grandes cornes !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌡️",
+    "prompt": "Plus on monte en montagne, plus l'air devient...",
+    "options": [
+     "Chaud",
+     "Froid",
+     "Salé",
+     "Humide"
+    ],
+    "answer": 1
+   },
+   "short": "Froid",
+   "big": "B. FROID",
+   "voice_q": "Plus on monte en montagne, plus l'air devient...",
+   "voice_r": "L'air devient plus froid !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏔️",
+    "prompt": "Combien de sommets dépassent huit mille mètres sur Terre ?",
+    "options": [
+     "Cinq",
+     "Quatorze",
+     "Trente",
+     "Cent"
+    ],
+    "answer": 1
+   },
+   "short": "Quatorze",
+   "big": "B. QUATORZE",
+   "voice_q": "Combien de sommets dépassent huit mille mètres sur Terre ?",
+   "voice_r": "Il y en a quatorze, tous en Asie !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

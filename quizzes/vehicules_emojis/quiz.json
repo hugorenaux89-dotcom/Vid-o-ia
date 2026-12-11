@@ -1,0 +1,137 @@
+{
+ "title": "VÉHICULES",
+ "logo": "🚗",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🚗",
+   "🚀",
+   "🚁",
+   "🚂",
+   "⛵"
+  ]
+ },
+ "accroche_screen": "10 VÉHICULES\nEN EMOJIS !",
+ "accroche_voice": "Dix véhicules cachés dans les émojis. Attache ta ceinture !",
+ "default_qtext": "QUEL\nVÉHICULE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌊🏍️"
+   },
+   "short": "Jet-ski",
+   "big": "LE JET-SKI",
+   "voice_r": "C'est le jet-ski, la moto des mers !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔥🎈"
+   },
+   "short": "Montgolfière",
+   "big": "LA\nMONTGOLFIÈRE",
+   "voice_r": "C'est la montgolfière !",
+   "voice_q": "Au suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚒💧"
+   },
+   "short": "Camion de",
+   "big": "CAMION DE\nPOMPIERS",
+   "voice_r": "C'est le camion de pompiers ! Bien joué !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧊🚢"
+   },
+   "short": "Brise-glace",
+   "big": "LE BRISE-\nGLACE",
+   "voice_r": "C'est le brise-glace, qui casse la banquise !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⚡🚗"
+   },
+   "short": "Voiture",
+   "big": "VOITURE\nÉLECTRIQUE",
+   "voice_r": "C'est la voiture électrique !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌊⬇️🚢"
+   },
+   "short": "Sous-marin",
+   "big": "LE SOUS-\nMARIN",
+   "voice_r": "C'est le sous-marin, qui plonge sous l'eau !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "❄️🛷"
+   },
+   "short": "Traîneau",
+   "big": "LE TRAÎNEAU",
+   "voice_r": "C'est le traîneau, sur la neige !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚡⛰️"
+   },
+   "short": "Téléphérique",
+   "big": "LE\nTÉLÉPHÉRIQUE",
+   "voice_r": "C'est le téléphérique, pour monter en montagne !",
+   "voice_q": "Et celui-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚀🌕"
+   },
+   "short": "Fusée",
+   "big": "LA FUSÉE",
+   "voice_r": "C'est la fusée, direction la Lune !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛞🛞🚲"
+   },
+   "short": "Tandem",
+   "big": "LE TANDEM",
+   "voice_r": "C'est le tandem, le vélo pour deux !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

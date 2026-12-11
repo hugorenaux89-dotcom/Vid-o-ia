@@ -1,0 +1,221 @@
+{
+ "title": "NOMBRES",
+ "logo": "🔢",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔢",
+   "🧮",
+   "➗",
+   "✖️",
+   "💯"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES NOMBRES !",
+ "accroche_voice": "Dix questions sur les nombres. Compte bien !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕷️",
+    "prompt": "Combien de pattes a une araignée ?",
+    "options": [
+     "Six",
+     "Huit",
+     "Dix",
+     "Douze"
+    ],
+    "answer": 1
+   },
+   "short": "Huit",
+   "big": "B. HUIT",
+   "voice_q": "Combien de pattes a une araignée ?",
+   "voice_r": "Une araignée a huit pattes ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗓️",
+    "prompt": "Combien de jours y a-t-il dans une année bissextile ?",
+    "options": [
+     "Trois cent soixante-cinq",
+     "Trois cent soixante-six",
+     "Trois cent soixante",
+     "Trois cent soixante-quatre"
+    ],
+    "answer": 1
+   },
+   "short": "366",
+   "big": "B. TROIS CENT SOIXANTE-SIX",
+   "voice_q": "Combien de jours y a-t-il dans une année bissextile ?",
+   "voice_r": "Il y en a trois cent soixante-six !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎹",
+    "prompt": "Combien de touches a un piano classique ?",
+    "options": [
+     "Cinquante-deux",
+     "Quatre-vingt-huit",
+     "Cent",
+     "Soixante-quatre"
+    ],
+    "answer": 1
+   },
+   "short": "88",
+   "big": "B. QUATRE-VINGT-HUIT",
+   "voice_q": "Combien de touches a un piano classique ?",
+   "voice_r": "Un piano a quatre-vingt-huit touches !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🃏",
+    "prompt": "Combien de cartes y a-t-il dans un jeu classique, sans les jokers ?",
+    "options": [
+     "Trente-deux",
+     "Cinquante-deux",
+     "Quarante",
+     "Soixante"
+    ],
+    "answer": 1
+   },
+   "short": "52",
+   "big": "B. CINQUANTE-DEUX",
+   "voice_q": "Combien de cartes y a-t-il dans un jeu classique, sans les jokers ?",
+   "voice_r": "Il y a cinquante-deux cartes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦴",
+    "prompt": "Combien d'os a un adulte, environ ?",
+    "options": [
+     "Cent",
+     "Deux cent six",
+     "Trois cents",
+     "Mille"
+    ],
+    "answer": 1
+   },
+   "short": "206",
+   "big": "B. DEUX CENT SIX",
+   "voice_q": "Combien d'os a un adulte, environ ?",
+   "voice_r": "Environ deux cent six os !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⏱️",
+    "prompt": "Combien de secondes y a-t-il dans une heure ?",
+    "options": [
+     "Six cents",
+     "Trois mille six cents",
+     "Mille",
+     "Six mille"
+    ],
+    "answer": 1
+   },
+   "short": "3600",
+   "big": "B. TROIS MILLE SIX CENTS",
+   "voice_q": "Combien de secondes y a-t-il dans une heure ?",
+   "voice_r": "Trois mille six cents secondes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐙",
+    "prompt": "Combien de cœurs possède une pieuvre ?",
+    "options": [
+     "Un",
+     "Deux",
+     "Trois",
+     "Quatre"
+    ],
+    "answer": 2
+   },
+   "short": "Trois",
+   "big": "C. TROIS",
+   "voice_q": "Combien de cœurs possède une pieuvre ?",
+   "voice_r": "La pieuvre a trois cœurs !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌈",
+    "prompt": "Combien de couleurs compte-t-on dans un arc-en-ciel ?",
+    "options": [
+     "Cinq",
+     "Six",
+     "Sept",
+     "Huit"
+    ],
+    "answer": 2
+   },
+   "short": "Sept",
+   "big": "C. SEPT",
+   "voice_q": "Combien de couleurs compte-t-on dans un arc-en-ciel ?",
+   "voice_r": "On compte sept couleurs !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "♟️",
+    "prompt": "Combien de cases a un échiquier ?",
+    "options": [
+     "Quarante-neuf",
+     "Soixante-quatre",
+     "Cent",
+     "Trente-six"
+    ],
+    "answer": 1
+   },
+   "short": "64",
+   "big": "B. SOIXANTE-QUATRE",
+   "voice_q": "Combien de cases a un échiquier ?",
+   "voice_r": "Un échiquier a soixante-quatre cases !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎂",
+    "prompt": "Combien d'années compte un siècle ?",
+    "options": [
+     "Dix",
+     "Cinquante",
+     "Cent",
+     "Mille"
+    ],
+    "answer": 2
+   },
+   "short": "100",
+   "big": "C. CENT",
+   "voice_q": "Combien d'années compte un siècle ?",
+   "voice_r": "Un siècle, c'est cent ans !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
