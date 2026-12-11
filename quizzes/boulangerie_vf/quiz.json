@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🥐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🥐",
+   "🥖",
+   "🍰",
+   "🧁",
+   "🍪"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLA BOULANGERIE !",
+ "accroche_voice": "Vrai ou faux, spécial boulangerie. Ça sent bon le pain chaud !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥐",
+    "text": "Un vrai croissant au beurre se fabrique avec une pâte feuilletée levée.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un vrai croissant au beurre se fabrique avec une pâte feuilletée levée.",
+   "voice_r": "Vrai ! On la plie plusieurs fois avec du beurre !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥖",
+    "text": "La baguette est inscrite au patrimoine de l'Unesco.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La baguette est inscrite au patrimoine de l'Unesco.",
+   "voice_r": "Vrai ! Depuis deux mille vingt-deux !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍞",
+    "text": "La levure est un champignon microscopique.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La levure est un champignon microscopique.",
+   "voice_r": "Vrai ! C'est elle qui fait gonfler la pâte !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥨",
+    "text": "Le bretzel vient d'Italie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le bretzel vient d'Italie.",
+   "voice_r": "Faux ! Il vient d'Allemagne et d'Alsace !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧁",
+    "text": "Le mot éclair vient de la forme d'un éclair d'orage.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le mot éclair vient de la forme d'un éclair d'orage.",
+   "voice_r": "Faux ! On dit qu'il se mange en un éclair, très vite !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍰",
+    "text": "Le mille-feuille a vraiment mille feuilles.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le mille-feuille a vraiment mille feuilles.",
+   "voice_r": "Faux ! Il en a beaucoup, mais pas mille !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👨‍🍳",
+    "text": "Les boulangers commencent souvent à travailler la nuit.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les boulangers commencent souvent à travailler la nuit.",
+   "voice_r": "Vrai ! Pour que le pain soit prêt le matin !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍫",
+    "text": "Le pain au chocolat s'appelle chocolatine dans le sud-ouest.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le pain au chocolat s'appelle chocolatine dans le sud-ouest.",
+   "voice_r": "Vrai ! Le grand débat de France !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌾",
+    "text": "La farine de blé vient de graines moulues.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La farine de blé vient de graines moulues.",
+   "voice_r": "Vrai ! On écrase les grains de blé !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥯",
+    "text": "Le pain de mie n'a presque pas de croûte.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le pain de mie n'a presque pas de croûte.",
+   "voice_r": "Vrai ! Il cuit dans un moule fermé !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

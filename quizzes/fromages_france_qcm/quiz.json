@@ -1,0 +1,221 @@
+{
+ "title": "FROMAGES",
+ "logo": "🧀",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧀",
+   "🐄",
+   "🐐",
+   "🐑",
+   "🥖"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES FROMAGES !",
+ "accroche_voice": "Dix questions sur les fromages de France. Ça va sentir fort !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧀",
+    "prompt": "De quelle région vient le camembert ?",
+    "options": [
+     "La Normandie",
+     "La Bretagne",
+     "L'Alsace",
+     "La Corse"
+    ],
+    "answer": 0
+   },
+   "short": "Normandie",
+   "big": "A. LA NORMANDIE",
+   "voice_q": "De quelle région vient le camembert ?",
+   "voice_r": "Le camembert vient de Normandie !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐐",
+    "prompt": "Le crottin de Chavignol est fait avec du lait de...",
+    "options": [
+     "Vache",
+     "Chèvre",
+     "Brebis",
+     "Bufflonne"
+    ],
+    "answer": 1
+   },
+   "short": "Chèvre",
+   "big": "B. CHÈVRE",
+   "voice_q": "Le crottin de Chavignol est fait avec du lait de...",
+   "voice_r": "C'est du lait de chèvre !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏔️",
+    "prompt": "Quel fromage fond-on pour faire une raclette ?",
+    "options": [
+     "Le brie",
+     "La raclette",
+     "Le roquefort",
+     "Le chèvre"
+    ],
+    "answer": 1
+   },
+   "short": "La raclette",
+   "big": "B. LA RACLETTE",
+   "voice_q": "Quel fromage fond-on pour faire une raclette ?",
+   "voice_r": "Le fromage à raclette, bien sûr !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🫕",
+    "prompt": "Avec quel fromage fait-on souvent la fondue savoyarde ?",
+    "options": [
+     "Le comté et le beaufort",
+     "Le camembert",
+     "La mozzarella",
+     "Le roquefort"
+    ],
+    "answer": 0
+   },
+   "short": "Comté et",
+   "big": "A. LE COMTÉ ET LE BEAUFORT",
+   "voice_q": "Avec quel fromage fait-on souvent la fondue savoyarde ?",
+   "voice_r": "Avec du comté et du beaufort !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍕",
+    "prompt": "La mozzarella vient de quel pays ?",
+    "options": [
+     "De France",
+     "D'Italie",
+     "D'Espagne",
+     "De Suisse"
+    ],
+    "answer": 1
+   },
+   "short": "Italie",
+   "big": "B. D'ITALIE",
+   "voice_q": "La mozzarella vient de quel pays ?",
+   "voice_r": "La mozzarella vient d'Italie !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕳️",
+    "prompt": "Quel fromage est célèbre pour ses trous ?",
+    "options": [
+     "L'emmental",
+     "Le brie",
+     "Le cantal",
+     "Le reblochon"
+    ],
+    "answer": 0
+   },
+   "short": "Emmental",
+   "big": "A. L'EMMENTAL",
+   "voice_q": "Quel fromage est célèbre pour ses trous ?",
+   "voice_r": "C'est l'emmental et ses trous !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👑",
+    "prompt": "Quel fromage est surnommé le roi des fromages ?",
+    "options": [
+     "Le brie de Meaux",
+     "Le cantal",
+     "Le comté",
+     "La tomme"
+    ],
+    "answer": 0
+   },
+   "short": "Brie de Meaux",
+   "big": "A. LE BRIE DE MEAUX",
+   "voice_q": "Quel fromage est surnommé le roi des fromages ?",
+   "voice_r": "C'est le brie de Meaux !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐄",
+    "prompt": "Combien de litres de lait faut-il environ pour un camembert ?",
+    "options": [
+     "Deux litres",
+     "Dix litres",
+     "Vingt litres",
+     "Cent litres"
+    ],
+    "answer": 0
+   },
+   "short": "Deux litres",
+   "big": "A. DEUX LITRES",
+   "voice_q": "Combien de litres de lait faut-il environ pour un camembert ?",
+   "voice_r": "Environ deux litres de lait !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍊",
+    "prompt": "Quel fromage du nord a une croûte orange ?",
+    "options": [
+     "La mimolette",
+     "Le brie",
+     "Le chèvre",
+     "La feta"
+    ],
+    "answer": 0
+   },
+   "short": "Mimolette",
+   "big": "A. LA MIMOLETTE",
+   "voice_q": "Quel fromage du nord a une croûte orange ?",
+   "voice_r": "C'est la mimolette, toute orange !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧀",
+    "prompt": "Comment s'appelle la personne qui vend du fromage ?",
+    "options": [
+     "Un fromager",
+     "Un boucher",
+     "Un caviste",
+     "Un primeur"
+    ],
+    "answer": 0
+   },
+   "short": "Fromager",
+   "big": "A. UN FROMAGER",
+   "voice_q": "Comment s'appelle la personne qui vend du fromage ?",
+   "voice_r": "C'est le fromager !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

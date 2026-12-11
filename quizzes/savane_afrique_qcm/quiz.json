@@ -1,0 +1,221 @@
+{
+ "title": "SAVANE",
+ "logo": "🦁",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦁",
+   "🦒",
+   "🐘",
+   "🦓",
+   "🦏"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LA SAVANE !",
+ "accroche_voice": "Dix questions sur les animaux de la savane. En route pour le safari !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦁",
+    "prompt": "Dans un groupe de lions, qui chasse le plus souvent ?",
+    "options": [
+     "Les mâles",
+     "Les lionnes",
+     "Les lionceaux",
+     "Personne"
+    ],
+    "answer": 1
+   },
+   "short": "Les lionnes",
+   "big": "B. LES LIONNES",
+   "voice_q": "Dans un groupe de lions, qui chasse le plus souvent ?",
+   "voice_r": "Ce sont surtout les lionnes qui chassent !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦒",
+    "prompt": "De quelle couleur est la langue de la girafe ?",
+    "options": [
+     "Rose",
+     "Bleu foncé",
+     "Jaune",
+     "Blanche"
+    ],
+    "answer": 1
+   },
+   "short": "Bleu foncé",
+   "big": "B. BLEU FONCÉ",
+   "voice_q": "De quelle couleur est la langue de la girafe ?",
+   "voice_r": "Elle est bleu foncé, presque violette !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐘",
+    "prompt": "À quoi servent surtout les grandes oreilles de l'éléphant d'Afrique ?",
+    "options": [
+     "À se rafraîchir",
+     "À voler",
+     "À nager",
+     "À creuser"
+    ],
+    "answer": 0
+   },
+   "short": "Se rafraîchir",
+   "big": "A. À SE RAFRAÎCHIR",
+   "voice_q": "À quoi servent surtout les grandes oreilles de l'éléphant d'Afrique ?",
+   "voice_r": "Elles servent à se rafraîchir !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦓",
+    "prompt": "Chaque zèbre a des rayures...",
+    "options": [
+     "Identiques aux autres",
+     "Uniques",
+     "Seulement sur les pattes",
+     "Qui changent chaque année"
+    ],
+    "answer": 1
+   },
+   "short": "Uniques",
+   "big": "B. UNIQUES",
+   "voice_q": "Chaque zèbre a des rayures...",
+   "voice_r": "Ses rayures sont uniques, comme une empreinte !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦏",
+    "prompt": "La corne du rhinocéros est faite de...",
+    "options": [
+     "Os",
+     "Kératine",
+     "Pierre",
+     "Ivoire"
+    ],
+    "answer": 1
+   },
+   "short": "Kératine",
+   "big": "B. KÉRATINE",
+   "voice_q": "La corne du rhinocéros est faite de...",
+   "voice_r": "De la kératine, comme nos ongles !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐗",
+    "prompt": "Quel cochon sauvage de la savane a de grandes défenses recourbées ?",
+    "options": [
+     "Le phacochère",
+     "Le tapir",
+     "Le sanglier d'Europe",
+     "Le cochon d'Inde"
+    ],
+    "answer": 0
+   },
+   "short": "Phacochère",
+   "big": "A. LE PHACOCHÈRE",
+   "voice_q": "Quel cochon sauvage de la savane a de grandes défenses recourbées ?",
+   "voice_r": "C'est le phacochère ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦛",
+    "prompt": "Quel gros animal passe ses journées dans l'eau pour se protéger du soleil ?",
+    "options": [
+     "L'hippopotame",
+     "La girafe",
+     "Le lion",
+     "L'autruche"
+    ],
+    "answer": 0
+   },
+   "short": "Hippopotame",
+   "big": "A. L'HIPPOPOTAME",
+   "voice_q": "Quel gros animal passe ses journées dans l'eau pour se protéger du soleil ?",
+   "voice_r": "C'est l'hippopotame !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐃",
+    "prompt": "Comment s'appelle la grande migration des gnous ?",
+    "options": [
+     "La grande migration",
+     "La grande vague",
+     "Le grand voyage",
+     "La grande course"
+    ],
+    "answer": 0
+   },
+   "short": "La grande",
+   "big": "A. LA GRANDE MIGRATION",
+   "voice_q": "Comment s'appelle la grande migration des gnous ?",
+   "voice_r": "On l'appelle la grande migration !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌳",
+    "prompt": "Quel arbre géant au tronc énorme pousse dans la savane ?",
+    "options": [
+     "Le sapin",
+     "Le baobab",
+     "Le chêne",
+     "Le bouleau"
+    ],
+    "answer": 1
+   },
+   "short": "Baobab",
+   "big": "B. LE BAOBAB",
+   "voice_q": "Quel arbre géant au tronc énorme pousse dans la savane ?",
+   "voice_r": "C'est le baobab !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦅",
+    "prompt": "Quel oiseau de la savane nettoie les carcasses ?",
+    "options": [
+     "Le vautour",
+     "Le flamant",
+     "Le colibri",
+     "La mouette"
+    ],
+    "answer": 0
+   },
+   "short": "Vautour",
+   "big": "A. LE VAUTOUR",
+   "voice_q": "Quel oiseau de la savane nettoie les carcasses ?",
+   "voice_r": "C'est le vautour, le nettoyeur de la savane !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
