@@ -1,0 +1,221 @@
+{
+ "title": "LÉGUMES",
+ "logo": "🥦",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🥦",
+   "🥕",
+   "🍆",
+   "🌽",
+   "🥬"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES LÉGUMES !",
+ "accroche_voice": "Dix questions sur les légumes. Mange tes légumes, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥬",
+    "prompt": "Quel légume vert rendait Popeye super fort ?",
+    "options": [
+     "Les épinards",
+     "Les petits pois",
+     "Le céleri",
+     "Le chou"
+    ],
+    "answer": 0
+   },
+   "short": "Épinards",
+   "big": "A. LES ÉPINARDS",
+   "voice_q": "Quel légume vert rendait Popeye super fort ?",
+   "voice_r": "Les épinards ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥦",
+    "prompt": "Quel légume ressemble à un petit arbre vert ?",
+    "options": [
+     "Le brocoli",
+     "Le concombre",
+     "Le céleri",
+     "Le navet"
+    ],
+    "answer": 0
+   },
+   "short": "Brocoli",
+   "big": "A. LE BROCOLI",
+   "voice_q": "Quel légume ressemble à un petit arbre vert ?",
+   "voice_r": "Le brocoli !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍆",
+    "prompt": "De quelle couleur est la peau de l'aubergine ?",
+    "options": [
+     "Violette",
+     "Orange",
+     "Jaune",
+     "Bleue"
+    ],
+    "answer": 0
+   },
+   "short": "Violette",
+   "big": "A. VIOLETTE",
+   "voice_q": "De quelle couleur est la peau de l'aubergine ?",
+   "voice_r": "Violette ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥣",
+    "prompt": "Quel long légume blanc et vert est la base de la soupe vichyssoise ?",
+    "options": [
+     "Le poireau",
+     "La courgette",
+     "La carotte",
+     "La betterave"
+    ],
+    "answer": 0
+   },
+   "short": "Poireau",
+   "big": "A. LE POIREAU",
+   "voice_q": "Quel long légume blanc et vert est la base de la soupe vichyssoise ?",
+   "voice_r": "Le poireau !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎃",
+    "prompt": "Quel gros légume orange creuse-t-on pour Halloween ?",
+    "options": [
+     "La citrouille",
+     "Le melon",
+     "Le potiron vert",
+     "La pastèque"
+    ],
+    "answer": 0
+   },
+   "short": "Citrouille",
+   "big": "A. LA CITROUILLE",
+   "voice_q": "Quel gros légume orange creuse-t-on pour Halloween ?",
+   "voice_r": "La citrouille !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌽",
+    "prompt": "Avec quel légume fait-on le pop-corn ?",
+    "options": [
+     "Le maïs",
+     "Le riz",
+     "Les petits pois",
+     "Les lentilles"
+    ],
+    "answer": 0
+   },
+   "short": "Maïs",
+   "big": "A. LE MAÏS",
+   "voice_q": "Avec quel légume fait-on le pop-corn ?",
+   "voice_r": "Avec le maïs ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔴",
+    "prompt": "Quel petit légume rose et piquant se croque souvent avec du beurre ?",
+    "options": [
+     "Le radis",
+     "Le navet",
+     "Le céleri",
+     "Le panais"
+    ],
+    "answer": 0
+   },
+   "short": "Radis",
+   "big": "A. LE RADIS",
+   "voice_q": "Quel petit légume rose et piquant se croque souvent avec du beurre ?",
+   "voice_r": "Le radis !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌸",
+    "prompt": "Quel légume en forme de bouton de fleur se mange feuille par feuille ?",
+    "options": [
+     "L'artichaut",
+     "Le chou-fleur",
+     "Le brocoli",
+     "L'asperge"
+    ],
+    "answer": 0
+   },
+   "short": "Artichaut",
+   "big": "A. L'ARTICHAUT",
+   "voice_q": "Quel légume en forme de bouton de fleur se mange feuille par feuille ?",
+   "voice_r": "L'artichaut !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🟢",
+    "prompt": "Quels légumes ronds et verts poussent dans une cosse ?",
+    "options": [
+     "Les petits pois",
+     "Les champignons",
+     "Les asperges",
+     "Les navets"
+    ],
+    "answer": 0
+   },
+   "short": "Petits pois",
+   "big": "A. LES PETITS POIS",
+   "voice_q": "Quels légumes ronds et verts poussent dans une cosse ?",
+   "voice_r": "Les petits pois !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥕",
+    "prompt": "Quelle partie de la carotte mange-t-on ?",
+    "options": [
+     "La racine",
+     "La fleur",
+     "La feuille",
+     "La graine"
+    ],
+    "answer": 0
+   },
+   "short": "Racine",
+   "big": "A. LA RACINE",
+   "voice_q": "Quelle partie de la carotte mange-t-on ?",
+   "voice_r": "La racine !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

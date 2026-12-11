@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🚲",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🚲",
+   "🚴",
+   "🛞",
+   "🔔",
+   "🏁"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLE VÉLO !",
+ "accroche_voice": "Vrai ou faux, spécial vélo. En selle !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪵",
+    "text": "Le tout premier vélo n'avait pas de pédales.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le tout premier vélo n'avait pas de pédales.",
+   "voice_r": "Vrai ! On avançait en poussant avec les pieds, c'était la draisienne !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔔",
+    "text": "En France, un vélo doit avoir une sonnette.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "En France, un vélo doit avoir une sonnette.",
+   "voice_r": "Vrai ! C'est obligatoire, comme les freins et les lumières !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇱",
+    "text": "Aux Pays-Bas, il y a plus de vélos que d'habitants.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Aux Pays-Bas, il y a plus de vélos que d'habitants.",
+   "voice_r": "Vrai ! Plus d'un vélo par personne !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🛞",
+    "text": "Les roues de vélo étaient toujours remplies d'air.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les roues de vélo étaient toujours remplies d'air.",
+   "voice_r": "Faux ! Les premières roues étaient en bois ou en fer !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎪",
+    "text": "Le monocycle est un vélo à une seule roue.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le monocycle est un vélo à une seule roue.",
+   "voice_r": "Vrai ! Il faut un sacré équilibre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💨",
+    "text": "Un cycliste peut dépasser cent kilomètres-heure en descente.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un cycliste peut dépasser cent kilomètres-heure en descente.",
+   "voice_r": "Vrai ! Les pros y arrivent dans les grandes descentes de montagne !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⛽",
+    "text": "Un vélo électrique roule sans que l'on pédale du tout.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Un vélo électrique roule sans que l'on pédale du tout.",
+   "voice_r": "Faux ! En France, le moteur aide seulement quand on pédale !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧒",
+    "text": "Les petites roues servent à aider les enfants à garder l'équilibre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les petites roues servent à aider les enfants à garder l'équilibre.",
+   "voice_r": "Vrai ! Ce sont les roulettes d'apprentissage !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "Le vélo pollue autant qu'une voiture.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le vélo pollue autant qu'une voiture.",
+   "voice_r": "Faux ! Il ne rejette aucun gaz en roulant !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🚲",
+    "text": "La bicyclette a été inventée avant la voiture.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La bicyclette a été inventée avant la voiture.",
+   "voice_r": "Vrai ! Elle a quelques dizaines d'années d'avance !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

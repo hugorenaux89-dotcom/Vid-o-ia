@@ -1,0 +1,137 @@
+{
+ "title": "EXPRESSIONS",
+ "logo": "💭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "💭",
+   "🤔",
+   "😂",
+   "🗣️",
+   "🇫🇷"
+  ]
+ },
+ "accroche_screen": "EXPRESSIONS\nEN EMOJIS : NIVEAU 4 !",
+ "accroche_voice": "Expressions en émojis, niveau quatre. Tu es prêt ?",
+ "default_qtext": "QUELLE EST\nCETTE EXPRESSION ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧠☁️☁️"
+   },
+   "short": "Tête nuages",
+   "big": "AVOIR LA TÊTE\nDANS LES NUAGES",
+   "voice_r": "Avoir la tête dans les nuages !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "😵🍎🍎"
+   },
+   "short": "Tomber pommes",
+   "big": "TOMBER DANS\nLES POMMES",
+   "voice_r": "Tomber dans les pommes !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "✋💚🌱"
+   },
+   "short": "Main verte",
+   "big": "AVOIR LA\nMAIN VERTE",
+   "voice_r": "Avoir la main verte ! Bien joué !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "😬💛"
+   },
+   "short": "Rire jaune",
+   "big": "RIRE JAUNE",
+   "voice_r": "Rire jaune !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "✂️💇4️⃣"
+   },
+   "short": "Cheveux en",
+   "big": "COUPER LES CHEVEUX\nEN QUATRE",
+   "voice_r": "Couper les cheveux en quatre !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "😴☀️🛏️"
+   },
+   "short": "Grasse matinée",
+   "big": "FAIRE LA GRASSE\nMATINÉE",
+   "voice_r": "Faire la grasse matinée ! Bravo !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "✋🥣🍞"
+   },
+   "short": "Main à la pâte",
+   "big": "METTRE LA MAIN\nÀ LA PÂTE",
+   "voice_r": "Mettre la main à la pâte !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦶🍽️"
+   },
+   "short": "Pieds dans le",
+   "big": "METTRE LES PIEDS\nDANS LE PLAT",
+   "voice_r": "Mettre les pieds dans le plat !",
+   "voice_q": "Attention !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐔💧😨"
+   },
+   "short": "Poule mouillée",
+   "big": "UNE POULE\nMOUILLÉE",
+   "voice_r": "Être une poule mouillée !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧠🎈"
+   },
+   "short": "Grosse tête",
+   "big": "AVOIR LA\nGROSSE TÊTE",
+   "voice_r": "Avoir la grosse tête !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

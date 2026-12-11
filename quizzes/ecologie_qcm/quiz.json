@@ -1,0 +1,221 @@
+{
+ "title": "ÉCOLOGIE",
+ "logo": "♻️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "♻️",
+   "🌍",
+   "🌱",
+   "💧",
+   "🐢"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR L'ÉCOLOGIE !",
+ "accroche_voice": "Dix questions pour protéger la planète. C'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🟡",
+    "prompt": "En France, dans quelle poubelle jette-t-on souvent les emballages et bouteilles en plastique ?",
+    "options": [
+     "La poubelle jaune",
+     "La poubelle noire",
+     "La poubelle rouge",
+     "La poubelle violette"
+    ],
+    "answer": 0
+   },
+   "short": "Jaune",
+   "big": "A. LA POUBELLE JAUNE",
+   "voice_q": "En France, dans quelle poubelle jette-t-on souvent les emballages et bouteilles en plastique ?",
+   "voice_r": "La poubelle jaune ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍾",
+    "prompt": "Que devient le verre quand on le recycle ?",
+    "options": [
+     "Du nouveau verre",
+     "Du papier",
+     "Du plastique",
+     "Du bois"
+    ],
+    "answer": 0
+   },
+   "short": "Nouveau verre",
+   "big": "A. DU NOUVEAU VERRE",
+   "voice_q": "Que devient le verre quand on le recycle ?",
+   "voice_r": "Du nouveau verre, à l'infini !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍌",
+    "prompt": "Où peut-on mettre les épluchures de fruits et légumes pour faire de l'engrais ?",
+    "options": [
+     "Dans le compost",
+     "Dans l'évier",
+     "Dans la poubelle jaune",
+     "Dans les toilettes"
+    ],
+    "answer": 0
+   },
+   "short": "Compost",
+   "big": "A. DANS LE COMPOST",
+   "voice_q": "Où peut-on mettre les épluchures de fruits et légumes pour faire de l'engrais ?",
+   "voice_r": "Dans le compost ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💡",
+    "prompt": "Que faut-il faire en quittant une pièce vide ?",
+    "options": [
+     "Éteindre la lumière",
+     "Allumer la télé",
+     "Ouvrir le frigo",
+     "Laisser le robinet couler"
+    ],
+    "answer": 0
+   },
+   "short": "Éteindre",
+   "big": "A. ÉTEINDRE LA LUMIÈRE",
+   "voice_q": "Que faut-il faire en quittant une pièce vide ?",
+   "voice_r": "Éteindre la lumière !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚿",
+    "prompt": "Quel geste économise le plus d'eau ?",
+    "options": [
+     "Prendre une douche rapide",
+     "Prendre un grand bain",
+     "Laisser couler le robinet",
+     "Laver la voiture tous les jours"
+    ],
+    "answer": 0
+   },
+   "short": "Douche rapide",
+   "big": "A. PRENDRE UNE DOUCHE RAPIDE",
+   "voice_q": "Quel geste économise le plus d'eau ?",
+   "voice_r": "Une douche rapide !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐢",
+    "prompt": "Quel animal marin avale souvent des sacs plastique en les prenant pour des méduses ?",
+    "options": [
+     "La tortue de mer",
+     "Le requin",
+     "Le crabe",
+     "L'hippocampe"
+    ],
+    "answer": 0
+   },
+   "short": "Tortue de mer",
+   "big": "A. LA TORTUE DE MER",
+   "voice_q": "Quel animal marin avale souvent des sacs plastique en les prenant pour des méduses ?",
+   "voice_r": "La tortue de mer ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☀️",
+    "prompt": "Quelle énergie est renouvelable ?",
+    "options": [
+     "L'énergie du vent",
+     "Le pétrole",
+     "Le charbon",
+     "Le gaz"
+    ],
+    "answer": 0
+   },
+   "short": "Le vent",
+   "big": "A. L'ÉNERGIE DU VENT",
+   "voice_q": "Quelle énergie est renouvelable ?",
+   "voice_r": "L'énergie du vent, avec les éoliennes !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⏳",
+    "prompt": "Combien de temps met environ une bouteille en plastique à disparaître dans la nature ?",
+    "options": [
+     "Des centaines d'années",
+     "Une semaine",
+     "Un mois",
+     "Deux ans"
+    ],
+    "answer": 0
+   },
+   "short": "Des siècles",
+   "big": "A. DES CENTAINES D'ANNÉES",
+   "voice_q": "Combien de temps met environ une bouteille en plastique à disparaître dans la nature ?",
+   "voice_r": "Des centaines d'années !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛍️",
+    "prompt": "Que vaut-il mieux utiliser pour faire ses courses ?",
+    "options": [
+     "Un sac réutilisable",
+     "Un sac plastique jetable",
+     "Une boîte en carton neuve",
+     "Rien du tout"
+    ],
+    "answer": 0
+   },
+   "short": "Sac",
+   "big": "A. UN SAC RÉUTILISABLE",
+   "voice_q": "Que vaut-il mieux utiliser pour faire ses courses ?",
+   "voice_r": "Un sac réutilisable !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔄",
+    "prompt": "Comment appelle-t-on le fait de transformer un déchet en nouvel objet ?",
+    "options": [
+     "Le recyclage",
+     "Le gaspillage",
+     "Le bricolage",
+     "Le jardinage"
+    ],
+    "answer": 0
+   },
+   "short": "Recyclage",
+   "big": "A. LE RECYCLAGE",
+   "voice_q": "Comment appelle-t-on le fait de transformer un déchet en nouvel objet ?",
+   "voice_r": "C'est le recyclage !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
