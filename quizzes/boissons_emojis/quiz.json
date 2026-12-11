@@ -1,0 +1,137 @@
+{
+ "title": "BOISSONS",
+ "logo": "🥤",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🥤",
+   "☕",
+   "🧃",
+   "🍵",
+   "🥛"
+  ]
+ },
+ "accroche_screen": "10 BOISSONS\nEN EMOJIS !",
+ "accroche_voice": "Dix boissons cachées dans les émojis. Santé, et c'est parti !",
+ "default_qtext": "QUELLE\nBOISSON ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍊🧃"
+   },
+   "short": "Jus d'orange",
+   "big": "JUS\nD'ORANGE",
+   "voice_r": "C'est le jus d'orange ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍫🥛🔥"
+   },
+   "short": "Chocolat chaud",
+   "big": "CHOCOLAT\nCHAUD",
+   "voice_r": "C'est le chocolat chaud !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍋💧🧊"
+   },
+   "short": "Citronnade",
+   "big": "LA\nCITRONNADE",
+   "voice_r": "C'est la citronnade ! Bien joué !",
+   "voice_q": "Au suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍓🍌🥤"
+   },
+   "short": "Smoothie",
+   "big": "LE\nSMOOTHIE",
+   "voice_r": "C'est le smoothie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍵🇯🇵💚"
+   },
+   "short": "Thé vert",
+   "big": "THÉ\nVERT",
+   "voice_r": "C'est le thé vert !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥛🍓"
+   },
+   "short": "Lait fraise",
+   "big": "LAIT\nFRAISE",
+   "voice_r": "C'est le lait à la fraise ! Bravo !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍎🧃"
+   },
+   "short": "Jus de pomme",
+   "big": "JUS DE\nPOMME",
+   "voice_r": "C'est le jus de pomme !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "☕🥛☁️"
+   },
+   "short": "Cappuccino",
+   "big": "LE\nCAPPUCCINO",
+   "voice_r": "C'est le cappuccino !",
+   "voice_q": "Attention !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥥💧"
+   },
+   "short": "Eau de coco",
+   "big": "EAU DE\nCOCO",
+   "voice_r": "C'est l'eau de coco !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧋⚫"
+   },
+   "short": "Thé aux perles",
+   "big": "THÉ AUX\nPERLES",
+   "voice_r": "C'est le thé aux perles !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

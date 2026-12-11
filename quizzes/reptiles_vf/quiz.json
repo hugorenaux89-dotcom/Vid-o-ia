@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🦎",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦎",
+   "🐍",
+   "🐢",
+   "🐊",
+   "🦖"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES REPTILES !",
+ "accroche_voice": "Vrai ou faux, spécial reptiles. Attention, ça mord !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦎",
+    "text": "Certains lézards peuvent perdre leur queue pour échapper à un prédateur.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certains lézards peuvent perdre leur queue pour échapper à un prédateur.",
+   "voice_r": "Vrai ! Et elle repousse ensuite !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐍",
+    "text": "Les serpents ont des paupières pour cligner des yeux.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les serpents ont des paupières pour cligner des yeux.",
+   "voice_r": "Faux ! Leurs yeux sont protégés par une écaille transparente !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐍",
+    "text": "Un serpent peut avaler une proie plus grosse que sa tête.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un serpent peut avaler une proie plus grosse que sa tête.",
+   "voice_r": "Vrai ! Sa mâchoire s'écarte énormément !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌡️",
+    "text": "Les reptiles ont le sang froid : ils se réchauffent au soleil.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les reptiles ont le sang froid : ils se réchauffent au soleil.",
+   "voice_r": "Vrai ! Leur température dépend de l'extérieur !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦎",
+    "text": "Les geckos peuvent marcher au plafond.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les geckos peuvent marcher au plafond.",
+   "voice_r": "Vrai ! Leurs pattes ont des millions de poils minuscules qui collent !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐊",
+    "text": "Le crocodile pleure quand il est triste.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le crocodile pleure quand il est triste.",
+   "voice_r": "Faux ! Ses larmes servent juste à humidifier ses yeux !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐍",
+    "text": "Les serpents sentent les odeurs avec leur langue.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les serpents sentent les odeurs avec leur langue.",
+   "voice_r": "Vrai ! Leur langue fourchue capte les odeurs dans l'air !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥚",
+    "text": "La plupart des reptiles pondent des œufs.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La plupart des reptiles pondent des œufs.",
+   "voice_r": "Vrai ! Mais quelques serpents et lézards font des petits vivants !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐢",
+    "text": "Certaines tortues peuvent vivre plus de cent ans.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certaines tortues peuvent vivre plus de cent ans.",
+   "voice_r": "Vrai ! Les tortues géantes battent des records de longévité !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐢",
+    "text": "Les tortues de mer reviennent pondre sur la plage où elles sont nées.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les tortues de mer reviennent pondre sur la plage où elles sont nées.",
+   "voice_r": "Vrai ! Même après des milliers de kilomètres de voyage !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

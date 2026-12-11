@@ -1,0 +1,221 @@
+{
+ "title": "ALLEMAGNE",
+ "logo": "🇩🇪",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇩🇪",
+   "🥨",
+   "🏰",
+   "🚗",
+   "🌭"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR L'ALLEMAGNE !",
+ "accroche_voice": "Dix questions sur l'Allemagne. Achtung, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚙",
+    "prompt": "Quelle marque de voitures allemande signifie « voiture du peuple » ?",
+    "options": [
+     "Volkswagen",
+     "Renault",
+     "Fiat",
+     "Toyota"
+    ],
+    "answer": 0
+   },
+   "short": "Volkswagen",
+   "big": "A. VOLKSWAGEN",
+   "voice_q": "Quelle marque de voitures allemande signifie « voiture du peuple » ?",
+   "voice_r": "C'est Volkswagen ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏛️",
+    "prompt": "Quel monument à colonnes surmonté d'un char est le symbole de Berlin ?",
+    "options": [
+     "La porte de Brandebourg",
+     "L'arc de Triomphe",
+     "Le Colisée",
+     "Big Ben"
+    ],
+    "answer": 0
+   },
+   "short": "Porte de",
+   "big": "A. LA PORTE DE BRANDEBOURG",
+   "voice_q": "Quel monument à colonnes surmonté d'un char est le symbole de Berlin ?",
+   "voice_r": "C'est la porte de Brandebourg !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌭",
+    "prompt": "Quelle saucisse allemande se mange coupée en morceaux avec une sauce au curry ?",
+    "options": [
+     "La currywurst",
+     "Le chorizo",
+     "Le hot-dog",
+     "La merguez"
+    ],
+    "answer": 0
+   },
+   "short": "Currywurst",
+   "big": "A. LA CURRYWURST",
+   "voice_q": "Quelle saucisse allemande se mange coupée en morceaux avec une sauce au curry ?",
+   "voice_r": "C'est la currywurst ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⭐",
+    "prompt": "Quelle marque de voitures allemande a pour logo une étoile à trois branches ?",
+    "options": [
+     "Mercedes",
+     "Peugeot",
+     "Ferrari",
+     "Volvo"
+    ],
+    "answer": 0
+   },
+   "short": "Mercedes",
+   "big": "A. MERCEDES",
+   "voice_q": "Quelle marque de voitures allemande a pour logo une étoile à trois branches ?",
+   "voice_r": "C'est Mercedes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛣️",
+    "prompt": "Comment s'appellent les autoroutes allemandes, parfois sans limite de vitesse ?",
+    "options": [
+     "Les Autobahns",
+     "Les highways",
+     "Les autostradas",
+     "Les périphériques"
+    ],
+    "answer": 0
+   },
+   "short": "Autobahn",
+   "big": "A. LES AUTOBAHNS",
+   "voice_q": "Comment s'appellent les autoroutes allemandes, parfois sans limite de vitesse ?",
+   "voice_r": "Ce sont les Autobahns !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌲",
+    "prompt": "Quelle grande forêt du sud-ouest de l'Allemagne a donné son nom à un gâteau ?",
+    "options": [
+     "La Forêt-Noire",
+     "La forêt Verte",
+     "La forêt Blanche",
+     "La forêt Rouge"
+    ],
+    "answer": 0
+   },
+   "short": "Forêt-Noire",
+   "big": "A. LA FORÊT-NOIRE",
+   "voice_q": "Quelle grande forêt du sud-ouest de l'Allemagne a donné son nom à un gâteau ?",
+   "voice_r": "C'est la Forêt-Noire ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥬",
+    "prompt": "Quel plat de chou fermenté mange-t-on en Allemagne et en Alsace ?",
+    "options": [
+     "La choucroute",
+     "La ratatouille",
+     "La paella",
+     "Le couscous"
+    ],
+    "answer": 0
+   },
+   "short": "Choucroute",
+   "big": "A. LA CHOUCROUTE",
+   "voice_q": "Quel plat de chou fermenté mange-t-on en Allemagne et en Alsace ?",
+   "voice_r": "C'est la choucroute !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏞️",
+    "prompt": "Quel grand fleuve allemand sert en partie de frontière avec la France ?",
+    "options": [
+     "Le Rhin",
+     "La Loire",
+     "Le Pô",
+     "La Tamise"
+    ],
+    "answer": 0
+   },
+   "short": "Le Rhin",
+   "big": "A. LE RHIN",
+   "voice_q": "Quel grand fleuve allemand sert en partie de frontière avec la France ?",
+   "voice_r": "C'est le Rhin !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐻",
+    "prompt": "Quel animal est le symbole de la ville de Berlin ?",
+    "options": [
+     "L'ours",
+     "Le lion",
+     "L'aigle",
+     "Le loup"
+    ],
+    "answer": 0
+   },
+   "short": "L'ours",
+   "big": "A. L'OURS",
+   "voice_q": "Quel animal est le symbole de la ville de Berlin ?",
+   "voice_r": "C'est l'ours !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗺️",
+    "prompt": "Combien de pays voisins ont une frontière avec l'Allemagne ?",
+    "options": [
+     "Neuf",
+     "Trois",
+     "Cinq",
+     "Douze"
+    ],
+    "answer": 0
+   },
+   "short": "Neuf",
+   "big": "A. NEUF",
+   "voice_q": "Combien de pays voisins ont une frontière avec l'Allemagne ?",
+   "voice_r": "Elle a neuf pays voisins !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

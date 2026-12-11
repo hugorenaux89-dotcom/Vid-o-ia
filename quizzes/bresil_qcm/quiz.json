@@ -1,0 +1,221 @@
+{
+ "title": "BRÉSIL",
+ "logo": "🇧🇷",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇧🇷",
+   "⚽",
+   "🦜",
+   "🌴",
+   "🎭"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LE BRÉSIL !",
+ "accroche_voice": "Dix questions sur le Brésil. Vamos, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗣️",
+    "prompt": "Quelle langue parle-t-on au Brésil ?",
+    "options": [
+     "Le portugais",
+     "L'espagnol",
+     "Le français",
+     "L'anglais"
+    ],
+    "answer": 0
+   },
+   "short": "Portugais",
+   "big": "A. LE PORTUGAIS",
+   "voice_q": "Quelle langue parle-t-on au Brésil ?",
+   "voice_r": "On y parle portugais ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎨",
+    "prompt": "Quelles sont les deux couleurs principales du drapeau brésilien ?",
+    "options": [
+     "Vert et jaune",
+     "Rouge et blanc",
+     "Bleu et rouge",
+     "Noir et orange"
+    ],
+    "answer": 0
+   },
+   "short": "Vert et jaune",
+   "big": "A. VERT ET JAUNE",
+   "voice_q": "Quelles sont les deux couleurs principales du drapeau brésilien ?",
+   "voice_r": "Vert et jaune !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗿",
+    "prompt": "Quelle immense statue domine la ville de Rio, les bras ouverts ?",
+    "options": [
+     "Le Christ Rédempteur",
+     "La statue de la Liberté",
+     "Le Sphinx",
+     "Le Colosse"
+    ],
+    "answer": 0
+   },
+   "short": "Christ",
+   "big": "A. LE CHRIST RÉDEMPTEUR",
+   "voice_q": "Quelle immense statue domine la ville de Rio, les bras ouverts ?",
+   "voice_r": "C'est le Christ Rédempteur ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏙️",
+    "prompt": "Quelle est la plus grande ville du Brésil ?",
+    "options": [
+     "São Paulo",
+     "Lisbonne",
+     "Lima",
+     "Bogota"
+    ],
+    "answer": 0
+   },
+   "short": "São Paulo",
+   "big": "A. SÃO PAULO",
+   "voice_q": "Quelle est la plus grande ville du Brésil ?",
+   "voice_r": "C'est São Paulo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💦",
+    "prompt": "Quelles chutes d'eau géantes se trouvent entre le Brésil et l'Argentine ?",
+    "options": [
+     "Les chutes d'Iguaçu",
+     "Les chutes du Niagara",
+     "Les chutes Victoria",
+     "Les chutes du Rhin"
+    ],
+    "answer": 0
+   },
+   "short": "Iguaçu",
+   "big": "A. LES CHUTES D'IGUAÇU",
+   "voice_q": "Quelles chutes d'eau géantes se trouvent entre le Brésil et l'Argentine ?",
+   "voice_r": "Ce sont les chutes d'Iguaçu !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏆",
+    "prompt": "Combien de Coupes du monde de football le Brésil a-t-il gagnées ?",
+    "options": [
+     "Cinq",
+     "Deux",
+     "Trois",
+     "Huit"
+    ],
+    "answer": 0
+   },
+   "short": "Cinq",
+   "big": "A. CINQ",
+   "voice_q": "Combien de Coupes du monde de football le Brésil a-t-il gagnées ?",
+   "voice_r": "Il en a gagné cinq, un record !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚽",
+    "prompt": "Quel joueur brésilien surnommé le Roi a gagné trois Coupes du monde ?",
+    "options": [
+     "Pelé",
+     "Zidane",
+     "Maradona",
+     "Messi"
+    ],
+    "answer": 0
+   },
+   "short": "Pelé",
+   "big": "A. PELÉ",
+   "voice_q": "Quel joueur brésilien surnommé le Roi a gagné trois Coupes du monde ?",
+   "voice_r": "C'est Pelé !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏖️",
+    "prompt": "Quelle célèbre plage de Rio a donné son nom à une chanson ?",
+    "options": [
+     "Copacabana",
+     "Malibu",
+     "La Croisette",
+     "Waikiki"
+    ],
+    "answer": 0
+   },
+   "short": "Copacabana",
+   "big": "A. COPACABANA",
+   "voice_q": "Quelle célèbre plage de Rio a donné son nom à une chanson ?",
+   "voice_r": "C'est Copacabana !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕺",
+    "prompt": "Quelle danse brésilienne mélange combat et acrobaties en musique ?",
+    "options": [
+     "La capoeira",
+     "Le flamenco",
+     "La valse",
+     "Le twist"
+    ],
+    "answer": 0
+   },
+   "short": "Capoeira",
+   "big": "A. LA CAPOEIRA",
+   "voice_q": "Quelle danse brésilienne mélange combat et acrobaties en musique ?",
+   "voice_r": "C'est la capoeira !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☕",
+    "prompt": "De quel produit le Brésil est-il le premier producteur mondial ?",
+    "options": [
+     "Le café",
+     "Le riz",
+     "Le blé",
+     "La vanille"
+    ],
+    "answer": 0
+   },
+   "short": "Le café",
+   "big": "A. LE CAFÉ",
+   "voice_q": "De quel produit le Brésil est-il le premier producteur mondial ?",
+   "voice_r": "C'est le café !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
