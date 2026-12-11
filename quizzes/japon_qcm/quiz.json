@@ -1,0 +1,221 @@
+{
+ "title": "JAPON",
+ "logo": "🗾",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🗾",
+   "🌸",
+   "🗻",
+   "🍱",
+   "🎎"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LE JAPON !",
+ "accroche_voice": "Dix questions sur le Japon, le pays du soleil levant. Konnichiwa !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐟",
+    "prompt": "Comment s'appelle le poisson cru servi en fines tranches au Japon ?",
+    "options": [
+     "Le sashimi",
+     "Le carpaccio",
+     "Le ceviche",
+     "Le tartare"
+    ],
+    "answer": 0
+   },
+   "short": "Sashimi",
+   "big": "A. LE SASHIMI",
+   "voice_q": "Comment s'appelle le poisson cru servi en fines tranches au Japon ?",
+   "voice_r": "C'est le sashimi ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦢",
+    "prompt": "Quel oiseau en papier plié est un symbole de paix au Japon ?",
+    "options": [
+     "La grue",
+     "Le pigeon",
+     "Le perroquet",
+     "Le hibou"
+    ],
+    "answer": 0
+   },
+   "short": "La grue",
+   "big": "A. LA GRUE",
+   "voice_q": "Quel oiseau en papier plié est un symbole de paix au Japon ?",
+   "voice_r": "C'est la grue en origami !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛩️",
+    "prompt": "Comment s'appelle le grand portail rouge à l'entrée des sanctuaires japonais ?",
+    "options": [
+     "Le torii",
+     "L'arc de triomphe",
+     "Le pont-levis",
+     "La pagode"
+    ],
+    "answer": 0
+   },
+   "short": "Torii",
+   "big": "A. LE TORII",
+   "voice_q": "Comment s'appelle le grand portail rouge à l'entrée des sanctuaires japonais ?",
+   "voice_r": "C'est le torii ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚄",
+    "prompt": "Comment s'appelle le train à grande vitesse japonais ?",
+    "options": [
+     "Le Shinkansen",
+     "L'Eurostar",
+     "Le Thalys",
+     "L'Orient-Express"
+    ],
+    "answer": 0
+   },
+   "short": "Shinkansen",
+   "big": "A. LE SHINKANSEN",
+   "voice_q": "Comment s'appelle le train à grande vitesse japonais ?",
+   "voice_r": "C'est le Shinkansen !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍜",
+    "prompt": "Quelle soupe de nouilles est un plat très populaire au Japon ?",
+    "options": [
+     "Les ramens",
+     "Le gaspacho",
+     "La bouillabaisse",
+     "Le borchtch"
+    ],
+    "answer": 0
+   },
+   "short": "Ramens",
+   "big": "A. LES RAMENS",
+   "voice_q": "Quelle soupe de nouilles est un plat très populaire au Japon ?",
+   "voice_r": "Ce sont les ramens !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍵",
+    "prompt": "Comment s'appelle le thé vert en poudre japonais ?",
+    "options": [
+     "Le matcha",
+     "Le chaï",
+     "Le rooibos",
+     "Le maté"
+    ],
+    "answer": 0
+   },
+   "short": "Matcha",
+   "big": "A. LE MATCHA",
+   "voice_q": "Comment s'appelle le thé vert en poudre japonais ?",
+   "voice_r": "C'est le matcha ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👘",
+    "prompt": "Comment s'appelle la longue robe traditionnelle japonaise ?",
+    "options": [
+     "Le kimono",
+     "Le sari",
+     "Le kilt",
+     "Le poncho"
+    ],
+    "answer": 0
+   },
+   "short": "Kimono",
+   "big": "A. LE KIMONO",
+   "voice_q": "Comment s'appelle la longue robe traditionnelle japonaise ?",
+   "voice_r": "C'est le kimono !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤼",
+    "prompt": "Quel sport japonais oppose deux lutteurs très lourds ?",
+    "options": [
+     "Le sumo",
+     "Le karaté",
+     "Le kendo",
+     "L'aïkido"
+    ],
+    "answer": 0
+   },
+   "short": "Sumo",
+   "big": "A. LE SUMO",
+   "voice_q": "Quel sport japonais oppose deux lutteurs très lourds ?",
+   "voice_r": "C'est le sumo !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📚",
+    "prompt": "Comment appelle-t-on les bandes dessinées japonaises ?",
+    "options": [
+     "Les mangas",
+     "Les comics",
+     "Les fumetti",
+     "Les albums"
+    ],
+    "answer": 0
+   },
+   "short": "Mangas",
+   "big": "A. LES MANGAS",
+   "voice_q": "Comment appelle-t-on les bandes dessinées japonaises ?",
+   "voice_r": "Ce sont les mangas !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏝️",
+    "prompt": "Le Japon est composé de combien d'îles principales ?",
+    "options": [
+     "Quatre",
+     "Une",
+     "Douze",
+     "Cent"
+    ],
+    "answer": 0
+   },
+   "short": "Quatre",
+   "big": "A. QUATRE",
+   "voice_q": "Le Japon est composé de combien d'îles principales ?",
+   "voice_r": "Quatre îles principales, et des milliers de petites !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

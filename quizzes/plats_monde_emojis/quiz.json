@@ -1,0 +1,137 @@
+{
+ "title": "PLATS DU MONDE",
+ "logo": "🍲",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🍲",
+   "🍕",
+   "🌮",
+   "🍜",
+   "🥘"
+  ]
+ },
+ "accroche_screen": "10 PLATS\nEN EMOJIS !",
+ "accroche_voice": "Dix plats célèbres cachés dans les émojis. Bon appétit !",
+ "default_qtext": "QUEL\nPLAT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍝🍅"
+   },
+   "short": "Spaghetti",
+   "big": "LES\nSPAGHETTI",
+   "voice_r": "Ce sont les spaghetti à la bolognaise !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍕🔥"
+   },
+   "short": "Pizza au feu",
+   "big": "LA PIZZA",
+   "voice_r": "C'est la pizza cuite au feu de bois !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍞🧀🍖"
+   },
+   "short": "Croque-monsieu",
+   "big": "LE CROQUE-\nMONSIEUR",
+   "voice_r": "C'est le croque-monsieur ! Bien joué !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥔🧀🥓"
+   },
+   "short": "Tartiflette",
+   "big": "LA\nTARTIFLETTE",
+   "voice_r": "C'est la tartiflette savoyarde !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥞🍁"
+   },
+   "short": "Pancakes",
+   "big": "LES\nPANCAKES",
+   "voice_r": "Ce sont les pancakes au sirop d'érable !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍲🥩🥕"
+   },
+   "short": "Pot-au-feu",
+   "big": "LE\nPOT-AU-FEU",
+   "voice_r": "C'est le pot-au-feu ! Bravo !",
+   "voice_q": "Facile ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐟🍟🇬🇧"
+   },
+   "short": "Fish and chips",
+   "big": "FISH AND\nCHIPS",
+   "voice_r": "C'est le fish and chips anglais !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍣🍱"
+   },
+   "short": "Bento",
+   "big": "LE BENTO",
+   "voice_r": "C'est le bento, la boîte-repas japonaise !",
+   "voice_q": "Et celle-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧅🍲🧀"
+   },
+   "short": "Soupe à",
+   "big": "SOUPE À\nL'OIGNON",
+   "voice_r": "C'est la soupe à l'oignon gratinée !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥙🔥"
+   },
+   "short": "Kebab",
+   "big": "LE KEBAB",
+   "voice_r": "C'est le kebab !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "CODE DE LA ROUTE",
+ "logo": "🚦",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🚦",
+   "🚗",
+   "🚸",
+   "🛑",
+   "🚲"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LA ROUTE !",
+ "accroche_voice": "Dix questions sur le code de la route et la sécurité. Attache ta ceinture !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚦",
+    "prompt": "Que doit faire un piéton quand le bonhomme est rouge ?",
+    "options": [
+     "Attendre",
+     "Courir",
+     "Traverser",
+     "Siffler"
+    ],
+    "answer": 0
+   },
+   "short": "Attendre",
+   "big": "A. ATTENDRE",
+   "voice_q": "Que doit faire un piéton quand le bonhomme est rouge ?",
+   "voice_r": "Il doit attendre sur le trottoir !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚌",
+    "prompt": "Où doit-on attendre le bus ?",
+    "options": [
+     "À l'arrêt de bus",
+     "Au milieu de la route",
+     "Sur un rond-point",
+     "Sur l'autoroute"
+    ],
+    "answer": 0
+   },
+   "short": "Arrêt de bus",
+   "big": "A. À L'ARRÊT DE BUS",
+   "voice_q": "Où doit-on attendre le bus ?",
+   "voice_r": "À l'arrêt de bus, sur le trottoir !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦓",
+    "prompt": "Comment s'appelle le passage où les piétons traversent la route ?",
+    "options": [
+     "Le passage piéton",
+     "La bretelle",
+     "Le rond-point",
+     "La bande d'arrêt"
+    ],
+    "answer": 0
+   },
+   "short": "Passage piéton",
+   "big": "A. LE PASSAGE PIÉTON",
+   "voice_q": "Comment s'appelle le passage où les piétons traversent la route ?",
+   "voice_r": "C'est le passage piéton ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚲",
+    "prompt": "Quel équipement protège la tête à vélo ?",
+    "options": [
+     "Le casque",
+     "La sonnette",
+     "Le panier",
+     "La béquille"
+    ],
+    "answer": 0
+   },
+   "short": "Casque",
+   "big": "A. LE CASQUE",
+   "voice_q": "Quel équipement protège la tête à vélo ?",
+   "voice_r": "C'est le casque !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔺",
+    "prompt": "Quelle forme ont la plupart des panneaux de danger en France ?",
+    "options": [
+     "Un triangle",
+     "Un rond",
+     "Un losange",
+     "Une étoile"
+    ],
+    "answer": 0
+   },
+   "short": "Triangle",
+   "big": "A. UN TRIANGLE",
+   "voice_q": "Quelle forme ont la plupart des panneaux de danger en France ?",
+   "voice_r": "Un triangle rouge et blanc !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚑",
+    "prompt": "Que doit faire une voiture quand une ambulance arrive avec sa sirène ?",
+    "options": [
+     "Lui laisser le passage",
+     "Accélérer",
+     "Klaxonner",
+     "La suivre"
+    ],
+    "answer": 0
+   },
+   "short": "Laisser passer",
+   "big": "A. LUI LAISSER LE PASSAGE",
+   "voice_q": "Que doit faire une voiture quand une ambulance arrive avec sa sirène ?",
+   "voice_r": "Il faut lui laisser le passage !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🟡",
+    "prompt": "Que signifie un feu orange ?",
+    "options": [
+     "S'arrêter si possible",
+     "Accélérer",
+     "Tourner",
+     "Klaxonner"
+    ],
+    "answer": 0
+   },
+   "short": "S'arrêter",
+   "big": "A. S'ARRÊTER SI POSSIBLE",
+   "voice_q": "Que signifie un feu orange ?",
+   "voice_r": "Il faut s'arrêter si on peut le faire sans danger !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔄",
+    "prompt": "Dans quel sens tourne-t-on dans un rond-point en France ?",
+    "options": [
+     "Sens inverse des aiguilles d'une montre",
+     "Sens des aiguilles d'une montre",
+     "Au choix",
+     "En marche arrière"
+    ],
+    "answer": 0
+   },
+   "short": "Sens",
+   "big": "A. SENS INVERSE DES AIGUILLES D'UNE MONTRE",
+   "voice_q": "Dans quel sens tourne-t-on dans un rond-point en France ?",
+   "voice_r": "Dans le sens inverse des aiguilles d'une montre !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦺",
+    "prompt": "Quel vêtement doit-on porter en cas de panne au bord de la route ?",
+    "options": [
+     "Le gilet jaune",
+     "Le manteau noir",
+     "Le pyjama",
+     "Le maillot de bain"
+    ],
+    "answer": 0
+   },
+   "short": "Gilet jaune",
+   "big": "A. LE GILET JAUNE",
+   "voice_q": "Quel vêtement doit-on porter en cas de panne au bord de la route ?",
+   "voice_r": "Le gilet jaune réfléchissant !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧒",
+    "prompt": "À partir de quel âge peut-on conduire une voiture seul en France ?",
+    "options": [
+     "Dix-huit ans",
+     "Douze ans",
+     "Quinze ans",
+     "Vingt-cinq ans"
+    ],
+    "answer": 0
+   },
+   "short": "18 ans",
+   "big": "A. DIX-HUIT ANS",
+   "voice_q": "À partir de quel âge peut-on conduire une voiture seul en France ?",
+   "voice_r": "À partir de dix-huit ans, avec le permis !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

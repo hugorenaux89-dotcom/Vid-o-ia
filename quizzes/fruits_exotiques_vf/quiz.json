@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🥭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🥭",
+   "🍍",
+   "🥥",
+   "🐉",
+   "🍌"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nFRUITS EXOTIQUES !",
+ "accroche_voice": "Vrai ou faux, spécial fruits exotiques. Ça va être juteux !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥥",
+    "text": "La noix de coco peut flotter sur la mer pendant des semaines.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La noix de coco peut flotter sur la mer pendant des semaines.",
+   "voice_r": "Vrai ! C'est comme ça qu'elle voyage d'île en île !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐉",
+    "text": "Le fruit du dragon pousse sur un cactus.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le fruit du dragon pousse sur un cactus.",
+   "voice_r": "Vrai ! C'est le fruit d'un cactus grimpant !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥭",
+    "text": "La mangue est le fruit national de l'Inde.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La mangue est le fruit national de l'Inde.",
+   "voice_r": "Vrai ! On y cultive des centaines de variétés !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍌",
+    "text": "Les bananes poussent la tête en bas, vers le sol.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les bananes poussent la tête en bas, vers le sol.",
+   "voice_r": "Faux ! Elles poussent vers le haut, vers le soleil !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍈",
+    "text": "Le melon est un fruit qui ne pousse que sous les tropiques.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le melon est un fruit qui ne pousse que sous les tropiques.",
+   "voice_r": "Faux ! On le cultive aussi en France, comme à Cavaillon !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍋",
+    "text": "Le citron vert et le citron jaune sont exactement le même fruit.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le citron vert et le citron jaune sont exactement le même fruit.",
+   "voice_r": "Faux ! Ce sont deux espèces différentes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥝",
+    "text": "Le kiwi vient à l'origine de Chine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le kiwi vient à l'origine de Chine.",
+   "voice_r": "Vrai ! On l'appelait la groseille de Chine !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌴",
+    "text": "Les dattes poussent sur des palmiers.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les dattes poussent sur des palmiers.",
+   "voice_r": "Vrai ! Sur le palmier dattier !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🫐",
+    "text": "La papaye contient des graines noires au centre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La papaye contient des graines noires au centre.",
+   "voice_r": "Vrai ! Elles ressemblent à des petites perles !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌰",
+    "text": "Le litchi a une peau rugueuse et rose qu'on enlève avant de le manger.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le litchi a une peau rugueuse et rose qu'on enlève avant de le manger.",
+   "voice_r": "Vrai ! Dessous, sa chair est blanche et sucrée !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
