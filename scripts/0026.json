@@ -1,0 +1,213 @@
+{
+  "numero": 26,
+  "matiere": "Physique-Chimie",
+  "niveau": "Brevet",
+  "notion": "pH : acide ou basique",
+  "format": "Comparaison",
+  "accroche": "Si tu ne retiens qu'une chose",
+  "ambiance": "Infographie minimaliste",
+  "miniature": "ACIDE OU BASIQUE ?",
+  "titres": [
+    "pH : acide ou basique ? La seule chose à retenir (Brevet)",
+    "Citron contre eau de Javel : le match du pH",
+    "pH en 2 minutes : acide, neutre, basique"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Une seule chose : le chiffre 7",
+      "voix": "Si tu ne retiens qu'une chose sur le pH : tout se joue autour du chiffre sept.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "7️⃣"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Le pH va de 0 à 14",
+      "voix": "Le pH, c'est un nombre entre zéro et quatorze qui dit si une solution est acide, neutre ou basique.",
+      "illu": {
+        "type": "echelle",
+        "min": 0,
+        "max": 14,
+        "marques": [
+          [
+            2,
+            "citron"
+          ],
+          [
+            7,
+            "eau pure"
+          ],
+          [
+            12,
+            "javel"
+          ]
+        ],
+        "couleurs": [
+          "#e53935",
+          "#fb8c00",
+          "#43a047",
+          "#1e88e5",
+          "#5e35b1"
+        ],
+        "titre": "Échelle de pH"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "pH < 7 : ACIDE",
+      "voix": "En dessous de sept, la solution est acide. Le citron, environ deux. Le vinaigre, environ trois.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🍋"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "pH = 7 : NEUTRE",
+      "voix": "Pile à sept, elle est neutre. C'est le cas de l'eau pure.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💧"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "pH > 7 : BASIQUE",
+      "voix": "Au-dessus de sept, elle est basique. L'eau savonneuse, environ dix. L'eau de Javel, environ douze.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧼"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Acide : beaucoup d'ions H⁺",
+      "voix": "Pourquoi ? Une solution acide contient plus d'ions hydrogène H plus que d'ions hydroxyde H O moins. Une solution basique, c'est l'inverse.",
+      "illu": {
+        "type": "vs",
+        "gauche": "🍋",
+        "droite": "🧼"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Plus on s'éloigne de 7, plus c'est fort",
+      "voix": "Et plus le pH s'éloigne de sept, plus la solution est acide ou basique. Un pH de un est bien plus acide qu'un pH de cinq.",
+      "illu": {
+        "type": "echelle",
+        "min": 0,
+        "max": 14,
+        "marques": [
+          [
+            2,
+            "citron"
+          ],
+          [
+            7,
+            "eau pure"
+          ],
+          [
+            12,
+            "javel"
+          ]
+        ],
+        "couleurs": [
+          "#e53935",
+          "#fb8c00",
+          "#43a047",
+          "#1e88e5",
+          "#5e35b1"
+        ],
+        "titre": "Échelle de pH"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Diluer un acide : le pH monte… mais reste < 7",
+      "voix": "Le piège : si tu dilues un acide avec de l'eau, son pH augmente et se rapproche de sept. Mais il ne devient jamais basique.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "On mesure avec un pH-mètre",
+      "voix": "Pour le mesurer, on utilise un pH-mètre, ou du papier pH qui change de couleur.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧪"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : pH = 9 ?",
+      "voix": "À toi ! Une solution a un pH de neuf. Est-elle acide, neutre ou basique ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "9 > 7 → BASIQUE",
+      "voix": "Neuf est plus grand que sept : la solution est basique.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "pH < 7 : acide",
+        "pH = 7 : neutre",
+        "pH > 7 : basique"
+      ],
+      "voix": "Retiens : en dessous de sept, acide. Pile sept, neutre. Au-dessus de sept, basique."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Le pH expliqué simplement : acide, neutre ou basique, avec des exemples du quotidien et le piège de la dilution.\n\nÀ retenir :\n1. pH < 7 : solution acide ; pH = 7 : neutre ; pH > 7 : basique.\n2. Une solution acide contient plus d'ions H⁺ que d'ions HO⁻.\n3. Diluer un acide fait monter son pH vers 7, sans le dépasser.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "ph",
+    "acide",
+    "basique",
+    "neutre",
+    "ions h+",
+    "brevet physique chimie",
+    "brevet 2027",
+    "chimie 3ème",
+    "dilution",
+    "ph-mètre",
+    "physique chimie",
+    "révision",
+    "cours physique",
+    "réviser la physique",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#PhysiqueChimie",
+    "#Chimie"
+  ],
+  "commentaire": "Le jus de citron, tu dirais quel pH ?",
+  "verification": [
+    "Valeurs usuelles : citron ≈ 2, vinaigre ≈ 3, eau pure = 7 (à 25 °C), eau savonneuse ≈ 10, eau de Javel ≈ 12."
+  ]
+}

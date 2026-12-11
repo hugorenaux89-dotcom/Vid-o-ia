@@ -1,0 +1,167 @@
+{
+  "numero": 36,
+  "matiere": "SVT",
+  "niveau": "Brevet",
+  "notion": "Reproduction et puberté",
+  "format": "Comparaison",
+  "accroche": "Si tu ne retiens qu'une chose",
+  "ambiance": "Infographie minimaliste",
+  "miniature": "PUBERTÉ : FILLES VS GARÇONS",
+  "titres": [
+    "Puberté : ce qui change chez les filles et les garçons (Brevet)",
+    "La puberté expliquée simplement : hormones et organes",
+    "Reproduction : la seule chose à retenir pour le Brevet"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Une seule chose : les organes deviennent fonctionnels",
+      "voix": "Si tu ne retiens qu'une chose : à la puberté, les organes reproducteurs deviennent fonctionnels.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌱"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Quand ? Vers 10 – 14 ans",
+      "voix": "La puberté commence en général entre dix et quatorze ans, un peu plus tôt chez les filles en moyenne.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📅"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Le chef d'orchestre : le cerveau",
+      "voix": "C'est le cerveau qui donne le signal, en commandant aux organes reproducteurs de produire des hormones.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Garçons : testicules → testostérone",
+      "voix": "Chez les garçons, les testicules produisent la testostérone. Ils fabriquent des spermatozoïdes en continu, toute la vie.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧬"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Filles : ovaires → œstrogènes, progestérone",
+      "voix": "Chez les filles, les ovaires produisent les œstrogènes et la progestérone.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧬"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Cycle d'environ 28 jours",
+      "voix": "Leur fonctionnement est cyclique : environ vingt-huit jours. Vers le milieu, en général un ovule est libéré : c'est l'ovulation.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔄"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Règles = début du cycle",
+      "voix": "S'il n'y a pas de fécondation, la paroi de l'utérus s'élimine : ce sont les règles, qui marquent le début d'un nouveau cycle.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📆"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "Comparaison",
+      "items": [
+        "Garçons : production continue",
+        "Filles : fonctionnement cyclique",
+        "Les deux : hormones commandées par le cerveau"
+      ],
+      "voix": "La grande différence : production continue chez les garçons, fonctionnement cyclique chez les filles. Dans les deux cas, c'est le cerveau qui commande."
+    },
+    {
+      "type": "piege",
+      "ecran": "Continu ≠ cyclique",
+      "voix": "Le piège au Brevet : ne dis pas que les garçons ont un cycle. Leur production est continue.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : quelle hormone fabriquent les testicules ?",
+      "voix": "À toi ! Quelle hormone est produite par les testicules ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "La TESTOSTÉRONE",
+      "voix": "La testostérone.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Puberté : organes reproducteurs fonctionnels",
+        "Testostérone (testicules) / œstrogènes, progestérone (ovaires)",
+        "Continu chez l'homme, cyclique chez la femme"
+      ],
+      "voix": "Retiens : à la puberté, les organes deviennent fonctionnels. Les hormones sont commandées par le cerveau. Continu chez l'homme, cyclique chez la femme."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La puberté et la reproduction pour le Brevet : hormones, comparaison filles et garçons, et cycle menstruel.\n\nÀ retenir :\n1. À la puberté, les organes reproducteurs deviennent fonctionnels.\n2. Testicules : testostérone ; ovaires : œstrogènes et progestérone, sous le contrôle du cerveau.\n3. Production continue chez l'homme, fonctionnement cyclique (environ 28 jours) chez la femme.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "puberté",
+    "reproduction",
+    "hormones",
+    "testostérone",
+    "cycle menstruel",
+    "ovulation",
+    "brevet svt",
+    "svt 4ème",
+    "brevet 2027",
+    "appareil reproducteur",
+    "svt",
+    "révision",
+    "cours svt",
+    "réviser les svt",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#SVT",
+    "#Reproduction"
+  ],
+  "commentaire": "C'est clair la différence continu / cyclique ?",
+  "verification": [
+    "Âges et durée du cycle donnés comme moyennes, variables selon les personnes."
+  ]
+}

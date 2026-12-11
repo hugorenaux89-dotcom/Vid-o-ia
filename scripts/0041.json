@@ -1,0 +1,210 @@
+{
+  "numero": 41,
+  "matiere": "SVT",
+  "niveau": "Bac",
+  "notion": "La régulation de la glycémie",
+  "format": "Explication express",
+  "accroche": "Question choc",
+  "ambiance": "Tableau noir à la craie",
+  "miniature": "1 G/L, MÊME APRÈS UN GÂTEAU",
+  "titres": [
+    "Régulation de la glycémie : insuline et glucagon (Bac SVT)",
+    "Pourquoi ton sucre dans le sang reste à 1 g/L",
+    "Glycémie et diabète expliqués en 2 minutes"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Un gâteau… et toujours ~1 g/L ?",
+      "voix": "Question choc : tu manges un énorme gâteau. Pourtant, quelques heures plus tard, ton sang contient toujours environ un gramme de sucre par litre. Comment ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🍰 ❓"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Glycémie ≈ 1 g/L",
+      "voix": "La glycémie, c'est la concentration de glucose dans le sang. Elle reste proche d'un gramme par litre.",
+      "illu": {
+        "type": "courbe",
+        "f": "1+0.4*x*exp(1-x)",
+        "xmin": 0,
+        "xmax": 6,
+        "ymin": 0,
+        "ymax": 1.8,
+        "points": [
+          [
+            1,
+            1.4,
+            "repas"
+          ],
+          [
+            5,
+            1.03,
+            "≈ 1 g/L"
+          ]
+        ],
+        "nom": "glycémie (g/L)"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Le chef : le pancréas",
+      "voix": "Le chef de la régulation, c'est le pancréas. Il produit deux hormones.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎛️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Après un repas : INSULINE",
+      "voix": "Après un repas, la glycémie monte. Le pancréas libère de l'insuline.",
+      "illu": {
+        "type": "courbe",
+        "f": "1+0.4*x*exp(1-x)",
+        "xmin": 0,
+        "xmax": 6,
+        "ymin": 0,
+        "ymax": 1.8,
+        "points": [
+          [
+            1,
+            1.4,
+            "repas"
+          ],
+          [
+            5,
+            1.03,
+            "≈ 1 g/L"
+          ]
+        ],
+        "nom": "glycémie (g/L)"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Insuline → on stocke",
+      "voix": "L'insuline fait entrer le glucose dans les cellules, et le fait stocker sous forme de glycogène, dans le foie et les muscles. La glycémie baisse.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📦"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "À jeun : GLUCAGON",
+      "voix": "À jeun, la glycémie baisse. Le pancréas libère alors du glucagon.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⏳"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Glucagon → le foie libère",
+      "voix": "Le glucagon pousse le foie à libérer du glucose dans le sang. La glycémie remonte.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔓"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Insuline ↓ glycémie  |  Glucagon ↑",
+      "voix": "Bilan : l'insuline fait baisser la glycémie, le glucagon la fait monter.",
+      "illu": {
+        "type": "vs",
+        "gauche": "⬇️",
+        "droite": "⬆️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Diabète : la régulation échoue",
+      "voix": "Dans le diabète, ça ne marche plus. Type un : le pancréas ne produit plus d'insuline. Type deux : les cellules y répondent mal.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💉"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Glucagon ≠ glycogène",
+      "voix": "Le piège : le glucagon est une hormone. Le glycogène est la forme de stockage du glucose. Les noms se ressemblent !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : quelle hormone après le repas ?",
+      "voix": "À toi ! Quelle hormone est libérée juste après un repas ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "L'INSULINE",
+      "voix": "L'insuline, qui fait baisser la glycémie.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Glycémie ≈ 1 g/L",
+        "Insuline : ↓ glycémie (stockage)",
+        "Glucagon : ↑ glycémie (libération)"
+      ],
+      "voix": "Retiens : environ un gramme par litre. L'insuline fait baisser, le glucagon fait monter. Et ne confonds pas glucagon et glycogène."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La régulation de la glycémie : rôle du pancréas, de l'insuline et du glucagon, et les deux types de diabète.\n\nÀ retenir :\n1. La glycémie est maintenue autour de 1 g/L.\n2. L'insuline fait baisser la glycémie (stockage en glycogène).\n3. Le glucagon fait monter la glycémie (libération de glucose par le foie).\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "glycémie",
+    "insuline",
+    "glucagon",
+    "pancréas",
+    "diabète",
+    "glycogène",
+    "régulation",
+    "bac svt",
+    "svt terminale",
+    "bac 2027",
+    "svt",
+    "révision",
+    "cours svt",
+    "réviser les svt",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#SVT",
+    "#Glycémie"
+  ],
+  "commentaire": "Glucagon et glycogène, tu les confondais ?",
+  "verification": [
+    "Courbe schématique, valeurs indicatives (glycémie à jeun normale ≈ 0,7 à 1,1 g/L)."
+  ]
+}

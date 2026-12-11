@@ -1,0 +1,175 @@
+{
+  "numero": 39,
+  "matiere": "SVT",
+  "niveau": "Bac",
+  "notion": "Mitose et cycle cellulaire",
+  "format": "Fiche flash",
+  "accroche": "Mini-histoire",
+  "ambiance": "Pixel art rétro",
+  "miniature": "PROPHASE, MÉTAPHASE…",
+  "titres": [
+    "Mitose et cycle cellulaire : la fiche flash (Bac SVT)",
+    "La vie d'une cellule racontée en 1 minute",
+    "PMAT : les 4 phases de la mitose à retenir"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "La vie d'une cellule",
+      "voix": "Je suis une cellule de ta peau. Et aujourd'hui, je vais me diviser en deux. Voici mon histoire.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🦠"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Le cycle : interphase puis mitose",
+      "voix": "Ma vie, c'est un cycle : une longue interphase, puis une courte division, la mitose.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔄"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Interphase : je copie mon ADN",
+      "voix": "Pendant l'interphase, en phase S, je copie tout mon ADN. Chaque chromosome a maintenant deux chromatides.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📑"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Astuce : PMAT",
+      "voix": "Puis vient la mitose, en quatre phases. Astuce : P M A T. Prophase, métaphase, anaphase, télophase.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔤"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "P : Prophase",
+      "voix": "Prophase : mes chromosomes se condensent et deviennent visibles.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧶"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "M : Métaphase → au Milieu",
+      "voix": "Métaphase, M comme Milieu : ils s'alignent à l'équateur de la cellule.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "↔️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "A : Anaphase → Arrachées",
+      "voix": "Anaphase, A comme Arrachées : les chromatides se séparent et partent vers chaque pôle.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "↕️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "T : Télophase → Terminé",
+      "voix": "Télophase, T comme Terminé : deux noyaux se forment, puis la cellule se coupe en deux.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Résultat : 2 cellules identiques",
+      "voix": "Résultat : deux cellules filles, génétiquement identiques entre elles, et à moi.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👯"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Mitose : identiques ≠ méiose",
+      "voix": "Le piège : la mitose garde le même nombre de chromosomes et donne des cellules identiques. Ce n'est pas la méiose.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : chromosomes alignés au centre ?",
+      "voix": "À toi ! Pendant quelle phase les chromosomes sont-ils alignés au centre de la cellule ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "La MÉTAPHASE",
+      "voix": "La métaphase, M comme Milieu.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Interphase : réplication de l'ADN (phase S)",
+        "Mitose : P, M, A, T",
+        "2 cellules filles identiques"
+      ],
+      "voix": "Retiens : réplication en phase S. Puis prophase, métaphase, anaphase, télophase. Et deux cellules identiques."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La mitose et le cycle cellulaire en fiche flash : interphase, réplication de l'ADN et les 4 phases PMAT.\n\nÀ retenir :\n1. Le cycle cellulaire alterne interphase (dont la phase S de réplication) et mitose.\n2. Les 4 phases : prophase, métaphase, anaphase, télophase.\n3. La mitose donne 2 cellules filles génétiquement identiques.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "mitose",
+    "cycle cellulaire",
+    "réplication de l'adn",
+    "prophase",
+    "métaphase",
+    "anaphase",
+    "télophase",
+    "bac svt",
+    "svt première",
+    "bac 2027",
+    "svt",
+    "révision",
+    "cours svt",
+    "réviser les svt",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#SVT",
+    "#Mitose"
+  ],
+  "commentaire": "PMAT, tu connaissais ?",
+  "verification": [
+    "Version simplifiée : la prométaphase n'est pas détaillée."
+  ]
+}

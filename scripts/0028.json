@@ -1,0 +1,191 @@
+{
+  "numero": 28,
+  "matiere": "Physique-Chimie",
+  "niveau": "Bac",
+  "notion": "Énergie cinétique et potentielle",
+  "format": "Astuce mnémotechnique",
+  "accroche": "Fait surprenant",
+  "ambiance": "Blueprint technique",
+  "miniature": "VITESSE ×2 = ÉNERGIE ×4",
+  "titres": [
+    "Énergie cinétique et potentielle : l'astuce pour ne plus confondre",
+    "Rouler 2 fois plus vite = 4 fois plus d'énergie !",
+    "Ec, Epp et énergie mécanique en 2 minutes (Bac)"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Vitesse ×2 = énergie ×4 !",
+      "voix": "Fait surprenant : si tu roules deux fois plus vite, ta voiture n'a pas deux fois plus d'énergie… mais quatre fois plus.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🚗 💥"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Astuce : C comme Course, P comme Position",
+      "voix": "Astuce pour ne plus confondre : cinétique, C comme Course, ça dépend de la vitesse. Potentielle, P comme Position, ça dépend de la hauteur.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏃 🧗"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Ec = ½ m v²",
+      "voix": "L'énergie cinétique : un demi, fois la masse, fois la vitesse au carré.",
+      "illu": {
+        "type": "courbe",
+        "f": "0.5*x**2",
+        "xmin": 0,
+        "xmax": 4,
+        "ymin": 0,
+        "ymax": 9,
+        "points": [
+          [
+            1,
+            0.5,
+            "v"
+          ],
+          [
+            2,
+            2,
+            "2v → ×4"
+          ]
+        ],
+        "nom": "Ec selon v"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Le carré explique tout",
+      "voix": "C'est ce carré qui explique le fait surprenant : deux au carré, ça fait quatre.",
+      "illu": {
+        "type": "courbe",
+        "f": "0.5*x**2",
+        "xmin": 0,
+        "xmax": 4,
+        "ymin": 0,
+        "ymax": 9,
+        "points": [
+          [
+            1,
+            0.5,
+            "v"
+          ],
+          [
+            2,
+            2,
+            "2v → ×4"
+          ]
+        ],
+        "nom": "Ec selon v"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Epp = m g z",
+      "voix": "L'énergie potentielle de pesanteur : la masse, fois g, fois l'altitude z.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⛰️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Em = Ec + Epp",
+      "voix": "Leur somme, c'est l'énergie mécanique.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "➕"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Sans frottement : Em se conserve",
+      "voix": "Sans frottement, l'énergie mécanique se conserve : quand un objet tombe, l'énergie potentielle se transforme en énergie cinétique.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎢"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "v en m/s, pas en km/h !",
+      "voix": "Le piège : dans la formule, la vitesse doit être en mètres par seconde, jamais en kilomètres heure. Divise par trois virgule six.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : m = 2 kg, v = 3 m/s. Ec ?",
+      "voix": "À toi ! Un objet de deux kilos va à trois mètres par seconde. Quelle est son énergie cinétique ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "Ec = ½ × 2 × 3² = 9 J",
+      "voix": "Un demi, fois deux, fois trois au carré : neuf joules.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Ec = ½ m v² (C = Course)",
+        "Epp = m g z (P = Position)",
+        "Sans frottement, Em = Ec + Epp se conserve"
+      ],
+      "voix": "Retiens : C comme course, un demi m v carré. P comme position, m g z. Et sans frottement, l'énergie mécanique se conserve."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Énergie cinétique, énergie potentielle et énergie mécanique, avec une astuce pour ne plus les confondre.\n\nÀ retenir :\n1. Ec = ½ m v², avec v en m/s.\n2. Epp = m g z.\n3. Sans frottement, l'énergie mécanique Em = Ec + Epp se conserve.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "énergie cinétique",
+    "énergie potentielle",
+    "énergie mécanique",
+    "conservation de l'énergie",
+    "bac physique",
+    "physique première",
+    "mécanique",
+    "joule",
+    "bac 2027",
+    "astuce physique",
+    "physique chimie",
+    "révision",
+    "cours physique",
+    "réviser la physique",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Physique",
+    "#Énergie"
+  ],
+  "commentaire": "Tu connaissais l'histoire du ×4 ?",
+  "verification": [
+    "½ × 2 × 9 = 9 J ; (2v)² = 4v² donc Ec ×4."
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "numero": 29,
+  "matiere": "Physique-Chimie",
+  "niveau": "Bac",
+  "notion": "Dosage par titrage",
+  "format": "Fiche flash",
+  "accroche": "Mini-histoire",
+  "ambiance": "Pixel art rétro",
+  "miniature": "TITRAGE : LA FICHE",
+  "titres": [
+    "Dosage par titrage : la fiche flash pour le Bac",
+    "Titrage : trouver l'équivalence en 2 minutes",
+    "Ca × Va = Cb × Vbe : la relation à l'équivalence"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "L'histoire d'une goutte",
+      "voix": "Tout se joue à une seule goutte. Une goutte de trop, et la couleur change d'un coup. Voici l'histoire du titrage.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💧"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "But : trouver une concentration inconnue",
+      "voix": "Un titrage sert à trouver la concentration inconnue d'une solution, grâce à une réaction chimique avec une solution connue.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧪"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Burette : solution titrante (connue)",
+      "voix": "Dans la burette, la solution titrante, de concentration connue. Dans le bécher, la solution titrée, à doser.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚗️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "L'équivalence",
+      "voix": "On verse goutte à goutte jusqu'à l'équivalence : le moment où les réactifs ont été introduits dans les proportions de l'équation.",
+      "illu": {
+        "type": "courbe",
+        "f": "7+5*tanh(1.3*(x-12))",
+        "xmin": 0,
+        "xmax": 20,
+        "ymin": 0,
+        "ymax": 14,
+        "points": [
+          [
+            12,
+            7,
+            "équivalence"
+          ]
+        ],
+        "nom": "pH"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Ca × Va = Cb × Vbe",
+      "voix": "Pour une réaction un pour un : C a fois V a, égale C b fois V b E, le volume versé à l'équivalence.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✏️"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "Repérer l'équivalence",
+      "items": [
+        "pH-métrie : le saut de pH",
+        "Indicateur coloré : changement de couleur",
+        "Conductimétrie : changement de pente"
+      ],
+      "voix": "Pour repérer l'équivalence : le saut de pH, le changement de couleur d'un indicateur, ou le changement de pente en conductimétrie."
+    },
+    {
+      "type": "piege",
+      "ecran": "Les coefficients de l'équation comptent !",
+      "voix": "Le piège : si l'équation n'est pas un pour un, il faut tenir compte des coefficients stœchiométriques.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : Va = 10 mL, Cb = 0,10 mol/L, Vbe = 12 mL",
+      "voix": "À toi ! V a égale dix millilitres, C b zéro virgule dix mole par litre, et V b E douze millilitres. Réaction un pour un. Combien vaut C a ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "Ca = 0,10 × 12 ÷ 10 = 0,12 mol/L",
+      "voix": "Zéro virgule dix fois douze, divisé par dix : zéro virgule douze mole par litre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Équivalence : réactifs en proportions stœchiométriques",
+        "Ca·Va = Cb·Vbe (réaction 1 pour 1)",
+        "Saut de pH, couleur ou pente"
+      ],
+      "voix": "Retiens : à l'équivalence, les réactifs sont en proportions stœchiométriques. C a V a égale C b V b E. Et trois façons de la repérer."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Le dosage par titrage en fiche flash : l'équivalence, la relation Ca·Va = Cb·Vbe et comment repérer l'équivalence.\n\nÀ retenir :\n1. À l'équivalence, les réactifs sont introduits dans les proportions stœchiométriques.\n2. Pour une réaction 1 pour 1 : Ca × Va = Cb × Vbe.\n3. On repère l'équivalence par un saut de pH, un changement de couleur ou de pente.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "titrage",
+    "dosage",
+    "équivalence",
+    "titrage ph-métrique",
+    "titrage colorimétrique",
+    "conductimétrie",
+    "bac chimie",
+    "chimie terminale",
+    "bac 2027",
+    "concentration",
+    "physique chimie",
+    "révision",
+    "cours physique",
+    "réviser la physique",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Chimie",
+    "#Titrage"
+  ],
+  "commentaire": "Tu préfères le titrage pH-métrique ou colorimétrique ?",
+  "verification": [
+    "Ca = Cb·Vbe/Va = 0,10 × 12/10 = 0,12 mol/L."
+  ]
+}

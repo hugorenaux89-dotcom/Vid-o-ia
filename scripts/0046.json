@@ -1,0 +1,168 @@
+{
+  "numero": 46,
+  "matiere": "Histoire",
+  "niveau": "Brevet",
+  "notion": "La Ve République",
+  "format": "Comparaison",
+  "accroche": "Si tu ne retiens qu'une chose",
+  "ambiance": "Infographie minimaliste",
+  "miniature": "IVᵉ VS Vᵉ RÉPUBLIQUE",
+  "titres": [
+    "La Ve République : la seule chose à retenir (Brevet)",
+    "IVe contre Ve République : ce qui a changé",
+    "1958 : pourquoi de Gaulle change la Constitution"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Une seule chose : un Président fort",
+      "voix": "Si tu ne retiens qu'une chose : la Cinquième République donne beaucoup plus de pouvoir au Président.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🇫🇷"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Avant : la IVᵉ République",
+      "voix": "Avant, il y avait la Quatrième République, de mille neuf cent quarante-six à mille neuf cent cinquante-huit.",
+      "illu": {
+        "type": "vs",
+        "gauche": "4️⃣",
+        "droite": "5️⃣"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "IVᵉ : le Parlement domine",
+      "voix": "Sous la Quatrième, c'est le Parlement qui domine. Les gouvernements tombent sans arrêt : plus de vingt en douze ans.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔄"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1958 : crise et retour de De Gaulle",
+      "voix": "En mille neuf cent cinquante-huit, en pleine guerre d'Algérie, le général de Gaulle revient au pouvoir.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎖️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Nouvelle Constitution, par référendum",
+      "voix": "Il fait adopter une nouvelle Constitution par référendum, en septembre mille neuf cent cinquante-huit. La Cinquième République est née.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🗳️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Vᵉ : l'exécutif renforcé",
+      "voix": "Sous la Cinquième, le Président nomme le Premier ministre, peut dissoudre l'Assemblée et organiser des référendums.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💪"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1962 : suffrage universel direct",
+      "voix": "En mille neuf cent soixante-deux, un référendum décide que le Président sera élu au suffrage universel direct, par tous les citoyens.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🗳️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2000 : du septennat au quinquennat",
+      "voix": "Le mandat passe de sept ans à cinq ans après le référendum de l'an deux mille.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⏱️"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Vᵉ : 1958. Élection directe : 1962",
+      "voix": "Le piège : la Cinquième République naît en cinquante-huit, mais l'élection du Président au suffrage universel direct date de soixante-deux.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : durée du mandat aujourd'hui ?",
+      "voix": "À toi ! Quelle est la durée du mandat du Président aujourd'hui ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "5 ANS (quinquennat)",
+      "voix": "Cinq ans : c'est le quinquennat.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "1958 : Constitution de la Vᵉ, de Gaulle",
+        "Exécutif renforcé, Président fort",
+        "1962 : suffrage universel direct ; 2000 : quinquennat"
+      ],
+      "voix": "Retiens : cinquante-huit, de Gaulle et la nouvelle Constitution. Un Président fort. Soixante-deux, suffrage universel direct. Deux mille, le quinquennat."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La Ve République pour le Brevet : comparaison avec la IVe, Constitution de 1958, rôle du Président et dates clés.\n\nÀ retenir :\n1. 1958 : la Constitution de la Ve République renforce le pouvoir exécutif.\n2. Depuis 1962, le Président est élu au suffrage universel direct.\n3. Depuis le référendum de 2000, le mandat dure 5 ans.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "ve république",
+    "constitution 1958",
+    "de gaulle",
+    "président de la république",
+    "suffrage universel",
+    "quinquennat",
+    "brevet histoire",
+    "emc",
+    "histoire 3ème",
+    "brevet 2027",
+    "histoire",
+    "révision",
+    "cours d'histoire",
+    "réviser l'histoire",
+    "fiche de révision",
+    "dates clés"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Histoire",
+    "#VeRépublique"
+  ],
+  "commentaire": "Tu savais que le mandat durait 7 ans avant ?",
+  "verification": [
+    "Référendum du 28 septembre 1958, Constitution promulguée le 4 octobre 1958 ; référendum du 28 octobre 1962 ; quinquennat appliqué depuis 2002."
+  ]
+}

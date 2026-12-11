@@ -1,0 +1,167 @@
+{
+  "numero": 42,
+  "matiere": "SVT",
+  "niveau": "Bac",
+  "notion": "L'évolution et la sélection naturelle",
+  "format": "Vrai ou Faux",
+  "accroche": "Défi direct",
+  "ambiance": "Aquarelle douce",
+  "miniature": "L'HOMME DESCEND DU SINGE ?",
+  "titres": [
+    "Évolution et sélection naturelle : 4 vrai ou faux (Bac SVT)",
+    "L'homme descend-il du singe ? Vrai ou faux",
+    "Sélection naturelle et dérive génétique expliquées"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "4 affirmations. Vrai ou faux ?",
+      "voix": "Défi direct : quatre affirmations sur l'évolution. Réponds vrai ou faux avant moi !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅ ❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1. L'homme descend du singe",
+      "voix": "Un : l'homme descend du singe. Faux ! L'homme et le chimpanzé ont un ancêtre commun. Ce sont des cousins.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🐒 🧍"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2. La girafe a allongé son cou en s'étirant",
+      "voix": "Deux : la girafe a allongé son cou à force de s'étirer. Faux ! Un caractère acquis pendant la vie ne se transmet pas.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🦒"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La vraie explication : la sélection naturelle",
+      "voix": "La vraie explication : la sélection naturelle.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌿"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "Sélection naturelle",
+      "items": [
+        "Les individus sont différents (mutations)",
+        "Certains survivent et se reproduisent plus",
+        "Leurs allèles deviennent plus fréquents"
+      ],
+      "voix": "Les individus sont différents, à cause des mutations. Ceux qui ont un avantage se reproduisent plus. Et leurs allèles deviennent plus fréquents."
+    },
+    {
+      "type": "texte",
+      "ecran": "3. Les bactéries deviennent résistantes",
+      "voix": "Trois : des bactéries deviennent résistantes aux antibiotiques. Vrai ! L'antibiotique tue les autres, les résistantes se multiplient.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🦠 💊"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "4. Les mutations apparaissent pour s'adapter",
+      "voix": "Quatre : les mutations apparaissent pour aider l'espèce à s'adapter. Faux ! Elles apparaissent au hasard. Le milieu trie ensuite.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎲"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Et la dérive génétique",
+      "voix": "Il y a aussi la dérive génétique : dans les petites populations, le hasard seul peut changer la fréquence des allèles.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎰"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Ce sont les POPULATIONS qui évoluent",
+      "voix": "Le piège : un individu n'évolue pas. Ce sont les populations qui évoluent, de génération en génération.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : la sélection crée les mutations ?",
+      "voix": "À toi ! Vrai ou faux : la sélection naturelle crée les mutations utiles.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "FAUX : elle TRIE, elle ne crée pas",
+      "voix": "Faux ! Les mutations sont dues au hasard. La sélection naturelle ne fait que trier.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Mutations au hasard → diversité",
+        "Sélection naturelle : le milieu trie",
+        "Dérive génétique : le hasard (petites populations)"
+      ],
+      "voix": "Retiens : les mutations créent la diversité au hasard. La sélection naturelle trie. Et la dérive génétique, c'est le hasard."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "L'évolution en vrai ou faux : sélection naturelle, dérive génétique, ancêtre commun et résistance aux antibiotiques.\n\nÀ retenir :\n1. Les mutations apparaissent au hasard et créent la diversité.\n2. La sélection naturelle augmente la fréquence des allèles avantageux.\n3. La dérive génétique est l'effet du hasard, fort dans les petites populations.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "évolution",
+    "sélection naturelle",
+    "dérive génétique",
+    "darwin",
+    "mutations",
+    "ancêtre commun",
+    "résistance aux antibiotiques",
+    "bac svt",
+    "svt terminale",
+    "bac 2027",
+    "svt",
+    "révision",
+    "cours svt",
+    "réviser les svt",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#SVT",
+    "#Évolution"
+  ],
+  "commentaire": "Combien de bonnes réponses sur les 4 ?",
+  "verification": [
+    "L'homme et le chimpanzé partagent un ancêtre commun (il y a environ 7 millions d'années)."
+  ]
+}

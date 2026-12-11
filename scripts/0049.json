@@ -1,0 +1,161 @@
+{
+  "numero": 49,
+  "matiere": "Histoire",
+  "niveau": "Bac",
+  "notion": "Les régimes totalitaires",
+  "format": "Fiche flash",
+  "accroche": "Mini-histoire",
+  "ambiance": "Pixel art rétro",
+  "miniature": "TOTALITARISME : LA FICHE",
+  "titres": [
+    "Régimes totalitaires : la fiche flash (Bac Histoire)",
+    "Staline, Hitler, Mussolini : les points communs",
+    "Les 5 caractéristiques d'un régime totalitaire"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Allemagne, 1936. Un garçon de 12 ans",
+      "voix": "Allemagne, mille neuf cent trente-six. Un garçon de douze ans enfile l'uniforme des Jeunesses hitlériennes. Il n'a pas vraiment le choix.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👦"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "À l'école, à la radio, partout",
+      "voix": "À l'école, à la radio, au cinéma, on lui répète la même idéologie. C'est le quotidien dans un régime totalitaire.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📻"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Totalitarisme : contrôler TOUT",
+      "voix": "Un régime totalitaire veut contrôler totalement la société, et même la pensée des individus.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👁️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "3 exemples",
+      "voix": "Trois exemples au programme : l'URSS de Staline, l'Allemagne nazie d'Hitler, et l'Italie fasciste de Mussolini.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏛️"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "Les 5 points communs",
+      "items": [
+        "Un parti unique",
+        "Un chef tout-puissant (culte)",
+        "Une idéologie imposée",
+        "La propagande",
+        "La terreur (police politique, camps)"
+      ],
+      "voix": "Les cinq points communs : un parti unique, un chef tout-puissant avec un culte de la personnalité, une idéologie imposée, la propagande, et la terreur."
+    },
+    {
+      "type": "texte",
+      "ecran": "Embrigader la jeunesse",
+      "voix": "Et la jeunesse est embrigadée : Jeunesses hitlériennes en Allemagne, Komsomol en URSS.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎖️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La terreur : goulag et camps",
+      "voix": "La terreur frappe les opposants : le goulag en URSS, les camps de concentration en Allemagne, dès mille neuf cent trente-trois.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⛓️"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Idéologies différentes, méthodes communes",
+      "voix": "Le piège : les idéologies sont différentes. Le nazisme est raciste, le communisme stalinien veut une société sans classes. Mais les méthodes se ressemblent.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : cite 3 caractéristiques",
+      "voix": "À toi ! Cite trois caractéristiques d'un régime totalitaire.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "Parti unique, culte du chef, terreur…",
+      "voix": "Par exemple : un parti unique, le culte du chef, la terreur. Ou la propagande, ou l'idéologie imposée.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Contrôle total de la société",
+        "Parti unique, chef, idéologie, propagande, terreur",
+        "URSS (Staline), Allemagne (Hitler), Italie (Mussolini)"
+      ],
+      "voix": "Retiens : un contrôle total. Parti unique, chef, idéologie, propagande, terreur. Et les trois exemples."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Les régimes totalitaires en fiche flash : définition, 5 caractéristiques communes et exemples de Staline, Hitler et Mussolini.\n\nÀ retenir :\n1. Un régime totalitaire cherche à contrôler totalement la société et les individus.\n2. Parti unique, culte du chef, idéologie, propagande, terreur.\n3. URSS de Staline, Allemagne nazie, Italie fasciste.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "régimes totalitaires",
+    "totalitarisme",
+    "staline",
+    "hitler",
+    "mussolini",
+    "propagande",
+    "nazisme",
+    "bac histoire",
+    "histoire première",
+    "bac 2027",
+    "histoire",
+    "révision",
+    "cours d'histoire",
+    "réviser l'histoire",
+    "fiche de révision",
+    "dates clés"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Histoire",
+    "#Totalitarisme"
+  ],
+  "commentaire": "Laquelle des 5 caractéristiques te paraît la plus importante ?",
+  "verification": [
+    "Les Jeunesses hitlériennes deviennent l'organisation officielle de la jeunesse en 1936, obligatoire en 1939."
+  ]
+}

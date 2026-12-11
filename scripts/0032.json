@@ -1,0 +1,203 @@
+{
+  "numero": 32,
+  "matiere": "Physique-Chimie",
+  "niveau": "Bac",
+  "notion": "Cinétique chimique",
+  "format": "Vrai ou Faux",
+  "accroche": "Défi direct",
+  "ambiance": "Aquarelle douce",
+  "miniature": "CINÉTIQUE : VRAI OU FAUX",
+  "titres": [
+    "Cinétique chimique : 4 vrai ou faux pour le Bac",
+    "Un catalyseur est-il consommé ? Vrai ou faux",
+    "Temps de demi-réaction et facteurs cinétiques"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "4 affirmations. Vrai ou faux ?",
+      "voix": "Défi direct : quatre affirmations sur la cinétique chimique. Réponds vrai ou faux avant moi.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅ ❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La cinétique : la vitesse des réactions",
+      "voix": "La cinétique chimique étudie la vitesse à laquelle une réaction se fait.",
+      "illu": {
+        "type": "courbe",
+        "f": "10*(1-exp(-0.5*x))",
+        "xmin": 0,
+        "xmax": 10,
+        "ymin": 0,
+        "ymax": 10,
+        "points": [
+          [
+            1.39,
+            5,
+            "t½"
+          ]
+        ],
+        "nom": "avancement"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1. Chauffer accélère une réaction",
+      "voix": "Un : chauffer accélère une réaction. Vrai ! La température est un facteur cinétique.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔥"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2. Diluer accélère une réaction",
+      "voix": "Deux : diluer accélère une réaction. Faux ! Moins de réactifs concentrés, donc moins de chocs efficaces : ça ralentit.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💧"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "3. Un catalyseur est consommé",
+      "voix": "Trois : un catalyseur est consommé. Faux ! Il accélère la réaction, et on le retrouve intact à la fin.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚡"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "4. t½ = la moitié de la durée totale",
+      "voix": "Quatre : le temps de demi-réaction est la moitié de la durée totale. Faux !",
+      "illu": {
+        "type": "courbe",
+        "f": "10*(1-exp(-0.5*x))",
+        "xmin": 0,
+        "xmax": 10,
+        "ymin": 0,
+        "ymax": 10,
+        "points": [
+          [
+            1.39,
+            5,
+            "t½"
+          ]
+        ],
+        "nom": "avancement"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "t½ : x(t½) = x_final ÷ 2",
+      "voix": "C'est la durée pour que l'avancement atteigne la moitié de sa valeur finale.",
+      "illu": {
+        "type": "courbe",
+        "f": "10*(1-exp(-0.5*x))",
+        "xmin": 0,
+        "xmax": 10,
+        "ymin": 0,
+        "ymax": 10,
+        "points": [
+          [
+            1.39,
+            5,
+            "t½"
+          ]
+        ],
+        "nom": "avancement"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "Facteurs cinétiques",
+      "items": [
+        "Température ↑ → plus rapide",
+        "Concentration ↑ → plus rapide",
+        "Catalyseur → plus rapide"
+      ],
+      "voix": "Les trois facteurs cinétiques à connaître : la température, la concentration des réactifs, et le catalyseur."
+    },
+    {
+      "type": "piege",
+      "ecran": "Catalyseur : plus vite, mais même résultat",
+      "voix": "Le piège : un catalyseur ne change pas l'état final. Il change seulement la vitesse pour y arriver.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : on met la réaction au frigo ?",
+      "voix": "À toi ! On place le mélange au réfrigérateur. La réaction va-t-elle plus vite ou moins vite ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "Température ↓ → réaction plus LENTE",
+      "voix": "Moins vite ! La température baisse, donc la réaction ralentit. C'est le principe du frigo pour conserver les aliments.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧊"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Température, concentration, catalyseur",
+        "Catalyseur : non consommé",
+        "t½ : avancement = moitié de la valeur finale"
+      ],
+      "voix": "Retiens les trois facteurs cinétiques, le catalyseur jamais consommé, et le temps de demi-réaction."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La cinétique chimique en vrai ou faux : facteurs cinétiques, catalyseur et temps de demi-réaction.\n\nÀ retenir :\n1. Température, concentration des réactifs et catalyseur sont des facteurs cinétiques.\n2. Un catalyseur accélère la réaction sans être consommé.\n3. t½ est la durée pour que l'avancement atteigne la moitié de sa valeur finale.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "cinétique chimique",
+    "facteurs cinétiques",
+    "catalyseur",
+    "temps de demi-réaction",
+    "vitesse de réaction",
+    "bac chimie",
+    "chimie terminale",
+    "vrai ou faux",
+    "bac 2027",
+    "avancement",
+    "physique chimie",
+    "révision",
+    "cours physique",
+    "réviser la physique",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Chimie",
+    "#Cinétique"
+  ],
+  "commentaire": "Combien de bonnes réponses sur les 4 ?",
+  "verification": [
+    "Courbe : x(t) = 10(1 − e^(−0,5t)), t½ = 2 ln 2 ≈ 1,39."
+  ]
+}

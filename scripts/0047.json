@@ -1,0 +1,228 @@
+{
+  "numero": 47,
+  "matiere": "Histoire",
+  "niveau": "Brevet",
+  "notion": "La décolonisation",
+  "format": "Question d'examen corrigée",
+  "accroche": "Compte à rebours",
+  "ambiance": "Néon futuriste",
+  "miniature": "DÉCOLONISATION : LE CORRIGÉ",
+  "titres": [
+    "Décolonisation : question de Brevet corrigée",
+    "Inde et Algérie : deux chemins vers l'indépendance",
+    "Décolonisation en 4 dates à retenir"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "4 dates en compte à rebours",
+      "voix": "Quatre dates, quatre, trois, deux, un : voici la décolonisation, avec une question de Brevet corrigée.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⏳"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Sujet : décolonisation pacifique ou violente ?",
+      "voix": "La question : montre que la décolonisation se fait parfois par la négociation, parfois par la guerre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📝"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Décolonisation : les colonies deviennent indépendantes",
+      "voix": "D'abord, la définition : la décolonisation, c'est le processus par lequel les colonies obtiennent leur indépendance, surtout après mille neuf cent quarante-cinq.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1947,
+            "Inde"
+          ],
+          [
+            1954,
+            "Diên Biên Phu"
+          ],
+          [
+            1960,
+            "année de l'Afrique"
+          ],
+          [
+            1962,
+            "Algérie"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "4. Inde, 1947 : Gandhi et la non-violence",
+      "voix": "Quatre : l'Inde, en mille neuf cent quarante-sept. Gandhi mène une lutte non violente contre les Britanniques.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🕊️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Mais une partition sanglante",
+      "voix": "Attention : l'indépendance s'accompagne d'une partition entre l'Inde et le Pakistan, très violente.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💔"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "3. Indochine, 1954 : Diên Biên Phu",
+      "voix": "Trois : l'Indochine. Après huit ans de guerre, la France est vaincue à Diên Biên Phu en mille neuf cent cinquante-quatre.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1947,
+            "Inde"
+          ],
+          [
+            1954,
+            "Diên Biên Phu"
+          ],
+          [
+            1960,
+            "année de l'Afrique"
+          ],
+          [
+            1962,
+            "Algérie"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2. 1960 : « l'année de l'Afrique »",
+      "voix": "Deux : mille neuf cent soixante, l'année de l'Afrique. Dix-sept pays deviennent indépendants, la plupart par la négociation.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌍"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1. Algérie, 1962 : après 8 ans de guerre",
+      "voix": "Un : l'Algérie. Une guerre de mille neuf cent cinquante-quatre à soixante-deux, puis les accords d'Évian et l'indépendance en mille neuf cent soixante-deux.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1947,
+            "Inde"
+          ],
+          [
+            1954,
+            "Diên Biên Phu"
+          ],
+          [
+            1960,
+            "année de l'Afrique"
+          ],
+          [
+            1962,
+            "Algérie"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Conclusion : deux chemins",
+      "voix": "Conclusion : la décolonisation se fait par la négociation, comme en Afrique subsaharienne, ou par la guerre, comme en Indochine et en Algérie.",
+      "illu": {
+        "type": "vs",
+        "gauche": "🤝",
+        "droite": "⚔️"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Diên Biên Phu = Indochine, pas Algérie",
+      "voix": "Le piège : Diên Biên Phu, c'est l'Indochine, pas l'Algérie.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : indépendance de l'Algérie ?",
+      "voix": "À toi ! En quelle année l'Algérie devient-elle indépendante ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "1962",
+      "voix": "En mille neuf cent soixante-deux.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "1947 : Inde (Gandhi)",
+        "1954 : Diên Biên Phu (Indochine)",
+        "1960 : Afrique ; 1962 : Algérie"
+      ],
+      "voix": "Retiens les quatre dates : quarante-sept l'Inde, cinquante-quatre Diên Biên Phu, soixante l'Afrique, soixante-deux l'Algérie."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La décolonisation pour le Brevet : question corrigée, indépendances négociées ou par la guerre, et 4 dates clés.\n\nÀ retenir :\n1. 1947 : indépendance de l'Inde, lutte non violente de Gandhi.\n2. 1954 : défaite française à Diên Biên Phu (Indochine) ; 1960 : année de l'Afrique.\n3. 1954-1962 : guerre d'Algérie, accords d'Évian, indépendance en 1962.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "décolonisation",
+    "indépendance",
+    "gandhi",
+    "guerre d'algérie",
+    "diên biên phu",
+    "indochine",
+    "année de l'afrique",
+    "brevet histoire",
+    "histoire 3ème",
+    "brevet 2027",
+    "histoire",
+    "révision",
+    "cours d'histoire",
+    "réviser l'histoire",
+    "fiche de révision",
+    "dates clés"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Histoire",
+    "#Décolonisation"
+  ],
+  "commentaire": "Laquelle de ces 4 dates tu oubliais ?",
+  "verification": [
+    "1960 : 17 États africains indépendants ; accords d'Évian (18 mars 1962), indépendance de l'Algérie (5 juillet 1962)."
+  ]
+}

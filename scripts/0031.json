@@ -1,0 +1,212 @@
+{
+  "numero": 31,
+  "matiere": "Physique-Chimie",
+  "niveau": "Bac",
+  "notion": "Radioactivité et demi-vie",
+  "format": "Explication express",
+  "accroche": "Question choc",
+  "ambiance": "Tableau noir à la craie",
+  "miniature": "DEMI-VIE : 50 % ?",
+  "titres": [
+    "Radioactivité et demi-vie expliquées en 2 minutes (Bac)",
+    "Pourquoi un noyau radioactif ne disparaît jamais d'un coup",
+    "Demi-vie : la règle des moitiés"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Combien en reste-t-il après 2 demi-vies ?",
+      "voix": "Question choc : après deux demi-vies, est-ce qu'il reste zéro noyau radioactif ? Non. Il en reste encore un quart.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "☢️ ❓"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Un noyau instable se désintègre",
+      "voix": "Un noyau radioactif est instable. Un jour, au hasard, il se désintègre en émettant un rayonnement.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "☢️"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "Les désintégrations",
+      "items": [
+        "α : émet un noyau d'hélium",
+        "β⁻ : émet un électron",
+        "β⁺ : émet un positon",
+        "γ : rayonnement qui accompagne"
+      ],
+      "voix": "Alpha émet un noyau d'hélium. Bêta moins, un électron. Bêta plus, un positon. Et gamma, un rayonnement qui les accompagne souvent."
+    },
+    {
+      "type": "texte",
+      "ecran": "Demi-vie t½",
+      "voix": "La demi-vie, c'est la durée au bout de laquelle la moitié des noyaux présents se sont désintégrés.",
+      "illu": {
+        "type": "courbe",
+        "f": "100*exp(-0.693*x)",
+        "xmin": 0,
+        "xmax": 4,
+        "ymin": 0,
+        "ymax": 100,
+        "points": [
+          [
+            1,
+            50,
+            "50 %"
+          ],
+          [
+            2,
+            25,
+            "25 %"
+          ],
+          [
+            3,
+            12.5,
+            "12,5 %"
+          ]
+        ],
+        "nom": "noyaux (%)"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La règle des moitiés",
+      "voix": "Après une demi-vie, il reste cinquante pour cent. Après deux, vingt-cinq. Après trois, douze virgule cinq.",
+      "illu": {
+        "type": "courbe",
+        "f": "100*exp(-0.693*x)",
+        "xmin": 0,
+        "xmax": 4,
+        "ymin": 0,
+        "ymax": 100,
+        "points": [
+          [
+            1,
+            50,
+            "50 %"
+          ],
+          [
+            2,
+            25,
+            "25 %"
+          ],
+          [
+            3,
+            12.5,
+            "12,5 %"
+          ]
+        ],
+        "nom": "noyaux (%)"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "N(t) = N₀ × e^(−λt)",
+      "voix": "La loi de décroissance : N de t égale N zéro, fois exponentielle de moins lambda t.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✏️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "t½ = ln 2 ÷ λ",
+      "voix": "Et la demi-vie vaut logarithme de deux, divisé par lambda, la constante radioactive.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📐"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Carbone 14 : t½ ≈ 5 730 ans",
+      "voix": "Exemple : le carbone quatorze a une demi-vie d'environ cinq mille sept cent trente ans. C'est ce qui permet de dater les fossiles.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🦴"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "2 demi-vies ≠ tout a disparu",
+      "voix": "Le piège : deux demi-vies, ce n'est pas deux moitiés, donc zéro. C'est la moitié de la moitié : un quart.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : après 3 demi-vies ?",
+      "voix": "À toi ! Quelle fraction des noyaux reste-t-il après trois demi-vies ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "(½)³ = 1/8 = 12,5 %",
+      "voix": "Un demi au cube : un huitième, soit douze virgule cinq pour cent.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Désintégration : aléatoire, α, β⁻, β⁺, γ",
+        "t½ : il reste la moitié des noyaux",
+        "Après n demi-vies : N₀ ÷ 2ⁿ"
+      ],
+      "voix": "Retiens : la désintégration est aléatoire. La demi-vie divise par deux. Après n demi-vies, il reste N zéro sur deux puissance n."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La radioactivité et la demi-vie : types de désintégrations, loi de décroissance et datation au carbone 14.\n\nÀ retenir :\n1. La demi-vie t½ est la durée au bout de laquelle la moitié des noyaux s'est désintégrée.\n2. N(t) = N₀ e^(−λt) et t½ = ln 2 / λ.\n3. Après n demi-vies, il reste N₀ / 2ⁿ noyaux.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "radioactivité",
+    "demi-vie",
+    "décroissance radioactive",
+    "carbone 14",
+    "désintégration",
+    "alpha bêta gamma",
+    "bac physique",
+    "physique terminale",
+    "bac 2027",
+    "datation",
+    "physique chimie",
+    "révision",
+    "cours physique",
+    "réviser la physique",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Physique",
+    "#Radioactivité"
+  ],
+  "commentaire": "Tu aurais répondu zéro à la question du début ?",
+  "verification": [
+    "(1/2)² = 1/4 ; (1/2)³ = 1/8 ; t½(C14) ≈ 5 730 ans."
+  ]
+}

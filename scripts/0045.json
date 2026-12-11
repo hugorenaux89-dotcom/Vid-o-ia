@@ -1,0 +1,228 @@
+{
+  "numero": 45,
+  "matiere": "Histoire",
+  "niveau": "Brevet",
+  "notion": "La Guerre froide",
+  "format": "Histoire / storytelling",
+  "accroche": "Erreur que beaucoup d'élèves font",
+  "ambiance": "Bureau d'étudiant vu de haut",
+  "miniature": "UN MUR EN UNE NUIT",
+  "titres": [
+    "La Guerre froide racontée en 2 minutes (Brevet)",
+    "Berlin, 13 août 1961 : un mur en une nuit",
+    "Guerre froide : l'erreur que font beaucoup d'élèves"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Berlin, 13 août 1961",
+      "voix": "Berlin, le treize août mille neuf cent soixante et un. Au réveil, les habitants découvrent des barbelés au milieu de leur ville.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧱"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Une ville coupée en deux",
+      "voix": "En une nuit, Berlin est coupée en deux. Des familles ne pourront plus se voir pendant presque trente ans.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💔"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Pourquoi ? La Guerre froide",
+      "voix": "Pourquoi ? À cause de la Guerre froide, de mille neuf cent quarante-sept à mille neuf cent quatre-vingt-onze.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1947,
+            "début"
+          ],
+          [
+            1961,
+            "mur de Berlin"
+          ],
+          [
+            1962,
+            "crise de Cuba"
+          ],
+          [
+            1991,
+            "fin de l'URSS"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Deux blocs face à face",
+      "voix": "Deux blocs s'affrontent : les États-Unis, capitalistes et démocratiques, contre l'URSS, communiste.",
+      "illu": {
+        "type": "vs",
+        "gauche": "🇺🇸",
+        "droite": "🚩"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Erreur : « il n'y a eu aucun combat »",
+      "voix": "L'erreur que font beaucoup d'élèves : dire qu'il n'y a eu aucune guerre. Faux !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Pas de guerre DIRECTE… mais des guerres",
+      "voix": "Les deux grands ne se battent jamais directement, à cause de la peur nucléaire. Mais il y a des guerres ailleurs : en Corée, au Vietnam.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "☢️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1962 : crise de Cuba",
+      "voix": "En mille neuf cent soixante-deux, la crise de Cuba : l'URSS installe des missiles à Cuba. Le monde frôle la guerre nucléaire.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1947,
+            "début"
+          ],
+          [
+            1961,
+            "mur de Berlin"
+          ],
+          [
+            1962,
+            "crise de Cuba"
+          ],
+          [
+            1991,
+            "fin de l'URSS"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "9 novembre 1989 : le mur tombe",
+      "voix": "Le neuf novembre mille neuf cent quatre-vingt-neuf, le mur de Berlin tombe. Les Berlinois le franchissent enfin.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉 🧱"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1991 : fin de l'URSS",
+      "voix": "En mille neuf cent quatre-vingt-onze, l'URSS disparaît. C'est la fin de la Guerre froide.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1947,
+            "début"
+          ],
+          [
+            1961,
+            "mur de Berlin"
+          ],
+          [
+            1962,
+            "crise de Cuba"
+          ],
+          [
+            1991,
+            "fin de l'URSS"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Chute du mur (1989) ≠ fin de l'URSS (1991)",
+      "voix": "Le piège : ne confonds pas la chute du mur, en quatre-vingt-neuf, et la fin de l'URSS, en quatre-vingt-onze.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : en quelle année tombe le mur ?",
+      "voix": "À toi ! En quelle année tombe le mur de Berlin ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "1989",
+      "voix": "En mille neuf cent quatre-vingt-neuf.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "1947 – 1991 : USA contre URSS",
+        "Pas d'affrontement direct, mais des conflits (Corée, Cuba…)",
+        "Mur : construit en 1961, tombe en 1989"
+      ],
+      "voix": "Retiens : quarante-sept à quatre-vingt-onze. Pas d'affrontement direct, mais des crises et des guerres. Et le mur : soixante et un, quatre-vingt-neuf."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La Guerre froide racontée à travers le mur de Berlin : deux blocs, crises, et dates clés pour le Brevet.\n\nÀ retenir :\n1. 1947-1991 : affrontement indirect entre les États-Unis et l'URSS.\n2. Pas de guerre directe, mais des conflits et crises (Corée, Cuba 1962).\n3. Mur de Berlin : construit en 1961, tombé le 9 novembre 1989 ; fin de l'URSS en 1991.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "guerre froide",
+    "mur de berlin",
+    "crise de cuba",
+    "urss",
+    "états-unis",
+    "bloc de l'est",
+    "brevet histoire",
+    "histoire 3ème",
+    "brevet 2027",
+    "1989",
+    "histoire",
+    "révision",
+    "cours d'histoire",
+    "réviser l'histoire",
+    "fiche de révision",
+    "dates clés"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Histoire",
+    "#GuerreFroide"
+  ],
+  "commentaire": "Tu imagines te réveiller avec un mur dans ta rue ?",
+  "verification": [
+    "13 août 1961 : fermeture de la frontière à Berlin ; 9 novembre 1989 : ouverture du mur ; décembre 1991 : dissolution de l'URSS."
+  ]
+}

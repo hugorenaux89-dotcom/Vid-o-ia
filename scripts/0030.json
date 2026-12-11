@@ -1,0 +1,157 @@
+{
+  "numero": 30,
+  "matiere": "Physique-Chimie",
+  "niveau": "Bac",
+  "notion": "Ondes et diffraction",
+  "format": "Défi chrono",
+  "accroche": "Mythe à casser",
+  "ambiance": "Papier découpé",
+  "miniature": "LA LUMIÈRE CONTOURNE !",
+  "titres": [
+    "Diffraction : non, la lumière ne va pas toujours tout droit",
+    "Ondes et diffraction : le défi chrono du Bac",
+    "θ = λ / a : la formule de la diffraction expliquée"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Mythe : la lumière va toujours tout droit",
+      "voix": "Mythe à casser : la lumière va toujours en ligne droite. Faux ! Elle peut contourner un obstacle. Défi : tout comprendre en une minute.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔦 ❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Une onde : λ = v × T",
+      "voix": "D'abord, une onde a une longueur d'onde lambda : la distance d'une répétition. Elle vaut la célérité fois la période.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌊"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La diffraction",
+      "voix": "Quand une onde passe par une petite ouverture, elle s'étale dans toutes les directions. C'est la diffraction.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌊 🚪"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Condition : a ≈ λ ou plus petit",
+      "voix": "Elle est bien visible quand la taille de l'ouverture, a, est du même ordre que la longueur d'onde, ou plus petite.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📏"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Le son contourne les murs",
+      "voix": "C'est pour ça que tu entends quelqu'un derrière une porte : la longueur d'onde du son est de l'ordre du mètre, comme la porte.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔊 🚪"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "θ = λ ÷ a",
+      "voix": "L'écart angulaire, thêta, égale lambda divisé par a. Thêta est en radians.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✏️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Plus a est petit, plus ça s'étale",
+      "voix": "Donc plus l'ouverture est petite, plus la tache de diffraction est large.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔍"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "λ et a dans la MÊME unité",
+      "voix": "Le piège : lambda et a doivent être dans la même unité, en mètres. Attention aux nanomètres et aux millimètres.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : λ = 600 nm, a = 0,10 mm. θ ?",
+      "voix": "Défi chrono ! Lambda vaut six cents nanomètres, a vaut zéro virgule dix millimètre. Combien vaut thêta ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⏱️"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "θ = 6×10⁻⁷ ÷ 1×10⁻⁴ = 6×10⁻³ rad",
+      "voix": "Six fois dix puissance moins sept, divisé par dix puissance moins quatre : six fois dix puissance moins trois radians.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Diffraction : l'onde s'étale après une ouverture",
+        "Visible si a ≈ λ ou a < λ",
+        "θ = λ / a (en radians)"
+      ],
+      "voix": "Retiens : la diffraction étale l'onde. Elle se voit quand a est proche de lambda. Et thêta égale lambda sur a."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La diffraction des ondes : pourquoi la lumière et le son contournent les obstacles, et la formule θ = λ / a.\n\nÀ retenir :\n1. La diffraction est l'étalement d'une onde après une ouverture ou un obstacle.\n2. Elle est marquée quand a est de l'ordre de λ ou plus petit.\n3. θ = λ / a, avec λ et a en mètres et θ en radians.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "diffraction",
+    "ondes",
+    "longueur d'onde",
+    "écart angulaire",
+    "lumière",
+    "bac physique",
+    "physique terminale",
+    "optique",
+    "bac 2027",
+    "ondes mécaniques",
+    "physique chimie",
+    "révision",
+    "cours physique",
+    "réviser la physique",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Physique",
+    "#Ondes"
+  ],
+  "commentaire": "Tu savais que c'est pour ça qu'on entend derrière une porte ?",
+  "verification": [
+    "600 nm = 6×10⁻⁷ m ; 0,10 mm = 1×10⁻⁴ m ; θ = 6×10⁻³ rad."
+  ]
+}

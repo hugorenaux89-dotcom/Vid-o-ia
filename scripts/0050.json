@@ -1,0 +1,218 @@
+{
+  "numero": 50,
+  "matiere": "Histoire",
+  "niveau": "Bac",
+  "notion": "La construction européenne",
+  "format": "Défi chrono",
+  "accroche": "Mythe à casser",
+  "ambiance": "Papier découpé",
+  "miniature": "L'UE N'EST PAS NÉE EN 1957",
+  "titres": [
+    "Construction européenne : le mythe à casser (Bac)",
+    "L'Union européenne date de 1992, pas de 1957 !",
+    "De la CECA à l'euro : 4 dates en 1 minute"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Mythe : l'UE est née en 1957",
+      "voix": "Mythe à casser : l'Union européenne a été créée en mille neuf cent cinquante-sept. Faux ! Défi chrono : quatre dates en une minute.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🇪🇺 ❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Le point de départ : la paix",
+      "voix": "Après deux guerres mondiales, l'idée est simple : unir les pays européens pour qu'ils ne se fassent plus la guerre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🕊️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "9 mai 1950 : déclaration Schuman",
+      "voix": "Le neuf mai mille neuf cent cinquante, Robert Schuman propose de mettre en commun le charbon et l'acier.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎤"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1951 : la CECA, 6 pays",
+      "voix": "En mille neuf cent cinquante et un, naît la CECA, avec six pays : France, Allemagne de l'Ouest, Italie, Belgique, Pays-Bas, Luxembourg.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1951,
+            "CECA"
+          ],
+          [
+            1957,
+            "traité de Rome"
+          ],
+          [
+            1992,
+            "Maastricht : UE"
+          ],
+          [
+            2002,
+            "euro"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1957 : traité de Rome → CEE",
+      "voix": "En mille neuf cent cinquante-sept, le traité de Rome crée la CEE, la Communauté économique européenne. Pas encore l'Union !",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1951,
+            "CECA"
+          ],
+          [
+            1957,
+            "traité de Rome"
+          ],
+          [
+            1992,
+            "Maastricht : UE"
+          ],
+          [
+            2002,
+            "euro"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1992 : Maastricht → UE",
+      "voix": "C'est en mille neuf cent quatre-vingt-douze que le traité de Maastricht crée l'Union européenne.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1951,
+            "CECA"
+          ],
+          [
+            1957,
+            "traité de Rome"
+          ],
+          [
+            1992,
+            "Maastricht : UE"
+          ],
+          [
+            2002,
+            "euro"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2002 : l'euro dans les poches",
+      "voix": "En deux mille deux, les pièces et billets en euros arrivent dans les poches.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💶"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Aujourd'hui : 27 pays",
+      "voix": "Aujourd'hui, l'Union compte vingt-sept pays, depuis le départ du Royaume-Uni en deux mille vingt.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🇪🇺"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Pas tous les pays de l'UE ont l'euro",
+      "voix": "Deuxième mythe : tous les pays de l'Union utilisent l'euro. Faux ! La Suède, la Pologne ou le Danemark gardent leur monnaie.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : quel traité crée l'UE ?",
+      "voix": "À toi ! Quel traité crée l'Union européenne ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⏱️"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "MAASTRICHT (1992)",
+      "voix": "Le traité de Maastricht, en mille neuf cent quatre-vingt-douze.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "1951 : CECA (6 pays)",
+        "1957 : traité de Rome, CEE",
+        "1992 : Maastricht, UE ; 2002 : euro"
+      ],
+      "voix": "Retiens : cinquante et un la CECA, cinquante-sept la CEE, quatre-vingt-douze l'Union européenne, deux mille deux l'euro."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La construction européenne : de la CECA à l'euro, et pourquoi l'Union européenne ne date pas de 1957.\n\nÀ retenir :\n1. 1951 : CECA à 6 ; 1957 : traité de Rome (CEE).\n2. 1992 : traité de Maastricht, naissance de l'Union européenne.\n3. 2002 : pièces et billets en euros ; l'UE compte 27 pays depuis le Brexit (2020).\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "construction européenne",
+    "union européenne",
+    "ceca",
+    "traité de rome",
+    "maastricht",
+    "euro",
+    "brexit",
+    "bac histoire",
+    "histoire terminale",
+    "bac 2027",
+    "histoire",
+    "révision",
+    "cours d'histoire",
+    "réviser l'histoire",
+    "fiche de révision",
+    "dates clés"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Histoire",
+    "#Europe"
+  ],
+  "commentaire": "Tu pensais aussi que l'UE datait de 1957 ?",
+  "verification": [
+    "Maastricht signé en 1992, en vigueur le 1er novembre 1993 ; euro scriptural en 1999, fiduciaire en 2002 ; Brexit effectif le 31 janvier 2020."
+  ]
+}

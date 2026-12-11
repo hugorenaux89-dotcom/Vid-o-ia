@@ -1,0 +1,201 @@
+{
+  "numero": 48,
+  "matiere": "Histoire",
+  "niveau": "Bac",
+  "notion": "La Révolution française",
+  "format": "Astuce mnémotechnique",
+  "accroche": "Fait surprenant",
+  "ambiance": "Blueprint technique",
+  "miniature": "89, 92, 93, 99",
+  "titres": [
+    "Révolution française : l'astuce des 4 dates (Bac)",
+    "Le 14 juillet ne fête pas que la Bastille !",
+    "1789-1799 : la Révolution en 2 minutes"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Le 14 juillet ne fête pas (que) la Bastille",
+      "voix": "Fait surprenant : quand la fête nationale a été choisie, en mille huit cent quatre-vingt, le quatorze juillet rappelait aussi la fête de la Fédération de mille sept cent quatre-vingt-dix.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎆"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Astuce : 89, 92, 93, 99",
+      "voix": "Pour retenir la Révolution, une astuce : quatre nombres. Quatre-vingt-neuf, quatre-vingt-douze, quatre-vingt-treize, quatre-vingt-dix-neuf.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1789,
+            "Bastille"
+          ],
+          [
+            1792,
+            "République"
+          ],
+          [
+            1793,
+            "mort du roi"
+          ],
+          [
+            1799,
+            "Bonaparte"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "89 : la fin des privilèges",
+      "voix": "Quatre-vingt-neuf : la fin des privilèges. Prise de la Bastille le quatorze juillet, abolition des privilèges le quatre août.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏰"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "26 août 1789 : la DDHC",
+      "voix": "Et le vingt-six août, la Déclaration des droits de l'homme et du citoyen : les hommes naissent libres et égaux en droits.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📜"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "92 : la fin de la monarchie",
+      "voix": "Quatre-vingt-douze : la fin de la monarchie. Le roi est renversé, et la République est proclamée en septembre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👑 ❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "93 : la fin du roi",
+      "voix": "Quatre-vingt-treize : la fin du roi. Louis Seize est exécuté le vingt et un janvier. C'est aussi le début de la Terreur.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚖️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "99 : la fin de la Révolution",
+      "voix": "Quatre-vingt-dix-neuf : la fin de la Révolution. Bonaparte prend le pouvoir par un coup d'État, le dix-huit brumaire.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎖️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Le truc : 4 « FINS »",
+      "voix": "Le truc : chaque date est une fin. Fin des privilèges, fin de la monarchie, fin du roi, fin de la Révolution.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1789,
+            "Bastille"
+          ],
+          [
+            1792,
+            "République"
+          ],
+          [
+            1793,
+            "mort du roi"
+          ],
+          [
+            1799,
+            "Bonaparte"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "1789 ≠ la République",
+      "voix": "Le piège : en mille sept cent quatre-vingt-neuf, la France n'est pas encore une République. Elle le devient en quatre-vingt-douze.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : quand la République est-elle proclamée ?",
+      "voix": "À toi ! En quelle année la Première République est-elle proclamée ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "1792",
+      "voix": "En mille sept cent quatre-vingt-douze.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "89 : fin des privilèges, DDHC",
+        "92 : fin de la monarchie, République ; 93 : mort du roi",
+        "99 : coup d'État de Bonaparte"
+      ],
+      "voix": "Retiens les quatre fins : quatre-vingt-neuf, quatre-vingt-douze, quatre-vingt-treize, quatre-vingt-dix-neuf."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La Révolution française avec l'astuce des 4 dates : 1789, 1792, 1793 et 1799, de la Bastille à Bonaparte.\n\nÀ retenir :\n1. 1789 : prise de la Bastille, abolition des privilèges (4 août), DDHC (26 août).\n2. 1792 : chute de la monarchie et proclamation de la République ; 1793 : exécution de Louis XVI.\n3. 1799 : coup d'État de Bonaparte (18 brumaire).\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "révolution française",
+    "1789",
+    "prise de la bastille",
+    "ddhc",
+    "louis xvi",
+    "première république",
+    "bonaparte",
+    "bac histoire",
+    "histoire première",
+    "bac 2027",
+    "histoire",
+    "révision",
+    "cours d'histoire",
+    "réviser l'histoire",
+    "fiche de révision",
+    "dates clés"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Histoire",
+    "#Révolution"
+  ],
+  "commentaire": "Tu connaissais l'histoire de la fête de la Fédération ?",
+  "verification": [
+    "Loi du 6 juillet 1880 ; la République est proclamée les 21-22 septembre 1792 ; 18 brumaire an VIII = 9 novembre 1799."
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "numero": 27,
+  "matiere": "Physique-Chimie",
+  "niveau": "Bac",
+  "notion": "Lois de Newton",
+  "format": "Question d'examen corrigée",
+  "accroche": "Compte à rebours",
+  "ambiance": "Néon futuriste",
+  "miniature": "NEWTON : 3 LOIS, 1 EXO",
+  "titres": [
+    "Les 3 lois de Newton + un exercice de Bac corrigé",
+    "Lois de Newton : compte à rebours avant le Bac",
+    "Deuxième loi de Newton : ΣF = m·a expliquée"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "3 lois en 3… 2… 1…",
+      "voix": "Trois lois de Newton, trois, deux, un… c'est parti !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🚀"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Loi n°3 : action-réaction",
+      "voix": "Troisième loi : si un objet A exerce une force sur B, alors B exerce sur A une force opposée, de même valeur. C'est pour ça qu'une fusée avance.",
+      "illu": {
+        "type": "vs",
+        "gauche": "➡️",
+        "droite": "⬅️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Loi n°2 : ΣF = m·a",
+      "voix": "Deuxième loi : la somme des forces qui s'exercent sur un objet est égale à sa masse fois son accélération.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏎️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Loi n°1 : le principe d'inertie",
+      "voix": "Première loi, le principe d'inertie : si les forces se compensent, l'objet est immobile, ou en mouvement rectiligne uniforme.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧊"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "EXO : voiture de 1 200 kg, ΣF = 3 000 N",
+      "voix": "Exercice de type Bac : une voiture de mille deux cents kilos subit une force totale de trois mille newtons. Quelle est son accélération ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🚗"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "a = ΣF ÷ m",
+      "voix": "On isole a dans la deuxième loi : a égale la somme des forces divisée par la masse.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✏️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "a = 3 000 ÷ 1 200 = 2,5 m/s²",
+      "voix": "Trois mille divisé par mille deux cents : l'accélération vaut deux virgule cinq mètres par seconde au carré.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Mouvement ≠ force dans le sens du mouvement",
+      "voix": "Le piège : un objet peut avancer sans force qui le pousse. Sans frottement, il continue tout seul, à vitesse constante. C'est l'inertie.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Unités : N, kg, m/s²",
+      "voix": "Et attention aux unités : la force en newtons, la masse en kilogrammes, l'accélération en mètres par seconde au carré.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📏"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : m = 2 kg, ΣF = 10 N. a ?",
+      "voix": "À toi ! Un objet de deux kilos subit une force totale de dix newtons. Quelle est son accélération ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "a = 10 ÷ 2 = 5 m/s²",
+      "voix": "Dix divisé par deux : cinq mètres par seconde au carré.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "1 : forces compensées → immobile ou rectiligne uniforme",
+        "2 : ΣF = m·a",
+        "3 : action = − réaction"
+      ],
+      "voix": "Retiens : l'inertie, la somme des forces égale m a, et l'action-réaction."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Les trois lois de Newton expliquées, avec un exercice type Bac corrigé sur la deuxième loi.\n\nÀ retenir :\n1. Principe d'inertie : si ΣF = 0, mouvement rectiligne uniforme ou repos.\n2. Deuxième loi : ΣF = m·a.\n3. Troisième loi : action et réaction sont opposées et de même valeur.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "lois de newton",
+    "deuxième loi de newton",
+    "principe d'inertie",
+    "action réaction",
+    "bac physique",
+    "mécanique",
+    "accélération",
+    "physique terminale",
+    "bac 2027",
+    "exercice corrigé",
+    "physique chimie",
+    "révision",
+    "cours physique",
+    "réviser la physique",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Physique",
+    "#Newton"
+  ],
+  "commentaire": "Laquelle des 3 lois te pose le plus de problèmes ?",
+  "verification": [
+    "a = 3000/1200 = 2,5 m/s² ; a = 10/2 = 5 m/s². Vecteurs simplifiés en valeurs (mouvement rectiligne)."
+  ]
+}

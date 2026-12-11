@@ -1,0 +1,167 @@
+{
+  "numero": 38,
+  "matiere": "SVT",
+  "niveau": "Bac",
+  "notion": "Méiose et brassage génétique",
+  "format": "Astuce mnémotechnique",
+  "accroche": "Fait surprenant",
+  "ambiance": "Blueprint technique",
+  "miniature": "70 000 MILLIARDS D'ENFANTS",
+  "titres": [
+    "Méiose et brassage génétique : l'astuce pour tout retenir (Bac)",
+    "Pourquoi tu es unique : 70 000 milliards de combinaisons",
+    "Brassage inter et intrachromosomique expliqué simplement"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Plus de 70 000 milliards de combinaisons !",
+      "voix": "Fait surprenant : un même couple pourrait avoir plus de soixante-dix mille milliards d'enfants génétiquement différents. Grâce à la méiose.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👶 🤯"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Astuce : miTose = Toujours pareil",
+      "voix": "Astuce pour ne plus confondre : mi T ose, avec un T comme Toujours pareil : deux cellules identiques. Méiose : des cellules toutes différentes.",
+      "illu": {
+        "type": "vs",
+        "gauche": "🟰",
+        "droite": "🎲"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La méiose : 2 divisions",
+      "voix": "La méiose, c'est deux divisions successives. Elle produit quatre cellules : les gamètes.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✂️ ✂️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "2n = 46 → n = 23",
+      "voix": "Elle divise par deux le nombre de chromosomes : on passe de quarante-six, deux n, à vingt-trois, n.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧬"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Brassage 1 : intrachromosomique",
+      "voix": "Premier brassage, intrachromosomique : en début de méiose, les chromosomes d'une même paire échangent des morceaux. C'est le crossing-over.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔀"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Brassage 2 : interchromosomique",
+      "voix": "Deuxième brassage, interchromosomique : à la première division, chaque paire se sépare au hasard, indépendamment des autres.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎲"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "2²³ ≈ 8 millions de gamètes",
+      "voix": "Avec vingt-trois paires, ça fait deux puissance vingt-trois : environ huit millions de gamètes différents par parent.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧮"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "2²³ × 2²³ ≈ 7 × 10¹³",
+      "voix": "Et avec la fécondation : huit millions fois huit millions, environ soixante-dix mille milliards. Sans même compter le crossing-over !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🤯"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Méiose : 4 cellules, pas 2",
+      "voix": "Le piège : la méiose donne quatre cellules haploïdes, pas deux. Et elles ne sont pas identiques.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : 2n = 8. Combien de combinaisons ?",
+      "voix": "À toi ! Une espèce a deux n égale huit chromosomes. Combien de gamètes différents par brassage interchromosomique ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "4 paires → 2⁴ = 16",
+      "voix": "Quatre paires, donc deux puissance quatre : seize gamètes différents.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Méiose : 2 divisions, 4 gamètes, 2n → n",
+        "Intra : crossing-over",
+        "Inter : 2ⁿ combinaisons"
+      ],
+      "voix": "Retiens : deux divisions, quatre gamètes, de deux n à n. Le crossing-over pour l'intra, deux puissance n pour l'inter."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La méiose et le brassage génétique : deux divisions, crossing-over, brassage interchromosomique et le calcul des combinaisons.\n\nÀ retenir :\n1. La méiose comprend 2 divisions et produit 4 cellules haploïdes (2n → n).\n2. Brassage intrachromosomique : crossing-over entre chromosomes homologues.\n3. Brassage interchromosomique : 2ⁿ combinaisons pour n paires.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "méiose",
+    "brassage génétique",
+    "crossing-over",
+    "brassage interchromosomique",
+    "gamètes",
+    "haploïde",
+    "bac svt",
+    "svt terminale",
+    "bac 2027",
+    "génétique",
+    "svt",
+    "révision",
+    "cours svt",
+    "réviser les svt",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#SVT",
+    "#Génétique"
+  ],
+  "commentaire": "Tu savais que tu étais à ce point unique ?",
+  "verification": [
+    "2²³ = 8 388 608 ; (2²³)² ≈ 7,0 × 10¹³ ; 2⁴ = 16."
+  ]
+}

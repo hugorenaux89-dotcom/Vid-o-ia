@@ -207,7 +207,7 @@ def illu_courbe(p, th):
     im = carte(w * S, h * S, th)
     d = ImageDraw.Draw(im)
     acc, enc = acc_carte(th), (35, 40, 55, 255)
-    ns = {"exp": np.exp, "log": np.log, "ln": np.log, "sqrt": np.sqrt, "sin": np.sin, "cos": np.cos}
+    ns = {"exp": np.exp, "log": np.log, "ln": np.log, "sqrt": np.sqrt, "sin": np.sin, "cos": np.cos, "tanh": np.tanh}
     x0, x1 = p.get("xmin", -3), p.get("xmax", 3)
     xs = np.linspace(x0, x1, 600)
     with np.errstate(all="ignore"):
@@ -277,7 +277,42 @@ def illu_barres(p, th):
     return im.resize((w, h), Image.LANCZOS)
 
 
-ILLUS = {"courbe": illu_courbe, "barres": illu_barres, "triangle": illu_triangle, "thales": illu_thales, "fractions": illu_fractions,
+def illu_echelle(p, th):
+    """{"type":"echelle","min":0,"max":14,"marques":[[2,"citron"],[7,"eau"]],"couleurs":["#e53935","#43a047","#5e35b1"]}"""
+    S = 2
+    w, h = 880, 560
+    im = carte(w * S, h * S, th)
+    d = ImageDraw.Draw(im)
+    enc = (35, 40, 55, 255)
+    a, b = p.get("min", 0), p.get("max", 14)
+    cols = [hexa(c) for c in p.get("couleurs", ["#e53935", "#fdd835", "#43a047", "#1e88e5", "#5e35b1"])]
+    L, R, Y0, Y1 = 70 * S, (w - 70) * S, 230 * S, 300 * S
+    for x in range(int(L), int(R)):
+        t = (x - L) / (R - L) * (len(cols) - 1)
+        i = min(int(t), len(cols) - 2)
+        f = t - i
+        c = tuple(int(cols[i][k] * (1 - f) + cols[i + 1][k] * f) for k in range(3))
+        d.line([(x, Y0), (x, Y1)], fill=c)
+    d.rectangle([L, Y0, R, Y1], outline=enc, width=4 * S)
+    X = lambda v: L + (v - a) / (b - a) * (R - L)
+    fg = pol("sansr", 30 * S)
+    pas = p.get("pas", 1 if b - a <= 14 else (b - a) // 10)
+    v = a
+    while v <= b:
+        d.line([(X(v), Y1), (X(v), Y1 + 14 * S)], fill=enc, width=3 * S)
+        texte_c(d, (X(v), Y1 + 40 * S), str(v), fg, enc)
+        v += pas
+    f = pol("sans", 36 * S)
+    for i, (v, lib) in enumerate(p.get("marques", [])):
+        y = Y0 - (60 + 70 * (i % 2)) * S
+        d.line([(X(v), y + 25 * S), (X(v), Y0)], fill=enc, width=4 * S)
+        texte_c(d, (X(v), y), lib, f, enc)
+    if p.get("titre"):
+        texte_c(d, (w * S / 2, 440 * S), p["titre"], pol("sans", 40 * S), acc_carte(th))
+    return im.resize((w, h), Image.LANCZOS)
+
+
+ILLUS = {"echelle": illu_echelle, "courbe": illu_courbe, "barres": illu_barres, "triangle": illu_triangle, "thales": illu_thales, "fractions": illu_fractions,
          "frise": illu_frise, "emoji": illu_emoji, "vs": illu_vs}
 
 

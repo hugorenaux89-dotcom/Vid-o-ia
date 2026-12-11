@@ -1,0 +1,175 @@
+{
+  "numero": 34,
+  "matiere": "SVT",
+  "niveau": "Brevet",
+  "notion": "Le système immunitaire",
+  "format": "Méthode en 3 étapes",
+  "accroche": "Situation d'examen",
+  "ambiance": "Carnet dessiné à la main",
+  "miniature": "IMMUNITÉ EN 3 ÉTAPES",
+  "titres": [
+    "Le système immunitaire en 3 étapes (Brevet SVT)",
+    "Pourquoi on n'attrape pas deux fois la varicelle",
+    "Phagocytose, anticorps, lymphocytes : la méthode simple"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Sujet : pourquoi pas 2 fois la varicelle ?",
+      "voix": "Situation d'examen : explique pourquoi on n'attrape presque jamais deux fois la varicelle. Voici la méthode en trois étapes.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📝"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 0 : les barrières",
+      "voix": "Avant tout, les barrières naturelles : la peau et les muqueuses bloquent la plupart des microbes.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🛡️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 1 : réaction rapide",
+      "voix": "Étape un, la réaction rapide. Si un microbe entre, des cellules appelées phagocytes l'avalent et le digèrent. C'est la phagocytose.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🦠 🍴"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Signes : rougeur, chaleur, gonflement",
+      "voix": "C'est la réaction inflammatoire : rougeur, chaleur, gonflement, douleur.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔥"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 2 : lymphocytes B → anticorps",
+      "voix": "Étape deux, la réaction plus lente. Les lymphocytes B fabriquent des anticorps, qui neutralisent le microbe.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎯"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Lymphocytes T → détruisent",
+      "voix": "Et les lymphocytes T détruisent les cellules infectées.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚔️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 3 : la mémoire",
+      "voix": "Étape trois, la mémoire. Certains lymphocytes restent, et se souviennent du microbe.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2ᵉ contact : réponse rapide et forte",
+      "voix": "Au deuxième contact, la réponse est beaucoup plus rapide et plus forte. Le microbe est éliminé avant qu'on soit malade. Voilà la varicelle !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚡"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La vaccination utilise la mémoire",
+      "voix": "La vaccination utilise exactement ça : on crée la mémoire sans faire la maladie.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💉"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Anticorps = lymphocytes B (pas T)",
+      "voix": "Le piège : ce sont les lymphocytes B qui produisent les anticorps, pas les T.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : qui produit les anticorps ?",
+      "voix": "À toi ! Quelles cellules produisent les anticorps ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "Les LYMPHOCYTES B",
+      "voix": "Les lymphocytes B.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Réaction rapide : phagocytose",
+        "Lymphocytes B (anticorps) et T",
+        "Mémoire immunitaire → vaccination"
+      ],
+      "voix": "Retiens les trois étapes : phagocytose, lymphocytes B et T, et la mémoire qui explique la vaccination."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Le système immunitaire pour le Brevet en 3 étapes : phagocytose, lymphocytes B et T, mémoire immunitaire et vaccination.\n\nÀ retenir :\n1. La phagocytose est une réaction rapide, accompagnée d'inflammation.\n2. Les lymphocytes B produisent des anticorps, les lymphocytes T détruisent les cellules infectées.\n3. La mémoire immunitaire explique la vaccination.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "système immunitaire",
+    "phagocytose",
+    "anticorps",
+    "lymphocytes",
+    "vaccination",
+    "mémoire immunitaire",
+    "brevet svt",
+    "svt 3ème",
+    "brevet 2027",
+    "immunité",
+    "svt",
+    "révision",
+    "cours svt",
+    "réviser les svt",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#SVT",
+    "#Immunité"
+  ],
+  "commentaire": "Tu as déjà eu la varicelle ?",
+  "verification": [
+    "Version simplifiée du programme de cycle 4."
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "numero": 37,
+  "matiere": "SVT",
+  "niveau": "Brevet",
+  "notion": "Les séismes et la tectonique",
+  "format": "Question d'examen corrigée",
+  "accroche": "Compte à rebours",
+  "ambiance": "Néon futuriste",
+  "miniature": "SÉISME : FOYER OU ÉPICENTRE ?",
+  "titres": [
+    "Séismes et tectonique : question de Brevet corrigée",
+    "Foyer ou épicentre ? Ne confonds plus jamais",
+    "Pourquoi le Japon tremble autant : la réponse en 2 min"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Compte à rebours : 3, 2, 1… ça tremble !",
+      "voix": "Trois, deux, un… ça tremble ! Voici une question de Brevet sur les séismes, corrigée pas à pas.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌍 💥"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Sujet : pourquoi le Japon a-t-il tant de séismes ?",
+      "voix": "La question : explique pourquoi le Japon subit de nombreux séismes.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🗾"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La Terre : des plaques qui bougent",
+      "voix": "D'abord, la surface de la Terre est découpée en plaques lithosphériques, qui bougent de quelques centimètres par an.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧩"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Les roches se déforment… puis cassent",
+      "voix": "Aux frontières, les plaques se bloquent. Les roches se déforment, accumulent des contraintes, puis cassent brutalement.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💥"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Rupture → ondes sismiques",
+      "voix": "Cette rupture libère de l'énergie sous forme d'ondes sismiques : c'est le séisme.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "〰️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Foyer : en profondeur",
+      "voix": "Le foyer, c'est l'endroit en profondeur où la roche casse.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔻"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Épicentre : en surface, au-dessus",
+      "voix": "L'épicentre, c'est le point en surface, juste au-dessus du foyer.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📍"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Réponse : le Japon est sur une frontière de plaques",
+      "voix": "Réponse : le Japon est situé à une frontière de plaques, où plusieurs plaques se rapprochent. Les ruptures y sont très fréquentes.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Magnitude : +1 ≈ ×30 en énergie",
+      "voix": "La magnitude mesure l'énergie libérée. Un degré de plus, c'est environ trente fois plus d'énergie.",
+      "illu": {
+        "type": "echelle",
+        "min": 1,
+        "max": 9,
+        "marques": [
+          [
+            3,
+            "à peine ressenti"
+          ],
+          [
+            6,
+            "dégâts"
+          ],
+          [
+            9,
+            "Japon 2011"
+          ]
+        ],
+        "couleurs": [
+          "#43a047",
+          "#fdd835",
+          "#fb8c00",
+          "#e53935"
+        ],
+        "titre": "Magnitude"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Foyer ≠ épicentre",
+      "voix": "Le piège classique : ne confonds pas foyer, en profondeur, et épicentre, en surface.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : le point en surface au-dessus du foyer ?",
+      "voix": "À toi ! Comment s'appelle le point de la surface situé juste au-dessus du foyer ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "L'ÉPICENTRE",
+      "voix": "L'épicentre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Séisme : rupture brutale des roches",
+        "Foyer (profondeur) / épicentre (surface)",
+        "Frontières de plaques = zones sismiques"
+      ],
+      "voix": "Retiens : un séisme est une rupture brutale des roches. Foyer en profondeur, épicentre en surface. Et les séismes se concentrent aux frontières de plaques."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Les séismes et la tectonique des plaques pour le Brevet : question corrigée, foyer, épicentre et magnitude.\n\nÀ retenir :\n1. Un séisme est une rupture brutale des roches qui libère des ondes sismiques.\n2. Le foyer est en profondeur, l'épicentre en surface juste au-dessus.\n3. Les séismes se concentrent aux frontières des plaques lithosphériques.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "séisme",
+    "tectonique des plaques",
+    "épicentre",
+    "foyer",
+    "magnitude",
+    "plaques lithosphériques",
+    "brevet svt",
+    "svt 4ème",
+    "brevet 2027",
+    "ondes sismiques",
+    "svt",
+    "révision",
+    "cours svt",
+    "réviser les svt",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#SVT",
+    "#Séisme"
+  ],
+  "commentaire": "Foyer ou épicentre, tu confondais ?",
+  "verification": [
+    "Magnitude : +1 ≈ ×31,6 en énergie ; séisme de Tōhoku 2011 : magnitude 9,0 à 9,1."
+  ]
+}

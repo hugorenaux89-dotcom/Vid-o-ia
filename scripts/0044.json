@@ -1,0 +1,201 @@
+{
+  "numero": 44,
+  "matiere": "Histoire",
+  "niveau": "Brevet",
+  "notion": "La Seconde Guerre mondiale",
+  "format": "Méthode en 3 étapes",
+  "accroche": "Situation d'examen",
+  "ambiance": "Carnet dessiné à la main",
+  "miniature": "2GM : LA MÉTHODE BREVET",
+  "titres": [
+    "Seconde Guerre mondiale : la méthode du développement construit",
+    "Guerre d'anéantissement : réussir le sujet du Brevet",
+    "1939-1945 en 3 étapes pour le Brevet"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Sujet : « une guerre d'anéantissement »",
+      "voix": "Situation d'examen : montre que la Seconde Guerre mondiale est une guerre d'anéantissement. Voici la méthode en trois étapes.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📝"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 1 : l'introduction",
+      "voix": "Étape un, l'introduction : tu donnes les dates, de mille neuf cent trente-neuf à mille neuf cent quarante-cinq, et tu définis le mot clé.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1939,
+            "invasion de la Pologne"
+          ],
+          [
+            1942,
+            "Stalingrad"
+          ],
+          [
+            1944,
+            "Débarquement"
+          ],
+          [
+            1945,
+            "fin de la guerre"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Anéantissement = détruire l'ennemi ET les civils",
+      "voix": "Une guerre d'anéantissement, c'est une guerre qui cherche à détruire totalement l'ennemi, y compris les civils.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📖"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 2 : des paragraphes avec exemples",
+      "voix": "Étape deux : un paragraphe par idée, chacun avec un exemple précis.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧱"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Idée 1 : des combats très violents",
+      "voix": "Première idée : des combats d'une violence extrême. Exemple : Stalingrad, en mille neuf cent quarante-deux et quarante-trois.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1939,
+            "invasion de la Pologne"
+          ],
+          [
+            1942,
+            "Stalingrad"
+          ],
+          [
+            1944,
+            "Débarquement"
+          ],
+          [
+            1945,
+            "fin de la guerre"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Idée 2 : les civils visés",
+      "voix": "Deuxième idée : les civils sont visés. Exemple : les bombes atomiques sur Hiroshima et Nagasaki, en août mille neuf cent quarante-cinq.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "☢️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Idée 3 : la Shoah",
+      "voix": "Troisième idée : le génocide des Juifs, la Shoah. Environ six millions de Juifs sont assassinés par les nazis, notamment dans les centres de mise à mort comme Auschwitz.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🕯️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 3 : la conclusion",
+      "voix": "Étape trois, la conclusion : tu réponds clairement à la question. Bilan : environ soixante millions de morts, en majorité des civils.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "8 mai 1945 : Europe. 2 sept. : Japon",
+      "voix": "Le piège : la guerre ne finit pas partout le huit mai. En Europe, oui. Mais le Japon capitule le deux septembre mille neuf cent quarante-cinq.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : date du Débarquement ?",
+      "voix": "À toi ! Quelle est la date du Débarquement en Normandie ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "6 JUIN 1944",
+      "voix": "Le six juin mille neuf cent quarante-quatre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "La méthode",
+      "items": [
+        "Intro : dates + définition",
+        "1 idée = 1 paragraphe + 1 exemple",
+        "Conclusion : réponds à la question"
+      ],
+      "voix": "Retiens la méthode : une introduction avec dates et définition, un exemple par paragraphe, et une conclusion qui répond à la question."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La Seconde Guerre mondiale pour le Brevet : méthode du développement construit sur la guerre d'anéantissement.\n\nÀ retenir :\n1. 1939-1945 : guerre d'anéantissement, environ 60 millions de morts, majoritairement civils.\n2. Stalingrad (1942-1943), Shoah (environ 6 millions de Juifs assassinés), Hiroshima et Nagasaki (août 1945).\n3. Méthode : introduction, paragraphes avec exemples, conclusion.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "seconde guerre mondiale",
+    "guerre d'anéantissement",
+    "shoah",
+    "stalingrad",
+    "débarquement",
+    "hiroshima",
+    "développement construit",
+    "brevet histoire",
+    "histoire 3ème",
+    "brevet 2027",
+    "histoire",
+    "révision",
+    "cours d'histoire",
+    "réviser l'histoire",
+    "fiche de révision",
+    "dates clés"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Histoire",
+    "#39_45"
+  ],
+  "commentaire": "Tu as déjà eu ce sujet en contrôle ?",
+  "verification": [
+    "6 juin 1944 : Débarquement ; 8 mai 1945 : capitulation allemande ; 2 septembre 1945 : capitulation japonaise."
+  ]
+}

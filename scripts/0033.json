@@ -1,0 +1,177 @@
+{
+  "numero": 33,
+  "matiere": "SVT",
+  "niveau": "Brevet",
+  "notion": "La digestion",
+  "format": "Erreur classique",
+  "accroche": "Comparaison du quotidien",
+  "ambiance": "Style manga",
+  "miniature": "PAS DANS L'ESTOMAC !",
+  "titres": [
+    "Digestion : l'erreur que tout le monde fait (Brevet SVT)",
+    "Non, la digestion ne se fait pas surtout dans l'estomac",
+    "La digestion expliquée comme une cuisine"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Erreur : « tout se passe dans l'estomac »",
+      "voix": "L'erreur classique : croire que la digestion se fait surtout dans l'estomac. En réalité, l'essentiel se passe ailleurs.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Comme découper puis dissoudre",
+      "voix": "Imagine un morceau de sucre : écrasé, il fond plus vite. La digestion, c'est pareil : on découpe, puis on dissout.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔪 🧊"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1. Action mécanique",
+      "voix": "D'abord, l'action mécanique : les dents broient, l'estomac brasse. Les aliments sont réduits en petits morceaux.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🦷"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2. Action chimique : les enzymes",
+      "voix": "Ensuite, l'action chimique : des enzymes, dans les sucs digestifs, découpent les grosses molécules en petites.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✂️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Amidon → (amylase) → glucose",
+      "voix": "Par exemple, l'amylase de la salive commence à découper l'amidon. À la fin, on obtient du glucose.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🍞"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Résultat : les nutriments",
+      "voix": "Les aliments deviennent des nutriments : glucose, acides aminés, acides gras.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔬"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "Le trajet",
+      "items": [
+        "Bouche → œsophage",
+        "Estomac",
+        "Intestin grêle",
+        "Gros intestin"
+      ],
+      "voix": "Le trajet : la bouche, l'œsophage, l'estomac, l'intestin grêle, puis le gros intestin."
+    },
+    {
+      "type": "texte",
+      "ecran": "La vraie star : l'intestin grêle",
+      "voix": "La vraie star, c'est l'intestin grêle. La digestion s'y termine, et les nutriments passent dans le sang.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⭐"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Les villosités : une énorme surface",
+      "voix": "Sa paroi est couverte de replis, les villosités. Elles donnent une très grande surface d'échange avec le sang.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌿"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Absorption = intestin grêle, pas estomac",
+      "voix": "Le piège au Brevet : l'absorption des nutriments se fait dans l'intestin grêle, pas dans l'estomac.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : où les nutriments passent-ils dans le sang ?",
+      "voix": "À toi ! Dans quel organe les nutriments passent-ils dans le sang ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "Dans l'INTESTIN GRÊLE",
+      "voix": "Dans l'intestin grêle, grâce aux villosités.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Action mécanique + chimique (enzymes)",
+        "Aliments → nutriments",
+        "Absorption dans l'intestin grêle"
+      ],
+      "voix": "Retiens : action mécanique et action des enzymes. Les aliments deviennent des nutriments. Et ils passent dans le sang au niveau de l'intestin grêle."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La digestion pour le Brevet : action mécanique et chimique, enzymes, nutriments, et le rôle de l'intestin grêle.\n\nÀ retenir :\n1. La digestion combine une action mécanique et une action chimique par les enzymes.\n2. Les aliments sont transformés en nutriments (glucose, acides aminés, acides gras).\n3. Les nutriments passent dans le sang au niveau de l'intestin grêle (villosités).\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "digestion",
+    "enzymes",
+    "intestin grêle",
+    "nutriments",
+    "villosités",
+    "amylase",
+    "brevet svt",
+    "svt 3ème",
+    "brevet 2027",
+    "appareil digestif",
+    "svt",
+    "révision",
+    "cours svt",
+    "réviser les svt",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#SVT",
+    "#Digestion"
+  ],
+  "commentaire": "Tu pensais aussi que tout se passait dans l'estomac ?",
+  "verification": [
+    "L'amylase salivaire découpe l'amidon ; la digestion se termine dans l'intestin grêle (sucs pancréatique et intestinal)."
+  ]
+}

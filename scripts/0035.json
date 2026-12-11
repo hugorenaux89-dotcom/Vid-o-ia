@@ -1,0 +1,166 @@
+{
+  "numero": 35,
+  "matiere": "SVT",
+  "niveau": "Brevet",
+  "notion": "La photosynthèse",
+  "format": "Histoire / storytelling",
+  "accroche": "Erreur que beaucoup d'élèves font",
+  "ambiance": "Bureau d'étudiant vu de haut",
+  "miniature": "LA PLANTE NE MANGE PAS LA TERRE",
+  "titres": [
+    "Photosynthèse : l'erreur que font beaucoup d'élèves",
+    "D'où vient la matière d'un arbre ? Pas du sol !",
+    "L'expérience du saule de Van Helmont"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Un saule, 5 ans, une énigme",
+      "voix": "Au dix-septième siècle, un savant, Van Helmont, plante un petit saule dans un pot de terre pesée. Il l'arrose pendant cinq ans.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌱 ⏳"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2 kg → plus de 75 kg",
+      "voix": "Cinq ans plus tard, l'arbre est passé d'environ deux kilos à plus de soixante-quinze kilos.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌳"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Le sol : seulement ~60 g en moins !",
+      "voix": "Et la terre ? Elle n'a perdu qu'environ soixante grammes. Alors d'où vient toute cette matière ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🤔"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Erreur : « la plante mange la terre »",
+      "voix": "Beaucoup d'élèves pensent que la plante prend sa matière dans le sol. C'est faux !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La matière vient… de l'air !",
+      "voix": "La matière de la plante vient surtout du dioxyde de carbone de l'air, et de l'eau.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💨 💧"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "CO₂ + eau → glucose + O₂",
+      "voix": "C'est la photosynthèse : dioxyde de carbone plus eau donnent du glucose et du dioxygène.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🍃"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Il faut de la lumière",
+      "voix": "Mais il faut de l'énergie : la lumière. Elle est captée par la chlorophylle, dans les chloroplastes des feuilles.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "☀️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Le glucose → matière organique",
+      "voix": "Le glucose sert ensuite à fabriquer toute la matière de la plante.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌳"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "La plante respire aussi, jour et nuit !",
+      "voix": "Deuxième piège : la plante respire aussi, de jour comme de nuit. La nuit, sans lumière, elle ne fait plus de photosynthèse.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : dans le noir, la plante produit-elle du O₂ ?",
+      "voix": "À toi ! Une plante placée dans le noir rejette-t-elle du dioxygène ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "NON : pas de lumière, pas de photosynthèse",
+      "voix": "Non ! Sans lumière, pas de photosynthèse. Elle consomme même du dioxygène, car elle respire.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌙"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "CO₂ + eau → glucose + O₂",
+        "Lumière + chlorophylle obligatoires",
+        "La matière vient de l'air, pas du sol"
+      ],
+      "voix": "Retiens : dioxyde de carbone plus eau donnent glucose et dioxygène, grâce à la lumière. Et la matière vient de l'air, pas du sol."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La photosynthèse racontée avec l'expérience du saule de Van Helmont : d'où vient vraiment la matière des plantes.\n\nÀ retenir :\n1. Photosynthèse : dioxyde de carbone + eau → glucose + dioxygène, en présence de lumière.\n2. Elle a lieu dans les chloroplastes, grâce à la chlorophylle.\n3. La matière de la plante vient surtout du CO₂ de l'air ; la plante respire aussi jour et nuit.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "photosynthèse",
+    "chlorophylle",
+    "chloroplaste",
+    "dioxyde de carbone",
+    "glucose",
+    "van helmont",
+    "brevet svt",
+    "svt 3ème",
+    "brevet 2027",
+    "végétaux",
+    "svt",
+    "révision",
+    "cours svt",
+    "réviser les svt",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#SVT",
+    "#Photosynthèse"
+  ],
+  "commentaire": "Tu pensais aussi que la plante mangeait la terre ?",
+  "verification": [
+    "Van Helmont (vers 1640) : saule de 5 livres → 169 livres en 5 ans ; sol : environ 2 onces perdues. Il l'attribua à l'eau ; on sait aujourd'hui que le carbone vient du CO₂."
+  ]
+}

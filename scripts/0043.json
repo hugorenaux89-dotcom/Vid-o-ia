@@ -1,0 +1,228 @@
+{
+  "numero": 43,
+  "matiere": "Histoire",
+  "niveau": "Brevet",
+  "notion": "La Première Guerre mondiale",
+  "format": "Erreur classique",
+  "accroche": "Comparaison du quotidien",
+  "ambiance": "Style manga",
+  "miniature": "11 NOVEMBRE ≠ FIN DE LA GUERRE",
+  "titres": [
+    "Première Guerre mondiale : l'erreur classique au Brevet",
+    "14-18 : l'armistice n'est pas le traité de paix",
+    "La Grande Guerre en 2 minutes : dates et notions"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Erreur : « le 11 novembre, c'est la paix »",
+      "voix": "L'erreur classique : croire que la Première Guerre mondiale se termine officiellement le onze novembre mille neuf cent dix-huit.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Comme un arbitre qui siffle",
+      "voix": "Compare avec un match : l'arbitre siffle l'arrêt du jeu. Mais le résultat officiel est signé plus tard. Pour la guerre, c'est pareil.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚽ 🟨"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1914 : le début",
+      "voix": "En mille neuf cent quatorze, l'assassinat de l'archiduc François-Ferdinand, à Sarajevo, déclenche le jeu des alliances.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1914,
+            "début de la guerre"
+          ],
+          [
+            1916,
+            "Verdun"
+          ],
+          [
+            1917,
+            "entrée des États-Unis"
+          ],
+          [
+            1918,
+            "armistice"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Deux camps",
+      "voix": "D'un côté, la Triple-Entente : France, Royaume-Uni, Russie. De l'autre, l'Allemagne et l'Autriche-Hongrie.",
+      "illu": {
+        "type": "vs",
+        "gauche": "🇫🇷",
+        "droite": "🇩🇪"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Les tranchées",
+      "voix": "Très vite, le front se fige. Les soldats, les poilus, vivent dans les tranchées, dans la boue et sous les obus.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🪖"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1916 : Verdun",
+      "voix": "En mille neuf cent seize, la bataille de Verdun dure dix mois. Elle fait environ trois cent mille morts.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1914,
+            "début de la guerre"
+          ],
+          [
+            1916,
+            "Verdun"
+          ],
+          [
+            1917,
+            "entrée des États-Unis"
+          ],
+          [
+            1918,
+            "armistice"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Une guerre totale",
+      "voix": "C'est une guerre totale : toute la société participe. Les femmes remplacent les hommes à l'usine. L'économie produit pour la guerre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏭"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1915 : génocide des Arméniens",
+      "voix": "En mille neuf cent quinze, l'Empire ottoman commet le génocide des Arméniens.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🕯️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1918 : armistice… 1919 : traité de Versailles",
+      "voix": "Le onze novembre mille neuf cent dix-huit, c'est l'armistice : on arrête les combats. La paix, elle, est signée en mille neuf cent dix-neuf : le traité de Versailles.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1914,
+            "début de la guerre"
+          ],
+          [
+            1916,
+            "Verdun"
+          ],
+          [
+            1917,
+            "entrée des États-Unis"
+          ],
+          [
+            1918,
+            "armistice"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Armistice (1918) ≠ traité de paix (1919)",
+      "voix": "Retiens bien : armistice en dix-huit, traité de paix en dix-neuf.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : quel traité en 1919 ?",
+      "voix": "À toi ! Quel traité met fin à la guerre avec l'Allemagne en mille neuf cent dix-neuf ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "Le traité de VERSAILLES",
+      "voix": "Le traité de Versailles, signé le vingt-huit juin mille neuf cent dix-neuf.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "1914 – 1918 : guerre totale",
+        "Verdun (1916), génocide des Arméniens (1915)",
+        "Armistice 11/11/1918, traité de Versailles 1919"
+      ],
+      "voix": "Retiens : quatorze-dix-huit, une guerre totale. Verdun, le génocide des Arméniens. Et armistice en dix-huit, traité de Versailles en dix-neuf."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La Première Guerre mondiale pour le Brevet : dates clés, guerre totale, Verdun et la différence entre armistice et traité de paix.\n\nÀ retenir :\n1. 1914-1918 : guerre totale, guerre des tranchées.\n2. 1916 : Verdun ; 1915 : génocide des Arméniens.\n3. 11 novembre 1918 : armistice ; 28 juin 1919 : traité de Versailles.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "première guerre mondiale",
+    "14-18",
+    "verdun",
+    "tranchées",
+    "armistice",
+    "traité de versailles",
+    "guerre totale",
+    "brevet histoire",
+    "histoire 3ème",
+    "brevet 2027",
+    "histoire",
+    "révision",
+    "cours d'histoire",
+    "réviser l'histoire",
+    "fiche de révision",
+    "dates clés"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Histoire",
+    "#14_18"
+  ],
+  "commentaire": "Tu faisais la différence armistice / traité ?",
+  "verification": [
+    "Verdun : février à décembre 1916, environ 300 000 morts (français et allemands)."
+  ]
+}

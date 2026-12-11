@@ -1,0 +1,175 @@
+{
+  "numero": 40,
+  "matiere": "SVT",
+  "niveau": "Bac",
+  "notion": "L'ADN et l'expression des gènes",
+  "format": "Défi chrono",
+  "accroche": "Mythe à casser",
+  "ambiance": "Papier découpé",
+  "miniature": "L'ADN NE SORT JAMAIS !",
+  "titres": [
+    "ADN et expression des gènes : le mythe à casser (Bac SVT)",
+    "Transcription et traduction en 1 minute chrono",
+    "De l'ADN à la protéine : comment ça marche ?"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Mythe : l'ADN sort du noyau",
+      "voix": "Mythe à casser : l'ADN sort du noyau pour fabriquer les protéines. Faux ! Il ne sort jamais. Défi : comprendre pourquoi en une minute.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧬 ❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "L'ADN : 4 lettres A, T, C, G",
+      "voix": "L'ADN est une longue molécule écrite avec quatre lettres : A, T, C et G.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔤"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Un gène = une recette de protéine",
+      "voix": "Un gène, c'est une portion d'ADN qui contient la recette d'une protéine.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📜"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 1 : transcription (noyau)",
+      "voix": "Étape un, la transcription, dans le noyau : le gène est recopié en une molécule d'ARN messager.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📝"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Dans l'ARN : U remplace T",
+      "voix": "Dans l'ARN, la lettre T est remplacée par U, l'uracile.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔁"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "L'ARNm sort du noyau",
+      "voix": "C'est l'ARN messager, la copie, qui sort du noyau. Pas l'ADN, qui reste protégé.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📨"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 2 : traduction (cytoplasme)",
+      "voix": "Étape deux, la traduction, dans le cytoplasme : les ribosomes lisent l'ARN messager.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏭"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "1 codon (3 lettres) = 1 acide aminé",
+      "voix": "Ils lisent trois lettres par trois lettres : un codon correspond à un acide aminé, selon le code génétique.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧩"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Acides aminés → protéine",
+      "voix": "Les acides aminés s'enchaînent, et forment la protéine.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔗"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "A ↔ U dans l'ARN, pas A ↔ T",
+      "voix": "Le piège : face à un A de l'ADN, l'ARN met un U, pas un T.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : brin transcrit TAC → ARNm ?",
+      "voix": "Défi chrono ! Le brin d'ADN transcrit est T A C. Quel est le codon de l'ARN messager ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⏱️"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "TAC → AUG",
+      "voix": "T donne A, A donne U, C donne G : A U G. C'est d'ailleurs le codon qui démarre la traduction !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Transcription : ADN → ARNm (noyau)",
+        "Traduction : ARNm → protéine (cytoplasme)",
+        "1 codon = 3 nucléotides = 1 acide aminé"
+      ],
+      "voix": "Retiens : transcription dans le noyau, traduction dans le cytoplasme, et un codon de trois lettres pour un acide aminé."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "L'expression des gènes : transcription de l'ADN en ARN messager, traduction en protéine et code génétique.\n\nÀ retenir :\n1. Transcription : dans le noyau, un gène est copié en ARN messager (U remplace T).\n2. Traduction : dans le cytoplasme, les ribosomes lisent l'ARNm.\n3. Un codon de 3 nucléotides code un acide aminé.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "adn",
+    "expression des gènes",
+    "transcription",
+    "traduction",
+    "arn messager",
+    "code génétique",
+    "codon",
+    "bac svt",
+    "svt première",
+    "bac 2027",
+    "svt",
+    "révision",
+    "cours svt",
+    "réviser les svt",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#SVT",
+    "#ADN"
+  ],
+  "commentaire": "Tu croyais aussi que l'ADN sortait du noyau ?",
+  "verification": [
+    "Complémentarité ADN transcrit → ARN : T→A, A→U, C→G, G→C. AUG = codon initiateur (méthionine)."
+  ]
+}
