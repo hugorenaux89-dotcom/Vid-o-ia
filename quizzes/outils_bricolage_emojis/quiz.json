@@ -1,0 +1,137 @@
+{
+ "title": "BRICOLAGE",
+ "logo": "🔧",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔧",
+   "🔨",
+   "🪚",
+   "🪛",
+   "🧰"
+  ]
+ },
+ "accroche_screen": "10 OUTILS\nEN EMOJIS !",
+ "accroche_voice": "Dix outils et objets de bricolage cachés dans les émojis. À tes outils !",
+ "default_qtext": "QUEL\nOUTIL ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪚🪵"
+   },
+   "short": "Scie",
+   "big": "LA SCIE",
+   "voice_r": "C'est la scie, pour couper le bois !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪛🔩"
+   },
+   "short": "Tournevis",
+   "big": "LE TOURNEVIS",
+   "voice_r": "C'est le tournevis !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧱🧑‍🔧📏"
+   },
+   "short": "Niveau",
+   "big": "LE NIVEAU",
+   "voice_r": "C'est le niveau, pour poser droit !",
+   "voice_q": "Et celle-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎨🖌️🧱"
+   },
+   "short": "Rouleau de",
+   "big": "ROULEAU DE\nPEINTURE",
+   "voice_r": "C'est le rouleau de peinture !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪜⬆️"
+   },
+   "short": "Échelle",
+   "big": "L'ÉCHELLE",
+   "voice_r": "C'est l'échelle !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔌🪫🔋"
+   },
+   "short": "Perceuse sans",
+   "big": "PERCEUSE\nSANS FIL",
+   "voice_r": "C'est la perceuse sans fil ! Bravo !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧲🔩"
+   },
+   "short": "Tournevis",
+   "big": "TOURNEVIS\nAIMANTÉ",
+   "voice_r": "C'est le tournevis aimanté !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📏📐"
+   },
+   "short": "Équerre",
+   "big": "L'ÉQUERRE",
+   "voice_r": "C'est l'équerre, pour les angles droits !",
+   "voice_q": "On enchaîne !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧰🔧🔨"
+   },
+   "short": "Boîte à outils",
+   "big": "BOÎTE\nÀ OUTILS",
+   "voice_r": "C'est la boîte à outils !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🩹🪚🧤"
+   },
+   "short": "Gants de",
+   "big": "GANTS DE\nPROTECTION",
+   "voice_r": "Ce sont les gants de protection !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🎪",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎪",
+   "🤹",
+   "🎡",
+   "🤡",
+   "🎠"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLE CIRQUE !",
+ "accroche_voice": "Vrai ou faux, spécial cirque et fête foraine. En piste !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎪",
+    "text": "La piste de cirque mesure souvent treize mètres de diamètre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La piste de cirque mesure souvent treize mètres de diamètre.",
+   "voice_r": "Vrai ! C'est la taille classique d'une piste !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🤹",
+    "text": "Jongler avec trois balles est plus facile qu'avec cinq.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Jongler avec trois balles est plus facile qu'avec cinq.",
+   "voice_r": "Vrai ! Plus il y a de balles, plus c'est dur !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎡",
+    "text": "La première grande roue a été construite à Chicago.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La première grande roue a été construite à Chicago.",
+   "voice_r": "Vrai ! En mille huit cent quatre-vingt-treize !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎪",
+    "text": "Le mot cirque vient du latin et veut dire cercle.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le mot cirque vient du latin et veut dire cercle.",
+   "voice_r": "Vrai ! Comme la forme de la piste !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🤡",
+    "text": "Le nez rouge du clown existe depuis toujours.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le nez rouge du clown existe depuis toujours.",
+   "voice_r": "Faux ! Il est apparu assez tard dans l'histoire du cirque !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎠",
+    "text": "Le manège à chevaux de bois s'appelle un carrousel.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le manège à chevaux de bois s'appelle un carrousel.",
+   "voice_r": "Vrai ! C'est bien un carrousel !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎢",
+    "text": "Les montagnes russes ont été inventées en Russie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les montagnes russes ont été inventées en Russie.",
+   "voice_r": "Vrai ! Leurs ancêtres étaient des toboggans de glace russes !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐘",
+    "text": "Les cirques modernes en France présentent encore beaucoup d'éléphants.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les cirques modernes en France présentent encore beaucoup d'éléphants.",
+   "voice_r": "Faux ! Les animaux sauvages y sont désormais interdits !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧗",
+    "text": "Le trapéziste se balance au sol.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le trapéziste se balance au sol.",
+   "voice_r": "Faux ! Il se balance en hauteur, sur un trapèze !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍎",
+    "text": "La pomme d'amour est recouverte de caramel rouge.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La pomme d'amour est recouverte de caramel rouge.",
+   "voice_r": "Vrai ! Un délice de fête foraine !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

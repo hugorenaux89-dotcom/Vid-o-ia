@@ -1,0 +1,221 @@
+{
+ "title": "AMÉRIQUES",
+ "logo": "🌎",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌎",
+   "🗽",
+   "🌵",
+   "🦙",
+   "🌴"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES AMÉRIQUES !",
+ "accroche_voice": "Dix questions sur le continent américain. Prêt pour le grand voyage ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎬",
+    "prompt": "Dans quelle ville américaine se trouve le quartier du cinéma Hollywood ?",
+    "options": [
+     "Los Angeles",
+     "New York",
+     "Chicago",
+     "Miami"
+    ],
+    "answer": 0
+   },
+   "short": "Los Angeles",
+   "big": "A. LOS ANGELES",
+   "voice_q": "Dans quelle ville américaine se trouve le quartier du cinéma Hollywood ?",
+   "voice_r": "C'est à Los Angeles ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦙",
+    "prompt": "Quel animal à long cou vit dans les Andes ?",
+    "options": [
+     "Le lama",
+     "Le chameau",
+     "Le kangourou",
+     "Le yack"
+    ],
+    "answer": 0
+   },
+   "short": "Lama",
+   "big": "A. LE LAMA",
+   "voice_q": "Quel animal à long cou vit dans les Andes ?",
+   "voice_r": "C'est le lama !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Quelles célèbres chutes se trouvent entre le Canada et les États-Unis ?",
+    "options": [
+     "Les chutes du Niagara",
+     "Les chutes Victoria",
+     "Les chutes d'Iguazu",
+     "Les chutes de l'Ange"
+    ],
+    "answer": 0
+   },
+   "short": "Niagara",
+   "big": "A. LES CHUTES DU NIAGARA",
+   "voice_q": "Quelles célèbres chutes se trouvent entre le Canada et les États-Unis ?",
+   "voice_r": "Ce sont les chutes du Niagara !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏜️",
+    "prompt": "Quel désert du Chili est l'un des plus secs du monde ?",
+    "options": [
+     "Le désert d'Atacama",
+     "Le Sahara",
+     "Le désert de Gobi",
+     "Le Kalahari"
+    ],
+    "answer": 0
+   },
+   "short": "Atacama",
+   "big": "A. LE DÉSERT D'ATACAMA",
+   "voice_q": "Quel désert du Chili est l'un des plus secs du monde ?",
+   "voice_r": "C'est le désert d'Atacama !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Quel est le plus long fleuve d'Amérique du Sud ?",
+    "options": [
+     "L'Amazone",
+     "Le Mississippi",
+     "Le Nil",
+     "Le Danube"
+    ],
+    "answer": 0
+   },
+   "short": "Amazone",
+   "big": "A. L'AMAZONE",
+   "voice_q": "Quel est le plus long fleuve d'Amérique du Sud ?",
+   "voice_r": "C'est l'Amazone !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚓",
+    "prompt": "Quel canal relie l'océan Atlantique et l'océan Pacifique ?",
+    "options": [
+     "Le canal de Suez",
+     "Le canal de Panama",
+     "Le canal du Midi",
+     "Le canal de Corinthe"
+    ],
+    "answer": 1
+   },
+   "short": "Panama",
+   "big": "B. LE CANAL DE PANAMA",
+   "voice_q": "Quel canal relie l'océan Atlantique et l'océan Pacifique ?",
+   "voice_r": "C'est le canal de Panama ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐧",
+    "prompt": "Quelle région du sud de l'Argentine et du Chili est connue pour ses glaciers et ses manchots ?",
+    "options": [
+     "La Patagonie",
+     "La Californie",
+     "Le Texas",
+     "La Floride"
+    ],
+    "answer": 0
+   },
+   "short": "Patagonie",
+   "big": "A. LA PATAGONIE",
+   "voice_q": "Quelle région du sud de l'Argentine et du Chili est connue pour ses glaciers et ses manchots ?",
+   "voice_r": "C'est la Patagonie !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏞️",
+    "prompt": "Quel immense canyon se trouve en Arizona ?",
+    "options": [
+     "Le Grand Canyon",
+     "Le canyon du Verdon",
+     "Le canyon de Colca",
+     "Le canyon noir"
+    ],
+    "answer": 0
+   },
+   "short": "Grand Canyon",
+   "big": "A. LE GRAND CANYON",
+   "voice_q": "Quel immense canyon se trouve en Arizona ?",
+   "voice_r": "C'est le Grand Canyon !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌎",
+    "prompt": "Quel est le plus grand pays d'Amérique du Sud ?",
+    "options": [
+     "L'Argentine",
+     "Le Brésil",
+     "Le Pérou",
+     "La Colombie"
+    ],
+    "answer": 1
+   },
+   "short": "Brésil",
+   "big": "B. LE BRÉSIL",
+   "voice_q": "Quel est le plus grand pays d'Amérique du Sud ?",
+   "voice_r": "C'est le Brésil !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧊",
+    "prompt": "Quelle grande île glacée appartient au Danemark, près du Canada ?",
+    "options": [
+     "Le Groenland",
+     "L'Islande",
+     "Terre-Neuve",
+     "Cuba"
+    ],
+    "answer": 0
+   },
+   "short": "Groenland",
+   "big": "A. LE GROENLAND",
+   "voice_q": "Quelle grande île glacée appartient au Danemark, près du Canada ?",
+   "voice_r": "C'est le Groenland !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

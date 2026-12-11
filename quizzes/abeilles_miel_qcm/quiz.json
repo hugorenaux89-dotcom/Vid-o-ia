@@ -1,0 +1,221 @@
+{
+ "title": "ABEILLES",
+ "logo": "🐝",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐝",
+   "🍯",
+   "🌼",
+   "🌻",
+   "🐞"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES ABEILLES !",
+ "accroche_voice": "Dix questions sur les abeilles et le miel. Bzzz !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌡️",
+    "prompt": "Que font les abeilles en hiver pour ne pas avoir froid ?",
+    "options": [
+     "Elles se serrent en boule",
+     "Elles partent en Afrique",
+     "Elles hibernent sous terre",
+     "Elles construisent un feu"
+    ],
+    "answer": 0
+   },
+   "short": "En boule",
+   "big": "A. ELLES SE SERRENT EN BOULE",
+   "voice_q": "Que font les abeilles en hiver pour ne pas avoir froid ?",
+   "voice_r": "Elles se serrent en boule et tremblent pour se réchauffer !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍯",
+    "prompt": "Avec quoi les abeilles fabriquent-elles le miel ?",
+    "options": [
+     "Le nectar des fleurs",
+     "L'eau de pluie",
+     "La sève des arbres",
+     "Le sucre en poudre"
+    ],
+    "answer": 0
+   },
+   "short": "Nectar",
+   "big": "A. LE NECTAR DES FLEURS",
+   "voice_q": "Avec quoi les abeilles fabriquent-elles le miel ?",
+   "voice_r": "Avec le nectar des fleurs !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💃",
+    "prompt": "Comment les abeilles indiquent-elles où trouver des fleurs ?",
+    "options": [
+     "En chantant",
+     "En dansant",
+     "En dessinant",
+     "En criant"
+    ],
+    "answer": 1
+   },
+   "short": "En dansant",
+   "big": "B. EN DANSANT",
+   "voice_q": "Comment les abeilles indiquent-elles où trouver des fleurs ?",
+   "voice_r": "Elles dansent, c'est la danse frétillante !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔷",
+    "prompt": "Quelle forme ont les alvéoles de la ruche ?",
+    "options": [
+     "Des carrés",
+     "Des hexagones",
+     "Des ronds",
+     "Des triangles"
+    ],
+    "answer": 1
+   },
+   "short": "Hexagones",
+   "big": "B. DES HEXAGONES",
+   "voice_q": "Quelle forme ont les alvéoles de la ruche ?",
+   "voice_r": "Ce sont des hexagones, à six côtés !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏠",
+    "prompt": "Combien d'abeilles peut-il y avoir dans une ruche en été ?",
+    "options": [
+     "Cent",
+     "Mille",
+     "Plus de cinquante mille",
+     "Dix"
+    ],
+    "answer": 2
+   },
+   "short": "Plus de 50 000",
+   "big": "C. PLUS DE CINQUANTE MILLE",
+   "voice_q": "Combien d'abeilles peut-il y avoir dans une ruche en été ?",
+   "voice_r": "Plus de cinquante mille abeilles !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕯️",
+    "prompt": "Quelle matière les abeilles fabriquent-elles pour construire les rayons ?",
+    "options": [
+     "La cire",
+     "Le plastique",
+     "La soie",
+     "Le bois"
+    ],
+    "answer": 0
+   },
+   "short": "La cire",
+   "big": "A. LA CIRE",
+   "voice_q": "Quelle matière les abeilles fabriquent-elles pour construire les rayons ?",
+   "voice_r": "C'est la cire ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐝",
+    "prompt": "Combien d'ailes a une abeille ?",
+    "options": [
+     "Deux",
+     "Quatre",
+     "Six",
+     "Huit"
+    ],
+    "answer": 1
+   },
+   "short": "Quatre",
+   "big": "B. QUATRE",
+   "voice_q": "Combien d'ailes a une abeille ?",
+   "voice_r": "Une abeille a quatre ailes !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐻",
+    "prompt": "Quel gros animal adore voler le miel des ruches ?",
+    "options": [
+     "L'ours",
+     "La girafe",
+     "Le dauphin",
+     "Le cheval"
+    ],
+    "answer": 0
+   },
+   "short": "L'ours",
+   "big": "A. L'OURS",
+   "voice_q": "Quel gros animal adore voler le miel des ruches ?",
+   "voice_r": "C'est l'ours, le gourmand !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍎",
+    "prompt": "Pourquoi les abeilles sont-elles importantes pour les fruits ?",
+    "options": [
+     "Elles pollinisent les fleurs",
+     "Elles arrosent les plantes",
+     "Elles chassent les oiseaux",
+     "Elles creusent la terre"
+    ],
+    "answer": 0
+   },
+   "short": "Pollinisation",
+   "big": "A. ELLES POLLINISENT LES FLEURS",
+   "voice_q": "Pourquoi les abeilles sont-elles importantes pour les fruits ?",
+   "voice_r": "Elles pollinisent les fleurs !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚠️",
+    "prompt": "Que se passe-t-il pour l'abeille quand elle pique un humain ?",
+    "options": [
+     "Rien du tout",
+     "Elle meurt souvent",
+     "Elle grandit",
+     "Elle s'endort"
+    ],
+    "answer": 1
+   },
+   "short": "Elle meurt",
+   "big": "B. ELLE MEURT SOUVENT",
+   "voice_q": "Que se passe-t-il pour l'abeille quand elle pique un humain ?",
+   "voice_r": "Elle meurt souvent, son dard reste planté !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
