@@ -12,7 +12,7 @@ qcm("energie_qcm", "ÉNERGIE", "⚡", ["⚡", "☀️", "💨", "🔋", "💧"],
     ("🌋", "Comment s'appelle l'énergie qui vient de la chaleur de la Terre ?", ["Solaire", "Géothermie", "Biomasse", "Marémotrice"], 1, "Géothermie", "C'est la géothermie !", ""),
     ("🌊", "Quelle énergie utilise les marées ?", ["L'énergie marémotrice", "L'énergie éolienne", "L'énergie fossile", "L'énergie solaire"], 0, "Marémotrice", "L'énergie marémotrice !", ""),
     ("⛽", "Le pétrole est une énergie...", ["Renouvelable", "Fossile", "Solaire", "Infinie"], 1, "Fossile", "Une énergie fossile, qui s'épuise !", ""),
-    ("🔌", "En quelle unité mesure-t-on la puissance électrique ?", ["Le volt", "Le watt", "Le mètre", "Le litre"], 1, "Le watt", "En watts !", ""),
+    ("🔌", "En quelle unité mesure-t-on la puissance électrique ?", ["Le volt", "Le watt", "Le mètre", "Le litre"], 1, "Le watt", "La puissance électrique se mesure en watts !", ""),
 ])
 
 vf("oiseaux_vf_2", "VRAI OU FAUX", "🦅", ["🦅", "🦜", "🐧", "🦉", "🕊️"], "VRAI OU FAUX :\nLES OISEAUX !",
