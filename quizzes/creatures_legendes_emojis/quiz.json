@@ -1,0 +1,137 @@
+{
+ "title": "LÉGENDES",
+ "logo": "🐉",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐉",
+   "🔥",
+   "🌕",
+   "🐙",
+   "🦄"
+  ]
+ },
+ "accroche_screen": "10 CRÉATURES\nEN EMOJIS !",
+ "accroche_voice": "Dix créatures légendaires cachées dans les émojis. Frissons garantis !",
+ "default_qtext": "QUELLE\nCRÉATURE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐦🔥🔄"
+   },
+   "short": "Le phénix",
+   "big": "LE\nPHÉNIX",
+   "voice_r": "C'est le phénix, qui renaît de ses cendres !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧍🐎🏹"
+   },
+   "short": "Le centaure",
+   "big": "LE\nCENTAURE",
+   "voice_r": "C'est le centaure, mi-homme mi-cheval !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐴🪽☁️"
+   },
+   "short": "Pégase",
+   "big": "PÉGASE",
+   "voice_r": "C'est Pégase, le cheval ailé !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏔️❄️👣"
+   },
+   "short": "Le yéti",
+   "big": "LE YÉTI",
+   "voice_r": "C'est le yéti, l'abominable homme des neiges !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌕🐺🧍"
+   },
+   "short": "Le loup-garou",
+   "big": "LE\nLOUP-GAROU",
+   "voice_r": "C'est le loup-garou !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐙🌊🚢"
+   },
+   "short": "Le kraken",
+   "big": "LE\nKRAKEN",
+   "voice_r": "C'est le kraken, le monstre des mers !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👁️🧍‍♂️🏔️"
+   },
+   "short": "Le cyclope",
+   "big": "LE\nCYCLOPE",
+   "voice_r": "C'est le cyclope, le géant à un seul œil !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐂🧍🌀"
+   },
+   "short": "Le Minotaure",
+   "big": "LE\nMINOTAURE",
+   "voice_r": "C'est le Minotaure, dans son labyrinthe !",
+   "voice_q": "Le suivant !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦅🦁"
+   },
+   "short": "Le griffon",
+   "big": "LE\nGRIFFON",
+   "voice_r": "C'est le griffon, mi-aigle mi-lion !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧛🦇🩸"
+   },
+   "short": "Le vampire",
+   "big": "LE\nVAMPIRE",
+   "voice_r": "C'est le vampire !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

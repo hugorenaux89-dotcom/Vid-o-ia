@@ -1,0 +1,221 @@
+{
+ "title": "RUSSIE",
+ "logo": "🇷🇺",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇷🇺",
+   "❄️",
+   "🐻",
+   "🩰",
+   "🏰"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LA RUSSIE !",
+ "accroche_voice": "Dix questions sur la Russie. Mets ta chapka, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏰",
+    "prompt": "Comment s'appelle la célèbre forteresse au cœur de Moscou ?",
+    "options": [
+     "Le Kremlin",
+     "Le Louvre",
+     "L'Alhambra",
+     "La Bastille"
+    ],
+    "answer": 0
+   },
+   "short": "Kremlin",
+   "big": "A. LE KREMLIN",
+   "voice_q": "Comment s'appelle la célèbre forteresse au cœur de Moscou ?",
+   "voice_r": "C'est le Kremlin ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🟥",
+    "prompt": "Comment s'appelle la grande place devant le Kremlin ?",
+    "options": [
+     "La place Rouge",
+     "La place Bleue",
+     "La place Verte",
+     "La place Dorée"
+    ],
+    "answer": 0
+   },
+   "short": "Place Rouge",
+   "big": "A. LA PLACE ROUGE",
+   "voice_q": "Comment s'appelle la grande place devant le Kremlin ?",
+   "voice_r": "C'est la place Rouge !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕌",
+    "prompt": "Quelle cathédrale de Moscou a des dômes colorés en forme de bulbes ?",
+    "options": [
+     "Saint-Basile",
+     "Notre-Dame",
+     "Saint-Pierre",
+     "Westminster"
+    ],
+    "answer": 0
+   },
+   "short": "Saint-Basile",
+   "big": "A. SAINT-BASILE",
+   "voice_q": "Quelle cathédrale de Moscou a des dômes colorés en forme de bulbes ?",
+   "voice_r": "C'est Saint-Basile ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🩰",
+    "prompt": "Quel compositeur russe a écrit le ballet Le Lac des cygnes ?",
+    "options": [
+     "Tchaïkovski",
+     "Mozart",
+     "Bach",
+     "Debussy"
+    ],
+    "answer": 0
+   },
+   "short": "Tchaïkovski",
+   "big": "A. TCHAÏKOVSKI",
+   "voice_q": "Quel compositeur russe a écrit le ballet Le Lac des cygnes ?",
+   "voice_r": "C'est Tchaïkovski !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔤",
+    "prompt": "Comment s'appelle l'alphabet utilisé pour écrire le russe ?",
+    "options": [
+     "L'alphabet cyrillique",
+     "L'alphabet latin",
+     "L'alphabet grec",
+     "Les hiéroglyphes"
+    ],
+    "answer": 0
+   },
+   "short": "Cyrillique",
+   "big": "A. L'ALPHABET CYRILLIQUE",
+   "voice_q": "Comment s'appelle l'alphabet utilisé pour écrire le russe ?",
+   "voice_r": "C'est l'alphabet cyrillique !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧢",
+    "prompt": "Comment s'appelle le chapeau de fourrure à rabats porté en Russie ?",
+    "options": [
+     "La chapka",
+     "Le béret",
+     "Le bob",
+     "Le panama"
+    ],
+    "answer": 0
+   },
+   "short": "Chapka",
+   "big": "A. LA CHAPKA",
+   "voice_q": "Comment s'appelle le chapeau de fourrure à rabats porté en Russie ?",
+   "voice_r": "C'est la chapka ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥣",
+    "prompt": "Quelle soupe rouge à la betterave est typique de Russie et d'Ukraine ?",
+    "options": [
+     "Le bortsch",
+     "Le gaspacho",
+     "La bouillabaisse",
+     "Le minestrone"
+    ],
+    "answer": 0
+   },
+   "short": "Bortsch",
+   "big": "A. LE BORTSCH",
+   "voice_q": "Quelle soupe rouge à la betterave est typique de Russie et d'Ukraine ?",
+   "voice_r": "C'est le bortsch !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌉",
+    "prompt": "Quelle grande ville russe aux nombreux canaux fut longtemps la capitale des tsars ?",
+    "options": [
+     "Saint-Pétersbourg",
+     "Kiev",
+     "Varsovie",
+     "Prague"
+    ],
+    "answer": 0
+   },
+   "short": "Saint-Pétersbo",
+   "big": "A. SAINT-PÉTERSBOURG",
+   "voice_q": "Quelle grande ville russe aux nombreux canaux fut longtemps la capitale des tsars ?",
+   "voice_r": "C'est Saint-Pétersbourg !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪕",
+    "prompt": "Quel instrument à cordes en forme de triangle est typique de la musique russe ?",
+    "options": [
+     "La balalaïka",
+     "Le banjo",
+     "La harpe",
+     "Le ukulélé"
+    ],
+    "answer": 0
+   },
+   "short": "Balalaïka",
+   "big": "A. LA BALALAÏKA",
+   "voice_q": "Quel instrument à cordes en forme de triangle est typique de la musique russe ?",
+   "voice_r": "C'est la balalaïka !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐻",
+    "prompt": "Quel animal est souvent considéré comme le symbole de la Russie ?",
+    "options": [
+     "L'ours brun",
+     "Le kangourou",
+     "Le lion",
+     "Le coq"
+    ],
+    "answer": 0
+   },
+   "short": "L'ours brun",
+   "big": "A. L'OURS BRUN",
+   "voice_q": "Quel animal est souvent considéré comme le symbole de la Russie ?",
+   "voice_r": "C'est l'ours brun !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

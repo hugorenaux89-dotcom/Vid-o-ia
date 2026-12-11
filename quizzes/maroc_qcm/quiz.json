@@ -1,0 +1,221 @@
+{
+ "title": "MAROC",
+ "logo": "🇲🇦",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇲🇦",
+   "🫖",
+   "🐪",
+   "🌴",
+   "🏜️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LE MAROC !",
+ "accroche_voice": "Dix questions sur le Maroc. Marhaba, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍲",
+    "prompt": "Comment s'appelle le plat mijoté dans un pot en terre à couvercle pointu ?",
+    "options": [
+     "Le tajine",
+     "La paella",
+     "Le risotto",
+     "Le goulash"
+    ],
+    "answer": 0
+   },
+   "short": "Tajine",
+   "big": "A. LE TAJINE",
+   "voice_q": "Comment s'appelle le plat mijoté dans un pot en terre à couvercle pointu ?",
+   "voice_r": "C'est le tajine ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🫖",
+    "prompt": "Quelle boisson chaude et sucrée sert-on pour accueillir les invités au Maroc ?",
+    "options": [
+     "Le thé à la menthe",
+     "Le café au lait",
+     "Le chocolat chaud",
+     "La tisane de camomille"
+    ],
+    "answer": 0
+   },
+   "short": "Thé à la",
+   "big": "A. LE THÉ À LA MENTHE",
+   "voice_q": "Quelle boisson chaude et sucrée sert-on pour accueillir les invités au Maroc ?",
+   "voice_r": "C'est le thé à la menthe !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛰️",
+    "prompt": "Quelle grande chaîne de montagnes traverse le Maroc ?",
+    "options": [
+     "L'Atlas",
+     "Les Alpes",
+     "Les Andes",
+     "L'Himalaya"
+    ],
+    "answer": 0
+   },
+   "short": "L'Atlas",
+   "big": "A. L'ATLAS",
+   "voice_q": "Quelle grande chaîne de montagnes traverse le Maroc ?",
+   "voice_r": "C'est l'Atlas ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🩴",
+    "prompt": "Comment s'appellent les chaussons en cuir typiques du Maroc ?",
+    "options": [
+     "Les babouches",
+     "Les tongs",
+     "Les sabots",
+     "Les mocassins"
+    ],
+    "answer": 0
+   },
+   "short": "Babouches",
+   "big": "A. LES BABOUCHES",
+   "voice_q": "Comment s'appellent les chaussons en cuir typiques du Maroc ?",
+   "voice_r": "Ce sont les babouches !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔵",
+    "prompt": "Quelle ville marocaine est célèbre pour ses rues toutes peintes en bleu ?",
+    "options": [
+     "Chefchaouen",
+     "Agadir",
+     "Tanger",
+     "Fès"
+    ],
+    "answer": 0
+   },
+   "short": "Chefchaouen",
+   "big": "A. CHEFCHAOUEN",
+   "voice_q": "Quelle ville marocaine est célèbre pour ses rues toutes peintes en bleu ?",
+   "voice_r": "C'est Chefchaouen, la ville bleue !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Quel détroit sépare le Maroc de l'Espagne ?",
+    "options": [
+     "Le détroit de Gibraltar",
+     "Le détroit de Béring",
+     "Le pas de Calais",
+     "Le Bosphore"
+    ],
+    "answer": 0
+   },
+   "short": "Gibraltar",
+   "big": "A. LE DÉTROIT DE GIBRALTAR",
+   "voice_q": "Quel détroit sépare le Maroc de l'Espagne ?",
+   "voice_r": "C'est le détroit de Gibraltar !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💰",
+    "prompt": "Quelle est la monnaie du Maroc ?",
+    "options": [
+     "Le dirham",
+     "L'euro",
+     "Le dollar",
+     "Le yen"
+    ],
+    "answer": 0
+   },
+   "short": "Dirham",
+   "big": "A. LE DIRHAM",
+   "voice_q": "Quelle est la monnaie du Maroc ?",
+   "voice_r": "C'est le dirham !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐍",
+    "prompt": "Sur quelle grande place de Marrakech voit-on des charmeurs de serpents ?",
+    "options": [
+     "Jemaa el-Fna",
+     "La place Rouge",
+     "Times Square",
+     "La Grand-Place"
+    ],
+    "answer": 0
+   },
+   "short": "Jemaa el-Fna",
+   "big": "A. JEMAA EL-FNA",
+   "voice_q": "Sur quelle grande place de Marrakech voit-on des charmeurs de serpents ?",
+   "voice_r": "C'est la place Jemaa el-Fna !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧥",
+    "prompt": "Comment s'appelle la longue robe à capuche portée au Maroc ?",
+    "options": [
+     "La djellaba",
+     "Le kimono",
+     "Le kilt",
+     "Le poncho"
+    ],
+    "answer": 0
+   },
+   "short": "Djellaba",
+   "big": "A. LA DJELLABA",
+   "voice_q": "Comment s'appelle la longue robe à capuche portée au Maroc ?",
+   "voice_r": "C'est la djellaba !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛍️",
+    "prompt": "Comment appelle-t-on les marchés traditionnels aux ruelles animées ?",
+    "options": [
+     "Les souks",
+     "Les galeries",
+     "Les halles",
+     "Les braderies"
+    ],
+    "answer": 0
+   },
+   "short": "Souks",
+   "big": "A. LES SOUKS",
+   "voice_q": "Comment appelle-t-on les marchés traditionnels aux ruelles animées ?",
+   "voice_r": "Ce sont les souks !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

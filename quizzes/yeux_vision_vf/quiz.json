@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "👁️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "👁️",
+   "👓",
+   "🌈",
+   "🔦",
+   "😴"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nNOS YEUX !",
+ "accroche_voice": "Vrai ou faux, spécial yeux et vision. Ouvre bien les mirettes !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👁️",
+    "text": "Nos yeux voient le monde à l'envers, et c'est le cerveau qui le remet à l'endroit.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Nos yeux voient le monde à l'envers, et c'est le cerveau qui le remet à l'endroit.",
+   "voice_r": "Vrai ! L'image se forme à l'envers au fond de l'œil !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📏",
+    "text": "Nos yeux continuent de grandir jusqu'à la fin de notre vie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Nos yeux continuent de grandir jusqu'à la fin de notre vie.",
+   "voice_r": "Faux ! Ils atteignent presque leur taille adulte pendant l'enfance !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌑",
+    "text": "La pupille grandit quand il fait sombre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La pupille grandit quand il fait sombre.",
+   "voice_r": "Vrai ! Elle s'ouvre pour laisser entrer plus de lumière !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👶",
+    "text": "Les bébés naissent en voyant parfaitement bien.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les bébés naissent en voyant parfaitement bien.",
+   "voice_r": "Faux ! Leur vue est floue au début et s'améliore en quelques mois !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎨",
+    "text": "Certaines personnes confondent le rouge et le vert.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certaines personnes confondent le rouge et le vert.",
+   "voice_r": "Vrai ! C'est le daltonisme, plus fréquent chez les garçons !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📖",
+    "text": "Lire avec peu de lumière abîme les yeux pour toujours.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Lire avec peu de lumière abîme les yeux pour toujours.",
+   "voice_r": "Faux ! Ça fatigue les yeux, mais sans dégât durable !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💧",
+    "text": "Les larmes protègent et nettoient nos yeux.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les larmes protègent et nettoient nos yeux.",
+   "voice_r": "Vrai ! Elles enlèvent poussières et microbes !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔵",
+    "text": "Tous les bébés ont les yeux marron à la naissance.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Tous les bébés ont les yeux marron à la naissance.",
+   "voice_r": "Faux ! Beaucoup naissent avec des yeux clairs qui changent ensuite !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📺",
+    "text": "Regarder la télé de trop près rend aveugle.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Regarder la télé de trop près rend aveugle.",
+   "voice_r": "Faux ! Ça fatigue les yeux, mais ça ne rend pas aveugle !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧠",
+    "text": "Chaque œil a un petit point aveugle que le cerveau comble.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Chaque œil a un petit point aveugle que le cerveau comble.",
+   "voice_r": "Vrai ! Le cerveau devine ce qui manque !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
