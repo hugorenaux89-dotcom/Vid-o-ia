@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏠",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏠",
+   "🛋️",
+   "🛁",
+   "🔑",
+   "💡"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLA MAISON !",
+ "accroche_voice": "Vrai ou faux, spécial maison. Fais comme chez toi !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💡",
+    "text": "Les ampoules LED consomment moins d'électricité que les anciennes ampoules.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les ampoules LED consomment moins d'électricité que les anciennes ampoules.",
+   "voice_r": "Vrai ! Beaucoup moins, et elles durent plus longtemps !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧹",
+    "text": "La poussière de maison contient des peaux mortes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La poussière de maison contient des peaux mortes.",
+   "voice_r": "Vrai ! Une partie vient de nos peaux et cheveux !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "❄️",
+    "text": "Le réfrigérateur fabrique du froid.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le réfrigérateur fabrique du froid.",
+   "voice_r": "Faux ! Il retire la chaleur de l'intérieur pour la rejeter dehors !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🚽",
+    "text": "Il vaut mieux fermer l'abattant des toilettes avant de tirer la chasse.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il vaut mieux fermer l'abattant des toilettes avant de tirer la chasse.",
+   "voice_r": "Vrai ! Ça évite de projeter des microbes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🚿",
+    "text": "Une douche utilise en général moins d'eau qu'un bain.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une douche utilise en général moins d'eau qu'un bain.",
+   "voice_r": "Vrai ! Surtout si elle est courte !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪟",
+    "text": "Le verre des fenêtres est un liquide qui coule très lentement.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le verre des fenêtres est un liquide qui coule très lentement.",
+   "voice_r": "Faux ! C'est une idée reçue, le verre est solide !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔌",
+    "text": "Un appareil en veille consomme encore un peu d'électricité.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un appareil en veille consomme encore un peu d'électricité.",
+   "voice_r": "Vrai ! Mieux vaut l'éteindre complètement !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧽",
+    "text": "Une éponge de cuisine peut contenir des milliards de bactéries.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une éponge de cuisine peut contenir des milliards de bactéries.",
+   "voice_r": "Vrai ! Il faut la changer souvent !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪴",
+    "text": "Les plantes vertes ont besoin de lumière pour vivre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les plantes vertes ont besoin de lumière pour vivre.",
+   "voice_r": "Vrai ! Elles en ont besoin pour la photosynthèse !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔑",
+    "text": "Les premières serrures ont été inventées il y a environ quatre mille ans.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les premières serrures ont été inventées il y a environ quatre mille ans.",
+   "voice_r": "Vrai ! Dans l'Antiquité, au Moyen-Orient !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

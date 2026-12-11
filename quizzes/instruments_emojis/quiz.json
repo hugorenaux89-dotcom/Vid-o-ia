@@ -1,0 +1,137 @@
+{
+ "title": "INSTRUMENTS",
+ "logo": "🎺",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎺",
+   "🎻",
+   "🪗",
+   "🪘",
+   "🎷"
+  ]
+ },
+ "accroche_screen": "10 INSTRUMENTS\nEN EMOJIS !",
+ "accroche_voice": "Dix instruments de musique cachés dans les émojis. Tends l'oreille !",
+ "default_qtext": "QUEL\nINSTRUMENT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎺🎶"
+   },
+   "short": "Trompette",
+   "big": "LA TROMPETTE",
+   "voice_r": "C'est la trompette ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎷🎷"
+   },
+   "short": "Saxophone",
+   "big": "LE\nSAXOPHONE",
+   "voice_r": "C'est le saxophone !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎻🎼"
+   },
+   "short": "Violon",
+   "big": "LE VIOLON",
+   "voice_r": "C'est le violon ! Bien joué !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪗🇫🇷"
+   },
+   "short": "Accordéon",
+   "big": "L'ACCORDÉON",
+   "voice_r": "C'est l'accordéon !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪕🤠"
+   },
+   "short": "Banjo",
+   "big": "LE BANJO",
+   "voice_r": "C'est le banjo !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪈🐦"
+   },
+   "short": "Flûte",
+   "big": "LA FLÛTE",
+   "voice_r": "C'est la flûte ! Bravo !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎹⛪"
+   },
+   "short": "Orgue",
+   "big": "L'ORGUE",
+   "voice_r": "C'est l'orgue des églises !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👼🎵"
+   },
+   "short": "Harpe",
+   "big": "LA HARPE",
+   "voice_r": "C'est la harpe, l'instrument des anges !",
+   "voice_q": "Facile ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔔🔔"
+   },
+   "short": "Carillon",
+   "big": "LE CARILLON",
+   "voice_r": "C'est le carillon !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏴󠁧󠁢󠁳󠁣󠁴󠁿🎶"
+   },
+   "short": "Cornemuse",
+   "big": "LA\nCORNEMUSE",
+   "voice_r": "C'est la cornemuse écossaise !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

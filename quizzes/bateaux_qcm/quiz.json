@@ -1,0 +1,221 @@
+{
+ "title": "BATEAUX",
+ "logo": "⛵",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "⛵",
+   "🚢",
+   "⚓",
+   "🛶",
+   "🌊"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES BATEAUX !",
+ "accroche_voice": "Dix questions sur les bateaux et la navigation. Larguez les amarres !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⬅️",
+    "prompt": "Comment appelle-t-on le côté gauche d'un bateau ?",
+    "options": [
+     "Bâbord",
+     "Tribord",
+     "La proue",
+     "La poupe"
+    ],
+    "answer": 0
+   },
+   "short": "Bâbord",
+   "big": "A. BÂBORD",
+   "voice_q": "Comment appelle-t-on le côté gauche d'un bateau ?",
+   "voice_r": "C'est bâbord, le côté gauche !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "➡️",
+    "prompt": "Comment appelle-t-on le côté droit d'un bateau ?",
+    "options": [
+     "Tribord",
+     "Bâbord",
+     "Le mât",
+     "La quille"
+    ],
+    "answer": 0
+   },
+   "short": "Tribord",
+   "big": "A. TRIBORD",
+   "voice_q": "Comment appelle-t-on le côté droit d'un bateau ?",
+   "voice_r": "C'est tribord, le côté droit !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛟",
+    "prompt": "Comment s'appelle l'anneau flottant qu'on lance à quelqu'un qui tombe à l'eau ?",
+    "options": [
+     "La bouée de sauvetage",
+     "Le hublot",
+     "La rame",
+     "Le filet"
+    ],
+    "answer": 0
+   },
+   "short": "Bouée",
+   "big": "A. LA BOUÉE DE SAUVETAGE",
+   "voice_q": "Comment s'appelle l'anneau flottant qu'on lance à quelqu'un qui tombe à l'eau ?",
+   "voice_r": "C'est la bouée de sauvetage ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚓",
+    "prompt": "Quel objet lourd empêche un bateau de dériver ?",
+    "options": [
+     "L'ancre",
+     "La voile",
+     "Le gouvernail",
+     "La bouée"
+    ],
+    "answer": 0
+   },
+   "short": "L'ancre",
+   "big": "A. L'ANCRE",
+   "voice_q": "Quel objet lourd empêche un bateau de dériver ?",
+   "voice_r": "C'est l'ancre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛶",
+    "prompt": "Quel bateau étroit des peuples du Grand Nord est l'ancêtre du kayak moderne ?",
+    "options": [
+     "Le kayak inuit",
+     "La gondole",
+     "La jonque",
+     "Le paquebot"
+    ],
+    "answer": 0
+   },
+   "short": "Kayak inuit",
+   "big": "A. LE KAYAK INUIT",
+   "voice_q": "Quel bateau étroit des peuples du Grand Nord est l'ancêtre du kayak moderne ?",
+   "voice_r": "C'est le kayak des Inuits !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "Quel bateau noir transporte les touristes sur les canaux de Venise ?",
+    "options": [
+     "La gondole",
+     "La péniche",
+     "Le catamaran",
+     "Le voilier"
+    ],
+    "answer": 0
+   },
+   "short": "Gondole",
+   "big": "A. LA GONDOLE",
+   "voice_q": "Quel bateau noir transporte les touristes sur les canaux de Venise ?",
+   "voice_r": "C'est la gondole vénitienne ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛵",
+    "prompt": "Comment appelle-t-on un bateau à deux coques ?",
+    "options": [
+     "Un catamaran",
+     "Un sous-marin",
+     "Un radeau",
+     "Un chalutier"
+    ],
+    "answer": 0
+   },
+   "short": "Catamaran",
+   "big": "A. UN CATAMARAN",
+   "voice_q": "Comment appelle-t-on un bateau à deux coques ?",
+   "voice_r": "C'est un catamaran !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪟",
+    "prompt": "Comment s'appelle la petite fenêtre ronde d'un bateau ?",
+    "options": [
+     "Le hublot",
+     "La lucarne",
+     "Le vitrail",
+     "La véranda"
+    ],
+    "answer": 0
+   },
+   "short": "Hublot",
+   "big": "A. LE HUBLOT",
+   "voice_q": "Comment s'appelle la petite fenêtre ronde d'un bateau ?",
+   "voice_r": "C'est le hublot !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧭",
+    "prompt": "Comment appelle-t-on la vitesse d'un bateau en mer ?",
+    "options": [
+     "Les nœuds",
+     "Les mètres",
+     "Les litres",
+     "Les degrés"
+    ],
+    "answer": 0
+   },
+   "short": "Les nœuds",
+   "big": "A. LES NŒUDS",
+   "voice_q": "Comment appelle-t-on la vitesse d'un bateau en mer ?",
+   "voice_r": "On la mesure en nœuds !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏞️",
+    "prompt": "Quel bateau long et plat transporte des marchandises sur les canaux ?",
+    "options": [
+     "La péniche",
+     "Le voilier",
+     "Le jet-ski",
+     "La pirogue"
+    ],
+    "answer": 0
+   },
+   "short": "Péniche",
+   "big": "A. LA PÉNICHE",
+   "voice_q": "Quel bateau long et plat transporte des marchandises sur les canaux ?",
+   "voice_r": "C'est la péniche !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

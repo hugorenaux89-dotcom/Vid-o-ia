@@ -1,0 +1,221 @@
+{
+ "title": "OCÉANIE",
+ "logo": "🦘",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦘",
+   "🏄",
+   "🐨",
+   "🌺",
+   "🏝️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR L'OCÉANIE !",
+ "accroche_voice": "Dix questions sur l'Océanie, le continent des îles. Bon voyage !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎭",
+    "prompt": "Quel célèbre bâtiment en forme de voiles se trouve à Sydney ?",
+    "options": [
+     "L'opéra de Sydney",
+     "La tour Eiffel",
+     "Le Colisée",
+     "Big Ben"
+    ],
+    "answer": 0
+   },
+   "short": "Opéra de",
+   "big": "A. L'OPÉRA DE SYDNEY",
+   "voice_q": "Quel célèbre bâtiment en forme de voiles se trouve à Sydney ?",
+   "voice_r": "C'est l'opéra de Sydney ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪃",
+    "prompt": "Quel objet lancé revient vers celui qui l'a lancé ?",
+    "options": [
+     "Le boomerang",
+     "Le frisbee",
+     "Le javelot",
+     "Le lasso"
+    ],
+    "answer": 0
+   },
+   "short": "Boomerang",
+   "big": "A. LE BOOMERANG",
+   "voice_q": "Quel objet lancé revient vers celui qui l'a lancé ?",
+   "voice_r": "C'est le boomerang !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏄",
+    "prompt": "Quelle île du Pacifique est considérée comme le berceau du surf ?",
+    "options": [
+     "Hawaï",
+     "La Sicile",
+     "L'Islande",
+     "Madagascar"
+    ],
+    "answer": 0
+   },
+   "short": "Hawaï",
+   "big": "A. HAWAÏ",
+   "voice_q": "Quelle île du Pacifique est considérée comme le berceau du surf ?",
+   "voice_r": "C'est Hawaï, le berceau du surf !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥝",
+    "prompt": "Quel oiseau sans ailes visibles est le symbole de la Nouvelle-Zélande ?",
+    "options": [
+     "Le kiwi",
+     "L'autruche",
+     "Le manchot",
+     "Le dodo"
+    ],
+    "answer": 0
+   },
+   "short": "Kiwi",
+   "big": "A. LE KIWI",
+   "voice_q": "Quel oiseau sans ailes visibles est le symbole de la Nouvelle-Zélande ?",
+   "voice_r": "C'est le kiwi !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏉",
+    "prompt": "Comment s'appelle la danse guerrière des rugbymen néo-zélandais ?",
+    "options": [
+     "Le haka",
+     "Le tango",
+     "La samba",
+     "Le flamenco"
+    ],
+    "answer": 0
+   },
+   "short": "Haka",
+   "big": "A. LE HAKA",
+   "voice_q": "Comment s'appelle la danse guerrière des rugbymen néo-zélandais ?",
+   "voice_r": "C'est le haka !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌺",
+    "prompt": "Quelle île française du Pacifique est célèbre pour ses lagons ?",
+    "options": [
+     "Tahiti",
+     "La Corse",
+     "La Réunion",
+     "La Martinique"
+    ],
+    "answer": 0
+   },
+   "short": "Tahiti",
+   "big": "A. TAHITI",
+   "voice_q": "Quelle île française du Pacifique est célèbre pour ses lagons ?",
+   "voice_r": "C'est Tahiti, en Polynésie française !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪨",
+    "prompt": "Quel énorme rocher rouge est sacré pour les Aborigènes d'Australie ?",
+    "options": [
+     "Uluru",
+     "Le mont Blanc",
+     "Le Kilimandjaro",
+     "L'Everest"
+    ],
+    "answer": 0
+   },
+   "short": "Uluru",
+   "big": "A. ULURU",
+   "voice_q": "Quel énorme rocher rouge est sacré pour les Aborigènes d'Australie ?",
+   "voice_r": "C'est Uluru, au centre de l'Australie !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐶",
+    "prompt": "Comment s'appelle le chien sauvage d'Australie ?",
+    "options": [
+     "Le dingo",
+     "Le chacal",
+     "Le coyote",
+     "Le fennec"
+    ],
+    "answer": 0
+   },
+   "short": "Dingo",
+   "big": "A. LE DINGO",
+   "voice_q": "Comment s'appelle le chien sauvage d'Australie ?",
+   "voice_r": "C'est le dingo !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐊",
+    "prompt": "Quel reptile géant vit dans les rivières du nord de l'Australie ?",
+    "options": [
+     "Le crocodile marin",
+     "L'iguane",
+     "Le dragon de Komodo",
+     "La tortue géante"
+    ],
+    "answer": 0
+   },
+   "short": "Crocodile",
+   "big": "A. LE CROCODILE MARIN",
+   "voice_q": "Quel reptile géant vit dans les rivières du nord de l'Australie ?",
+   "voice_r": "C'est le crocodile marin, le plus grand reptile du monde !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇯",
+    "prompt": "De combien d'îles environ est composé l'archipel des Fidji ?",
+    "options": [
+     "Plus de trois cents",
+     "Deux",
+     "Dix",
+     "Cinquante"
+    ],
+    "answer": 0
+   },
+   "short": "Plus de 300",
+   "big": "A. PLUS DE TROIS CENTS",
+   "voice_q": "De combien d'îles environ est composé l'archipel des Fidji ?",
+   "voice_r": "Plus de trois cents îles !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
