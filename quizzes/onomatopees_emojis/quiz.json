@@ -1,0 +1,137 @@
+{
+ "title": "ONOMATOPÉES",
+ "logo": "💥",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "💥",
+   "🔔",
+   "🤧",
+   "🐱",
+   "🚗"
+  ]
+ },
+ "accroche_screen": "10 BRUITS\nEN EMOJIS !",
+ "accroche_voice": "Dix bruits et onomatopées cachés dans les émojis. Tends l'oreille !",
+ "default_qtext": "QUEL\nBRUIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🤧👃"
+   },
+   "short": "Atchoum",
+   "big": "ATCHOUM !",
+   "voice_r": "Atchoum ! À tes souhaits ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐱🥛"
+   },
+   "short": "Miaou",
+   "big": "MIAOU !",
+   "voice_r": "Miaou, fait le chat !",
+   "voice_q": "Au suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐓🌅"
+   },
+   "short": "Cocorico",
+   "big": "COCORICO !",
+   "voice_r": "Cocorico, fait le coq ! Bien joué !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⏰⏱️"
+   },
+   "short": "Tic-tac",
+   "big": "TIC-TAC",
+   "voice_r": "Tic-tac, fait l'horloge !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚪🔔"
+   },
+   "short": "Ding-dong",
+   "big": "DING-DONG",
+   "voice_r": "Ding-dong, fait la sonnette !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💧🍼"
+   },
+   "short": "Glouglou",
+   "big": "GLOUGLOU",
+   "voice_r": "Glouglou, quand on boit ! Bravo !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏎️💨"
+   },
+   "short": "Vroum",
+   "big": "VROUM !",
+   "voice_r": "Vroum vroum, fait la voiture !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌊🏊"
+   },
+   "short": "Plouf",
+   "big": "PLOUF !",
+   "voice_r": "Plouf, dans la piscine !",
+   "voice_q": "Et celle-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "😴💤"
+   },
+   "short": "Ronflement",
+   "big": "RON PSHHH",
+   "voice_r": "Ron pshhh, quelqu'un ronfle !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐶🦴"
+   },
+   "short": "Ouaf",
+   "big": "OUAF !",
+   "voice_r": "Ouaf ouaf, fait le chien !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

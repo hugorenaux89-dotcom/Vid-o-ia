@@ -1,0 +1,221 @@
+{
+ "title": "TURQUIE",
+ "logo": "🇹🇷",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇹🇷",
+   "🕌",
+   "🎈",
+   "☕",
+   "🧿"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LA TURQUIE !",
+ "accroche_voice": "Dix questions sur la Turquie. C'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎈",
+    "prompt": "Quelle région turque est célèbre pour ses vols en montgolfière au-dessus de cheminées de fée ?",
+    "options": [
+     "La Cappadoce",
+     "La Toscane",
+     "La Provence",
+     "La Bavière"
+    ],
+    "answer": 0
+   },
+   "short": "Cappadoce",
+   "big": "A. LA CAPPADOCE",
+   "voice_q": "Quelle région turque est célèbre pour ses vols en montgolfière au-dessus de cheminées de fée ?",
+   "voice_r": "C'est la Cappadoce ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍬",
+    "prompt": "Quelle confiserie moelleuse saupoudrée de sucre glace vient de Turquie ?",
+    "options": [
+     "Le loukoum",
+     "Le nougat",
+     "Le chamallow",
+     "La praline"
+    ],
+    "answer": 0
+   },
+   "short": "Loukoum",
+   "big": "A. LE LOUKOUM",
+   "voice_q": "Quelle confiserie moelleuse saupoudrée de sucre glace vient de Turquie ?",
+   "voice_r": "C'est le loukoum !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌍",
+    "prompt": "Sur combien de continents s'étend la ville d'Istanbul ?",
+    "options": [
+     "Deux, l'Europe et l'Asie",
+     "Un seul",
+     "Trois",
+     "Aucun, c'est une île"
+    ],
+    "answer": 0
+   },
+   "short": "Deux",
+   "big": "A. DEUX, L'EUROPE ET L'ASIE",
+   "voice_q": "Sur combien de continents s'étend la ville d'Istanbul ?",
+   "voice_r": "Deux : l'Europe et l'Asie ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧿",
+    "prompt": "Comment s'appelle le porte-bonheur bleu en forme d'œil, très courant en Turquie ?",
+    "options": [
+     "L'œil de Nazar",
+     "Le trèfle",
+     "Le fer à cheval",
+     "La patte de lapin"
+    ],
+    "answer": 0
+   },
+   "short": "Œil de Nazar",
+   "big": "A. L'ŒIL DE NAZAR",
+   "voice_q": "Comment s'appelle le porte-bonheur bleu en forme d'œil, très courant en Turquie ?",
+   "voice_r": "C'est l'œil de Nazar !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛍️",
+    "prompt": "Comment s'appelle l'immense marché couvert d'Istanbul ?",
+    "options": [
+     "Le Grand Bazar",
+     "Le Grand Souk",
+     "Le Grand Magasin",
+     "Les Halles"
+    ],
+    "answer": 0
+   },
+   "short": "Grand Bazar",
+   "big": "A. LE GRAND BAZAR",
+   "voice_q": "Comment s'appelle l'immense marché couvert d'Istanbul ?",
+   "voice_r": "C'est le Grand Bazar !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☕",
+    "prompt": "Comment prépare-t-on le café turc ?",
+    "options": [
+     "Bouilli avec le marc dans une petite casserole",
+     "Avec une capsule",
+     "Glacé avec de la crème",
+     "Avec du lait de coco"
+    ],
+    "answer": 0
+   },
+   "short": "Avec le marc",
+   "big": "A. BOUILLI AVEC LE MARC DANS UNE PETITE CASSEROLE",
+   "voice_q": "Comment prépare-t-on le café turc ?",
+   "voice_r": "On le fait bouillir avec le marc !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕌",
+    "prompt": "Comment s'appelle la célèbre mosquée d'Istanbul surnommée la mosquée bleue ?",
+    "options": [
+     "La mosquée Sultan Ahmed",
+     "La mosquée de Cordoue",
+     "La mosquée de Paris",
+     "Le Taj Mahal"
+    ],
+    "answer": 0
+   },
+   "short": "Sultan Ahmed",
+   "big": "A. LA MOSQUÉE SULTAN AHMED",
+   "voice_q": "Comment s'appelle la célèbre mosquée d'Istanbul surnommée la mosquée bleue ?",
+   "voice_r": "La mosquée Sultan Ahmed !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛁",
+    "prompt": "Comment s'appelle le bain de vapeur traditionnel turc ?",
+    "options": [
+     "Le hammam",
+     "Le sauna",
+     "Le jacuzzi",
+     "Le spa"
+    ],
+    "answer": 0
+   },
+   "short": "Hammam",
+   "big": "A. LE HAMMAM",
+   "voice_q": "Comment s'appelle le bain de vapeur traditionnel turc ?",
+   "voice_r": "C'est le hammam !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥐",
+    "prompt": "Quelle pâtisserie feuilletée au miel et aux pistaches est populaire en Turquie ?",
+    "options": [
+     "Le baklava",
+     "Le croissant",
+     "Le strudel",
+     "Le mille-feuille"
+    ],
+    "answer": 0
+   },
+   "short": "Baklava",
+   "big": "A. LE BAKLAVA",
+   "voice_q": "Quelle pâtisserie feuilletée au miel et aux pistaches est populaire en Turquie ?",
+   "voice_r": "C'est le baklava !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌙",
+    "prompt": "Que voit-on en blanc sur le drapeau rouge de la Turquie ?",
+    "options": [
+     "Un croissant de lune et une étoile",
+     "Un soleil",
+     "Un aigle",
+     "Une croix"
+    ],
+    "answer": 0
+   },
+   "short": "Croissant et",
+   "big": "A. UN CROISSANT DE LUNE ET UNE ÉTOILE",
+   "voice_q": "Que voit-on en blanc sur le drapeau rouge de la Turquie ?",
+   "voice_r": "Un croissant de lune et une étoile !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

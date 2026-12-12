@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🌴",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌴",
+   "🐒",
+   "🦜",
+   "🐆",
+   "🐍"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLA JUNGLE !",
+ "accroche_voice": "Vrai ou faux, spécial jungle. Attention aux lianes !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌧️",
+    "text": "Il pleut presque tous les jours dans une forêt tropicale.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il pleut presque tous les jours dans une forêt tropicale.",
+   "voice_r": "Vrai ! C'est pour ça qu'on l'appelle aussi forêt humide !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐟",
+    "text": "Le piranha est un poisson à dents très tranchantes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le piranha est un poisson à dents très tranchantes.",
+   "voice_r": "Vrai ! Mais il attaque rarement l'homme !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐆",
+    "text": "Le jaguar déteste l'eau et ne sait pas nager.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le jaguar déteste l'eau et ne sait pas nager.",
+   "voice_r": "Faux ! C'est un excellent nageur qui chasse même dans les rivières !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐍",
+    "text": "L'anaconda est l'un des serpents les plus lourds du monde.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'anaconda est l'un des serpents les plus lourds du monde.",
+   "voice_r": "Vrai ! Il peut peser plus de deux cents kilos !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐸",
+    "text": "Certaines petites grenouilles colorées de la jungle sont très venimeuses.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certaines petites grenouilles colorées de la jungle sont très venimeuses.",
+   "voice_r": "Vrai ! Leurs couleurs vives signifient : ne me mange pas !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐦",
+    "text": "Le toucan utilise son grand bec pour se rafraîchir.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le toucan utilise son grand bec pour se rafraîchir.",
+   "voice_r": "Vrai ! Son bec évacue la chaleur comme un radiateur !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌳",
+    "text": "La jungle couvre la plus grande partie de l'Europe.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La jungle couvre la plus grande partie de l'Europe.",
+   "voice_r": "Faux ! Les jungles se trouvent près de l'équateur !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐒",
+    "text": "Les singes hurleurs s'entendent à plusieurs kilomètres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les singes hurleurs s'entendent à plusieurs kilomètres.",
+   "voice_r": "Vrai ! Ce sont parmi les animaux les plus bruyants !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💊",
+    "text": "De nombreux médicaments viennent de plantes de la forêt tropicale.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "De nombreux médicaments viennent de plantes de la forêt tropicale.",
+   "voice_r": "Vrai ! La jungle est une vraie pharmacie naturelle !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐜",
+    "text": "Il y a très peu d'insectes dans la jungle.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Il y a très peu d'insectes dans la jungle.",
+   "voice_r": "Faux ! Il y en a des millions d'espèces !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

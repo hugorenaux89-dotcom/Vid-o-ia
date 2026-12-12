@@ -1,0 +1,221 @@
+{
+ "title": "TENNIS",
+ "logo": "🎾",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎾",
+   "🏆",
+   "🏟️",
+   "👟",
+   "🥇"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LE TENNIS !",
+ "accroche_voice": "Dix questions sur le tennis. Jeu, set et match, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌿",
+    "prompt": "Sur quelle surface se joue le tournoi de Wimbledon ?",
+    "options": [
+     "Le gazon",
+     "La terre battue",
+     "Le sable",
+     "La glace"
+    ],
+    "answer": 0
+   },
+   "short": "Gazon",
+   "big": "A. LE GAZON",
+   "voice_q": "Sur quelle surface se joue le tournoi de Wimbledon ?",
+   "voice_r": "Sur le gazon ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👕",
+    "prompt": "De quelle couleur doivent être les tenues des joueurs à Wimbledon ?",
+    "options": [
+     "Blanches",
+     "Rouges",
+     "Noires",
+     "Jaunes"
+    ],
+    "answer": 0
+   },
+   "short": "Blanches",
+   "big": "A. BLANCHES",
+   "voice_q": "De quelle couleur doivent être les tenues des joueurs à Wimbledon ?",
+   "voice_r": "Toutes blanches !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍓",
+    "prompt": "Quel dessert mange-t-on traditionnellement à Wimbledon ?",
+    "options": [
+     "Des fraises à la crème",
+     "Des crêpes",
+     "Des macarons",
+     "Une glace à la vanille"
+    ],
+    "answer": 0
+   },
+   "short": "Fraises crème",
+   "big": "A. DES FRAISES À LA CRÈME",
+   "voice_q": "Quel dessert mange-t-on traditionnellement à Wimbledon ?",
+   "voice_r": "Des fraises à la crème ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎾",
+    "prompt": "Comment appelle-t-on un service gagnant que l'adversaire ne touche pas ?",
+    "options": [
+     "Un ace",
+     "Un smash",
+     "Un lob",
+     "Un revers"
+    ],
+    "answer": 0
+   },
+   "short": "Ace",
+   "big": "A. UN ACE",
+   "voice_q": "Comment appelle-t-on un service gagnant que l'adversaire ne touche pas ?",
+   "voice_r": "C'est un ace !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⬆️",
+    "prompt": "Comment s'appelle la balle envoyée très haut au-dessus de l'adversaire ?",
+    "options": [
+     "Le lob",
+     "Le slice",
+     "Le volley",
+     "Le drop"
+    ],
+    "answer": 0
+   },
+   "short": "Lob",
+   "big": "A. LE LOB",
+   "voice_q": "Comment s'appelle la balle envoyée très haut au-dessus de l'adversaire ?",
+   "voice_r": "C'est le lob !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "0️⃣",
+    "prompt": "Comment dit-on zéro point au tennis ?",
+    "options": [
+     "Zéro, aussi appelé love en anglais",
+     "Nul",
+     "Rien du tout",
+     "Vide"
+    ],
+    "answer": 0
+   },
+   "short": "Love",
+   "big": "A. ZÉRO, AUSSI APPELÉ LOVE EN ANGLAIS",
+   "voice_q": "Comment dit-on zéro point au tennis ?",
+   "voice_r": "On dit love en anglais ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔢",
+    "prompt": "Combien de tournois forment le Grand Chelem ?",
+    "options": [
+     "Quatre",
+     "Deux",
+     "Six",
+     "Dix"
+    ],
+    "answer": 0
+   },
+   "short": "Quatre",
+   "big": "A. QUATRE",
+   "voice_q": "Combien de tournois forment le Grand Chelem ?",
+   "voice_r": "Quatre tournois !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧒",
+    "prompt": "Comment appelle-t-on les jeunes qui ramassent les balles pendant les matchs ?",
+    "options": [
+     "Les ramasseurs de balles",
+     "Les arbitres",
+     "Les coachs",
+     "Les supporters"
+    ],
+    "answer": 0
+   },
+   "short": "Ramasseurs",
+   "big": "A. LES RAMASSEURS DE BALLES",
+   "voice_q": "Comment appelle-t-on les jeunes qui ramassent les balles pendant les matchs ?",
+   "voice_r": "Les ramasseurs de balles !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🟰",
+    "prompt": "Comment appelle-t-on l'égalité à quarante partout ?",
+    "options": [
+     "Égalité",
+     "Match nul",
+     "Ex aequo",
+     "Pat"
+    ],
+    "answer": 0
+   },
+   "short": "Égalité",
+   "big": "A. ÉGALITÉ",
+   "voice_q": "Comment appelle-t-on l'égalité à quarante partout ?",
+   "voice_r": "On dit égalité !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👥",
+    "prompt": "Comment s'appelle un match à deux contre deux ?",
+    "options": [
+     "Un double",
+     "Un simple",
+     "Un duel",
+     "Un tournoi"
+    ],
+    "answer": 0
+   },
+   "short": "Double",
+   "big": "A. UN DOUBLE",
+   "voice_q": "Comment s'appelle un match à deux contre deux ?",
+   "voice_r": "C'est un double !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
