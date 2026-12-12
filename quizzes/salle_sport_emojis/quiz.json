@@ -1,0 +1,137 @@
+{
+ "title": "SALLE DE SPORT",
+ "logo": "🏋️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏋️",
+   "💪",
+   "🚴",
+   "🧘",
+   "⏱️"
+  ]
+ },
+ "accroche_screen": "10 OBJETS DE LA\nSALLE DE SPORT !",
+ "accroche_voice": "Dix objets de la salle de sport cachés dans les émojis. On transpire !",
+ "default_qtext": "QUEL\nOBJET ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏋️⚫⚫"
+   },
+   "short": "Haltères",
+   "big": "LES\nHALTÈRES",
+   "voice_r": "Ce sont les haltères ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏃🔁⬛"
+   },
+   "short": "Tapis de",
+   "big": "LE TAPIS\nDE COURSE",
+   "voice_r": "C'est le tapis de course !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚴🏠"
+   },
+   "short": "Vélo",
+   "big": "LE VÉLO\nD'APPARTEMENT",
+   "voice_r": "C'est le vélo d'appartement ! Bien joué !",
+   "voice_q": "Et celle-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧘🟪"
+   },
+   "short": "Tapis de yoga",
+   "big": "LE TAPIS\nDE YOGA",
+   "voice_r": "C'est le tapis de yoga !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⚽🟦🧘"
+   },
+   "short": "Ballon de gym",
+   "big": "LE BALLON\nDE GYM",
+   "voice_r": "C'est le gros ballon de gym !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⏱️🏁"
+   },
+   "short": "Chronomètre",
+   "big": "LE CHRONO-\nMÈTRE",
+   "voice_r": "C'est le chronomètre ! Bravo !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "😗🎵📣"
+   },
+   "short": "Sifflet",
+   "big": "LE\nSIFFLET",
+   "voice_r": "C'est le sifflet du coach !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥊🥊"
+   },
+   "short": "Gants de boxe",
+   "big": "LES GANTS\nDE BOXE",
+   "voice_r": "Ce sont les gants de boxe !",
+   "voice_q": "Concentre-toi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧗🧱"
+   },
+   "short": "Mur d'escalade",
+   "big": "LE MUR\nD'ESCALADE",
+   "voice_r": "C'est le mur d'escalade !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚣🏠"
+   },
+   "short": "Rameur",
+   "big": "LE\nRAMEUR",
+   "voice_r": "C'est le rameur !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

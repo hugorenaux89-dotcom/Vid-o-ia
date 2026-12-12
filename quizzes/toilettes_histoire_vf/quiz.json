@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🚽",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🚽",
+   "🧻",
+   "🏛️",
+   "🚿",
+   "😂"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nL'HISTOIRE DES TOILETTES !",
+ "accroche_voice": "Vrai ou faux, spécial histoire des toilettes. Ça va être drôle !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏛️",
+    "text": "Les Romains avaient des toilettes publiques où l'on s'asseyait côte à côte.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les Romains avaient des toilettes publiques où l'on s'asseyait côte à côte.",
+   "voice_r": "Vrai ! Et ils discutaient ensemble !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧽",
+    "text": "Les Romains utilisaient une éponge sur un bâton à la place du papier.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les Romains utilisaient une éponge sur un bâton à la place du papier.",
+   "voice_r": "Vrai ! Le tersorium, partagé par tout le monde !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏰",
+    "text": "Dans les châteaux forts, les toilettes donnaient parfois directement dans le vide.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Dans les châteaux forts, les toilettes donnaient parfois directement dans le vide.",
+   "voice_r": "Vrai ! Ça tombait dans les douves !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪟",
+    "text": "Au Moyen Âge, on vidait parfois les pots de chambre par la fenêtre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Au Moyen Âge, on vidait parfois les pots de chambre par la fenêtre.",
+   "voice_r": "Vrai ! Gare à toi si tu passais en dessous !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👑",
+    "text": "Le roi Louis XIV recevait parfois des visiteurs assis sur sa chaise percée.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le roi Louis XIV recevait parfois des visiteurs assis sur sa chaise percée.",
+   "voice_r": "Vrai ! C'était un honneur d'être reçu ainsi !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🚽",
+    "text": "La chasse d'eau a été inventée il y a moins de cinquante ans.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La chasse d'eau a été inventée il y a moins de cinquante ans.",
+   "voice_r": "Faux ! Les premières datent de plus de quatre cents ans !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📅",
+    "text": "Il existe une journée mondiale des toilettes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il existe une journée mondiale des toilettes.",
+   "voice_r": "Vrai ! Le dix-neuf novembre !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "Tout le monde sur Terre a accès à des toilettes.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Tout le monde sur Terre a accès à des toilettes.",
+   "voice_r": "Faux ! Des millions de personnes n'en ont pas encore !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🛰️",
+    "text": "Les astronautes utilisent des toilettes qui aspirent comme un aspirateur.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les astronautes utilisent des toilettes qui aspirent comme un aspirateur.",
+   "voice_r": "Vrai ! Sans gravité, il faut aspirer !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧻",
+    "text": "Le rouleau de papier toilette s'utilise dans le même sens partout.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le rouleau de papier toilette s'utilise dans le même sens partout.",
+   "voice_r": "Faux ! Les gens se disputent toujours : par-dessus ou par-dessous !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "EN FRANÇAIS !",
+ "logo": "🇫🇷",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇫🇷",
+   "🇬🇧",
+   "💬",
+   "📖",
+   "🔤"
+  ]
+ },
+ "accroche_screen": "DIS-LE\nEN FRANÇAIS !",
+ "accroche_voice": "Dix mots anglais très utilisés. Comment les dire en français ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📧",
+    "prompt": "Comment dit-on « e-mail » en bon français ?",
+    "options": [
+     "Un courriel",
+     "Un télégramme",
+     "Un colis",
+     "Un mémo"
+    ],
+    "answer": 0
+   },
+   "short": "Courriel",
+   "big": "A. UN COURRIEL",
+   "voice_q": "Comment dit-on « e-mail » en bon français ?",
+   "voice_r": "Un courriel ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "#️⃣",
+    "prompt": "Comment dit-on « hashtag » en français ?",
+    "options": [
+     "Un mot-dièse",
+     "Un mot-croix",
+     "Un mot-grille",
+     "Un mot-clé-dièse"
+    ],
+    "answer": 0
+   },
+   "short": "Mot-dièse",
+   "big": "A. UN MOT-DIÈSE",
+   "voice_q": "Comment dit-on « hashtag » en français ?",
+   "voice_r": "Un mot-dièse !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🙊",
+    "prompt": "Comment dit-on « spoiler » une histoire, en français québécois ?",
+    "options": [
+     "Divulgâcher",
+     "Raconter",
+     "Abîmer",
+     "Résumer"
+    ],
+    "answer": 0
+   },
+   "short": "Divulgâcher",
+   "big": "A. DIVULGÂCHER",
+   "voice_q": "Comment dit-on « spoiler » une histoire, en français québécois ?",
+   "voice_r": "Divulgâcher, divulguer et gâcher !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧠",
+    "prompt": "Comment dit-on « brainstorming » en français ?",
+    "options": [
+     "Un remue-méninges",
+     "Un casse-tête",
+     "Un tourne-cerveau",
+     "Un mal de tête"
+    ],
+    "answer": 0
+   },
+   "short": "Remue-méninges",
+   "big": "A. UN REMUE-MÉNINGES",
+   "voice_q": "Comment dit-on « brainstorming » en français ?",
+   "voice_r": "Un remue-méninges !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📰",
+    "prompt": "Comment dit-on « newsletter » en français ?",
+    "options": [
+     "Une infolettre",
+     "Une gazette",
+     "Une affiche",
+     "Un tract"
+    ],
+    "answer": 0
+   },
+   "short": "Infolettre",
+   "big": "A. UNE INFOLETTRE",
+   "voice_q": "Comment dit-on « newsletter » en français ?",
+   "voice_r": "Une infolettre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍿",
+    "prompt": "Comment dit-on « fast-food » en français ?",
+    "options": [
+     "La restauration rapide",
+     "La cuisine lente",
+     "Le repas pressé",
+     "La nourriture volante"
+    ],
+    "answer": 0
+   },
+   "short": "Restauration",
+   "big": "A. LA RESTAURATION RAPIDE",
+   "voice_q": "Comment dit-on « fast-food » en français ?",
+   "voice_r": "La restauration rapide ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💻",
+    "prompt": "Comment dit-on « software » en français ?",
+    "options": [
+     "Un logiciel",
+     "Un clavier",
+     "Un écran",
+     "Un câble"
+    ],
+    "answer": 0
+   },
+   "short": "Logiciel",
+   "big": "A. UN LOGICIEL",
+   "voice_q": "Comment dit-on « software » en français ?",
+   "voice_r": "Un logiciel !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎧",
+    "prompt": "Comment dit-on « podcast » en français ?",
+    "options": [
+     "Un balado",
+     "Un disque",
+     "Une cassette",
+     "Une radio"
+    ],
+    "answer": 0
+   },
+   "short": "Balado",
+   "big": "A. UN BALADO",
+   "voice_q": "Comment dit-on « podcast » en français ?",
+   "voice_r": "Un balado, au Québec !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏷️",
+    "prompt": "Comment dit-on « discount » en français ?",
+    "options": [
+     "Une remise",
+     "Un impôt",
+     "Une facture",
+     "Un pourboire"
+    ],
+    "answer": 0
+   },
+   "short": "Remise",
+   "big": "A. UNE REMISE",
+   "voice_q": "Comment dit-on « discount » en français ?",
+   "voice_r": "Une remise, ou un rabais !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📱",
+    "prompt": "Comment dit-on « selfie » en français québécois ?",
+    "options": [
+     "Un égoportrait",
+     "Un autoportrait volant",
+     "Un photomaton",
+     "Un miroir"
+    ],
+    "answer": 0
+   },
+   "short": "Égoportrait",
+   "big": "A. UN ÉGOPORTRAIT",
+   "voice_q": "Comment dit-on « selfie » en français québécois ?",
+   "voice_r": "Un égoportrait !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

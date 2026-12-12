@@ -1,0 +1,221 @@
+{
+ "title": "MATHS MAGIQUES",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➗",
+   "📐",
+   "🔢",
+   "🎲"
+  ]
+ },
+ "accroche_screen": "10 CURIOSITÉS\nDES MATHS !",
+ "accroche_voice": "Dix curiosités des mathématiques. Ça va faire chauffer tes neurones !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎲",
+    "prompt": "Sur un dé classique, combien font deux faces opposées additionnées ?",
+    "options": [
+     "7",
+     "6",
+     "10",
+     "12"
+    ],
+    "answer": 0
+   },
+   "short": "7",
+   "big": "A. 7",
+   "voice_q": "Sur un dé classique, combien font deux faces opposées additionnées ?",
+   "voice_r": "Toujours sept ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💯",
+    "prompt": "Combien de centaines y a-t-il dans mille ?",
+    "options": [
+     "10",
+     "100",
+     "5",
+     "1"
+    ],
+    "answer": 0
+   },
+   "short": "10",
+   "big": "A. 10",
+   "voice_q": "Combien de centaines y a-t-il dans mille ?",
+   "voice_r": "Dix centaines !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍕",
+    "prompt": "Comment s'appelle la moitié d'une moitié ?",
+    "options": [
+     "Un quart",
+     "Un tiers",
+     "Un demi",
+     "Un double"
+    ],
+    "answer": 0
+   },
+   "short": "Un quart",
+   "big": "A. UN QUART",
+   "voice_q": "Comment s'appelle la moitié d'une moitié ?",
+   "voice_r": "Un quart ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "Dans quel pays le chiffre zéro a-t-il été inventé comme un vrai nombre ?",
+    "options": [
+     "En Inde",
+     "En France",
+     "Au Brésil",
+     "En Norvège"
+    ],
+    "answer": 0
+   },
+   "short": "Inde",
+   "big": "A. EN INDE",
+   "voice_q": "Dans quel pays le chiffre zéro a-t-il été inventé comme un vrai nombre ?",
+   "voice_r": "En Inde !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔢",
+    "prompt": "Quel est le plus petit nombre entier positif ?",
+    "options": [
+     "1",
+     "0,5",
+     "10",
+     "2"
+    ],
+    "answer": 0
+   },
+   "short": "1",
+   "big": "A. 1",
+   "voice_q": "Quel est le plus petit nombre entier positif ?",
+   "voice_r": "Un !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "➕",
+    "prompt": "Comment s'appelle le résultat d'une addition ?",
+    "options": [
+     "La somme",
+     "Le produit",
+     "Le quotient",
+     "La différence"
+    ],
+    "answer": 0
+   },
+   "short": "Somme",
+   "big": "A. LA SOMME",
+   "voice_q": "Comment s'appelle le résultat d'une addition ?",
+   "voice_r": "La somme ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✖️",
+    "prompt": "Comment s'appelle le résultat d'une multiplication ?",
+    "options": [
+     "Le produit",
+     "La somme",
+     "Le reste",
+     "La différence"
+    ],
+    "answer": 0
+   },
+   "short": "Produit",
+   "big": "A. LE PRODUIT",
+   "voice_q": "Comment s'appelle le résultat d'une multiplication ?",
+   "voice_r": "Le produit !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "➗",
+    "prompt": "Comment s'appelle le résultat d'une division ?",
+    "options": [
+     "Le quotient",
+     "La somme",
+     "Le produit",
+     "Le total"
+    ],
+    "answer": 0
+   },
+   "short": "Quotient",
+   "big": "A. LE QUOTIENT",
+   "voice_q": "Comment s'appelle le résultat d'une division ?",
+   "voice_r": "Le quotient !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "1️⃣1️⃣",
+    "prompt": "Que donne onze fois onze ?",
+    "options": [
+     "121",
+     "111",
+     "112",
+     "1111"
+    ],
+    "answer": 0
+   },
+   "short": "121",
+   "big": "A. 121",
+   "voice_q": "Que donne onze fois onze ?",
+   "voice_r": "Cent vingt et un !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✨",
+    "prompt": "Que donne 111 fois 111 ?",
+    "options": [
+     "12 321",
+     "11 111",
+     "12 221",
+     "13 331"
+    ],
+    "answer": 0
+   },
+   "short": "12 321",
+   "big": "A. 12 321",
+   "voice_q": "Que donne 111 fois 111 ?",
+   "voice_r": "Douze mille trois cent vingt et un, un nombre miroir !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
