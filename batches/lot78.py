@@ -48,7 +48,7 @@ qcm("maths_curiosites_qcm", "MATHS MAGIQUES", "🧮", ["🧮", "➗", "📐", "�
     ("🎲", "Sur un dé classique, combien font deux faces opposées additionnées ?", ["7", "6", "10", "12"], 0, "7", "Toujours sept !", ""),
     ("💯", "Combien de centaines y a-t-il dans mille ?", ["10", "100", "5", "1"], 0, "10", "Dix centaines !", ""),
     ("🍕", "Comment s'appelle la moitié d'une moitié ?", ["Un quart", "Un tiers", "Un demi", "Un double"], 0, "Un quart", "Un quart !", ""),
-    ("🇮🇳", "Dans quel pays le chiffre zéro a-t-il été inventé comme un vrai nombre ?", ["En Inde", "En France", "Au Brésil", "En Norvège"], 0, "Inde", "En Inde !", ""),
+    ("🇮🇳", "Dans quel pays le chiffre zéro a-t-il été inventé comme un vrai nombre ?", ["En Inde", "En France", "Au Brésil", "En Norvège"], 0, "Inde", "C'est en Inde, il y a très longtemps !", ""),
     ("🔢", "Quel est le plus petit nombre entier positif ?", ["1", "0,5", "10", "2"], 0, "1", "Un !", ""),
     ("➕", "Comment s'appelle le résultat d'une addition ?", ["La somme", "Le produit", "Le quotient", "La différence"], 0, "Somme", "La somme !", ""),
     ("✖️", "Comment s'appelle le résultat d'une multiplication ?", ["Le produit", "La somme", "Le reste", "La différence"], 0, "Produit", "Le produit !", ""),
