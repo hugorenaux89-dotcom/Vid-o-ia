@@ -1,0 +1,221 @@
+{
+ "title": "MONNAIES",
+ "logo": "💱",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "💱",
+   "💴",
+   "💵",
+   "🪙",
+   "🌍"
+  ]
+ },
+ "accroche_screen": "QUELLE\nMONNAIE ?",
+ "accroche_voice": "Dix pays, trouve leur monnaie. Sors ton porte-monnaie !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇵",
+    "prompt": "Quelle est la monnaie du Japon ?",
+    "options": [
+     "Le yen",
+     "Le won",
+     "Le yuan",
+     "Le baht"
+    ],
+    "answer": 0
+   },
+   "short": "Yen",
+   "big": "A. LE YEN",
+   "voice_q": "Quelle est la monnaie du Japon ?",
+   "voice_r": "C'est le yen ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "Quelle est la monnaie du Royaume-Uni ?",
+    "options": [
+     "La livre sterling",
+     "L'euro",
+     "Le dollar",
+     "La couronne"
+    ],
+    "answer": 0
+   },
+   "short": "Livre sterling",
+   "big": "A. LA LIVRE STERLING",
+   "voice_q": "Quelle est la monnaie du Royaume-Uni ?",
+   "voice_r": "C'est la livre sterling !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "Quelle est la monnaie de la Suisse ?",
+    "options": [
+     "Le franc suisse",
+     "L'euro",
+     "Le mark",
+     "La lire"
+    ],
+    "answer": 0
+   },
+   "short": "Franc suisse",
+   "big": "A. LE FRANC SUISSE",
+   "voice_q": "Quelle est la monnaie de la Suisse ?",
+   "voice_r": "C'est le franc suisse ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "Quelle est la monnaie de l'Inde ?",
+    "options": [
+     "La roupie",
+     "Le yen",
+     "Le rial",
+     "Le dinar"
+    ],
+    "answer": 0
+   },
+   "short": "Roupie",
+   "big": "A. LA ROUPIE",
+   "voice_q": "Quelle est la monnaie de l'Inde ?",
+   "voice_r": "C'est la roupie !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇽",
+    "prompt": "Quelle est la monnaie du Mexique ?",
+    "options": [
+     "Le peso",
+     "Le dollar",
+     "Le real",
+     "Le sol"
+    ],
+    "answer": 0
+   },
+   "short": "Peso",
+   "big": "A. LE PESO",
+   "voice_q": "Quelle est la monnaie du Mexique ?",
+   "voice_r": "C'est le peso !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇷",
+    "prompt": "Quelle est la monnaie du Brésil ?",
+    "options": [
+     "Le réal",
+     "Le peso",
+     "L'escudo",
+     "Le cruzeiro"
+    ],
+    "answer": 0
+   },
+   "short": "Réal",
+   "big": "A. LE RÉAL",
+   "voice_q": "Quelle est la monnaie du Brésil ?",
+   "voice_r": "C'est le réal ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇷",
+    "prompt": "Quelle est la monnaie de la Corée du Sud ?",
+    "options": [
+     "Le won",
+     "Le yen",
+     "Le yuan",
+     "Le ringgit"
+    ],
+    "answer": 0
+   },
+   "short": "Won",
+   "big": "A. LE WON",
+   "voice_q": "Quelle est la monnaie de la Corée du Sud ?",
+   "voice_r": "C'est le ouone !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "Quelle est la monnaie de la Chine ?",
+    "options": [
+     "Le yuan",
+     "Le yen",
+     "Le won",
+     "Le dong"
+    ],
+    "answer": 0
+   },
+   "short": "Yuan",
+   "big": "A. LE YUAN",
+   "voice_q": "Quelle est la monnaie de la Chine ?",
+   "voice_r": "C'est le yuane !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "Quelle est la monnaie de l'Afrique du Sud ?",
+    "options": [
+     "Le rand",
+     "Le dollar",
+     "Le shilling",
+     "Le naira"
+    ],
+    "answer": 0
+   },
+   "short": "Rand",
+   "big": "A. LE RAND",
+   "voice_q": "Quelle est la monnaie de l'Afrique du Sud ?",
+   "voice_r": "C'est le rand !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "Quelle est la monnaie de la Suède ?",
+    "options": [
+     "La couronne",
+     "L'euro",
+     "Le florin",
+     "Le mark"
+    ],
+    "answer": 0
+   },
+   "short": "Couronne",
+   "big": "A. LA COURONNE",
+   "voice_q": "Quelle est la monnaie de la Suède ?",
+   "voice_r": "C'est la couronne suédoise !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

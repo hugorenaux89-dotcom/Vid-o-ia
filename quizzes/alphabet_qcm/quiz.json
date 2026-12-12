@@ -1,0 +1,221 @@
+{
+ "title": "ALPHABET",
+ "logo": "🔤",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔤",
+   "🅰️",
+   "✍️",
+   "📖",
+   "🔠"
+  ]
+ },
+ "accroche_screen": "QUE SAIS-TU\nDE L'ALPHABET ?",
+ "accroche_voice": "Dix questions sur les lettres de l'alphabet. À vos ABC !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐍",
+    "prompt": "Quelle lettre a la forme d'un serpent ?",
+    "options": [
+     "S",
+     "Z",
+     "C",
+     "L"
+    ],
+    "answer": 0
+   },
+   "short": "S",
+   "big": "A. S",
+   "voice_q": "Quelle lettre a la forme d'un serpent ?",
+   "voice_r": "C'est le s ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍵",
+    "prompt": "Quelle lettre se prononce comme une boisson chaude ?",
+    "options": [
+     "T",
+     "K",
+     "B",
+     "P"
+    ],
+    "answer": 0
+   },
+   "short": "T",
+   "big": "A. T",
+   "voice_q": "Quelle lettre se prononce comme une boisson chaude ?",
+   "voice_r": "Le t, comme le thé !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏁",
+    "prompt": "Quelle est la dernière lettre de l'alphabet ?",
+    "options": [
+     "Z",
+     "Y",
+     "X",
+     "W"
+    ],
+    "answer": 0
+   },
+   "short": "Z",
+   "big": "A. Z",
+   "voice_q": "Quelle est la dernière lettre de l'alphabet ?",
+   "voice_r": "C'est le z ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📊",
+    "prompt": "Quelle lettre est la plus utilisée en français ?",
+    "options": [
+     "E",
+     "A",
+     "S",
+     "I"
+    ],
+    "answer": 0
+   },
+   "short": "E",
+   "big": "A. E",
+   "voice_q": "Quelle lettre est la plus utilisée en français ?",
+   "voice_r": "C'est le e !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇷",
+    "prompt": "D'où vient le mot « alphabet » ?",
+    "options": [
+     "Du grec",
+     "Du latin",
+     "De l'arabe",
+     "Du chinois"
+    ],
+    "answer": 0
+   },
+   "short": "Grec",
+   "big": "A. DU GREC",
+   "voice_q": "D'où vient le mot « alphabet » ?",
+   "voice_r": "Du grec, alpha et bêta !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔍",
+    "prompt": "Quelle lettre est la moins utilisée en français ?",
+    "options": [
+     "W",
+     "Z",
+     "K",
+     "X"
+    ],
+    "answer": 0
+   },
+   "short": "W",
+   "big": "A. W",
+   "voice_q": "Quelle lettre est la moins utilisée en français ?",
+   "voice_r": "C'est le double vé ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⌨️",
+    "prompt": "Par quelles lettres commence un clavier français ?",
+    "options": [
+     "AZERTY",
+     "QWERTY",
+     "ABCDEF",
+     "QWERTZ"
+    ],
+    "answer": 0
+   },
+   "short": "AZERTY",
+   "big": "A. AZERTY",
+   "voice_q": "Par quelles lettres commence un clavier français ?",
+   "voice_r": "C'est azerty !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇷",
+    "prompt": "Quelle est la dernière lettre de l'alphabet grec ?",
+    "options": [
+     "Oméga",
+     "Alpha",
+     "Delta",
+     "Zêta"
+    ],
+    "answer": 0
+   },
+   "short": "Oméga",
+   "big": "A. OMÉGA",
+   "voice_q": "Quelle est la dernière lettre de l'alphabet grec ?",
+   "voice_r": "C'est l'oméga !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✍️",
+    "prompt": "Comment appelle-t-on une lettre écrite en grand ?",
+    "options": [
+     "Une majuscule",
+     "Une minuscule",
+     "Une italique",
+     "Une capitale romaine"
+    ],
+    "answer": 0
+   },
+   "short": "Majuscule",
+   "big": "A. UNE MAJUSCULE",
+   "voice_q": "Comment appelle-t-on une lettre écrite en grand ?",
+   "voice_r": "C'est une majuscule !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📝",
+    "prompt": "Comment s'appelle une phrase qui utilise toutes les lettres de l'alphabet ?",
+    "options": [
+     "Un pangramme",
+     "Un palindrome",
+     "Un anagramme",
+     "Un acrostiche"
+    ],
+    "answer": 0
+   },
+   "short": "Pangramme",
+   "big": "A. UN PANGRAMME",
+   "voice_q": "Comment s'appelle une phrase qui utilise toutes les lettres de l'alphabet ?",
+   "voice_r": "C'est un pangramme !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🍀",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🍀",
+   "🐈‍⬛",
+   "🪞",
+   "🔮",
+   "🧂"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nSUPERSTITIONS !",
+ "accroche_voice": "Vrai ou faux, spécial superstitions du monde. Croise les doigts !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍀",
+    "text": "Le trèfle à quatre feuilles est censé porter bonheur.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le trèfle à quatre feuilles est censé porter bonheur.",
+   "voice_r": "Vrai ! On dit qu'il en existe un pour dix mille !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐈‍⬛",
+    "text": "Au Royaume-Uni, un chat noir porte souvent bonheur.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Au Royaume-Uni, un chat noir porte souvent bonheur.",
+   "voice_r": "Vrai ! Là-bas, il est plutôt un signe de chance !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪞",
+    "text": "Selon la superstition, casser un miroir donne sept ans de malheur.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Selon la superstition, casser un miroir donne sept ans de malheur.",
+   "voice_r": "Vrai ! C'est une croyance très ancienne !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔢",
+    "text": "En Italie, c'est souvent le 17 qui porte malheur, pas le 13.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "En Italie, c'est souvent le 17 qui porte malheur, pas le 13.",
+   "voice_r": "Vrai ! En chiffres romains, 17 rappelle « j'ai vécu » !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇯🇵",
+    "text": "Au Japon, le chiffre 4 est évité car il se prononce comme « mort ».",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Au Japon, le chiffre 4 est évité car il se prononce comme « mort ».",
+   "voice_r": "Vrai ! Certains immeubles n'ont pas de quatrième étage !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪜",
+    "text": "Passer sous une échelle est censé porter bonheur.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Passer sous une échelle est censé porter bonheur.",
+   "voice_r": "Faux ! Ça porte malheur, selon la superstition !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐴",
+    "text": "Un fer à cheval accroché à la porte est un porte-bonheur.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un fer à cheval accroché à la porte est un porte-bonheur.",
+   "voice_r": "Vrai ! C'est une tradition très répandue !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧂",
+    "text": "Renverser du sel est censé porter malheur.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Renverser du sel est censé porter malheur.",
+   "voice_r": "Vrai ! On en jette une pincée par-dessus l'épaule !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "☂️",
+    "text": "Ouvrir un parapluie dans une maison porte bonheur.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Ouvrir un parapluie dans une maison porte bonheur.",
+   "voice_r": "Faux ! Selon la superstition, ça porte malheur !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌠",
+    "text": "On fait un vœu quand on voit une étoile filante.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On fait un vœu quand on voit une étoile filante.",
+   "voice_r": "Vrai ! C'est une tradition partout dans le monde !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

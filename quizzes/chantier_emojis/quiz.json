@@ -1,0 +1,137 @@
+{
+ "title": "CHANTIER",
+ "logo": "🏗️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏗️",
+   "🚧",
+   "👷",
+   "🧱",
+   "🔨"
+  ]
+ },
+ "accroche_screen": "10 TRUCS DU\nCHANTIER !",
+ "accroche_voice": "Dix machines et outils du chantier cachés dans les émojis. Casque obligatoire !",
+ "default_qtext": "QUOI ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏗️⬆️📦"
+   },
+   "short": "Grue",
+   "big": "LA GRUE",
+   "voice_r": "C'est la grue de chantier ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌀🪨💧"
+   },
+   "short": "Bétonnière",
+   "big": "LA\nBÉTONNIÈRE",
+   "voice_r": "C'est la bétonnière !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👷⛑️🟡"
+   },
+   "short": "Casque",
+   "big": "LE CASQUE\nDE CHANTIER",
+   "voice_r": "C'est le casque de chantier ! Bien joué !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔨💥🪨"
+   },
+   "short": "Marteau-piqueu",
+   "big": "LE MARTEAU-\nPIQUEUR",
+   "voice_r": "C'est le marteau-piqueur !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚜🕳️⛏️"
+   },
+   "short": "Pelleteuse",
+   "big": "LA\nPELLETEUSE",
+   "voice_r": "C'est la pelleteuse !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪜🧱🏢"
+   },
+   "short": "Échafaudage",
+   "big": "L'ÉCHAFAUDAGE",
+   "voice_r": "C'est l'échafaudage ! Bravo !",
+   "voice_q": "Le suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧱🔺🥄"
+   },
+   "short": "Truelle",
+   "big": "LA\nTRUELLE",
+   "voice_r": "C'est la truelle du maçon !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🫧📏➖"
+   },
+   "short": "Niveau à bulle",
+   "big": "LE NIVEAU\nÀ BULLE",
+   "voice_r": "C'est le niveau à bulle !",
+   "voice_q": "Facile ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚚🪨⬇️"
+   },
+   "short": "Camion benne",
+   "big": "LE CAMION\nBENNE",
+   "voice_r": "C'est le camion benne !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚧🔶⚠️"
+   },
+   "short": "Barrière",
+   "big": "LA BARRIÈRE\nDE CHANTIER",
+   "voice_r": "C'est la barrière de chantier !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
