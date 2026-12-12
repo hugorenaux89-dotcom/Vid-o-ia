@@ -4,7 +4,7 @@ from authoring import qcm, vf, emo, txt
 qcm("pluriels_qcm", "PLURIELS", "✍️", ["✍️", "📚", "🔤", "📝", "🧠"], "QUEL EST\nLE PLURIEL ?",
     "Dix mots, trouve leur pluriel. Attention aux pièges !", [
     ("🛠️", "Quel est le pluriel de « travail » ?", ["Travaux", "Travails", "Travailles", "Travaus"], 0, "Travaux", "Des travaux !", ""),
-    ("☁️", "Quel est le pluriel de « ciel », dans « les … » de la poésie ?", ["Cieux", "Ciels", "Cielx", "Cieles"], 0, "Cieux", "Les cieux !", ""),
+    ("☁️", "Quel est le pluriel de « ciel », dans « les … » de la poésie ?", ["Cieux", "Ciels", "Cielx", "Cieles"], 0, "Cieux", "On dit les cieux, au-dessus de nous !", ""),
     ("🎪", "Quel est le pluriel de « festival » ?", ["Festivals", "Festivaux", "Festivales", "Festivaus"], 0, "Festivals", "Des festivals, avec un s !", ""),
     ("💃", "Quel est le pluriel de « bal » ?", ["Bals", "Baux", "Bales", "Baus"], 0, "Bals", "Des bals, avec un s !", ""),
     ("🛞", "Quel est le pluriel de « pneu » ?", ["Pneus", "Pneux", "Pneues", "Pneu"], 0, "Pneus", "Des pneus, avec un s !", ""),
