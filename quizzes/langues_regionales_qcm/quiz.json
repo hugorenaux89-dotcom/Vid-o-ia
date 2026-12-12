@@ -1,0 +1,221 @@
+{
+ "title": "LANGUES DE FRANCE",
+ "logo": "🗣️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🗣️",
+   "🇫🇷",
+   "🏔️",
+   "⚓",
+   "🌻"
+  ]
+ },
+ "accroche_screen": "10 LANGUES\nRÉGIONALES !",
+ "accroche_voice": "Dix questions sur les langues régionales de France. Ça se parle encore !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚓",
+    "prompt": "Quelle langue celtique parle-t-on dans l'ouest de la France ?",
+    "options": [
+     "Le breton",
+     "Le basque",
+     "L'alsacien",
+     "Le corse"
+    ],
+    "answer": 0
+   },
+   "short": "Breton",
+   "big": "A. LE BRETON",
+   "voice_q": "Quelle langue celtique parle-t-on dans l'ouest de la France ?",
+   "voice_r": "Le breton ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏔️",
+    "prompt": "Quelle langue très ancienne, sans lien avec les autres, parle-t-on près des Pyrénées ?",
+    "options": [
+     "Le basque",
+     "Le breton",
+     "Le picard",
+     "Le flamand"
+    ],
+    "answer": 0
+   },
+   "short": "Basque",
+   "big": "A. LE BASQUE",
+   "voice_q": "Quelle langue très ancienne, sans lien avec les autres, parle-t-on près des Pyrénées ?",
+   "voice_r": "Le basque, l'euskara !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥨",
+    "prompt": "Quelle langue proche de l'allemand parle-t-on dans l'est de la France ?",
+    "options": [
+     "L'alsacien",
+     "Le breton",
+     "L'occitan",
+     "Le corse"
+    ],
+    "answer": 0
+   },
+   "short": "Alsacien",
+   "big": "A. L'ALSACIEN",
+   "voice_q": "Quelle langue proche de l'allemand parle-t-on dans l'est de la France ?",
+   "voice_r": "L'alsacien ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏝️",
+    "prompt": "Quelle langue parle-t-on sur l'île de Beauté ?",
+    "options": [
+     "Le corse",
+     "Le breton",
+     "Le basque",
+     "Le picard"
+    ],
+    "answer": 0
+   },
+   "short": "Corse",
+   "big": "A. LE CORSE",
+   "voice_q": "Quelle langue parle-t-on sur l'île de Beauté ?",
+   "voice_r": "Le corse !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌻",
+    "prompt": "Quelle grande langue du sud de la France est aussi appelée « langue d'oc » ?",
+    "options": [
+     "L'occitan",
+     "Le picard",
+     "Le flamand",
+     "Le breton"
+    ],
+    "answer": 0
+   },
+   "short": "Occitan",
+   "big": "A. L'OCCITAN",
+   "voice_q": "Quelle grande langue du sud de la France est aussi appelée « langue d'oc » ?",
+   "voice_r": "L'occitan !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌴",
+    "prompt": "Quelle langue parle-t-on en Guadeloupe, en Martinique et à La Réunion ?",
+    "options": [
+     "Le créole",
+     "Le breton",
+     "L'alsacien",
+     "Le basque"
+    ],
+    "answer": 0
+   },
+   "short": "Créole",
+   "big": "A. LE CRÉOLE",
+   "voice_q": "Quelle langue parle-t-on en Guadeloupe, en Martinique et à La Réunion ?",
+   "voice_r": "Le créole ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏘️",
+    "prompt": "Quelle langue régionale du Nord est connue grâce au « ch'ti » ?",
+    "options": [
+     "Le picard",
+     "Le basque",
+     "Le corse",
+     "L'occitan"
+    ],
+    "answer": 0
+   },
+   "short": "Picard",
+   "big": "A. LE PICARD",
+   "voice_q": "Quelle langue régionale du Nord est connue grâce au « ch'ti » ?",
+   "voice_r": "Le picard !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌷",
+    "prompt": "Quelle langue proche du néerlandais parle-t-on près de Dunkerque ?",
+    "options": [
+     "Le flamand",
+     "Le breton",
+     "Le corse",
+     "Le créole"
+    ],
+    "answer": 0
+   },
+   "short": "Flamand",
+   "big": "A. LE FLAMAND",
+   "voice_q": "Quelle langue proche du néerlandais parle-t-on près de Dunkerque ?",
+   "voice_r": "Le flamand !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌞",
+    "prompt": "Dans quelle région parle-t-on le provençal ?",
+    "options": [
+     "La Provence",
+     "La Bretagne",
+     "L'Alsace",
+     "La Normandie"
+    ],
+    "answer": 0
+   },
+   "short": "Provence",
+   "big": "A. LA PROVENCE",
+   "voice_q": "Dans quelle région parle-t-on le provençal ?",
+   "voice_r": "En Provence !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔤",
+    "prompt": "Comment dit-on « bonjour » en breton ?",
+    "options": [
+     "Demat",
+     "Kaixo",
+     "Bonjorn",
+     "Moïn"
+    ],
+    "answer": 0
+   },
+   "short": "Demat",
+   "big": "A. DEMAT",
+   "voice_q": "Comment dit-on « bonjour » en breton ?",
+   "voice_r": "Demat !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

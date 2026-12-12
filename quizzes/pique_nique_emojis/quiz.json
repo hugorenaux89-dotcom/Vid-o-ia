@@ -1,0 +1,137 @@
+{
+ "title": "PIQUE-NIQUE",
+ "logo": "🧺",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧺",
+   "🥪",
+   "🌳",
+   "🍉",
+   "☀️"
+  ]
+ },
+ "accroche_screen": "10 OBJETS DU\nPIQUE-NIQUE !",
+ "accroche_voice": "Dix objets et plats du pique-nique cachés dans les émojis. À table dans l'herbe !",
+ "default_qtext": "QUOI ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧺🍎"
+   },
+   "short": "Panier",
+   "big": "LE PANIER\nEN OSIER",
+   "voice_r": "C'est le panier en osier ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🟥⬜🟥"
+   },
+   "short": "Nappe",
+   "big": "LA NAPPE\nÀ CARREAUX",
+   "voice_r": "C'est la nappe à carreaux !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧊📦🥤"
+   },
+   "short": "Glacière",
+   "big": "LA\nGLACIÈRE",
+   "voice_r": "C'est la glacière ! Bien joué !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥖🧈🍖"
+   },
+   "short": "Sandwich",
+   "big": "LE\nSANDWICH",
+   "voice_r": "C'est le sandwich !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "☕🫙♨️"
+   },
+   "short": "Thermos",
+   "big": "LE\nTHERMOS",
+   "voice_r": "C'est le thermos !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥚🥚🍳"
+   },
+   "short": "Œufs durs",
+   "big": "LES ŒUFS\nDURS",
+   "voice_r": "Ce sont les œufs durs ! Bravo !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥗🍅🥒"
+   },
+   "short": "Salade",
+   "big": "LA SALADE\nCOMPOSÉE",
+   "voice_r": "C'est la salade composée !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍴🪵"
+   },
+   "short": "Couverts en",
+   "big": "LES COUVERTS\nEN BOIS",
+   "voice_r": "Ce sont les couverts en bois !",
+   "voice_q": "Au suivant !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐜🐜🍰"
+   },
+   "short": "Fourmis",
+   "big": "LES\nFOURMIS",
+   "voice_r": "Ce sont les fourmis qui s'invitent !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪑🌳🪵"
+   },
+   "short": "Table de",
+   "big": "LA TABLE DE\nPIQUE-NIQUE",
+   "voice_r": "C'est la table de pique-nique !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

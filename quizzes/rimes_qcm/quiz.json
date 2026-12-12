@@ -1,0 +1,221 @@
+{
+ "title": "RIMES",
+ "logo": "🎶",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎶",
+   "✍️",
+   "📜",
+   "🎤",
+   "🔤"
+  ]
+ },
+ "accroche_screen": "QUEL MOT\nRIME ?",
+ "accroche_voice": "Dix mots, trouve celui qui rime. Sois un vrai poète !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐱",
+    "prompt": "Quel mot rime avec « chat » ?",
+    "options": [
+     "Rat",
+     "Chien",
+     "Lion",
+     "Souris"
+    ],
+    "answer": 0
+   },
+   "short": "Rat",
+   "big": "A. RAT",
+   "voice_q": "Quel mot rime avec « chat » ?",
+   "voice_r": "Rat, chat, ça rime ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌙",
+    "prompt": "Quel mot rime avec « lune » ?",
+    "options": [
+     "Dune",
+     "Soleil",
+     "Étoile",
+     "Nuit"
+    ],
+    "answer": 0
+   },
+   "short": "Dune",
+   "big": "A. DUNE",
+   "voice_q": "Quel mot rime avec « lune » ?",
+   "voice_r": "Dune, lune !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍓",
+    "prompt": "Quel mot rime avec « fraise » ?",
+    "options": [
+     "Chaise",
+     "Pomme",
+     "Table",
+     "Poire"
+    ],
+    "answer": 0
+   },
+   "short": "Chaise",
+   "big": "A. CHAISE",
+   "voice_q": "Quel mot rime avec « fraise » ?",
+   "voice_r": "Chaise, fraise ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐸",
+    "prompt": "Quel mot rime avec « grenouille » ?",
+    "options": [
+     "Citrouille",
+     "Crapaud",
+     "Mare",
+     "Saut"
+    ],
+    "answer": 0
+   },
+   "short": "Citrouille",
+   "big": "A. CITROUILLE",
+   "voice_q": "Quel mot rime avec « grenouille » ?",
+   "voice_r": "Citrouille, grenouille !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌳",
+    "prompt": "Quel mot rime avec « forêt » ?",
+    "options": [
+     "Navet",
+     "Arbre",
+     "Bois",
+     "Feuille"
+    ],
+    "answer": 0
+   },
+   "short": "Navet",
+   "big": "A. NAVET",
+   "voice_q": "Quel mot rime avec « forêt » ?",
+   "voice_r": "Navet, forêt !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐟",
+    "prompt": "Quel mot rime avec « poisson » ?",
+    "options": [
+     "Hérisson",
+     "Requin",
+     "Mer",
+     "Bateau"
+    ],
+    "answer": 0
+   },
+   "short": "Hérisson",
+   "big": "A. HÉRISSON",
+   "voice_q": "Quel mot rime avec « poisson » ?",
+   "voice_r": "Hérisson, poisson ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☀️",
+    "prompt": "Quel mot rime avec « soleil » ?",
+    "options": [
+     "Abeille",
+     "Chaleur",
+     "Plage",
+     "Été"
+    ],
+    "answer": 0
+   },
+   "short": "Abeille",
+   "big": "A. ABEILLE",
+   "voice_q": "Quel mot rime avec « soleil » ?",
+   "voice_r": "Abeille, soleil !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎂",
+    "prompt": "Quel mot rime avec « gâteau » ?",
+    "options": [
+     "Bateau",
+     "Bougie",
+     "Sucre",
+     "Fête"
+    ],
+    "answer": 0
+   },
+   "short": "Bateau",
+   "big": "A. BATEAU",
+   "voice_q": "Quel mot rime avec « gâteau » ?",
+   "voice_r": "Bateau, gâteau !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐭",
+    "prompt": "Quel mot rime avec « souris » ?",
+    "options": [
+     "Radis",
+     "Fromage",
+     "Chat",
+     "Trou"
+    ],
+    "answer": 0
+   },
+   "short": "Radis",
+   "big": "A. RADIS",
+   "voice_q": "Quel mot rime avec « souris » ?",
+   "voice_r": "Radis, souris !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌈",
+    "prompt": "Quel mot rime avec « ciel » ?",
+    "options": [
+     "Miel",
+     "Nuage",
+     "Bleu",
+     "Oiseau"
+    ],
+    "answer": 0
+   },
+   "short": "Miel",
+   "big": "A. MIEL",
+   "voice_q": "Quel mot rime avec « ciel » ?",
+   "voice_r": "Miel, ciel !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

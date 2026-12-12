@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🔊",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔊",
+   "👂",
+   "🎵",
+   "⚡",
+   "🚀"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLE SON !",
+ "accroche_voice": "Vrai ou faux, spécial son et bruit. Tends bien l'oreille !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🚀",
+    "text": "Dans l'espace, on n'entend aucun son.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Dans l'espace, on n'entend aucun son.",
+   "voice_r": "Vrai ! Sans air, le son ne peut pas voyager !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⚡",
+    "text": "On voit l'éclair avant d'entendre le tonnerre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On voit l'éclair avant d'entendre le tonnerre.",
+   "voice_r": "Vrai ! La lumière va bien plus vite que le son !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌊",
+    "text": "Le son voyage plus vite dans l'eau que dans l'air.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le son voyage plus vite dans l'eau que dans l'air.",
+   "voice_r": "Vrai ! Environ quatre fois plus vite !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "✈️",
+    "text": "Certains avions vont plus vite que le son.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certains avions vont plus vite que le son.",
+   "voice_r": "Vrai ! On dit qu'ils passent le mur du son !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐘",
+    "text": "Les éléphants peuvent communiquer avec des sons trop graves pour nous.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les éléphants peuvent communiquer avec des sons trop graves pour nous.",
+   "voice_r": "Vrai ! Ce sont des infrasons !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐕",
+    "text": "Les chiens entendent des sons trop aigus pour nos oreilles.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les chiens entendent des sons trop aigus pour nos oreilles.",
+   "voice_r": "Vrai ! C'est le principe du sifflet à chien !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎧",
+    "text": "Écouter de la musique très fort longtemps ne fait aucun mal aux oreilles.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Écouter de la musique très fort longtemps ne fait aucun mal aux oreilles.",
+   "voice_r": "Faux ! Ça peut abîmer l'audition pour toujours !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌋",
+    "text": "Le bruit le plus fort de l'histoire venait d'une éruption de volcan.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le bruit le plus fort de l'histoire venait d'une éruption de volcan.",
+   "voice_r": "Vrai ! Le Krakatoa, entendu à des milliers de kilomètres !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎻",
+    "text": "Une corde de guitare plus courte fait un son plus aigu.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une corde de guitare plus courte fait un son plus aigu.",
+   "voice_r": "Vrai ! Plus c'est court, plus c'est aigu !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦉",
+    "text": "Le hibou vole presque sans faire de bruit.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le hibou vole presque sans faire de bruit.",
+   "voice_r": "Vrai ! Ses plumes spéciales étouffent le son !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
