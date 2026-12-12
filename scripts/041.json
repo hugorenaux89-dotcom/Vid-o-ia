@@ -1,0 +1,136 @@
+{
+ "numero": 41,
+ "titre": "La division : partager et regrouper",
+ "niveau": "Niveau : CE2 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}12 bonbons",
+    "pour 3 amis ?"
+   ],
+   "voix": "Douze bonbons à partager entre trois amis. Combien chacun ? Tu viens de faire une division ! Mais la division cache deux idées différentes. Découvrons-les.",
+   "image": "🍬",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu comprendras les 2 sens",
+    "{v}de la division"
+   ],
+   "voix": "À la fin de cette vidéo, tu comprendras les deux sens de la division : partager et regrouper.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "12 bonbons pour {b}3 amis",
+    "combien {o}chacun{/} ?",
+    "{v}12 ÷ 3 = 4 bonbons"
+   ],
+   "voix": "Premier sens : partager. Douze bonbons entre trois amis. On distribue un bonbon à chacun, puis un autre, jusqu'à épuisement. Chacun en a quatre. Douze divisé par trois égale quatre.",
+   "image": "🤲",
+   "chapitre": "Sens 1 : partager"
+  },
+  {
+   "ecran": [
+    "12 bonbons en sachets de {b}3",
+    "combien de {o}sachets{/} ?",
+    "{v}12 ÷ 3 = 4 sachets"
+   ],
+   "voix": "Deuxième sens : regrouper. Douze bonbons, qu'on range en sachets de trois. Combien de sachets ? Quatre. Même calcul, mais on cherche un nombre de groupes, pas une part.",
+   "image": "🛍️",
+   "chapitre": "Sens 2 : regrouper"
+  },
+  {
+   "ecran": [
+    "{b}12 ÷ 3 = 4",
+    "car {v}4 × 3 = 12"
+   ],
+   "voix": "La division est l'opération inverse de la multiplication. Douze divisé par trois égale quatre, parce que quatre fois trois égale douze. Tes tables de multiplication sont donc ta meilleure arme !",
+   "image": "🔗",
+   "chapitre": "Le lien avec ×"
+  },
+  {
+   "ecran": [
+    "14 bonbons pour 3 amis",
+    "4 chacun = 12",
+    "{o}il en reste 2"
+   ],
+   "voix": "Et si le partage ne tombe pas juste ? Quatorze bonbons pour trois amis : quatre chacun, ça fait douze. Il reste deux bonbons. Ce deux s'appelle le reste.",
+   "image": "🍭",
+   "chapitre": "Et s'il en reste ?"
+  },
+  {
+   "ecran": [
+    "{b}le reste < le nombre de parts",
+    "2 < 3 ✓",
+    "sinon, on peut encore partager !"
+   ],
+   "voix": "Règle importante : le reste est toujours plus petit que le nombre de parts. S'il restait trois bonbons, on pourrait encore en donner un à chacun !",
+   "image": "⚖️",
+   "chapitre": "Le reste"
+  },
+  {
+   "ecran": [
+    "{r}12 ÷ 3 ≠ 3 ÷ 12",
+    "{v}le nombre à partager",
+    "{v}vient en premier"
+   ],
+   "voix": "Le piège : inverser les nombres. Douze divisé par trois, ce n'est pas trois divisé par douze. Le nombre qu'on partage s'écrit toujours en premier.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}a) 35 élèves, équipes de 5",
+    "{o}b) 20 cartes pour 4 joueurs",
+    "Partager ou regrouper ?",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Trente-cinq élèves forment des équipes de cinq : combien d'équipes ? Vingt cartes pour quatre joueurs : combien chacun ? Dis aussi si c'est partager ou regrouper. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "{v}a) 35 ÷ 5 = 7 équipes (regrouper)",
+    "{v}b) 20 ÷ 4 = 5 cartes (partager)"
+   ],
+   "voix": "Correction. Trente-cinq divisé par cinq, sept équipes : on regroupe. Vingt divisé par quatre, cinq cartes chacun : on partage.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "partager → combien chacun ?",
+    "regrouper → combien de groupes ?",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : partager, c'est chercher la part de chacun. Regrouper, c'est chercher le nombre de groupes. Prochaine vidéo : le vocabulaire de la division. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "La division expliquée simplement",
+   "Partager ou regrouper : les 2 sens",
+   "12 bonbons pour 3 amis"
+  ],
+  "description": "Qu'est-ce qu'une division ? Deux idées : partager (combien chacun ?) et regrouper (combien de groupes ?). Dans cette vidéo : le lien avec la multiplication, ce qui se passe quand il en reste, la règle du reste et le piège de l'inversion. Exercice corrigé à la fin.\n\nNiveau : CE2 – 6e.\n\nVidéo n° 41 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "La division en 2 minutes 🍬 Vidéo 41/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#primaire",
+   "#CE2",
+   "#division",
+   "#comprendre"
+  ],
+  "miniature": "PARTAGER OU REGROUPER ?",
+  "commentaire": "35 élèves en équipes de 5 : combien d'équipes ? 👇"
+ }
+}

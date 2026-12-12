@@ -1,0 +1,137 @@
+{
+ "numero": 34,
+ "titre": "Multiplier par 5, 25 et 50 de tête",
+ "niveau": "Niveau : CM1 – 5e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}36 × 25 = ?",
+    "en 3 secondes"
+   ],
+   "voix": "Trente-six fois vingt-cinq. Ça a l'air difficile. Mais avec une astuce de pièces de monnaie, tu trouves en trois secondes.",
+   "image": "🪙",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}× 5, × 25, × 50",
+    "{v}deviendront faciles"
+   ],
+   "voix": "À la fin de cette vidéo, multiplier par cinq, vingt-cinq et cinquante sera un jeu d'enfant.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "{b}5 = 10 ÷ 2",
+    "× 5 = × 10, puis ÷ 2",
+    "{v}46 × 5 = 460 ÷ 2 = 230"
+   ],
+   "voix": "Cinq, c'est la moitié de dix. Donc pour multiplier par cinq, on multiplie par dix, puis on divise par deux. Quarante-six fois cinq : quatre cent soixante, divisé par deux, deux cent trente.",
+   "image": "🖐️",
+   "chapitre": "× 5"
+  },
+  {
+   "ecran": [
+    "{b}50 = 100 ÷ 2",
+    "× 50 = × 100, puis ÷ 2",
+    "{v}46 × 50 = 4 600 ÷ 2 = 2 300"
+   ],
+   "voix": "Même idée pour cinquante : c'est la moitié de cent. Quarante-six fois cinquante : quatre mille six cents, divisé par deux, deux mille trois cents.",
+   "image": "💶",
+   "chapitre": "× 50"
+  },
+  {
+   "ecran": [
+    "{b}25 = 100 ÷ 4",
+    "× 25 = × 100, puis ÷ 4",
+    "{v}36 × 25 = 3 600 ÷ 4 = 900"
+   ],
+   "voix": "Et vingt-cinq, c'est le quart de cent : quatre pièces de vingt-cinq centimes font un euro. Donc on multiplie par cent, puis on divise par quatre. Trente-six fois vingt-cinq : trois mille six cents, divisé par quatre, neuf cents.",
+   "image": "🪙",
+   "chapitre": "× 25"
+  },
+  {
+   "ecran": [
+    "÷ 4 = ÷ 2, puis ÷ 2",
+    "3 600 → 1 800 → {v}900"
+   ],
+   "voix": "Diviser par quatre te fait peur ? C'est simplement diviser par deux, deux fois. Trois mille six cents, la moitié, mille huit cents, et encore la moitié, neuf cents.",
+   "image": "✂️",
+   "chapitre": "Diviser par 4"
+  },
+  {
+   "ecran": [
+    "On peut diviser d'abord :",
+    "36 ÷ 4 = 9",
+    "9 × 100 = {v}900"
+   ],
+   "voix": "On peut aussi diviser d'abord, quand c'est plus pratique. Trente-six divisé par quatre, neuf. Puis neuf fois cent, neuf cents. Même résultat !",
+   "image": "🔄",
+   "chapitre": "Une autre façon"
+  },
+  {
+   "ecran": [
+    "{r}46 × 5 = 460  ✗",
+    "{r}on a oublié ÷ 2",
+    "{v}× 5 donne la MOITIÉ de × 10"
+   ],
+   "voix": "Le piège : multiplier par dix et oublier de diviser par deux. Quarante-six fois cinq n'est pas quatre cent soixante ! Le résultat doit être la moitié.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}a) 84 × 5",
+    "{o}b) 28 × 25",
+    "{o}c) 62 × 50",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Calcule quatre-vingt-quatre fois cinq, vingt-huit fois vingt-cinq, et soixante-deux fois cinquante. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "{v}a) 840 ÷ 2 = 420",
+    "{v}b) 2 800 ÷ 4 = 700",
+    "{v}c) 6 200 ÷ 2 = 3 100"
+   ],
+   "voix": "Correction. Huit cent quarante divisé par deux, quatre cent vingt. Deux mille huit cents divisé par quatre, sept cents. Six mille deux cents divisé par deux, trois mille cent.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "× 5 = × 10 ÷ 2 · × 50 = × 100 ÷ 2",
+    "× 25 = × 100 ÷ 4",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : fois cinq, c'est fois dix divisé par deux. Fois cinquante, fois cent divisé par deux. Fois vingt-cinq, fois cent divisé par quatre. Prochaine vidéo : multiplier par onze en une seconde. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Multiplier par 5, 25, 50 de tête",
+   "36 × 25 en 3 secondes",
+   "L'astuce des pièces de monnaie"
+  ],
+  "description": "Multiplier par 5, 25 ou 50 de tête : × 5 = × 10 puis ÷ 2, × 50 = × 100 puis ÷ 2, × 25 = × 100 puis ÷ 4. Dans cette vidéo : les trois astuces, comment diviser facilement par 4, l'astuce de diviser d'abord et le piège de la moitié oubliée. Exercices corrigés à la fin.\n\nNiveau : CM1 – 5e.\n\nVidéo n° 34 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "36 × 25 en 3 secondes 🪙 Vidéo 34/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#calculmental",
+   "#astuce",
+   "#multiplication",
+   "#CM2"
+  ],
+  "miniature": "36 × 25 = ?",
+  "commentaire": "84 × 5, 28 × 25, 62 × 50 : ton score ? 👇"
+ }
+}

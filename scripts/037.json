@@ -1,0 +1,127 @@
+{
+ "numero": 37,
+ "titre": "La distributivité pour calculer mentalement",
+ "niveau": "Niveau : CM2 – 4e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}7 × 102 = ?",
+    "{o}8 × 99 = ?"
+   ],
+   "voix": "Sept fois cent deux, huit fois quatre-vingt-dix-neuf. Avec la distributivité, ces calculs se font de tête en quelques secondes. C'est l'outil secret des champions du calcul mental.",
+   "image": "🎁",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu utiliseras la distributivité",
+    "{v}pour calculer de tête"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras utiliser la distributivité pour calculer de tête.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "{b}k × (a + b) = k × a + k × b",
+    "{b}k × (a − b) = k × a − k × b"
+   ],
+   "voix": "La règle : k fois a plus b, c'est k fois a, plus k fois b. Le nombre devant la parenthèse se distribue à chaque morceau, comme un facteur qui distribue le courrier à chaque maison.",
+   "image": "📜",
+   "chapitre": "La règle"
+  },
+  {
+   "ecran": [
+    "7 × 102 = 7 × (100 + 2)",
+    "= 700 + 14",
+    "{v}= 714"
+   ],
+   "voix": "Avec une addition : cent deux, c'est cent plus deux. Sept fois cent, sept cents. Sept fois deux, quatorze. Total : sept cent quatorze.",
+   "image": "➕",
+   "chapitre": "Avec +"
+  },
+  {
+   "ecran": [
+    "8 × 99 = 8 × (100 − 1)",
+    "= 800 − 8",
+    "{v}= 792"
+   ],
+   "voix": "Avec une soustraction : quatre-vingt-dix-neuf, c'est cent moins un. Huit fois cent, huit cents. Moins huit fois un, huit. Résultat : sept cent quatre-vingt-douze.",
+   "image": "➖",
+   "chapitre": "Avec −"
+  },
+  {
+   "ecran": [
+    "6 × 47 + 6 × 53",
+    "= 6 × ({b}47 + 53{/})",
+    "= 6 × 100 = {v}600"
+   ],
+   "voix": "Et dans l'autre sens, on factorise ! Six fois quarante-sept plus six fois cinquante-trois. Le six est commun : c'est six fois, quarante-sept plus cinquante-trois. Six fois cent, six cents.",
+   "image": "↩️",
+   "chapitre": "Dans l'autre sens"
+  },
+  {
+   "ecran": [
+    "{r}7 × (100 + 2) = 700 + 2  ✗",
+    "{v}on multiplie CHAQUE terme",
+    "{v}= 700 + 14"
+   ],
+   "voix": "Le piège : ne multiplier que le premier terme. Sept fois cent plus deux ne fait pas sept cent deux ! Le sept doit multiplier le cent, mais aussi le deux.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi, de tête !",
+    "{o}a) 9 × 101",
+    "{o}b) 12 × 98",
+    "{o}c) 15 × 7 + 15 × 3",
+    "Mets pause !"
+   ],
+   "voix": "À toi. De tête : neuf fois cent un, douze fois quatre-vingt-dix-huit, et quinze fois sept plus quinze fois trois. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "{v}a) 900 + 9 = 909",
+    "{v}b) 1 200 − 24 = 1 176",
+    "{v}c) 15 × 10 = 150"
+   ],
+   "voix": "Correction. Neuf cents plus neuf, neuf cent neuf. Mille deux cents moins vingt-quatre, mille cent soixante-seize. Et quinze fois, sept plus trois, quinze fois dix, cent cinquante.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "k × (a + b) = k×a + k×b",
+    "multiplie chaque terme !",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : le nombre devant la parenthèse multiplie chaque terme. C'est parfait pour les nombres proches de cent. Prochaine vidéo : les carrés parfaits à connaître par cœur. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "La distributivité pour calculer de tête",
+   "8 × 99 en 3 secondes",
+   "Distributivité et factorisation"
+  ],
+  "description": "La distributivité, l'outil secret du calcul mental : k × (a + b) = k × a + k × b. Dans cette vidéo : 7 × 102 et 8 × 99 de tête, la factorisation dans l'autre sens (6 × 47 + 6 × 53) et le piège du terme qu'on oublie de multiplier. Exercices corrigés à la fin.\n\nNiveau : CM2 – 4e.\n\nVidéo n° 37 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "8 × 99 de tête en 3 secondes 🎁 Vidéo 37/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CM2",
+   "#5eme",
+   "#distributivite",
+   "#calculmental"
+  ],
+  "miniature": "8 × 99 = ?",
+  "commentaire": "9 × 101, 12 × 98, 15 × 7 + 15 × 3 ? 👇"
+ }
+}

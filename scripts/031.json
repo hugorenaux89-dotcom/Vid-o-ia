@@ -1,0 +1,134 @@
+{
+ "numero": 31,
+ "titre": "Poser une multiplication à un chiffre",
+ "niveau": "Niveau : CE2 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}347 × 6 = ?",
+    "sans calculatrice !"
+   ],
+   "voix": "Trois cent quarante-sept fois six. Sans calculatrice, ça paraît long. Pourtant, avec la bonne méthode, tu le poses en moins d'une minute, sans erreur.",
+   "image": "✍️",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu poseras n'importe quelle",
+    "{v}multiplication à 1 chiffre"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras poser n'importe quelle multiplication par un nombre à un chiffre.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "le grand nombre {b}en haut",
+    "le chiffre {b}en bas, à droite",
+    "on commence par les {b}unités"
+   ],
+   "voix": "La règle d'or : le grand nombre en haut, le chiffre en bas, bien aligné à droite. Et on commence toujours par les unités, à droite.",
+   "image": "📐",
+   "chapitre": "La règle d'or"
+  },
+  {
+   "ecran": [
+    "Unités : 7 × 6 = {o}42",
+    "on écrit {v}2{/}, on retient {o}4"
+   ],
+   "voix": "Unités : sept fois six, quarante-deux. On écrit deux, et on retient quatre, qu'on note en petit au-dessus des dizaines.",
+   "image": "🥇",
+   "chapitre": "Pas à pas"
+  },
+  {
+   "ecran": [
+    "Dizaines : 4 × 6 = 24",
+    "24 + {o}4{/} = {o}28",
+    "on écrit {v}8{/}, on retient {o}2"
+   ],
+   "voix": "Dizaines : quatre fois six, vingt-quatre. On ajoute la retenue : vingt-huit. On écrit huit, et on retient deux.",
+   "image": "🥈"
+  },
+  {
+   "ecran": [
+    "Centaines : 3 × 6 = 18",
+    "18 + {o}2{/} = {v}20",
+    "{v}347 × 6 = 2 082"
+   ],
+   "voix": "Centaines : trois fois six, dix-huit. Plus la retenue, vingt. C'est la dernière colonne, on écrit vingt en entier. Résultat : deux mille quatre-vingt-deux.",
+   "image": "🥉"
+  },
+  {
+   "ecran": [
+    "347 ≈ 350",
+    "350 × 6 = {b}2 100",
+    "2 082 ≈ 2 100 ✓"
+   ],
+   "voix": "Vérifie avec une estimation : trois cent quarante-sept, c'est environ trois cent cinquante. Trois cent cinquante fois six, deux mille cent. Notre résultat est proche : c'est cohérent.",
+   "image": "🔍",
+   "chapitre": "Vérifier"
+  },
+  {
+   "ecran": [
+    "{r}Piège : multiplier la retenue",
+    "{r}(4 + 4) × 6  ✗",
+    "{v}on multiplie, PUIS on ajoute"
+   ],
+   "voix": "Le piège classique : ajouter la retenue avant de multiplier. On multiplie d'abord le chiffre, puis on ajoute la retenue au résultat. Jamais l'inverse !",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}258 × 7",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Pose deux cent cinquante-huit fois sept. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "8 × 7 = 56 → 6, retenue 5",
+    "5 × 7 + 5 = 40 → 0, retenue 4",
+    "2 × 7 + 4 = 18",
+    "{v}258 × 7 = 1 806"
+   ],
+   "voix": "Correction. Huit fois sept, cinquante-six : on écrit six, on retient cinq. Cinq fois sept, trente-cinq, plus cinq, quarante : on écrit zéro, on retient quatre. Deux fois sept, quatorze, plus quatre, dix-huit. Résultat : mille huit cent six.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "de droite à gauche",
+    "multiplie, puis ajoute la retenue",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : on avance de droite à gauche, on multiplie, puis on ajoute la retenue. Prochaine vidéo : poser une multiplication à plusieurs chiffres. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Poser une multiplication facilement",
+   "347 × 6 sans calculatrice",
+   "La multiplication posée avec retenue"
+  ],
+  "description": "Comment poser une multiplication par un nombre à un chiffre ? On commence par les unités, on multiplie, puis on ajoute la retenue. Dans cette vidéo : un exemple pas à pas (347 × 6), la vérification par l'estimation et le piège de la retenue multipliée. Exercice corrigé à la fin.\n\nNiveau : CE2 – 6e.\n\nVidéo n° 31 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "347 × 6 en moins d'une minute ✍️ Vidéo 31/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CE2",
+   "#CM1",
+   "#multiplication",
+   "#methode"
+  ],
+  "miniature": "347 × 6 = ?",
+  "commentaire": "Combien font 258 × 7 ? 👇"
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "numero": 45,
+ "titre": "L'égalité de la division euclidienne : a = b × q + r",
+ "niveau": "Niveau : CM2 – 5e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}50 = 7 × 6 + 8",
+    "C'est une division euclidienne ?"
+   ],
+   "voix": "Cinquante égale sept fois six plus huit. Le calcul est juste. Mais est-ce l'égalité de la division de cinquante par sept ? Non ! Et comprendre pourquoi, c'est la clé de ce chapitre.",
+   "image": "🧩",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu écriras l'égalité",
+    "{v}de la division sans erreur"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras écrire l'égalité de la division euclidienne, et vérifier qu'elle est correcte.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "{b}a = b × q + r",
+    "dividende = diviseur × quotient + reste",
+    "avec {o}r < b"
+   ],
+   "voix": "L'égalité de la division euclidienne : a égale b fois q plus r. Le dividende égale le diviseur fois le quotient, plus le reste. Avec une condition obligatoire : le reste est plus petit que le diviseur.",
+   "image": "📜",
+   "chapitre": "L'égalité"
+  },
+  {
+   "ecran": [
+    "47 ÷ 6 → q = 7, r = 5",
+    "{v}47 = 6 × 7 + 5",
+    "5 < 6 ✓"
+   ],
+   "voix": "Exemple : quarante-sept divisé par six. Le quotient est sept, le reste cinq. On écrit : quarante-sept égale six fois sept plus cinq. Et cinq est bien plus petit que six.",
+   "image": "🍪",
+   "chapitre": "Exemple"
+  },
+  {
+   "ecran": [
+    "50 = 7 × 6 + {r}8",
+    "{r}8 > 7 : pas fini !",
+    "{v}50 = 7 × 7 + 1"
+   ],
+   "voix": "Revenons au défi. Cinquante égale sept fois six plus huit. Le reste huit est plus grand que le diviseur sept : on pouvait encore mettre une fois sept ! La bonne égalité est cinquante égale sept fois sept plus un.",
+   "image": "🚨",
+   "chapitre": "Le défi résolu"
+  },
+  {
+   "ecran": [
+    "vérifier une division",
+    "{b}b × q + r{/} doit redonner {b}a"
+   ],
+   "voix": "À quoi sert cette égalité ? À vérifier une division. Si tu as calculé un quotient et un reste, multiplie le diviseur par le quotient, ajoute le reste : tu dois retrouver le dividende.",
+   "image": "🔍",
+   "chapitre": "À quoi ça sert ?"
+  },
+  {
+   "ecran": [
+    "23 = 4 × 5 + 3",
+    "23 ÷ 4 → q = 5, r = 3 ✓",
+    "23 ÷ 5 → q = 4, r = 3 ✓"
+   ],
+   "voix": "Curiosité : vingt-trois égale quatre fois cinq plus trois. C'est l'égalité de vingt-trois divisé par quatre, mais aussi de vingt-trois divisé par cinq, car le reste trois est plus petit que les deux.",
+   "image": "🔄",
+   "chapitre": "Une même égalité, 2 divisions"
+  },
+  {
+   "ecran": [
+    "{r}oublier de vérifier r < b",
+    "{r}38 = 5 × 6 + 8  ✗",
+    "{v}38 = 5 × 7 + 3"
+   ],
+   "voix": "Le piège : oublier de vérifier la condition. Trente-huit égale cinq fois six plus huit, c'est vrai comme calcul, mais pas comme division euclidienne par cinq. Il faut écrire trente-huit égale cinq fois sept plus trois.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}Écris l'égalité de",
+    "{o}la division de 89 par 8",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Écris l'égalité de la division euclidienne de quatre-vingt-neuf par huit. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "8 × 11 = 88, 89 − 88 = 1",
+    "{v}89 = 8 × 11 + 1",
+    "1 < 8 ✓"
+   ],
+   "voix": "Correction. Huit fois onze, quatre-vingt-huit. Quatre-vingt-neuf moins quatre-vingt-huit, un. L'égalité est : quatre-vingt-neuf égale huit fois onze plus un. Et un est bien plus petit que huit.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "a = b × q + r",
+    "avec r < b, toujours !",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : a égale b fois q plus r, avec un reste toujours plus petit que le diviseur. Prochaine vidéo : diviser par dix, cent et mille. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "L'égalité de la division euclidienne",
+   "a = b × q + r expliqué simplement",
+   "Division euclidienne : le piège du reste"
+  ],
+  "description": "L'égalité de la division euclidienne : a = b × q + r, avec r < b. Dans cette vidéo : comment l'écrire, comment s'en servir pour vérifier une division, pourquoi 50 = 7 × 6 + 8 n'est pas une division euclidienne par 7, et le piège de la condition sur le reste. Exercice corrigé à la fin.\n\nNiveau : CM2 – 5e.\n\nVidéo n° 45 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "a = b × q + r 🧩 Vidéo 45/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CM2",
+   "#5eme",
+   "#division",
+   "#arithmetique"
+  ],
+  "miniature": "50 = 7 × 6 + 8 ?",
+  "commentaire": "Égalité de la division de 89 par 8 ? 👇"
+ }
+}

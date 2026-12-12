@@ -1,0 +1,135 @@
+{
+ "numero": 44,
+ "titre": "Poser une division à deux chiffres",
+ "niveau": "Niveau : CM2 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}864 ÷ 24 = ?",
+    "diviser par 2 chiffres"
+   ],
+   "voix": "Huit cent soixante-quatre divisé par vingt-quatre. Diviser par un nombre à deux chiffres, c'est le boss final de la division au primaire. Mais avec une astuce, tu vas le battre.",
+   "image": "🧮",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu poseras une division",
+    "{v}par un nombre à 2 chiffres"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras poser une division par un nombre à deux chiffres.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "Table de 24 :",
+    "24 · 48 · {b}72{/} · 96",
+    "120 · {b}144{/} · 168 · 192 · 216"
+   ],
+   "voix": "L'astuce : avant de commencer, écris la table du diviseur sur le côté. Vingt-quatre, quarante-huit, soixante-douze, quatre-vingt-seize, cent vingt, cent quarante-quatre, cent soixante-huit, cent quatre-vingt-douze, deux cent seize. Plus besoin de deviner !",
+   "image": "📋",
+   "chapitre": "L'astuce : la liste"
+  },
+  {
+   "ecran": [
+    "8 < 24 → on prend {b}86",
+    "86 → {v}3 fois{/} (72)",
+    "86 − 72 = {o}14"
+   ],
+   "voix": "Étape un : huit est plus petit que vingt-quatre, donc on prend deux chiffres : quatre-vingt-six. Dans la liste, le plus grand nombre qui ne dépasse pas quatre-vingt-six, c'est soixante-douze, trois fois. On écrit trois. Quatre-vingt-six moins soixante-douze, quatorze.",
+   "image": "1️⃣",
+   "chapitre": "Étape 1"
+  },
+  {
+   "ecran": [
+    "on abaisse le 4 → {b}144",
+    "144 → {v}6 fois{/} (144)",
+    "144 − 144 = {o}0"
+   ],
+   "voix": "Étape deux : on abaisse le quatre. Ça fait cent quarante-quatre. Dans la liste : cent quarante-quatre, c'est six fois, pile. On écrit six. Le reste est zéro.",
+   "image": "2️⃣",
+   "chapitre": "Étape 2"
+  },
+  {
+   "ecran": [
+    "{v}864 ÷ 24 = 36",
+    "vérif : 36 × 24 = 864 ✓"
+   ],
+   "voix": "Résultat : trente-six. Vérification : trente-six fois vingt-quatre, huit cent soixante-quatre. Parfait !",
+   "image": "🏁",
+   "chapitre": "Résultat"
+  },
+  {
+   "ecran": [
+    "estime : 86 ÷ 24",
+    "≈ 80 ÷ 20 = {b}4{/} ?",
+    "4 × 24 = 96 > 86 → {v}3"
+   ],
+   "voix": "Sans la liste, on peut estimer. Quatre-vingt-six divisé par vingt-quatre, c'est environ quatre-vingts divisé par vingt, quatre. On teste : quatre fois vingt-quatre, quatre-vingt-seize, c'est trop. On descend à trois.",
+   "image": "🔭",
+   "chapitre": "Sans la liste"
+  },
+  {
+   "ecran": [
+    "{r}reste ≥ diviseur ?",
+    "{r}→ le chiffre du quotient est trop petit",
+    "{v}vérifie toujours : reste < 24"
+   ],
+   "voix": "Le piège : choisir un chiffre trop petit. Si ton reste est plus grand ou égal au diviseur, c'est que tu pouvais mettre une fois de plus. Vérifie toujours que le reste est plus petit que vingt-quatre.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}731 ÷ 17",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Pose sept cent trente et un divisé par dix-sept. Écris la table de dix-sept si tu veux. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "73 → 4 fois (68), reste 5",
+    "51 → 3 fois (51), reste 0",
+    "{v}731 ÷ 17 = 43"
+   ],
+   "voix": "Correction. Soixante-treize, quatre fois dix-sept, soixante-huit, reste cinq. On abaisse le un : cinquante et un, trois fois, pile. Résultat : quarante-trois.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "écris la table du diviseur",
+    "reste toujours < diviseur",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : écris la table du diviseur sur le côté, et vérifie que chaque reste est plus petit que le diviseur. Prochaine vidéo : l'égalité de la division euclidienne. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Diviser par un nombre à 2 chiffres",
+   "864 ÷ 24 : la méthode facile",
+   "L'astuce de la liste pour diviser"
+  ],
+  "description": "Poser une division par un nombre à deux chiffres, le boss final de la division ! L'astuce : écrire la table du diviseur sur le côté. Exemple pas à pas (864 ÷ 24), méthode par estimation et le piège du reste trop grand. Exercice corrigé à la fin.\n\nNiveau : CM2 – 6e.\n\nVidéo n° 44 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "Le boss final de la division 🧮 Vidéo 44/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CM2",
+   "#6eme",
+   "#division",
+   "#methode"
+  ],
+  "miniature": "864 ÷ 24 = ?",
+  "commentaire": "Combien font 731 ÷ 17 ? 👇"
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "numero": 38,
+ "titre": "Les carrés parfaits à connaître par cœur",
+ "niveau": "Niveau : CM2 – 3e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}12² · 15² · 35²",
+    "tu les connais ?"
+   ],
+   "voix": "Douze au carré, quinze au carré, trente-cinq au carré. Les connaître par cœur te fera gagner un temps fou, du collège jusqu'au bac. Et il y a une astuce géniale pour certains.",
+   "image": "🟦",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu connaîtras les carrés",
+    "{v}de 1 à 15 + une astuce"
+   ],
+   "voix": "À la fin de cette vidéo, tu connaîtras les carrés de un à quinze, et une astuce pour les nombres qui finissent par cinq.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "{b}n² = n × n",
+    "{v}4² = 4 × 4 = 16",
+    "un carré de 4 sur 4 → 16 cases"
+   ],
+   "voix": "Le carré d'un nombre, c'est ce nombre multiplié par lui-même. Quatre au carré, quatre fois quatre, seize. Comme un carré de quatre cases sur quatre : il contient seize cases.",
+   "image": "🔲",
+   "chapitre": "C'est quoi un carré ?"
+  },
+  {
+   "ecran": [
+    "1 · 4 · 9 · 16 · 25",
+    "36 · 49 · 64 · 81 · 100"
+   ],
+   "voix": "Les carrés de un à dix : un, quatre, neuf, seize, vingt-cinq, trente-six, quarante-neuf, soixante-quatre, quatre-vingt-un, cent. Ils viennent tous des tables de multiplication.",
+   "image": "📋",
+   "chapitre": "De 1 à 10"
+  },
+  {
+   "ecran": [
+    "11² = {v}121   12² = {v}144",
+    "13² = {v}169   14² = {v}196",
+    "15² = {v}225"
+   ],
+   "voix": "De onze à quinze, à apprendre par cœur : cent vingt et un, cent quarante-quatre, cent soixante-neuf, cent quatre-vingt-seize, deux cent vingt-cinq.",
+   "image": "⭐",
+   "chapitre": "De 11 à 15"
+  },
+  {
+   "ecran": [
+    "35² : {b}3 × 4 = 12",
+    "on colle {o}25",
+    "{v}35² = 1 225"
+   ],
+   "voix": "L'astuce pour les nombres qui finissent par cinq. Trente-cinq au carré : on prend le trois, on le multiplie par le nombre suivant, quatre. Trois fois quatre, douze. Puis on colle vingt-cinq à la fin : mille deux cent vingt-cinq.",
+   "image": "✨",
+   "chapitre": "L'astuce du 5"
+  },
+  {
+   "ecran": [
+    "65² : 6 × 7 = 42 → {v}4 225",
+    "25² : 2 × 3 = 6 → {v}625"
+   ],
+   "voix": "Encore : soixante-cinq au carré. Six fois sept, quarante-deux, et on colle vingt-cinq : quatre mille deux cent vingt-cinq. Vingt-cinq au carré : deux fois trois, six : six cent vingt-cinq.",
+   "image": "⚡"
+  },
+  {
+   "ecran": [
+    "{r}3² = 6 ?  ✗",
+    "{r}3² ≠ 3 × 2",
+    "{v}3² = 3 × 3 = 9"
+   ],
+   "voix": "Le piège le plus courant : confondre au carré et fois deux. Trois au carré, ce n'est pas six ! C'est trois fois trois, neuf.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}a) 12²",
+    "{o}b) 45²",
+    "{o}c) 9²",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Calcule douze au carré, quarante-cinq au carré, et neuf au carré. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "{v}a) 144",
+    "{v}b) 4 × 5 = 20 → 2 025",
+    "{v}c) 81"
+   ],
+   "voix": "Correction. Douze au carré, cent quarante-quatre. Quarante-cinq au carré : quatre fois cinq, vingt, et on colle vingt-cinq : deux mille vingt-cinq. Neuf au carré, quatre-vingt-un.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "n² = n × n (pas n × 2 !)",
+    "finit par 5 → astuce du 25",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : le carré, c'est le nombre fois lui-même. Apprends les carrés jusqu'à quinze, et utilise l'astuce du vingt-cinq. Prochaine vidéo : quand faut-il multiplier dans un problème ? Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Les carrés parfaits à connaître",
+   "35² en 2 secondes : l'astuce",
+   "Carrés de 1 à 15 + astuce du 5"
+  ],
+  "description": "Les carrés parfaits de 1 à 15 à connaître par cœur, et une astuce géniale pour les nombres qui finissent par 5 : 35² = (3 × 4) puis 25 = 1 225 ! Tu verras aussi le piège classique : 3² n'est pas 3 × 2. Exercices corrigés à la fin.\n\nNiveau : CM2 – 3e.\n\nVidéo n° 38 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "35² en 2 secondes ✨ Vidéo 38/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#college",
+   "#carres",
+   "#astuce",
+   "#calculmental"
+  ],
+  "miniature": "35² = ?",
+  "commentaire": "12², 45², 9² : ton score ? 👇"
+ }
+}

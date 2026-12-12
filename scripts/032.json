@@ -1,0 +1,134 @@
+{
+ "numero": 32,
+ "titre": "Poser une multiplication à plusieurs chiffres",
+ "niveau": "Niveau : CM1 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}246 × 35 = ?",
+    "2 lignes, 1 addition"
+   ],
+   "voix": "Deux cent quarante-six fois trente-cinq. Deux nombres à plusieurs chiffres, ça impressionne. Mais en réalité, ce ne sont que deux petites multiplications et une addition.",
+   "image": "🧮",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu poseras une multiplication",
+    "{v}à 2 chiffres et plus"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras poser une multiplication par un nombre à deux chiffres, et plus.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "35 = {b}5{/} + {b}30",
+    "246 × 35 =",
+    "246 × 5 + 246 × 30"
+   ],
+   "voix": "L'idée : trente-cinq, c'est cinq plus trente. Donc deux cent quarante-six fois trente-cinq, c'est deux cent quarante-six fois cinq, plus deux cent quarante-six fois trente.",
+   "image": "💡",
+   "chapitre": "L'idée"
+  },
+  {
+   "ecran": [
+    "246 × {b}5",
+    "{v}= 1 230"
+   ],
+   "voix": "Première ligne : deux cent quarante-six fois cinq. Six fois cinq, trente : zéro, retenue trois. Quatre fois cinq, vingt, plus trois, vingt-trois : trois, retenue deux. Deux fois cinq, dix, plus deux, douze. On obtient mille deux cent trente.",
+   "image": "1️⃣",
+   "chapitre": "Ligne 1"
+  },
+  {
+   "ecran": [
+    "246 × {b}30",
+    "on pose d'abord un {o}0",
+    "puis 246 × 3 = 738 → {v}7 380"
+   ],
+   "voix": "Deuxième ligne : deux cent quarante-six fois trente. On commence par écrire un zéro dans la colonne des unités, parce qu'on multiplie par des dizaines. Puis deux cent quarante-six fois trois, sept cent trente-huit. La ligne donne sept mille trois cent quatre-vingts.",
+   "image": "2️⃣",
+   "chapitre": "Ligne 2"
+  },
+  {
+   "ecran": [
+    "  1 230",
+    "+ 7 380",
+    "{v}= 8 610"
+   ],
+   "voix": "Dernière étape : on additionne les deux lignes. Mille deux cent trente plus sept mille trois cent quatre-vingts, huit mille six cent dix.",
+   "image": "➕",
+   "chapitre": "L'addition"
+  },
+  {
+   "ecran": [
+    "250 × 35 ≈ {b}8 750",
+    "8 610 ≈ 8 750 ✓"
+   ],
+   "voix": "Vérification rapide : deux cent cinquante fois trente-cinq, environ huit mille sept cent cinquante. Huit mille six cent dix, c'est proche : c'est cohérent.",
+   "image": "🔍",
+   "chapitre": "Vérifier"
+  },
+  {
+   "ecran": [
+    "{r}Oublier le 0 de la 2e ligne",
+    "{r}1 230 + 738 = 1 968  ✗",
+    "{v}le 0 décale d'un rang !"
+   ],
+   "voix": "Le piège numéro un : oublier le zéro au début de la deuxième ligne. On trouverait mille neuf cent soixante-huit, beaucoup trop petit. Le zéro décale tout d'un rang, car on multiplie par des dizaines.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}152 × 24",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Pose cent cinquante-deux fois vingt-quatre. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "152 × 4 = 608",
+    "152 × 20 = 3 040",
+    "{v}608 + 3 040 = 3 648"
+   ],
+   "voix": "Correction. Cent cinquante-deux fois quatre, six cent huit. Cent cinquante-deux fois vingt, trois mille quarante. Total : trois mille six cent quarante-huit.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "1 ligne par chiffre",
+    "+ un 0 par rang · puis on additionne",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : une ligne par chiffre du bas, un zéro de décalage pour les dizaines, puis on additionne. Prochaine vidéo : multiplier de tête en décomposant les nombres. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Poser une multiplication à 2 chiffres",
+   "246 × 35 : la méthode complète",
+   "Multiplication posée : le zéro magique"
+  ],
+  "description": "Poser une multiplication à plusieurs chiffres : on fait une ligne par chiffre du nombre du bas, on ajoute un zéro de décalage pour les dizaines, puis on additionne les lignes. Exemple détaillé (246 × 35), vérification par l'estimation et le piège du zéro oublié. Exercice corrigé à la fin.\n\nNiveau : CM1 – 6e.\n\nVidéo n° 32 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "246 × 35 : 2 lignes et c'est fini 🧮 Vidéo 32/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CM1",
+   "#6eme",
+   "#multiplication",
+   "#methode"
+  ],
+  "miniature": "LE ZÉRO MAGIQUE",
+  "commentaire": "Combien font 152 × 24 ? 👇"
+ }
+}

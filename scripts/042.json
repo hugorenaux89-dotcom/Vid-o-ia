@@ -1,0 +1,145 @@
+{
+ "numero": 42,
+ "titre": "Vocabulaire : dividende, diviseur, quotient, reste",
+ "niveau": "Niveau : CM1 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}dividende · diviseur",
+    "{o}quotient · reste",
+    "Tu t'y retrouves ?"
+   ],
+   "voix": "Dividende, diviseur, quotient, reste. Quatre mots qui se ressemblent et qu'on mélange souvent. Dans deux minutes, tu ne les confondras plus jamais.",
+   "image": "🏷️",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu nommeras chaque nombre",
+    "{v}d'une division"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras nommer chaque nombre d'une division sans hésiter.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "27 biscuits",
+    "en paquets de 5",
+    "→ {b}5 paquets{/}, il en reste {b}2"
+   ],
+   "voix": "Prenons un exemple. Vingt-sept biscuits, qu'on range en paquets de cinq. On fait cinq paquets, et il reste deux biscuits.",
+   "image": "🍪",
+   "chapitre": "L'exemple"
+  },
+  {
+   "ecran": [
+    "{b}27{/} = le {o}dividende",
+    "le nombre qu'on {b}divise"
+   ],
+   "voix": "Vingt-sept, le nombre qu'on divise, s'appelle le dividende. Astuce : dividende et divisé commencent pareil.",
+   "image": "1️⃣",
+   "chapitre": "Le dividende"
+  },
+  {
+   "ecran": [
+    "{b}5{/} = le {o}diviseur",
+    "le nombre {b}par lequel{/} on divise"
+   ],
+   "voix": "Cinq, le nombre par lequel on divise, s'appelle le diviseur. C'est lui qui divise : le diviseur.",
+   "image": "2️⃣",
+   "chapitre": "Le diviseur"
+  },
+  {
+   "ecran": [
+    "{b}5{/} = le {o}quotient",
+    "le {b}résultat{/} de la division"
+   ],
+   "voix": "Le résultat, ici cinq paquets, s'appelle le quotient. C'est le nombre de fois qu'on peut mettre le diviseur dans le dividende.",
+   "image": "3️⃣",
+   "chapitre": "Le quotient"
+  },
+  {
+   "ecran": [
+    "{b}2{/} = le {o}reste",
+    "ce qui reste",
+    "{v}toujours < diviseur"
+   ],
+   "voix": "Et deux, ce qui reste, s'appelle tout simplement le reste. Il est toujours plus petit que le diviseur : deux est bien plus petit que cinq.",
+   "image": "4️⃣",
+   "chapitre": "Le reste"
+  },
+  {
+   "ecran": [
+    "{b}27{/} ÷ {b}5{/} → {b}5{/} reste {b}2",
+    "dividende ÷ diviseur",
+    "→ quotient, reste"
+   ],
+   "voix": "En résumé : dividende divisé par diviseur donne un quotient et un reste. Ici, le diviseur et le quotient valent tous les deux cinq, mais ils n'ont pas le même rôle !",
+   "image": "📋",
+   "chapitre": "En résumé"
+  },
+  {
+   "ecran": [
+    "{r}confondre diviseur et quotient",
+    "{v}diviseur : on le choisit",
+    "{v}quotient : on le trouve"
+   ],
+   "voix": "Le piège : confondre diviseur et quotient. Le diviseur est donné au départ : c'est par lui qu'on divise. Le quotient, c'est ce qu'on trouve à la fin.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi : {o}47 ÷ 6",
+    "Trouve le quotient et le reste,",
+    "et nomme chaque nombre !",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Quarante-sept divisé par six. Trouve le quotient et le reste, et nomme chaque nombre. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "6 × 7 = 42, 47 − 42 = 5",
+    "dividende {b}47{/} · diviseur {b}6",
+    "{v}quotient 7 · reste 5"
+   ],
+   "voix": "Correction. Six fois sept, quarante-deux, et quarante-sept moins quarante-deux, cinq. Le dividende est quarante-sept, le diviseur six, le quotient sept, et le reste cinq. Cinq est bien plus petit que six.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "dividende ÷ diviseur",
+    "= quotient + reste",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : dividende divisé par diviseur donne le quotient, et parfois un reste plus petit que le diviseur. Prochaine vidéo : poser une division à un chiffre. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Dividende, diviseur, quotient, reste",
+   "Le vocabulaire de la division",
+   "Ne confonds plus diviseur et quotient"
+  ],
+  "description": "Dividende, diviseur, quotient, reste : le vocabulaire de la division expliqué simplement avec 27 biscuits en paquets de 5. Tu découvres le rôle de chaque nombre, la règle du reste (toujours plus petit que le diviseur) et le piège diviseur / quotient. Exercice corrigé à la fin.\n\nNiveau : CM1 – 6e.\n\nVidéo n° 42 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "4 mots à ne plus confondre 🏷️ Vidéo 42/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CM1",
+   "#6eme",
+   "#division",
+   "#vocabulaire"
+  ],
+  "miniature": "DIVISEUR OU QUOTIENT ?",
+  "commentaire": "47 ÷ 6 : quotient et reste ? 👇"
+ }
+}

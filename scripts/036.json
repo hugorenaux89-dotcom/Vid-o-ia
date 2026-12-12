@@ -1,0 +1,134 @@
+{
+ "numero": 36,
+ "titre": "Commutativité et associativité de la multiplication",
+ "niveau": "Niveau : CM1 – 5e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}4 × 7 × 25 = ?",
+    "de tête ?"
+   ],
+   "voix": "Quatre fois sept fois vingt-cinq, de tête. Si tu calcules dans l'ordre, c'est pénible. Mais la multiplication a deux super-pouvoirs qui rendent ce calcul très facile.",
+   "image": "🧩",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu sauras réorganiser",
+    "{v}un calcul pour le simplifier"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras réorganiser une multiplication pour la rendre facile.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "{b}a × b = b × a",
+    "{v}7 × 4 = 4 × 7 = 28"
+   ],
+   "voix": "Premier pouvoir : la commutativité. Un mot compliqué pour une idée simple : on peut échanger l'ordre des nombres. Sept fois quatre, c'est pareil que quatre fois sept.",
+   "image": "🔄",
+   "chapitre": "Pouvoir 1 : commutativité"
+  },
+  {
+   "ecran": [
+    "{b}(a × b) × c = a × (b × c)",
+    "{v}on choisit les paires"
+   ],
+   "voix": "Deuxième pouvoir : l'associativité. Quand on multiplie trois nombres, on peut choisir lesquels on regroupe en premier. Les parenthèses peuvent se déplacer.",
+   "image": "🤝",
+   "chapitre": "Pouvoir 2 : associativité"
+  },
+  {
+   "ecran": [
+    "4 × 7 × 25",
+    "= 7 × ({b}4 × 25{/})",
+    "= 7 × 100 = {v}700"
+   ],
+   "voix": "Revenons au défi. On regroupe quatre et vingt-cinq, qui font cent. Il reste sept fois cent : sept cents. Trois secondes chrono !",
+   "image": "💡",
+   "chapitre": "Le défi résolu"
+  },
+  {
+   "ecran": [
+    "{b}2 × 5 = 10",
+    "{b}4 × 25 = 100",
+    "{b}2 × 50 = 100 · 8 × 125 = 1 000"
+   ],
+   "voix": "Les paires magiques à repérer : deux fois cinq, dix. Quatre fois vingt-cinq, cent. Deux fois cinquante, cent. Et huit fois cent vingt-cinq, mille.",
+   "image": "✨",
+   "chapitre": "Les paires magiques"
+  },
+  {
+   "ecran": [
+    "2 × 13 × 5",
+    "= 13 × ({b}2 × 5{/})",
+    "= 13 × 10 = {v}130"
+   ],
+   "voix": "Exemple : deux fois treize fois cinq. On regroupe deux et cinq : dix. Treize fois dix, cent trente.",
+   "image": "⚡",
+   "chapitre": "Exemple"
+  },
+  {
+   "ecran": [
+    "{r}Ça ne marche pas avec −",
+    "{r}(10 − 4) − 2 ≠ 10 − (4 − 2)",
+    "{r}4 ≠ 8"
+   ],
+   "voix": "Le piège : ces pouvoirs marchent pour la multiplication et l'addition, mais pas pour la soustraction ni la division. Dix moins quatre, moins deux, donne quatre. Mais dix moins, quatre moins deux, donne huit !",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi, de tête !",
+    "{o}a) 25 × 9 × 4",
+    "{o}b) 5 × 17 × 2",
+    "Mets pause !"
+   ],
+   "voix": "À toi. De tête : vingt-cinq fois neuf fois quatre, puis cinq fois dix-sept fois deux. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "{v}a) 9 × (25 × 4) = 900",
+    "{v}b) 17 × (5 × 2) = 170"
+   ],
+   "voix": "Correction. On regroupe vingt-cinq et quatre, cent : neuf fois cent, neuf cents. On regroupe cinq et deux, dix : dix-sept fois dix, cent soixante-dix.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "échange l'ordre · regroupe",
+    "cherche les paires 10, 100",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : dans une multiplication, tu peux échanger l'ordre et regrouper les nombres comme tu veux. Cherche les paires qui font dix ou cent. Prochaine vidéo : la distributivité pour calculer mentalement. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Commutativité et associativité expliquées",
+   "4 × 7 × 25 de tête en 3 secondes",
+   "Les super-pouvoirs de la multiplication"
+  ],
+  "description": "Commutativité et associativité : deux mots compliqués pour deux idées simples ! On peut échanger l'ordre des nombres d'une multiplication et choisir lesquels regrouper. Avec les paires magiques (2 × 5, 4 × 25, 8 × 125), les calculs deviennent faciles. Attention : ça ne marche pas avec la soustraction. Exercices corrigés à la fin.\n\nNiveau : CM1 – 5e.\n\nVidéo n° 36 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "4 × 7 × 25 en 3 secondes 🧩 Vidéo 36/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CM2",
+   "#5eme",
+   "#multiplication",
+   "#calculmental"
+  ],
+  "miniature": "4 × 7 × 25 = ?",
+  "commentaire": "25 × 9 × 4 et 5 × 17 × 2 : ton score ? 👇"
+ }
+}

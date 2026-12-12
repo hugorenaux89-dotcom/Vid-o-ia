@@ -1,0 +1,136 @@
+{
+ "numero": 40,
+ "titre": "Estimer l'ordre de grandeur d'un produit",
+ "niveau": "Niveau : CM1 – 5e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}312 × 19 = 592 ?",
+    "Vrai ou faux ?"
+   ],
+   "voix": "Trois cent douze fois dix-neuf égale cinq cent quatre-vingt-douze. Vrai ou faux ? Sans calculer exactement, tu peux le savoir en deux secondes.",
+   "image": "🔭",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu estimeras un produit",
+    "{v}en 2 secondes"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras estimer l'ordre de grandeur d'une multiplication en deux secondes.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "1. arrondis {b}chaque facteur",
+    "2. multiplie les arrondis",
+    "3. compare"
+   ],
+   "voix": "La méthode : arrondis chaque facteur à un nombre simple, avec un seul chiffre non nul si possible. Multiplie ces arrondis. Puis compare avec le résultat proposé.",
+   "image": "🔍",
+   "chapitre": "La méthode"
+  },
+  {
+   "ecran": [
+    "48 × 21",
+    "≈ {b}50 × 20",
+    "{v}≈ 1 000"
+   ],
+   "voix": "Exemple : quarante-huit fois vingt et un. Quarante-huit, environ cinquante. Vingt et un, environ vingt. Cinquante fois vingt, mille. Le vrai résultat est mille huit : très proche !",
+   "image": "⚡",
+   "chapitre": "Exemple"
+  },
+  {
+   "ecran": [
+    "312 × 19 ≈ {b}300 × 20",
+    "≈ {v}6 000",
+    "{r}592 : bien trop petit → faux"
+   ],
+   "voix": "Revenons au défi. Trois cent douze, environ trois cents. Dix-neuf, environ vingt. Trois cents fois vingt, six mille. Cinq cent quatre-vingt-douze est dix fois trop petit : c'est faux ! Le vrai résultat est cinq mille neuf cent vingt-huit.",
+   "image": "🚨",
+   "chapitre": "Le défi résolu"
+  },
+  {
+   "ecran": [
+    "300 × 20 = 3 × 2 = 6",
+    "+ {o}3 zéros",
+    "{v}= 6 000"
+   ],
+   "voix": "Astuce pour multiplier les arrondis : multiplie les chiffres non nuls, puis colle tous les zéros. Trois fois deux, six. Il y a trois zéros en tout : six mille.",
+   "image": "0️⃣",
+   "chapitre": "Compter les zéros"
+  },
+  {
+   "ecran": [
+    "repérer une {b}erreur de virgule",
+    "vérifier sa calculatrice",
+    "estimer un prix total"
+   ],
+   "voix": "À quoi ça sert ? À repérer une erreur de zéro ou de virgule, à vérifier ce que donne ta calculatrice, ou à estimer un total au supermarché.",
+   "image": "🛒",
+   "chapitre": "À quoi ça sert ?"
+  },
+  {
+   "ecran": [
+    "{r}Estimation ≠ résultat exact",
+    "{v}on écrit ≈, pas =",
+    "387 × 52 ≈ 20 000"
+   ],
+   "voix": "Le piège : présenter l'estimation comme le résultat. Une estimation s'écrit avec le signe environ égal. Trois cent quatre-vingt-sept fois cinquante-deux, environ vingt mille, mais le résultat exact est vingt mille cent vingt-quatre.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi ! Vrai ou faux ?",
+    "{o}698 × 31 = 2 638",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Six cent quatre-vingt-dix-huit fois trente et un égale deux mille six cent trente-huit. Vrai ou faux ? Estime ! Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "700 × 30 = {b}21 000",
+    "{r}2 638 : 10 fois trop petit → faux",
+    "{v}exact : 21 638"
+   ],
+   "voix": "Correction : sept cents fois trente, vingt et un mille. Deux mille six cent trente-huit est dix fois trop petit : c'est faux ! Le résultat exact est vingt et un mille six cent trente-huit.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "arrondis · multiplie · compare",
+    "colle les zéros à la fin",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : arrondis chaque facteur, multiplie les chiffres et colle les zéros, puis compare. Prochaine vidéo : on attaque la division ! Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Estimer une multiplication en 2 secondes",
+   "312 × 19 = 592 ? Vrai ou faux",
+   "Ordre de grandeur d'un produit"
+  ],
+  "description": "Comment estimer le résultat d'une multiplication ? On arrondit chaque facteur, on multiplie les chiffres, puis on colle les zéros. Idéal pour repérer une erreur de zéro ou vérifier sa calculatrice. Tu verras aussi pourquoi une estimation s'écrit avec ≈. Exercice corrigé à la fin.\n\nNiveau : CM1 – 5e.\n\nVidéo n° 40 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "Repère l'erreur en 2 secondes 🔭 Vidéo 40/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CM2",
+   "#6eme",
+   "#estimation",
+   "#multiplication"
+  ],
+  "miniature": "VRAI OU FAUX ?",
+  "commentaire": "698 × 31 = 2 638 : vrai ou faux ? 👇"
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "numero": 35,
+ "titre": "Multiplier par 11 en une seconde",
+ "niveau": "Niveau : CM1 – 5e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}36 × 11 = ?",
+    "Réponse en 1 seconde !"
+   ],
+   "voix": "Trente-six fois onze. Je te donne la réponse en une seconde : trois cent quatre-vingt-seize. Comment ? Il y a une astuce magique, et tu vas la maîtriser.",
+   "image": "🪄",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu multiplieras par 11",
+    "{v}n'importe quel nombre à 2 chiffres"
+   ],
+   "voix": "À la fin de cette vidéo, tu multiplieras par onze n'importe quel nombre à deux chiffres, en une seconde.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "36 × 11",
+    "on écarte : {b}3 _ 6",
+    "au milieu : {o}3 + 6 = 9",
+    "{v}→ 396"
+   ],
+   "voix": "L'astuce : on écarte les deux chiffres. Trois, un trou, six. Dans le trou, on met la somme des deux chiffres : trois plus six, neuf. Résultat : trois cent quatre-vingt-seize.",
+   "image": "✨",
+   "chapitre": "L'astuce"
+  },
+  {
+   "ecran": [
+    "24 × 11 → 2 {o}6{/} 4 = {v}264",
+    "52 × 11 → 5 {o}7{/} 2 = {v}572"
+   ],
+   "voix": "Encore : vingt-quatre fois onze. Deux, deux plus quatre égale six, quatre : deux cent soixante-quatre. Cinquante-deux fois onze : cinq, sept, deux, cinq cent soixante-douze.",
+   "image": "⚡",
+   "chapitre": "Encore"
+  },
+  {
+   "ecran": [
+    "36 × 11 = 36 × 10 + 36",
+    "= 360 + 36",
+    "{v}= 396"
+   ],
+   "voix": "Pourquoi ça marche ? Fois onze, c'est fois dix, plus une fois. Trois cent soixante plus trente-six. En posant l'addition, les chiffres du milieu s'additionnent : c'est exactement notre astuce.",
+   "image": "🤔",
+   "chapitre": "Pourquoi ça marche ?"
+  },
+  {
+   "ecran": [
+    "57 × 11 → 5 _ 7",
+    "5 + 7 = {o}12{/} : on écrit 2",
+    "on ajoute 1 au 5 → {v}627"
+   ],
+   "voix": "Et si la somme dépasse neuf ? Cinquante-sept fois onze : cinq plus sept, douze. On écrit seulement le deux au milieu, et on ajoute la retenue de un au premier chiffre. Six, deux, sept : six cent vingt-sept.",
+   "image": "🔥",
+   "chapitre": "Si ça dépasse 9"
+  },
+  {
+   "ecran": [
+    "{r}57 × 11 = 5127  ✗",
+    "{v}la retenue va sur le 5",
+    "{v}→ 627"
+   ],
+   "voix": "Le piège : écrire douze en entier au milieu. On obtiendrait cinq mille cent vingt-sept, ce qui est absurde ! La retenue s'ajoute toujours au chiffre de gauche.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}a) 43 × 11",
+    "{o}b) 81 × 11",
+    "{o}c) 68 × 11",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Calcule quarante-trois fois onze, quatre-vingt-un fois onze, et soixante-huit fois onze. Attention au dernier ! Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "{v}a) 4 7 3 = 473",
+    "{v}b) 8 9 1 = 891",
+    "{v}c) 6+8 = 14 → 748"
+   ],
+   "voix": "Correction. Quatre, sept, trois : quatre cent soixante-treize. Huit, neuf, un : huit cent quatre-vingt-onze. Et soixante-huit : six plus huit, quatorze. On écrit quatre, et le six devient sept : sept cent quarante-huit.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "écarte les chiffres",
+    "mets leur somme au milieu",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : pour multiplier par onze, écarte les chiffres et mets leur somme au milieu. Si elle dépasse neuf, ajoute la retenue à gauche. Prochaine vidéo : commutativité et associativité de la multiplication. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Multiplier par 11 en 1 seconde",
+   "L'astuce magique du × 11",
+   "36 × 11 = 396 : comment ?"
+  ],
+  "description": "L'astuce magique pour multiplier par 11 : on écarte les deux chiffres et on met leur somme au milieu ! 36 × 11 = 3 (3+6) 6 = 396. Tu comprends pourquoi ça marche, comment gérer une somme qui dépasse 9 (57 × 11 = 627) et le piège à éviter. Exercices corrigés à la fin.\n\nNiveau : CM1 – 5e.\n\nVidéo n° 35 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "× 11 en une seconde 🪄 Vidéo 35/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#calculmental",
+   "#astuce",
+   "#magie",
+   "#multiplication"
+  ],
+  "miniature": "× 11 EN 1 SECONDE",
+  "commentaire": "68 × 11 = ? 👇"
+ }
+}

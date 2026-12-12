@@ -1,0 +1,135 @@
+{
+ "numero": 39,
+ "titre": "Problèmes de multiplication : quand multiplier ?",
+ "niveau": "Niveau : CE2 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "Addition ou multiplication ?",
+    "{o}Comment savoir ?"
+   ],
+   "voix": "Dans un problème, comment savoir s'il faut additionner ou multiplier ? Beaucoup d'élèves hésitent. Il existe des indices très clairs pour ne plus jamais te tromper.",
+   "image": "🤔",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu reconnaîtras un problème",
+    "{v}de multiplication"
+   ],
+   "voix": "À la fin de cette vidéo, tu reconnaîtras un problème de multiplication au premier coup d'œil.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "{b}plusieurs fois la même quantité",
+    "8 cahiers à {b}3 €",
+    "{v}8 × 3 = 24 €"
+   ],
+   "voix": "Premier indice : on répète plusieurs fois la même quantité. Huit cahiers qui coûtent chacun trois euros : huit fois trois, vingt-quatre euros.",
+   "image": "📦",
+   "chapitre": "Indice 1 : la même quantité"
+  },
+  {
+   "ecran": [
+    "les mots : {o}chaque · chacun",
+    "{o}par · le prix d'un",
+    "{o}le double · le triple"
+   ],
+   "voix": "Deuxième indice : les mots-clés. Chaque, chacun, par paquet, par personne, le prix d'un, le double, le triple. Ils annoncent souvent une multiplication.",
+   "image": "🔑",
+   "chapitre": "Indice 2 : par, chaque"
+  },
+  {
+   "ecran": [
+    "{b}des rangées et des colonnes",
+    "12 rangées de 18 sièges",
+    "→ une multiplication !"
+   ],
+   "voix": "Troisième indice : des rangées et des colonnes, comme dans une salle de cinéma ou un carrelage. Le nombre total se calcule par une multiplication.",
+   "image": "🪑",
+   "chapitre": "Indice 3 : rangées"
+  },
+  {
+   "ecran": [
+    "4 bus de {b}52 places",
+    "{v}4 × 52 = 208 places",
+    "« Il y a 208 places. »"
+   ],
+   "voix": "Exemple : une école loue quatre bus de cinquante-deux places. Combien de places en tout ? Quatre fois cinquante-deux, deux cent huit. Il y a deux cent huit places.",
+   "image": "🚌",
+   "chapitre": "Exemple complet"
+  },
+  {
+   "ecran": [
+    "Léa a 6 €. Tom a {o}3 € de plus{/}.",
+    "{r}6 × 3  ✗",
+    "{v}6 + 3 = 9 €"
+   ],
+   "voix": "Le piège : certains mots ressemblent à de la multiplication sans en être. Léa a six euros, Tom a trois euros de plus. On additionne : neuf euros. Mais si Tom avait trois fois plus, on multiplierait : dix-huit euros.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "« {b}de plus{/} » → +",
+    "« {b}fois plus{/} » → ×"
+   ],
+   "voix": "Retiens la différence : de plus, c'est une addition. Fois plus, c'est une multiplication. Un seul petit mot change tout !",
+   "image": "⚖️",
+   "chapitre": "De plus ou fois plus ?"
+  },
+  {
+   "ecran": [
+    "Un cinéma a {b}12 rangées",
+    "de {b}18 sièges{/}.",
+    "{o}Combien de sièges ?",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Un cinéma a douze rangées de dix-huit sièges. Combien y a-t-il de sièges en tout ? Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "12 × 18 = 120 + 96",
+    "{v}= 216 sièges"
+   ],
+   "voix": "Correction : douze fois dix-huit. Dix fois dix-huit, cent quatre-vingts, plus deux fois dix-huit, trente-six : deux cent seize sièges.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "même quantité répétée",
+    "chaque · par · fois plus → ×",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : une même quantité répétée, des rangées, ou les mots chaque, par et fois plus, c'est une multiplication. Prochaine vidéo : estimer l'ordre de grandeur d'un produit. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Quand faut-il multiplier ?",
+   "Addition ou multiplication ? Les indices",
+   "De plus ou fois plus : le piège"
+  ],
+  "description": "Comment savoir s'il faut multiplier dans un problème ? Trois indices : une même quantité répétée, les mots-clés (chaque, par, le double, fois plus) et les rangées. Tu découvres aussi le piège « de plus » / « fois plus ». Exercice corrigé à la fin.\n\nNiveau : CE2 – 6e.\n\nVidéo n° 39 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "Addition ou multiplication ? 🤔 Vidéo 39/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#primaire",
+   "#6eme",
+   "#probleme",
+   "#multiplication"
+  ],
+  "miniature": "+ OU × ?",
+  "commentaire": "12 rangées de 18 sièges : combien ? 👇"
+ }
+}

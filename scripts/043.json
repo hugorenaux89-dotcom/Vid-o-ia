@@ -1,0 +1,137 @@
+{
+ "numero": 43,
+ "titre": "Poser une division euclidienne à un chiffre",
+ "niveau": "Niveau : CM1 – 6e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}735 ÷ 3 = ?",
+    "la méthode de la potence"
+   ],
+   "voix": "Sept cent trente-cinq divisé par trois. Pour le calculer, on utilise la potence, une méthode qui fait peur à beaucoup d'élèves. Je te la montre pas à pas, et tu verras qu'elle est simple.",
+   "image": "✍️",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu poseras une division",
+    "{v}par un nombre à 1 chiffre"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras poser une division par un nombre à un chiffre.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "dividende {b}à gauche",
+    "diviseur {b}à droite, en haut",
+    "quotient {b}sous le diviseur"
+   ],
+   "voix": "La potence : le dividende à gauche, le diviseur à droite en haut, et on écrit le quotient en dessous du diviseur. On avance de gauche à droite, chiffre par chiffre.",
+   "image": "📐",
+   "chapitre": "La potence"
+  },
+  {
+   "ecran": [
+    "{b}7{/} ÷ 3 → {v}2",
+    "2 × 3 = 6",
+    "7 − 6 = {o}1"
+   ],
+   "voix": "Étape un : on prend le premier chiffre, sept. En sept, combien de fois trois ? Deux fois, car deux fois trois égale six. On écrit deux au quotient. Sept moins six, il reste un.",
+   "image": "1️⃣",
+   "chapitre": "Étape 1"
+  },
+  {
+   "ecran": [
+    "on abaisse le 3 → {b}13",
+    "13 ÷ 3 → {v}4",
+    "13 − 12 = {o}1"
+   ],
+   "voix": "Étape deux : on abaisse le chiffre suivant, trois, à côté du un. Ça fait treize. En treize, combien de fois trois ? Quatre fois, douze. On écrit quatre. Treize moins douze, un.",
+   "image": "2️⃣",
+   "chapitre": "Étape 2"
+  },
+  {
+   "ecran": [
+    "on abaisse le 5 → {b}15",
+    "15 ÷ 3 → {v}5",
+    "15 − 15 = {o}0"
+   ],
+   "voix": "Étape trois : on abaisse le cinq. Ça fait quinze. En quinze, combien de fois trois ? Cinq fois, exactement. On écrit cinq. Le reste est zéro.",
+   "image": "3️⃣",
+   "chapitre": "Étape 3"
+  },
+  {
+   "ecran": [
+    "{v}735 ÷ 3 = 245",
+    "reste 0",
+    "vérif : 245 × 3 = 735 ✓"
+   ],
+   "voix": "Résultat : sept cent trente-cinq divisé par trois égale deux cent quarante-cinq, et le reste est zéro. Vérification : deux cent quarante-cinq fois trois, sept cent trente-cinq.",
+   "image": "🏁",
+   "chapitre": "Résultat"
+  },
+  {
+   "ecran": [
+    "{o}624 ÷ 3{/} : 6 ÷ 3 = 2",
+    "{r}2 ÷ 3 : impossible → on écrit 0 !",
+    "24 ÷ 3 = 8 → {v}208"
+   ],
+   "voix": "Le piège : quand le chiffre abaissé est trop petit. Six cent vingt-quatre divisé par trois. Six divisé par trois, deux. Puis deux divisé par trois : impossible ! On écrit zéro au quotient, et on abaisse le chiffre suivant : vingt-quatre divisé par trois, huit. Résultat : deux cent huit, et pas vingt-huit !",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi !",
+    "{o}852 ÷ 6",
+    "Mets pause !"
+   ],
+   "voix": "À toi. Pose huit cent cinquante-deux divisé par six. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "8 ÷ 6 → 1, reste 2",
+    "25 ÷ 6 → 4, reste 1",
+    "12 ÷ 6 → 2, reste 0",
+    "{v}852 ÷ 6 = 142"
+   ],
+   "voix": "Correction. Huit divisé par six, un, reste deux. On abaisse le cinq : vingt-cinq divisé par six, quatre, reste un. On abaisse le deux : douze divisé par six, deux, reste zéro. Résultat : cent quarante-deux.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "combien de fois ? · multiplie",
+    "soustrais · abaisse",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens les quatre gestes : combien de fois, multiplie, soustrais, abaisse. Et si c'est impossible, écris zéro. Prochaine vidéo : poser une division par un nombre à deux chiffres. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Poser une division : la potence",
+   "735 ÷ 3 pas à pas",
+   "La division posée sans peur"
+  ],
+  "description": "Comment poser une division par un nombre à un chiffre ? La potence pas à pas : combien de fois, multiplie, soustrais, abaisse. Exemple détaillé (735 ÷ 3), vérification par la multiplication et le piège du zéro oublié au quotient (624 ÷ 3 = 208). Exercice corrigé à la fin.\n\nNiveau : CM1 – 6e.\n\nVidéo n° 43 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "La potence sans peur ✍️ Vidéo 43/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#CM1",
+   "#6eme",
+   "#division",
+   "#methode"
+  ],
+  "miniature": "LA POTENCE",
+  "commentaire": "Combien font 852 ÷ 6 ? 👇"
+ }
+}

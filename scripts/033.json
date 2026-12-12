@@ -1,0 +1,135 @@
+{
+ "numero": 33,
+ "titre": "Multiplier de tête : décomposer les nombres",
+ "niveau": "Niveau : CM1 – 5e",
+ "scenes": [
+  {
+   "ecran": [
+    "{o}36 × 7",
+    "de tête en 5 secondes ?"
+   ],
+   "voix": "Trente-six fois sept, de tête, en cinq secondes. Impossible ? Pas si tu découpes le nombre en morceaux faciles.",
+   "image": "🧠",
+   "chapitre": "Le défi"
+  },
+  {
+   "ecran": [
+    "À la fin de la vidéo :",
+    "{v}tu multiplieras de tête",
+    "{v}des nombres à 2 chiffres"
+   ],
+   "voix": "À la fin de cette vidéo, tu sauras multiplier de tête des nombres à deux chiffres grâce à la décomposition.",
+   "image": "🎯"
+  },
+  {
+   "ecran": [
+    "Décomposer =",
+    "{b}casser le nombre",
+    "en dizaines + unités"
+   ],
+   "voix": "L'idée : décomposer, c'est casser un nombre en morceaux plus simples. Trente-six, c'est trente plus six. Et multiplier trente ou six, c'est facile.",
+   "image": "✂️",
+   "chapitre": "L'idée"
+  },
+  {
+   "ecran": [
+    "36 × 7",
+    "= {b}30 × 7{/} + {b}6 × 7",
+    "= 210 + 42 = {v}252"
+   ],
+   "voix": "Trente-six fois sept, c'est trente fois sept, plus six fois sept. Trente fois sept, deux cent dix. Six fois sept, quarante-deux. Total : deux cent cinquante-deux.",
+   "image": "🔍",
+   "chapitre": "Exemple"
+  },
+  {
+   "ecran": [
+    "23 × 4",
+    "= 80 + 12",
+    "{v}= 92"
+   ],
+   "voix": "Un autre : vingt-trois fois quatre. Vingt fois quatre, quatre-vingts. Trois fois quatre, douze. Total : quatre-vingt-douze.",
+   "image": "⚡"
+  },
+  {
+   "ecran": [
+    "48 × 12",
+    "= {b}48 × 10{/} + {b}48 × 2",
+    "= 480 + 96 = {v}576"
+   ],
+   "voix": "Plus fort : quarante-huit fois douze. On décompose douze en dix plus deux. Quarante-huit fois dix, quatre cent quatre-vingts. Quarante-huit fois deux, quatre-vingt-seize. Total : cinq cent soixante-seize.",
+   "image": "🚀",
+   "chapitre": "Plus fort"
+  },
+  {
+   "ecran": [
+    "Décompose le nombre",
+    "{v}le plus facile à couper",
+    "12 = 10 + 2 ✓"
+   ],
+   "voix": "Astuce : décompose le nombre qui se coupe le plus facilement. Pour quarante-huit fois douze, couper douze en dix plus deux est bien plus simple que de couper quarante-huit.",
+   "image": "🎯",
+   "chapitre": "Choisir le bon morceau"
+  },
+  {
+   "ecran": [
+    "{r}36 × 7 = 30 × 7 + 6  ✗",
+    "{r}= 216",
+    "{v}chaque morceau est multiplié !"
+   ],
+   "voix": "Le piège : oublier de multiplier le deuxième morceau. Trente fois sept plus six, ça donne deux cent seize, ce qui est faux. Chaque morceau doit être multiplié par sept.",
+   "image": "⚠️",
+   "chapitre": "Le piège"
+  },
+  {
+   "ecran": [
+    "À toi, de tête !",
+    "{o}a) 53 × 6",
+    "{o}b) 27 × 8",
+    "Mets pause !"
+   ],
+   "voix": "À toi. De tête : cinquante-trois fois six, puis vingt-sept fois huit. Mets pause.",
+   "image": "✏️",
+   "chapitre": "À toi de jouer"
+  },
+  {
+   "ecran": [
+    "{v}a) 300 + 18 = 318",
+    "{v}b) 160 + 56 = 216"
+   ],
+   "voix": "Correction. Cinquante fois six, trois cents, plus trois fois six, dix-huit : trois cent dix-huit. Vingt fois huit, cent soixante, plus sept fois huit, cinquante-six : deux cent seize.",
+   "image": "✅",
+   "chapitre": "Correction"
+  },
+  {
+   "ecran": [
+    "casse en dizaines + unités",
+    "multiplie chaque morceau · additionne",
+    "{v}Abonne-toi + like",
+    "{o}pour voir la suite !"
+   ],
+   "voix": "Retiens : casse le nombre en dizaines et unités, multiplie chaque morceau, puis additionne. Prochaine vidéo : multiplier par cinq, vingt-cinq et cinquante de tête. Abonne-toi et like pour voir les prochaines vidéos !",
+   "image": "👍🔔",
+   "chapitre": "Récap"
+  }
+ ],
+ "publication": {
+  "titres": [
+   "Multiplier de tête : la décomposition",
+   "36 × 7 en 5 secondes",
+   "Calcul mental : multiplier vite"
+  ],
+  "description": "Multiplier de tête des nombres à deux chiffres ? On décompose ! 36 × 7 = 30 × 7 + 6 × 7 = 210 + 42 = 252. Dans cette vidéo : la méthode, des exemples de plus en plus durs (48 × 12), comment choisir le nombre à couper et le piège du morceau oublié. Exercices corrigés à la fin.\n\nNiveau : CM1 – 5e.\n\nVidéo n° 33 d'une série de 500 vidéos pour réviser toutes les maths, du calcul de base jusqu'au bac.",
+  "tiktok": "36 × 7 de tête en 5 secondes 🧠 Vidéo 33/500",
+  "hashtags": [
+   "#maths",
+   "#cours",
+   "#revisions",
+   "#calculmental",
+   "#CM1",
+   "#multiplication",
+   "#astuce"
+  ],
+  "miniature": "36 × 7 DE TÊTE",
+  "commentaire": "53 × 6 et 27 × 8 : ton score ? 👇"
+ }
+}
