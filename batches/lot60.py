@@ -10,7 +10,7 @@ qcm("far_west_qcm", "FAR WEST", "🤠", ["🤠", "🐎", "🌵", "⭐", "🏜️
     ("🦬", "Quel grand animal à bosse vivait en immenses troupeaux dans les plaines ?", ["Le bison", "Le chameau", "L'éléphant", "Le rhinocéros"], 0, "Bison", "C'est le bison !", ""),
     ("🚂", "Quelle invention a permis de traverser l'Amérique d'est en ouest en quelques jours ?", ["Le chemin de fer", "L'avion", "La voiture", "La fusée"], 0, "Chemin de fer", "Le chemin de fer !", ""),
     ("🌵", "Quelle plante piquante est le symbole des déserts du Far West ?", ["Le cactus", "La rose", "Le sapin", "Le bambou"], 0, "Cactus", "Le cactus !", ""),
-    ("👢", "Que portent les cow-boys aux talons de leurs bottes pour faire avancer le cheval ?", ["Des éperons", "Des clochettes", "Des roulettes", "Des clous"], 0, "Éperons", "Des éperons !", ""),
+    ("👢", "Que portent les cow-boys aux talons de leurs bottes pour faire avancer le cheval ?", ["Des éperons", "Des clochettes", "Des roulettes", "Des clous"], 0, "Éperons", "Ce sont des éperons, pour guider le cheval !", ""),
     ("🐄", "Quel était le travail principal des cow-boys ?", ["Garder et déplacer les troupeaux de vaches", "Construire des maisons", "Pêcher en mer", "Cultiver le riz"], 0, "Garder les vaches", "Garder les troupeaux de vaches !", ""),
     ("🌾", "Comment appelle-t-on les boules d'herbes sèches qui roulent dans le désert ?", ["Les virevoltants", "Les pelotes", "Les foins", "Les buissons volants"], 0, "Virevoltants", "Ce sont les virevoltants !", ""),
 ])
