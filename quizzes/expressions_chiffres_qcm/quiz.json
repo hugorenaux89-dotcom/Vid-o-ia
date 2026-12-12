@@ -158,20 +158,20 @@
   {
    "media": {
     "type": "choices",
-    "emoji": "✂️",
-    "prompt": "Quelqu'un de très pointilleux coupe les cheveux en...",
+    "emoji": "💪",
+    "prompt": "Quand on fait tout son possible pour aider, on se met en...",
     "options": [
      "Quatre",
      "Deux",
      "Dix",
-     "Mille"
+     "Cent"
     ],
     "answer": 0
    },
    "short": "Quatre",
    "big": "A. QUATRE",
-   "voice_q": "Quelqu'un de très pointilleux coupe les cheveux en...",
-   "voice_r": "Couper les cheveux en quatre !",
+   "voice_q": "Quand on fait tout son possible pour aider, on se met en...",
+   "voice_r": "On se met en quatre !",
    "source": "",
    "level": "DIFFICILE"
   },

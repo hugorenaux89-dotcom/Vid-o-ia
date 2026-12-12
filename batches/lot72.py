@@ -52,7 +52,7 @@ qcm("expressions_chiffres_qcm", "EXPRESSIONS", "🔢", ["🔢", "💬", "🇫�
     ("🚶", "Quand on attend en marchant nerveusement, on fait les... pas.", ["Cent", "Dix", "Mille", "Deux"], 0, "Cent", "Les cent pas !", ""),
     ("🍴", "Quand on mange énormément, on mange comme...", ["Quatre", "Deux", "Dix", "Cent"], 0, "Quatre", "Comme quatre !", ""),
     ("🤔", "Quand on hésite beaucoup, on ne va pas par... chemins.", ["Quatre", "Trois", "Deux", "Cent"], 0, "Quatre", "Par quatre chemins !", ""),
-    ("✂️", "Quelqu'un de très pointilleux coupe les cheveux en...", ["Quatre", "Deux", "Dix", "Mille"], 0, "Quatre", "Couper les cheveux en quatre !", ""),
+    ("💪", "Quand on fait tout son possible pour aider, on se met en...", ["Quatre", "Deux", "Dix", "Cent"], 0, "Quatre", "On se met en quatre !", ""),
     ("🐈", "Quand il n'y a presque personne, il n'y a pas... chats.", ["Trois", "Dix", "Cent", "Deux"], 0, "Trois", "Pas trois chats !", ""),
     ("⚡", "Quand on va très vite, on fait quelque chose en... temps, trois mouvements.", ["Deux", "Quatre", "Dix", "Cinq"], 0, "Deux", "En deux temps, trois mouvements !", ""),
 ])
