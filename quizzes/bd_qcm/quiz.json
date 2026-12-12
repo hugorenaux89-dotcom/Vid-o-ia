@@ -1,0 +1,221 @@
+{
+ "title": "BANDE DESSINÉE",
+ "logo": "💬",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "💬",
+   "📚",
+   "✏️",
+   "🦸",
+   "💥"
+  ]
+ },
+ "accroche_screen": "QUE SAIS-TU\nDE LA BD ?",
+ "accroche_voice": "Dix questions sur la bande dessinée. Ouvre grand tes bulles !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✏️",
+    "prompt": "Qui a créé Tintin ?",
+    "options": [
+     "Hergé",
+     "Goscinny",
+     "Franquin",
+     "Morris"
+    ],
+    "answer": 0
+   },
+   "short": "Hergé",
+   "big": "A. HERGÉ",
+   "voice_q": "Qui a créé Tintin ?",
+   "voice_r": "C'est Hergé ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐶",
+    "prompt": "Comment s'appelle le chien de Tintin ?",
+    "options": [
+     "Milou",
+     "Idéfix",
+     "Rantanplan",
+     "Bill"
+    ],
+    "answer": 0
+   },
+   "short": "Milou",
+   "big": "A. MILOU",
+   "voice_q": "Comment s'appelle le chien de Tintin ?",
+   "voice_r": "C'est Milou !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐕",
+    "prompt": "Comment s'appelle le petit chien d'Obélix ?",
+    "options": [
+     "Idéfix",
+     "Milou",
+     "Pif",
+     "Snoopy"
+    ],
+    "answer": 0
+   },
+   "short": "Idéfix",
+   "big": "A. IDÉFIX",
+   "voice_q": "Comment s'appelle le petit chien d'Obélix ?",
+   "voice_r": "C'est Idéfix ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤠",
+    "prompt": "Quel cow-boy tire plus vite que son ombre ?",
+    "options": [
+     "Lucky Luke",
+     "Buffalo Bill",
+     "Billy the Kid",
+     "Calamity Jane"
+    ],
+    "answer": 0
+   },
+   "short": "Lucky Luke",
+   "big": "A. LUCKY LUKE",
+   "voice_q": "Quel cow-boy tire plus vite que son ombre ?",
+   "voice_r": "C'est Lucky Luke !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐈",
+    "prompt": "Quel gaffeur célèbre a un chat et une mouette ?",
+    "options": [
+     "Gaston Lagaffe",
+     "Spirou",
+     "Achille Talon",
+     "Boule"
+    ],
+    "answer": 0
+   },
+   "short": "Gaston Lagaffe",
+   "big": "A. GASTON LAGAFFE",
+   "voice_q": "Quel gaffeur célèbre a un chat et une mouette ?",
+   "voice_r": "C'est Gaston Lagaffe !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍄",
+    "prompt": "Dans quelles maisons vivent les Schtroumpfs ?",
+    "options": [
+     "Des champignons",
+     "Des arbres",
+     "Des citrouilles",
+     "Des fleurs"
+    ],
+    "answer": 0
+   },
+   "short": "Champignons",
+   "big": "A. DES CHAMPIGNONS",
+   "voice_q": "Dans quelles maisons vivent les Schtroumpfs ?",
+   "voice_r": "Dans des champignons ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💬",
+    "prompt": "Comment appelle-t-on l'endroit où parlent les personnages ?",
+    "options": [
+     "Une bulle",
+     "Une case",
+     "Une planche",
+     "Une vignette"
+    ],
+    "answer": 0
+   },
+   "short": "Bulle",
+   "big": "A. UNE BULLE",
+   "voice_q": "Comment appelle-t-on l'endroit où parlent les personnages ?",
+   "voice_r": "C'est une bulle !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "Quel pays est surnommé le pays de la BD ?",
+    "options": [
+     "La Belgique",
+     "Le Japon",
+     "Les États-Unis",
+     "L'Italie"
+    ],
+    "answer": 0
+   },
+   "short": "Belgique",
+   "big": "A. LA BELGIQUE",
+   "voice_q": "Quel pays est surnommé le pays de la BD ?",
+   "voice_r": "C'est la Belgique !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦸",
+    "prompt": "Comment appelle-t-on la BD américaine de super-héros ?",
+    "options": [
+     "Le comics",
+     "Le manga",
+     "Le roman-photo",
+     "Le fanzine"
+    ],
+    "answer": 0
+   },
+   "short": "Comics",
+   "big": "A. LE COMICS",
+   "voice_q": "Comment appelle-t-on la BD américaine de super-héros ?",
+   "voice_r": "C'est le comics !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏆",
+    "prompt": "Dans quelle ville a lieu le grand festival de la BD en France ?",
+    "options": [
+     "Angoulême",
+     "Cannes",
+     "Avignon",
+     "Lyon"
+    ],
+    "answer": 0
+   },
+   "short": "Angoulême",
+   "big": "A. ANGOULÊME",
+   "voice_q": "Dans quelle ville a lieu le grand festival de la BD en France ?",
+   "voice_r": "C'est à Angoulême !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

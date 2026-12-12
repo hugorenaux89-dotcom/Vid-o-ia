@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐌",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐌",
+   "🥬",
+   "🌧️",
+   "🐚",
+   "🍃"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES ESCARGOTS !",
+ "accroche_voice": "Vrai ou faux, spécial escargots. Prends ton temps !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌧️",
+    "text": "Les escargots sortent surtout quand il pleut.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les escargots sortent surtout quand il pleut.",
+   "voice_r": "Vrai ! Ils ont besoin d'humidité !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👀",
+    "text": "Les yeux de l'escargot sont au bout de ses grandes cornes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les yeux de l'escargot sont au bout de ses grandes cornes.",
+   "voice_r": "Vrai ! Il peut même les rentrer !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😴",
+    "text": "Un escargot peut dormir pendant plusieurs mois.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un escargot peut dormir pendant plusieurs mois.",
+   "voice_r": "Vrai ! Il se cache dans sa coquille quand il fait sec ou froid !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐚",
+    "text": "Un escargot peut sortir de sa coquille et vivre sans elle.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Un escargot peut sortir de sa coquille et vivre sans elle.",
+   "voice_r": "Faux ! La coquille fait partie de son corps !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👂",
+    "text": "Les escargots entendent très bien.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les escargots entendent très bien.",
+   "voice_r": "Faux ! Ils n'ont pas d'oreilles, ils sont sourds !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌀",
+    "text": "La plupart des coquilles d'escargot tournent vers la droite.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La plupart des coquilles d'escargot tournent vers la droite.",
+   "voice_r": "Vrai ! Les coquilles tournées à gauche sont très rares !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💧",
+    "text": "L'escargot avance en glissant sur sa bave.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'escargot avance en glissant sur sa bave.",
+   "voice_r": "Vrai ! Ça le protège même sur une lame tranchante !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏎️",
+    "text": "Un escargot avance à environ un mètre par minute.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Un escargot avance à environ un mètre par minute.",
+   "voice_r": "Faux ! C'est bien moins : quelques centimètres par minute !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍽️",
+    "text": "En France, on mange des escargots au beurre persillé.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "En France, on mange des escargots au beurre persillé.",
+   "voice_r": "Vrai ! Surtout en Bourgogne !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧬",
+    "text": "Un escargot est à la fois mâle et femelle.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un escargot est à la fois mâle et femelle.",
+   "voice_r": "Vrai ! On dit qu'il est hermaphrodite !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

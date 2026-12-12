@@ -1,0 +1,221 @@
+{
+ "title": "SPORTS",
+ "logo": "🏟️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏟️",
+   "⚽",
+   "🏀",
+   "🏐",
+   "🏒"
+  ]
+ },
+ "accroche_screen": "COMBIEN\nDE JOUEURS ?",
+ "accroche_voice": "Dix sports, trouve combien de joueurs par équipe sur le terrain. Échauffe-toi !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏈",
+    "prompt": "Combien de joueurs par équipe au football américain, sur le terrain ?",
+    "options": [
+     "11",
+     "9",
+     "13",
+     "15"
+    ],
+    "answer": 0
+   },
+   "short": "11",
+   "big": "A. 11",
+   "voice_q": "Combien de joueurs par équipe au football américain, sur le terrain ?",
+   "voice_r": "Onze joueurs ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤾",
+    "prompt": "Combien de joueurs par équipe au handball, gardien compris ?",
+    "options": [
+     "7",
+     "6",
+     "8",
+     "5"
+    ],
+    "answer": 0
+   },
+   "short": "7",
+   "big": "A. 7",
+   "voice_q": "Combien de joueurs par équipe au handball, gardien compris ?",
+   "voice_r": "Sept joueurs !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏒",
+    "prompt": "Combien de joueurs par équipe au hockey sur glace, sur la glace ?",
+    "options": [
+     "6",
+     "5",
+     "7",
+     "11"
+    ],
+    "answer": 0
+   },
+   "short": "6",
+   "big": "A. 6",
+   "voice_q": "Combien de joueurs par équipe au hockey sur glace, sur la glace ?",
+   "voice_r": "Six joueurs ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚾",
+    "prompt": "Combien de joueurs par équipe au baseball, sur le terrain ?",
+    "options": [
+     "9",
+     "11",
+     "7",
+     "10"
+    ],
+    "answer": 0
+   },
+   "short": "9",
+   "big": "A. 9",
+   "voice_q": "Combien de joueurs par équipe au baseball, sur le terrain ?",
+   "voice_r": "Neuf joueurs !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤽",
+    "prompt": "Combien de joueurs par équipe au water-polo, dans l'eau ?",
+    "options": [
+     "7",
+     "6",
+     "5",
+     "9"
+    ],
+    "answer": 0
+   },
+   "short": "7",
+   "big": "A. 7",
+   "voice_q": "Combien de joueurs par équipe au water-polo, dans l'eau ?",
+   "voice_r": "Sept joueurs !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏏",
+    "prompt": "Combien de joueurs par équipe au cricket ?",
+    "options": [
+     "11",
+     "9",
+     "13",
+     "15"
+    ],
+    "answer": 0
+   },
+   "short": "11",
+   "big": "A. 11",
+   "voice_q": "Combien de joueurs par équipe au cricket ?",
+   "voice_r": "Onze joueurs ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏉",
+    "prompt": "Combien de joueurs par équipe au rugby à sept ?",
+    "options": [
+     "7",
+     "13",
+     "15",
+     "5"
+    ],
+    "answer": 0
+   },
+   "short": "7",
+   "big": "A. 7",
+   "voice_q": "Combien de joueurs par équipe au rugby à sept ?",
+   "voice_r": "Sept, comme son nom l'indique !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏑",
+    "prompt": "Combien de joueurs par équipe au hockey sur gazon ?",
+    "options": [
+     "11",
+     "6",
+     "9",
+     "7"
+    ],
+    "answer": 0
+   },
+   "short": "11",
+   "big": "A. 11",
+   "voice_q": "Combien de joueurs par équipe au hockey sur gazon ?",
+   "voice_r": "Onze joueurs !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥏",
+    "prompt": "Combien de joueurs par équipe à l'ultimate, avec un frisbee ?",
+    "options": [
+     "7",
+     "5",
+     "11",
+     "4"
+    ],
+    "answer": 0
+   },
+   "short": "7",
+   "big": "A. 7",
+   "voice_q": "Combien de joueurs par équipe à l'ultimate, avec un frisbee ?",
+   "voice_r": "Sept joueurs !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏐",
+    "prompt": "Combien de joueurs par équipe au beach-volley ?",
+    "options": [
+     "2",
+     "4",
+     "6",
+     "3"
+    ],
+    "answer": 0
+   },
+   "short": "2",
+   "big": "A. 2",
+   "voice_q": "Combien de joueurs par équipe au beach-volley ?",
+   "voice_r": "Seulement deux joueurs !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

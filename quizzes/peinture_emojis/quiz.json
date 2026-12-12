@@ -1,0 +1,137 @@
+{
+ "title": "PEINTURE",
+ "logo": "🎨",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎨",
+   "🖌️",
+   "🖼️",
+   "✏️",
+   "🌈"
+  ]
+ },
+ "accroche_screen": "10 OBJETS\nDU PEINTRE !",
+ "accroche_voice": "Dix objets de l'atelier du peintre cachés dans les émojis. À tes pinceaux !",
+ "default_qtext": "QUOI ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🖌️🎨💧"
+   },
+   "short": "Pinceau",
+   "big": "LE\nPINCEAU",
+   "voice_r": "C'est le pinceau ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎨🟡🔴"
+   },
+   "short": "Palette",
+   "big": "LA\nPALETTE",
+   "voice_r": "C'est la palette !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🖼️🔺🦵"
+   },
+   "short": "Chevalet",
+   "big": "LE\nCHEVALET",
+   "voice_r": "C'est le chevalet ! Bien joué !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⬜🖼️🧵"
+   },
+   "short": "Toile",
+   "big": "LA TOILE",
+   "voice_r": "C'est la toile !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧪🎨🔵"
+   },
+   "short": "Tube de",
+   "big": "LE TUBE\nDE PEINTURE",
+   "voice_r": "C'est le tube de peinture !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💧🎨🌸"
+   },
+   "short": "Aquarelle",
+   "big": "L'AQUARELLE",
+   "voice_r": "C'est l'aquarelle ! Bravo !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⚫🪵✏️"
+   },
+   "short": "Fusain",
+   "big": "LE FUSAIN",
+   "voice_r": "C'est le fusain !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🖼️🟫✨"
+   },
+   "short": "Cadre",
+   "big": "LE CADRE",
+   "voice_r": "C'est le cadre doré !",
+   "voice_q": "On enchaîne !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧑‍🎨🧥🎨"
+   },
+   "short": "Blouse",
+   "big": "LA BLOUSE\nDU PEINTRE",
+   "voice_r": "C'est la blouse du peintre !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🫙💧🖌️"
+   },
+   "short": "Pot d'eau",
+   "big": "LE POT\nD'EAU",
+   "voice_r": "C'est le pot d'eau pour rincer !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
