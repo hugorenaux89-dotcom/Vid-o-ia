@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🦀",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦀",
+   "🦞",
+   "🦐",
+   "🌊",
+   "🐚"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES CRUSTACÉS !",
+ "accroche_voice": "Vrai ou faux, spécial crustacés. Attention aux pinces !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦞",
+    "text": "Le homard vivant est bleu ou brun, pas rouge.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le homard vivant est bleu ou brun, pas rouge.",
+   "voice_r": "Vrai ! Il ne devient rouge qu'en cuisant !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐚",
+    "text": "Le bernard-l'ermite vit dans une coquille vide qu'il change en grandissant.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le bernard-l'ermite vit dans une coquille vide qu'il change en grandissant.",
+   "voice_r": "Vrai ! Il déménage quand il est à l'étroit !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦀",
+    "text": "Le crabe peut faire repousser une pince perdue.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le crabe peut faire repousser une pince perdue.",
+   "voice_r": "Vrai ! Elle repousse après plusieurs mues !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦐",
+    "text": "Les crevettes ont le cœur dans la tête.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les crevettes ont le cœur dans la tête.",
+   "voice_r": "Vrai ! Leur cœur se trouve juste derrière la tête !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦴",
+    "text": "Les crustacés ont un squelette à l'intérieur du corps, comme nous.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les crustacés ont un squelette à l'intérieur du corps, comme nous.",
+   "voice_r": "Faux ! Leur squelette est une carapace à l'extérieur !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏔️",
+    "text": "Le crabe-araignée géant du Japon peut mesurer près de quatre mètres pattes écartées.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le crabe-araignée géant du Japon peut mesurer près de quatre mètres pattes écartées.",
+   "voice_r": "Vrai ! C'est le plus grand crustacé du monde !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌊",
+    "text": "Tous les crustacés vivent dans la mer.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Tous les crustacés vivent dans la mer.",
+   "voice_r": "Faux ! Les écrevisses vivent en eau douce, et les cloportes sur terre !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👂",
+    "text": "Les crevettes peuvent faire du bruit en claquant leur pince.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les crevettes peuvent faire du bruit en claquant leur pince.",
+   "voice_r": "Vrai ! La crevette pistolet fait un bruit très fort !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⏳",
+    "text": "Un homard peut vivre plus de cinquante ans.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un homard peut vivre plus de cinquante ans.",
+   "voice_r": "Vrai ! Certains seraient même centenaires !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐛",
+    "text": "Le cloporte du jardin est un insecte.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le cloporte du jardin est un insecte.",
+   "voice_r": "Faux ! C'est un crustacé terrestre !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

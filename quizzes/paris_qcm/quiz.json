@@ -1,0 +1,221 @@
+{
+ "title": "PARIS",
+ "logo": "🗼",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🗼",
+   "🥐",
+   "🎨",
+   "🚇",
+   "⛪"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR PARIS !",
+ "accroche_voice": "Dix questions sur Paris. Bonjour la capitale, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛪",
+    "prompt": "Quelle basilique blanche domine Paris au sommet de Montmartre ?",
+    "options": [
+     "Le Sacré-Cœur",
+     "Notre-Dame",
+     "La Madeleine",
+     "Saint-Sulpice"
+    ],
+    "answer": 0
+   },
+   "short": "Sacré-Cœur",
+   "big": "A. LE SACRÉ-CŒUR",
+   "voice_q": "Quelle basilique blanche domine Paris au sommet de Montmartre ?",
+   "voice_r": "Le Sacré-Cœur ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏛️",
+    "prompt": "Quel monument se dresse en haut de l'avenue des Champs-Élysées ?",
+    "options": [
+     "L'Arc de Triomphe",
+     "La tour Eiffel",
+     "Le Louvre",
+     "L'Opéra"
+    ],
+    "answer": 0
+   },
+   "short": "Arc de",
+   "big": "A. L'ARC DE TRIOMPHE",
+   "voice_q": "Quel monument se dresse en haut de l'avenue des Champs-Élysées ?",
+   "voice_r": "L'Arc de Triomphe !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔢",
+    "prompt": "Combien Paris compte-t-il d'arrondissements ?",
+    "options": [
+     "Vingt",
+     "Dix",
+     "Douze",
+     "Trente"
+    ],
+    "answer": 0
+   },
+   "short": "Vingt",
+   "big": "A. VINGT",
+   "voice_q": "Combien Paris compte-t-il d'arrondissements ?",
+   "voice_r": "Vingt arrondissements ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎨",
+    "prompt": "Quel quartier perché de Paris est célèbre pour ses peintres et la place du Tertre ?",
+    "options": [
+     "Montmartre",
+     "La Défense",
+     "Bercy",
+     "Belleville"
+    ],
+    "answer": 0
+   },
+   "short": "Montmartre",
+   "big": "A. MONTMARTRE",
+   "voice_q": "Quel quartier perché de Paris est célèbre pour ses peintres et la place du Tertre ?",
+   "voice_r": "Montmartre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💀",
+    "prompt": "Comment s'appellent les galeries souterraines de Paris remplies d'ossements ?",
+    "options": [
+     "Les catacombes",
+     "Les égouts",
+     "Les caves",
+     "Les grottes"
+    ],
+    "answer": 0
+   },
+   "short": "Catacombes",
+   "big": "A. LES CATACOMBES",
+   "voice_q": "Comment s'appellent les galeries souterraines de Paris remplies d'ossements ?",
+   "voice_r": "Les catacombes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏢",
+    "prompt": "Quel quartier d'affaires plein de gratte-ciel se trouve à l'ouest de Paris ?",
+    "options": [
+     "La Défense",
+     "Le Marais",
+     "Montparnasse",
+     "Pigalle"
+    ],
+    "answer": 0
+   },
+   "short": "La Défense",
+   "big": "A. LA DÉFENSE",
+   "voice_q": "Quel quartier d'affaires plein de gratte-ciel se trouve à l'ouest de Paris ?",
+   "voice_r": "La Défense ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪖",
+    "prompt": "Quel monument au dôme doré abrite le tombeau de Napoléon ?",
+    "options": [
+     "Les Invalides",
+     "Le Panthéon",
+     "Le Sacré-Cœur",
+     "La Sainte-Chapelle"
+    ],
+    "answer": 0
+   },
+   "short": "Invalides",
+   "big": "A. LES INVALIDES",
+   "voice_q": "Quel monument au dôme doré abrite le tombeau de Napoléon ?",
+   "voice_r": "Les Invalides !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏗️",
+    "prompt": "Quel musée moderne a ses tuyaux colorés à l'extérieur ?",
+    "options": [
+     "Le Centre Pompidou",
+     "Le musée d'Orsay",
+     "Le Grand Palais",
+     "Le Louvre"
+    ],
+    "answer": 0
+   },
+   "short": "Pompidou",
+   "big": "A. LE CENTRE POMPIDOU",
+   "voice_q": "Quel musée moderne a ses tuyaux colorés à l'extérieur ?",
+   "voice_r": "Le Centre Pompidou !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚂",
+    "prompt": "Le musée d'Orsay est installé dans une ancienne...",
+    "options": [
+     "Gare",
+     "Usine",
+     "Prison",
+     "École"
+    ],
+    "answer": 0
+   },
+   "short": "Gare",
+   "big": "A. GARE",
+   "voice_q": "Le musée d'Orsay est installé dans une ancienne...",
+   "voice_r": "Une ancienne gare !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌳",
+    "prompt": "Quel grand jardin se trouve à côté du Louvre ?",
+    "options": [
+     "Le jardin des Tuileries",
+     "Le bois de Boulogne",
+     "Le parc Monceau",
+     "Les Buttes-Chaumont"
+    ],
+    "answer": 0
+   },
+   "short": "Tuileries",
+   "big": "A. LE JARDIN DES TUILERIES",
+   "voice_q": "Quel grand jardin se trouve à côté du Louvre ?",
+   "voice_r": "Le jardin des Tuileries !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

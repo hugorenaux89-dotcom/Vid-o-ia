@@ -1,0 +1,221 @@
+{
+ "title": "PAYS-BAS",
+ "logo": "🇳🇱",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇳🇱",
+   "🚲",
+   "🌷",
+   "🧀",
+   "🧡"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES PAYS-BAS !",
+ "accroche_voice": "Dix questions sur les Pays-Bas. Hup, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧡",
+    "prompt": "Quelle couleur portent les supporters néerlandais ?",
+    "options": [
+     "L'orange",
+     "Le vert",
+     "Le violet",
+     "Le marron"
+    ],
+    "answer": 0
+   },
+   "short": "Orange",
+   "big": "A. L'ORANGE",
+   "voice_q": "Quelle couleur portent les supporters néerlandais ?",
+   "voice_r": "L'orange ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧀",
+    "prompt": "Quel fromage néerlandais rond est souvent couvert de cire rouge ?",
+    "options": [
+     "L'édam",
+     "Le roquefort",
+     "Le comté",
+     "La feta"
+    ],
+    "answer": 0
+   },
+   "short": "Édam",
+   "big": "A. L'ÉDAM",
+   "voice_q": "Quel fromage néerlandais rond est souvent couvert de cire rouge ?",
+   "voice_r": "C'est l'édam !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Comment les Néerlandais protègent-ils leurs terres de la mer ?",
+    "options": [
+     "Avec des digues",
+     "Avec des murs de sable",
+     "Avec des bateaux",
+     "Avec des filets"
+    ],
+    "answer": 0
+   },
+   "short": "Digues",
+   "big": "A. AVEC DES DIGUES",
+   "voice_q": "Comment les Néerlandais protègent-ils leurs terres de la mer ?",
+   "voice_r": "Avec des digues ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📉",
+    "prompt": "Quelle particularité a une grande partie des Pays-Bas ?",
+    "options": [
+     "Elle est sous le niveau de la mer",
+     "Elle est en haute montagne",
+     "Elle est désertique",
+     "Elle est volcanique"
+    ],
+    "answer": 0
+   },
+   "short": "Sous la mer",
+   "big": "A. ELLE EST SOUS LE NIVEAU DE LA MER",
+   "voice_q": "Quelle particularité a une grande partie des Pays-Bas ?",
+   "voice_r": "Elle est sous le niveau de la mer !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧇",
+    "prompt": "Quelle fine gaufre fourrée au caramel vient des Pays-Bas ?",
+    "options": [
+     "Le stroopwafel",
+     "Le waffle de Liège",
+     "La crêpe",
+     "Le cookie"
+    ],
+    "answer": 0
+   },
+   "short": "Stroopwafel",
+   "big": "A. LE STROOPWAFEL",
+   "voice_q": "Quelle fine gaufre fourrée au caramel vient des Pays-Bas ?",
+   "voice_r": "C'est le stroopwafel !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👟",
+    "prompt": "Quelles chaussures en bois sont un symbole des Pays-Bas ?",
+    "options": [
+     "Les sabots",
+     "Les tongs",
+     "Les babouches",
+     "Les bottes"
+    ],
+    "answer": 0
+   },
+   "short": "Sabots",
+   "big": "A. LES SABOTS",
+   "voice_q": "Quelles chaussures en bois sont un symbole des Pays-Bas ?",
+   "voice_r": "Les sabots ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛶",
+    "prompt": "Quelle ville néerlandaise est célèbre pour ses nombreux canaux et ses maisons étroites ?",
+    "options": [
+     "Amsterdam",
+     "Bruxelles",
+     "Berlin",
+     "Copenhague"
+    ],
+    "answer": 0
+   },
+   "short": "Amsterdam",
+   "big": "A. AMSTERDAM",
+   "voice_q": "Quelle ville néerlandaise est célèbre pour ses nombreux canaux et ses maisons étroites ?",
+   "voice_r": "C'est Amsterdam !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌷",
+    "prompt": "Quel immense jardin de fleurs néerlandais accueille des millions de tulipes ?",
+    "options": [
+     "Keukenhof",
+     "Versailles",
+     "Giverny",
+     "Kew"
+    ],
+    "answer": 0
+   },
+   "short": "Keukenhof",
+   "big": "A. KEUKENHOF",
+   "voice_q": "Quel immense jardin de fleurs néerlandais accueille des millions de tulipes ?",
+   "voice_r": "C'est le Keukenhof !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚢",
+    "prompt": "Quelle ville néerlandaise possède le plus grand port d'Europe ?",
+    "options": [
+     "Rotterdam",
+     "La Haye",
+     "Utrecht",
+     "Eindhoven"
+    ],
+    "answer": 0
+   },
+   "short": "Rotterdam",
+   "big": "A. ROTTERDAM",
+   "voice_q": "Quelle ville néerlandaise possède le plus grand port d'Europe ?",
+   "voice_r": "C'est Rotterdam !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📏",
+    "prompt": "Les Néerlandais sont connus pour être...",
+    "options": [
+     "Parmi les plus grands du monde",
+     "Parmi les plus petits du monde",
+     "Tous blonds",
+     "Tous gauchers"
+    ],
+    "answer": 0
+   },
+   "short": "Très grands",
+   "big": "A. PARMI LES PLUS GRANDS DU MONDE",
+   "voice_q": "Les Néerlandais sont connus pour être...",
+   "voice_r": "Parmi les plus grands du monde !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

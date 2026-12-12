@@ -1,0 +1,137 @@
+{
+ "title": "MAGIE",
+ "logo": "🪄",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🪄",
+   "✨",
+   "🔮",
+   "🧙",
+   "📜"
+  ]
+ },
+ "accroche_screen": "10 OBJETS MAGIQUES\nEN EMOJIS !",
+ "accroche_voice": "Dix objets magiques des contes cachés dans les émojis. Abracadabra !",
+ "default_qtext": "QUEL OBJET\nMAGIQUE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👠💎🕛"
+   },
+   "short": "La pantoufle",
+   "big": "LA PANTOUFLE\nDE VERRE",
+   "voice_r": "C'est la pantoufle de verre de Cendrillon !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧶✈️🏜️"
+   },
+   "short": "Le tapis",
+   "big": "LE TAPIS\nVOLANT",
+   "voice_r": "C'est le tapis volant !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪞👑🗣️"
+   },
+   "short": "Le miroir",
+   "big": "LE MIROIR\nMAGIQUE",
+   "voice_r": "C'est le miroir magique ! Bien joué !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍎☠️😴"
+   },
+   "short": "La pomme",
+   "big": "LA POMME\nEMPOISONNÉE",
+   "voice_r": "C'est la pomme empoisonnée !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🫘🌱☁️"
+   },
+   "short": "Le haricot",
+   "big": "LE HARICOT\nMAGIQUE",
+   "voice_r": "C'est le haricot magique !",
+   "voice_q": "Le suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👢7️⃣🏃"
+   },
+   "short": "Les bottes de",
+   "big": "LES BOTTES DE\nSEPT LIEUES",
+   "voice_r": "Ce sont les bottes de sept lieues !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧹🧙‍♀️🌙"
+   },
+   "short": "Le balai",
+   "big": "LE BALAI\nVOLANT",
+   "voice_r": "C'est le balai volant de la sorcière !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔮👁️"
+   },
+   "short": "La boule de",
+   "big": "LA BOULE\nDE CRISTAL",
+   "voice_r": "C'est la boule de cristal !",
+   "voice_q": "Allez !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⚔️🪨👑"
+   },
+   "short": "L'épée dans le",
+   "big": "L'ÉPÉE DANS\nLE ROCHER",
+   "voice_r": "C'est l'épée dans le rocher, Excalibur !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧪✨💪"
+   },
+   "short": "La potion",
+   "big": "LA POTION\nMAGIQUE",
+   "voice_r": "C'est la potion magique !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
