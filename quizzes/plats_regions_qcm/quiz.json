@@ -1,0 +1,221 @@
+{
+ "title": "PLATS DE FRANCE",
+ "logo": "🍽️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🍽️",
+   "🥘",
+   "🧀",
+   "🥖",
+   "🍷"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nPLATS DE NOS RÉGIONS !",
+ "accroche_voice": "Dix questions sur les plats de nos régions. À table !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🫘",
+    "prompt": "Quel plat de haricots blancs et de saucisses vient du Sud-Ouest ?",
+    "options": [
+     "Le cassoulet",
+     "La paella",
+     "Le chili",
+     "Le couscous"
+    ],
+    "answer": 0
+   },
+   "short": "Cassoulet",
+   "big": "A. LE CASSOULET",
+   "voice_q": "Quel plat de haricots blancs et de saucisses vient du Sud-Ouest ?",
+   "voice_r": "C'est le cassoulet ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥧",
+    "prompt": "Quelle tarte aux œufs, crème et lardons vient de l'Est de la France ?",
+    "options": [
+     "La quiche lorraine",
+     "La tarte Tatin",
+     "La pissaladière",
+     "Le clafoutis"
+    ],
+    "answer": 0
+   },
+   "short": "Quiche",
+   "big": "A. LA QUICHE LORRAINE",
+   "voice_q": "Quelle tarte aux œufs, crème et lardons vient de l'Est de la France ?",
+   "voice_r": "C'est la quiche lorraine !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍷",
+    "prompt": "Quel plat de bœuf mijoté au vin rouge vient de Bourgogne ?",
+    "options": [
+     "Le bœuf bourguignon",
+     "Le steak frites",
+     "Le hachis Parmentier",
+     "Le rôti"
+    ],
+    "answer": 0
+   },
+   "short": "Bourguignon",
+   "big": "A. LE BŒUF BOURGUIGNON",
+   "voice_q": "Quel plat de bœuf mijoté au vin rouge vient de Bourgogne ?",
+   "voice_r": "C'est le bœuf bourguignon ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥔",
+    "prompt": "Quel plat de pommes de terre à la crème vient du Dauphiné ?",
+    "options": [
+     "Le gratin dauphinois",
+     "La purée",
+     "Les frites",
+     "La tortilla"
+    ],
+    "answer": 0
+   },
+   "short": "Gratin",
+   "big": "A. LE GRATIN DAUPHINOIS",
+   "voice_q": "Quel plat de pommes de terre à la crème vient du Dauphiné ?",
+   "voice_r": "C'est le gratin dauphinois !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥗",
+    "prompt": "Quelle salade au thon, olives et œufs porte le nom d'une ville de la Côte d'Azur ?",
+    "options": [
+     "La salade niçoise",
+     "La salade César",
+     "La salade grecque",
+     "Le taboulé"
+    ],
+    "answer": 0
+   },
+   "short": "Niçoise",
+   "big": "A. LA SALADE NIÇOISE",
+   "voice_q": "Quelle salade au thon, olives et œufs porte le nom d'une ville de la Côte d'Azur ?",
+   "voice_r": "C'est la salade niçoise !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧀",
+    "prompt": "Quelle purée au fromage très filante est une spécialité de l'Aubrac ?",
+    "options": [
+     "L'aligot",
+     "La fondue",
+     "Le gratin",
+     "Le soufflé"
+    ],
+    "answer": 0
+   },
+   "short": "Aligot",
+   "big": "A. L'ALIGOT",
+   "voice_q": "Quelle purée au fromage très filante est une spécialité de l'Aubrac ?",
+   "voice_r": "C'est l'aligot ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧈",
+    "prompt": "Quel gâteau breton très riche en beurre a un nom difficile à prononcer ?",
+    "options": [
+     "Le kouign-amann",
+     "Le far",
+     "Le flan",
+     "Le baba"
+    ],
+    "answer": 0
+   },
+   "short": "Kouign-amann",
+   "big": "A. LE KOUIGN-AMANN",
+   "voice_q": "Quel gâteau breton très riche en beurre a un nom difficile à prononcer ?",
+   "voice_r": "C'est le kouign-amann !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔥",
+    "prompt": "Quelle fine pâte garnie de crème et d'oignons vient d'Alsace ?",
+    "options": [
+     "La tarte flambée",
+     "La pizza",
+     "La crêpe",
+     "La fougasse"
+    ],
+    "answer": 0
+   },
+   "short": "Tarte flambée",
+   "big": "A. LA TARTE FLAMBÉE",
+   "voice_q": "Quelle fine pâte garnie de crème et d'oignons vient d'Alsace ?",
+   "voice_r": "C'est la tarte flambée !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐚",
+    "prompt": "Quel petit gâteau en forme de coquillage est lié à la ville de Commercy ?",
+    "options": [
+     "La madeleine",
+     "Le macaron",
+     "Le financier",
+     "Le canelé"
+    ],
+    "answer": 0
+   },
+   "short": "Madeleine",
+   "big": "A. LA MADELEINE",
+   "voice_q": "Quel petit gâteau en forme de coquillage est lié à la ville de Commercy ?",
+   "voice_r": "C'est la madeleine !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍮",
+    "prompt": "Quel petit gâteau caramélisé, mou à l'intérieur, vient de Bordeaux ?",
+    "options": [
+     "Le canelé",
+     "Le flan",
+     "L'éclair",
+     "Le chou"
+    ],
+    "answer": 0
+   },
+   "short": "Canelé",
+   "big": "A. LE CANELÉ",
+   "voice_q": "Quel petit gâteau caramélisé, mou à l'intérieur, vient de Bordeaux ?",
+   "voice_r": "C'est le canelé !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

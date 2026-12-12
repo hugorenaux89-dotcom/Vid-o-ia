@@ -1,0 +1,137 @@
+{
+ "title": "ÉCOLE",
+ "logo": "✏️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "✏️",
+   "📚",
+   "📏",
+   "🎒",
+   "🏫"
+  ]
+ },
+ "accroche_screen": "10 FOURNITURES\nEN EMOJIS !",
+ "accroche_voice": "Dix fournitures scolaires cachées dans les émojis. Prépare ton sac !",
+ "default_qtext": "QU'EST-CE\nQUE C'EST ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "✏️🔪🔄"
+   },
+   "short": "Taille-crayon",
+   "big": "LE TAILLE-\nCRAYON",
+   "voice_r": "C'est le taille-crayon ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "✏️❌🧽"
+   },
+   "short": "Gomme",
+   "big": "LA GOMME",
+   "voice_r": "C'est la gomme !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📏📐"
+   },
+   "short": "Règle",
+   "big": "LA RÈGLE",
+   "voice_r": "C'est la règle ! Bien joué !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⭕📍✏️"
+   },
+   "short": "Compas",
+   "big": "LE COMPAS",
+   "voice_r": "C'est le compas !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🖊️🖍️👝"
+   },
+   "short": "Trousse",
+   "big": "LA TROUSSE",
+   "voice_r": "C'est la trousse !",
+   "voice_q": "Le suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📄📄📓"
+   },
+   "short": "Cahier",
+   "big": "LE CAHIER",
+   "voice_r": "C'est le cahier ! Bravo !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔢➕🖩"
+   },
+   "short": "Calculatrice",
+   "big": "LA\nCALCULATRICE",
+   "voice_r": "C'est la calculatrice !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🫙📄🤝"
+   },
+   "short": "Colle",
+   "big": "LE BÂTON\nDE COLLE",
+   "voice_r": "C'est le bâton de colle !",
+   "voice_q": "Facile ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌈🖍️"
+   },
+   "short": "Feutres",
+   "big": "LES\nFEUTRES",
+   "voice_r": "Ce sont les feutres de couleur !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📅📝📚"
+   },
+   "short": "Agenda",
+   "big": "L'AGENDA",
+   "voice_r": "C'est l'agenda, pour noter les devoirs !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "FAR WEST",
+ "logo": "🤠",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🤠",
+   "🐎",
+   "🌵",
+   "⭐",
+   "🏜️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LE FAR WEST !",
+ "accroche_voice": "Dix questions sur le Far West. Selle ton cheval, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⭐",
+    "prompt": "Comment s'appelle le chef de la police d'une petite ville du Far West ?",
+    "options": [
+     "Le shérif",
+     "Le maire",
+     "Le juge",
+     "Le capitaine"
+    ],
+    "answer": 0
+   },
+   "short": "Shérif",
+   "big": "A. LE SHÉRIF",
+   "voice_q": "Comment s'appelle le chef de la police d'une petite ville du Far West ?",
+   "voice_r": "C'est le shérif ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍺",
+    "prompt": "Comment s'appelle le bar typique des villes de cow-boys ?",
+    "options": [
+     "Le saloon",
+     "Le bistrot",
+     "Le pub",
+     "La taverne"
+    ],
+    "answer": 0
+   },
+   "short": "Saloon",
+   "big": "A. LE SALOON",
+   "voice_q": "Comment s'appelle le bar typique des villes de cow-boys ?",
+   "voice_r": "C'est le saloon !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐎",
+    "prompt": "Comment s'appelle la grande voiture tirée par des chevaux qui transportait les voyageurs ?",
+    "options": [
+     "La diligence",
+     "Le carrosse",
+     "La charrette",
+     "Le traîneau"
+    ],
+    "answer": 0
+   },
+   "short": "Diligence",
+   "big": "A. LA DILIGENCE",
+   "voice_q": "Comment s'appelle la grande voiture tirée par des chevaux qui transportait les voyageurs ?",
+   "voice_r": "C'est la diligence ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛏️",
+    "prompt": "Comment appelle-t-on la grande course aux pépites en Californie vers 1850 ?",
+    "options": [
+     "La ruée vers l'or",
+     "La course au trésor",
+     "La chasse à l'argent",
+     "La fièvre du diamant"
+    ],
+    "answer": 0
+   },
+   "short": "Ruée vers l'or",
+   "big": "A. LA RUÉE VERS L'OR",
+   "voice_q": "Comment appelle-t-on la grande course aux pépites en Californie vers 1850 ?",
+   "voice_r": "C'est la ruée vers l'or !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦬",
+    "prompt": "Quel grand animal à bosse vivait en immenses troupeaux dans les plaines ?",
+    "options": [
+     "Le bison",
+     "Le chameau",
+     "L'éléphant",
+     "Le rhinocéros"
+    ],
+    "answer": 0
+   },
+   "short": "Bison",
+   "big": "A. LE BISON",
+   "voice_q": "Quel grand animal à bosse vivait en immenses troupeaux dans les plaines ?",
+   "voice_r": "C'est le bison !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚂",
+    "prompt": "Quelle invention a permis de traverser l'Amérique d'est en ouest en quelques jours ?",
+    "options": [
+     "Le chemin de fer",
+     "L'avion",
+     "La voiture",
+     "La fusée"
+    ],
+    "answer": 0
+   },
+   "short": "Chemin de fer",
+   "big": "A. LE CHEMIN DE FER",
+   "voice_q": "Quelle invention a permis de traverser l'Amérique d'est en ouest en quelques jours ?",
+   "voice_r": "Le chemin de fer ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌵",
+    "prompt": "Quelle plante piquante est le symbole des déserts du Far West ?",
+    "options": [
+     "Le cactus",
+     "La rose",
+     "Le sapin",
+     "Le bambou"
+    ],
+    "answer": 0
+   },
+   "short": "Cactus",
+   "big": "A. LE CACTUS",
+   "voice_q": "Quelle plante piquante est le symbole des déserts du Far West ?",
+   "voice_r": "Le cactus !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👢",
+    "prompt": "Que portent les cow-boys aux talons de leurs bottes pour faire avancer le cheval ?",
+    "options": [
+     "Des éperons",
+     "Des clochettes",
+     "Des roulettes",
+     "Des clous"
+    ],
+    "answer": 0
+   },
+   "short": "Éperons",
+   "big": "A. DES ÉPERONS",
+   "voice_q": "Que portent les cow-boys aux talons de leurs bottes pour faire avancer le cheval ?",
+   "voice_r": "Des éperons !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐄",
+    "prompt": "Quel était le travail principal des cow-boys ?",
+    "options": [
+     "Garder et déplacer les troupeaux de vaches",
+     "Construire des maisons",
+     "Pêcher en mer",
+     "Cultiver le riz"
+    ],
+    "answer": 0
+   },
+   "short": "Garder les",
+   "big": "A. GARDER ET DÉPLACER LES TROUPEAUX DE VACHES",
+   "voice_q": "Quel était le travail principal des cow-boys ?",
+   "voice_r": "Garder les troupeaux de vaches !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌾",
+    "prompt": "Comment appelle-t-on les boules d'herbes sèches qui roulent dans le désert ?",
+    "options": [
+     "Les virevoltants",
+     "Les pelotes",
+     "Les foins",
+     "Les buissons volants"
+    ],
+    "answer": 0
+   },
+   "short": "Virevoltants",
+   "big": "A. LES VIREVOLTANTS",
+   "voice_q": "Comment appelle-t-on les boules d'herbes sèches qui roulent dans le désert ?",
+   "voice_r": "Ce sont les virevoltants !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

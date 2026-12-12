@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🥚",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🥚",
+   "🐣",
+   "🐔",
+   "🍳",
+   "🧺"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES ŒUFS !",
+ "accroche_voice": "Vrai ou faux, spécial œufs. Attention, ça casse !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥚",
+    "text": "La couleur de la coquille dépend de la race de la poule.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La couleur de la coquille dépend de la race de la poule.",
+   "voice_r": "Vrai ! Blanc ou roux, l'intérieur est pareil !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💧",
+    "text": "Un œuf très frais coule au fond d'un verre d'eau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un œuf très frais coule au fond d'un verre d'eau.",
+   "voice_r": "Vrai ! Un vieil œuf a plus d'air et remonte !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐓",
+    "text": "Une poule a besoin d'un coq pour pondre des œufs.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Une poule a besoin d'un coq pour pondre des œufs.",
+   "voice_r": "Faux ! Elle pond sans coq, mais les œufs ne donnent pas de poussin !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦤",
+    "text": "L'œuf d'autruche est le plus gros œuf d'oiseau actuel.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'œuf d'autruche est le plus gros œuf d'oiseau actuel.",
+   "voice_r": "Vrai ! Il pèse autant qu'une vingtaine d'œufs de poule !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌀",
+    "text": "Un œuf dur tourne plus facilement sur lui-même qu'un œuf cru.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un œuf dur tourne plus facilement sur lui-même qu'un œuf cru.",
+   "voice_r": "Vrai ! Le liquide de l'œuf cru le freine !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐟",
+    "text": "Les poissons pondent aussi des œufs.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les poissons pondent aussi des œufs.",
+   "voice_r": "Vrai ! Les œufs de poisson s'appellent souvent des œufs ou du frai !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍳",
+    "text": "Le blanc d'œuf est blanc même avant la cuisson.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le blanc d'œuf est blanc même avant la cuisson.",
+   "voice_r": "Faux ! Il est transparent quand il est cru !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐣",
+    "text": "Le poussin perce sa coquille grâce à une petite dent sur son bec.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le poussin perce sa coquille grâce à une petite dent sur son bec.",
+   "voice_r": "Vrai ! C'est la dent de l'œuf, qui tombe ensuite !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥚",
+    "text": "Une poule pond environ un œuf par jour au maximum.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une poule pond environ un œuf par jour au maximum.",
+   "voice_r": "Vrai ! Rarement plus d'un œuf en vingt-quatre heures !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧊",
+    "text": "La coquille d'un œuf est complètement imperméable.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La coquille d'un œuf est complètement imperméable.",
+   "voice_r": "Faux ! Elle a des milliers de petits trous qui laissent passer l'air !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
