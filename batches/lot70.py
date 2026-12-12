@@ -46,7 +46,7 @@ emo("menage_emojis", "MÉNAGE", "🧹", ["🧹", "🧽", "🧺", "🫧", "🧼"]
 qcm("bonjour_monde_qcm", "BONJOUR DU MONDE", "👋", ["👋", "🌍", "🗣️", "😊", "🌐"], "DIS BONJOUR\nDANS 10 LANGUES !",
     "Dix façons de dire bonjour dans le monde. Devine la langue !", [
     ("🇩🇪", "Comment dit-on bonjour en allemand ?", ["Guten Tag", "Buongiorno", "Bom dia", "Dzień dobry"], 0, "Guten Tag", "Guten Tag !", ""),
-    ("🇮🇹", "Comment dit-on bonjour le matin en italien ?", ["Buongiorno", "Guten Morgen", "Bom dia", "Goedemorgen"], 0, "Buongiorno", "Buongiorno !", ""),
+    ("🇮🇹", "Comment dit-on bonjour le matin en italien ?", ["Buongiorno", "Guten Morgen", "Bom dia", "Goedemorgen"], 0, "Buongiorno", "C'est bouone djorno, en italien !", ""),
     ("🇧🇷", "Comment dit-on bonjour le matin en portugais ?", ["Bom dia", "Buenos días", "Buongiorno", "God morgon"], 0, "Bom dia", "Bom dia !", ""),
     ("🇮🇳", "Quel salut se dit les mains jointes en Inde ?", ["Namasté", "Aloha", "Shalom", "Jambo"], 0, "Namasté", "Namasté !", ""),
     ("🌺", "Quel mot sert à dire bonjour à Hawaï ?", ["Aloha", "Salam", "Hallo", "Merhaba"], 0, "Aloha", "Aloha !", ""),
