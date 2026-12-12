@@ -1,0 +1,221 @@
+{
+ "title": "CUISINE",
+ "logo": "👨‍🍳",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "👨‍🍳",
+   "🔪",
+   "🍳",
+   "🥄",
+   "🔥"
+  ]
+ },
+ "accroche_screen": "QUE VEUT\nDIRE CE MOT ?",
+ "accroche_voice": "Dix mots des cuisiniers, à toi de les comprendre. Tablier obligatoire !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔪",
+    "prompt": "Que veut dire « émincer » ?",
+    "options": [
+     "Couper en fines tranches",
+     "Faire bouillir",
+     "Mélanger",
+     "Saler"
+    ],
+    "answer": 0
+   },
+   "short": "Fines tranches",
+   "big": "A. COUPER EN FINES TRANCHES",
+   "voice_q": "Que veut dire « émincer » ?",
+   "voice_r": "Couper en fines tranches ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍲",
+    "prompt": "Que veut dire « mijoter » ?",
+    "options": [
+     "Cuire doucement longtemps",
+     "Cuire très vite",
+     "Congeler",
+     "Servir froid"
+    ],
+    "answer": 0
+   },
+   "short": "Cuire",
+   "big": "A. CUIRE DOUCEMENT LONGTEMPS",
+   "voice_q": "Que veut dire « mijoter » ?",
+   "voice_r": "Cuire doucement, longtemps !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥕",
+    "prompt": "Qu'est-ce qu'une julienne de légumes ?",
+    "options": [
+     "De fins bâtonnets",
+     "Une purée",
+     "Une soupe froide",
+     "Des légumes entiers"
+    ],
+    "answer": 0
+   },
+   "short": "Fins bâtonnets",
+   "big": "A. DE FINS BÂTONNETS",
+   "voice_q": "Qu'est-ce qu'une julienne de légumes ?",
+   "voice_r": "De fins bâtonnets ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🫕",
+    "prompt": "Qu'est-ce que la cuisson au bain-marie ?",
+    "options": [
+     "Dans un plat posé dans l'eau chaude",
+     "Dans la mer",
+     "Au barbecue",
+     "Au micro-ondes"
+    ],
+    "answer": 0
+   },
+   "short": "Dans l'eau",
+   "big": "A. DANS UN PLAT POSÉ DANS L'EAU CHAUDE",
+   "voice_q": "Qu'est-ce que la cuisson au bain-marie ?",
+   "voice_r": "Un plat posé dans l'eau chaude !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍗",
+    "prompt": "Que veut dire « paner » ?",
+    "options": [
+     "Enrober de chapelure",
+     "Mettre dans du pain",
+     "Faire griller",
+     "Couper en deux"
+    ],
+    "answer": 0
+   },
+   "short": "Chapelure",
+   "big": "A. ENROBER DE CHAPELURE",
+   "voice_q": "Que veut dire « paner » ?",
+   "voice_r": "Enrober de chapelure !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥚",
+    "prompt": "Que veut dire « monter les blancs en neige » ?",
+    "options": [
+     "Les battre jusqu'à ce qu'ils soient fermes",
+     "Les congeler",
+     "Les cuire",
+     "Les saler"
+    ],
+    "answer": 0
+   },
+   "short": "Les battre",
+   "big": "A. LES BATTRE JUSQU'À CE QU'ILS SOIENT FERMES",
+   "voice_q": "Que veut dire « monter les blancs en neige » ?",
+   "voice_r": "Les battre bien fermes ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔥",
+    "prompt": "Que veut dire « flamber » un plat ?",
+    "options": [
+     "L'arroser d'alcool et l'enflammer",
+     "Le brûler par erreur",
+     "Le cuire au four",
+     "Le mettre au frigo"
+    ],
+    "answer": 0
+   },
+   "short": "L'enflammer",
+   "big": "A. L'ARROSER D'ALCOOL ET L'ENFLAMMER",
+   "voice_q": "Que veut dire « flamber » un plat ?",
+   "voice_r": "On l'arrose et on l'enflamme !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍫",
+    "prompt": "Que veut dire « napper » ?",
+    "options": [
+     "Recouvrir de sauce",
+     "Mettre une nappe",
+     "Couper en dés",
+     "Faire dorer"
+    ],
+    "answer": 0
+   },
+   "short": "Recouvrir de",
+   "big": "A. RECOUVRIR DE SAUCE",
+   "voice_q": "Que veut dire « napper » ?",
+   "voice_r": "Recouvrir de sauce !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧈",
+    "prompt": "Qu'est-ce qu'une noix de beurre ?",
+    "options": [
+     "Un petit morceau",
+     "Du beurre aux noix",
+     "Un kilo",
+     "Du beurre fondu"
+    ],
+    "answer": 0
+   },
+   "short": "Petit morceau",
+   "big": "A. UN PETIT MORCEAU",
+   "voice_q": "Qu'est-ce qu'une noix de beurre ?",
+   "voice_r": "Un petit morceau de beurre !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧂",
+    "prompt": "Que veut dire « une pincée » de sel ?",
+    "options": [
+     "Ce qu'on prend entre deux doigts",
+     "Une cuillère",
+     "Un verre",
+     "Un paquet"
+    ],
+    "answer": 0
+   },
+   "short": "Entre deux",
+   "big": "A. CE QU'ON PREND ENTRE DEUX DOIGTS",
+   "voice_q": "Que veut dire « une pincée » de sel ?",
+   "voice_r": "Ce qu'on prend entre deux doigts !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

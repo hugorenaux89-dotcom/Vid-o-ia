@@ -1,0 +1,221 @@
+{
+ "title": "SURNOMS",
+ "logo": "🌍",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌍",
+   "🗺️",
+   "🏳️",
+   "✈️",
+   "🧭"
+  ]
+ },
+ "accroche_screen": "QUEL PAYS\nSE CACHE ?",
+ "accroche_voice": "Dix surnoms de pays, à toi de les deviner. Tour du monde express !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌅",
+    "prompt": "Quel pays est surnommé le pays du Soleil-Levant ?",
+    "options": [
+     "Le Japon",
+     "La Chine",
+     "L'Inde",
+     "La Corée du Sud"
+    ],
+    "answer": 0
+   },
+   "short": "Japon",
+   "big": "A. LE JAPON",
+   "voice_q": "Quel pays est surnommé le pays du Soleil-Levant ?",
+   "voice_r": "C'est le Japon ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌄",
+    "prompt": "Quel pays est surnommé le pays du Matin calme ?",
+    "options": [
+     "La Corée",
+     "Le Japon",
+     "Le Viêt Nam",
+     "La Mongolie"
+    ],
+    "answer": 0
+   },
+   "short": "Corée",
+   "big": "A. LA CORÉE",
+   "voice_q": "Quel pays est surnommé le pays du Matin calme ?",
+   "voice_r": "C'est la Corée !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💧",
+    "prompt": "Quel pays est surnommé le pays des mille lacs ?",
+    "options": [
+     "La Finlande",
+     "La Suisse",
+     "Le Canada",
+     "La Suède"
+    ],
+    "answer": 0
+   },
+   "short": "Finlande",
+   "big": "A. LA FINLANDE",
+   "voice_q": "Quel pays est surnommé le pays des mille lacs ?",
+   "voice_r": "C'est la Finlande ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌲",
+    "prompt": "Quel pays a un cèdre sur son drapeau et en tire son surnom ?",
+    "options": [
+     "Le Liban",
+     "Le Canada",
+     "Le Maroc",
+     "La Syrie"
+    ],
+    "answer": 0
+   },
+   "short": "Liban",
+   "big": "A. LE LIBAN",
+   "voice_q": "Quel pays a un cèdre sur son drapeau et en tire son surnom ?",
+   "voice_r": "C'est le Liban, le pays du Cèdre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎩",
+    "prompt": "Quel pays est représenté par l'Oncle Sam ?",
+    "options": [
+     "Les États-Unis",
+     "Le Royaume-Uni",
+     "L'Australie",
+     "Le Canada"
+    ],
+    "answer": 0
+   },
+   "short": "États-Unis",
+   "big": "A. LES ÉTATS-UNIS",
+   "voice_q": "Quel pays est représenté par l'Oncle Sam ?",
+   "voice_r": "Ce sont les États-Unis !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐉",
+    "prompt": "Quel petit pays est surnommé le pays du Dragon-Tonnerre ?",
+    "options": [
+     "Le Bhoutan",
+     "Le Népal",
+     "Le Tibet",
+     "Le Laos"
+    ],
+    "answer": 0
+   },
+   "short": "Bhoutan",
+   "big": "A. LE BHOUTAN",
+   "voice_q": "Quel petit pays est surnommé le pays du Dragon-Tonnerre ?",
+   "voice_r": "C'est le Bhoutan ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☁️",
+    "prompt": "Quel pays est surnommé le pays du long nuage blanc ?",
+    "options": [
+     "La Nouvelle-Zélande",
+     "L'Islande",
+     "La Norvège",
+     "Le Chili"
+    ],
+    "answer": 0
+   },
+   "short": "Nouvelle-Zélan",
+   "big": "A. LA NOUVELLE-ZÉLANDE",
+   "voice_q": "Quel pays est surnommé le pays du long nuage blanc ?",
+   "voice_r": "C'est la Nouvelle-Zélande !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😊",
+    "prompt": "Quel pays est surnommé le pays du sourire ?",
+    "options": [
+     "La Thaïlande",
+     "Le Brésil",
+     "L'Italie",
+     "Le Mexique"
+    ],
+    "answer": 0
+   },
+   "short": "Thaïlande",
+   "big": "A. LA THAÏLANDE",
+   "voice_q": "Quel pays est surnommé le pays du sourire ?",
+   "voice_r": "C'est la Thaïlande !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌞",
+    "prompt": "Quel pays est surnommé le pays du soleil de minuit ?",
+    "options": [
+     "La Norvège",
+     "L'Espagne",
+     "L'Égypte",
+     "Le Portugal"
+    ],
+    "answer": 0
+   },
+   "short": "Norvège",
+   "big": "A. LA NORVÈGE",
+   "voice_q": "Quel pays est surnommé le pays du soleil de minuit ?",
+   "voice_r": "C'est la Norvège !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Quel pays est surnommé l'Hexagone ?",
+    "options": [
+     "La France",
+     "La Belgique",
+     "L'Espagne",
+     "Le Luxembourg"
+    ],
+    "answer": 0
+   },
+   "short": "France",
+   "big": "A. LA FRANCE",
+   "voice_q": "Quel pays est surnommé l'Hexagone ?",
+   "voice_r": "C'est la France, avec ses six côtés !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🦇",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦇",
+   "🌙",
+   "🦟",
+   "🏚️",
+   "🔊"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nCHAUVES-SOURIS !",
+ "accroche_voice": "Vrai ou faux, spécial chauves-souris. Attention, elles sortent la nuit !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦇",
+    "text": "La chauve-souris est le seul mammifère qui vole vraiment.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La chauve-souris est le seul mammifère qui vole vraiment.",
+   "voice_r": "Vrai ! Les autres ne font que planer !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🙃",
+    "text": "Les chauves-souris dorment la tête en bas.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les chauves-souris dorment la tête en bas.",
+   "voice_r": "Vrai ! Suspendues par les pattes !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔊",
+    "text": "Les chauves-souris se repèrent grâce à l'écho de leurs cris.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les chauves-souris se repèrent grâce à l'écho de leurs cris.",
+   "voice_r": "Vrai ! C'est l'écholocation !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍌",
+    "text": "Certaines chauves-souris mangent des fruits.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certaines chauves-souris mangent des fruits.",
+   "voice_r": "Vrai ! Comme la roussette, très gourmande !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧛",
+    "text": "Toutes les chauves-souris boivent du sang.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Toutes les chauves-souris boivent du sang.",
+   "voice_r": "Faux ! Seulement trois espèces, en Amérique !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👐",
+    "text": "Les ailes de la chauve-souris sont des mains géantes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les ailes de la chauve-souris sont des mains géantes.",
+   "voice_r": "Vrai ! La peau est tendue entre ses longs doigts !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "On trouve des chauves-souris sur presque tous les continents.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On trouve des chauves-souris sur presque tous les continents.",
+   "voice_r": "Vrai ! Partout sauf en Antarctique !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😴",
+    "text": "En hiver, beaucoup de chauves-souris hibernent.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "En hiver, beaucoup de chauves-souris hibernent.",
+   "voice_r": "Vrai ! Elles dorment jusqu'au printemps !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐭",
+    "text": "La chauve-souris est une souris avec des ailes.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La chauve-souris est une souris avec des ailes.",
+   "voice_r": "Faux ! Ce n'est pas du tout une souris !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐝",
+    "text": "Certaines chauves-souris pollinisent des fleurs.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certaines chauves-souris pollinisent des fleurs.",
+   "voice_r": "Vrai ! Comme les abeilles, mais la nuit !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

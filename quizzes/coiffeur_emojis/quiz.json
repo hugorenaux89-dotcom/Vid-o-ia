@@ -1,0 +1,137 @@
+{
+ "title": "COIFFEUR",
+ "logo": "💇",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "💇",
+   "✂️",
+   "💈",
+   "🪮",
+   "💨"
+  ]
+ },
+ "accroche_screen": "10 TRUCS\nDU COIFFEUR !",
+ "accroche_voice": "Dix objets du salon de coiffure cachés dans les émojis. Une petite coupe ?",
+ "default_qtext": "QUOI ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪖💨💇‍♀️"
+   },
+   "short": "Casque séchoir",
+   "big": "LE CASQUE\nSÉCHOIR",
+   "voice_r": "C'est le casque séchoir ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪮⭕💨"
+   },
+   "short": "Brosse ronde",
+   "big": "LA BROSSE\nRONDE",
+   "voice_r": "C'est la brosse ronde !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌀💇‍♀️🎀"
+   },
+   "short": "Bigoudis",
+   "big": "LES\nBIGOUDIS",
+   "voice_r": "Ce sont les bigoudis ! Bien joué !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔥📏💇"
+   },
+   "short": "Lisseur",
+   "big": "LE\nLISSEUR",
+   "voice_r": "C'est le lisseur !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💈🔴⚪"
+   },
+   "short": "Enseigne du",
+   "big": "L'ENSEIGNE\nDU BARBIER",
+   "voice_r": "C'est l'enseigne du barbier !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎀💇‍♀️🔗"
+   },
+   "short": "Chouchou",
+   "big": "LE\nCHOUCHOU",
+   "voice_r": "C'est le chouchou pour les cheveux !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧑‍🦰🎨🖌️"
+   },
+   "short": "Coloration",
+   "big": "LA\nCOLORATION",
+   "voice_r": "C'est la coloration !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💺🔄💇"
+   },
+   "short": "Fauteuil",
+   "big": "LE FAUTEUIL\nDU COIFFEUR",
+   "voice_r": "C'est le fauteuil du coiffeur !",
+   "voice_q": "Le suivant !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🫙💧✨"
+   },
+   "short": "Gel",
+   "big": "LE GEL",
+   "voice_r": "C'est le gel coiffant !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧣💇☂️"
+   },
+   "short": "Cape",
+   "big": "LA CAPE\nDE COUPE",
+   "voice_r": "C'est la cape de coupe !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
