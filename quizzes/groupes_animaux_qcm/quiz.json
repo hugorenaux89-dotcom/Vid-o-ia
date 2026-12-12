@@ -1,0 +1,221 @@
+{
+ "title": "GROUPES D'ANIMAUX",
+ "logo": "🐾",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐾",
+   "🐝",
+   "🐟",
+   "🦌",
+   "🐣"
+  ]
+ },
+ "accroche_screen": "COMMENT S'APPELLE\nLE GROUPE ?",
+ "accroche_voice": "Dix groupes d'animaux. Trouve le bon nom !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐝",
+    "prompt": "Comment s'appelle un groupe d'abeilles qui s'envole ensemble ?",
+    "options": [
+     "Un essaim",
+     "Un banc",
+     "Une meute",
+     "Un troupeau"
+    ],
+    "answer": 0
+   },
+   "short": "Essaim",
+   "big": "A. UN ESSAIM",
+   "voice_q": "Comment s'appelle un groupe d'abeilles qui s'envole ensemble ?",
+   "voice_r": "Un essaim ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐟",
+    "prompt": "Comment s'appelle un groupe de poissons qui nagent ensemble ?",
+    "options": [
+     "Un banc",
+     "Un essaim",
+     "Une harde",
+     "Une nuée"
+    ],
+    "answer": 0
+   },
+   "short": "Banc",
+   "big": "A. UN BANC",
+   "voice_q": "Comment s'appelle un groupe de poissons qui nagent ensemble ?",
+   "voice_r": "Un banc de poissons !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦗",
+    "prompt": "Comment appelle-t-on un immense groupe de sauterelles ?",
+    "options": [
+     "Une nuée",
+     "Une meute",
+     "Un banc",
+     "Une portée"
+    ],
+    "answer": 0
+   },
+   "short": "Nuée",
+   "big": "A. UNE NUÉE",
+   "voice_q": "Comment appelle-t-on un immense groupe de sauterelles ?",
+   "voice_r": "Une nuée ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦌",
+    "prompt": "Comment s'appelle un groupe de cerfs ?",
+    "options": [
+     "Une harde",
+     "Un essaim",
+     "Une couvée",
+     "Un banc"
+    ],
+    "answer": 0
+   },
+   "short": "Harde",
+   "big": "A. UNE HARDE",
+   "voice_q": "Comment s'appelle un groupe de cerfs ?",
+   "voice_r": "Une harde !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐣",
+    "prompt": "Comment appelle-t-on les poussins nés d'une même série d'œufs ?",
+    "options": [
+     "Une couvée",
+     "Une portée",
+     "Une meute",
+     "Une harde"
+    ],
+    "answer": 0
+   },
+   "short": "Couvée",
+   "big": "A. UNE COUVÉE",
+   "voice_q": "Comment appelle-t-on les poussins nés d'une même série d'œufs ?",
+   "voice_r": "Une couvée !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐶",
+    "prompt": "Comment appelle-t-on les petits nés en même temps d'une chienne ?",
+    "options": [
+     "Une portée",
+     "Une couvée",
+     "Un essaim",
+     "Un banc"
+    ],
+    "answer": 0
+   },
+   "short": "Portée",
+   "big": "A. UNE PORTÉE",
+   "voice_q": "Comment appelle-t-on les petits nés en même temps d'une chienne ?",
+   "voice_r": "Une portée de chiots ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐜",
+    "prompt": "Comment appelle-t-on l'ensemble des fourmis d'une fourmilière ?",
+    "options": [
+     "Une colonie",
+     "Une harde",
+     "Un banc",
+     "Une nuée"
+    ],
+    "answer": 0
+   },
+   "short": "Colonie",
+   "big": "A. UNE COLONIE",
+   "voice_q": "Comment appelle-t-on l'ensemble des fourmis d'une fourmilière ?",
+   "voice_r": "Une colonie !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐎",
+    "prompt": "Comment appelle-t-on un groupe de chevaux sauvages ?",
+    "options": [
+     "Une harde",
+     "Un essaim",
+     "Une couvée",
+     "Un banc"
+    ],
+    "answer": 0
+   },
+   "short": "Harde",
+   "big": "A. UNE HARDE",
+   "voice_q": "Comment appelle-t-on un groupe de chevaux sauvages ?",
+   "voice_r": "Une harde, ou un troupeau !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐦",
+    "prompt": "Comment appelle-t-on un groupe d'oiseaux qui s'envolent ensemble ?",
+    "options": [
+     "Une volée",
+     "Une portée",
+     "Une meute",
+     "Un banc"
+    ],
+    "answer": 0
+   },
+   "short": "Volée",
+   "big": "A. UNE VOLÉE",
+   "voice_q": "Comment appelle-t-on un groupe d'oiseaux qui s'envolent ensemble ?",
+   "voice_r": "Une volée d'oiseaux !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦁",
+    "prompt": "Comment appelle-t-on un groupe de lions ?",
+    "options": [
+     "Une troupe",
+     "Un essaim",
+     "Un banc",
+     "Une couvée"
+    ],
+    "answer": 0
+   },
+   "short": "Troupe",
+   "big": "A. UNE TROUPE",
+   "voice_q": "Comment appelle-t-on un groupe de lions ?",
+   "voice_r": "Une troupe de lions !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

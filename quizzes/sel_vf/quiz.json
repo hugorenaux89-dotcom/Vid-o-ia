@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🧂",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧂",
+   "🌊",
+   "⛏️",
+   "🍟",
+   "🧊"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLE SEL !",
+ "accroche_voice": "Vrai ou faux, spécial sel. Ça va mettre du piquant !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌊",
+    "text": "On récolte du sel dans des marais salants au bord de la mer.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On récolte du sel dans des marais salants au bord de la mer.",
+   "voice_r": "Vrai ! Le soleil et le vent font évaporer l'eau !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⛏️",
+    "text": "Il existe des mines de sel sous la terre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il existe des mines de sel sous la terre.",
+   "voice_r": "Vrai ! Certaines sont immenses, avec des églises taillées dans le sel !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏴",
+    "text": "Le sel de Guérande vient de Bretagne.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le sel de Guérande vient de Bretagne.",
+   "voice_r": "Vrai ! Récolté à la main par les paludiers !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍬",
+    "text": "Le sel et le sucre ont exactement le même goût.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le sel et le sucre ont exactement le même goût.",
+   "voice_r": "Faux ! L'un est salé, l'autre sucré !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧊",
+    "text": "On met du sel sur les routes l'hiver pour faire fondre la glace.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On met du sel sur les routes l'hiver pour faire fondre la glace.",
+   "voice_r": "Vrai ! Le sel empêche l'eau de geler !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥒",
+    "text": "Autrefois, on utilisait le sel pour conserver les aliments.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Autrefois, on utilisait le sel pour conserver les aliments.",
+   "voice_r": "Vrai ! Comme le jambon ou le poisson salé !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🫀",
+    "text": "Notre corps a besoin d'un peu de sel pour fonctionner.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Notre corps a besoin d'un peu de sel pour fonctionner.",
+   "voice_r": "Vrai ! Mais pas trop !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍫",
+    "text": "Le sel fait ressortir le goût sucré des desserts.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le sel fait ressortir le goût sucré des desserts.",
+   "voice_r": "Vrai ! Comme dans le caramel au beurre salé !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏜️",
+    "text": "On peut trouver de grands déserts de sel blanc.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On peut trouver de grands déserts de sel blanc.",
+   "voice_r": "Vrai ! Comme le salar d'Uyuni en Bolivie !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💧",
+    "text": "Ajouter du sel fait bouillir l'eau beaucoup plus vite.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Ajouter du sel fait bouillir l'eau beaucoup plus vite.",
+   "voice_r": "Faux ! Ça ne change presque rien !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

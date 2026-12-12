@@ -1,0 +1,137 @@
+{
+ "title": "LA CHAMBRE",
+ "logo": "🛏️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🛏️",
+   "🧸",
+   "💡",
+   "🌙",
+   "😴"
+  ]
+ },
+ "accroche_screen": "10 OBJETS DE\nLA CHAMBRE !",
+ "accroche_voice": "Dix objets de la chambre cachés dans les émojis. Bonne nuit !",
+ "default_qtext": "QUEL\nOBJET ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛏️☁️"
+   },
+   "short": "Oreiller",
+   "big": "L'OREILLER",
+   "voice_r": "C'est l'oreiller ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛏️❄️🔥"
+   },
+   "short": "Couette",
+   "big": "LA\nCOUETTE",
+   "voice_r": "C'est la couette !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💡🛏️"
+   },
+   "short": "Lampe de",
+   "big": "LA LAMPE\nDE CHEVET",
+   "voice_r": "C'est la lampe de chevet ! Bien joué !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👕🚪🗄️"
+   },
+   "short": "Armoire",
+   "big": "L'ARMOIRE",
+   "voice_r": "C'est l'armoire !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌙💡👶"
+   },
+   "short": "Veilleuse",
+   "big": "LA\nVEILLEUSE",
+   "voice_r": "C'est la veilleuse !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛏️⬆️🛏️"
+   },
+   "short": "Lits",
+   "big": "LES LITS\nSUPERPOSÉS",
+   "voice_r": "Ce sont les lits superposés ! Bravo !",
+   "voice_q": "Le suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪟🌑"
+   },
+   "short": "Rideaux",
+   "big": "LES\nRIDEAUX",
+   "voice_r": "Ce sont les rideaux !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧦🗄️⬅️"
+   },
+   "short": "Tiroir",
+   "big": "LE\nTIROIR",
+   "voice_r": "C'est le tiroir !",
+   "voice_q": "Et maintenant ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧸📦"
+   },
+   "short": "Coffre à",
+   "big": "LE COFFRE\nÀ JOUETS",
+   "voice_r": "C'est le coffre à jouets !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🖥️✏️🪑"
+   },
+   "short": "Bureau",
+   "big": "LE\nBUREAU",
+   "voice_r": "C'est le bureau !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

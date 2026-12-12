@@ -1,0 +1,221 @@
+{
+ "title": "LA VOITURE",
+ "logo": "🚗",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🚗",
+   "🛞",
+   "⛽",
+   "🔧",
+   "🚦"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LA VOITURE !",
+ "accroche_voice": "Dix questions sur la voiture. Attache ta ceinture !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪞",
+    "prompt": "Quel petit miroir permet de voir derrière la voiture ?",
+    "options": [
+     "Le rétroviseur",
+     "Le pare-soleil",
+     "Le phare",
+     "Le capot"
+    ],
+    "answer": 0
+   },
+   "short": "Rétroviseur",
+   "big": "A. LE RÉTROVISEUR",
+   "voice_q": "Quel petit miroir permet de voir derrière la voiture ?",
+   "voice_r": "Le rétroviseur ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📢",
+    "prompt": "Avec quoi le conducteur fait-il « pouet pouet » ?",
+    "options": [
+     "Le klaxon",
+     "Le clignotant",
+     "Le frein",
+     "Le volant"
+    ],
+    "answer": 0
+   },
+   "short": "Klaxon",
+   "big": "A. LE KLAXON",
+   "voice_q": "Avec quoi le conducteur fait-il « pouet pouet » ?",
+   "voice_r": "Le klaxon !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌧️",
+    "prompt": "Qu'est-ce qui balaie la pluie sur le pare-brise ?",
+    "options": [
+     "Les essuie-glaces",
+     "Les phares",
+     "Les portières",
+     "Les rétroviseurs"
+    ],
+    "answer": 0
+   },
+   "short": "Essuie-glaces",
+   "big": "A. LES ESSUIE-GLACES",
+   "voice_q": "Qu'est-ce qui balaie la pluie sur le pare-brise ?",
+   "voice_r": "Les essuie-glaces ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔧",
+    "prompt": "Comment s'appelle le couvercle qui cache le moteur à l'avant ?",
+    "options": [
+     "Le capot",
+     "Le coffre",
+     "Le toit",
+     "Le pare-chocs"
+    ],
+    "answer": 0
+   },
+   "short": "Capot",
+   "big": "A. LE CAPOT",
+   "voice_q": "Comment s'appelle le couvercle qui cache le moteur à l'avant ?",
+   "voice_r": "Le capot !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "↪️",
+    "prompt": "Quelle lumière orange indique qu'on va tourner ?",
+    "options": [
+     "Le clignotant",
+     "Le phare",
+     "Le feu stop",
+     "Le warning"
+    ],
+    "answer": 0
+   },
+   "short": "Clignotant",
+   "big": "A. LE CLIGNOTANT",
+   "voice_q": "Quelle lumière orange indique qu'on va tourner ?",
+   "voice_r": "Le clignotant !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛞",
+    "prompt": "Quelle roue garde-t-on en secours dans le coffre ?",
+    "options": [
+     "La roue de secours",
+     "La roue de vélo",
+     "La roue de brouette",
+     "La grande roue"
+    ],
+    "answer": 0
+   },
+   "short": "Roue de",
+   "big": "A. LA ROUE DE SECOURS",
+   "voice_q": "Quelle roue garde-t-on en secours dans le coffre ?",
+   "voice_r": "La roue de secours ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛑",
+    "prompt": "Quelle pédale sert à ralentir la voiture ?",
+    "options": [
+     "Le frein",
+     "L'accélérateur",
+     "L'embrayage",
+     "Le klaxon"
+    ],
+    "answer": 0
+   },
+   "short": "Frein",
+   "big": "A. LE FREIN",
+   "voice_q": "Quelle pédale sert à ralentir la voiture ?",
+   "voice_r": "Le frein !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔦",
+    "prompt": "Comment s'appellent les grosses lumières à l'avant de la voiture ?",
+    "options": [
+     "Les phares",
+     "Les lanternes",
+     "Les bougies",
+     "Les lustres"
+    ],
+    "answer": 0
+   },
+   "short": "Phares",
+   "big": "A. LES PHARES",
+   "voice_q": "Comment s'appellent les grosses lumières à l'avant de la voiture ?",
+   "voice_r": "Les phares !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔋",
+    "prompt": "Comment s'appelle une voiture qui roule uniquement à l'électricité ?",
+    "options": [
+     "Une voiture électrique",
+     "Une voiture à pédales",
+     "Une voiture à vapeur",
+     "Une voiture solaire"
+    ],
+    "answer": 0
+   },
+   "short": "Électrique",
+   "big": "A. UNE VOITURE ÉLECTRIQUE",
+   "voice_q": "Comment s'appelle une voiture qui roule uniquement à l'électricité ?",
+   "voice_r": "Une voiture électrique !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👶",
+    "prompt": "Où doit s'asseoir un jeune enfant en voiture ?",
+    "options": [
+     "Dans un siège auto à l'arrière",
+     "Sur les genoux du conducteur",
+     "Dans le coffre",
+     "Sur le toit"
+    ],
+    "answer": 0
+   },
+   "short": "Siège auto",
+   "big": "A. DANS UN SIÈGE AUTO À L'ARRIÈRE",
+   "voice_q": "Où doit s'asseoir un jeune enfant en voiture ?",
+   "voice_r": "Dans un siège auto, à l'arrière !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
