@@ -1,0 +1,221 @@
+{
+ "title": "ÎLES",
+ "logo": "🏝️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏝️",
+   "🌊",
+   "🗺️",
+   "⛵",
+   "🐢"
+  ]
+ },
+ "accroche_screen": "À QUI EST\nCETTE ÎLE ?",
+ "accroche_voice": "Dix îles du monde, trouve leur pays. Prépare ton bateau !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐢",
+    "prompt": "À quel pays appartiennent les îles Galápagos ?",
+    "options": [
+     "L'Équateur",
+     "Le Pérou",
+     "Le Chili",
+     "L'Espagne"
+    ],
+    "answer": 0
+   },
+   "short": "Équateur",
+   "big": "A. L'ÉQUATEUR",
+   "voice_q": "À quel pays appartiennent les îles Galápagos ?",
+   "voice_r": "Elles appartiennent à l'Équateur !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😈",
+    "prompt": "À quel pays appartient la Tasmanie ?",
+    "options": [
+     "L'Australie",
+     "La Nouvelle-Zélande",
+     "Le Royaume-Uni",
+     "L'Indonésie"
+    ],
+    "answer": 0
+   },
+   "short": "Australie",
+   "big": "A. L'AUSTRALIE",
+   "voice_q": "À quel pays appartient la Tasmanie ?",
+   "voice_r": "Elle appartient à l'Australie !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌺",
+    "prompt": "À quel pays appartient l'île de Bali ?",
+    "options": [
+     "L'Indonésie",
+     "La Thaïlande",
+     "Les Philippines",
+     "La Malaisie"
+    ],
+    "answer": 0
+   },
+   "short": "Indonésie",
+   "big": "A. L'INDONÉSIE",
+   "voice_q": "À quel pays appartient l'île de Bali ?",
+   "voice_r": "Elle appartient à l'Indonésie !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌶️",
+    "prompt": "À quel pays appartient l'île de Zanzibar ?",
+    "options": [
+     "La Tanzanie",
+     "Le Kenya",
+     "Madagascar",
+     "L'Inde"
+    ],
+    "answer": 0
+   },
+   "short": "Tanzanie",
+   "big": "A. LA TANZANIE",
+   "voice_q": "À quel pays appartient l'île de Zanzibar ?",
+   "voice_r": "Elle appartient à la Tanzanie !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐄",
+    "prompt": "Près de quel pays se trouve l'île de Jersey ?",
+    "options": [
+     "La France",
+     "L'Irlande",
+     "La Norvège",
+     "Le Portugal"
+    ],
+    "answer": 0
+   },
+   "short": "France",
+   "big": "A. LA FRANCE",
+   "voice_q": "Près de quel pays se trouve l'île de Jersey ?",
+   "voice_r": "Tout près de la Normandie !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐠",
+    "prompt": "Dans quelle collectivité française se trouve Bora-Bora ?",
+    "options": [
+     "La Polynésie française",
+     "La Martinique",
+     "La Guyane",
+     "La Corse"
+    ],
+    "answer": 0
+   },
+   "short": "Polynésie",
+   "big": "A. LA POLYNÉSIE FRANÇAISE",
+   "voice_q": "Dans quelle collectivité française se trouve Bora-Bora ?",
+   "voice_r": "En Polynésie française ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦧",
+    "prompt": "Quelle grande île est partagée entre trois pays ?",
+    "options": [
+     "Bornéo",
+     "Cuba",
+     "Madagascar",
+     "L'Irlande"
+    ],
+    "answer": 0
+   },
+   "short": "Bornéo",
+   "big": "A. BORNÉO",
+   "voice_q": "Quelle grande île est partagée entre trois pays ?",
+   "voice_r": "C'est Bornéo !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍋",
+    "prompt": "À quel pays appartient l'île de Capri ?",
+    "options": [
+     "L'Italie",
+     "L'Espagne",
+     "La Grèce",
+     "La Croatie"
+    ],
+    "answer": 0
+   },
+   "short": "Italie",
+   "big": "A. L'ITALIE",
+   "voice_q": "À quel pays appartient l'île de Capri ?",
+   "voice_r": "Elle appartient à l'Italie, près de Naples !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍵",
+    "prompt": "Quel est l'ancien nom de l'île du Sri Lanka ?",
+    "options": [
+     "Ceylan",
+     "Bombay",
+     "Siam",
+     "Formose"
+    ],
+    "answer": 0
+   },
+   "short": "Ceylan",
+   "big": "A. CEYLAN",
+   "voice_q": "Quel est l'ancien nom de l'île du Sri Lanka ?",
+   "voice_r": "C'est Ceylan, comme le thé !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇰",
+    "prompt": "À quel pays appartiennent les îles Féroé ?",
+    "options": [
+     "Le Danemark",
+     "La Norvège",
+     "L'Islande",
+     "L'Écosse"
+    ],
+    "answer": 0
+   },
+   "short": "Danemark",
+   "big": "A. LE DANEMARK",
+   "voice_q": "À quel pays appartiennent les îles Féroé ?",
+   "voice_r": "Elles appartiennent au Danemark !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

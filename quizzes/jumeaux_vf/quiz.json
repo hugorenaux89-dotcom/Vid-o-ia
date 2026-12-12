@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "👯",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "👯",
+   "👶",
+   "🧬",
+   "🪞",
+   "👫"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES JUMEAUX !",
+ "accroche_voice": "Vrai ou faux, spécial jumeaux. Tu vois double ?",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🖐️",
+    "text": "Les vrais jumeaux ont les mêmes empreintes digitales.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les vrais jumeaux ont les mêmes empreintes digitales.",
+   "voice_r": "Faux ! Leurs empreintes sont toujours différentes !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👫",
+    "text": "Des jumeaux peuvent être un garçon et une fille.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Des jumeaux peuvent être un garçon et une fille.",
+   "voice_r": "Vrai ! Ce sont alors de faux jumeaux !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧬",
+    "text": "Les vrais jumeaux viennent d'un seul œuf qui se sépare en deux.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les vrais jumeaux viennent d'un seul œuf qui se sépare en deux.",
+   "voice_r": "Vrai ! C'est pour ça qu'ils se ressemblent autant !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐾",
+    "text": "Le tatou donne presque toujours naissance à quatre bébés identiques.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le tatou donne presque toujours naissance à quatre bébés identiques.",
+   "voice_r": "Vrai ! Des quadruplés identiques, à chaque fois !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📅",
+    "text": "Des jumeaux peuvent naître à des jours différents.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Des jumeaux peuvent naître à des jours différents.",
+   "voice_r": "Vrai ! Si l'un naît avant minuit et l'autre après !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦷",
+    "text": "Les vrais jumeaux ont toujours exactement la même taille.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les vrais jumeaux ont toujours exactement la même taille.",
+   "voice_r": "Faux ! Leur taille peut un peu varier !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "Il y a une ville au Brésil où naissent beaucoup de jumeaux.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il y a une ville au Brésil où naissent beaucoup de jumeaux.",
+   "voice_r": "Vrai ! Cândido Godói est célèbre pour ça !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪞",
+    "text": "Certains vrais jumeaux sont comme des reflets dans un miroir.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certains vrais jumeaux sont comme des reflets dans un miroir.",
+   "voice_r": "Vrai ! L'un peut être droitier et l'autre gaucher !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🗣️",
+    "text": "Certains jumeaux inventent leur propre langage quand ils sont petits.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certains jumeaux inventent leur propre langage quand ils sont petits.",
+   "voice_r": "Vrai ! On appelle ça la cryptophasie !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👶",
+    "text": "Les jumeaux naissent toujours le même jour que prévu.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les jumeaux naissent toujours le même jour que prévu.",
+   "voice_r": "Faux ! Ils naissent souvent un peu en avance !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

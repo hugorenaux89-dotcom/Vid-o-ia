@@ -1,0 +1,137 @@
+{
+ "title": "PISCINE",
+ "logo": "🏊",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏊",
+   "💦",
+   "🩱",
+   "🤽",
+   "🌊"
+  ]
+ },
+ "accroche_screen": "10 TRUCS DE\nLA PISCINE !",
+ "accroche_voice": "Dix objets de la piscine cachés dans les émojis. Tous à l'eau !",
+ "default_qtext": "QUOI ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧢💧🏊"
+   },
+   "short": "Bonnet de bain",
+   "big": "LE BONNET\nDE BAIN",
+   "voice_r": "C'est le bonnet de bain ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥽💧👀"
+   },
+   "short": "Lunettes de",
+   "big": "LES LUNETTES\nDE NATATION",
+   "voice_r": "Ce sont les lunettes de natation !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪜⬆️💦"
+   },
+   "short": "Plongeoir",
+   "big": "LE\nPLONGEOIR",
+   "voice_r": "C'est le plongeoir ! Bien joué !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💪🟠🎈"
+   },
+   "short": "Brassards",
+   "big": "LES\nBRASSARDS",
+   "voice_r": "Ce sont les brassards !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍟🟢🌊"
+   },
+   "short": "Frite en",
+   "big": "LA FRITE\nEN MOUSSE",
+   "voice_r": "C'est la frite en mousse !",
+   "voice_q": "Le suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧑‍🚒🛟👀"
+   },
+   "short": "Maître-nageur",
+   "big": "LE MAÎTRE-\nNAGEUR",
+   "voice_r": "C'est le maître-nageur ! Bravo !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦆🦶🌊"
+   },
+   "short": "Palmes",
+   "big": "LES\nPALMES",
+   "voice_r": "Ce sont les palmes !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🟦📏🏊"
+   },
+   "short": "Planche",
+   "big": "LA PLANCHE\nDE NATATION",
+   "voice_r": "C'est la planche de natation !",
+   "voice_q": "Et maintenant ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚪👕🔒"
+   },
+   "short": "Vestiaire",
+   "big": "LE\nVESTIAIRE",
+   "voice_r": "C'est le vestiaire !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦶💧🧼"
+   },
+   "short": "Pédiluve",
+   "big": "LE\nPÉDILUVE",
+   "voice_r": "C'est le pédiluve !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

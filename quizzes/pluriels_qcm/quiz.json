@@ -1,0 +1,221 @@
+{
+ "title": "PLURIELS",
+ "logo": "✍️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "✍️",
+   "📚",
+   "🔤",
+   "📝",
+   "🧠"
+  ]
+ },
+ "accroche_screen": "QUEL EST\nLE PLURIEL ?",
+ "accroche_voice": "Dix mots, trouve leur pluriel. Attention aux pièges !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛠️",
+    "prompt": "Quel est le pluriel de « travail » ?",
+    "options": [
+     "Travaux",
+     "Travails",
+     "Travailles",
+     "Travaus"
+    ],
+    "answer": 0
+   },
+   "short": "Travaux",
+   "big": "A. TRAVAUX",
+   "voice_q": "Quel est le pluriel de « travail » ?",
+   "voice_r": "Des travaux ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☁️",
+    "prompt": "Quel est le pluriel de « ciel », dans « les … » de la poésie ?",
+    "options": [
+     "Cieux",
+     "Ciels",
+     "Cielx",
+     "Cieles"
+    ],
+    "answer": 0
+   },
+   "short": "Cieux",
+   "big": "A. CIEUX",
+   "voice_q": "Quel est le pluriel de « ciel », dans « les … » de la poésie ?",
+   "voice_r": "Les cieux !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎪",
+    "prompt": "Quel est le pluriel de « festival » ?",
+    "options": [
+     "Festivals",
+     "Festivaux",
+     "Festivales",
+     "Festivaus"
+    ],
+    "answer": 0
+   },
+   "short": "Festivals",
+   "big": "A. FESTIVALS",
+   "voice_q": "Quel est le pluriel de « festival » ?",
+   "voice_r": "Des festivals, avec un s ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💃",
+    "prompt": "Quel est le pluriel de « bal » ?",
+    "options": [
+     "Bals",
+     "Baux",
+     "Bales",
+     "Baus"
+    ],
+    "answer": 0
+   },
+   "short": "Bals",
+   "big": "A. BALS",
+   "voice_q": "Quel est le pluriel de « bal » ?",
+   "voice_r": "Des bals, avec un s !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛞",
+    "prompt": "Quel est le pluriel de « pneu » ?",
+    "options": [
+     "Pneus",
+     "Pneux",
+     "Pneues",
+     "Pneu"
+    ],
+    "answer": 0
+   },
+   "short": "Pneus",
+   "big": "A. PNEUS",
+   "voice_q": "Quel est le pluriel de « pneu » ?",
+   "voice_r": "Des pneus, avec un s !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥬",
+    "prompt": "Quel est le pluriel de « chou » ?",
+    "options": [
+     "Choux",
+     "Chous",
+     "Choues",
+     "Chou"
+    ],
+    "answer": 0
+   },
+   "short": "Choux",
+   "big": "A. CHOUX",
+   "voice_q": "Quel est le pluriel de « chou » ?",
+   "voice_r": "Des choux, avec un x ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦵",
+    "prompt": "Quel est le pluriel de « genou » ?",
+    "options": [
+     "Genoux",
+     "Genous",
+     "Genoues",
+     "Genou"
+    ],
+    "answer": 0
+   },
+   "short": "Genoux",
+   "big": "A. GENOUX",
+   "voice_q": "Quel est le pluriel de « genou » ?",
+   "voice_r": "Des genoux, avec un x !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📰",
+    "prompt": "Quel est le pluriel de « journal » ?",
+    "options": [
+     "Journaux",
+     "Journals",
+     "Journales",
+     "Journaus"
+    ],
+    "answer": 0
+   },
+   "short": "Journaux",
+   "big": "A. JOURNAUX",
+   "voice_q": "Quel est le pluriel de « journal » ?",
+   "voice_r": "Des journaux !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎩",
+    "prompt": "Quel est le pluriel de « monsieur » ?",
+    "options": [
+     "Messieurs",
+     "Monsieurs",
+     "Mes sieurs",
+     "Monsieux"
+    ],
+    "answer": 0
+   },
+   "short": "Messieurs",
+   "big": "A. MESSIEURS",
+   "voice_q": "Quel est le pluriel de « monsieur » ?",
+   "voice_r": "Messieurs !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👒",
+    "prompt": "Quel est le pluriel de « madame » ?",
+    "options": [
+     "Mesdames",
+     "Madames",
+     "Mes dames",
+     "Madamex"
+    ],
+    "answer": 0
+   },
+   "short": "Mesdames",
+   "big": "A. MESDAMES",
+   "voice_q": "Quel est le pluriel de « madame » ?",
+   "voice_r": "Mesdames !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
