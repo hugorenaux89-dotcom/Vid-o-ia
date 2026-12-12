@@ -48,7 +48,7 @@ qcm("contraires_qcm", "CONTRAIRES", "↔️", ["↔️", "🔤", "📚", "✏️
     ("🌱", "Quel est le contraire de « fertile » ?", ["Stérile", "Fécond", "Riche", "Vert"], 0, "Stérile", "Stérile !", ""),
     ("🤝", "Quel est le contraire de « allié » ?", ["Ennemi", "Ami", "Voisin", "Cousin"], 0, "Ennemi", "Ennemi !", ""),
     ("🔊", "Quel est le contraire de « bruyant » ?", ["Silencieux", "Sonore", "Fort", "Joyeux"], 0, "Silencieux", "Silencieux !", ""),
-    ("🎁", "Quel est le contraire de « généreux » ?", ["Avare", "Gentil", "Riche", "Poli"], 0, "Avare", "Avare !", ""),
+    ("🎁", "Quel est le contraire de « généreux » ?", ["Avare", "Gentil", "Riche", "Poli"], 0, "Avare", "C'est avare, le contraire de généreux !", ""),
     ("🌫️", "Quel est le contraire de « flou » ?", ["Net", "Trouble", "Sombre", "Vague"], 0, "Net", "Net !", ""),
     ("🏔️", "Quel est le contraire de « ascension » ?", ["Descente", "Montée", "Sommet", "Escalade"], 0, "Descente", "Descente !", ""),
     ("🧊", "Quel est le contraire de « geler » ?", ["Dégeler", "Refroidir", "Glacer", "Figer"], 0, "Dégeler", "Dégeler !", ""),
