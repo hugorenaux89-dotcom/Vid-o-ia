@@ -1,0 +1,137 @@
+{
+ "title": "HÔTEL",
+ "logo": "🏨",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏨",
+   "🛎️",
+   "🔑",
+   "🧳",
+   "🛏️"
+  ]
+ },
+ "accroche_screen": "10 TRUCS\nDE L'HÔTEL !",
+ "accroche_voice": "Dix choses de l'hôtel cachées dans les émojis. Bienvenue à la réception !",
+ "default_qtext": "QUOI ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛎️🧑‍💼🏨"
+   },
+   "short": "Réception",
+   "big": "LA\nRÉCEPTION",
+   "voice_r": "C'est la réception ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔑🚪🔢"
+   },
+   "short": "Clé de chambre",
+   "big": "LA CLÉ DE\nCHAMBRE",
+   "voice_r": "C'est la clé de la chambre !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧳👨‍💼🛗"
+   },
+   "short": "Bagagiste",
+   "big": "LE\nBAGAGISTE",
+   "voice_r": "C'est le bagagiste ! Bien joué !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛏️🍫🌙"
+   },
+   "short": "Chocolat sur",
+   "big": "LE CHOCOLAT\nSUR L'OREILLER",
+   "voice_r": "C'est le chocolat sur l'oreiller !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧖🛁🤍"
+   },
+   "short": "Peignoir",
+   "big": "LE\nPEIGNOIR",
+   "voice_r": "C'est le peignoir !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍽️🚪🛒"
+   },
+   "short": "Service en",
+   "big": "LE SERVICE\nEN CHAMBRE",
+   "voice_r": "C'est le service en chambre ! Bravo !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚫🔔🚪"
+   },
+   "short": "Ne pas",
+   "big": "NE PAS\nDÉRANGER",
+   "voice_r": "C'est la pancarte ne pas déranger !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥐☕🍳"
+   },
+   "short": "Petit-déjeuner",
+   "big": "LE BUFFET DU\nPETIT-DÉJ",
+   "voice_r": "C'est le buffet du petit-déjeuner !",
+   "voice_q": "Concentre-toi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧴🧼🎁"
+   },
+   "short": "Savonnettes",
+   "big": "LES PETITS\nSAVONS",
+   "voice_r": "Ce sont les petits savons !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⭐⭐⭐⭐⭐"
+   },
+   "short": "Cinq étoiles",
+   "big": "CINQ\nÉTOILES",
+   "voice_r": "C'est un hôtel cinq étoiles !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

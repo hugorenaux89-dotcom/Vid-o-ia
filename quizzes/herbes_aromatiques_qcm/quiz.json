@@ -1,0 +1,221 @@
+{
+ "title": "HERBES",
+ "logo": "🌿",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌿",
+   "🍃",
+   "🪴",
+   "🍝",
+   "🧄"
+  ]
+ },
+ "accroche_screen": "QUELLE\nHERBE ?",
+ "accroche_voice": "Dix questions sur les herbes aromatiques. Ça sent bon !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍬",
+    "prompt": "Quelle herbe donne leur goût frais à beaucoup de chewing-gums ?",
+    "options": [
+     "La menthe",
+     "Le persil",
+     "Le thym",
+     "L'aneth"
+    ],
+    "answer": 0
+   },
+   "short": "Menthe",
+   "big": "A. LA MENTHE",
+   "voice_q": "Quelle herbe donne leur goût frais à beaucoup de chewing-gums ?",
+   "voice_r": "C'est la menthe ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐟",
+    "prompt": "Quelle herbe aux fines feuilles accompagne souvent le saumon ?",
+    "options": [
+     "L'aneth",
+     "Le romarin",
+     "Le laurier",
+     "La sauge"
+    ],
+    "answer": 0
+   },
+   "short": "Aneth",
+   "big": "A. L'ANETH",
+   "voice_q": "Quelle herbe aux fines feuilles accompagne souvent le saumon ?",
+   "voice_r": "C'est l'aneth !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍲",
+    "prompt": "Quelle feuille met-on entière dans le pot-au-feu ?",
+    "options": [
+     "Le laurier",
+     "Le basilic",
+     "La menthe",
+     "La coriandre"
+    ],
+    "answer": 0
+   },
+   "short": "Laurier",
+   "big": "A. LE LAURIER",
+   "voice_q": "Quelle feuille met-on entière dans le pot-au-feu ?",
+   "voice_r": "C'est le laurier ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏆",
+    "prompt": "Avec quelles feuilles couronnait-on les vainqueurs dans l'Antiquité ?",
+    "options": [
+     "Le laurier",
+     "Le persil",
+     "Le thym",
+     "L'estragon"
+    ],
+    "answer": 0
+   },
+   "short": "Laurier",
+   "big": "A. LE LAURIER",
+   "voice_q": "Avec quelles feuilles couronnait-on les vainqueurs dans l'Antiquité ?",
+   "voice_r": "Une couronne de laurier !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧅",
+    "prompt": "Quelle herbe ressemble à de longs brins verts au goût d'oignon ?",
+    "options": [
+     "La ciboulette",
+     "Le romarin",
+     "Le cerfeuil",
+     "L'origan"
+    ],
+    "answer": 0
+   },
+   "short": "Ciboulette",
+   "big": "A. LA CIBOULETTE",
+   "voice_q": "Quelle herbe ressemble à de longs brins verts au goût d'oignon ?",
+   "voice_r": "C'est la ciboulette !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍕",
+    "prompt": "Quelle herbe saupoudre-t-on souvent sur la pizza ?",
+    "options": [
+     "L'origan",
+     "L'aneth",
+     "La menthe",
+     "Le laurier"
+    ],
+    "answer": 0
+   },
+   "short": "Origan",
+   "big": "A. L'ORIGAN",
+   "voice_q": "Quelle herbe saupoudre-t-on souvent sur la pizza ?",
+   "voice_r": "C'est l'origan ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌲",
+    "prompt": "Quelle herbe a des feuilles en forme de petites aiguilles ?",
+    "options": [
+     "Le romarin",
+     "Le basilic",
+     "Le persil",
+     "La sauge"
+    ],
+    "answer": 0
+   },
+   "short": "Romarin",
+   "big": "A. LE ROMARIN",
+   "voice_q": "Quelle herbe a des feuilles en forme de petites aiguilles ?",
+   "voice_r": "C'est le romarin !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥘",
+    "prompt": "Quel mélange d'herbes s'appelle « herbes de … » ?",
+    "options": [
+     "Provence",
+     "Bretagne",
+     "Normandie",
+     "Savoie"
+    ],
+    "answer": 0
+   },
+   "short": "Provence",
+   "big": "A. PROVENCE",
+   "voice_q": "Quel mélange d'herbes s'appelle « herbes de … » ?",
+   "voice_r": "Les herbes de Provence !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌮",
+    "prompt": "Quelle herbe adore la cuisine mexicaine et asiatique ?",
+    "options": [
+     "La coriandre",
+     "Le laurier",
+     "Le thym",
+     "Le romarin"
+    ],
+    "answer": 0
+   },
+   "short": "Coriandre",
+   "big": "A. LA CORIANDRE",
+   "voice_q": "Quelle herbe adore la cuisine mexicaine et asiatique ?",
+   "voice_r": "C'est la coriandre !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍷",
+    "prompt": "Quelle herbe parfume la célèbre sauce béarnaise ?",
+    "options": [
+     "L'estragon",
+     "Le basilic",
+     "La menthe",
+     "L'aneth"
+    ],
+    "answer": 0
+   },
+   "short": "Estragon",
+   "big": "A. L'ESTRAGON",
+   "voice_q": "Quelle herbe parfume la célèbre sauce béarnaise ?",
+   "voice_r": "C'est l'estragon !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

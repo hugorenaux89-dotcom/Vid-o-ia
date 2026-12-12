@@ -1,0 +1,221 @@
+{
+ "title": "LANGAGE SMS",
+ "logo": "📱",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📱",
+   "💬",
+   "😂",
+   "⌨️",
+   "📲"
+  ]
+ },
+ "accroche_screen": "QUE VEUT\nDIRE CE SMS ?",
+ "accroche_voice": "Dix abréviations de SMS à décoder. Tu parles le texto ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😂",
+    "prompt": "Que veut dire « MDR » ?",
+    "options": [
+     "Mort de rire",
+     "Merci de répondre",
+     "Mise de rien",
+     "Mon dernier rendez-vous"
+    ],
+    "answer": 0
+   },
+   "short": "Mort de rire",
+   "big": "A. MORT DE RIRE",
+   "voice_q": "Que veut dire « MDR » ?",
+   "voice_r": "Ça veut dire mort de rire ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🙏",
+    "prompt": "Que veut dire « STP » ?",
+    "options": [
+     "S'il te plaît",
+     "Sans te presser",
+     "Sois très poli",
+     "Sur ta page"
+    ],
+    "answer": 0
+   },
+   "short": "S'il te plaît",
+   "big": "A. S'IL TE PLAÎT",
+   "voice_q": "Que veut dire « STP » ?",
+   "voice_r": "Ça veut dire s'il te plaît !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😌",
+    "prompt": "Que veut dire « TKT » ?",
+    "options": [
+     "T'inquiète",
+     "Tu kiffes trop",
+     "Tout le temps",
+     "Ton koala"
+    ],
+    "answer": 0
+   },
+   "short": "T'inquiète",
+   "big": "A. T'INQUIÈTE",
+   "voice_q": "Que veut dire « TKT » ?",
+   "voice_r": "Ça veut dire t'inquiète ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤷",
+    "prompt": "Que veut dire « JSP » ?",
+    "options": [
+     "Je sais pas",
+     "Je suis parti",
+     "J'ai sommeil",
+     "Jamais sans portable"
+    ],
+    "answer": 0
+   },
+   "short": "Je sais pas",
+   "big": "A. JE SAIS PAS",
+   "voice_q": "Que veut dire « JSP » ?",
+   "voice_r": "Ça veut dire je sais pas !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😔",
+    "prompt": "Que veut dire « DSL » ?",
+    "options": [
+     "Désolé",
+     "Dis salut",
+     "Deux sous",
+     "De sortie là"
+    ],
+    "answer": 0
+   },
+   "short": "Désolé",
+   "big": "A. DÉSOLÉ",
+   "voice_q": "Que veut dire « DSL » ?",
+   "voice_r": "Ça veut dire désolé !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👋",
+    "prompt": "Que veut dire « SLT » ?",
+    "options": [
+     "Salut",
+     "Sans lait",
+     "Sale temps",
+     "Ça le tue"
+    ],
+    "answer": 0
+   },
+   "short": "Salut",
+   "big": "A. SALUT",
+   "voice_q": "Que veut dire « SLT » ?",
+   "voice_r": "Ça veut dire salut ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "➕",
+    "prompt": "Que veut dire « BCP » ?",
+    "options": [
+     "Beaucoup",
+     "Bon courage pote",
+     "Bientôt chez papa",
+     "Bien compris"
+    ],
+    "answer": 0
+   },
+   "short": "Beaucoup",
+   "big": "A. BEAUCOUP",
+   "voice_q": "Que veut dire « BCP » ?",
+   "voice_r": "Ça veut dire beaucoup !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "❓",
+    "prompt": "Que veut dire « PK » ?",
+    "options": [
+     "Pourquoi",
+     "Parking",
+     "Petit kiwi",
+     "Pas cool"
+    ],
+    "answer": 0
+   },
+   "short": "Pourquoi",
+   "big": "A. POURQUOI",
+   "voice_q": "Que veut dire « PK » ?",
+   "voice_r": "Ça veut dire pourquoi !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⏳",
+    "prompt": "Que veut dire « ASAP » ?",
+    "options": [
+     "Dès que possible",
+     "À samedi après-midi",
+     "Assez parlé",
+     "À ses amis"
+    ],
+    "answer": 0
+   },
+   "short": "Dès que",
+   "big": "A. DÈS QUE POSSIBLE",
+   "voice_q": "Que veut dire « ASAP » ?",
+   "voice_r": "Ça veut dire dès que possible !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👍",
+    "prompt": "Que veut dire « OKLM » ?",
+    "options": [
+     "Au calme",
+     "Okay, le mec",
+     "On kiffe la musique",
+     "Oh, quel matin"
+    ],
+    "answer": 0
+   },
+   "short": "Au calme",
+   "big": "A. AU CALME",
+   "voice_q": "Que veut dire « OKLM » ?",
+   "voice_r": "Ça veut dire au calme !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

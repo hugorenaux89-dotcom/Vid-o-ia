@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐼",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐼",
+   "🎋",
+   "🇨🇳",
+   "🐻",
+   "🍃"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES PANDAS !",
+ "accroche_voice": "Vrai ou faux, spécial pandas. Tout en noir et blanc !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎋",
+    "text": "Le panda géant mange surtout du bambou.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le panda géant mange surtout du bambou.",
+   "voice_r": "Vrai ! Presque toute la journée !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⏱️",
+    "text": "Un panda peut passer plus de douze heures par jour à manger.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un panda peut passer plus de douze heures par jour à manger.",
+   "voice_r": "Vrai ! Le bambou nourrit très peu !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇳",
+    "text": "Les pandas géants vivent à l'état sauvage en Afrique.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les pandas géants vivent à l'état sauvage en Afrique.",
+   "voice_r": "Faux ! Ils vivent dans les montagnes de Chine !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👶",
+    "text": "Un bébé panda est minuscule à la naissance.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un bébé panda est minuscule à la naissance.",
+   "voice_r": "Vrai ! Il est à peu près gros comme une souris !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐻",
+    "text": "Le panda géant est un ours.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le panda géant est un ours.",
+   "voice_r": "Vrai ! Il fait bien partie de la famille des ours !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦊",
+    "text": "Le panda roux ressemble à un petit renard roux.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le panda roux ressemble à un petit renard roux.",
+   "voice_r": "Vrai ! Il est petit, roux, avec une longue queue !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🖐️",
+    "text": "Le panda a une sorte de sixième doigt pour tenir le bambou.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le panda a une sorte de sixième doigt pour tenir le bambou.",
+   "voice_r": "Vrai ! C'est un os du poignet qui l'aide !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😴",
+    "text": "Les pandas hibernent tout l'hiver.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les pandas hibernent tout l'hiver.",
+   "voice_r": "Faux ! Ils n'hibernent pas, contrairement à d'autres ours !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐼",
+    "text": "Les bébés pandas naissent déjà noir et blanc.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les bébés pandas naissent déjà noir et blanc.",
+   "voice_r": "Faux ! Ils naissent roses, presque sans poils !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌳",
+    "text": "Les pandas savent grimper aux arbres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les pandas savent grimper aux arbres.",
+   "voice_r": "Vrai ! Ce sont de bons grimpeurs !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
