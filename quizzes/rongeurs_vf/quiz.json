@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐹",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐹",
+   "🐭",
+   "🐿️",
+   "🦫",
+   "🧀"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES RONGEURS !",
+ "accroche_voice": "Vrai ou faux, spécial rongeurs. Ça grignote !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦷",
+    "text": "Les dents des rongeurs poussent pendant toute leur vie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les dents des rongeurs poussent pendant toute leur vie.",
+   "voice_r": "Vrai ! Ils doivent ronger pour les user !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐹",
+    "text": "Le hamster peut stocker de la nourriture dans ses joues.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le hamster peut stocker de la nourriture dans ses joues.",
+   "voice_r": "Vrai ! Ses joues sont de vraies poches à provisions !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧀",
+    "text": "Les souris préfèrent le fromage à toute autre nourriture.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les souris préfèrent le fromage à toute autre nourriture.",
+   "voice_r": "Faux ! Elles préfèrent les graines et les aliments sucrés !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐿️",
+    "text": "Les écureuils oublient où ils ont caché certaines noisettes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les écureuils oublient où ils ont caché certaines noisettes.",
+   "voice_r": "Vrai ! Ce qui aide à planter de nouveaux arbres !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😴",
+    "text": "La marmotte peut hiberner pendant six mois.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La marmotte peut hiberner pendant six mois.",
+   "voice_r": "Vrai ! Elle dort presque la moitié de l'année !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐇",
+    "text": "Le lapin est un rongeur.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le lapin est un rongeur.",
+   "voice_r": "Faux ! C'est un lagomorphe, une famille différente !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦫",
+    "text": "Le capybara est le plus gros rongeur du monde.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le capybara est le plus gros rongeur du monde.",
+   "voice_r": "Vrai ! Il peut peser plus de cinquante kilos !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌙",
+    "text": "Le hamster est surtout actif la nuit.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le hamster est surtout actif la nuit.",
+   "voice_r": "Vrai ! Il dort le jour et court la nuit dans sa roue !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐀",
+    "text": "Les rats sont des animaux très intelligents.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les rats sont des animaux très intelligents.",
+   "voice_r": "Vrai ! Ils peuvent apprendre à résoudre des labyrinthes !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐭",
+    "text": "Une souris peut se faufiler dans un trou de la taille d'un crayon.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une souris peut se faufiler dans un trou de la taille d'un crayon.",
+   "voice_r": "Vrai ! Son corps est très souple !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

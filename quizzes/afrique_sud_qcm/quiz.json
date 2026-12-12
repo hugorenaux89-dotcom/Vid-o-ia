@@ -1,0 +1,221 @@
+{
+ "title": "AFRIQUE DU SUD",
+ "logo": "🇿🇦",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇿🇦",
+   "🦁",
+   "🐧",
+   "🏉",
+   "⛰️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS SUR\nL'AFRIQUE DU SUD !",
+ "accroche_voice": "Dix questions sur l'Afrique du Sud. C'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛰️",
+    "prompt": "Quelle montagne au sommet plat domine la ville du Cap ?",
+    "options": [
+     "La montagne de la Table",
+     "Le Kilimandjaro",
+     "Le mont Blanc",
+     "L'Everest"
+    ],
+    "answer": 0
+   },
+   "short": "Montagne de la",
+   "big": "A. LA MONTAGNE DE LA TABLE",
+   "voice_q": "Quelle montagne au sommet plat domine la ville du Cap ?",
+   "voice_r": "La montagne de la Table ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦁",
+    "prompt": "Comment appelle-t-on le célèbre parc national sud-africain plein d'animaux sauvages ?",
+    "options": [
+     "Le parc Kruger",
+     "Le parc Astérix",
+     "Central Park",
+     "Le parc de Yellowstone"
+    ],
+    "answer": 0
+   },
+   "short": "Kruger",
+   "big": "A. LE PARC KRUGER",
+   "voice_q": "Comment appelle-t-on le célèbre parc national sud-africain plein d'animaux sauvages ?",
+   "voice_r": "C'est le parc Kruger !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐘",
+    "prompt": "Comment appelle-t-on les cinq grands animaux du safari ?",
+    "options": [
+     "Les Big Five",
+     "Les Fabuleux Cinq",
+     "Les Grands Fauves",
+     "Les Cinq Géants"
+    ],
+    "answer": 0
+   },
+   "short": "Big Five",
+   "big": "A. LES BIG FIVE",
+   "voice_q": "Comment appelle-t-on les cinq grands animaux du safari ?",
+   "voice_r": "Les Big Five ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐧",
+    "prompt": "Quel animal surprenant vit sur certaines plages d'Afrique du Sud ?",
+    "options": [
+     "Le manchot",
+     "L'ours polaire",
+     "Le phoque moine",
+     "Le morse"
+    ],
+    "answer": 0
+   },
+   "short": "Manchot",
+   "big": "A. LE MANCHOT",
+   "voice_q": "Quel animal surprenant vit sur certaines plages d'Afrique du Sud ?",
+   "voice_r": "Le manchot du Cap !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦌",
+    "prompt": "Quelle antilope sautillante a donné son surnom à l'équipe de rugby nationale ?",
+    "options": [
+     "Le springbok",
+     "Le gnou",
+     "L'impala",
+     "Le kudu"
+    ],
+    "answer": 0
+   },
+   "short": "Springbok",
+   "big": "A. LE SPRINGBOK",
+   "voice_q": "Quelle antilope sautillante a donné son surnom à l'équipe de rugby nationale ?",
+   "voice_r": "Le springbok !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Quel cap au sud de l'Afrique est célèbre pour ses tempêtes ?",
+    "options": [
+     "Le cap de Bonne-Espérance",
+     "Le cap Horn",
+     "Le cap Nord",
+     "Le cap Canaveral"
+    ],
+    "answer": 0
+   },
+   "short": "Bonne-Espéranc",
+   "big": "A. LE CAP DE BONNE-ESPÉRANCE",
+   "voice_q": "Quel cap au sud de l'Afrique est célèbre pour ses tempêtes ?",
+   "voice_r": "Le cap de Bonne-Espérance ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗣️",
+    "prompt": "Combien de langues officielles compte l'Afrique du Sud ?",
+    "options": [
+     "Douze",
+     "Une",
+     "Trois",
+     "Cinquante"
+    ],
+    "answer": 0
+   },
+   "short": "Douze",
+   "big": "A. DOUZE",
+   "voice_q": "Combien de langues officielles compte l'Afrique du Sud ?",
+   "voice_r": "Douze langues officielles !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💎",
+    "prompt": "Quelle pierre précieuse est extraite en grande quantité en Afrique du Sud ?",
+    "options": [
+     "Le diamant",
+     "L'émeraude",
+     "Le rubis",
+     "Le saphir"
+    ],
+    "answer": 0
+   },
+   "short": "Diamant",
+   "big": "A. LE DIAMANT",
+   "voice_q": "Quelle pierre précieuse est extraite en grande quantité en Afrique du Sud ?",
+   "voice_r": "Le diamant !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚽",
+    "prompt": "Quelle compétition sportive mondiale l'Afrique du Sud a-t-elle accueillie en 2010 ?",
+    "options": [
+     "La Coupe du monde de football",
+     "Les Jeux olympiques",
+     "Le Tour de France",
+     "Wimbledon"
+    ],
+    "answer": 0
+   },
+   "short": "Coupe du monde",
+   "big": "A. LA COUPE DU MONDE DE FOOTBALL",
+   "voice_q": "Quelle compétition sportive mondiale l'Afrique du Sud a-t-elle accueillie en 2010 ?",
+   "voice_r": "La Coupe du monde de football !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎺",
+    "prompt": "Comment s'appelle la longue trompette bruyante des supporters sud-africains ?",
+    "options": [
+     "Le vuvuzela",
+     "Le cor",
+     "La trompette",
+     "Le didgeridoo"
+    ],
+    "answer": 0
+   },
+   "short": "Vuvuzela",
+   "big": "A. LE VUVUZELA",
+   "voice_q": "Comment s'appelle la longue trompette bruyante des supporters sud-africains ?",
+   "voice_r": "C'est le vuvuzela !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

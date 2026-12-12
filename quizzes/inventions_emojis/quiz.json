@@ -1,0 +1,137 @@
+{
+ "title": "INVENTIONS",
+ "logo": "💡",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "💡",
+   "⚙️",
+   "🔬",
+   "📱",
+   "🚀"
+  ]
+ },
+ "accroche_screen": "10 INVENTIONS\nEN EMOJIS !",
+ "accroche_voice": "Dix grandes inventions cachées dans les émojis. À toi de trouver !",
+ "default_qtext": "QUELLE\nINVENTION ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛞🪨"
+   },
+   "short": "La roue",
+   "big": "LA ROUE",
+   "voice_r": "C'est la roue ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📖🖨️"
+   },
+   "short": "L'imprimerie",
+   "big": "L'IMPRIMERIE",
+   "voice_r": "C'est l'imprimerie !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "☎️🗣️"
+   },
+   "short": "Le téléphone",
+   "big": "LE\nTÉLÉPHONE",
+   "voice_r": "C'est le téléphone ! Bien joué !",
+   "voice_q": "Et celle-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔭⭐"
+   },
+   "short": "La lunette",
+   "big": "LA LUNETTE\nASTRONOMIQUE",
+   "voice_r": "C'est la lunette astronomique !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪂☁️"
+   },
+   "short": "Le parachute",
+   "big": "LE\nPARACHUTE",
+   "voice_r": "C'est le parachute !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💉🦠"
+   },
+   "short": "Le vaccin",
+   "big": "LE VACCIN",
+   "voice_r": "C'est le vaccin ! Bravo !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📷🖼️"
+   },
+   "short": "L'appareil",
+   "big": "L'APPAREIL\nPHOTO",
+   "voice_r": "C'est l'appareil photo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌐💻"
+   },
+   "short": "Internet",
+   "big": "INTERNET",
+   "voice_r": "C'est Internet !",
+   "voice_q": "Concentre-toi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "✈️👨‍✈️"
+   },
+   "short": "L'avion",
+   "big": "L'AVION",
+   "voice_r": "C'est l'avion !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📺📡"
+   },
+   "short": "La télévision",
+   "big": "LA\nTÉLÉVISION",
+   "voice_r": "C'est la télévision !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

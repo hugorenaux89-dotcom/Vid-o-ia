@@ -1,0 +1,221 @@
+{
+ "title": "CORÉE DU SUD",
+ "logo": "🇰🇷",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇰🇷",
+   "🎤",
+   "🥢",
+   "🥋",
+   "📱"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS SUR\nLA CORÉE DU SUD !",
+ "accroche_voice": "Dix questions sur la Corée du Sud. C'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎤",
+    "prompt": "Comment appelle-t-on la musique pop coréenne célèbre dans le monde entier ?",
+    "options": [
+     "La K-pop",
+     "La J-pop",
+     "Le reggae",
+     "La salsa"
+    ],
+    "answer": 0
+   },
+   "short": "K-pop",
+   "big": "A. LA K-POP",
+   "voice_q": "Comment appelle-t-on la musique pop coréenne célèbre dans le monde entier ?",
+   "voice_r": "C'est la K-pop ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥋",
+    "prompt": "Quel art martial avec beaucoup de coups de pied vient de Corée ?",
+    "options": [
+     "Le taekwondo",
+     "Le judo",
+     "Le karaté",
+     "La boxe"
+    ],
+    "answer": 0
+   },
+   "short": "Taekwondo",
+   "big": "A. LE TAEKWONDO",
+   "voice_q": "Quel art martial avec beaucoup de coups de pied vient de Corée ?",
+   "voice_r": "C'est le taekwondo !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👘",
+    "prompt": "Comment s'appelle la tenue traditionnelle coréenne aux couleurs vives ?",
+    "options": [
+     "Le hanbok",
+     "Le kimono",
+     "Le sari",
+     "Le kilt"
+    ],
+    "answer": 0
+   },
+   "short": "Hanbok",
+   "big": "A. LE HANBOK",
+   "voice_q": "Comment s'appelle la tenue traditionnelle coréenne aux couleurs vives ?",
+   "voice_r": "C'est le hanbok ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍚",
+    "prompt": "Quel plat coréen est un bol de riz garni de légumes, d'un œuf et de sauce piquante ?",
+    "options": [
+     "Le bibimbap",
+     "Le sushi",
+     "Le pad thaï",
+     "Le risotto"
+    ],
+    "answer": 0
+   },
+   "short": "Bibimbap",
+   "big": "A. LE BIBIMBAP",
+   "voice_q": "Quel plat coréen est un bol de riz garni de légumes, d'un œuf et de sauce piquante ?",
+   "voice_r": "C'est le bibimbap !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔤",
+    "prompt": "Comment s'appelle l'alphabet coréen ?",
+    "options": [
+     "Le hangeul",
+     "Le cyrillique",
+     "Le latin",
+     "Les kanjis"
+    ],
+    "answer": 0
+   },
+   "short": "Hangeul",
+   "big": "A. LE HANGEUL",
+   "voice_q": "Comment s'appelle l'alphabet coréen ?",
+   "voice_r": "C'est le hangeul !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥢",
+    "prompt": "En quelle matière sont souvent les baguettes en Corée ?",
+    "options": [
+     "En métal",
+     "En chocolat",
+     "En verre",
+     "En papier"
+    ],
+    "answer": 0
+   },
+   "short": "Métal",
+   "big": "A. EN MÉTAL",
+   "voice_q": "En quelle matière sont souvent les baguettes en Corée ?",
+   "voice_r": "En métal ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📱",
+    "prompt": "Quelle grande marque de téléphones et d'écrans est coréenne ?",
+    "options": [
+     "Samsung",
+     "Apple",
+     "Nokia",
+     "Sony"
+    ],
+    "answer": 0
+   },
+   "short": "Samsung",
+   "big": "A. SAMSUNG",
+   "voice_q": "Quelle grande marque de téléphones et d'écrans est coréenne ?",
+   "voice_r": "C'est Samsung !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏅",
+    "prompt": "Quelle ville coréenne a accueilli les Jeux olympiques d'hiver en 2018 ?",
+    "options": [
+     "Pyeongchang",
+     "Tokyo",
+     "Pékin",
+     "Sapporo"
+    ],
+    "answer": 0
+   },
+   "short": "Pyeongchang",
+   "big": "A. PYEONGCHANG",
+   "voice_q": "Quelle ville coréenne a accueilli les Jeux olympiques d'hiver en 2018 ?",
+   "voice_r": "C'est Pyeongchang !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌸",
+    "prompt": "Quelle fleur est l'emblème national de la Corée du Sud ?",
+    "options": [
+     "L'hibiscus de Syrie",
+     "La rose",
+     "La tulipe",
+     "Le tournesol"
+    ],
+    "answer": 0
+   },
+   "short": "Hibiscus",
+   "big": "A. L'HIBISCUS DE SYRIE",
+   "voice_q": "Quelle fleur est l'emblème national de la Corée du Sud ?",
+   "voice_r": "L'hibiscus de Syrie !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇵",
+    "prompt": "Quel pays voisin se trouve juste au nord de la Corée du Sud ?",
+    "options": [
+     "La Corée du Nord",
+     "Le Japon",
+     "La Russie",
+     "Le Vietnam"
+    ],
+    "answer": 0
+   },
+   "short": "Corée du Nord",
+   "big": "A. LA CORÉE DU NORD",
+   "voice_q": "Quel pays voisin se trouve juste au nord de la Corée du Sud ?",
+   "voice_r": "La Corée du Nord !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
