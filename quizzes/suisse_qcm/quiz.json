@@ -1,0 +1,221 @@
+{
+ "title": "SUISSE",
+ "logo": "🇨🇭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇨🇭",
+   "🏔️",
+   "🧀",
+   "⌚",
+   "🍫"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LA SUISSE !",
+ "accroche_voice": "Dix questions sur la Suisse. Grüezi, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔪",
+    "prompt": "Quel objet pratique à lames multiples porte le nom de la Suisse ?",
+    "options": [
+     "Le couteau suisse",
+     "La cuillère suisse",
+     "Le marteau suisse",
+     "La pince suisse"
+    ],
+    "answer": 0
+   },
+   "short": "Couteau suisse",
+   "big": "A. LE COUTEAU SUISSE",
+   "voice_q": "Quel objet pratique à lames multiples porte le nom de la Suisse ?",
+   "voice_r": "Le couteau suisse ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⌚",
+    "prompt": "Quels objets de précision font la célébrité de l'horlogerie suisse ?",
+    "options": [
+     "Les montres",
+     "Les vélos",
+     "Les jouets",
+     "Les chaussures"
+    ],
+    "answer": 0
+   },
+   "short": "Montres",
+   "big": "A. LES MONTRES",
+   "voice_q": "Quels objets de précision font la célébrité de l'horlogerie suisse ?",
+   "voice_r": "Les montres !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👧",
+    "prompt": "Quelle petite fille des montagnes suisses est l'héroïne d'un célèbre roman ?",
+    "options": [
+     "Heidi",
+     "Alice",
+     "Matilda",
+     "Fifi Brindacier"
+    ],
+    "answer": 0
+   },
+   "short": "Heidi",
+   "big": "A. HEIDI",
+   "voice_q": "Quelle petite fille des montagnes suisses est l'héroïne d'un célèbre roman ?",
+   "voice_r": "C'est Heidi ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "➕",
+    "prompt": "À quoi ressemble le drapeau suisse ?",
+    "options": [
+     "Une croix blanche sur fond rouge",
+     "Trois bandes verticales",
+     "Une étoile jaune",
+     "Un cercle rouge"
+    ],
+    "answer": 0
+   },
+   "short": "Croix blanche",
+   "big": "A. UNE CROIX BLANCHE SUR FOND ROUGE",
+   "voice_q": "À quoi ressemble le drapeau suisse ?",
+   "voice_r": "Une croix blanche sur fond rouge !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏥",
+    "prompt": "Quelle grande organisation humanitaire a été fondée à Genève ?",
+    "options": [
+     "La Croix-Rouge",
+     "L'UNICEF",
+     "Les Restos du cœur",
+     "Greenpeace"
+    ],
+    "answer": 0
+   },
+   "short": "Croix-Rouge",
+   "big": "A. LA CROIX-ROUGE",
+   "voice_q": "Quelle grande organisation humanitaire a été fondée à Genève ?",
+   "voice_r": "La Croix-Rouge !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📯",
+    "prompt": "Comment s'appelle le très long instrument en bois joué dans les montagnes suisses ?",
+    "options": [
+     "Le cor des Alpes",
+     "Le didgeridoo",
+     "La cornemuse",
+     "Le tuba"
+    ],
+    "answer": 0
+   },
+   "short": "Cor des Alpes",
+   "big": "A. LE COR DES ALPES",
+   "voice_q": "Comment s'appelle le très long instrument en bois joué dans les montagnes suisses ?",
+   "voice_r": "Le cor des Alpes ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥔",
+    "prompt": "Quel plat suisse est une galette de pommes de terre râpées dorée à la poêle ?",
+    "options": [
+     "Le rösti",
+     "La fondue",
+     "Le gratin",
+     "La purée"
+    ],
+    "answer": 0
+   },
+   "short": "Rösti",
+   "big": "A. LE RÖSTI",
+   "voice_q": "Quel plat suisse est une galette de pommes de terre râpées dorée à la poêle ?",
+   "voice_r": "C'est le rösti !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔬",
+    "prompt": "Comment s'appelle le grand laboratoire de physique près de Genève ?",
+    "options": [
+     "Le CERN",
+     "La NASA",
+     "L'ONU",
+     "L'UNESCO"
+    ],
+    "answer": 0
+   },
+   "short": "CERN",
+   "big": "A. LE CERN",
+   "voice_q": "Comment s'appelle le grand laboratoire de physique près de Genève ?",
+   "voice_r": "C'est le CERN !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌍",
+    "prompt": "Quelle ville suisse au bord d'un lac accueille de nombreuses organisations internationales ?",
+    "options": [
+     "Genève",
+     "Lyon",
+     "Milan",
+     "Munich"
+    ],
+    "answer": 0
+   },
+   "short": "Genève",
+   "big": "A. GENÈVE",
+   "voice_q": "Quelle ville suisse au bord d'un lac accueille de nombreuses organisations internationales ?",
+   "voice_r": "C'est Genève !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌐",
+    "prompt": "La Suisse a-t-elle une mer ?",
+    "options": [
+     "Non, aucune",
+     "Oui, la mer du Nord",
+     "Oui, la Méditerranée",
+     "Oui, la mer Noire"
+    ],
+    "answer": 0
+   },
+   "short": "Non",
+   "big": "A. NON, AUCUNE",
+   "voice_q": "La Suisse a-t-elle une mer ?",
+   "voice_r": "Non, aucune mer !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

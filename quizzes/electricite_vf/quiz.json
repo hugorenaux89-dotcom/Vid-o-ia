@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "⚡",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "⚡",
+   "🔌",
+   "💡",
+   "🔋",
+   "🌩️"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nL'ÉLECTRICITÉ !",
+ "accroche_voice": "Vrai ou faux, spécial électricité. Attention, ça décoiffe !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔌",
+    "text": "Il ne faut jamais mettre les doigts dans une prise électrique.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il ne faut jamais mettre les doigts dans une prise électrique.",
+   "voice_r": "Vrai ! C'est très dangereux, il y a du courant !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💧",
+    "text": "L'eau et l'électricité font bon ménage.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "L'eau et l'électricité font bon ménage.",
+   "voice_r": "Faux ! L'eau conduit le courant : c'est très dangereux !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐟",
+    "text": "Certains poissons peuvent produire de l'électricité.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certains poissons peuvent produire de l'électricité.",
+   "voice_r": "Vrai ! L'anguille électrique peut envoyer de fortes décharges !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎈",
+    "text": "Frotter un ballon sur ses cheveux crée de l'électricité statique.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Frotter un ballon sur ses cheveux crée de l'électricité statique.",
+   "voice_r": "Vrai ! C'est pour ça que les cheveux se dressent !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐦",
+    "text": "Un oiseau posé sur un seul fil électrique ne s'électrocute pas.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un oiseau posé sur un seul fil électrique ne s'électrocute pas.",
+   "voice_r": "Vrai ! Le courant ne passe pas à travers lui !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔋",
+    "text": "Une pile contient de l'électricité en réserve.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une pile contient de l'électricité en réserve.",
+   "voice_r": "Vrai ! Elle la produit grâce à une réaction chimique !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪵",
+    "text": "Le bois conduit très bien l'électricité.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le bois conduit très bien l'électricité.",
+   "voice_r": "Faux ! Le bois sec est un isolant, comme le plastique !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧲",
+    "text": "Les aimants et l'électricité n'ont aucun lien.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les aimants et l'électricité n'ont aucun lien.",
+   "voice_r": "Faux ! L'électricité peut créer un aimant, c'est l'électroaimant !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌩️",
+    "text": "Pendant un orage, il vaut mieux s'abriter sous un arbre isolé.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Pendant un orage, il vaut mieux s'abriter sous un arbre isolé.",
+   "voice_r": "Faux ! C'est dangereux : la foudre tombe souvent sur les arbres !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧠",
+    "text": "Notre cerveau fonctionne avec de petits signaux électriques.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Notre cerveau fonctionne avec de petits signaux électriques.",
+   "voice_r": "Vrai ! Nos neurones communiquent grâce à l'électricité !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -1,0 +1,137 @@
+{
+ "title": "MAISON",
+ "logo": "🏠",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏠",
+   "🔌",
+   "🧺",
+   "🍽️",
+   "🧹"
+  ]
+ },
+ "accroche_screen": "10 APPAREILS\nEN EMOJIS !",
+ "accroche_voice": "Dix appareils de la maison cachés dans les émojis. Branche ton cerveau !",
+ "default_qtext": "QUEL\nAPPAREIL ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👕🫧🌀"
+   },
+   "short": "Lave-linge",
+   "big": "LE\nLAVE-LINGE",
+   "voice_r": "C'est le lave-linge ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍽️🫧🚿"
+   },
+   "short": "Lave-vaisselle",
+   "big": "LE LAVE-\nVAISSELLE",
+   "voice_r": "C'est le lave-vaisselle !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👔🔥📐"
+   },
+   "short": "Fer à repasser",
+   "big": "LE FER À\nREPASSER",
+   "voice_r": "C'est le fer à repasser ! Bien joué !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💇💨🔥"
+   },
+   "short": "Sèche-cheveux",
+   "big": "LE SÈCHE-\nCHEVEUX",
+   "voice_r": "C'est le sèche-cheveux !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍓🍌🌪️"
+   },
+   "short": "Mixeur",
+   "big": "LE MIXEUR",
+   "voice_r": "C'est le mixeur !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💧🔥☕"
+   },
+   "short": "Bouilloire",
+   "big": "LA\nBOUILLOIRE",
+   "voice_r": "C'est la bouilloire ! Bravo !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥖🔥🍗"
+   },
+   "short": "Four",
+   "big": "LE FOUR",
+   "voice_r": "C'est le four !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔥🏠❄️"
+   },
+   "short": "Radiateur",
+   "big": "LE\nRADIATEUR",
+   "voice_r": "C'est le radiateur !",
+   "voice_q": "On enchaîne !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "☕⚙️"
+   },
+   "short": "Cafetière",
+   "big": "LA\nCAFETIÈRE",
+   "voice_r": "C'est la cafetière !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍳🔥🔵"
+   },
+   "short": "Plaque de",
+   "big": "LA PLAQUE\nDE CUISSON",
+   "voice_r": "C'est la plaque de cuisson !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "PÂTISSERIES",
+ "logo": "🧁",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧁",
+   "🍰",
+   "🥐",
+   "🍮",
+   "🎂"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES PÂTISSERIES !",
+ "accroche_voice": "Dix questions sur les pâtisseries. Miam, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚡",
+    "prompt": "Quelle pâtisserie allongée fourrée de crème porte un nom lié à l'orage ?",
+    "options": [
+     "L'éclair",
+     "Le tonnerre",
+     "La tornade",
+     "La tempête"
+    ],
+    "answer": 0
+   },
+   "short": "Éclair",
+   "big": "A. L'ÉCLAIR",
+   "voice_q": "Quelle pâtisserie allongée fourrée de crème porte un nom lié à l'orage ?",
+   "voice_r": "C'est l'éclair ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚴",
+    "prompt": "Quelle pâtisserie en forme de roue a été créée en hommage à une course cycliste ?",
+    "options": [
+     "Le paris-brest",
+     "Le saint-honoré",
+     "Le baba",
+     "Le flan"
+    ],
+    "answer": 0
+   },
+   "short": "Paris-brest",
+   "big": "A. LE PARIS-BREST",
+   "voice_q": "Quelle pâtisserie en forme de roue a été créée en hommage à une course cycliste ?",
+   "voice_r": "C'est le paris-brest !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛪",
+    "prompt": "Quelle pâtisserie à deux choux superposés rappelle une sœur en habit ?",
+    "options": [
+     "La religieuse",
+     "La duchesse",
+     "La princesse",
+     "La marquise"
+    ],
+    "answer": 0
+   },
+   "short": "Religieuse",
+   "big": "A. LA RELIGIEUSE",
+   "voice_q": "Quelle pâtisserie à deux choux superposés rappelle une sœur en habit ?",
+   "voice_r": "C'est la religieuse ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍎",
+    "prompt": "Quelle tarte aux pommes se cuit à l'envers, avec le caramel en dessous ?",
+    "options": [
+     "La tarte Tatin",
+     "La tarte au citron",
+     "La tarte bourdaloue",
+     "La tarte normande"
+    ],
+    "answer": 0
+   },
+   "short": "Tatin",
+   "big": "A. LA TARTE TATIN",
+   "voice_q": "Quelle tarte aux pommes se cuit à l'envers, avec le caramel en dessous ?",
+   "voice_r": "La tarte Tatin !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍫",
+    "prompt": "Comment s'appellent les petits choux garnis de glace et nappés de chocolat chaud ?",
+    "options": [
+     "Les profiteroles",
+     "Les chouquettes",
+     "Les meringues",
+     "Les macarons"
+    ],
+    "answer": 0
+   },
+   "short": "Profiteroles",
+   "big": "A. LES PROFITEROLES",
+   "voice_q": "Comment s'appellent les petits choux garnis de glace et nappés de chocolat chaud ?",
+   "voice_r": "Les profiteroles !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥚",
+    "prompt": "Quelle pâtisserie légère est faite de blancs d'œufs battus avec du sucre ?",
+    "options": [
+     "La meringue",
+     "La brioche",
+     "Le cake",
+     "Le crumble"
+    ],
+    "answer": 0
+   },
+   "short": "Meringue",
+   "big": "A. LA MERINGUE",
+   "voice_q": "Quelle pâtisserie légère est faite de blancs d'œufs battus avec du sucre ?",
+   "voice_r": "La meringue ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍬",
+    "prompt": "Quels petits choux sont recouverts de grains de sucre ?",
+    "options": [
+     "Les chouquettes",
+     "Les éclairs",
+     "Les cannelés",
+     "Les financiers"
+    ],
+    "answer": 0
+   },
+   "short": "Chouquettes",
+   "big": "A. LES CHOUQUETTES",
+   "voice_q": "Quels petits choux sont recouverts de grains de sucre ?",
+   "voice_r": "Les chouquettes !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍰",
+    "prompt": "Quel gâteau aux couches de biscuit, café et chocolat porte le nom d'un lieu de spectacle ?",
+    "options": [
+     "L'opéra",
+     "Le théâtre",
+     "Le cinéma",
+     "Le cirque"
+    ],
+    "answer": 0
+   },
+   "short": "Opéra",
+   "big": "A. L'OPÉRA",
+   "voice_q": "Quel gâteau aux couches de biscuit, café et chocolat porte le nom d'un lieu de spectacle ?",
+   "voice_r": "C'est l'opéra !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍮",
+    "prompt": "Quel dessert à la crème a une fine croûte de sucre caramélisé à casser ?",
+    "options": [
+     "La crème catalane",
+     "La mousse au chocolat",
+     "Le riz au lait",
+     "L'île flottante"
+    ],
+    "answer": 0
+   },
+   "short": "Crème catalane",
+   "big": "A. LA CRÈME CATALANE",
+   "voice_q": "Quel dessert à la crème a une fine croûte de sucre caramélisé à casser ?",
+   "voice_r": "La crème catalane, cousine de la crème brûlée !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍋",
+    "prompt": "Quelle tarte est garnie de crème au citron et de meringue ?",
+    "options": [
+     "La tarte au citron meringuée",
+     "La tarte aux fraises",
+     "La tarte aux poires",
+     "La tarte au sucre"
+    ],
+    "answer": 0
+   },
+   "short": "Citron",
+   "big": "A. LA TARTE AU CITRON MERINGUÉE",
+   "voice_q": "Quelle tarte est garnie de crème au citron et de meringue ?",
+   "voice_r": "La tarte au citron meringuée !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
