@@ -339,18 +339,24 @@ def calque_ecran(sc, th):
     lu = W - 140
     if typ == "liste":
         items = sc.get("items", [])
-        f = pol(nompol, 54)
-        y = 10
-        coche = emoji("✅", 50)
         coul = "#1d1d1d" if clair(fond) else txt
-        for it in items:
-            ls = lignes(it, f, lu - 80, d)
-            im.alpha_composite(coche, (70, int(y + 8)))
+        t = 54
+        while True:  # réduit la police jusqu'à ce que la liste tienne dans le cadre
+            f = pol(nompol, t)
+            blocs = [lignes(it, f, lu - 80, d) for it in items]
+            h = 10 + sum(len(b) * t * 1.22 + 14 for b in blocs)
+            if h <= 410 or t <= 34:
+                break
+            t -= 4
+        coche = emoji("✅", int(t * 0.93))
+        y = 10
+        for ls in blocs:
+            im.alpha_composite(coche, (70, int(y + t * 0.15)))
             for l in ls:
                 d.text((140, y), l, font=f, fill=coul)
-                y += 66
+                y += t * 1.22
             y += 14
-        return im.crop((0, 0, W, min(420, y + 10)))
+        return im.crop((0, 0, W, min(420, int(y + 10))))
     nom = "sans" if typ == "formule" else nompol
     t = 104 if typ in ("titre", "formule") else 82
     while t > 40:
