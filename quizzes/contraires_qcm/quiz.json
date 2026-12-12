@@ -1,0 +1,221 @@
+{
+ "title": "CONTRAIRES",
+ "logo": "↔️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "↔️",
+   "🔤",
+   "📚",
+   "✏️",
+   "🧠"
+  ]
+ },
+ "accroche_screen": "10 CONTRAIRES\nÀ TROUVER !",
+ "accroche_voice": "Dix mots, trouve leur contraire. Attention aux pièges !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌱",
+    "prompt": "Quel est le contraire de « fertile » ?",
+    "options": [
+     "Stérile",
+     "Fécond",
+     "Riche",
+     "Vert"
+    ],
+    "answer": 0
+   },
+   "short": "Stérile",
+   "big": "A. STÉRILE",
+   "voice_q": "Quel est le contraire de « fertile » ?",
+   "voice_r": "Stérile ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤝",
+    "prompt": "Quel est le contraire de « allié » ?",
+    "options": [
+     "Ennemi",
+     "Ami",
+     "Voisin",
+     "Cousin"
+    ],
+    "answer": 0
+   },
+   "short": "Ennemi",
+   "big": "A. ENNEMI",
+   "voice_q": "Quel est le contraire de « allié » ?",
+   "voice_r": "Ennemi !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔊",
+    "prompt": "Quel est le contraire de « bruyant » ?",
+    "options": [
+     "Silencieux",
+     "Sonore",
+     "Fort",
+     "Joyeux"
+    ],
+    "answer": 0
+   },
+   "short": "Silencieux",
+   "big": "A. SILENCIEUX",
+   "voice_q": "Quel est le contraire de « bruyant » ?",
+   "voice_r": "Silencieux ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎁",
+    "prompt": "Quel est le contraire de « généreux » ?",
+    "options": [
+     "Avare",
+     "Gentil",
+     "Riche",
+     "Poli"
+    ],
+    "answer": 0
+   },
+   "short": "Avare",
+   "big": "A. AVARE",
+   "voice_q": "Quel est le contraire de « généreux » ?",
+   "voice_r": "Avare !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌫️",
+    "prompt": "Quel est le contraire de « flou » ?",
+    "options": [
+     "Net",
+     "Trouble",
+     "Sombre",
+     "Vague"
+    ],
+    "answer": 0
+   },
+   "short": "Net",
+   "big": "A. NET",
+   "voice_q": "Quel est le contraire de « flou » ?",
+   "voice_r": "Net !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏔️",
+    "prompt": "Quel est le contraire de « ascension » ?",
+    "options": [
+     "Descente",
+     "Montée",
+     "Sommet",
+     "Escalade"
+    ],
+    "answer": 0
+   },
+   "short": "Descente",
+   "big": "A. DESCENTE",
+   "voice_q": "Quel est le contraire de « ascension » ?",
+   "voice_r": "Descente ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧊",
+    "prompt": "Quel est le contraire de « geler » ?",
+    "options": [
+     "Dégeler",
+     "Refroidir",
+     "Glacer",
+     "Figer"
+    ],
+    "answer": 0
+   },
+   "short": "Dégeler",
+   "big": "A. DÉGELER",
+   "voice_q": "Quel est le contraire de « geler » ?",
+   "voice_r": "Dégeler !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐢",
+    "prompt": "Quel est le contraire de « paresseux » ?",
+    "options": [
+     "Travailleur",
+     "Fainéant",
+     "Endormi",
+     "Lent"
+    ],
+    "answer": 0
+   },
+   "short": "Travailleur",
+   "big": "A. TRAVAILLEUR",
+   "voice_q": "Quel est le contraire de « paresseux » ?",
+   "voice_r": "Travailleur !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧩",
+    "prompt": "Quel est le contraire de « simple » ?",
+    "options": [
+     "Compliqué",
+     "Facile",
+     "Clair",
+     "Évident"
+    ],
+    "answer": 0
+   },
+   "short": "Compliqué",
+   "big": "A. COMPLIQUÉ",
+   "voice_q": "Quel est le contraire de « simple » ?",
+   "voice_r": "Compliqué !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌅",
+    "prompt": "Quel est le contraire de « aube » ?",
+    "options": [
+     "Crépuscule",
+     "Matin",
+     "Aurore",
+     "Lever"
+    ],
+    "answer": 0
+   },
+   "short": "Crépuscule",
+   "big": "A. CRÉPUSCULE",
+   "voice_q": "Quel est le contraire de « aube » ?",
+   "voice_r": "Crépuscule !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

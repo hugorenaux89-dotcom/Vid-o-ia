@@ -1,0 +1,221 @@
+{
+ "title": "SYNONYMES",
+ "logo": "📖",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📖",
+   "✏️",
+   "🔤",
+   "🧠",
+   "💬"
+  ]
+ },
+ "accroche_screen": "10 SYNONYMES\nÀ TROUVER !",
+ "accroche_voice": "Dix mots, trouve celui qui veut dire la même chose. Prêt ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😊",
+    "prompt": "Quel mot veut dire la même chose que « joyeux » ?",
+    "options": [
+     "Gai",
+     "Triste",
+     "Fatigué",
+     "Fâché"
+    ],
+    "answer": 0
+   },
+   "short": "Gai",
+   "big": "A. GAI",
+   "voice_q": "Quel mot veut dire la même chose que « joyeux » ?",
+   "voice_r": "Gai ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏃",
+    "prompt": "Quel mot veut dire la même chose que « rapide » ?",
+    "options": [
+     "Véloce",
+     "Lent",
+     "Lourd",
+     "Calme"
+    ],
+    "answer": 0
+   },
+   "short": "Véloce",
+   "big": "A. VÉLOCE",
+   "voice_q": "Quel mot veut dire la même chose que « rapide » ?",
+   "voice_r": "Véloce !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏠",
+    "prompt": "Quel mot veut dire la même chose que « demeure » ?",
+    "options": [
+     "Habitation",
+     "Voyage",
+     "Jardin",
+     "Chemin"
+    ],
+    "answer": 0
+   },
+   "short": "Habitation",
+   "big": "A. HABITATION",
+   "voice_q": "Quel mot veut dire la même chose que « demeure » ?",
+   "voice_r": "Habitation ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😨",
+    "prompt": "Quel mot veut dire la même chose que « peur » ?",
+    "options": [
+     "Frayeur",
+     "Courage",
+     "Joie",
+     "Colère"
+    ],
+    "answer": 0
+   },
+   "short": "Frayeur",
+   "big": "A. FRAYEUR",
+   "voice_q": "Quel mot veut dire la même chose que « peur » ?",
+   "voice_r": "Frayeur !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔎",
+    "prompt": "Quel mot veut dire la même chose que « dénicher » ?",
+    "options": [
+     "Trouver",
+     "Perdre",
+     "Cacher",
+     "Oublier"
+    ],
+    "answer": 0
+   },
+   "short": "Trouver",
+   "big": "A. TROUVER",
+   "voice_q": "Quel mot veut dire la même chose que « dénicher » ?",
+   "voice_r": "Trouver !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗣️",
+    "prompt": "Quel mot veut dire la même chose que « bavard » ?",
+    "options": [
+     "Loquace",
+     "Muet",
+     "Timide",
+     "Discret"
+    ],
+    "answer": 0
+   },
+   "short": "Loquace",
+   "big": "A. LOQUACE",
+   "voice_q": "Quel mot veut dire la même chose que « bavard » ?",
+   "voice_r": "Loquace ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐘",
+    "prompt": "Quel mot veut dire la même chose que « énorme » ?",
+    "options": [
+     "Colossal",
+     "Minuscule",
+     "Fin",
+     "Léger"
+    ],
+    "answer": 0
+   },
+   "short": "Colossal",
+   "big": "A. COLOSSAL",
+   "voice_q": "Quel mot veut dire la même chose que « énorme » ?",
+   "voice_r": "Colossal !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😴",
+    "prompt": "Quel mot veut dire la même chose que « s'assoupir » ?",
+    "options": [
+     "S'endormir",
+     "Se réveiller",
+     "Courir",
+     "Crier"
+    ],
+    "answer": 0
+   },
+   "short": "S'endormir",
+   "big": "A. S'ENDORMIR",
+   "voice_q": "Quel mot veut dire la même chose que « s'assoupir » ?",
+   "voice_r": "S'endormir !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💎",
+    "prompt": "Quel mot veut dire la même chose que « précieux » ?",
+    "options": [
+     "Inestimable",
+     "Banal",
+     "Cassé",
+     "Gratuit"
+    ],
+    "answer": 0
+   },
+   "short": "Inestimable",
+   "big": "A. INESTIMABLE",
+   "voice_q": "Quel mot veut dire la même chose que « précieux » ?",
+   "voice_r": "Inestimable !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧩",
+    "prompt": "Quel mot veut dire la même chose que « ardu » ?",
+    "options": [
+     "Difficile",
+     "Facile",
+     "Drôle",
+     "Court"
+    ],
+    "answer": 0
+   },
+   "short": "Difficile",
+   "big": "A. DIFFICILE",
+   "voice_q": "Quel mot veut dire la même chose que « ardu » ?",
+   "voice_r": "Difficile !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

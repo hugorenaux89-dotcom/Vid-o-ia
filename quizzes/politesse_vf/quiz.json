@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🎩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎩",
+   "🤝",
+   "🍽️",
+   "🙏",
+   "💐"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLA POLITESSE !",
+ "accroche_voice": "Vrai ou faux, spécial bonnes manières. S'il te plaît, joue avec nous !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👋",
+    "text": "Au Japon, on se salue souvent en s'inclinant.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Au Japon, on se salue souvent en s'inclinant.",
+   "voice_r": "Vrai ! La révérence remplace souvent la poignée de main !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍞",
+    "text": "En France, on pose souvent son pain directement sur la nappe.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "En France, on pose souvent son pain directement sur la nappe.",
+   "voice_r": "Vrai ! C'est une habitude bien française !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍜",
+    "text": "Dans certains pays d'Asie, aspirer bruyamment ses nouilles n'est pas impoli.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Dans certains pays d'Asie, aspirer bruyamment ses nouilles n'est pas impoli.",
+   "voice_r": "Vrai ! Ça montre parfois qu'on apprécie le plat !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😘",
+    "text": "La bise se fait partout en France avec le même nombre de bisous.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La bise se fait partout en France avec le même nombre de bisous.",
+   "voice_r": "Faux ! Selon les régions, c'est une, deux, trois ou quatre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎁",
+    "text": "Dans certains pays, on n'ouvre pas un cadeau devant celui qui l'offre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Dans certains pays, on n'ouvre pas un cadeau devant celui qui l'offre.",
+   "voice_r": "Vrai ! C'est le cas dans plusieurs pays d'Asie !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍽️",
+    "text": "En France, le couteau se tient de la main gauche.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "En France, le couteau se tient de la main gauche.",
+   "voice_r": "Faux ! Le couteau se tient en général de la main droite !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💐",
+    "text": "En France, on évite d'offrir des chrysanthèmes à un dîner.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "En France, on évite d'offrir des chrysanthèmes à un dîner.",
+   "voice_r": "Vrai ! Ce sont les fleurs des cimetières !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🙌",
+    "text": "En Chine, on tend souvent un cadeau avec les deux mains.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "En Chine, on tend souvent un cadeau avec les deux mains.",
+   "voice_r": "Vrai ! C'est une marque de respect !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📱",
+    "text": "Regarder son téléphone à table est considéré comme très poli.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Regarder son téléphone à table est considéré comme très poli.",
+   "voice_r": "Faux ! C'est plutôt mal vu !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👍",
+    "text": "Le pouce levé a le même sens dans tous les pays.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le pouce levé a le même sens dans tous les pays.",
+   "voice_r": "Faux ! Dans certains pays, c'est un geste vulgaire !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
