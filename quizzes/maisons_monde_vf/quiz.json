@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏠",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏠",
+   "⛺",
+   "🛖",
+   "🏔️",
+   "🌍"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nMAISONS DU MONDE !",
+ "accroche_voice": "Vrai ou faux, spécial maisons du monde. Toc toc, on entre ?",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⛺",
+    "text": "Le tipi était la tente de certains peuples amérindiens.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le tipi était la tente de certains peuples amérindiens.",
+   "voice_r": "Vrai ! Une tente en forme de cône !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🛖",
+    "text": "La yourte est une maison ronde que l'on peut démonter.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La yourte est une maison ronde que l'on peut démonter.",
+   "voice_r": "Vrai ! Les nomades de Mongolie l'emportent avec eux !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌊",
+    "text": "Les maisons sur pilotis sont surélevées pour éviter l'eau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les maisons sur pilotis sont surélevées pour éviter l'eau.",
+   "voice_r": "Vrai ! Elles restent au sec en cas de crue !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧊",
+    "text": "Il fait plus chaud dans un igloo que dehors.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il fait plus chaud dans un igloo que dehors.",
+   "voice_r": "Vrai ! La neige isole très bien du froid !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏔️",
+    "text": "Le chalet est une maison en bois typique de la montagne.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le chalet est une maison en bois typique de la montagne.",
+   "voice_r": "Vrai ! On en voit beaucoup dans les Alpes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪨",
+    "text": "Une maison troglodyte est creusée dans la roche.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une maison troglodyte est creusée dans la roche.",
+   "voice_r": "Vrai ! On en trouve dans la vallée de la Loire !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐴",
+    "text": "La roulotte est une maison sur roues.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La roulotte est une maison sur roues.",
+   "voice_r": "Vrai ! Autrefois tirée par des chevaux !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌳",
+    "text": "Il est impossible de construire une maison dans un arbre.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Il est impossible de construire une maison dans un arbre.",
+   "voice_r": "Faux ! Les cabanes dans les arbres existent partout !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🚢",
+    "text": "Certaines personnes vivent toute l'année sur une péniche.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certaines personnes vivent toute l'année sur une péniche.",
+   "voice_r": "Vrai ! Ce sont des bateaux-maisons !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏯",
+    "text": "Au Japon, les maisons traditionnelles ont des murs en papier.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Au Japon, les maisons traditionnelles ont des murs en papier.",
+   "voice_r": "Vrai ! Des cloisons coulissantes en papier de riz !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

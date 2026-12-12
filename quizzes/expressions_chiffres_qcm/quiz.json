@@ -1,0 +1,221 @@
+{
+ "title": "EXPRESSIONS",
+ "logo": "🔢",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔢",
+   "💬",
+   "🇫🇷",
+   "🧠",
+   "😄"
+  ]
+ },
+ "accroche_screen": "10 EXPRESSIONS\nAVEC DES CHIFFRES !",
+ "accroche_voice": "Dix expressions françaises avec des chiffres. Complète-les !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👔",
+    "prompt": "Quand on s'habille très élégamment, on se met sur son...",
+    "options": [
+     "Trente et un",
+     "Vingt-deux",
+     "Dix-huit",
+     "Cent un"
+    ],
+    "answer": 0
+   },
+   "short": "Trente et un",
+   "big": "A. TRENTE ET UN",
+   "voice_q": "Quand on s'habille très élégamment, on se met sur son...",
+   "voice_r": "Sur son trente et un ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😍",
+    "prompt": "Quand on est fou de joie, on est au... ciel.",
+    "options": [
+     "Septième",
+     "Troisième",
+     "Dixième",
+     "Premier"
+    ],
+    "answer": 0
+   },
+   "short": "Septième",
+   "big": "A. SEPTIÈME",
+   "voice_q": "Quand on est fou de joie, on est au... ciel.",
+   "voice_r": "Au septième ciel !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😈",
+    "prompt": "Un enfant très turbulent fait les... coups.",
+    "options": [
+     "Quatre cents",
+     "Mille",
+     "Cent",
+     "Dix"
+    ],
+    "answer": 0
+   },
+   "short": "Quatre cents",
+   "big": "A. QUATRE CENTS",
+   "voice_q": "Un enfant très turbulent fait les... coups.",
+   "voice_r": "Les quatre cents coups ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤲",
+    "prompt": "Quelqu'un de très maladroit a deux mains...",
+    "options": [
+     "Gauches",
+     "Droites",
+     "Molles",
+     "Vides"
+    ],
+    "answer": 0
+   },
+   "short": "Gauches",
+   "big": "A. GAUCHES",
+   "voice_q": "Quelqu'un de très maladroit a deux mains...",
+   "voice_r": "Deux mains gauches !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚶",
+    "prompt": "Quand on attend en marchant nerveusement, on fait les... pas.",
+    "options": [
+     "Cent",
+     "Dix",
+     "Mille",
+     "Deux"
+    ],
+    "answer": 0
+   },
+   "short": "Cent",
+   "big": "A. CENT",
+   "voice_q": "Quand on attend en marchant nerveusement, on fait les... pas.",
+   "voice_r": "Les cent pas !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍴",
+    "prompt": "Quand on mange énormément, on mange comme...",
+    "options": [
+     "Quatre",
+     "Deux",
+     "Dix",
+     "Cent"
+    ],
+    "answer": 0
+   },
+   "short": "Quatre",
+   "big": "A. QUATRE",
+   "voice_q": "Quand on mange énormément, on mange comme...",
+   "voice_r": "Comme quatre ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤔",
+    "prompt": "Quand on hésite beaucoup, on ne va pas par... chemins.",
+    "options": [
+     "Quatre",
+     "Trois",
+     "Deux",
+     "Cent"
+    ],
+    "answer": 0
+   },
+   "short": "Quatre",
+   "big": "A. QUATRE",
+   "voice_q": "Quand on hésite beaucoup, on ne va pas par... chemins.",
+   "voice_r": "Par quatre chemins !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✂️",
+    "prompt": "Quelqu'un de très pointilleux coupe les cheveux en...",
+    "options": [
+     "Quatre",
+     "Deux",
+     "Dix",
+     "Mille"
+    ],
+    "answer": 0
+   },
+   "short": "Quatre",
+   "big": "A. QUATRE",
+   "voice_q": "Quelqu'un de très pointilleux coupe les cheveux en...",
+   "voice_r": "Couper les cheveux en quatre !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐈",
+    "prompt": "Quand il n'y a presque personne, il n'y a pas... chats.",
+    "options": [
+     "Trois",
+     "Dix",
+     "Cent",
+     "Deux"
+    ],
+    "answer": 0
+   },
+   "short": "Trois",
+   "big": "A. TROIS",
+   "voice_q": "Quand il n'y a presque personne, il n'y a pas... chats.",
+   "voice_r": "Pas trois chats !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚡",
+    "prompt": "Quand on va très vite, on fait quelque chose en... temps, trois mouvements.",
+    "options": [
+     "Deux",
+     "Quatre",
+     "Dix",
+     "Cinq"
+    ],
+    "answer": 0
+   },
+   "short": "Deux",
+   "big": "A. DEUX",
+   "voice_q": "Quand on va très vite, on fait quelque chose en... temps, trois mouvements.",
+   "voice_r": "En deux temps, trois mouvements !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

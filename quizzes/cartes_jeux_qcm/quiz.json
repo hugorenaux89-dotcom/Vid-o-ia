@@ -1,0 +1,221 @@
+{
+ "title": "JEUX DE CARTES",
+ "logo": "🃏",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🃏",
+   "♠️",
+   "♥️",
+   "♦️",
+   "♣️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES CARTES !",
+ "accroche_voice": "Dix questions sur les jeux de cartes. À toi de jouer !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "♥️",
+    "prompt": "Combien y a-t-il de couleurs dans un jeu de cartes classique ?",
+    "options": [
+     "4",
+     "2",
+     "3",
+     "6"
+    ],
+    "answer": 0
+   },
+   "short": "4",
+   "big": "A. 4",
+   "voice_q": "Combien y a-t-il de couleurs dans un jeu de cartes classique ?",
+   "voice_r": "Quatre : cœur, carreau, trèfle et pique !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👑",
+    "prompt": "Quelle carte est la plus forte entre le roi et l'as, dans beaucoup de jeux ?",
+    "options": [
+     "L'as",
+     "Le roi",
+     "La dame",
+     "Le valet"
+    ],
+    "answer": 0
+   },
+   "short": "L'as",
+   "big": "A. L'AS",
+   "voice_q": "Quelle carte est la plus forte entre le roi et l'as, dans beaucoup de jeux ?",
+   "voice_r": "L'as !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤴",
+    "prompt": "Quelle carte se trouve juste en dessous de la dame ?",
+    "options": [
+     "Le valet",
+     "Le roi",
+     "Le dix",
+     "L'as"
+    ],
+    "answer": 0
+   },
+   "short": "Valet",
+   "big": "A. LE VALET",
+   "voice_q": "Quelle carte se trouve juste en dessous de la dame ?",
+   "voice_r": "Le valet ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🃏",
+    "prompt": "Quelle carte farceuse peut remplacer n'importe quelle autre ?",
+    "options": [
+     "Le joker",
+     "Le valet",
+     "L'as",
+     "Le deux"
+    ],
+    "answer": 0
+   },
+   "short": "Joker",
+   "big": "A. LE JOKER",
+   "voice_q": "Quelle carte farceuse peut remplacer n'importe quelle autre ?",
+   "voice_r": "Le joker !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "♣️",
+    "prompt": "Quelle couleur de carte ressemble à une feuille de trèfle ?",
+    "options": [
+     "Le trèfle",
+     "Le pique",
+     "Le cœur",
+     "Le carreau"
+    ],
+    "answer": 0
+   },
+   "short": "Trèfle",
+   "big": "A. LE TRÈFLE",
+   "voice_q": "Quelle couleur de carte ressemble à une feuille de trèfle ?",
+   "voice_r": "Le trèfle, bien sûr !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔴",
+    "prompt": "De quelle couleur sont les cœurs et les carreaux ?",
+    "options": [
+     "Rouges",
+     "Noirs",
+     "Bleus",
+     "Verts"
+    ],
+    "answer": 0
+   },
+   "short": "Rouges",
+   "big": "A. ROUGES",
+   "voice_q": "De quelle couleur sont les cœurs et les carreaux ?",
+   "voice_r": "Rouges ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧘",
+    "prompt": "Comment s'appelle le jeu de cartes qu'on fait tout seul ?",
+    "options": [
+     "La réussite",
+     "La bataille",
+     "Le tarot",
+     "La belote"
+    ],
+    "answer": 0
+   },
+   "short": "Réussite",
+   "big": "A. LA RÉUSSITE",
+   "voice_q": "Comment s'appelle le jeu de cartes qu'on fait tout seul ?",
+   "voice_r": "La réussite, ou le solitaire !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔀",
+    "prompt": "Comment dit-on quand on mélange les cartes avant de jouer ?",
+    "options": [
+     "On bat les cartes",
+     "On tape les cartes",
+     "On lave les cartes",
+     "On plie les cartes"
+    ],
+    "answer": 0
+   },
+   "short": "Battre",
+   "big": "A. ON BAT LES CARTES",
+   "voice_q": "Comment dit-on quand on mélange les cartes avant de jouer ?",
+   "voice_r": "On bat les cartes !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏠",
+    "prompt": "Que construit-on en empilant des cartes en équilibre ?",
+    "options": [
+     "Un château de cartes",
+     "Une tour de garde",
+     "Un pont-levis",
+     "Un igloo"
+    ],
+    "answer": 0
+   },
+   "short": "Château de",
+   "big": "A. UN CHÂTEAU DE CARTES",
+   "voice_q": "Que construit-on en empilant des cartes en équilibre ?",
+   "voice_r": "Un château de cartes !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "Dans quel pays seraient nées les toutes premières cartes à jouer ?",
+    "options": [
+     "En Chine",
+     "En France",
+     "En Égypte",
+     "Au Brésil"
+    ],
+    "answer": 0
+   },
+   "short": "Chine",
+   "big": "A. EN CHINE",
+   "voice_q": "Dans quel pays seraient nées les toutes premières cartes à jouer ?",
+   "voice_r": "En Chine !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
