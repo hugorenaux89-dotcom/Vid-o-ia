@@ -46,7 +46,7 @@ emo("bureau_emojis", "AU BUREAU", "🗂️", ["🗂️", "📎", "🖨️", "�
 qcm("pates_qcm", "PÂTES", "🍝", ["🍝", "🇮🇹", "🧀", "🍅", "🥄"], "10 QUESTIONS\nSUR LES PÂTES !",
     "Dix questions sur les pâtes. Al dente, s'il vous plaît !", [
     ("🦋", "Quelles pâtes ont la forme de petits papillons ?", ["Les farfalle", "Les penne", "Les spaghetti", "Les coquillettes"], 0, "Farfalle", "Les farfalle !", ""),
-    ("🖊️", "Quelles pâtes ressemblent à de petits tubes coupés en biais ?", ["Les penne", "Les farfalle", "Les lasagnes", "Les raviolis"], 0, "Penne", "Les penne !", ""),
+    ("🖊️", "Quelles pâtes ressemblent à de petits tubes coupés en biais ?", ["Les penne", "Les farfalle", "Les lasagnes", "Les raviolis"], 0, "Penne", "Ce sont les pènné, de petits tubes !", ""),
     ("🦷", "Que veut dire « al dente » pour des pâtes ?", ["Encore un peu fermes", "Très molles", "Brûlées", "Crues"], 0, "Un peu fermes", "Encore un peu fermes sous la dent !", ""),
     ("🥔", "Avec quel légume fait-on souvent les gnocchis ?", ["La pomme de terre", "La carotte", "Le poireau", "Le chou"], 0, "Pomme de terre", "La pomme de terre !", ""),
     ("🧱", "Quelles grandes feuilles de pâtes empile-t-on au four ?", ["Les lasagnes", "Les penne", "Les spaghetti", "Les farfalle"], 0, "Lasagnes", "Les lasagnes !", ""),
