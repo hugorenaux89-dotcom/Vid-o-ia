@@ -1,0 +1,221 @@
+{
+ "title": "EXPRESSIONS",
+ "logo": "🎨",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎨",
+   "🔴",
+   "🔵",
+   "⚫",
+   "⚪"
+  ]
+ },
+ "accroche_screen": "QUELLE\nCOULEUR ?",
+ "accroche_voice": "Dix expressions avec des couleurs. Complète-les sans rougir !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌑",
+    "prompt": "Travailler sans être déclaré, c'est travailler au…",
+    "options": [
+     "Noir",
+     "Blanc",
+     "Gris",
+     "Vert"
+    ],
+    "answer": 0
+   },
+   "short": "Noir",
+   "big": "A. NOIR",
+   "voice_q": "Travailler sans être déclaré, c'est travailler au…",
+   "voice_r": "Travailler au noir ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😱",
+    "prompt": "Avoir une peur…",
+    "options": [
+     "Bleue",
+     "Verte",
+     "Rouge",
+     "Grise"
+    ],
+    "answer": 0
+   },
+   "short": "Bleue",
+   "big": "A. BLEUE",
+   "voice_q": "Avoir une peur…",
+   "voice_r": "Une peur bleue !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌙",
+    "prompt": "Quand on ne dort pas de la nuit, on passe une nuit…",
+    "options": [
+     "Blanche",
+     "Noire",
+     "Grise",
+     "Bleue"
+    ],
+    "answer": 0
+   },
+   "short": "Blanche",
+   "big": "A. BLANCHE",
+   "voice_q": "Quand on ne dort pas de la nuit, on passe une nuit…",
+   "voice_r": "Une nuit blanche ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😢",
+    "prompt": "Quand on est triste, on broie du…",
+    "options": [
+     "Noir",
+     "Gris",
+     "Blanc",
+     "Bleu"
+    ],
+    "answer": 0
+   },
+   "short": "Noir",
+   "big": "A. NOIR",
+   "voice_q": "Quand on est triste, on broie du…",
+   "voice_r": "On broie du noir !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😡",
+    "prompt": "Quand on se met très en colère, on voit…",
+    "options": [
+     "Rouge",
+     "Vert",
+     "Jaune",
+     "Violet"
+    ],
+    "answer": 0
+   },
+   "short": "Rouge",
+   "big": "A. ROUGE",
+   "voice_q": "Quand on se met très en colère, on voit…",
+   "voice_r": "On voit rouge !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌹",
+    "prompt": "Quand on est optimiste, on voit la vie en…",
+    "options": [
+     "Rose",
+     "Bleu",
+     "Vert",
+     "Or"
+    ],
+    "answer": 0
+   },
+   "short": "Rose",
+   "big": "A. ROSE",
+   "voice_q": "Quand on est optimiste, on voit la vie en…",
+   "voice_r": "La vie en rose ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤢",
+    "prompt": "Quand on a très peur ou mal au cœur, on est vert de…",
+    "options": [
+     "Peur",
+     "Joie",
+     "Rage",
+     "Faim"
+    ],
+    "answer": 0
+   },
+   "short": "Peur",
+   "big": "A. PEUR",
+   "voice_q": "Quand on a très peur ou mal au cœur, on est vert de…",
+   "voice_r": "Vert de peur !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👻",
+    "prompt": "Quand on est très pâle, on est blanc comme…",
+    "options": [
+     "Un linge",
+     "Un nuage",
+     "Du lait",
+     "La neige"
+    ],
+    "answer": 0
+   },
+   "short": "Un linge",
+   "big": "A. UN LINGE",
+   "voice_q": "Quand on est très pâle, on est blanc comme…",
+   "voice_r": "Blanc comme un linge !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👑",
+    "prompt": "Quelqu'un de noble a le sang…",
+    "options": [
+     "Bleu",
+     "Rouge",
+     "Doré",
+     "Vert"
+    ],
+    "answer": 0
+   },
+   "short": "Bleu",
+   "big": "A. BLEU",
+   "voice_q": "Quelqu'un de noble a le sang…",
+   "voice_r": "Il a le sang bleu !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚦",
+    "prompt": "Quand on reçoit l'autorisation, on a le feu…",
+    "options": [
+     "Vert",
+     "Rouge",
+     "Orange",
+     "Blanc"
+    ],
+    "answer": 0
+   },
+   "short": "Vert",
+   "big": "A. VERT",
+   "voice_q": "Quand on reçoit l'autorisation, on a le feu…",
+   "voice_r": "On a le feu vert !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

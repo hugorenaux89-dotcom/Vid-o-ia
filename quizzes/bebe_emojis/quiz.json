@@ -1,0 +1,137 @@
+{
+ "title": "BÉBÉ",
+ "logo": "👶",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "👶",
+   "🍼",
+   "🧸",
+   "🚼",
+   "💤"
+  ]
+ },
+ "accroche_screen": "10 OBJETS\nDE BÉBÉ !",
+ "accroche_voice": "Dix objets de bébé cachés dans les émojis. Chut, il dort !",
+ "default_qtext": "QUOI ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍼🥛👶"
+   },
+   "short": "Biberon",
+   "big": "LE\nBIBERON",
+   "voice_r": "C'est le biberon ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👶👄🔘"
+   },
+   "short": "Tétine",
+   "big": "LA\nTÉTINE",
+   "voice_r": "C'est la tétine !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👶🧻🚼"
+   },
+   "short": "Couche",
+   "big": "LA\nCOUCHE",
+   "voice_r": "C'est la couche ! Bien joué !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👶🛞🚶"
+   },
+   "short": "Poussette",
+   "big": "LA\nPOUSSETTE",
+   "voice_r": "C'est la poussette !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👶🛏️💤"
+   },
+   "short": "Berceau",
+   "big": "LE\nBERCEAU",
+   "voice_r": "C'est le berceau !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👶🔔🎶"
+   },
+   "short": "Hochet",
+   "big": "LE\nHOCHET",
+   "voice_r": "C'est le hochet ! Bravo !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👶🍲👕"
+   },
+   "short": "Bavoir",
+   "big": "LE\nBAVOIR",
+   "voice_r": "C'est le bavoir !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥕🫙🥄"
+   },
+   "short": "Petit pot",
+   "big": "LE PETIT\nPOT",
+   "voice_r": "C'est le petit pot !",
+   "voice_q": "Attention !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👶🛁🦆"
+   },
+   "short": "Baignoire",
+   "big": "LA BAIGNOIRE\nDE BÉBÉ",
+   "voice_r": "C'est la baignoire de bébé !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👶🪑🍽️"
+   },
+   "short": "Chaise haute",
+   "big": "LA CHAISE\nHAUTE",
+   "voice_r": "C'est la chaise haute !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

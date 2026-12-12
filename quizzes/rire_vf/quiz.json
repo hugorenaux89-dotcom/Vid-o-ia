@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "😂",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "😂",
+   "😄",
+   "🤣",
+   "🐀",
+   "🧠"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLE RIRE !",
+ "accroche_voice": "Vrai ou faux, spécial rire et sourire. Essaie de ne pas rigoler !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐀",
+    "text": "Les rats rient quand on les chatouille.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les rats rient quand on les chatouille.",
+   "voice_r": "Vrai ! Ils poussent des petits cris de joie !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⏱️",
+    "text": "Un fou rire peut durer plusieurs minutes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un fou rire peut durer plusieurs minutes.",
+   "voice_r": "Vrai ! Et il est très difficile de l'arrêter !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👶",
+    "text": "Les bébés rient avant de savoir parler.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les bébés rient avant de savoir parler.",
+   "voice_r": "Vrai ! Dès l'âge de trois ou quatre mois !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦍",
+    "text": "Les gorilles et les chimpanzés peuvent rire.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les gorilles et les chimpanzés peuvent rire.",
+   "voice_r": "Vrai ! Surtout quand ils jouent ensemble !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👥",
+    "text": "On rit plus souvent seul qu'avec d'autres personnes.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "On rit plus souvent seul qu'avec d'autres personnes.",
+   "voice_r": "Faux ! On rit bien plus souvent en groupe !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💪",
+    "text": "Rire fait travailler les muscles du ventre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Rire fait travailler les muscles du ventre.",
+   "voice_r": "Vrai ! Un bon fou rire, c'est presque du sport !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧘",
+    "text": "Il existe des clubs où l'on rit sans raison, pour la santé.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il existe des clubs où l'on rit sans raison, pour la santé.",
+   "voice_r": "Vrai ! C'est le yoga du rire, né en Inde !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😊",
+    "text": "Il faut plus de muscles pour sourire que pour froncer les sourcils.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Il faut plus de muscles pour sourire que pour froncer les sourcils.",
+   "voice_r": "Faux ! C'est une légende, ça dépend des personnes !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "Le sourire est compris partout dans le monde.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le sourire est compris partout dans le monde.",
+   "voice_r": "Vrai ! C'est une expression universelle !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐬",
+    "text": "Les dauphins émettent des sons quand ils jouent, comme un rire.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les dauphins émettent des sons quand ils jouent, comme un rire.",
+   "voice_r": "Vrai ! Ça leur sert à montrer que c'est un jeu !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

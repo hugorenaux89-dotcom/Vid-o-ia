@@ -1,0 +1,221 @@
+{
+ "title": "MÉTROS",
+ "logo": "🚇",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🚇",
+   "🚉",
+   "🎫",
+   "🗺️",
+   "🏙️"
+  ]
+ },
+ "accroche_screen": "QUE SAIS-TU\nDES MÉTROS ?",
+ "accroche_voice": "Dix questions sur les métros du monde. Attention à la fermeture des portes !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "En quelle année a ouvert le métro de Paris ?",
+    "options": [
+     "1900",
+     "1850",
+     "1950",
+     "1920"
+    ],
+    "answer": 0
+   },
+   "short": "1900",
+   "big": "A. 1900",
+   "voice_q": "En quelle année a ouvert le métro de Paris ?",
+   "voice_r": "En mille neuf cent, pour l'Exposition universelle !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇺",
+    "prompt": "Quel métro est célèbre pour ses stations comme des palais ?",
+    "options": [
+     "Moscou",
+     "Berlin",
+     "Madrid",
+     "Lisbonne"
+    ],
+    "answer": 0
+   },
+   "short": "Moscou",
+   "big": "A. MOSCOU",
+   "voice_q": "Quel métro est célèbre pour ses stations comme des palais ?",
+   "voice_r": "C'est le métro de Moscou !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇵",
+    "prompt": "Dans quelle ville des employés poussent les gens dans les rames ?",
+    "options": [
+     "Tokyo",
+     "Londres",
+     "Rome",
+     "Montréal"
+    ],
+    "answer": 0
+   },
+   "short": "Tokyo",
+   "big": "A. TOKYO",
+   "voice_q": "Dans quelle ville des employés poussent les gens dans les rames ?",
+   "voice_r": "C'est à Tokyo ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Quelle ville française a eu le premier métro automatique en France ?",
+    "options": [
+     "Lille",
+     "Paris",
+     "Lyon",
+     "Toulouse"
+    ],
+    "answer": 0
+   },
+   "short": "Lille",
+   "big": "A. LILLE",
+   "voice_q": "Quelle ville française a eu le premier métro automatique en France ?",
+   "voice_r": "C'est Lille, avec le VAL !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛞",
+    "prompt": "Avec quoi roulent certains métros parisiens ?",
+    "options": [
+     "Des pneus",
+     "Des chenilles",
+     "Des skis",
+     "Des patins"
+    ],
+    "answer": 0
+   },
+   "short": "Des pneus",
+   "big": "A. DES PNEUS",
+   "voice_q": "Avec quoi roulent certains métros parisiens ?",
+   "voice_r": "Avec des pneus !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "Comment appelle-t-on le métro à New York ?",
+    "options": [
+     "Le subway",
+     "Le tube",
+     "Le métro",
+     "L'U-Bahn"
+    ],
+    "answer": 0
+   },
+   "short": "Subway",
+   "big": "A. LE SUBWAY",
+   "voice_q": "Comment appelle-t-on le métro à New York ?",
+   "voice_r": "C'est le seubouè ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "Comment appelle-t-on le métro à Berlin ?",
+    "options": [
+     "L'U-Bahn",
+     "Le subway",
+     "Le tube",
+     "Le Metro"
+    ],
+    "answer": 0
+   },
+   "short": "U-Bahn",
+   "big": "A. L'U-BAHN",
+   "voice_q": "Comment appelle-t-on le métro à Berlin ?",
+   "voice_r": "C'est le ou-bâne !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎨",
+    "prompt": "Quel métro est surnommé « la plus longue galerie d'art du monde » ?",
+    "options": [
+     "Stockholm",
+     "Paris",
+     "Madrid",
+     "Tokyo"
+    ],
+    "answer": 0
+   },
+   "short": "Stockholm",
+   "big": "A. STOCKHOLM",
+   "voice_q": "Quel métro est surnommé « la plus longue galerie d'art du monde » ?",
+   "voice_r": "C'est le métro de Stockholm !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "Quelle ville a le plus long réseau de métro du monde ?",
+    "options": [
+     "Shanghai",
+     "Londres",
+     "Paris",
+     "New York"
+    ],
+    "answer": 0
+   },
+   "short": "Shanghai",
+   "big": "A. SHANGHAI",
+   "voice_q": "Quelle ville a le plus long réseau de métro du monde ?",
+   "voice_r": "C'est Shanghai !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎵",
+    "prompt": "Quel style d'entrée décore les vieilles bouches du métro de Paris ?",
+    "options": [
+     "L'Art nouveau",
+     "Le gothique",
+     "Le baroque",
+     "Le roman"
+    ],
+    "answer": 0
+   },
+   "short": "Art nouveau",
+   "big": "A. L'ART NOUVEAU",
+   "voice_q": "Quel style d'entrée décore les vieilles bouches du métro de Paris ?",
+   "voice_r": "C'est l'Art nouveau, d'Hector Guimard !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
