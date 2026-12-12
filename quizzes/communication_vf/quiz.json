@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "📡",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📡",
+   "✉️",
+   "☎️",
+   "📻",
+   "🕊️"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLA COMMUNICATION !",
+ "accroche_voice": "Vrai ou faux, spécial communication. Allô, tu m'entends ?",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏺",
+    "text": "Les premiers écrits étaient gravés sur des tablettes d'argile.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les premiers écrits étaient gravés sur des tablettes d'argile.",
+   "voice_r": "Vrai ! En Mésopotamie, il y a plus de cinq mille ans !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📟",
+    "text": "Le code morse utilise des points et des traits.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le code morse utilise des points et des traits.",
+   "voice_r": "Vrai ! Des signaux courts et longs !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🆘",
+    "text": "SOS en morse, c'est trois points, trois traits, trois points.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "SOS en morse, c'est trois points, trois traits, trois points.",
+   "voice_r": "Vrai ! Le signal de détresse le plus célèbre !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "☎️",
+    "text": "Les premiers téléphones avaient déjà un écran tactile.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les premiers téléphones avaient déjà un écran tactile.",
+   "voice_r": "Faux ! Ils avaient une manivelle ou un cadran !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "✉️",
+    "text": "Le premier timbre-poste a été créé en Angleterre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le premier timbre-poste a été créé en Angleterre.",
+   "voice_r": "Vrai ! Le Penny Black, en mille huit cent quarante !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📻",
+    "text": "La radio a été inventée après la télévision.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La radio a été inventée après la télévision.",
+   "voice_r": "Faux ! La radio est arrivée avant !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔥",
+    "text": "Certains peuples communiquaient avec des signaux de fumée.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certains peuples communiquaient avec des signaux de fumée.",
+   "voice_r": "Vrai ! Visibles de très loin !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🛰️",
+    "text": "Les satellites aident à transmettre les appels et la télé.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les satellites aident à transmettre les appels et la télé.",
+   "voice_r": "Vrai ! Ils relaient les signaux autour de la Terre !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📧",
+    "text": "Le premier e-mail a été envoyé il y a plus de cinquante ans.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le premier e-mail a été envoyé il y a plus de cinquante ans.",
+   "voice_r": "Vrai ! Au début des années soixante-dix !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🤟",
+    "text": "La langue des signes est la même dans tous les pays.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La langue des signes est la même dans tous les pays.",
+   "voice_r": "Faux ! Chaque pays a souvent la sienne !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

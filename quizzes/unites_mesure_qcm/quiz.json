@@ -1,0 +1,221 @@
+{
+ "title": "MESURES",
+ "logo": "📏",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📏",
+   "⚖️",
+   "⏱️",
+   "🌡️",
+   "🧪"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES MESURES !",
+ "accroche_voice": "Dix questions sur les unités de mesure. On mesure tes connaissances !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌡️",
+    "prompt": "Avec quelle unité mesure-t-on la température en France ?",
+    "options": [
+     "Le degré Celsius",
+     "Le mètre",
+     "Le litre",
+     "Le watt"
+    ],
+    "answer": 0
+   },
+   "short": "Degré Celsius",
+   "big": "A. LE DEGRÉ CELSIUS",
+   "voice_q": "Avec quelle unité mesure-t-on la température en France ?",
+   "voice_r": "Le degré Celsius ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📺",
+    "prompt": "Avec quelle unité mesure-t-on souvent la taille d'un écran de télé ?",
+    "options": [
+     "Le pouce",
+     "Le pied",
+     "Le mile",
+     "Le yard"
+    ],
+    "answer": 0
+   },
+   "short": "Pouce",
+   "big": "A. LE POUCE",
+   "voice_q": "Avec quelle unité mesure-t-on souvent la taille d'un écran de télé ?",
+   "voice_r": "Le pouce, environ deux centimètres et demi !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔊",
+    "prompt": "Avec quelle unité mesure-t-on le bruit ?",
+    "options": [
+     "Le décibel",
+     "Le volt",
+     "Le kilo",
+     "Le degré"
+    ],
+    "answer": 0
+   },
+   "short": "Décibel",
+   "big": "A. LE DÉCIBEL",
+   "voice_q": "Avec quelle unité mesure-t-on le bruit ?",
+   "voice_r": "Le décibel ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐴",
+    "prompt": "Quelle ancienne unité mesure la puissance d'un moteur ?",
+    "options": [
+     "Le cheval-vapeur",
+     "Le bœuf-moteur",
+     "Le chien-force",
+     "L'âne-watt"
+    ],
+    "answer": 0
+   },
+   "short": "Cheval-vapeur",
+   "big": "A. LE CHEVAL-VAPEUR",
+   "voice_q": "Quelle ancienne unité mesure la puissance d'un moteur ?",
+   "voice_r": "Le cheval-vapeur !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚜",
+    "prompt": "Quelle unité sert souvent à mesurer la surface d'un champ ?",
+    "options": [
+     "L'hectare",
+     "Le litre",
+     "Le degré",
+     "La seconde"
+    ],
+    "answer": 0
+   },
+   "short": "Hectare",
+   "big": "A. L'HECTARE",
+   "voice_q": "Quelle unité sert souvent à mesurer la surface d'un champ ?",
+   "voice_r": "L'hectare !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👣",
+    "prompt": "Quelle ancienne unité anglaise de longueur porte le nom d'une partie du corps ?",
+    "options": [
+     "Le pied",
+     "La main",
+     "Le genou",
+     "Le coude"
+    ],
+    "answer": 0
+   },
+   "short": "Pied",
+   "big": "A. LE PIED",
+   "voice_q": "Quelle ancienne unité anglaise de longueur porte le nom d'une partie du corps ?",
+   "voice_r": "Le pied ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💍",
+    "prompt": "Avec quelle unité mesure-t-on le poids des diamants ?",
+    "options": [
+     "Le carat",
+     "Le gramme",
+     "Le carré",
+     "Le cristal"
+    ],
+    "answer": 0
+   },
+   "short": "Carat",
+   "big": "A. LE CARAT",
+   "voice_q": "Avec quelle unité mesure-t-on le poids des diamants ?",
+   "voice_r": "Le carat !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍊",
+    "prompt": "Quelle unité mesure l'énergie apportée par les aliments ?",
+    "options": [
+     "La calorie",
+     "Le volt",
+     "Le mètre",
+     "Le litre"
+    ],
+    "answer": 0
+   },
+   "short": "Calorie",
+   "big": "A. LA CALORIE",
+   "voice_q": "Quelle unité mesure l'énergie apportée par les aliments ?",
+   "voice_r": "La calorie !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌌",
+    "prompt": "Comment s'appelle la distance parcourue par la lumière en un an ?",
+    "options": [
+     "L'année-lumière",
+     "Le mois-soleil",
+     "Le jour-étoile",
+     "Le siècle-lune"
+    ],
+    "answer": 0
+   },
+   "short": "Année-lumière",
+   "big": "A. L'ANNÉE-LUMIÈRE",
+   "voice_q": "Comment s'appelle la distance parcourue par la lumière en un an ?",
+   "voice_r": "L'année-lumière !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💾",
+    "prompt": "Quelle unité sert à mesurer la quantité de données d'un ordinateur ?",
+    "options": [
+     "L'octet",
+     "Le litre",
+     "Le watt",
+     "Le mètre"
+    ],
+    "answer": 0
+   },
+   "short": "Octet",
+   "big": "A. L'OCTET",
+   "voice_q": "Quelle unité sert à mesurer la quantité de données d'un ordinateur ?",
+   "voice_r": "L'octet !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

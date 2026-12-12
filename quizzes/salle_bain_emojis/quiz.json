@@ -1,0 +1,137 @@
+{
+ "title": "SALLE DE BAIN",
+ "logo": "🛁",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🛁",
+   "🧼",
+   "🪥",
+   "🚿",
+   "🧴"
+  ]
+ },
+ "accroche_screen": "10 OBJETS DE LA\nSALLE DE BAIN !",
+ "accroche_voice": "Dix objets de la salle de bain cachés dans les émojis. Tout propre !",
+ "default_qtext": "QUEL\nOBJET ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦷🪥🧴"
+   },
+   "short": "Dentifrice",
+   "big": "LE\nDENTIFRICE",
+   "voice_r": "C'est le dentifrice ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💇🧴🫧"
+   },
+   "short": "Shampoing",
+   "big": "LE\nSHAMPOING",
+   "voice_r": "C'est le shampoing !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛁💧🫧"
+   },
+   "short": "Baignoire",
+   "big": "LA\nBAIGNOIRE",
+   "voice_r": "C'est la baignoire ! Bien joué !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪞👀"
+   },
+   "short": "Miroir",
+   "big": "LE\nMIROIR",
+   "voice_r": "C'est le miroir !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💨💇🔌"
+   },
+   "short": "Sèche-cheveux",
+   "big": "LE SÈCHE-\nCHEVEUX",
+   "voice_r": "C'est le sèche-cheveux !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚿💧⬇️"
+   },
+   "short": "Douche",
+   "big": "LA\nDOUCHE",
+   "voice_r": "C'est la douche ! Bravo !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⚖️🦶"
+   },
+   "short": "Pèse-personne",
+   "big": "LE PÈSE-\nPERSONNE",
+   "voice_r": "C'est le pèse-personne !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧽🫧"
+   },
+   "short": "Éponge",
+   "big": "L'ÉPONGE",
+   "voice_r": "C'est l'éponge !",
+   "voice_q": "Et maintenant ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧻🌀"
+   },
+   "short": "Papier",
+   "big": "LE PAPIER\nTOILETTE",
+   "voice_r": "C'est le papier toilette !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💅✂️"
+   },
+   "short": "Coupe-ongles",
+   "big": "LE COUPE-\nONGLES",
+   "voice_r": "C'est le coupe-ongles !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

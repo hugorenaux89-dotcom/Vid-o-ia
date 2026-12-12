@@ -1,0 +1,221 @@
+{
+ "title": "HOMOPHONES",
+ "logo": "🔤",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔤",
+   "✏️",
+   "👂",
+   "📝",
+   "🧠"
+  ]
+ },
+ "accroche_screen": "10 PIÈGES\nD'HOMOPHONES !",
+ "accroche_voice": "Dix phrases, choisis le bon mot. Ils se prononcent pareil, mais attention !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍷",
+    "prompt": "Je bois de l'eau dans un ...",
+    "options": [
+     "verre",
+     "vert",
+     "ver",
+     "vers"
+    ],
+    "answer": 0
+   },
+   "short": "Verre",
+   "big": "A. VERRE",
+   "voice_q": "Je bois de l'eau dans un ...",
+   "voice_r": "Dans un verre, v, e, deux r, e !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐛",
+    "prompt": "Dans la pomme, il y a un petit ...",
+    "options": [
+     "ver",
+     "verre",
+     "vert",
+     "vair"
+    ],
+    "answer": 0
+   },
+   "short": "Ver",
+   "big": "A. VER",
+   "voice_q": "Dans la pomme, il y a un petit ...",
+   "voice_r": "Un ver, v, e, r !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏛️",
+    "prompt": "Le ... de la ville inaugure le nouveau parc.",
+    "options": [
+     "maire",
+     "mère",
+     "mer",
+     "mers"
+    ],
+    "answer": 0
+   },
+   "short": "Maire",
+   "big": "A. MAIRE",
+   "voice_q": "Le ... de la ville inaugure le nouveau parc.",
+   "voice_r": "Le maire, m, a, i, r, e ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "En été, on se baigne dans la ...",
+    "options": [
+     "mer",
+     "mère",
+     "maire",
+     "mers"
+    ],
+    "answer": 0
+   },
+   "short": "Mer",
+   "big": "A. MER",
+   "voice_q": "En été, on se baigne dans la ...",
+   "voice_r": "La mer, m, e, r !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⏳",
+    "prompt": "Il fait beau ce matin, quel beau ...",
+    "options": [
+     "temps",
+     "tant",
+     "taon",
+     "tend"
+    ],
+    "answer": 0
+   },
+   "short": "Temps",
+   "big": "A. TEMPS",
+   "voice_q": "Il fait beau ce matin, quel beau ...",
+   "voice_r": "Le temps, t, e, m, p, s !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐝",
+    "prompt": "Ce gros insecte qui pique les chevaux est un ...",
+    "options": [
+     "taon",
+     "temps",
+     "tant",
+     "tan"
+    ],
+    "answer": 0
+   },
+   "short": "Taon",
+   "big": "A. TAON",
+   "voice_q": "Ce gros insecte qui pique les chevaux est un ...",
+   "voice_r": "Un taon, t, a, o, n ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏠",
+    "prompt": "Le chat dort sur le ... de la maison.",
+    "options": [
+     "toit",
+     "toi",
+     "toie",
+     "toix"
+    ],
+    "answer": 0
+   },
+   "short": "Toit",
+   "big": "A. TOIT",
+   "voice_q": "Le chat dort sur le ... de la maison.",
+   "voice_r": "Le toit, t, o, i, t !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥖",
+    "prompt": "Le boulanger vend du ...",
+    "options": [
+     "pain",
+     "pin",
+     "peint",
+     "pein"
+    ],
+    "answer": 0
+   },
+   "short": "Pain",
+   "big": "A. PAIN",
+   "voice_q": "Le boulanger vend du ...",
+   "voice_r": "Du pain, p, a, i, n !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌲",
+    "prompt": "Dans la forêt pousse un grand ...",
+    "options": [
+     "pin",
+     "pain",
+     "peint",
+     "pein"
+    ],
+    "answer": 0
+   },
+   "short": "Pin",
+   "big": "A. PIN",
+   "voice_q": "Dans la forêt pousse un grand ...",
+   "voice_r": "Un pin, p, i, n !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎨",
+    "prompt": "Le mur que papa a ... est tout bleu.",
+    "options": [
+     "peint",
+     "pain",
+     "pin",
+     "peins"
+    ],
+    "answer": 0
+   },
+   "short": "Peint",
+   "big": "A. PEINT",
+   "voice_q": "Le mur que papa a ... est tout bleu.",
+   "voice_r": "Peint, p, e, i, n, t !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
