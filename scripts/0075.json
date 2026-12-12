@@ -1,0 +1,169 @@
+{
+  "numero": 75,
+  "matiere": "Philosophie",
+  "niveau": "Bac",
+  "notion": "Le bonheur",
+  "format": "Histoire / storytelling",
+  "accroche": "Erreur que beaucoup d'élèves font",
+  "ambiance": "Bureau d'étudiant vu de haut",
+  "miniature": "ÉPICURE N'ÉTAIT PAS FÊTARD",
+  "titres": [
+    "Le bonheur en philo : l'erreur que font beaucoup d'élèves (Bac)",
+    "Épicurien = fêtard ? Non ! L'histoire d'Épicure",
+    "Épicure, les stoïciens, Kant : le bonheur expliqué"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Athènes, un jardin",
+      "voix": "Il y a deux mille trois cents ans, à Athènes, un philosophe ouvre une école dans un jardin. Il s'appelle Épicure. Et il cherche le bonheur.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌿 🏛️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Erreur : épicurien = fêtard",
+      "voix": "L'erreur que beaucoup d'élèves font : croire qu'un épicurien, c'est quelqu'un qui fait la fête et profite de tout, sans limite.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌ 🎉"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Épicure : des plaisirs simples",
+      "voix": "En réalité, Épicure mange du pain, boit de l'eau, et vit avec ses amis. Il cherche des plaisirs simples.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🍞 💧"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Le but : l'ataraxie",
+      "voix": "Son but : l'ataraxie, l'absence de troubles de l'âme. Être en paix.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "😌"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "Les 3 sortes de désirs",
+      "items": [
+        "Naturels et nécessaires : manger",
+        "Naturels non nécessaires : manger luxueux",
+        "Vains : gloire, richesse"
+      ],
+      "voix": "Il classe les désirs. Naturels et nécessaires, comme manger. Naturels mais pas nécessaires, comme les repas luxueux. Et vains, comme la gloire ou la richesse."
+    },
+    {
+      "type": "texte",
+      "ecran": "Les stoïciens",
+      "voix": "D'autres philosophes, les stoïciens, comme Épictète, proposent une autre clé.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🗿"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Distinguer ce qui dépend de nous",
+      "voix": "Il faut distinguer ce qui dépend de nous, nos jugements, et ce qui n'en dépend pas, la météo, la maladie, les autres.",
+      "illu": {
+        "type": "vs",
+        "gauche": "✋",
+        "droite": "🌩️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Kant : un idéal de l'imagination",
+      "voix": "Et pour Kant, le bonheur est un idéal, non de la raison, mais de l'imagination : chacun le définit différemment.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "☁️"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Épicurisme = modération, pas excès",
+      "voix": "Le piège : l'épicurisme, c'est la modération. Trop de plaisir finit par apporter de la souffrance.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : le désir de gloire, selon Épicure ?",
+      "voix": "À toi ! Selon Épicure, le désir de gloire est-il naturel ou vain ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "VAIN : ni naturel, ni nécessaire",
+      "voix": "Vain : ni naturel, ni nécessaire. Il faut s'en libérer.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Épicure : plaisirs simples, ataraxie",
+        "Stoïciens : ce qui dépend de nous",
+        "Kant : idéal de l'imagination"
+      ],
+      "voix": "Retiens : Épicure, des plaisirs simples et l'ataraxie. Les stoïciens, ce qui dépend de nous. Et Kant, un idéal de l'imagination."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Le bonheur au Bac de philo : la vraie pensée d'Épicure, les stoïciens et Kant, et l'erreur à éviter sur l'épicurisme.\n\nÀ retenir :\n1. Épicure : plaisirs simples, classement des désirs, ataraxie (absence de troubles).\n2. Stoïciens (Épictète) : distinguer ce qui dépend de nous et ce qui n'en dépend pas.\n3. Kant : le bonheur est un idéal de l'imagination, non de la raison.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "bonheur",
+    "épicure",
+    "épicurisme",
+    "stoïcisme",
+    "épictète",
+    "kant",
+    "ataraxie",
+    "notions philo",
+    "philo terminale",
+    "bac 2027",
+    "philosophie",
+    "philo",
+    "révision",
+    "cours de philo",
+    "bac philo",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Philo",
+    "#Bonheur"
+  ],
+  "commentaire": "Tu te sens plutôt épicurien ou stoïcien ?",
+  "verification": [
+    "Épicure, Lettre à Ménécée ; Épictète, Manuel ; Kant, Fondements de la métaphysique des mœurs (1785)."
+  ]
+}

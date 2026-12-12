@@ -1,0 +1,169 @@
+{
+  "numero": 54,
+  "matiere": "Géographie",
+  "niveau": "Brevet",
+  "notion": "La mondialisation",
+  "format": "Méthode en 3 étapes",
+  "accroche": "Situation d'examen",
+  "ambiance": "Carnet dessiné à la main",
+  "miniature": "MONDIALISATION : LA MÉTHODE",
+  "titres": [
+    "La mondialisation : méthode en 3 étapes pour le Brevet",
+    "Ton smartphone a fait le tour du monde : la mondialisation",
+    "Analyser un document sur la mondialisation"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Sujet : analyse un document",
+      "voix": "Situation d'examen : on te donne une carte des échanges mondiaux, et on te demande de montrer que les territoires sont inégalement intégrés à la mondialisation.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📝"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Mondialisation : relier le monde",
+      "voix": "D'abord la définition : la mondialisation, c'est la mise en relation de tous les territoires du monde par les échanges.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌍"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "4 types de flux",
+      "items": [
+        "Marchandises",
+        "Capitaux",
+        "Personnes",
+        "Informations"
+      ],
+      "voix": "Quatre types de flux circulent : des marchandises, des capitaux, des personnes et des informations."
+    },
+    {
+      "type": "texte",
+      "ecran": "Exemple : ton smartphone",
+      "voix": "Exemple : un smartphone peut être conçu aux États-Unis, avec des composants venus de plusieurs pays, puis assemblé en Chine.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📱 🌏"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Les acteurs : FTN, États, organisations",
+      "voix": "Les acteurs : les firmes transnationales, les FTN, les États, et des organisations comme l'OMC.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏢"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 1 : présenter le document",
+      "voix": "Méthode, étape un : présente le document. Sa nature, son auteur, sa date, son sujet.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔍"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 2 : relever les informations",
+      "voix": "Étape deux : relève les informations. Où sont les flux les plus forts ? Les trois grands pôles : l'Amérique du Nord, l'Europe, l'Asie de l'Est.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✏️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 3 : expliquer avec le cours",
+      "voix": "Étape trois : explique avec tes connaissances. Certains territoires restent en marge, comme une partie de l'Afrique.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💡"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Pas de paraphrase !",
+      "voix": "Le piège : recopier le document. Il faut expliquer, avec tes connaissances.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : que veut dire FTN ?",
+      "voix": "À toi ! Que signifie le sigle F T N ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "Firme TransNationale",
+      "voix": "Firme transnationale : une entreprise présente dans plusieurs pays.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "La méthode",
+      "items": [
+        "1. Présenter le document",
+        "2. Relever les informations",
+        "3. Expliquer avec le cours"
+      ],
+      "voix": "Retiens les trois étapes : présenter, relever, expliquer."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La mondialisation pour le Brevet : définition, flux, acteurs, et la méthode en 3 étapes pour analyser un document.\n\nÀ retenir :\n1. La mondialisation met en relation les territoires par des flux (marchandises, capitaux, personnes, informations).\n2. Acteurs : FTN, États, organisations internationales (OMC).\n3. Méthode : présenter le document, relever les informations, expliquer avec le cours.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "mondialisation",
+    "flux",
+    "firme transnationale",
+    "ftn",
+    "omc",
+    "analyse de document",
+    "brevet géographie",
+    "géographie 3ème",
+    "brevet 2027",
+    "échanges mondiaux",
+    "géographie",
+    "révision",
+    "cours de géographie",
+    "réviser la géographie",
+    "fiche de révision",
+    "histoire géo"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Géographie",
+    "#Mondialisation"
+  ],
+  "commentaire": "Tu sais d'où viennent les pièces de ton téléphone ?",
+  "verification": [
+    "Exemple du smartphone volontairement générique."
+  ]
+}

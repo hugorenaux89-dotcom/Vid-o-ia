@@ -1,0 +1,201 @@
+{
+  "numero": 52,
+  "matiere": "Histoire",
+  "niveau": "Bac",
+  "notion": "La chute du mur de Berlin",
+  "format": "Vrai ou Faux",
+  "accroche": "Défi direct",
+  "ambiance": "Aquarelle douce",
+  "miniature": "MUR DE BERLIN : VRAI OU FAUX",
+  "titres": [
+    "Chute du mur de Berlin : 4 vrai ou faux (Bac)",
+    "9 novembre 1989 : la conférence de presse qui a tout changé",
+    "Mur de Berlin : réunification le même jour ? Faux !"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "4 affirmations. Vrai ou faux ?",
+      "voix": "Défi direct : quatre affirmations sur la chute du mur de Berlin. Réponds vrai ou faux avant moi !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅ ❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Le contexte",
+      "voix": "Depuis mille neuf cent soixante et un, un mur coupe Berlin en deux, en pleine Guerre froide.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1961,
+            "construction"
+          ],
+          [
+            1989,
+            "chute du mur"
+          ],
+          [
+            1990,
+            "réunification"
+          ],
+          [
+            1991,
+            "fin de l'URSS"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1. Le mur entourait Berlin-Ouest",
+      "voix": "Un : le mur entourait complètement Berlin-Ouest. Vrai ! Berlin-Ouest était une île au milieu de la RDA communiste.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏝️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2. L'URSS a décidé d'ouvrir le mur",
+      "voix": "Deux : c'est l'URSS qui a décidé d'ouvrir le mur. Faux !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La vraie histoire : une conférence de presse",
+      "voix": "Le neuf novembre mille neuf cent quatre-vingt-neuf, un dirigeant est-allemand, Günter Schabowski, annonce par erreur que les voyages sont autorisés immédiatement.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎤"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La foule force les postes-frontières",
+      "voix": "Des milliers de Berlinois se pressent aux postes-frontières. Débordés, les gardes finissent par ouvrir.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🚶 🚶 🚶"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "3. Gorbatchev a envoyé les chars",
+      "voix": "Trois : Gorbatchev a envoyé les chars soviétiques. Faux ! Il n'intervient pas.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🚫"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "4. Réunification le même jour",
+      "voix": "Quatre : l'Allemagne est réunifiée le jour de la chute du mur. Faux ! La réunification a lieu le trois octobre mille neuf cent quatre-vingt-dix.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1961,
+            "construction"
+          ],
+          [
+            1989,
+            "chute du mur"
+          ],
+          [
+            1990,
+            "réunification"
+          ],
+          [
+            1991,
+            "fin de l'URSS"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Chute du mur (1989) ≠ réunification (1990)",
+      "voix": "Le piège : ne confonds pas la chute du mur, en quatre-vingt-neuf, et la réunification, en quatre-vingt-dix.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : date de la réunification ?",
+      "voix": "À toi ! À quelle date l'Allemagne est-elle réunifiée ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "3 OCTOBRE 1990",
+      "voix": "Le trois octobre mille neuf cent quatre-vingt-dix.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "9 novembre 1989 : chute du mur",
+        "Pas d'intervention soviétique",
+        "3 octobre 1990 : réunification"
+      ],
+      "voix": "Retiens : le neuf novembre quatre-vingt-neuf, le mur tombe. L'URSS n'intervient pas. Et la réunification, le trois octobre quatre-vingt-dix."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La chute du mur de Berlin en vrai ou faux : la conférence de presse du 9 novembre 1989, le rôle de l'URSS et la réunification.\n\nÀ retenir :\n1. Le mur, construit en 1961, entourait Berlin-Ouest.\n2. 9 novembre 1989 : annonce de l'ouverture des frontières, la foule franchit le mur.\n3. 3 octobre 1990 : réunification de l'Allemagne.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "chute du mur de berlin",
+    "9 novembre 1989",
+    "réunification allemande",
+    "guerre froide",
+    "rda",
+    "gorbatchev",
+    "bac histoire",
+    "histoire terminale",
+    "bac 2027",
+    "berlin",
+    "histoire",
+    "révision",
+    "cours d'histoire",
+    "réviser l'histoire",
+    "fiche de révision",
+    "dates clés"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Histoire",
+    "#Berlin"
+  ],
+  "commentaire": "Combien de bonnes réponses sur les 4 ?",
+  "verification": [
+    "Conférence de presse de Günter Schabowski le soir du 9 novembre 1989 ; réunification le 3 octobre 1990."
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "numero": 62,
+  "matiere": "Géographie",
+  "niveau": "Bac",
+  "notion": "Les frontières",
+  "format": "Vrai ou Faux",
+  "accroche": "Défi direct",
+  "ambiance": "Aquarelle douce",
+  "miniature": "FRONTIÈRES : VRAI OU FAUX",
+  "titres": [
+    "Les frontières : 4 vrai ou faux (Bac Géo)",
+    "Schengen a-t-il supprimé les frontières ? Vrai ou faux",
+    "Frontière : barrière ou interface ?"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "4 affirmations. Vrai ou faux ?",
+      "voix": "Défi direct : quatre affirmations sur les frontières. Vrai ou faux ? Réponds avant moi !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅ ❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Frontière : limite entre deux États",
+      "voix": "D'abord, une frontière, c'est la limite qui sépare deux États souverains.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🚧"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1. Les frontières sont naturelles",
+      "voix": "Un : les frontières suivent toujours des fleuves ou des montagnes. Faux ! Beaucoup ont été tracées par les hommes, parfois à la règle, comme en Afrique lors de la colonisation.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📏"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2. Une frontière peut être une interface",
+      "voix": "Deux : une frontière peut être une zone d'échanges. Vrai ! C'est une interface. Des milliers de frontaliers vont travailler chaque jour en Suisse ou au Luxembourg.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🤝"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "3. Schengen a supprimé les frontières",
+      "voix": "Trois : l'espace Schengen a supprimé les frontières. Faux ! Il a supprimé les contrôles systématiques. Les frontières existent toujours.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🛂"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "4. Il existe des frontières en mer",
+      "voix": "Quatre : il existe des frontières en mer. Vrai ! Les eaux territoriales, jusqu'à douze milles marins, et les zones économiques exclusives.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌊"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Barrière ou interface ?",
+      "voix": "Une frontière peut donc être une barrière, fermée, surveillée, avec des murs. Ou une interface, ouverte aux échanges.",
+      "illu": {
+        "type": "vs",
+        "gauche": "🧱",
+        "droite": "🤝"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Exemple de barrière : États-Unis / Mexique",
+      "voix": "Exemple de barrière : la frontière entre les États-Unis et le Mexique, en partie fermée par un mur.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧱"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Supprimer les contrôles ≠ supprimer la frontière",
+      "voix": "Retiens : supprimer les contrôles, ce n'est pas supprimer la frontière.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : barrière ou interface ?",
+      "voix": "À toi ! Des milliers de Français vont travailler chaque jour au Luxembourg. Cette frontière est-elle une barrière ou une interface ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "Une INTERFACE",
+      "voix": "Une interface : elle favorise les échanges.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Frontière : limite entre 2 États",
+        "Barrière ou interface",
+        "Schengen : contrôles supprimés, pas frontières"
+      ],
+      "voix": "Retiens : une limite entre deux États. Barrière ou interface. Et Schengen supprime les contrôles, pas les frontières."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Les frontières en vrai ou faux : définition, frontières naturelles ou tracées, barrière ou interface, Schengen et frontières maritimes.\n\nÀ retenir :\n1. Une frontière est la limite entre deux États souverains.\n2. Elle peut être une barrière ou une interface.\n3. Schengen supprime les contrôles systématiques, pas les frontières ; il existe aussi des frontières maritimes.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "frontières",
+    "interface",
+    "barrière",
+    "schengen",
+    "frontaliers",
+    "eaux territoriales",
+    "bac géographie",
+    "géographie terminale",
+    "bac 2027",
+    "vrai ou faux",
+    "géographie",
+    "révision",
+    "cours de géographie",
+    "réviser la géographie",
+    "fiche de révision",
+    "histoire géo"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Géographie",
+    "#Frontières"
+  ],
+  "commentaire": "Combien de bonnes réponses sur les 4 ?",
+  "verification": [
+    "Mer territoriale : 12 milles marins ; ZEE : 200 milles marins."
+  ]
+}

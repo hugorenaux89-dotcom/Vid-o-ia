@@ -1,0 +1,177 @@
+{
+  "numero": 56,
+  "matiere": "Géographie",
+  "niveau": "Brevet",
+  "notion": "La France et l'Union européenne",
+  "format": "Comparaison",
+  "accroche": "Si tu ne retiens qu'une chose",
+  "ambiance": "Infographie minimaliste",
+  "miniature": "LA FRANCE DANS L'UE",
+  "titres": [
+    "La France et l'Union européenne : la seule chose à retenir (Brevet)",
+    "France contre UE en chiffres",
+    "Schengen, euro, PAC : ce que l'UE change pour la France"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Une seule chose : un pays fondateur et central",
+      "voix": "Si tu ne retiens qu'une chose : la France est un pays fondateur, et l'un des poids lourds de l'Union européenne.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🇫🇷 🇪🇺"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Fondatrice dès 1951",
+      "voix": "La France fait partie des six pays fondateurs, dès mille neuf cent cinquante et un.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏛️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "France : environ 68 millions d'habitants",
+      "voix": "La France compte environ soixante-huit millions d'habitants. C'est le deuxième pays le plus peuplé de l'Union, après l'Allemagne.",
+      "illu": {
+        "type": "vs",
+        "gauche": "🇫🇷",
+        "droite": "🇪🇺"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "UE : 27 pays, environ 450 millions",
+      "voix": "L'Union, c'est vingt-sept pays et environ quatre cent cinquante millions d'habitants.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👥"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2ᵉ économie de l'UE",
+      "voix": "La France est aussi la deuxième économie de l'Union, et sa première puissance agricole.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌾"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Schengen : circuler librement",
+      "voix": "Grâce à l'espace Schengen, on circule sans contrôle systématique aux frontières entre la plupart des pays européens.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🚗"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "L'euro : la même monnaie",
+      "voix": "Avec l'euro, la France partage sa monnaie avec une vingtaine de pays.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💶"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Des aides : PAC et fonds régionaux",
+      "voix": "L'Union finance aussi : la PAC aide les agriculteurs, et des fonds européens financent des routes, des écoles ou des réseaux dans les régions.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏗️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Strasbourg : Parlement européen",
+      "voix": "Et la France accueille des institutions européennes : le Parlement européen siège à Strasbourg.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏛️"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Pas tous les pays de l'UE dans Schengen ou l'euro",
+      "voix": "Le piège : tous les pays de l'Union ne sont pas dans l'euro ni dans Schengen. Et certains pays de Schengen, comme la Suisse, ne sont pas dans l'Union.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : où siège le Parlement européen ?",
+      "voix": "À toi ! Dans quelle ville française siège le Parlement européen ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "STRASBOURG",
+      "voix": "À Strasbourg.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Pays fondateur (1951)",
+        "2ᵉ population, 2ᵉ économie",
+        "Schengen, euro, PAC, Strasbourg"
+      ],
+      "voix": "Retiens : un pays fondateur, deuxième population et deuxième économie. Schengen, l'euro, la PAC, et Strasbourg."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La France et l'Union européenne pour le Brevet : pays fondateur, poids dans l'UE, Schengen, euro, PAC et institutions.\n\nÀ retenir :\n1. La France est l'un des 6 pays fondateurs (1951).\n2. Elle est le 2e pays le plus peuplé et la 2e économie de l'UE (27 pays).\n3. Schengen, euro, PAC et fonds régionaux ; le Parlement européen siège à Strasbourg.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "france union européenne",
+    "union européenne",
+    "schengen",
+    "euro",
+    "pac",
+    "parlement européen",
+    "strasbourg",
+    "brevet géographie",
+    "géographie 3ème",
+    "brevet 2027",
+    "géographie",
+    "révision",
+    "cours de géographie",
+    "réviser la géographie",
+    "fiche de révision",
+    "histoire géo"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Géographie",
+    "#Europe"
+  ],
+  "commentaire": "Tu es déjà allé dans un autre pays de l'UE ?",
+  "verification": [
+    "Population française ≈ 68 millions (2025) ; UE ≈ 450 millions ; la Suisse est dans Schengen sans être dans l'UE."
+  ]
+}

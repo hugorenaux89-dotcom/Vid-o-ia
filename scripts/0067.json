@@ -1,0 +1,176 @@
+{
+  "numero": 67,
+  "matiere": "Français",
+  "niveau": "Brevet",
+  "notion": "Réussir la dictée du Brevet",
+  "format": "Question d'examen corrigée",
+  "accroche": "Compte à rebours",
+  "ambiance": "Néon futuriste",
+  "miniature": "DICTÉE : 5 PIÈGES",
+  "titres": [
+    "Réussir la dictée du Brevet : les 5 pièges (corrigé)",
+    "Dictée du Brevet : compte à rebours des erreurs",
+    "Dictée : la méthode de relecture en 3 passages"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "5 pièges en compte à rebours",
+      "voix": "Cinq pièges de la dictée du Brevet, en compte à rebours. Cinq, quatre, trois, deux, un !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✍️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Phrase corrigée",
+      "voix": "On corrige cette phrase de dictée : les enfants que j'ai vus jouaient près de la rivière.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📝"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "5. Le sujet loin du verbe",
+      "voix": "Cinq : le sujet loin du verbe. Qui jouaient ? Les enfants. Donc jouaient, au pluriel, même si le verbe est loin.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔍"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "4. Le participe passé avec avoir",
+      "voix": "Quatre : le participe passé. J'ai vus : avec avoir, le COD que, qui remplace les enfants, est avant. Donc vus, au pluriel.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👀"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "3. Les homophones",
+      "voix": "Trois : les homophones. A ou à, et ou est, son ou sont, ces ou ses, ou ou où.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👂"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Astuce : remplacer",
+      "voix": "L'astuce : remplacer. Si tu peux dire avait, c'est a sans accent. Si tu peux dire était, c'est est.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💡"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2. -er ou -é ?",
+      "voix": "Deux : er ou é. Remplace par un verbe comme prendre ou mordre. Il faut manger : il faut mordre, donc er.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✏️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1. Les pluriels oubliés",
+      "voix": "Et un : les pluriels oubliés. Les adjectifs s'accordent aussi : des rivières profondes.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📚"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "Relecture en 3 passages",
+      "items": [
+        "1. Les accords sujet-verbe",
+        "2. Les accords dans le groupe nominal",
+        "3. Les homophones et les accents"
+      ],
+      "voix": "La méthode : relis trois fois. D'abord les accords sujet-verbe. Puis les accords dans les groupes nominaux. Enfin les homophones et les accents."
+    },
+    {
+      "type": "piege",
+      "ecran": "Ne relis pas TOUT en une fois",
+      "voix": "Le piège : tout relire d'un coup. On voit beaucoup plus d'erreurs en cherchant une seule chose à la fois.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : « Il … parti … Paris »",
+      "voix": "À toi ! Il… parti… Paris. Quels mots manquent ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "Il EST parti À Paris",
+      "voix": "Il est parti à Paris : on peut dire il était parti, et on ne peut pas dire avait Paris.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Sujet éloigné, participe passé",
+        "Homophones : remplacer",
+        "Relire 3 fois, 1 chose à la fois"
+      ],
+      "voix": "Retiens les pièges : le sujet éloigné, le participe passé, les homophones. Et relis trois fois, une chose à la fois."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Réussir la dictée du Brevet : les 5 pièges les plus fréquents, une phrase corrigée et la méthode de relecture en 3 passages.\n\nÀ retenir :\n1. Vérifier l'accord du verbe avec son sujet, même éloigné.\n2. Homophones et -er/-é : utiliser les astuces de remplacement.\n3. Relire en 3 passages, une seule chose à la fois.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "dictée brevet",
+    "orthographe",
+    "homophones",
+    "accord sujet verbe",
+    "participe passé",
+    "relecture",
+    "brevet français",
+    "français 3ème",
+    "brevet 2027",
+    "dictée",
+    "français",
+    "révision",
+    "cours de français",
+    "réviser le français",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Français",
+    "#Dictée"
+  ],
+  "commentaire": "Quel piège te fait le plus perdre de points ?",
+  "verification": [
+    "Méthode de relecture générale, applicable à toute dictée."
+  ]
+}

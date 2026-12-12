@@ -1,0 +1,200 @@
+{
+  "numero": 70,
+  "matiere": "Français",
+  "niveau": "Bac",
+  "notion": "Le romantisme",
+  "format": "Défi chrono",
+  "accroche": "Mythe à casser",
+  "ambiance": "Papier découpé",
+  "miniature": "ROMANTISME ≠ HISTOIRE D'AMOUR",
+  "titres": [
+    "Le romantisme : le mythe à casser (Bac de français)",
+    "Romantisme : non, ce n'est pas que des histoires d'amour",
+    "Hugo, Lamartine, Musset : le romantisme en 1 minute"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Mythe : romantisme = histoires d'amour",
+      "voix": "Mythe à casser : le romantisme, ce sont des histoires d'amour. Faux ! Défi chrono : tout comprendre en une minute.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💔 ❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Un mouvement du XIXᵉ siècle",
+      "voix": "Le romantisme est un mouvement littéraire et artistique, en France surtout de mille huit cent vingt à mille huit cent cinquante.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1820,
+            "Lamartine"
+          ],
+          [
+            1827,
+            "préface de Cromwell"
+          ],
+          [
+            1830,
+            "Hernani"
+          ],
+          [
+            1850,
+            "fin du mouvement"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1. Le moi et les sentiments",
+      "voix": "Un : l'expression du moi. L'auteur parle de ses émotions, de sa mélancolie, de ses souffrances.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🫀"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2. Le « mal du siècle »",
+      "voix": "Deux : le mal du siècle. Une génération qui se sent inutile et désenchantée.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌫️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "3. La nature comme miroir",
+      "voix": "Trois : la nature, qui reflète les sentiments. Dans Le Lac, Lamartine supplie le temps de suspendre son vol.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌊"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "4. La liberté contre les règles",
+      "voix": "Quatre : la liberté. Les romantiques rejettent les règles du théâtre classique.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🕊️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1830 : la bataille d'Hernani",
+      "voix": "En mille huit cent trente, la pièce Hernani, de Victor Hugo, provoque une véritable bataille entre classiques et romantiques dans la salle.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            1820,
+            "Lamartine"
+          ],
+          [
+            1827,
+            "préface de Cromwell"
+          ],
+          [
+            1830,
+            "Hernani"
+          ],
+          [
+            1850,
+            "fin du mouvement"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Les grands noms",
+      "voix": "Les grands noms : Victor Hugo, Lamartine, Musset, Vigny, et avant eux Chateaubriand.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✒️"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Romantique ≠ sentimental",
+      "voix": "Le piège : au sens littéraire, romantique ne veut pas dire sentimental. C'est un mouvement précis, avec ses idées.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : quelle pièce provoque une bataille en 1830 ?",
+      "voix": "Défi chrono ! Quelle pièce de Victor Hugo provoque une bataille en mille huit cent trente ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⏱️"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "HERNANI",
+      "voix": "Hernani.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "XIXᵉ siècle (≈ 1820 – 1850)",
+        "Le moi, le mal du siècle, la nature",
+        "Hugo, Lamartine, Musset"
+      ],
+      "voix": "Retiens : mille huit cent vingt à cinquante. Le moi, le mal du siècle, la nature, la liberté. Et Hugo, Lamartine, Musset."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Le romantisme au Bac de français : dates, caractéristiques, bataille d'Hernani et grands auteurs.\n\nÀ retenir :\n1. Mouvement de la première moitié du XIXe siècle (≈ 1820-1850 en France).\n2. Expression du moi, mal du siècle, nature, liberté contre les règles classiques.\n3. Auteurs : Hugo (Hernani, 1830), Lamartine (Méditations poétiques, 1820), Musset, Vigny.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "romantisme",
+    "victor hugo",
+    "lamartine",
+    "musset",
+    "hernani",
+    "mal du siècle",
+    "mouvements littéraires",
+    "bac français",
+    "français première",
+    "bac 2027",
+    "français",
+    "révision",
+    "cours de français",
+    "réviser le français",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Français",
+    "#Romantisme"
+  ],
+  "commentaire": "Tu connaissais la bataille d'Hernani ?",
+  "verification": [
+    "Méditations poétiques (1820) ; préface de Cromwell (1827) ; première d'Hernani le 25 février 1830."
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "numero": 53,
+  "matiere": "Géographie",
+  "niveau": "Brevet",
+  "notion": "Les aires urbaines en France",
+  "format": "Erreur classique",
+  "accroche": "Comparaison du quotidien",
+  "ambiance": "Style manga",
+  "miniature": "BANLIEUE ≠ PÉRIURBAIN",
+  "titres": [
+    "Aires urbaines : l'erreur classique au Brevet de géo",
+    "Banlieue ou périurbain ? Ne confonds plus jamais",
+    "La ville expliquée comme un œuf au plat"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Erreur : banlieue = périurbain",
+      "voix": "L'erreur classique au Brevet : confondre la banlieue et l'espace périurbain. Ce n'est pas du tout pareil !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La ville, c'est un œuf au plat",
+      "voix": "Imagine un œuf au plat. Le jaune, c'est le centre. Autour, le blanc. Et tout autour, encore une couronne.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🍳"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1. La ville-centre",
+      "voix": "Au centre : la ville-centre. Commerces, administrations, monuments, emplois.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏛️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2. La banlieue : bâti continu",
+      "voix": "Autour : la banlieue. Les immeubles et les maisons continuent sans interruption. C'est encore la ville.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏢"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Centre + banlieue = pôle urbain",
+      "voix": "La ville-centre et sa banlieue forment le pôle urbain.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔵"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "3. Le périurbain : la campagne… habitée par des citadins",
+      "voix": "Plus loin : la couronne périurbaine. Des villages et des lotissements, au milieu des champs. Mais une grande partie des habitants travaille dans le pôle urbain.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏡 🌾"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Pôle + couronne = aire urbaine",
+      "voix": "Le pôle urbain et sa couronne forment l'aire urbaine. Aujourd'hui, l'Insee parle d'aire d'attraction d'une ville.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🗺️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Plus de 9 Français sur 10",
+      "voix": "Plus de neuf Français sur dix vivent sous l'influence d'une ville.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👥"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La périurbanisation : la ville s'étale",
+      "voix": "Les villes s'étalent : c'est la périurbanisation. Conséquence : beaucoup de trajets en voiture.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🚗"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Banlieue : bâti continu. Périurbain : discontinu",
+      "voix": "Retiens la différence : en banlieue, le bâti est continu. Dans le périurbain, il est discontinu, entrecoupé de champs.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : un lotissement à 30 km, au milieu des champs ?",
+      "voix": "À toi ! Un lotissement à trente kilomètres du centre, au milieu des champs. Banlieue ou périurbain ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "PÉRIURBAIN",
+      "voix": "Périurbain : le bâti n'est pas continu.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Ville-centre + banlieue = pôle urbain",
+        "+ couronne périurbaine = aire urbaine",
+        "Périurbanisation : la ville s'étale"
+      ],
+      "voix": "Retiens : ville-centre plus banlieue, c'est le pôle urbain. Plus la couronne périurbaine, c'est l'aire urbaine. Et la périurbanisation, c'est l'étalement."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Les aires urbaines pour le Brevet : ville-centre, banlieue, couronne périurbaine, et la différence entre banlieue et périurbain.\n\nÀ retenir :\n1. Ville-centre + banlieue (bâti continu) = pôle urbain.\n2. Pôle urbain + couronne périurbaine = aire urbaine (aujourd'hui « aire d'attraction d'une ville » pour l'Insee).\n3. La périurbanisation est l'étalement des villes.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "aires urbaines",
+    "périurbain",
+    "banlieue",
+    "périurbanisation",
+    "ville-centre",
+    "étalement urbain",
+    "brevet géographie",
+    "géographie 3ème",
+    "brevet 2027",
+    "aire d'attraction",
+    "géographie",
+    "révision",
+    "cours de géographie",
+    "réviser la géographie",
+    "fiche de révision",
+    "histoire géo"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Géographie",
+    "#Ville"
+  ],
+  "commentaire": "Tu habites en ville-centre, en banlieue ou dans le périurbain ?",
+  "verification": [
+    "Insee (zonage 2020) : 93 % de la population vit dans l'aire d'attraction d'une ville ; le zonage en aires urbaines a été remplacé en 2020."
+  ]
+}

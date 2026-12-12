@@ -1,0 +1,178 @@
+{
+  "numero": 61,
+  "matiere": "Géographie",
+  "niveau": "Bac",
+  "notion": "Les ressources et le développement durable",
+  "format": "Explication express",
+  "accroche": "Question choc",
+  "ambiance": "Tableau noir à la craie",
+  "miniature": "UNE PLANÈTE NE SUFFIT PAS",
+  "titres": [
+    "Ressources et développement durable expliqués (Bac Géo)",
+    "Jour du dépassement : on vit à crédit sur la planète",
+    "Les 3 piliers du développement durable"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "On consomme plus qu'une planète ?",
+      "voix": "Question choc : chaque année, vers la fin juillet, l'humanité a déjà consommé tout ce que la planète peut renouveler en un an. Le reste, on le prend à crédit.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌍 ⏳"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "C'est le jour du dépassement",
+      "voix": "C'est ce qu'on appelle le jour du dépassement.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📅"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2 types de ressources",
+      "voix": "Il existe deux types de ressources.",
+      "illu": {
+        "type": "vs",
+        "gauche": "♻️",
+        "droite": "⛽"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Renouvelables",
+      "voix": "Les ressources renouvelables se reconstituent : le soleil, le vent, la forêt si on ne la surexploite pas.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "☀️ 🌬️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Non renouvelables",
+      "voix": "Les ressources non renouvelables s'épuisent : le pétrole, le gaz, le charbon, les minerais.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🛢️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Le développement durable",
+      "voix": "La réponse : le développement durable. Répondre aux besoins du présent, sans compromettre ceux des générations futures.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌱"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "Les 3 piliers",
+      "items": [
+        "Économique : produire des richesses",
+        "Social : réduire les inégalités",
+        "Environnemental : protéger la planète"
+      ],
+      "voix": "Trois piliers : économique, produire des richesses. Social, réduire les inégalités. Environnemental, protéger la planète."
+    },
+    {
+      "type": "texte",
+      "ecran": "Exemple : l'eau",
+      "voix": "Exemple : l'eau. Elle est très inégalement répartie, et certaines régions manquent d'eau douce.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💧"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La transition énergétique",
+      "voix": "Autre exemple : la transition énergétique, remplacer peu à peu les énergies fossiles par des énergies renouvelables.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚡"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Durable = les 3 piliers, pas seulement l'écologie",
+      "voix": "Le piège : le développement durable, ce n'est pas que l'environnement. Il faut les trois piliers à la fois.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : les 3 piliers ?",
+      "voix": "À toi ! Quels sont les trois piliers du développement durable ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "Économique, social, environnemental",
+      "voix": "Économique, social, environnemental.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Ressources renouvelables ou non",
+        "Développement durable (Brundtland, 1987)",
+        "3 piliers : éco, social, environnement"
+      ],
+      "voix": "Retiens : des ressources renouvelables ou non. Le développement durable, défini en mille neuf cent quatre-vingt-sept. Et ses trois piliers."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Ressources et développement durable pour le Bac : jour du dépassement, ressources renouvelables, et les 3 piliers du développement durable.\n\nÀ retenir :\n1. Ressources renouvelables (soleil, vent) et non renouvelables (pétrole, minerais).\n2. Développement durable (rapport Brundtland, 1987) : répondre aux besoins présents sans compromettre ceux des générations futures.\n3. 3 piliers : économique, social, environnemental.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "développement durable",
+    "ressources",
+    "jour du dépassement",
+    "énergies renouvelables",
+    "transition énergétique",
+    "rapport brundtland",
+    "bac géographie",
+    "géographie seconde",
+    "bac 2027",
+    "environnement",
+    "géographie",
+    "révision",
+    "cours de géographie",
+    "réviser la géographie",
+    "fiche de révision",
+    "histoire géo"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Géographie",
+    "#DéveloppementDurable"
+  ],
+  "commentaire": "Tu savais pour le jour du dépassement ?",
+  "verification": [
+    "Le jour du dépassement (Global Footprint Network) tombe fin juillet ou début août ces dernières années."
+  ]
+}

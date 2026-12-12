@@ -1,0 +1,169 @@
+{
+  "numero": 66,
+  "matiere": "Français",
+  "niveau": "Brevet",
+  "notion": "Les propositions subordonnées",
+  "format": "Comparaison",
+  "accroche": "Si tu ne retiens qu'une chose",
+  "ambiance": "Infographie minimaliste",
+  "miniature": "RELATIVE OU CONJONCTIVE ?",
+  "titres": [
+    "Propositions subordonnées : la seule chose à retenir (Brevet)",
+    "Relative ou conjonctive ? Regarde juste avant le « que »",
+    "Les subordonnées expliquées en 2 minutes"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Une seule chose : regarde AVANT le « que »",
+      "voix": "Si tu ne retiens qu'une chose sur les subordonnées : regarde ce qu'il y a juste avant le mot que.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👀"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Une subordonnée dépend d'une principale",
+      "voix": "Une proposition subordonnée ne peut pas exister seule. Elle dépend d'une proposition principale.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔗"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Relative : après un NOM",
+      "voix": "Le livre que tu m'as prêté. Avant que, il y a un nom : le livre. C'est une subordonnée relative.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📕"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Pronoms relatifs : qui, que, dont, où…",
+      "voix": "Elle commence par un pronom relatif : qui, que, quoi, dont, où, lequel. Elle complète le nom, qu'on appelle l'antécédent.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔤"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Conjonctive : après un VERBE",
+      "voix": "Je pense que tu as raison. Avant que, il y a un verbe : je pense. C'est une subordonnée conjonctive complétive.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💭"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Elle est souvent COD du verbe",
+      "voix": "Elle est souvent complément d'objet direct du verbe. Je pense quoi ? Que tu as raison.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎯"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Nom + que → RELATIVE  ·  Verbe + que → CONJONCTIVE",
+      "voix": "Résumé : un nom avant que, c'est une relative. Un verbe avant que, c'est une conjonctive.",
+      "illu": {
+        "type": "vs",
+        "gauche": "📕",
+        "droite": "💭"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "Les circonstancielles",
+      "items": [
+        "Temps : quand, lorsque",
+        "Cause : parce que, puisque",
+        "But : pour que, afin que",
+        "Condition : si"
+      ],
+      "voix": "Il existe aussi les circonstancielles : de temps, avec quand. De cause, avec parce que. De but, avec pour que. De condition, avec si."
+    },
+    {
+      "type": "piege",
+      "ecran": "Le « que » relatif REMPLACE un nom",
+      "voix": "Le piège : le que relatif remplace un nom dans la subordonnée. Le que conjonction ne remplace rien, il relie seulement.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : « Je sais que tu viendras »",
+      "voix": "À toi ! Je sais que tu viendras. Relative ou conjonctive ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "CONJONCTIVE (après le verbe « sais »)",
+      "voix": "Conjonctive complétive : avant que, il y a le verbe sais.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Nom + que : relative",
+        "Verbe + que : conjonctive",
+        "Circonstancielles : temps, cause, but…"
+      ],
+      "voix": "Retiens : un nom avant que, relative. Un verbe avant que, conjonctive. Et les circonstancielles."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Les propositions subordonnées pour le Brevet : relative ou conjonctive, l'astuce du mot avant « que », et les circonstancielles.\n\nÀ retenir :\n1. Relative : introduite par un pronom relatif, elle complète un nom (antécédent).\n2. Conjonctive complétive : introduite par la conjonction « que », souvent COD du verbe.\n3. Circonstancielles : temps, cause, but, condition, conséquence…\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "propositions subordonnées",
+    "subordonnée relative",
+    "subordonnée conjonctive",
+    "complétive",
+    "circonstancielle",
+    "grammaire",
+    "brevet français",
+    "français 3ème",
+    "brevet 2027",
+    "analyse logique",
+    "français",
+    "révision",
+    "cours de français",
+    "réviser le français",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Français",
+    "#Grammaire"
+  ],
+  "commentaire": "L'astuce du mot avant « que », tu la connaissais ?",
+  "verification": [
+    "Simplification utile pour « que » ; d'autres mots introduisent aussi des subordonnées."
+  ]
+}

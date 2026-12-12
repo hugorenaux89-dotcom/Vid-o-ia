@@ -1,0 +1,166 @@
+{
+  "numero": 65,
+  "matiere": "Français",
+  "niveau": "Brevet",
+  "notion": "L'accord du participe passé",
+  "format": "Histoire / storytelling",
+  "accroche": "Erreur que beaucoup d'élèves font",
+  "ambiance": "Bureau d'étudiant vu de haut",
+  "miniature": "ELLES ONT MANGÉ… OU MANGÉES ?",
+  "titres": [
+    "Accord du participe passé : l'erreur que font beaucoup d'élèves",
+    "Avoir ou être : la règle du participe passé en 2 minutes",
+    "L'astuce du verbe prendre pour ne plus se tromper"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "La lettre d'Inès",
+      "voix": "Inès écrit à sa grand-mère : les pommes, nous les avons mangées. Elle hésite. É, ées, és ? Voici comment elle a trouvé.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✉️ 🍎"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Règle 1 : avec ÊTRE → accord avec le sujet",
+      "voix": "Première règle : avec l'auxiliaire être, le participe s'accorde avec le sujet. Elles sont parties.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👭"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Règle 2 : avec AVOIR → pas avec le sujet",
+      "voix": "Deuxième règle : avec avoir, le participe ne s'accorde jamais avec le sujet.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🚫"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Erreur : « elles ont mangées »",
+      "voix": "L'erreur que beaucoup d'élèves font : écrire elles ont mangées. Faux ! Elles ont mangé, sans accord.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Sauf si le COD est AVANT",
+      "voix": "Mais avec avoir, il y a une exception : on accorde avec le complément d'objet direct, s'il est placé avant le verbe.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⬅️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "« Les pommes, nous LES avons mangées »",
+      "voix": "Dans la phrase d'Inès, les remplace les pommes, et il est avant le verbe. Donc : mangées, féminin pluriel.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🍎"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Astuce : le verbe PRENDRE",
+      "voix": "Astuce : remplace par le verbe prendre. Les pommes, nous les avons prises. On entend le e ! Donc il faut accorder.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💡"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Sans auxiliaire : comme un adjectif",
+      "voix": "Et sans auxiliaire, le participe s'accorde comme un adjectif : des pommes mangées.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🍏"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Avoir : on cherche le COD AVANT le verbe",
+      "voix": "Retiens : avec avoir, cherche le COD. S'il est après, ou s'il n'y en a pas, pas d'accord.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : « Les lettres que j'ai (écrire) »",
+      "voix": "À toi ! Les lettres que j'ai… écrire. Comment écris-tu le participe ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "…que j'ai ÉCRITES",
+      "voix": "Écrites : le COD que, qui remplace les lettres, est placé avant. Féminin pluriel.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Être : accord avec le sujet",
+        "Avoir : accord avec le COD placé avant",
+        "Astuce : remplacer par « prendre »"
+      ],
+      "voix": "Retiens : avec être, accord avec le sujet. Avec avoir, accord avec le COD seulement s'il est avant. Et l'astuce du verbe prendre."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "L'accord du participe passé expliqué simplement : avec être, avec avoir et le COD placé avant, et l'astuce du verbe prendre.\n\nÀ retenir :\n1. Avec être : le participe passé s'accorde avec le sujet.\n2. Avec avoir : jamais avec le sujet, mais avec le COD s'il est placé avant.\n3. Astuce : remplacer par « prendre » pour entendre l'accord.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "accord du participe passé",
+    "participe passé",
+    "auxiliaire avoir",
+    "auxiliaire être",
+    "cod",
+    "orthographe",
+    "brevet français",
+    "français 3ème",
+    "brevet 2027",
+    "grammaire",
+    "français",
+    "révision",
+    "cours de français",
+    "réviser le français",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Français",
+    "#Orthographe"
+  ],
+  "commentaire": "Tu faisais l'erreur « elles ont mangées » ?",
+  "verification": [
+    "Règle générale ; les cas des verbes pronominaux ne sont pas traités ici."
+  ]
+}

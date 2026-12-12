@@ -1,0 +1,167 @@
+{
+  "numero": 72,
+  "matiere": "Français",
+  "niveau": "Bac",
+  "notion": "L'argumentation",
+  "format": "Vrai ou Faux",
+  "accroche": "Défi direct",
+  "ambiance": "Aquarelle douce",
+  "miniature": "ARGUMENTER : VRAI OU FAUX",
+  "titres": [
+    "L'argumentation : 4 vrai ou faux (Bac de français)",
+    "Convaincre ou persuader : quelle différence ?",
+    "Thèse, argument, exemple : ne plus confondre"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "4 affirmations. Vrai ou faux ?",
+      "voix": "Défi direct : quatre affirmations sur l'argumentation. Vrai ou faux ? Réponds avant moi !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅ ❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Thèse, arguments, exemples",
+      "voix": "D'abord le vocabulaire : la thèse, c'est l'opinion défendue. Les arguments la justifient. Les exemples les illustrent.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧱"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1. Argument et exemple, c'est pareil",
+      "voix": "Un : un argument et un exemple, c'est pareil. Faux ! L'argument est une idée générale. L'exemple est un cas précis qui l'illustre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2. Convaincre et persuader, c'est pareil",
+      "voix": "Deux : convaincre et persuader, c'est pareil. Faux !",
+      "illu": {
+        "type": "vs",
+        "gauche": "🧠",
+        "droite": "❤️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Convaincre = raison · Persuader = émotions",
+      "voix": "Convaincre, c'est s'adresser à la raison, avec des arguments logiques. Persuader, c'est toucher les émotions.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚖️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "3. On peut utiliser la thèse adverse",
+      "voix": "Trois : on peut s'appuyer sur la thèse adverse. Vrai ! C'est la concession : certes, la télé divertit, mais elle nous rend passifs.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🤝"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "4. Les connecteurs sont inutiles",
+      "voix": "Quatre : les connecteurs logiques sont inutiles. Faux ! D'abord, de plus, en effet, cependant, donc : ils montrent la logique du raisonnement.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔗"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La réfutation",
+      "voix": "Il y a aussi la réfutation : démontrer que la thèse adverse est fausse.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🛡️"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Un exemple seul ne prouve rien",
+      "voix": "Le piège : enchaîner des exemples sans argument. Un exemple seul ne prouve rien, il illustre une idée.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : « Certes…, mais… » ?",
+      "voix": "À toi ! Comment s'appelle le procédé : certes…, mais… ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "La CONCESSION",
+      "voix": "La concession : on accorde un point à l'adversaire, pour mieux défendre sa thèse.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Thèse, argument, exemple",
+        "Convaincre (raison) ≠ persuader (émotion)",
+        "Concession et réfutation"
+      ],
+      "voix": "Retiens : thèse, argument, exemple. Convaincre par la raison, persuader par l'émotion. Et la concession, la réfutation."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "L'argumentation en vrai ou faux : thèse, arguments, exemples, convaincre ou persuader, concession et réfutation.\n\nÀ retenir :\n1. Thèse = opinion défendue ; argument = idée qui la justifie ; exemple = cas précis qui illustre.\n2. Convaincre fait appel à la raison, persuader aux émotions.\n3. Concession (certes… mais…) et réfutation.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "argumentation",
+    "convaincre persuader",
+    "thèse argument exemple",
+    "concession",
+    "réfutation",
+    "connecteurs logiques",
+    "bac français",
+    "français première",
+    "bac 2027",
+    "vrai ou faux",
+    "français",
+    "révision",
+    "cours de français",
+    "réviser le français",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Français",
+    "#Argumentation"
+  ],
+  "commentaire": "Combien de bonnes réponses sur les 4 ?",
+  "verification": [
+    "Définitions usuelles des programmes de lycée."
+  ]
+}

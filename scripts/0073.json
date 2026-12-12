@@ -1,0 +1,167 @@
+{
+  "numero": 73,
+  "matiere": "Philosophie",
+  "niveau": "Bac",
+  "notion": "La conscience",
+  "format": "Erreur classique",
+  "accroche": "Comparaison du quotidien",
+  "ambiance": "Style manga",
+  "miniature": "CONSCIENCE ≠ MORALE",
+  "titres": [
+    "La conscience en philo : l'erreur classique (Bac)",
+    "Pilote automatique : es-tu vraiment conscient ?",
+    "Descartes, Freud : la conscience expliquée simplement"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Erreur : conscience = morale",
+      "voix": "L'erreur classique au Bac de philo : réduire la conscience à la morale, la petite voix du bien et du mal. Ce n'est qu'un des deux sens.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Tu conduis en pilote automatique",
+      "voix": "Tu as déjà fait un trajet par cœur, et tu es arrivé sans te souvenir de la route ? Tu agissais… sans en avoir vraiment conscience.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🚗 💤"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Sens 1 : conscience psychologique",
+      "voix": "Premier sens : la conscience psychologique. Savoir ce que l'on fait, ce que l'on pense, et savoir qu'on existe.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Sens 2 : conscience morale",
+      "voix": "Deuxième sens : la conscience morale. La capacité à juger ce qui est bien ou mal.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚖️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "« Je pense, donc je suis »",
+      "voix": "Pour Descartes : je pense, donc je suis. Je peux douter de tout, sauf du fait que je pense.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💭"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La conscience, base de la certitude",
+      "voix": "Pour lui, la conscience est la première certitude, sur laquelle on peut tout reconstruire.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧱"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Freud : l'inconscient",
+      "voix": "Mais Freud remet ça en question. Une grande partie de notre vie psychique est inconsciente : désirs refoulés, lapsus, rêves.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌊"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "« Le moi n'est pas maître dans sa propre maison »",
+      "voix": "Selon lui, le moi n'est pas maître dans sa propre maison.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏠"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Toujours distinguer les 2 sens",
+      "voix": "Le piège : dans une dissertation sur la conscience, commence toujours par distinguer les deux sens.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : qui a dit « Je pense, donc je suis » ?",
+      "voix": "À toi ! Quel philosophe a écrit : je pense, donc je suis ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "DESCARTES (1637)",
+      "voix": "Descartes, dans le Discours de la méthode, en mille six cent trente-sept.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "2 sens : psychologique et morale",
+        "Descartes : « je pense, donc je suis »",
+        "Freud : l'inconscient"
+      ],
+      "voix": "Retiens : deux sens, psychologique et morale. Descartes et le cogito. Freud et l'inconscient."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La conscience au Bac de philo : les deux sens du mot, Descartes et le cogito, Freud et l'inconscient.\n\nÀ retenir :\n1. Deux sens : conscience psychologique (savoir ce qu'on pense et fait) et conscience morale (juger le bien et le mal).\n2. Descartes : « Je pense, donc je suis » (Discours de la méthode, 1637).\n3. Freud : l'inconscient, « le moi n'est pas maître dans sa propre maison ».\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "conscience",
+    "inconscient",
+    "descartes",
+    "freud",
+    "cogito",
+    "je pense donc je suis",
+    "notions philo",
+    "philo terminale",
+    "bac 2027",
+    "dissertation philo",
+    "philosophie",
+    "philo",
+    "révision",
+    "cours de philo",
+    "bac philo",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Philo",
+    "#Conscience"
+  ],
+  "commentaire": "Tu as déjà fait un trajet en pilote automatique ?",
+  "verification": [
+    "Freud, Une difficulté de la psychanalyse (1917), formule souvent citée sous cette forme."
+  ]
+}

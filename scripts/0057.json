@@ -1,0 +1,176 @@
+{
+  "numero": 57,
+  "matiere": "Géographie",
+  "niveau": "Brevet",
+  "notion": "Les territoires ultramarins",
+  "format": "Question d'examen corrigée",
+  "accroche": "Compte à rebours",
+  "ambiance": "Néon futuriste",
+  "miniature": "5 DROM EN COMPTE À REBOURS",
+  "titres": [
+    "Les territoires ultramarins : question de Brevet corrigée",
+    "Les 5 DROM en compte à rebours",
+    "Outre-mer : atouts et contraintes pour la France"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "5, 4, 3, 2, 1 : les DROM !",
+      "voix": "Compte à rebours : cinq, quatre, trois, deux, un ! Les cinq départements et régions d'outre-mer, et une question de Brevet corrigée.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏝️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Sujet : atouts ET contraintes",
+      "voix": "La question : montre que les territoires ultramarins sont des atouts pour la France, mais qu'ils ont aussi des contraintes.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📝"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "5. Guadeloupe  4. Martinique",
+      "voix": "Cinq : la Guadeloupe. Quatre : la Martinique. Toutes deux dans les Antilles.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌴"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "3. Guyane  2. La Réunion",
+      "voix": "Trois : la Guyane, en Amérique du Sud. Deux : La Réunion, dans l'océan Indien.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌋"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "1. Mayotte (DROM depuis 2011)",
+      "voix": "Et un : Mayotte, également dans l'océan Indien, devenue département en deux mille onze.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🐢"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Il y a aussi les COM",
+      "voix": "À côté, il y a des collectivités d'outre-mer, comme la Polynésie française, et la Nouvelle-Calédonie, au statut particulier.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🗺️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Atout 1 : une immense ZEE",
+      "voix": "Premier atout : grâce à l'outre-mer, la France a l'un des plus grands espaces maritimes du monde, sa zone économique exclusive.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌊"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Atout 2 : espace, biodiversité, tourisme",
+      "voix": "Autres atouts : le centre spatial de Kourou, en Guyane, une biodiversité exceptionnelle, et le tourisme.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🚀"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Contraintes : éloignement et risques",
+      "voix": "Mais il y a des contraintes : l'éloignement de la métropole, les risques naturels comme les cyclones ou les volcans, un chômage plus élevé et une vie plus chère.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌀"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "DROM ≠ COM",
+      "voix": "Le piège : la Polynésie française n'est pas un DROM. C'est une collectivité d'outre-mer.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : combien de DROM ?",
+      "voix": "À toi ! Combien y a-t-il de départements et régions d'outre-mer ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "5 DROM",
+      "voix": "Cinq : Guadeloupe, Martinique, Guyane, La Réunion, Mayotte.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "5 DROM",
+        "Atouts : ZEE, Kourou, biodiversité",
+        "Contraintes : éloignement, risques"
+      ],
+      "voix": "Retiens : cinq DROM. Des atouts, la ZEE, Kourou, la biodiversité. Et des contraintes, l'éloignement et les risques."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Les territoires ultramarins pour le Brevet : les 5 DROM, les COM, et une question corrigée sur leurs atouts et contraintes.\n\nÀ retenir :\n1. 5 DROM : Guadeloupe, Martinique, Guyane, La Réunion, Mayotte.\n2. Atouts : immense ZEE, centre spatial de Kourou, biodiversité, tourisme.\n3. Contraintes : éloignement, risques naturels, chômage et coût de la vie élevés.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "outre-mer",
+    "drom",
+    "territoires ultramarins",
+    "zee",
+    "guyane",
+    "kourou",
+    "la réunion",
+    "brevet géographie",
+    "géographie 3ème",
+    "brevet 2027",
+    "géographie",
+    "révision",
+    "cours de géographie",
+    "réviser la géographie",
+    "fiche de révision",
+    "histoire géo"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Géographie",
+    "#OutreMer"
+  ],
+  "commentaire": "Tu connais un territoire d'outre-mer ?",
+  "verification": [
+    "ZEE française ≈ 10 à 11 millions de km², parmi les deux plus grandes du monde, dont l'essentiel grâce à l'outre-mer."
+  ]
+}

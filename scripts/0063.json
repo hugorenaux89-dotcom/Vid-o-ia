@@ -1,0 +1,176 @@
+{
+  "numero": 63,
+  "matiere": "Français",
+  "niveau": "Brevet",
+  "notion": "Les figures de style",
+  "format": "Erreur classique",
+  "accroche": "Comparaison du quotidien",
+  "ambiance": "Style manga",
+  "miniature": "COMPARAISON OU MÉTAPHORE ?",
+  "titres": [
+    "Figures de style : l'erreur classique au Brevet",
+    "Comparaison ou métaphore ? L'astuce du « comme »",
+    "6 figures de style expliquées avec des phrases du quotidien"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Erreur : comparaison = métaphore",
+      "voix": "L'erreur classique au Brevet : confondre comparaison et métaphore. Pourtant, la différence tient en un seul mot.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "« Il court comme une fusée »",
+      "voix": "Phrase du quotidien : il court comme une fusée. C'est une comparaison, parce qu'il y a un outil de comparaison : comme.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏃 🚀"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Outils : comme, tel, pareil à, ressembler",
+      "voix": "Les outils de comparaison : comme, tel, pareil à, semblable à, ressembler.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔧"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "« Cet élève est une fusée »",
+      "voix": "Maintenant : cet élève est une fusée. Plus d'outil ! C'est une métaphore.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🚀"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Comparaison = AVEC outil · Métaphore = SANS",
+      "voix": "Retiens : la comparaison a un outil, la métaphore n'en a pas.",
+      "illu": {
+        "type": "vs",
+        "gauche": "🔧",
+        "droite": "🚫"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Personnification",
+      "voix": "La personnification donne des caractéristiques humaines à une chose : le vent hurle.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌬️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Hyperbole",
+      "voix": "L'hyperbole exagère : je te l'ai dit mille fois.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💯"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Anaphore",
+      "voix": "L'anaphore répète un mot en début de phrase ou de vers : Paris outragé, Paris brisé, Paris martyrisé.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔁"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Antithèse et oxymore",
+      "voix": "L'antithèse oppose deux idées dans une phrase. L'oxymore les colle ensemble, dans un même groupe de mots : un silence assourdissant.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "☯️"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Nommer la figure ne suffit pas : donne l'EFFET",
+      "voix": "Le piège : nommer la figure ne suffit pas. Il faut toujours expliquer l'effet qu'elle produit.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : « Cette obscure clarté qui tombe des étoiles »",
+      "voix": "À toi ! Corneille écrit : cette obscure clarté qui tombe des étoiles. Quelle figure de style ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "Un OXYMORE : obscure / clarté",
+      "voix": "Un oxymore : obscure et clarté sont collés dans le même groupe de mots.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Comparaison : avec outil",
+        "Métaphore : sans outil",
+        "Toujours expliquer l'effet"
+      ],
+      "voix": "Retiens : la comparaison avec un outil, la métaphore sans. Et explique toujours l'effet produit."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Les figures de style pour le Brevet : comparaison, métaphore, personnification, hyperbole, anaphore, antithèse et oxymore.\n\nÀ retenir :\n1. La comparaison utilise un outil (comme, tel, pareil à) ; la métaphore n'en a pas.\n2. Personnification, hyperbole, anaphore, antithèse, oxymore.\n3. Toujours expliquer l'effet produit par la figure.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "figures de style",
+    "comparaison",
+    "métaphore",
+    "oxymore",
+    "personnification",
+    "hyperbole",
+    "anaphore",
+    "brevet français",
+    "français 3ème",
+    "brevet 2027",
+    "français",
+    "révision",
+    "cours de français",
+    "réviser le français",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Français",
+    "#FiguresDeStyle"
+  ],
+  "commentaire": "Ta figure de style préférée ?",
+  "verification": [
+    "Citation : Corneille, Le Cid (1637), acte IV, scène 3 ; « Paris outragé… » : discours du général de Gaulle, 25 août 1944."
+  ]
+}

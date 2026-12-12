@@ -1,0 +1,201 @@
+{
+  "numero": 51,
+  "matiere": "Histoire",
+  "niveau": "Bac",
+  "notion": "Mai 68",
+  "format": "Explication express",
+  "accroche": "Question choc",
+  "ambiance": "Tableau noir à la craie",
+  "miniature": "MAI 68 EN 1 MINUTE",
+  "titres": [
+    "Mai 68 expliqué en 2 minutes (Bac Histoire)",
+    "Mai 68 : la plus grande grève de l'histoire de France",
+    "Barricades, grève, Grenelle : Mai 68 en 4 dates"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Des millions de grévistes ?",
+      "voix": "Question choc : et si, du jour au lendemain, des millions de personnes arrêtaient de travailler ? C'est arrivé en France, en mai mille neuf cent soixante-huit.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✊ ❓"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Au départ : les étudiants",
+      "voix": "Tout commence chez les étudiants. Ils contestent l'autorité, l'université, et la société de consommation.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎓"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "3 mai : la Sorbonne évacuée",
+      "voix": "Le trois mai, la police évacue la Sorbonne, à Paris. La colère éclate.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            "3 mai",
+            "Sorbonne"
+          ],
+          [
+            "10 mai",
+            "barricades"
+          ],
+          [
+            "27 mai",
+            "Grenelle"
+          ],
+          [
+            "30 mai",
+            "dissolution"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Nuit du 10 au 11 mai : les barricades",
+      "voix": "Dans la nuit du dix au onze mai, des barricades sont dressées au Quartier latin. Les affrontements sont violents.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧱 🔥"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Puis les ouvriers : grève générale",
+      "voix": "Ensuite, les ouvriers rejoignent le mouvement. C'est la plus grande grève de l'histoire de France : sept à dix millions de grévistes.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏭"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "« Il est interdit d'interdire »",
+      "voix": "Les murs se couvrent de slogans, comme : il est interdit d'interdire.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🖌️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "27 mai : accords de Grenelle",
+      "voix": "Le vingt-sept mai, les accords de Grenelle : le salaire minimum augmente de trente-cinq pour cent.",
+      "illu": {
+        "type": "frise",
+        "evenements": [
+          [
+            "3 mai",
+            "Sorbonne"
+          ],
+          [
+            "10 mai",
+            "barricades"
+          ],
+          [
+            "27 mai",
+            "Grenelle"
+          ],
+          [
+            "30 mai",
+            "dissolution"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "30 mai : de Gaulle dissout l'Assemblée",
+      "voix": "Le trente mai, le général de Gaulle dissout l'Assemblée. Le soir même, une immense manifestation le soutient sur les Champs-Élysées.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎖️"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Juin 68 : les gaullistes GAGNENT",
+      "voix": "Le piège : Mai soixante-huit ne renverse pas de Gaulle. En juin, les gaullistes remportent largement les élections. Il ne démissionne qu'en avril soixante-neuf.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : de combien augmente le salaire minimum ?",
+      "voix": "À toi ! Avec les accords de Grenelle, de combien augmente le salaire minimum ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "+ 35 %",
+      "voix": "De trente-cinq pour cent.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Étudiants puis ouvriers",
+        "Grève générale historique",
+        "Grenelle, puis victoire gaulliste"
+      ],
+      "voix": "Retiens : d'abord les étudiants, puis les ouvriers. Une grève générale historique. Les accords de Grenelle, et pourtant une victoire gaulliste en juin."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Mai 68 en 2 minutes : la révolte étudiante, la grève générale, les accords de Grenelle et la réponse du général de Gaulle.\n\nÀ retenir :\n1. Mai 68 : révolte étudiante puis grève générale (7 à 10 millions de grévistes).\n2. 27 mai : accords de Grenelle, salaire minimum +35 %.\n3. 30 mai : dissolution ; en juin, large victoire des gaullistes ; de Gaulle démissionne en 1969.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "mai 68",
+    "grève générale",
+    "accords de grenelle",
+    "de gaulle",
+    "barricades",
+    "sorbonne",
+    "bac histoire",
+    "histoire terminale",
+    "bac 2027",
+    "1968",
+    "histoire",
+    "révision",
+    "cours d'histoire",
+    "réviser l'histoire",
+    "fiche de révision",
+    "dates clés"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Histoire",
+    "#Mai68"
+  ],
+  "commentaire": "Tu connaissais le slogan « il est interdit d'interdire » ?",
+  "verification": [
+    "Accords de Grenelle : SMIG +35 % ; législatives des 23 et 30 juin 1968 ; référendum perdu et démission de De Gaulle le 28 avril 1969."
+  ]
+}

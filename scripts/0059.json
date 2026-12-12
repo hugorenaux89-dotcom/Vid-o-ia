@@ -1,0 +1,167 @@
+{
+  "numero": 59,
+  "matiere": "Géographie",
+  "niveau": "Bac",
+  "notion": "Les mers et océans",
+  "format": "Fiche flash",
+  "accroche": "Mini-histoire",
+  "ambiance": "Pixel art rétro",
+  "miniature": "LE VOYAGE D'UN CONTENEUR",
+  "titres": [
+    "Mers et océans : la fiche flash du Bac Géo",
+    "Le voyage d'un conteneur de Shanghai au Havre",
+    "Maritimisation, détroits, ZEE : tout comprendre"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "L'histoire d'un conteneur",
+      "voix": "Je suis un conteneur. Je pars de Shanghai, rempli de vêtements, direction Le Havre. Voici mon voyage.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📦 🚢"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Environ 80 % du commerce par la mer",
+      "voix": "Comme moi, environ quatre-vingts pour cent des marchandises échangées dans le monde voyagent par la mer. C'est la maritimisation.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌊"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Des navires géants",
+      "voix": "Je voyage sur un porte-conteneurs géant, qui peut transporter plus de vingt mille conteneurs.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🚢"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Passage 1 : le détroit de Malacca",
+      "voix": "Premier passage : le détroit de Malacca, entre l'océan Indien et le Pacifique. Un des plus fréquentés du monde.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📍"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Passage 2 : le canal de Suez",
+      "voix": "Puis le canal de Suez, qui évite le tour de l'Afrique.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏜️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Les points de passage stratégiques",
+      "voix": "Ces détroits et canaux sont stratégiques : s'ils se bloquent, tout le commerce mondial ralentit.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La ZEE : 200 milles marins",
+      "voix": "Les mers sont aussi partagées. Chaque État côtier possède une zone économique exclusive, jusqu'à deux cents milles marins, environ trois cent soixante-dix kilomètres.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🗺️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Des ressources et des tensions",
+      "voix": "On y exploite la pêche, le pétrole, le gaz. D'où des tensions, comme en mer de Chine méridionale.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🛢️ 🐟"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "ZEE = ressources, pas souveraineté totale",
+      "voix": "Le piège : dans sa ZEE, l'État contrôle les ressources, mais les navires étrangers peuvent y naviguer librement.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : jusqu'où va une ZEE ?",
+      "voix": "À toi ! Jusqu'à quelle distance des côtes s'étend une zone économique exclusive ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "200 MILLES MARINS",
+      "voix": "Deux cents milles marins, environ trois cent soixante-dix kilomètres.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "~80 % du commerce par la mer",
+        "Détroits et canaux stratégiques",
+        "ZEE : 200 milles marins"
+      ],
+      "voix": "Retiens : environ quatre-vingts pour cent du commerce par la mer. Des détroits stratégiques. Et la ZEE, deux cents milles marins."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Les mers et océans en fiche flash : maritimisation, porte-conteneurs, détroits stratégiques et zones économiques exclusives.\n\nÀ retenir :\n1. Environ 80 % du commerce mondial en volume passe par la mer (maritimisation).\n2. Détroits et canaux (Malacca, Suez, Ormuz, Panama) sont stratégiques.\n3. ZEE : jusqu'à 200 milles marins (convention de Montego Bay, 1982).\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "mers et océans",
+    "maritimisation",
+    "zee",
+    "détroits",
+    "porte-conteneurs",
+    "canal de suez",
+    "bac géographie",
+    "géographie première",
+    "bac 2027",
+    "commerce maritime",
+    "géographie",
+    "révision",
+    "cours de géographie",
+    "réviser la géographie",
+    "fiche de révision",
+    "histoire géo"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Géographie",
+    "#Océans"
+  ],
+  "commentaire": "Tu savais que tes vêtements avaient fait ce voyage ?",
+  "verification": [
+    "Estimation CNUCED : environ 80 % du commerce mondial en volume par voie maritime ; 200 milles marins ≈ 370 km."
+  ]
+}

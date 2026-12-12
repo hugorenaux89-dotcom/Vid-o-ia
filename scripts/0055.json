@@ -1,0 +1,185 @@
+{
+  "numero": 55,
+  "matiere": "Géographie",
+  "niveau": "Brevet",
+  "notion": "Les espaces de faible densité",
+  "format": "Histoire / storytelling",
+  "accroche": "Erreur que beaucoup d'élèves font",
+  "ambiance": "Bureau d'étudiant vu de haut",
+  "miniature": "LA CAMPAGNE N'EST PAS VIDE",
+  "titres": [
+    "Espaces de faible densité : l'erreur des élèves (Brevet)",
+    "La diagonale des faibles densités expliquée",
+    "Campagne vide et en déclin ? Pas si sûr"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Un village de la Creuse",
+      "voix": "Voici Léa. Elle a quitté Lyon pour un village de la Creuse. Ici, il n'y a qu'une vingtaine d'habitants par kilomètre carré.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏡 🌳"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Densité : habitants par km²",
+      "voix": "La densité, c'est le nombre d'habitants par kilomètre carré. La Creuse : environ vingt. La France métropolitaine : environ cent vingt.",
+      "illu": {
+        "type": "echelle",
+        "min": 0,
+        "max": 140,
+        "marques": [
+          [
+            20,
+            "Creuse ≈ 20"
+          ],
+          [
+            120,
+            "France ≈ 120"
+          ]
+        ],
+        "couleurs": [
+          "#c8e6c9",
+          "#43a047",
+          "#1b5e20"
+        ],
+        "titre": "Habitants par km²",
+        "pas": 20
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Faible densité : moins de 30 hab/km²",
+      "voix": "On parle d'espace de faible densité en dessous d'environ trente habitants par kilomètre carré.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📉"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La diagonale des faibles densités",
+      "voix": "En France, ces espaces forment une grande bande, de la Meuse aux Landes : la diagonale des faibles densités.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "↘️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Erreur : « vide et en déclin »",
+      "voix": "L'erreur que beaucoup d'élèves font : dire que ces espaces sont vides et forcément en déclin.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Les difficultés existent",
+      "voix": "Oui, il y a des difficultés : services publics éloignés, déserts médicaux, peu de transports.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏥 ❓"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Mais aussi des atouts",
+      "voix": "Mais ils ont aussi des atouts : l'agriculture, le tourisme vert, les parcs naturels, les énergies renouvelables.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌾 🏞️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Certains attirent de nouveaux habitants",
+      "voix": "Et certains attirent de nouveaux habitants, comme Léa : des néoruraux, des retraités, des télétravailleurs.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💻"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Faible densité ≠ forcément en déclin",
+      "voix": "Retiens : faible densité ne veut pas dire forcément déclin. Certains espaces gagnent des habitants.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : le nom de cette bande ?",
+      "voix": "À toi ! Comment s'appelle la bande d'espaces peu peuplés qui traverse la France ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "La DIAGONALE des faibles densités",
+      "voix": "La diagonale des faibles densités.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Faible densité : < 30 hab/km² environ",
+        "Difficultés : services, santé",
+        "Atouts : nature, tourisme, néoruraux"
+      ],
+      "voix": "Retiens : moins de trente habitants par kilomètre carré environ. Des difficultés, mais aussi des atouts, et parfois de nouveaux habitants."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Les espaces de faible densité pour le Brevet : définition, diagonale des faibles densités, difficultés et atouts.\n\nÀ retenir :\n1. Un espace de faible densité compte moins d'environ 30 habitants par km².\n2. En France : la diagonale des faibles densités, de la Meuse aux Landes.\n3. Difficultés (services, santé) mais atouts (agriculture, tourisme, néoruraux).\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "espaces de faible densité",
+    "diagonale du vide",
+    "densité de population",
+    "néoruraux",
+    "espaces ruraux",
+    "désert médical",
+    "brevet géographie",
+    "géographie 3ème",
+    "brevet 2027",
+    "campagne",
+    "géographie",
+    "révision",
+    "cours de géographie",
+    "réviser la géographie",
+    "fiche de révision",
+    "histoire géo"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Géographie",
+    "#Campagne"
+  ],
+  "commentaire": "Tu pourrais vivre dans un village de 200 habitants ?",
+  "verification": [
+    "Densité de la Creuse ≈ 20 hab/km² ; France métropolitaine ≈ 120 hab/km² ; seuil de 30 hab/km² souvent utilisé en classe."
+  ]
+}

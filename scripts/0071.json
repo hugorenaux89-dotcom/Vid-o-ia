@@ -1,0 +1,185 @@
+{
+  "numero": 71,
+  "matiere": "Français",
+  "niveau": "Bac",
+  "notion": "Le théâtre classique",
+  "format": "Explication express",
+  "accroche": "Question choc",
+  "ambiance": "Tableau noir à la craie",
+  "miniature": "LES 3 UNITÉS",
+  "titres": [
+    "Le théâtre classique en 2 minutes (Bac de français)",
+    "Pourquoi on ne meurt pas sur scène dans le théâtre classique",
+    "Règle des trois unités et bienséance expliquées"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Pourquoi personne ne meurt sur scène ?",
+      "voix": "Question choc : dans Phèdre, de Racine, Hippolyte meurt… mais le public ne voit rien. On raconte sa mort. Pourquoi ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎭 ❓"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Le théâtre classique : XVIIᵉ siècle",
+      "voix": "Parce que c'est du théâtre classique, au dix-septième siècle, avec des règles très strictes.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👑"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La règle des trois unités",
+      "voix": "La plus célèbre : la règle des trois unités.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "3️⃣"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Unité de temps : 24 heures",
+      "voix": "Unité de temps : l'action se déroule en vingt-quatre heures maximum.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⏰"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Unité de lieu : un seul endroit",
+      "voix": "Unité de lieu : un seul endroit.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏛️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Unité d'action : une seule intrigue",
+      "voix": "Unité d'action : une seule intrigue principale.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎯"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Boileau la résume en 2 vers",
+      "voix": "Boileau la résume : qu'en un lieu, qu'en un jour, un seul fait accompli, tienne jusqu'à la fin le théâtre rempli.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✒️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La bienséance : rien de choquant",
+      "voix": "Autre règle : la bienséance. Pas de violence ni de mort sur scène. Voilà pourquoi la mort d'Hippolyte est racontée !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🙈"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La vraisemblance",
+      "voix": "Et la vraisemblance : l'histoire doit paraître crédible.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✅"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Racine, Corneille, Molière",
+      "voix": "Les grands auteurs : Racine et Corneille pour la tragédie, Molière pour la comédie.",
+      "illu": {
+        "type": "vs",
+        "gauche": "😢",
+        "droite": "😂"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Vraisemblable ≠ vrai",
+      "voix": "Le piège : vraisemblable ne veut pas dire vrai. Ça veut dire crédible pour le spectateur.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : les 3 unités ?",
+      "voix": "À toi ! Quelles sont les trois unités du théâtre classique ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "Temps · Lieu · Action",
+      "voix": "Temps, lieu, action.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "3 unités : temps, lieu, action",
+        "Bienséance et vraisemblance",
+        "Racine, Corneille, Molière"
+      ],
+      "voix": "Retiens : les trois unités, temps, lieu, action. La bienséance et la vraisemblance. Et Racine, Corneille, Molière."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Le théâtre classique au Bac de français : règle des trois unités, bienséance, vraisemblance et grands auteurs du XVIIe siècle.\n\nÀ retenir :\n1. Règle des trois unités : temps (24 h), lieu, action.\n2. Bienséance (rien de choquant sur scène) et vraisemblance (crédible).\n3. Auteurs : Racine, Corneille (tragédie), Molière (comédie).\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "théâtre classique",
+    "règle des trois unités",
+    "bienséance",
+    "vraisemblance",
+    "racine",
+    "molière",
+    "corneille",
+    "bac français",
+    "français première",
+    "bac 2027",
+    "français",
+    "révision",
+    "cours de français",
+    "réviser le français",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Français",
+    "#Théâtre"
+  ],
+  "commentaire": "Tu préfères la tragédie ou la comédie ?",
+  "verification": [
+    "Boileau, Art poétique (1674), chant III ; Racine, Phèdre (1677), récit de Théramène (acte V, scène 6)."
+  ]
+}

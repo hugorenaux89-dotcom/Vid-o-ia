@@ -1,0 +1,166 @@
+{
+  "numero": 64,
+  "matiere": "Français",
+  "niveau": "Brevet",
+  "notion": "Les temps du récit",
+  "format": "Méthode en 3 étapes",
+  "accroche": "Situation d'examen",
+  "ambiance": "Carnet dessiné à la main",
+  "miniature": "PASSÉ SIMPLE OU IMPARFAIT ?",
+  "titres": [
+    "Passé simple ou imparfait : la méthode en 3 étapes (Brevet)",
+    "Réussir sa rédaction au passé au Brevet",
+    "Les temps du récit expliqués simplement"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Sujet : « Racontez au passé »",
+      "voix": "Situation d'examen : en rédaction, on te demande un récit au passé. Passé simple ou imparfait ? Voici la méthode en trois étapes.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📝"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 1 : le système du passé",
+      "voix": "Étape un : choisis le bon système. Pour un récit au passé, on utilise ensemble le passé simple et l'imparfait.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⏪"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 2 : premier plan ou arrière-plan ?",
+      "voix": "Étape deux : pour chaque verbe, demande-toi s'il est au premier plan ou à l'arrière-plan.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎬"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Passé simple : les actions qui font avancer",
+      "voix": "Le passé simple, c'est le premier plan : des actions ponctuelles, qui font avancer l'histoire. Soudain, la porte claqua.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💥"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Imparfait : le décor et les habitudes",
+      "voix": "L'imparfait, c'est l'arrière-plan : les descriptions, les habitudes, les actions en cours. Il pleuvait. La maison semblait vide.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌧️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Plus-que-parfait : avant le récit",
+      "voix": "Et le plus-que-parfait marque une action antérieure : il avait oublié ses clés.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔙"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "je marchai · tu marchas · il marcha",
+      "voix": "Étape trois : vérifie les terminaisons. Premier groupe au passé simple : je marchai, tu marchas, il marcha.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✏️"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "ils marchèrent · nous marchâmes",
+      "voix": "Au pluriel : nous marchâmes, vous marchâtes, ils marchèrent.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✏️"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "je marchai (passé simple) ≠ je marchais (imparfait)",
+      "voix": "Le piège : je marchai, sans s, c'est le passé simple. Je marchais, avec ais, c'est l'imparfait. Astuce : remplace par il. Il marcha ou il marchait ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : « Il pleuvait quand soudain la porte… (claquer) »",
+      "voix": "À toi ! Il pleuvait quand soudain la porte… claquer. Quel temps, et quelle forme ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "…la porte CLAQUA",
+      "voix": "Claqua, au passé simple : c'est une action soudaine, au premier plan.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "La méthode",
+      "items": [
+        "1. Système passé simple + imparfait",
+        "2. Premier plan ou arrière-plan ?",
+        "3. Vérifier les terminaisons"
+      ],
+      "voix": "Retiens : le système passé simple et imparfait. Premier plan ou arrière-plan. Et vérifie les terminaisons."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Les temps du récit pour le Brevet : passé simple, imparfait et plus-que-parfait, avec une méthode en 3 étapes pour la rédaction.\n\nÀ retenir :\n1. Passé simple : actions de premier plan, ponctuelles.\n2. Imparfait : arrière-plan (descriptions, habitudes, actions en cours).\n3. Plus-que-parfait : action antérieure ; attention à je marchai / je marchais.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "temps du récit",
+    "passé simple",
+    "imparfait",
+    "plus-que-parfait",
+    "conjugaison",
+    "rédaction brevet",
+    "brevet français",
+    "français 3ème",
+    "brevet 2027",
+    "grammaire",
+    "français",
+    "révision",
+    "cours de français",
+    "réviser le français",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Brevet",
+    "#Français",
+    "#Conjugaison"
+  ],
+  "commentaire": "Tu confondais aussi je marchai et je marchais ?",
+  "verification": [
+    "Terminaisons du passé simple du 1er groupe : -ai, -as, -a, -âmes, -âtes, -èrent."
+  ]
+}

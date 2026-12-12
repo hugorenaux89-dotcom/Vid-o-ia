@@ -1,0 +1,176 @@
+{
+  "numero": 58,
+  "matiere": "Géographie",
+  "niveau": "Bac",
+  "notion": "Les métropoles mondiales",
+  "format": "Astuce mnémotechnique",
+  "accroche": "Fait surprenant",
+  "ambiance": "Blueprint technique",
+  "miniature": "LES 3 C DES MÉTROPOLES",
+  "titres": [
+    "Métropoles mondiales : l'astuce des 3 C (Bac Géo)",
+    "Tokyo, New York, Londres, Paris : c'est quoi une ville mondiale ?",
+    "Métropolisation expliquée en 2 minutes"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Plus de 30 millions d'habitants !",
+      "voix": "Fait surprenant : l'agglomération de Tokyo compte plus de trente millions d'habitants. Plus que beaucoup de pays !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏙️ 😮"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Une métropole : une très grande ville",
+      "voix": "Mais une métropole, ce n'est pas seulement une très grande ville.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🌆"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Astuce : les 3 C",
+      "voix": "Pour s'en souvenir, une astuce : les trois C. Commander, Concentrer, Connecter.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "3️⃣"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "C 1 : Commander",
+      "voix": "Commander : une métropole accueille des sièges sociaux, des bourses, des centres de décision politique.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏦"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "C 2 : Concentrer",
+      "voix": "Concentrer : elle rassemble des habitants, des richesses, des universités, des emplois très qualifiés.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧲"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "C 3 : Connecter",
+      "voix": "Connecter : elle est reliée au reste du monde par des aéroports, des ports, Internet.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "✈️ 🌐"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Les villes mondiales",
+      "voix": "Les plus puissantes sont les villes mondiales : New York, Londres, Tokyo, Paris.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🗽"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Métropolisation",
+      "voix": "La métropolisation, c'est la concentration croissante des populations et des activités dans les métropoles.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📈"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Mais aussi des inégalités",
+      "voix": "Mais elles ont aussi des problèmes : quartiers très riches et bidonvilles, embouteillages, pollution.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚖️"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Taille ≠ puissance",
+      "voix": "Le piège : la plus peuplée n'est pas forcément la plus puissante. Une ville très peuplée peut avoir peu de fonctions de commandement.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : les 3 C ?",
+      "voix": "À toi ! Quels sont les trois C d'une métropole ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "Commander, Concentrer, Connecter",
+      "voix": "Commander, concentrer, connecter.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Métropole : les 3 C",
+        "Villes mondiales : NY, Londres, Tokyo, Paris",
+        "Taille ≠ puissance"
+      ],
+      "voix": "Retiens les trois C : commander, concentrer, connecter. Les villes mondiales. Et la taille n'est pas la puissance."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Les métropoles mondiales pour le Bac : l'astuce des 3 C, les villes mondiales et la métropolisation.\n\nÀ retenir :\n1. Une métropole commande, concentre et connecte (les 3 C).\n2. Villes mondiales : New York, Londres, Tokyo, Paris.\n3. La métropolisation renforce la concentration, mais aussi les inégalités.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "métropoles",
+    "métropolisation",
+    "villes mondiales",
+    "mondialisation",
+    "tokyo",
+    "new york",
+    "bac géographie",
+    "géographie terminale",
+    "bac 2027",
+    "astuce géographie",
+    "géographie",
+    "révision",
+    "cours de géographie",
+    "réviser la géographie",
+    "fiche de révision",
+    "histoire géo"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Géographie",
+    "#Métropoles"
+  ],
+  "commentaire": "Quelle ville mondiale tu aimerais visiter ?",
+  "verification": [
+    "Les classements de population d'agglomération varient selon les définitions ; Tokyo dépasse 30 millions d'habitants selon les définitions courantes."
+  ]
+}

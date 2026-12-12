@@ -1,0 +1,168 @@
+{
+  "numero": 69,
+  "matiere": "Français",
+  "niveau": "Bac",
+  "notion": "La dissertation",
+  "format": "Fiche flash",
+  "accroche": "Mini-histoire",
+  "ambiance": "Pixel art rétro",
+  "miniature": "DISSERTATION : LA FICHE",
+  "titres": [
+    "La dissertation au Bac de français : la fiche flash",
+    "Thèse, antithèse, synthèse : le plan dialectique expliqué",
+    "La nuit avant le Bac : comment faire une dissertation"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "La veille du Bac",
+      "voix": "La veille du Bac, Tom panique : il n'a jamais compris la dissertation. Sa sœur lui fait une fiche en une minute. La voici.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "😰 🌙"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La dissertation : répondre à une question",
+      "voix": "La dissertation, c'est répondre à une question sur une œuvre, de façon organisée et argumentée.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❓"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "L'introduction",
+      "items": [
+        "Une accroche",
+        "Le sujet, cité et analysé",
+        "La problématique",
+        "L'annonce du plan"
+      ],
+      "voix": "L'introduction : une accroche, le sujet cité et analysé, la problématique, et l'annonce du plan."
+    },
+    {
+      "type": "texte",
+      "ecran": "Analyser les mots du sujet",
+      "voix": "Le plus important : analyser chaque mot du sujet. C'est ce qui évite le hors-sujet.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔍"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Le plan dialectique",
+      "voix": "Un plan classique : le plan dialectique, en trois temps.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧱"
+      }
+    },
+    {
+      "type": "formule",
+      "ecran": "Thèse → Antithèse → Synthèse",
+      "voix": "Thèse : oui. Antithèse : mais. Synthèse : dépasser l'opposition.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "➡️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Chaque partie : arguments + exemples",
+      "voix": "Dans chaque partie : des arguments, et pour chacun un exemple précis tiré de l'œuvre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📖"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La conclusion",
+      "voix": "La conclusion : un bilan qui répond clairement à la question, puis une ouverture.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏁"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Réciter le cours = hors sujet",
+      "voix": "Le piège : réciter tout ce qu'on sait sur l'œuvre. Ce n'est pas répondre à la question.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : les 3 temps du plan dialectique ?",
+      "voix": "À toi ! Quels sont les trois temps du plan dialectique ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "Thèse · Antithèse · Synthèse",
+      "voix": "Thèse, antithèse, synthèse.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Analyser les mots du sujet",
+        "Thèse, antithèse, synthèse",
+        "Argument + exemple de l'œuvre"
+      ],
+      "voix": "Retiens : analyse les mots du sujet. Thèse, antithèse, synthèse. Et un exemple de l'œuvre pour chaque argument."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La dissertation au Bac de français en fiche flash : introduction, plan dialectique, arguments et exemples, conclusion.\n\nÀ retenir :\n1. Introduction : accroche, sujet analysé, problématique, annonce du plan.\n2. Plan dialectique : thèse, antithèse, synthèse.\n3. Chaque argument est illustré par un exemple précis de l'œuvre ; éviter de réciter le cours.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "dissertation",
+    "bac de français",
+    "plan dialectique",
+    "thèse antithèse synthèse",
+    "problématique",
+    "méthode dissertation",
+    "bac français",
+    "français première",
+    "bac 2027",
+    "méthodologie",
+    "français",
+    "révision",
+    "cours de français",
+    "réviser le français",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Français",
+    "#Dissertation"
+  ],
+  "commentaire": "Tu préfères la dissertation ou le commentaire ?",
+  "verification": [
+    "D'autres plans (thématique, analytique) sont possibles selon le sujet."
+  ]
+}

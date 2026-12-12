@@ -1,0 +1,175 @@
+{
+  "numero": 68,
+  "matiere": "Français",
+  "niveau": "Bac",
+  "notion": "Le commentaire de texte",
+  "format": "Astuce mnémotechnique",
+  "accroche": "Fait surprenant",
+  "ambiance": "Blueprint technique",
+  "miniature": "COMMENTAIRE : LA RÈGLE CPI",
+  "titres": [
+    "Commentaire de texte : l'astuce CPI pour le Bac de français",
+    "Commentaire : pourquoi la paraphrase te fait perdre des points",
+    "Réussir son commentaire : intro, parties, conclusion"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Paraphraser, c'est perdre des points",
+      "voix": "Fait surprenant : on peut faire un très bon commentaire sans rien savoir de l'auteur. Mais si tu répètes le texte avec tes mots, tu perds des points.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "😮"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Paraphrase = répéter, pas analyser",
+      "voix": "Répéter le texte avec d'autres mots, c'est de la paraphrase. Le correcteur attend une analyse.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔁 ❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Astuce : la règle CPI",
+      "voix": "Pour analyser, une astuce : la règle C P I. Citer, nommer le Procédé, Interpréter.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔤"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "C : Citer",
+      "voix": "C : cite un passage précis du texte, entre guillemets.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💬"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "P : le Procédé",
+      "voix": "P : nomme le procédé d'écriture. Une métaphore, une anaphore, un champ lexical, un temps verbal.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔍"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "I : Interpréter l'effet",
+      "voix": "I : interprète. Quel effet ce procédé produit-il sur le lecteur ? C'est l'étape la plus importante.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "💡"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "L'introduction",
+      "voix": "L'introduction : une amorce, la présentation du texte, une problématique, et l'annonce du plan.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🚪"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Le développement : 2 ou 3 parties",
+      "voix": "Le développement : deux ou trois parties, chacune avec des sous-parties construites avec la règle C P I.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧱"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "La conclusion",
+      "voix": "La conclusion : un bilan qui répond à la problématique, puis une ouverture.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🏁"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Une citation SANS interprétation ne vaut rien",
+      "voix": "Le piège : citer sans interpréter. Une citation seule ne rapporte presque rien.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : que veut dire CPI ?",
+      "voix": "À toi ! Que signifient les trois lettres C P I ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "Citer · Procédé · Interpréter",
+      "voix": "Citer, nommer le procédé, interpréter.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "Pas de paraphrase",
+        "Règle CPI dans chaque sous-partie",
+        "Intro, 2-3 parties, conclusion"
+      ],
+      "voix": "Retiens : pas de paraphrase. La règle C P I. Et la structure : introduction, deux ou trois parties, conclusion."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Le commentaire de texte au Bac de français : la règle CPI, éviter la paraphrase et construire introduction, parties et conclusion.\n\nÀ retenir :\n1. Éviter la paraphrase : analyser, ne pas répéter.\n2. Règle CPI : Citer, nommer le Procédé, Interpréter l'effet.\n3. Structure : introduction (amorce, présentation, problématique, plan), 2-3 parties, conclusion.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "commentaire de texte",
+    "bac de français",
+    "méthode commentaire",
+    "paraphrase",
+    "procédés d'écriture",
+    "problématique",
+    "bac français",
+    "français première",
+    "bac 2027",
+    "méthodologie",
+    "français",
+    "révision",
+    "cours de français",
+    "réviser le français",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Français",
+    "#Commentaire"
+  ],
+  "commentaire": "Tu as déjà eu « paraphrase » en commentaire sur ta copie ?",
+  "verification": [
+    "La règle « CPI » est un moyen mnémotechnique ; les attendus officiels parlent d'analyse des procédés et de leurs effets."
+  ]
+}

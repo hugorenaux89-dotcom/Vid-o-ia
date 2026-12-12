@@ -1,0 +1,206 @@
+{
+  "numero": 60,
+  "matiere": "Géographie",
+  "niveau": "Bac",
+  "notion": "Les dynamiques démographiques",
+  "format": "Défi chrono",
+  "accroche": "Mythe à casser",
+  "ambiance": "Papier découpé",
+  "miniature": "LA POPULATION VA S'ARRÊTER",
+  "titres": [
+    "Dynamiques démographiques : le mythe à casser (Bac Géo)",
+    "La population mondiale ne va pas exploser à l'infini",
+    "Transition démographique en 1 minute chrono"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Mythe : la population va exploser sans fin",
+      "voix": "Mythe à casser : la population mondiale va augmenter sans jamais s'arrêter. Faux ! Défi chrono : tout comprendre en une minute.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👥 ❌"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "2022 : 8 milliards d'humains",
+      "voix": "En deux mille vingt-deux, nous avons dépassé les huit milliards d'humains.",
+      "illu": {
+        "type": "echelle",
+        "min": 0,
+        "max": 12,
+        "marques": [
+          [
+            8,
+            "2022 : 8 milliards"
+          ],
+          [
+            10.3,
+            "pic ≈ 10,3"
+          ]
+        ],
+        "couleurs": [
+          "#bbdefb",
+          "#1e88e5",
+          "#0d47a1"
+        ],
+        "titre": "Population mondiale (milliards)",
+        "pas": 2
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Pic attendu : environ 10,3 milliards",
+      "voix": "Mais selon l'ONU, la population devrait atteindre un pic d'environ dix virgule trois milliards dans les années deux mille quatre-vingt, puis baisser légèrement.",
+      "illu": {
+        "type": "echelle",
+        "min": 0,
+        "max": 12,
+        "marques": [
+          [
+            8,
+            "2022 : 8 milliards"
+          ],
+          [
+            10.3,
+            "pic ≈ 10,3"
+          ]
+        ],
+        "couleurs": [
+          "#bbdefb",
+          "#1e88e5",
+          "#0d47a1"
+        ],
+        "titre": "Population mondiale (milliards)",
+        "pas": 2
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Pourquoi ? La transition démographique",
+      "voix": "Pourquoi ? À cause de la transition démographique.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔄"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "Les 4 phases",
+      "items": [
+        "1. Natalité et mortalité fortes",
+        "2. La mortalité baisse",
+        "3. La natalité baisse",
+        "4. Les deux sont faibles"
+      ],
+      "voix": "Quatre phases. Un : natalité et mortalité fortes. Deux : la mortalité baisse, la population explose. Trois : la natalité baisse à son tour. Quatre : les deux sont faibles."
+    },
+    {
+      "type": "formule",
+      "ecran": "Renouvellement : 2,1 enfants par femme",
+      "voix": "Le seuil de renouvellement des générations, c'est environ deux virgule un enfants par femme.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👶"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Des situations très différentes",
+      "voix": "Aujourd'hui, l'Europe et le Japon vieillissent, avec peu de naissances. L'Afrique subsaharienne, elle, a encore une forte croissance.",
+      "illu": {
+        "type": "vs",
+        "gauche": "👴",
+        "droite": "👶"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "L'Inde, 1er pays le plus peuplé",
+      "voix": "Et depuis deux mille vingt-trois, l'Inde a dépassé la Chine : c'est le pays le plus peuplé du monde.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🇮🇳"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Croissance ≠ partout pareil",
+      "voix": "Le piège : il n'y a pas une seule dynamique mondiale. Certains pays perdent des habitants pendant que d'autres en gagnent beaucoup.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : seuil de renouvellement ?",
+      "voix": "Défi chrono ! Quel est le seuil de renouvellement des générations ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⏱️"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "≈ 2,1 ENFANTS PAR FEMME",
+      "voix": "Environ deux virgule un enfants par femme.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "À retenir",
+      "items": [
+        "8 milliards en 2022",
+        "Pic ≈ 10,3 milliards (ONU)",
+        "Transition démographique en 4 phases"
+      ],
+      "voix": "Retiens : huit milliards en deux mille vingt-deux, un pic vers dix virgule trois milliards, et la transition démographique en quatre phases."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "Les dynamiques démographiques pour le Bac : transition démographique, seuil de renouvellement et projections de l'ONU.\n\nÀ retenir :\n1. La population mondiale a dépassé 8 milliards en 2022 ; l'ONU prévoit un pic vers 10,3 milliards.\n2. Transition démographique : baisse de la mortalité, puis de la natalité.\n3. Seuil de renouvellement : environ 2,1 enfants par femme.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "démographie",
+    "transition démographique",
+    "population mondiale",
+    "fécondité",
+    "vieillissement",
+    "seuil de renouvellement",
+    "bac géographie",
+    "géographie seconde",
+    "bac 2027",
+    "onu",
+    "géographie",
+    "révision",
+    "cours de géographie",
+    "réviser la géographie",
+    "fiche de révision",
+    "histoire géo"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Géographie",
+    "#Démographie"
+  ],
+  "commentaire": "Tu pensais aussi que la population augmenterait toujours ?",
+  "verification": [
+    "ONU, World Population Prospects 2024 : pic d'environ 10,3 milliards au milieu des années 2080 ; 8 milliards atteints le 15 novembre 2022."
+  ]
+}

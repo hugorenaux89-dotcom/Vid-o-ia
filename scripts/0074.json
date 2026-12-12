@@ -1,0 +1,167 @@
+{
+  "numero": 74,
+  "matiere": "Philosophie",
+  "niveau": "Bac",
+  "notion": "La liberté",
+  "format": "Méthode en 3 étapes",
+  "accroche": "Situation d'examen",
+  "ambiance": "Carnet dessiné à la main",
+  "miniature": "ÊTRE LIBRE = FAIRE CE QU'ON VEUT ?",
+  "titres": [
+    "La liberté en philo : la méthode en 3 étapes (Bac)",
+    "« Être libre, est-ce faire ce que l'on veut ? » corrigé",
+    "Spinoza, Rousseau, Sartre : la liberté expliquée"
+  ],
+  "scenes": [
+    {
+      "type": "titre",
+      "ecran": "Sujet : « Être libre, est-ce faire ce que l'on veut ? »",
+      "voix": "Situation d'examen : être libre, est-ce faire ce que l'on veut ? Un grand classique du Bac. Voici la méthode en trois étapes.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "📝"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 1 : analyser les mots",
+      "voix": "Étape un : analyse les mots. Faire ce que l'on veut, c'est suivre ses envies, sans contrainte.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🔍"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 2 : trouver le problème",
+      "voix": "Étape deux : trouve le problème. Nos envies viennent-elles vraiment de nous ? Si non, les suivre, est-ce être libre ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "❓"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Étape 3 : le plan. Partie 1",
+      "voix": "Étape trois : le plan. Première partie : oui, à première vue, être libre, c'est ne pas être empêché d'agir.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "1️⃣"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Partie 2 : Spinoza",
+      "voix": "Deuxième partie : mais Spinoza montre que les hommes se croient libres, parce qu'ils sont conscients de leurs désirs, mais ignorent les causes qui les déterminent.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "2️⃣"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Exemple : la publicité",
+      "voix": "Exemple : tu veux une paire de baskets. Mais ce désir vient peut-être d'une publicité. Es-tu vraiment libre ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👟"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Partie 3 : Rousseau",
+      "voix": "Troisième partie : pour Rousseau, l'obéissance à la loi qu'on s'est prescrite est liberté. Être libre, c'est se donner ses propres règles.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "3️⃣"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "Sartre : « condamné à être libre »",
+      "voix": "Et pour Sartre, l'homme est condamné à être libre : il doit choisir, et il est responsable de ses choix.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⛓️"
+      }
+    },
+    {
+      "type": "piege",
+      "ecran": "Ne réponds pas juste « oui » ou « non »",
+      "voix": "Le piège : répondre oui ou non dès l'introduction. Il faut montrer le problème, puis le résoudre pas à pas.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "⚠️"
+      }
+    },
+    {
+      "type": "texte",
+      "ecran": "QUIZ : qui a dit « condamné à être libre » ?",
+      "voix": "À toi ! Quel philosophe a dit que l'homme est condamné à être libre ?",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🧠"
+      }
+    },
+    {
+      "type": "pause",
+      "ecran": ""
+    },
+    {
+      "type": "formule",
+      "ecran": "SARTRE",
+      "voix": "Jean-Paul Sartre.",
+      "illu": {
+        "type": "emoji",
+        "emoji": "🎉"
+      }
+    },
+    {
+      "type": "liste",
+      "ecran": "La méthode",
+      "items": [
+        "1. Analyser les mots du sujet",
+        "2. Trouver le problème",
+        "3. Plan progressif avec auteurs"
+      ],
+      "voix": "Retiens la méthode : analyser les mots, trouver le problème, puis un plan progressif avec des auteurs."
+    },
+    {
+      "type": "titre",
+      "ecran": "Abonne-toi et like !",
+      "voix": "Abonne-toi et like la vidéo pour ne pas rater les prochaines !",
+      "illu": {
+        "type": "emoji",
+        "emoji": "👍 🔔"
+      }
+    }
+  ],
+  "description": "La liberté au Bac de philo : méthode en 3 étapes sur le sujet « Être libre, est-ce faire ce que l'on veut ? », avec Spinoza, Rousseau et Sartre.\n\nÀ retenir :\n1. Analyser les mots du sujet, puis formuler le problème.\n2. Spinoza : on se croit libre car on ignore les causes de nos désirs.\n3. Rousseau : obéir à la loi qu'on s'est prescrite est liberté ; Sartre : l'homme est condamné à être libre.\n\nAbonne-toi et like la vidéo pour ne pas rater les prochaines !",
+  "tags": [
+    "liberté",
+    "spinoza",
+    "rousseau",
+    "sartre",
+    "dissertation philo",
+    "méthode philo",
+    "notions philo",
+    "philo terminale",
+    "bac 2027",
+    "libre arbitre",
+    "philosophie",
+    "philo",
+    "révision",
+    "cours de philo",
+    "bac philo",
+    "fiche de révision"
+  ],
+  "hashtags": [
+    "#Bac",
+    "#Philo",
+    "#Liberté"
+  ],
+  "commentaire": "Et toi, tu penses être libre quand tu fais ce que tu veux ?",
+  "verification": [
+    "Spinoza, Éthique (1677) et Lettre à Schuller ; Rousseau, Du contrat social (1762), I, 8 ; Sartre, L'existentialisme est un humanisme (1946)."
+  ]
+}
