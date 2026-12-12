@@ -1,0 +1,137 @@
+{
+ "title": "CHAPEAUX",
+ "logo": "🎩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎩",
+   "👒",
+   "🧢",
+   "👑",
+   "⛑️"
+  ]
+ },
+ "accroche_screen": "10 CHAPEAUX\nEN EMOJIS !",
+ "accroche_voice": "Dix chapeaux et couvre-chefs cachés dans les émojis. Chapeau bas !",
+ "default_qtext": "QUEL\nCHAPEAU ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎩🐇🪄"
+   },
+   "short": "Haut-de-forme",
+   "big": "LE HAUT-\nDE-FORME",
+   "voice_r": "C'est le haut-de-forme du magicien !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🤠🐎🌵"
+   },
+   "short": "Chapeau de",
+   "big": "LE CHAPEAU\nDE COW-BOY",
+   "voice_r": "C'est le chapeau de cow-boy !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧙✨🔺"
+   },
+   "short": "Chapeau pointu",
+   "big": "LE CHAPEAU\nDE SORCIER",
+   "voice_r": "C'est le chapeau de sorcier ! Bien joué !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎂🎉🔺"
+   },
+   "short": "Chapeau de",
+   "big": "LE CHAPEAU\nDE FÊTE",
+   "voice_r": "C'est le chapeau de fête !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👨‍🍳🍲⬜"
+   },
+   "short": "Toque",
+   "big": "LA\nTOQUE",
+   "voice_r": "C'est la toque du cuisinier !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎓📜"
+   },
+   "short": "Toque de",
+   "big": "LA TOQUE\nDE DIPLÔMÉ",
+   "voice_r": "C'est la toque des diplômés ! Bravo !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏴‍☠️🦜"
+   },
+   "short": "Tricorne",
+   "big": "LE\nTRICORNE",
+   "voice_r": "C'est le tricorne de pirate !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏍️🛡️"
+   },
+   "short": "Casque",
+   "big": "LE CASQUE\nDE MOTO",
+   "voice_r": "C'est le casque de moto !",
+   "voice_q": "Concentre-toi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👰🤍"
+   },
+   "short": "Voile",
+   "big": "LE VOILE\nDE MARIÉE",
+   "voice_r": "C'est le voile de la mariée !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎅🔴⚪"
+   },
+   "short": "Bonnet de Noël",
+   "big": "LE BONNET\nDE NOËL",
+   "voice_r": "C'est le bonnet du père Noël !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

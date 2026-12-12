@@ -1,0 +1,221 @@
+{
+ "title": "PONTS CÉLÈBRES",
+ "logo": "🌉",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌉",
+   "🌊",
+   "🏙️",
+   "🚗",
+   "🛶"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES PONTS !",
+ "accroche_voice": "Dix questions sur les ponts les plus célèbres. On traverse !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌉",
+    "prompt": "Dans quelle ville se trouve le pont rouge Golden Gate ?",
+    "options": [
+     "San Francisco",
+     "New York",
+     "Londres",
+     "Sydney"
+    ],
+    "answer": 0
+   },
+   "short": "San Francisco",
+   "big": "A. SAN FRANCISCO",
+   "voice_q": "Dans quelle ville se trouve le pont rouge Golden Gate ?",
+   "voice_r": "San Francisco ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "Quel pont de Londres s'ouvre en deux pour laisser passer les bateaux ?",
+    "options": [
+     "Tower Bridge",
+     "London Eye",
+     "Big Bridge",
+     "Thames Gate"
+    ],
+    "answer": 0
+   },
+   "short": "Tower Bridge",
+   "big": "A. TOWER BRIDGE",
+   "voice_q": "Quel pont de Londres s'ouvre en deux pour laisser passer les bateaux ?",
+   "voice_r": "Tower Bridge !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "Dans quelle ville se trouve le pont du Rialto, au-dessus d'un grand canal ?",
+    "options": [
+     "Venise",
+     "Rome",
+     "Milan",
+     "Naples"
+    ],
+    "answer": 0
+   },
+   "short": "Venise",
+   "big": "A. VENISE",
+   "voice_q": "Dans quelle ville se trouve le pont du Rialto, au-dessus d'un grand canal ?",
+   "voice_r": "À Venise ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎵",
+    "prompt": "Sur quel pont « l'on y danse, l'on y danse », d'après la chanson ?",
+    "options": [
+     "Le pont d'Avignon",
+     "Le pont de Paris",
+     "Le pont de Lyon",
+     "Le pont de Nantes"
+    ],
+    "answer": 0
+   },
+   "short": "Avignon",
+   "big": "A. LE PONT D'AVIGNON",
+   "voice_q": "Sur quel pont « l'on y danse, l'on y danse », d'après la chanson ?",
+   "voice_r": "Sur le pont d'Avignon !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔒",
+    "prompt": "Qu'accrochaient les amoureux sur le pont des Arts à Paris ?",
+    "options": [
+     "Des cadenas",
+     "Des ballons",
+     "Des fleurs",
+     "Des lettres"
+    ],
+    "answer": 0
+   },
+   "short": "Cadenas",
+   "big": "A. DES CADENAS",
+   "voice_q": "Qu'accrochaient les amoureux sur le pont des Arts à Paris ?",
+   "voice_r": "Des cadenas !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏛️",
+    "prompt": "Quel pont est le plus ancien de Paris, malgré son nom ?",
+    "options": [
+     "Le Pont-Neuf",
+     "Le pont Alexandre-Trois",
+     "Le pont de l'Alma",
+     "Le pont Mirabeau"
+    ],
+    "answer": 0
+   },
+   "short": "Pont-Neuf",
+   "big": "A. LE PONT-NEUF",
+   "voice_q": "Quel pont est le plus ancien de Paris, malgré son nom ?",
+   "voice_r": "Le Pont-Neuf, le plus vieux ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇿",
+    "prompt": "Le célèbre pont Charles se trouve dans quelle ville ?",
+    "options": [
+     "Prague",
+     "Vienne",
+     "Berlin",
+     "Varsovie"
+    ],
+    "answer": 0
+   },
+   "short": "Prague",
+   "big": "A. PRAGUE",
+   "voice_q": "Le célèbre pont Charles se trouve dans quelle ville ?",
+   "voice_r": "À Prague !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😢",
+    "prompt": "Comment s'appelle le célèbre pont couvert de Venise lié aux prisonniers ?",
+    "options": [
+     "Le pont des Soupirs",
+     "Le pont des Larmes",
+     "Le pont des Rires",
+     "Le pont des Cris"
+    ],
+    "answer": 0
+   },
+   "short": "Soupirs",
+   "big": "A. LE PONT DES SOUPIRS",
+   "voice_q": "Comment s'appelle le célèbre pont couvert de Venise lié aux prisonniers ?",
+   "voice_r": "Le pont des Soupirs !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Quel viaduc français est l'un des plus hauts du monde ?",
+    "options": [
+     "Le viaduc de Millau",
+     "Le viaduc de Nice",
+     "Le viaduc de Lille",
+     "Le viaduc de Brest"
+    ],
+    "answer": 0
+   },
+   "short": "Millau",
+   "big": "A. LE VIADUC DE MILLAU",
+   "voice_q": "Quel viaduc français est l'un des plus hauts du monde ?",
+   "voice_r": "Le viaduc de Millau !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "Le pont Vasco de Gama, un des plus longs d'Europe, se trouve dans quel pays ?",
+    "options": [
+     "Le Portugal",
+     "L'Espagne",
+     "L'Italie",
+     "La Grèce"
+    ],
+    "answer": 0
+   },
+   "short": "Portugal",
+   "big": "A. LE PORTUGAL",
+   "voice_q": "Le pont Vasco de Gama, un des plus longs d'Europe, se trouve dans quel pays ?",
+   "voice_r": "Au Portugal, à Lisbonne !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

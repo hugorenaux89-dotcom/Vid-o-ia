@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "💨",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "💨",
+   "🌬️",
+   "🪁",
+   "⛵",
+   "🌪️"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLE VENT !",
+ "accroche_voice": "Vrai ou faux, spécial vent. Accroche-toi bien !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "☀️",
+    "text": "Le vent est créé par le Soleil qui chauffe l'air de façon inégale.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le vent est créé par le Soleil qui chauffe l'air de façon inégale.",
+   "voice_r": "Vrai ! L'air chaud monte et l'air froid prend sa place !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏜️",
+    "text": "Le sirocco est un vent chaud qui vient du Sahara.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le sirocco est un vent chaud qui vient du Sahara.",
+   "voice_r": "Vrai ! Il apporte parfois du sable jusqu'en Europe !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌾",
+    "text": "Les moulins à vent servaient à moudre le grain.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les moulins à vent servaient à moudre le grain.",
+   "voice_r": "Vrai ! Pour faire de la farine !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧭",
+    "text": "Un vent du nord souffle vers le nord.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Un vent du nord souffle vers le nord.",
+   "voice_r": "Faux ! Il vient du nord et souffle vers le sud !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⛵",
+    "text": "Un voilier ne peut avancer qu'avec le vent dans le dos.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Un voilier ne peut avancer qu'avec le vent dans le dos.",
+   "voice_r": "Faux ! Il peut aussi remonter contre le vent en zigzag !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌀",
+    "text": "Les ouragans tournent autour d'un centre calme appelé l'œil.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les ouragans tournent autour d'un centre calme appelé l'œil.",
+   "voice_r": "Vrai ! Au centre, le ciel peut même être bleu !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪐",
+    "text": "Sur Neptune, les vents sont plus rapides que sur Terre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Sur Neptune, les vents sont plus rapides que sur Terre.",
+   "voice_r": "Vrai ! Ce sont les plus rapides du système solaire !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏝️",
+    "text": "La brise de mer souffle de la mer vers la terre pendant la journée.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La brise de mer souffle de la mer vers la terre pendant la journée.",
+   "voice_r": "Vrai ! Parce que la terre chauffe plus vite !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📏",
+    "text": "On mesure la vitesse du vent avec un anémomètre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On mesure la vitesse du vent avec un anémomètre.",
+   "voice_r": "Vrai ! Ses petites coupelles tournent avec le vent !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔇",
+    "text": "Le vent ne fait jamais de bruit.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le vent ne fait jamais de bruit.",
+   "voice_r": "Faux ! Il siffle, il hurle, il fait claquer les volets !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

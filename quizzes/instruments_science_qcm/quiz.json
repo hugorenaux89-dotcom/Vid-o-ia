@@ -1,0 +1,221 @@
+{
+ "title": "INSTRUMENTS",
+ "logo": "🔬",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔬",
+   "🔭",
+   "🌡️",
+   "🧪",
+   "🩺"
+  ]
+ },
+ "accroche_screen": "10 INSTRUMENTS\nDE SCIENCE !",
+ "accroche_voice": "Dix instruments de science. À quoi servent-ils ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔬",
+    "prompt": "Quel instrument permet de voir des choses minuscules, comme les microbes ?",
+    "options": [
+     "Le microscope",
+     "Le télescope",
+     "Le périscope",
+     "Le kaléidoscope"
+    ],
+    "answer": 0
+   },
+   "short": "Microscope",
+   "big": "A. LE MICROSCOPE",
+   "voice_q": "Quel instrument permet de voir des choses minuscules, comme les microbes ?",
+   "voice_r": "Le microscope ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🩺",
+    "prompt": "Quel instrument le médecin utilise-t-il pour écouter ton cœur ?",
+    "options": [
+     "Le stéthoscope",
+     "Le thermomètre",
+     "Le marteau",
+     "La seringue"
+    ],
+    "answer": 0
+   },
+   "short": "Stéthoscope",
+   "big": "A. LE STÉTHOSCOPE",
+   "voice_q": "Quel instrument le médecin utilise-t-il pour écouter ton cœur ?",
+   "voice_r": "Le stéthoscope !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌀",
+    "prompt": "Quel instrument indique d'où vient le vent, souvent sur les toits ?",
+    "options": [
+     "La girouette",
+     "La boussole",
+     "L'horloge",
+     "La balance"
+    ],
+    "answer": 0
+   },
+   "short": "Girouette",
+   "big": "A. LA GIROUETTE",
+   "voice_q": "Quel instrument indique d'où vient le vent, souvent sur les toits ?",
+   "voice_r": "La girouette ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌧️",
+    "prompt": "Quel instrument mesure la quantité de pluie tombée ?",
+    "options": [
+     "Le pluviomètre",
+     "Le thermomètre",
+     "Le chronomètre",
+     "Le compteur"
+    ],
+    "answer": 0
+   },
+   "short": "Pluviomètre",
+   "big": "A. LE PLUVIOMÈTRE",
+   "voice_q": "Quel instrument mesure la quantité de pluie tombée ?",
+   "voice_r": "Le pluviomètre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌋",
+    "prompt": "Quel appareil enregistre les tremblements de terre ?",
+    "options": [
+     "Le sismographe",
+     "Le radar",
+     "Le sonar",
+     "Le baromètre"
+    ],
+    "answer": 0
+   },
+   "short": "Sismographe",
+   "big": "A. LE SISMOGRAPHE",
+   "voice_q": "Quel appareil enregistre les tremblements de terre ?",
+   "voice_r": "Le sismographe !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚢",
+    "prompt": "Quel tube permet de voir au-dessus de l'eau depuis un sous-marin ?",
+    "options": [
+     "Le périscope",
+     "Le télescope",
+     "Le microscope",
+     "Le tuba"
+    ],
+    "answer": 0
+   },
+   "short": "Périscope",
+   "big": "A. LE PÉRISCOPE",
+   "voice_q": "Quel tube permet de voir au-dessus de l'eau depuis un sous-marin ?",
+   "voice_r": "Le périscope ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧪",
+    "prompt": "Dans quel récipient en verre fait-on souvent les expériences de chimie ?",
+    "options": [
+     "L'éprouvette",
+     "La casserole",
+     "Le bol",
+     "La tasse"
+    ],
+    "answer": 0
+   },
+   "short": "Éprouvette",
+   "big": "A. L'ÉPROUVETTE",
+   "voice_q": "Dans quel récipient en verre fait-on souvent les expériences de chimie ?",
+   "voice_r": "L'éprouvette !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚖️",
+    "prompt": "Quel instrument sert à peser ?",
+    "options": [
+     "La balance",
+     "La règle",
+     "Le compas",
+     "L'équerre"
+    ],
+    "answer": 0
+   },
+   "short": "Balance",
+   "big": "A. LA BALANCE",
+   "voice_q": "Quel instrument sert à peser ?",
+   "voice_r": "La balance !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌈",
+    "prompt": "Quel tube rempli de miroirs crée de jolis motifs colorés ?",
+    "options": [
+     "Le kaléidoscope",
+     "Le microscope",
+     "Le stéthoscope",
+     "Le télescope"
+    ],
+    "answer": 0
+   },
+   "short": "Kaléidoscope",
+   "big": "A. LE KALÉIDOSCOPE",
+   "voice_q": "Quel tube rempli de miroirs crée de jolis motifs colorés ?",
+   "voice_r": "Le kaléidoscope !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐬",
+    "prompt": "Quel appareil utilise les sons pour repérer les objets sous l'eau ?",
+    "options": [
+     "Le sonar",
+     "Le radar",
+     "Le laser",
+     "Le GPS"
+    ],
+    "answer": 0
+   },
+   "short": "Sonar",
+   "big": "A. LE SONAR",
+   "voice_q": "Quel appareil utilise les sons pour repérer les objets sous l'eau ?",
+   "voice_r": "Le sonar, comme les dauphins !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
