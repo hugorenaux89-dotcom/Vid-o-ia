@@ -156,9 +156,14 @@ def overlay(spec, seg, idx, total, path):
                 y += 52
     # Légende de l'image (honnêteté sur l'origine et l'époque)
     if seg.get("legende"):
-        f = ImageFont.truetype(FONT_IT, 26)
         line = seg["legende"]
+        taille = 26
+        f = ImageFont.truetype(FONT_IT, taille)
         tw = d.textlength(line, font=f)
+        while tw > W - 60 and taille > 16:  # légende trop longue : on réduit la police
+            taille -= 1
+            f = ImageFont.truetype(FONT_IT, taille)
+            tw = d.textlength(line, font=f)
         d.rounded_rectangle([(W - tw) / 2 - 16, 1418, (W + tw) / 2 + 16, 1462], 12, fill=(0, 0, 0, 150))
         d.text(((W - tw) / 2, 1424), line, font=f, fill=(235, 235, 235, 230))
     # Barre de progression

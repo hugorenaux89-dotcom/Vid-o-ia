@@ -292,3 +292,306 @@ Une ville entière, figée en quelques heures. Le pain encore dans le four, les 
 - Library of Congress — [View of the camp at Kitty Hawk from the northeast, showing its condition at the time of Wilbur's arrival on April 10, 1 — https://www.loc.gov/pictures/item/2001696603/
 - Library of Congress — [Wilbur Wright in prone position on glider just after landing, its skid marks visible behind it and, in the foreground,  — https://www.loc.gov/pictures/item/2001696465/
 - Library of Congress — [Wright brothers rebuilding their glider in a wooden shed erected in July to serve as a workshop and to house the glider — https://www.loc.gov/pictures/item/2001696468/
+
+---
+
+## 011 — Napoléon n'était pas petit : l'origine d'une légende
+
+**Fichier :** 011_napoleon-pas-petit.mp4
+
+**Titre :** Napoléon n'était pas petit : l'origine d'une légende
+
+**Description :**
+
+Tout le monde « sait » que Napoléon était minuscule. C'est même devenu une expression. Problème : c'est faux. Abonne-toi pour la suite !
+
+#histoire #anecdote #culturegenerale #napoleon #apprendre
+
+**Crédits images :**
+
+- Art Institute of Chicago (domaine public) — Death Mask of Napoleon — Dr. C. Francesco Antommarchi (Italian, 1780–1838)
+- Art Institute of Chicago (domaine public) — Napoleon Entering Cairo — Jean Léon Gérôme (French, 1824–1904)
+- Art Institute of Chicago (domaine public) — Napoleon in Egypt — Denis Auguste Marie Raffet
+- Art Institute of Chicago (domaine public) — Napoleon the Great — Auguste Gaspard Louis Desnoyers (French, 1779-1857)
+- Art Institute of Chicago (domaine public) — Napoleon — Henri de Toulouse-Lautrec
+- Art Institute of Chicago (domaine public) — Napoleon — Unknown Artist
+- Art Institute of Chicago (domaine public) — Napoléon Bonaparte, First Counsel — Francesco Bartolozzi (Italian, 1727-1815)
+- Art Institute of Chicago (domaine public) — Profile of Napoleon — Jacques-Louis David
+- Library of Congress — Destruction of the French gun-boats-or-Little Boney & his friend Talley in high glee — https://www.loc.gov/pictures/item/94509087/
+- Library of Congress — Doctor Sangrado curing John Bull of repletion-with the kind offices of young Clysterpipe & Little Boney - a hint from Gi — https://www.loc.gov/pictures/item/94509065/
+- Library of Congress — German-nonchalence;-or-, the vexation of Little-Boney — https://www.loc.gov/pictures/item/94509061/
+- Library of Congress — John Bull offering Little Boney fair play — https://www.loc.gov/pictures/item/95501573/
+- Library of Congress — Maniac-raving's-or-Little Boney in a strong fit — https://www.loc.gov/pictures/item/94509079/
+
+---
+
+## 012 — Ce qu'Apollo 11 a laissé sur la Lune
+
+**Fichier :** 012_apollo11-objets-lune.mp4
+
+**Titre :** Ce qu'Apollo 11 a laissé sur la Lune
+
+**Description :**
+
+Il y a sur la Lune des objets laissés par des humains en 1969. Certains servent encore aujourd'hui. D'autres sont… beaucoup moins glorieux. Abonne-toi pour la suite !
+
+#histoire #mystere #culturegenerale #apollo11 #apprendre
+
+**Crédits images :**
+
+- NASA — Apollo 11 Mission image - View of Lunar Module separation from the Command Module (as11-44-6581)
+- NASA — Apollo XI - Prime Crew Portrait (S69-31740)
+- NASA — Astronaut Edwin Aldrin after deployment of EASEP on surface of moon (as11-40-5948)
+- NASA — Astronaut Edwin Aldrin poses for photograph beside deployed U.S. flag (as11-40-5875)
+- NASA — Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (as11-40-5903)
+- NASA — Close-up view of astronauts foot and footprint in lunar soil (as11-40-5880)
+- NASA — KSC-as11-40-5877 (as11-40-5877)
+- NASA — KSC-as11-44-6642 (as11-44-6642)
+- NASA — Liftoff of the Apollo 11 lunar landing mission (S69-39961)
+- NASA — Recovery - Apollo 11 (S69-21698)
+- NASA — View Apollo 11 Lunar Module as it rested on lunar surface (as11-40-5927)
+- NASA — View of plaque Apollo 11 astronauts left on moon (as11-40-5899)
+
+---
+
+## 013 — Cléopâtre est plus proche de nous que des pyramides
+
+**Fichier :** 013_cleopatre-pyramides.mp4
+
+**Titre :** Cléopâtre est plus proche de nous que des pyramides
+
+**Description :**
+
+Cléopâtre a vécu plus près de l'invention de l'iPhone que de la construction de la grande pyramide. Ça paraît faux. Et pourtant, les dates sont formelles. Abonne-toi pour la suite !
+
+#histoire #anecdote #culturegenerale #cleopatre #apprendre
+
+**Crédits images :**
+
+- Art Institute of Chicago (domaine public) — Cleopatra and Antony Enjoying Supper from The Story of Caesar and Cleopatra — After a design by Justus van Egmont (Flemish, 1601–1674)
+- Art Institute of Chicago (domaine public) — Cleopatra — Jacopo de' Barbari
+- Art Institute of Chicago (domaine public) — Death of Cleopatra — Follower of Daniela da Volterra (Italian; 1509-1566)
+- Art Institute of Chicago (domaine public) — Stela of Amenemhat and Hemet — Egyptian; probably Thebes (now Luxor), Egypt
+- Art Institute of Chicago (domaine public) — Tetradrachm (Coin) Portraying Queen Cleopatra VII — Roman; minted in Eastern Mediterranean (possibly Antioch, Syria)
+- Art Institute of Chicago (domaine public) — The Battle of Actium from The Story of Caesar and Cleopatra — After a design by Justus van Egmont (1601–1674)
+- Library of Congress — Egyptian views. The Pyramids of Gizeh. Great Pyramid showing ascent — https://www.loc.gov/pictures/item/2019691715/
+- Library of Congress — Egyptian views; The pyramids of Gizeh. General view of Pyramids of Gizeh — https://www.loc.gov/pictures/item/2019693051/
+- Library of Congress — Egyptian views; The pyramids of Gizeh. Second pyramid from the summit of Great Pyramid — https://www.loc.gov/pictures/item/2019692984/
+- Library of Congress — Great pyramid and sphinx, Egypt — https://www.loc.gov/pictures/item/96502478/
+- Library of Congress — Le Sphynx apres les déblaiements et les deux grandes pyramides — https://www.loc.gov/pictures/item/2004666756/
+- Library of Congress — Le Sphynx et les pyramides de Cheffren et Mycérinus — https://www.loc.gov/pictures/item/2004666755/
+- Library of Congress — [Egypt. Pyramids of Gizeh. The Great Pyramid. Reflecting pyramid and mounted camelman] — https://www.loc.gov/pictures/item/2019702062/
+- Library of Congress — [The Sphinx] — https://www.loc.gov/pictures/item/2004666752/
+
+---
+
+## 014 — Non, on ne voit pas la Grande Muraille depuis l'espace
+
+**Fichier :** 014_grande-muraille-espace.mp4
+
+**Titre :** Non, on ne voit pas la Grande Muraille depuis l'espace
+
+**Description :**
+
+On entend souvent que la Grande Muraille de Chine est la seule construction humaine visible depuis l'espace. C'est faux. Et les astronautes eux-mêmes l'ont dit. Abonne-toi pour la suite !
+
+#geographie #carte #monde #grande #apprendre
+
+**Crédits images :**
+
+- Library of Congress — Nankow Pass. Great Wall in the distance. China — https://www.loc.gov/pictures/item/2019633783/
+- Library of Congress — The Great Wall, [China] — https://www.loc.gov/pictures/item/2003655361/
+- Library of Congress — [Image from LOOK - Job 57-7090 titled China] — https://www.loc.gov/pictures/item/2021683541/
+- Library of Congress — [Many sightseers walking on a section of the Great Wall of China, with buildings along the wall in the foreground and mo — https://www.loc.gov/pictures/item/2012650134/
+- Library of Congress — [Putting new roof on a stone building that serves as a "barracks", with the Great Wall of China in the background] — https://www.loc.gov/pictures/item/2013645182/
+- Library of Congress — [Sightseers walking on a section of the Great Wall of China, showing the texture of the paving stones] — https://www.loc.gov/pictures/item/2012650135/
+- Library of Congress — [Sightseers walking on a steep section of the Great Wall of China, with guard tower or blockhouse at the top of a hill] — https://www.loc.gov/pictures/item/2012650136/
+- Library of Congress — [View from a tall building or a portion of the Great Wall of China, looking out across the countryside, showing mixed us — https://www.loc.gov/pictures/item/2013645164/
+- NASA — Beijing, China's capital city (iss072e444944)
+- NASA — Earth Observations taken by the Expedition 10 crew (iss010e08497)
+- NASA — Earth Observations taken by the Expedition 10 crew (iss010e18338)
+- NASA — Great Wall of China (PIA02669)
+- NASA — KSC-as11-44-6642 (as11-44-6642)
+- NASA — Space Radar Image of Great Wall of China (PIA01838)
+- NASA — The Korean Peninsula highlighted by Seoul, South Korea, and Northeast China (iss073e0824130)
+- NASA — The city lights of Tianjin, Langfang, and Beijing, three cities in China (iss072e401952)
+- NASA — The densely urbanized region surrounding the Bohai Sea on China's east (iss073e0820756)
+
+---
+
+## 015 — Les secrets du Mont-Saint-Michel
+
+**Fichier :** 015_mont-saint-michel.mp4
+
+**Titre :** Les secrets du Mont-Saint-Michel
+
+**Description :**
+
+Une forteresse que les Anglais n'ont jamais prise. Une prison surnommée la Bastille des mers. Et une marée qui piège encore des promeneurs. Bienvenue au Mont-Saint-Michel. Abonne-toi pour la suite !
+
+#histoire #anecdote #culturegenerale #mont #apprendre
+
+**Crédits images :**
+
+- Art Institute of Chicago (domaine public) — Mont Saint-Michel — Axel Herman Haig
+- Library of Congress — Art Gothique - XIIIe siècle - Tympan d'une arcature. Cloitre du Mont Saint-Michel — https://www.loc.gov/pictures/item/95509028/
+- Library of Congress — Greves du Mont Saint-Michel, Le Mont, vue prise de Tombelaine — https://www.loc.gov/pictures/item/2025707735/
+- Library of Congress — Le Mont St.-Michel — https://www.loc.gov/pictures/item/2017650800/
+- Library of Congress — [East coast at high water, Le Mont St. Michel, France] — https://www.loc.gov/pictures/item/2001698478/
+- Library of Congress — [Mont Saint Michel, Normandy, France. Covered walkways] — https://www.loc.gov/pictures/item/2020714923/
+- Library of Congress — [Mont Saint Michel, Normandy, France. Exterior. View of flying buttress] — https://www.loc.gov/pictures/item/2020714926/
+- Library of Congress — [Mont Saint Michel, Normandy, France. Exterior. View shoreline] — https://www.loc.gov/pictures/item/2020714919/
+- Library of Congress — [Mont Saint Michel, Normandy, France. Interior. Arches] — https://www.loc.gov/pictures/item/2020714922/
+- Library of Congress — [Mont Saint Michel, Normandy, France. Interior. Vaulted ceiling] — https://www.loc.gov/pictures/item/2020714928/
+- Library of Congress — [Mont Saint Michel, Normandy, France. Interior. Vaulted ceiling] — https://www.loc.gov/pictures/item/2020714929/
+- Library of Congress — [Mont Saint Michel, Normandy, France. Two men. View of pinnacle] — https://www.loc.gov/pictures/item/2020714924/
+- Library of Congress — [Mont Saint Michel, Normandy, France. View of city] — https://www.loc.gov/pictures/item/2020714920/
+
+---
+
+## 016 — San Francisco 1906 : le séisme qui a brûlé une ville
+
+**Fichier :** 016_san-francisco-1906.mp4
+
+**Titre :** San Francisco 1906 : le séisme qui a brûlé une ville
+
+**Description :**
+
+Le 18 avril 1906, à 5 h 12 du matin, San Francisco se réveille en tremblant. En moins d'une minute, une des plus grandes villes d'Amérique bascule dans le chaos. Abonne-toi pour la suite !
+
+#histoire #anecdote #culturegenerale #san #apprendre
+
+**Crédits images :**
+
+- Library of Congress — Ruins after San Francisco earthquake, 1906 — https://www.loc.gov/pictures/item/00652579/
+- Library of Congress — San Francisco earthquake, 1906: A temporary home near the City Hall — https://www.loc.gov/pictures/item/2005675897/
+- Library of Congress — San Francisco earthquake, 1906: Burned cable cars - looking east on California St. over the terrible wreckage — https://www.loc.gov/pictures/item/2005675890/
+- Library of Congress — San Francisco earthquake, 1906: Cooking dinner in the street — https://www.loc.gov/pictures/item/2005675887/
+- Library of Congress — San Francisco earthquake, 1906: Dynamiting unsafe walls left by the earthquake and fire — https://www.loc.gov/pictures/item/2005675893/
+- Library of Congress — San Francisco earthquake, 1906: Fort Mason, where thousands of destitute sufferers found relief — https://www.loc.gov/pictures/item/2005675881/
+- Library of Congress — San Francisco earthquake, 1906: Great cracks and settling sidewalks, Capp Street — https://www.loc.gov/pictures/item/2005675883/
+- Library of Congress — San Francisco earthquake, 1906: Looking down Montgomery St. towards the Palace Hotel — https://www.loc.gov/pictures/item/2005675898/
+- Library of Congress — San Francisco earthquake, 1906: Providing for homeless thousands - delivering bread at the Commissary tent — https://www.loc.gov/pictures/item/2005675888/
+- Library of Congress — San Francisco earthquake, 1906: Refugees at Golden Gate — https://www.loc.gov/pictures/item/2005675900/
+- Library of Congress — [City hall ruins, after San Francisco, earthquake, 1906] — https://www.loc.gov/pictures/item/2022637654/
+- Library of Congress — [Firemen at work trying to control fire after the San Francisco earthquake, 1906] — https://www.loc.gov/pictures/item/2006690011/
+- Library of Congress — [Ruins after the San Francisco earthquake, 1906] — https://www.loc.gov/pictures/item/2018654844/
+
+---
+
+## 017 — Pourquoi la tour de Pise ne tombe pas
+
+**Fichier :** 017_tour-de-pise.mp4
+
+**Titre :** Pourquoi la tour de Pise ne tombe pas
+
+**Description :**
+
+La tour de Pise penche depuis plus de 800 ans. Elle aurait dû s'effondrer plusieurs fois. Et ce qui l'a sauvée, c'est… la guerre. Abonne-toi pour la suite !
+
+#histoire #anecdote #culturegenerale #tour #apprendre
+
+**Crédits images :**
+
+- Library of Congress — Duomo di Pisa — https://www.loc.gov/pictures/item/2006681149/
+- Library of Congress — Leaning Tower of Pisa — https://www.loc.gov/pictures/item/00650286/
+- Library of Congress — Leaning tower of Pisa, Italy — https://www.loc.gov/pictures/item/2020683081/
+- Library of Congress — Panoramic view of Baptistry, Cathedral and Leaning Tower, Pisa, Italy — https://www.loc.gov/pictures/item/2007663204/
+- Library of Congress — Pisa - Parte posteriore della Cattedrale, il Campanile e il Camposanto — https://www.loc.gov/pictures/item/95509030/
+- Library of Congress — The Leaning Tower, Pisa — https://www.loc.gov/pictures/item/2016887865/
+- Library of Congress — The famous Leaning Tower of Pisa and Venerable Cathedral, 800 years old, Pisa, Italy — https://www.loc.gov/pictures/item/00650285/
+- Library of Congress — The leaning tower, Pisa, Italy — https://www.loc.gov/pictures/item/2020683106/
+- Library of Congress — Three famous buildings-baptistry, cathedral and leaning tower, Pisa, Italy — https://www.loc.gov/pictures/item/2020683082/
+- Library of Congress — [The Leaning Tower, Pisa, Italy] — https://www.loc.gov/pictures/item/2001700921/
+
+---
+
+## 018 — Le Taj Mahal : une histoire d'amour… et de prison
+
+**Fichier :** 018_taj-mahal.mp4
+
+**Titre :** Le Taj Mahal : une histoire d'amour… et de prison
+
+**Description :**
+
+Le Taj Mahal n'est pas un palais. C'est un tombeau. Et l'homme qui l'a fait construire a fini ses jours prisonnier de son propre fils, en le regardant par une fenêtre. Abonne-toi pour la suite !
+
+#histoire #anecdote #culturegenerale #taj #apprendre
+
+**Crédits images :**
+
+- Art Institute of Chicago (domaine public) — A Procession Scene with Musicians, from a copy of the Padshanama — India
+- Art Institute of Chicago (domaine public) — Akbar Offering Timur's Crown to Shah Jahan — India
+- Art Institute of Chicago (domaine public) — Lovers in a Zenana Garden at Night — India
+- Art Institute of Chicago (domaine public) — Portrait of Emperor Jahangir — India
+- Art Institute of Chicago (domaine public) — Portrait of a Beauty — India
+- Art Institute of Chicago (domaine public) — Portrait of a Princess — India
+- Library of Congress — Camel-drivers waiting at s. e. side of gateway to the famous Taj Mahal, Agra, India — https://www.loc.gov/pictures/item/2020681216/
+- Library of Congress — Entrance gateway to the peerless Taj Mahal, Agra, India — https://www.loc.gov/pictures/item/2020681227/
+- Library of Congress — Exquisitely carved marble screen surrounding the tomb of Mumtaz Mahal, in the Taj Mahal, Agra, India — https://www.loc.gov/pictures/item/2020681228/
+- Library of Congress — Garden of the Taj Mahal, Agra, India — https://www.loc.gov/pictures/item/2020681224/
+- Library of Congress — India's pride, the Taj Mahal, Agra, reflected in the Jumna River. (View s. e.) — https://www.loc.gov/pictures/item/2020681219/
+- Library of Congress — Lace-like screen of delicately carved marble inlaid with gems, Taj Mahal, Agra, India — https://www.loc.gov/pictures/item/2020681229/
+- Library of Congress — Taj Mahal, Agra, India — https://www.loc.gov/pictures/item/92518904/
+- Library of Congress — Taj-Mahal, Agra — https://www.loc.gov/pictures/item/2018646014/
+- Library of Congress — The Taj Mahal, Agra, India — https://www.loc.gov/pictures/item/2020681225/
+- Library of Congress — The Taj Mahal, Agra, India — https://www.loc.gov/pictures/item/95508880/
+
+---
+
+## 019 — Venise tient sur une forêt à l'envers
+
+**Fichier :** 019_venise-foret-a-l-envers.mp4
+
+**Titre :** Venise tient sur une forêt à l'envers
+
+**Description :**
+
+Sous Venise, il y a une forêt. Des millions de troncs d'arbres plantés à l'envers dans la vase. Et certains sont là depuis plus de 1 000 ans. Abonne-toi pour la suite !
+
+#geographie #carte #monde #venise #apprendre
+
+**Crédits images :**
+
+- Art Institute of Chicago (domaine public) — A Venetian Canal — Alfred Stieglitz
+- Art Institute of Chicago (domaine public) — Canal in Venice — Martin Rico y Ortega (Spanish, 1833–1908)
+- Art Institute of Chicago (domaine public) — Il Ridotto — Giovanni Antonio Guardi
+- Art Institute of Chicago (domaine public) — Interior of St. Mark's, Venice — David Dalhoff Neal (American, 1838–1915)
+- Art Institute of Chicago (domaine public) — Lion Column, Venice — Donald Shaw MacLaughlan
+- Art Institute of Chicago (domaine public) — The Garden of Palazzo Contarini dal Zaffo — Francesco Guardi (Italian, 1712–1793)
+- Art Institute of Chicago (domaine public) — The Grand Canal, Venice — Francesco Guardi (Italian, 1712–1793)
+- Art Institute of Chicago (domaine public) — Venice — Alfred Stieglitz
+- Art Institute of Chicago (domaine public) — Venice, Palazzo Dario — Claude Monet (French, 1840–1926)
+- NASA — Venice, Italy (PIA03860)
+- NASA — iss014e17346 (iss014e17346)
+
+---
+
+## 020 — Titanic : pourquoi il n'y avait pas assez de canots
+
+**Fichier :** 020_titanic-canots.mp4
+
+**Titre :** Titanic : pourquoi il n'y avait pas assez de canots
+
+**Description :**
+
+Le Titanic transportait plus de 2 200 personnes. Ses canots de sauvetage pouvaient en accueillir à peine plus de la moitié. Et c'était parfaitement légal. Abonne-toi pour la suite !
+
+#histoire #anecdote #culturegenerale #titanic #apprendre
+
+**Crédits images :**
+
+- Library of Congress — Great promenade deck of the Titanic — https://www.loc.gov/pictures/item/96503958/
+- Library of Congress — Lifeboat from Titanic is lifted aboard rescue vessel Carpathia — https://www.loc.gov/pictures/item/96503885/
+- Library of Congress — One of the Titanic lifeboats as seen from a rescuing liner — https://www.loc.gov/pictures/item/96503922/
+- Library of Congress — Photograph of the main dining room on the salon deck of the ill-fated White Star Liner "Titanic" ... — https://www.loc.gov/pictures/item/96503966/
+- Library of Congress — Rescue of S.S. Titanic survivors, April 15, 1912 — https://www.loc.gov/pictures/item/2002696061/
+- Library of Congress — Sinking of the Titanic - artist's conception — https://www.loc.gov/pictures/item/2004670170/
+- Library of Congress — Survivors struggle to get away from the Titanic in this artist's conception — https://www.loc.gov/pictures/item/96508497/
+- Library of Congress — Titanic leaves on last voyage — https://www.loc.gov/pictures/item/96503919/
+- Library of Congress — Waiting to get news of Titanic — https://www.loc.gov/pictures/item/96503878/
+- Library of Congress — [Crowd gathered in front of the White Star liner office in New York's lower Broadway to get the latest news of the sinki — https://www.loc.gov/pictures/item/96503943/
+- Library of Congress — [Iceberg tearing gash in hull of the Titanic] — https://www.loc.gov/pictures/item/98509503/
+- Library of Congress — [Photocopy of hand-written account by Captain of R.M.S. CARPATHIA describing his response to the distress signal of the  — https://www.loc.gov/pictures/item/2001704336/
+- Library of Congress — [Photograph of front page of The world 16 April 1912 headlining the sinking of the Titanic] — https://www.loc.gov/pictures/item/96508534/
+- Library of Congress — [The Titanic sailing in ocean] — https://www.loc.gov/pictures/item/96503908/
