@@ -4,7 +4,7 @@ from authoring import qcm, vf, emo, txt
 qcm("herbes_aromatiques_qcm", "HERBES", "🌿", ["🌿", "🍃", "🪴", "🍝", "🧄"], "QUELLE\nHERBE ?",
     "Dix questions sur les herbes aromatiques. Ça sent bon !", [
     ("🍬", "Quelle herbe donne leur goût frais à beaucoup de chewing-gums ?", ["La menthe", "Le persil", "Le thym", "L'aneth"], 0, "Menthe", "C'est la menthe !", ""),
-    ("🐟", "Quelle herbe aux fines feuilles accompagne souvent le saumon ?", ["L'aneth", "Le romarin", "Le laurier", "La sauge"], 0, "Aneth", "C'est l'aneth !", ""),
+    ("🐟", "Quelle herbe aux fines feuilles accompagne souvent le saumon ?", ["L'aneth", "Le romarin", "Le laurier", "La sauge"], 0, "Aneth", "C'est l'anette, l'herbe du saumon !", ""),
     ("🍲", "Quelle feuille met-on entière dans le pot-au-feu ?", ["Le laurier", "Le basilic", "La menthe", "La coriandre"], 0, "Laurier", "C'est le laurier !", ""),
     ("🏆", "Avec quelles feuilles couronnait-on les vainqueurs dans l'Antiquité ?", ["Le laurier", "Le persil", "Le thym", "L'estragon"], 0, "Laurier", "Une couronne de laurier !", ""),
     ("🧅", "Quelle herbe ressemble à de longs brins verts au goût d'oignon ?", ["La ciboulette", "Le romarin", "Le cerfeuil", "L'origan"], 0, "Ciboulette", "C'est la ciboulette !", ""),
