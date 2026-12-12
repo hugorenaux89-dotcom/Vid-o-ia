@@ -1,0 +1,221 @@
+{
+ "title": "SIGNES DU ZODIAQUE",
+ "logo": "♈",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "♈",
+   "⭐",
+   "🌌",
+   "🔮",
+   "🌙"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS SUR\nLES SIGNES !",
+ "accroche_voice": "Dix questions sur les signes du zodiaque. Et toi, tu es de quel signe ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐏",
+    "prompt": "Quel signe du zodiaque est représenté par un mouton à cornes ?",
+    "options": [
+     "Le Bélier",
+     "Le Taureau",
+     "Le Capricorne",
+     "Le Lion"
+    ],
+    "answer": 0
+   },
+   "short": "Bélier",
+   "big": "A. LE BÉLIER",
+   "voice_q": "Quel signe du zodiaque est représenté par un mouton à cornes ?",
+   "voice_r": "Le Bélier ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐂",
+    "prompt": "Quel signe est représenté par un gros animal à cornes de la ferme ?",
+    "options": [
+     "Le Taureau",
+     "Le Bélier",
+     "Le Cancer",
+     "La Vierge"
+    ],
+    "answer": 0
+   },
+   "short": "Taureau",
+   "big": "A. LE TAUREAU",
+   "voice_q": "Quel signe est représenté par un gros animal à cornes de la ferme ?",
+   "voice_r": "Le Taureau !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👯",
+    "prompt": "Quel signe représente deux jumeaux ?",
+    "options": [
+     "Les Gémeaux",
+     "Les Poissons",
+     "La Balance",
+     "Le Verseau"
+    ],
+    "answer": 0
+   },
+   "short": "Gémeaux",
+   "big": "A. LES GÉMEAUX",
+   "voice_q": "Quel signe représente deux jumeaux ?",
+   "voice_r": "Les Gémeaux ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦀",
+    "prompt": "Quel signe est représenté par un crabe ?",
+    "options": [
+     "Le Cancer",
+     "Le Scorpion",
+     "Les Poissons",
+     "Le Bélier"
+    ],
+    "answer": 0
+   },
+   "short": "Cancer",
+   "big": "A. LE CANCER",
+   "voice_q": "Quel signe est représenté par un crabe ?",
+   "voice_r": "Le Cancer !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚖️",
+    "prompt": "Quel signe est représenté par un objet qui sert à peser ?",
+    "options": [
+     "La Balance",
+     "Le Sagittaire",
+     "Le Verseau",
+     "Le Lion"
+    ],
+    "answer": 0
+   },
+   "short": "Balance",
+   "big": "A. LA BALANCE",
+   "voice_q": "Quel signe est représenté par un objet qui sert à peser ?",
+   "voice_r": "La Balance !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏹",
+    "prompt": "Quel signe est un archer, mi-homme mi-cheval ?",
+    "options": [
+     "Le Sagittaire",
+     "Le Capricorne",
+     "Le Taureau",
+     "Le Bélier"
+    ],
+    "answer": 0
+   },
+   "short": "Sagittaire",
+   "big": "A. LE SAGITTAIRE",
+   "voice_q": "Quel signe est un archer, mi-homme mi-cheval ?",
+   "voice_r": "Le Sagittaire ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐐",
+    "prompt": "Quel signe est représenté par une chèvre ?",
+    "options": [
+     "Le Capricorne",
+     "Le Bélier",
+     "Le Taureau",
+     "La Vierge"
+    ],
+    "answer": 0
+   },
+   "short": "Capricorne",
+   "big": "A. LE CAPRICORNE",
+   "voice_q": "Quel signe est représenté par une chèvre ?",
+   "voice_r": "Le Capricorne !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏺",
+    "prompt": "Quel signe verse de l'eau d'une cruche ?",
+    "options": [
+     "Le Verseau",
+     "Les Poissons",
+     "Le Cancer",
+     "La Balance"
+    ],
+    "answer": 0
+   },
+   "short": "Verseau",
+   "big": "A. LE VERSEAU",
+   "voice_q": "Quel signe verse de l'eau d'une cruche ?",
+   "voice_r": "Le Verseau !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐟",
+    "prompt": "Quel signe est représenté par deux poissons ?",
+    "options": [
+     "Les Poissons",
+     "Les Gémeaux",
+     "Le Verseau",
+     "Le Cancer"
+    ],
+    "answer": 0
+   },
+   "short": "Poissons",
+   "big": "A. LES POISSONS",
+   "voice_q": "Quel signe est représenté par deux poissons ?",
+   "voice_r": "Les Poissons !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔢",
+    "prompt": "Combien y a-t-il de signes du zodiaque occidental ?",
+    "options": [
+     "12",
+     "10",
+     "7",
+     "24"
+    ],
+    "answer": 0
+   },
+   "short": "12",
+   "big": "A. 12",
+   "voice_q": "Combien y a-t-il de signes du zodiaque occidental ?",
+   "voice_r": "Douze signes !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

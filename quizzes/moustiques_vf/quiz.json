@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🦟",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦟",
+   "🩸",
+   "🌙",
+   "💧",
+   "🦇"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES MOUSTIQUES !",
+ "accroche_voice": "Vrai ou faux, spécial moustiques. Bzzzz, attention aux piqûres !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👩",
+    "text": "Seules les femelles moustiques piquent.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Seules les femelles moustiques piquent.",
+   "voice_r": "Vrai ! Elles ont besoin de sang pour leurs œufs !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌸",
+    "text": "Les moustiques mâles se nourrissent de nectar de fleurs.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les moustiques mâles se nourrissent de nectar de fleurs.",
+   "voice_r": "Vrai ! Ils ne piquent jamais !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💧",
+    "text": "Les moustiques pondent leurs œufs dans l'eau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les moustiques pondent leurs œufs dans l'eau.",
+   "voice_r": "Vrai ! Même dans une petite flaque !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌡️",
+    "text": "Les moustiques sont attirés par notre chaleur et notre souffle.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les moustiques sont attirés par notre chaleur et notre souffle.",
+   "voice_r": "Vrai ! Ils sentent le gaz que nous expirons !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍋",
+    "text": "Tous les moustiques vivent plusieurs années.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Tous les moustiques vivent plusieurs années.",
+   "voice_r": "Faux ! La plupart vivent quelques semaines !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦇",
+    "text": "Une chauve-souris peut manger des centaines d'insectes en une nuit.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une chauve-souris peut manger des centaines d'insectes en une nuit.",
+   "voice_r": "Vrai ! Un super chasseur de moustiques !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎵",
+    "text": "Le bourdonnement du moustique vient du battement très rapide de ses ailes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le bourdonnement du moustique vient du battement très rapide de ses ailes.",
+   "voice_r": "Vrai ! Des centaines de battements par seconde !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "❄️",
+    "text": "Il n'y a aucun moustique dans les pays froids.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Il n'y a aucun moustique dans les pays froids.",
+   "voice_r": "Faux ! Il y en a même énormément en Laponie l'été !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😖",
+    "text": "Ça gratte à cause de la salive que le moustique laisse dans la peau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Ça gratte à cause de la salive que le moustique laisse dans la peau.",
+   "voice_r": "Vrai ! Notre corps réagit à sa salive !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦟",
+    "text": "Le moustique est l'animal le plus dangereux pour l'homme.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le moustique est l'animal le plus dangereux pour l'homme.",
+   "voice_r": "Vrai ! Il transmet des maladies comme le paludisme !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "JOURS ET MOIS",
+ "logo": "📅",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📅",
+   "🌙",
+   "🪐",
+   "☀️",
+   "🗓️"
+  ]
+ },
+ "accroche_screen": "D'OÙ VIENNENT LES\nJOURS ET LES MOIS ?",
+ "accroche_voice": "Dix questions sur l'origine des jours et des mois. Prêt ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌙",
+    "prompt": "Le mot « lundi » vient du jour de...",
+    "options": [
+     "La Lune",
+     "Le Soleil",
+     "Mars",
+     "La Terre"
+    ],
+    "answer": 0
+   },
+   "short": "La Lune",
+   "big": "A. LA LUNE",
+   "voice_q": "Le mot « lundi » vient du jour de...",
+   "voice_r": "De la Lune ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔴",
+    "prompt": "Le mot « mardi » vient de quelle planète, aussi dieu de la guerre ?",
+    "options": [
+     "Mars",
+     "Vénus",
+     "Jupiter",
+     "Saturne"
+    ],
+    "answer": 0
+   },
+   "short": "Mars",
+   "big": "A. MARS",
+   "voice_q": "Le mot « mardi » vient de quelle planète, aussi dieu de la guerre ?",
+   "voice_r": "De Mars !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☿️",
+    "prompt": "Le mot « mercredi » vient de quel dieu messager ?",
+    "options": [
+     "Mercure",
+     "Neptune",
+     "Apollon",
+     "Pluton"
+    ],
+    "answer": 0
+   },
+   "short": "Mercure",
+   "big": "A. MERCURE",
+   "voice_q": "Le mot « mercredi » vient de quel dieu messager ?",
+   "voice_r": "De Mercure ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚡",
+    "prompt": "Le mot « jeudi » vient de quel roi des dieux romains ?",
+    "options": [
+     "Jupiter",
+     "Mars",
+     "Mercure",
+     "Vulcain"
+    ],
+    "answer": 0
+   },
+   "short": "Jupiter",
+   "big": "A. JUPITER",
+   "voice_q": "Le mot « jeudi » vient de quel roi des dieux romains ?",
+   "voice_r": "De Jupiter !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💗",
+    "prompt": "Le mot « vendredi » vient de quelle déesse de l'amour ?",
+    "options": [
+     "Vénus",
+     "Junon",
+     "Minerve",
+     "Diane"
+    ],
+    "answer": 0
+   },
+   "short": "Vénus",
+   "big": "A. VÉNUS",
+   "voice_q": "Le mot « vendredi » vient de quelle déesse de l'amour ?",
+   "voice_r": "De Vénus !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌸",
+    "prompt": "Le mois d'avril viendrait d'un mot latin qui veut dire...",
+    "options": [
+     "S'ouvrir",
+     "Pleuvoir",
+     "Dormir",
+     "Manger"
+    ],
+    "answer": 0
+   },
+   "short": "S'ouvrir",
+   "big": "A. S'OUVRIR",
+   "voice_q": "Le mois d'avril viendrait d'un mot latin qui veut dire...",
+   "voice_r": "S'ouvrir, comme les fleurs au printemps !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕯️",
+    "prompt": "Le mot « samedi » vient d'un mot qui désigne un jour de...",
+    "options": [
+     "Repos",
+     "Travail",
+     "Fête foraine",
+     "Chasse"
+    ],
+    "answer": 0
+   },
+   "short": "Repos",
+   "big": "A. REPOS",
+   "voice_q": "Le mot « samedi » vient d'un mot qui désigne un jour de...",
+   "voice_r": "Du sabbat, le jour de repos !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚪",
+    "prompt": "Janvier vient de Janus, le dieu à deux visages des...",
+    "options": [
+     "Portes et des débuts",
+     "Mers",
+     "Forêts",
+     "Récoltes"
+    ],
+    "answer": 0
+   },
+   "short": "Portes",
+   "big": "A. PORTES ET DES DÉBUTS",
+   "voice_q": "Janvier vient de Janus, le dieu à deux visages des...",
+   "voice_r": "Des portes et des débuts !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔢",
+    "prompt": "« Décembre » veut dire « dixième mois » en latin. Pourquoi ?",
+    "options": [
+     "L'année commençait en mars",
+     "C'était une erreur",
+     "Il y avait dix mois",
+     "Pour la fête"
+    ],
+    "answer": 0
+   },
+   "short": "Année en mars",
+   "big": "A. L'ANNÉE COMMENÇAIT EN MARS",
+   "voice_q": "« Décembre » veut dire « dixième mois » en latin. Pourquoi ?",
+   "voice_r": "L'année romaine commençait en mars !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🙏",
+    "prompt": "Le mot « dimanche » veut dire à l'origine...",
+    "options": [
+     "Le jour du Seigneur",
+     "Le jour du marché",
+     "Le jour du sport",
+     "Le jour du bain"
+    ],
+    "answer": 0
+   },
+   "short": "Jour du",
+   "big": "A. LE JOUR DU SEIGNEUR",
+   "voice_q": "Le mot « dimanche » veut dire à l'origine...",
+   "voice_r": "Le jour du Seigneur !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

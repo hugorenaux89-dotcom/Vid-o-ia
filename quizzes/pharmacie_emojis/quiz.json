@@ -1,0 +1,137 @@
+{
+ "title": "À LA PHARMACIE",
+ "logo": "💊",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "💊",
+   "🩹",
+   "🌡️",
+   "➕",
+   "🧴"
+  ]
+ },
+ "accroche_screen": "10 OBJETS DE\nLA PHARMACIE !",
+ "accroche_voice": "Dix objets de la pharmacie cachés dans les émojis. Soigne-toi bien !",
+ "default_qtext": "QUEL\nOBJET ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🩹🦵"
+   },
+   "short": "Pansement",
+   "big": "LE\nPANSEMENT",
+   "voice_r": "C'est le pansement ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💊📅"
+   },
+   "short": "Pilulier",
+   "big": "LE\nPILULIER",
+   "voice_r": "C'est le pilulier !",
+   "voice_q": "Et celle-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥄🍯🤧"
+   },
+   "short": "Sirop",
+   "big": "LE SIROP\nPOUR LA TOUX",
+   "voice_r": "C'est le sirop pour la toux ! Bien joué !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💊💊💧"
+   },
+   "short": "Comprimés",
+   "big": "LES\nCOMPRIMÉS",
+   "voice_r": "Ce sont les comprimés !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "😷🦠"
+   },
+   "short": "Masque",
+   "big": "LE\nMASQUE",
+   "voice_r": "C'est le masque !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👁️💧"
+   },
+   "short": "Collyre",
+   "big": "LES GOUTTES\nPOUR LES YEUX",
+   "voice_r": "Ce sont les gouttes pour les yeux !",
+   "voice_q": "Le suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧴☀️🧒"
+   },
+   "short": "Crème",
+   "big": "LA\nCRÈME",
+   "voice_r": "C'est la crème !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🫁💨"
+   },
+   "short": "Inhalateur",
+   "big": "L'INHALA-\nTEUR",
+   "voice_r": "C'est l'inhalateur !",
+   "voice_q": "Et maintenant ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🤧📦"
+   },
+   "short": "Mouchoirs",
+   "big": "LES\nMOUCHOIRS",
+   "voice_r": "Ce sont les mouchoirs !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧼👐"
+   },
+   "short": "Gel",
+   "big": "LE GEL\nPOUR LES MAINS",
+   "voice_r": "C'est le gel pour les mains !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
