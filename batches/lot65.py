@@ -4,7 +4,7 @@ from authoring import qcm, vf, emo, txt
 qcm("pays_bas_qcm", "PAYS-BAS", "🇳🇱", ["🇳🇱", "🚲", "🌷", "🧀", "🧡"], "10 QUESTIONS\nSUR LES PAYS-BAS !",
     "Dix questions sur les Pays-Bas. Hup, c'est parti !", [
     ("🧡", "Quelle couleur portent les supporters néerlandais ?", ["L'orange", "Le vert", "Le violet", "Le marron"], 0, "Orange", "L'orange !", ""),
-    ("🧀", "Quel fromage néerlandais rond est souvent couvert de cire rouge ?", ["L'édam", "Le roquefort", "Le comté", "La feta"], 0, "Édam", "C'est l'édam !", ""),
+    ("🧀", "Quel fromage néerlandais rond est souvent couvert de cire rouge ?", ["L'édam", "Le roquefort", "Le comté", "La feta"], 0, "Édam", "C'est l'édame, le fromage hollandais !", ""),
     ("🌊", "Comment les Néerlandais protègent-ils leurs terres de la mer ?", ["Avec des digues", "Avec des murs de sable", "Avec des bateaux", "Avec des filets"], 0, "Digues", "Avec des digues !", ""),
     ("📉", "Quelle particularité a une grande partie des Pays-Bas ?", ["Elle est sous le niveau de la mer", "Elle est en haute montagne", "Elle est désertique", "Elle est volcanique"], 0, "Sous la mer", "Elle est sous le niveau de la mer !", ""),
     ("🧇", "Quelle fine gaufre fourrée au caramel vient des Pays-Bas ?", ["Le stroopwafel", "Le waffle de Liège", "La crêpe", "Le cookie"], 0, "Stroopwafel", "C'est le stroopwafel !", ""),
