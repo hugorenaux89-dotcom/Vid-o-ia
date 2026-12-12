@@ -1,0 +1,221 @@
+{
+ "title": "MÉDECINS",
+ "logo": "🩺",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🩺",
+   "🏥",
+   "💊",
+   "🦷",
+   "👁️"
+  ]
+ },
+ "accroche_screen": "10 SPÉCIALISTES\nDE LA SANTÉ !",
+ "accroche_voice": "Dix métiers de la santé. Qui soigne quoi ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👶",
+    "prompt": "Quel médecin soigne les enfants ?",
+    "options": [
+     "Le pédiatre",
+     "Le dentiste",
+     "Le cardiologue",
+     "Le chirurgien"
+    ],
+    "answer": 0
+   },
+   "short": "Pédiatre",
+   "big": "A. LE PÉDIATRE",
+   "voice_q": "Quel médecin soigne les enfants ?",
+   "voice_r": "Le pédiatre ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👁️",
+    "prompt": "Quel médecin soigne les yeux ?",
+    "options": [
+     "L'ophtalmologue",
+     "Le pédiatre",
+     "Le dermatologue",
+     "Le dentiste"
+    ],
+    "answer": 0
+   },
+   "short": "Ophtalmologue",
+   "big": "A. L'OPHTALMOLOGUE",
+   "voice_q": "Quel médecin soigne les yeux ?",
+   "voice_r": "L'ophtalmologue !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "❤️",
+    "prompt": "Quel médecin soigne le cœur ?",
+    "options": [
+     "Le cardiologue",
+     "Le dentiste",
+     "Le pédiatre",
+     "L'ophtalmologue"
+    ],
+    "answer": 0
+   },
+   "short": "Cardiologue",
+   "big": "A. LE CARDIOLOGUE",
+   "voice_q": "Quel médecin soigne le cœur ?",
+   "voice_r": "Le cardiologue ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧴",
+    "prompt": "Quel médecin soigne la peau ?",
+    "options": [
+     "Le dermatologue",
+     "Le cardiologue",
+     "Le kiné",
+     "Le radiologue"
+    ],
+    "answer": 0
+   },
+   "short": "Dermatologue",
+   "big": "A. LE DERMATOLOGUE",
+   "voice_q": "Quel médecin soigne la peau ?",
+   "voice_r": "Le dermatologue !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦴",
+    "prompt": "Quel spécialiste fait des radios pour voir les os ?",
+    "options": [
+     "Le radiologue",
+     "Le dentiste",
+     "Le pédiatre",
+     "Le pharmacien"
+    ],
+    "answer": 0
+   },
+   "short": "Radiologue",
+   "big": "A. LE RADIOLOGUE",
+   "voice_q": "Quel spécialiste fait des radios pour voir les os ?",
+   "voice_r": "Le radiologue !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔪",
+    "prompt": "Qui opère les patients au bloc opératoire ?",
+    "options": [
+     "Le chirurgien",
+     "Le pharmacien",
+     "Le secrétaire",
+     "Le kiné"
+    ],
+    "answer": 0
+   },
+   "short": "Chirurgien",
+   "big": "A. LE CHIRURGIEN",
+   "voice_q": "Qui opère les patients au bloc opératoire ?",
+   "voice_r": "Le chirurgien ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😴",
+    "prompt": "Qui endort le patient avant une opération ?",
+    "options": [
+     "L'anesthésiste",
+     "Le dentiste",
+     "Le pédiatre",
+     "L'infirmier"
+    ],
+    "answer": 0
+   },
+   "short": "Anesthésiste",
+   "big": "A. L'ANESTHÉSISTE",
+   "voice_q": "Qui endort le patient avant une opération ?",
+   "voice_r": "L'anesthésiste !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤱",
+    "prompt": "Qui aide les mamans à mettre leur bébé au monde ?",
+    "options": [
+     "La sage-femme",
+     "La pharmacienne",
+     "La dentiste",
+     "La radiologue"
+    ],
+    "answer": 0
+   },
+   "short": "Sage-femme",
+   "big": "A. LA SAGE-FEMME",
+   "voice_q": "Qui aide les mamans à mettre leur bébé au monde ?",
+   "voice_r": "La sage-femme !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💪",
+    "prompt": "Qui aide à rééduquer les muscles après une blessure ?",
+    "options": [
+     "Le kinésithérapeute",
+     "Le cardiologue",
+     "Le dentiste",
+     "Le dermatologue"
+    ],
+    "answer": 0
+   },
+   "short": "Kiné",
+   "big": "A. LE KINÉSITHÉRAPEUTE",
+   "voice_q": "Qui aide à rééduquer les muscles après une blessure ?",
+   "voice_r": "Le kinésithérapeute !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦷",
+    "prompt": "Quel spécialiste pose des appareils pour redresser les dents ?",
+    "options": [
+     "L'orthodontiste",
+     "Le podologue",
+     "L'ophtalmologue",
+     "Le cardiologue"
+    ],
+    "answer": 0
+   },
+   "short": "Orthodontiste",
+   "big": "A. L'ORTHODONTISTE",
+   "voice_q": "Quel spécialiste pose des appareils pour redresser les dents ?",
+   "voice_r": "L'orthodontiste !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

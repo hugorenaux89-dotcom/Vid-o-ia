@@ -1,0 +1,137 @@
+{
+ "title": "CAMPING",
+ "logo": "⛺",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "⛺",
+   "🔥",
+   "🌲",
+   "🔦",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "10 OBJETS\nDU CAMPING !",
+ "accroche_voice": "Dix objets du camping cachés dans les émojis. On part à l'aventure !",
+ "default_qtext": "QUEL\nOBJET ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⛺🌲"
+   },
+   "short": "Tente",
+   "big": "LA\nTENTE",
+   "voice_r": "C'est la tente ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛌🌙🏕️"
+   },
+   "short": "Sac de",
+   "big": "LE SAC DE\nCOUCHAGE",
+   "voice_r": "C'est le sac de couchage !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔦🧠"
+   },
+   "short": "Lampe frontale",
+   "big": "LA LAMPE\nFRONTALE",
+   "voice_r": "C'est la lampe frontale ! Bien joué !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔥🪵🌙"
+   },
+   "short": "Feu de camp",
+   "big": "LE FEU\nDE CAMP",
+   "voice_r": "C'est le feu de camp !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💧🎒"
+   },
+   "short": "Gourde",
+   "big": "LA\nGOURDE",
+   "voice_r": "C'est la gourde !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🗺️🧭"
+   },
+   "short": "Carte",
+   "big": "LA CARTE\nDE RANDO",
+   "voice_r": "C'est la carte de randonnée ! Bravo !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎒🥾"
+   },
+   "short": "Sac à dos",
+   "big": "LE SAC\nÀ DOS",
+   "voice_r": "C'est le sac à dos !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔥🍳⛺"
+   },
+   "short": "Réchaud",
+   "big": "LE\nRÉCHAUD",
+   "voice_r": "C'est le réchaud !",
+   "voice_q": "Allez !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦟🚫🧴"
+   },
+   "short": "Anti-moustique",
+   "big": "L'ANTI-\nMOUSTIQUE",
+   "voice_r": "C'est l'anti-moustique !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪑🔽"
+   },
+   "short": "Chaise pliante",
+   "big": "LA CHAISE\nPLIANTE",
+   "voice_r": "C'est la chaise pliante !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

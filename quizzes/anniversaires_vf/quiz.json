@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🎂",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎂",
+   "🎈",
+   "🎁",
+   "🕯️",
+   "🎉"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES ANNIVERSAIRES !",
+ "accroche_voice": "Vrai ou faux, spécial anniversaires. Souffle bien tes bougies !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🕯️",
+    "text": "On souffle les bougies en faisant un vœu.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On souffle les bougies en faisant un vœu.",
+   "voice_r": "Vrai ! Et il ne faut pas le dire, sinon il ne se réalise pas !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍜",
+    "text": "En Chine, on mange parfois de longues nouilles pour son anniversaire.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "En Chine, on mange parfois de longues nouilles pour son anniversaire.",
+   "voice_r": "Vrai ! Elles symbolisent une longue vie !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👂",
+    "text": "Au Canada et dans certains pays, on tire gentiment les oreilles le jour de l'anniversaire.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Au Canada et dans certains pays, on tire gentiment les oreilles le jour de l'anniversaire.",
+   "voice_r": "Vrai ! Une fois par année de vie !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📅",
+    "text": "Les personnes nées un vingt-neuf février fêtent leur vrai anniversaire tous les ans.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les personnes nées un vingt-neuf février fêtent leur vrai anniversaire tous les ans.",
+   "voice_r": "Faux ! Seulement tous les quatre ans, les années bissextiles !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎵",
+    "text": "La chanson « Joyeux anniversaire » vient d'une chanson américaine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La chanson « Joyeux anniversaire » vient d'une chanson américaine.",
+   "voice_r": "Vrai ! « Happy birthday to you » !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧈",
+    "text": "Au Canada atlantique, on beurre parfois le nez de celui qui fête son anniversaire.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Au Canada atlantique, on beurre parfois le nez de celui qui fête son anniversaire.",
+   "voice_r": "Vrai ! Pour lui porter chance !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇯🇵",
+    "text": "Au Japon, on fête spécialement les enfants de trois, cinq et sept ans.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Au Japon, on fête spécialement les enfants de trois, cinq et sept ans.",
+   "voice_r": "Vrai ! C'est la fête du Shichi-Go-San !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👶",
+    "text": "On fête son premier anniversaire le jour de sa naissance.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "On fête son premier anniversaire le jour de sa naissance.",
+   "voice_r": "Faux ! On le fête un an après !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎂",
+    "text": "Le mot « anniversaire » vient du latin et veut dire « qui revient chaque année ».",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le mot « anniversaire » vient du latin et veut dire « qui revient chaque année ».",
+   "voice_r": "Vrai ! Annus veut dire année !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👑",
+    "text": "Au Royaume-Uni, le roi a deux anniversaires officiels.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Au Royaume-Uni, le roi a deux anniversaires officiels.",
+   "voice_r": "Vrai ! Son vrai anniversaire et un anniversaire officiel en été !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

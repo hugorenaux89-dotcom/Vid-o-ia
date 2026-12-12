@@ -1,0 +1,221 @@
+{
+ "title": "SIGLES",
+ "logo": "🔠",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔠",
+   "🚆",
+   "🛸",
+   "🚲",
+   "📱"
+  ]
+ },
+ "accroche_screen": "10 SIGLES\nÀ DÉCODER !",
+ "accroche_voice": "Dix sigles de tous les jours. Que veulent dire ces lettres ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛸",
+    "prompt": "Que veut dire OVNI ?",
+    "options": [
+     "Objet volant non identifié",
+     "Oiseau volant non invité",
+     "Organe vivant naturel inconnu",
+     "Ordinateur volant numérique intelligent"
+    ],
+    "answer": 0
+   },
+   "short": "Objet volant",
+   "big": "A. OBJET VOLANT NON IDENTIFIÉ",
+   "voice_q": "Que veut dire OVNI ?",
+   "voice_r": "Objet volant non identifié ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚲",
+    "prompt": "Que veut dire VTT ?",
+    "options": [
+     "Vélo tout terrain",
+     "Voiture très tranquille",
+     "Vitesse tout temps",
+     "Vélo très technique"
+    ],
+    "answer": 0
+   },
+   "short": "Vélo tout",
+   "big": "A. VÉLO TOUT TERRAIN",
+   "voice_q": "Que veut dire VTT ?",
+   "voice_r": "Vélo tout terrain !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📚",
+    "prompt": "Que veut dire BD ?",
+    "options": [
+     "Bande dessinée",
+     "Bonne direction",
+     "Belle dictée",
+     "Bloc de dessin"
+    ],
+    "answer": 0
+   },
+   "short": "Bande dessinée",
+   "big": "A. BANDE DESSINÉE",
+   "voice_q": "Que veut dire BD ?",
+   "voice_r": "Bande dessinée ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧬",
+    "prompt": "Que veut dire ADN ?",
+    "options": [
+     "Acide désoxyribonucléique",
+     "Âge de naissance",
+     "Analyse du nez",
+     "Air de nuit"
+    ],
+    "answer": 0
+   },
+   "short": "Acide",
+   "big": "A. ACIDE DÉSOXYRIBONUCLÉIQUE",
+   "voice_q": "Que veut dire ADN ?",
+   "voice_r": "Acide désoxyribonucléique, ouf !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏅",
+    "prompt": "Que veulent dire les lettres JO ?",
+    "options": [
+     "Jeux olympiques",
+     "Jours ouverts",
+     "Jeunes orateurs",
+     "Joueurs officiels"
+    ],
+    "answer": 0
+   },
+   "short": "Jeux",
+   "big": "A. JEUX OLYMPIQUES",
+   "voice_q": "Que veulent dire les lettres JO ?",
+   "voice_r": "Jeux olympiques !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚆",
+    "prompt": "Que veut dire SNCF ?",
+    "options": [
+     "Société nationale des chemins de fer français",
+     "Service national des cars français",
+     "Syndicat national des conducteurs fous",
+     "Société navale des côtes françaises"
+    ],
+    "answer": 0
+   },
+   "short": "Chemins de fer",
+   "big": "A. SOCIÉTÉ NATIONALE DES CHEMINS DE FER FRANÇAIS",
+   "voice_q": "Que veut dire SNCF ?",
+   "voice_r": "Société nationale des chemins de fer français !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇺",
+    "prompt": "Que veut dire UE ?",
+    "options": [
+     "Union européenne",
+     "Univers étoilé",
+     "Usine électrique",
+     "Unité d'élèves"
+    ],
+    "answer": 0
+   },
+   "short": "Union",
+   "big": "A. UNION EUROPÉENNE",
+   "voice_q": "Que veut dire UE ?",
+   "voice_r": "Union européenne !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💼",
+    "prompt": "Que veut dire PDG ?",
+    "options": [
+     "Président-directeur général",
+     "Petit directeur gentil",
+     "Professeur des grandes écoles",
+     "Premier dirigeant de Gaule"
+    ],
+    "answer": 0
+   },
+   "short": "Président-dire",
+   "big": "A. PRÉSIDENT-DIRECTEUR GÉNÉRAL",
+   "voice_q": "Que veut dire PDG ?",
+   "voice_r": "Président-directeur général !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🆘",
+    "prompt": "Que veut dire le signal SOS, d'après la légende populaire en anglais ?",
+    "options": [
+     "Save our souls",
+     "Stop our ship",
+     "Send our soup",
+     "Sea or sky"
+    ],
+    "answer": 0
+   },
+   "short": "Save our souls",
+   "big": "A. SAVE OUR SOULS",
+   "voice_q": "Que veut dire le signal SOS, d'après la légende populaire en anglais ?",
+   "voice_r": "Save our souls, sauvez nos âmes !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏥",
+    "prompt": "Que veut dire CHU ?",
+    "options": [
+     "Centre hospitalier universitaire",
+     "Club des handballeurs unis",
+     "Centre d'habitation urbaine",
+     "Chemin hors d'usage"
+    ],
+    "answer": 0
+   },
+   "short": "Centre",
+   "big": "A. CENTRE HOSPITALIER UNIVERSITAIRE",
+   "voice_q": "Que veut dire CHU ?",
+   "voice_r": "Centre hospitalier universitaire !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
