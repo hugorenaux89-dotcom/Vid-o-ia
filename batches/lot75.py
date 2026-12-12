@@ -47,7 +47,7 @@ qcm("fleurs_qcm", "FLEURS", "🌷", ["🌷", "🌹", "🌼", "🌸", "💐"], "1
     "Dix questions sur les fleurs. Ça sent bon !", [
     ("💜", "Quelle fleur violette parfume les champs de Provence ?", ["La lavande", "La rose", "Le muguet", "La violette"], 0, "Lavande", "La lavande !", ""),
     ("🔴", "Quelle fleur rouge pousse souvent au bord des champs de blé ?", ["Le coquelicot", "La tulipe", "Le bleuet", "L'œillet"], 0, "Coquelicot", "Le coquelicot !", ""),
-    ("🏔️", "Quelle fleur blanche et duveteuse pousse en haute montagne ?", ["L'edelweiss", "La rose", "Le lys", "Le jasmin"], 0, "Edelweiss", "L'edelweiss !", ""),
+    ("🏔️", "Quelle fleur blanche et duveteuse pousse en haute montagne ?", ["L'edelweiss", "La rose", "Le lys", "Le jasmin"], 0, "Edelweiss", "C'est l'édelvaïsse, la fleur des montagnes !", ""),
     ("🌹", "Quelle fleur a des épines sur sa tige ?", ["La rose", "La tulipe", "La marguerite", "La pâquerette"], 0, "Rose", "La rose !", ""),
     ("💨", "Sur quelle fleur souffle-t-on pour envoler ses graines ?", ["Le pissenlit", "La rose", "Le muguet", "L'orchidée"], 0, "Pissenlit", "Le pissenlit !", ""),
     ("⚜️", "Quelle fleur est le symbole des rois de France ?", ["Le lys", "La rose", "Le coquelicot", "La tulipe"], 0, "Lys", "La fleur de lys !", ""),
