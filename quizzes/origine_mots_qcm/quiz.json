@@ -1,0 +1,221 @@
+{
+ "title": "ORIGINE DES MOTS",
+ "logo": "🌍",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌍",
+   "📖",
+   "🔤",
+   "🗺️",
+   "💬"
+  ]
+ },
+ "accroche_screen": "D'OÙ VIENNENT\nCES MOTS ?",
+ "accroche_voice": "Dix mots français venus d'ailleurs. Devine leur pays d'origine !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍫",
+    "prompt": "Le mot « chocolat » vient d'une langue de quel continent ?",
+    "options": [
+     "Amérique",
+     "Asie",
+     "Afrique",
+     "Océanie"
+    ],
+    "answer": 0
+   },
+   "short": "Amérique",
+   "big": "A. AMÉRIQUE",
+   "voice_q": "Le mot « chocolat » vient d'une langue de quel continent ?",
+   "voice_r": "D'Amérique, de la langue des Aztèques !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛏️",
+    "prompt": "Le mot « pyjama » vient de quelle région du monde ?",
+    "options": [
+     "L'Inde et la Perse",
+     "Le Japon",
+     "La Suède",
+     "Le Brésil"
+    ],
+    "answer": 0
+   },
+   "short": "Inde et Perse",
+   "big": "A. L'INDE ET LA PERSE",
+   "voice_q": "Le mot « pyjama » vient de quelle région du monde ?",
+   "voice_r": "De l'Inde et de la Perse !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤖",
+    "prompt": "Le mot « robot » a été inventé dans quelle langue ?",
+    "options": [
+     "Le tchèque",
+     "L'anglais",
+     "Le japonais",
+     "L'allemand"
+    ],
+    "answer": 0
+   },
+   "short": "Tchèque",
+   "big": "A. LE TCHÈQUE",
+   "voice_q": "Le mot « robot » a été inventé dans quelle langue ?",
+   "voice_r": "En tchèque, il veut dire travail !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍕",
+    "prompt": "Le mot « pizza » vient de quelle langue ?",
+    "options": [
+     "L'italien",
+     "L'espagnol",
+     "Le grec",
+     "L'anglais"
+    ],
+    "answer": 0
+   },
+   "short": "Italien",
+   "big": "A. L'ITALIEN",
+   "voice_q": "Le mot « pizza » vient de quelle langue ?",
+   "voice_r": "De l'italien !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦁",
+    "prompt": "Le mot « safari » vient de quelle langue d'Afrique ?",
+    "options": [
+     "Le swahili",
+     "Le zoulou",
+     "L'amharique",
+     "Le wolof"
+    ],
+    "answer": 0
+   },
+   "short": "Swahili",
+   "big": "A. LE SWAHILI",
+   "voice_q": "Le mot « safari » vient de quelle langue d'Afrique ?",
+   "voice_r": "Du swahili, il veut dire voyage !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍅",
+    "prompt": "Le mot « tomate » vient de la langue de quel peuple ?",
+    "options": [
+     "Les Aztèques",
+     "Les Gaulois",
+     "Les Grecs",
+     "Les Chinois"
+    ],
+    "answer": 0
+   },
+   "short": "Aztèques",
+   "big": "A. LES AZTÈQUES",
+   "voice_q": "Le mot « tomate » vient de la langue de quel peuple ?",
+   "voice_r": "Des Aztèques ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛷️",
+    "prompt": "Le mot « ski » vient de quelle langue ?",
+    "options": [
+     "Le norvégien",
+     "L'italien",
+     "Le russe",
+     "Le grec"
+    ],
+    "answer": 0
+   },
+   "short": "Norvégien",
+   "big": "A. LE NORVÉGIEN",
+   "voice_q": "Le mot « ski » vient de quelle langue ?",
+   "voice_r": "Du norvégien !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍊",
+    "prompt": "Le mot « orange » est venu jusqu'à nous en passant par quelle langue ?",
+    "options": [
+     "L'arabe",
+     "Le russe",
+     "Le latin",
+     "Le breton"
+    ],
+    "answer": 0
+   },
+   "short": "Arabe",
+   "big": "A. L'ARABE",
+   "voice_q": "Le mot « orange » est venu jusqu'à nous en passant par quelle langue ?",
+   "voice_r": "Par l'arabe, et avant le persan !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚽",
+    "prompt": "Le mot « football » vient de quelle langue ?",
+    "options": [
+     "L'anglais",
+     "Le français",
+     "L'italien",
+     "L'allemand"
+    ],
+    "answer": 0
+   },
+   "short": "Anglais",
+   "big": "A. L'ANGLAIS",
+   "voice_q": "Le mot « football » vient de quelle langue ?",
+   "voice_r": "De l'anglais, pied et ballon !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧮",
+    "prompt": "Le mot « algèbre » vient de quelle langue ?",
+    "options": [
+     "L'arabe",
+     "Le grec",
+     "Le latin",
+     "L'hébreu"
+    ],
+    "answer": 0
+   },
+   "short": "Arabe",
+   "big": "A. L'ARABE",
+   "voice_q": "Le mot « algèbre » vient de quelle langue ?",
+   "voice_r": "De l'arabe !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

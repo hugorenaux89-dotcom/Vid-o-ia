@@ -1,0 +1,137 @@
+{
+ "title": "COUTURE",
+ "logo": "🧵",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧵",
+   "🪡",
+   "✂️",
+   "🧶",
+   "👗"
+  ]
+ },
+ "accroche_screen": "10 OBJETS DE\nCOUTURE EN EMOJIS !",
+ "accroche_voice": "Dix objets de couture cachés dans les émojis. Tu as du fil ?",
+ "default_qtext": "QUEL\nOBJET ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪡🧵"
+   },
+   "short": "Aiguille",
+   "big": "L'AIGUILLE",
+   "voice_r": "C'est l'aiguille ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧵🌀"
+   },
+   "short": "Bobine",
+   "big": "LA BOBINE\nDE FIL",
+   "voice_r": "C'est la bobine de fil !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👆🛡️🪡"
+   },
+   "short": "Dé à coudre",
+   "big": "LE DÉ\nÀ COUDRE",
+   "voice_r": "C'est le dé à coudre ! Bien joué !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧶🥢"
+   },
+   "short": "Tricot",
+   "big": "LE\nTRICOT",
+   "voice_r": "C'est le tricot !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📏🌀"
+   },
+   "short": "Mètre ruban",
+   "big": "LE MÈTRE\nRUBAN",
+   "voice_r": "C'est le mètre ruban !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👕🔘"
+   },
+   "short": "Bouton",
+   "big": "LE\nBOUTON",
+   "voice_r": "C'est le bouton ! Bravo !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⚙️🧵👗"
+   },
+   "short": "Machine à",
+   "big": "LA MACHINE\nÀ COUDRE",
+   "voice_r": "C'est la machine à coudre !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📍📍🧷"
+   },
+   "short": "Épingles",
+   "big": "LES\nÉPINGLES",
+   "voice_r": "Ce sont les épingles !",
+   "voice_q": "Et maintenant ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👖⬆️⬇️"
+   },
+   "short": "Fermeture",
+   "big": "LA FERMETURE\nÉCLAIR",
+   "voice_r": "C'est la fermeture éclair !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧍👗🪡"
+   },
+   "short": "Mannequin",
+   "big": "LE\nMANNEQUIN",
+   "voice_r": "C'est le mannequin de couture !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

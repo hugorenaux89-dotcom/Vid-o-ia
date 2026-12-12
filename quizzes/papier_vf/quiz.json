@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "📄",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📄",
+   "✂️",
+   "📜",
+   "🌳",
+   "♻️"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLE PAPIER !",
+ "accroche_voice": "Vrai ou faux, spécial papier. Ne froisse pas ta réponse !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇳",
+    "text": "Le papier a été inventé en Chine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le papier a été inventé en Chine.",
+   "voice_r": "Vrai ! Il y a environ deux mille ans !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📜",
+    "text": "Les Égyptiens écrivaient sur du papyrus, fait avec une plante.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les Égyptiens écrivaient sur du papyrus, fait avec une plante.",
+   "voice_r": "Vrai ! Une plante des bords du Nil !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌳",
+    "text": "On fabrique la plupart du papier avec du bois.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On fabrique la plupart du papier avec du bois.",
+   "voice_r": "Vrai ! Avec la pâte de bois des arbres !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📃",
+    "text": "Il est impossible de plier une feuille de papier plus de cinq fois.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Il est impossible de plier une feuille de papier plus de cinq fois.",
+   "voice_r": "Faux ! C'est très dur, mais on a réussi à la plier douze fois !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "♻️",
+    "text": "Le papier peut être recyclé plusieurs fois.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le papier peut être recyclé plusieurs fois.",
+   "voice_r": "Vrai ! Environ cinq à sept fois !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📏",
+    "text": "Une feuille de papier ordinaire fait environ un dixième de millimètre d'épaisseur.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une feuille de papier ordinaire fait environ un dixième de millimètre d'épaisseur.",
+   "voice_r": "Vrai ! Il en faut dix pour faire un millimètre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💶",
+    "text": "Les billets en euros sont faits en papier de bois.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les billets en euros sont faits en papier de bois.",
+   "voice_r": "Faux ! Ils sont faits en coton !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐝",
+    "text": "Les guêpes fabriquent une sorte de papier pour leur nid.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les guêpes fabriquent une sorte de papier pour leur nid.",
+   "voice_r": "Vrai ! Elles mâchent du bois !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔥",
+    "text": "Le papier brûle à exactement zéro degré.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le papier brûle à exactement zéro degré.",
+   "voice_r": "Faux ! Il s'enflamme vers deux cent trente degrés !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📏",
+    "text": "Une feuille A4 est deux fois plus petite qu'une feuille A3.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une feuille A4 est deux fois plus petite qu'une feuille A3.",
+   "voice_r": "Vrai ! Plie une A3 en deux, et tu obtiens une A4 !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

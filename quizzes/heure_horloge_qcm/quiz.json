@@ -1,0 +1,221 @@
+{
+ "title": "L'HEURE",
+ "logo": "🕰️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🕰️",
+   "⏰",
+   "⌛",
+   "🌞",
+   "🌙"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR L'HEURE !",
+ "accroche_voice": "Dix questions sur l'heure et le temps qui passe. Tic tac, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕛",
+    "prompt": "Comment appelle-t-on douze heures de la nuit ?",
+    "options": [
+     "Minuit",
+     "Midi",
+     "L'aube",
+     "Le soir"
+    ],
+    "answer": 0
+   },
+   "short": "Minuit",
+   "big": "A. MINUIT",
+   "voice_q": "Comment appelle-t-on douze heures de la nuit ?",
+   "voice_r": "Minuit ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⏱️",
+    "prompt": "Combien y a-t-il de secondes dans une heure ?",
+    "options": [
+     "3 600",
+     "600",
+     "1 000",
+     "6 000"
+    ],
+    "answer": 0
+   },
+   "short": "3 600",
+   "big": "A. 3 600",
+   "voice_q": "Combien y a-t-il de secondes dans une heure ?",
+   "voice_r": "Trois mille six cents !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕰️",
+    "prompt": "Comment s'appelle la grande aiguille d'une horloge ?",
+    "options": [
+     "L'aiguille des minutes",
+     "L'aiguille des heures",
+     "L'aiguille des jours",
+     "L'aiguille des mois"
+    ],
+    "answer": 0
+   },
+   "short": "Minutes",
+   "big": "A. L'AIGUILLE DES MINUTES",
+   "voice_q": "Comment s'appelle la grande aiguille d'une horloge ?",
+   "voice_r": "L'aiguille des minutes ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏃",
+    "prompt": "Quel objet mesure précisément le temps d'une course ?",
+    "options": [
+     "Le chronomètre",
+     "Le baromètre",
+     "Le thermomètre",
+     "Le compas"
+    ],
+    "answer": 0
+   },
+   "short": "Chronomètre",
+   "big": "A. LE CHRONOMÈTRE",
+   "voice_q": "Quel objet mesure précisément le temps d'une course ?",
+   "voice_r": "Le chronomètre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💧",
+    "prompt": "Comment s'appelle une horloge à eau de l'Antiquité ?",
+    "options": [
+     "La clepsydre",
+     "Le sablier",
+     "La pendule",
+     "Le chronomètre"
+    ],
+    "answer": 0
+   },
+   "short": "Clepsydre",
+   "big": "A. LA CLEPSYDRE",
+   "voice_q": "Comment s'appelle une horloge à eau de l'Antiquité ?",
+   "voice_r": "La clepsydre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐦",
+    "prompt": "Quelle horloge fait sortir un petit oiseau ?",
+    "options": [
+     "Le coucou",
+     "Le réveil",
+     "La montre",
+     "Le carillon"
+    ],
+    "answer": 0
+   },
+   "short": "Coucou",
+   "big": "A. LE COUCOU",
+   "voice_q": "Quelle horloge fait sortir un petit oiseau ?",
+   "voice_r": "L'horloge à coucou ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕞",
+    "prompt": "Que veut dire « trois heures et quart » ?",
+    "options": [
+     "3 h 15",
+     "3 h 45",
+     "3 h 25",
+     "3 h 04"
+    ],
+    "answer": 0
+   },
+   "short": "3 h 15",
+   "big": "A. 3 H 15",
+   "voice_q": "Que veut dire « trois heures et quart » ?",
+   "voice_r": "Trois heures quinze !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌍",
+    "prompt": "Quand il est midi à Paris, quelle heure est-il environ à New York ?",
+    "options": [
+     "6 heures du matin",
+     "Midi",
+     "6 heures du soir",
+     "Minuit"
+    ],
+    "answer": 0
+   },
+   "short": "6 h du matin",
+   "big": "A. 6 HEURES DU MATIN",
+   "voice_q": "Quand il est midi à Paris, quelle heure est-il environ à New York ?",
+   "voice_r": "Six heures du matin !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⏰",
+    "prompt": "Que veut dire l'abréviation « a.m. » sur une montre anglaise ?",
+    "options": [
+     "Le matin",
+     "Le soir",
+     "Midi",
+     "La nuit"
+    ],
+    "answer": 0
+   },
+   "short": "Matin",
+   "big": "A. LE MATIN",
+   "voice_q": "Que veut dire l'abréviation « a.m. » sur une montre anglaise ?",
+   "voice_r": "Le matin, avant midi !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕒",
+    "prompt": "Combien de minutes dure un quart d'heure ?",
+    "options": [
+     "15",
+     "25",
+     "4",
+     "30"
+    ],
+    "answer": 0
+   },
+   "short": "15",
+   "big": "A. 15",
+   "voice_q": "Combien de minutes dure un quart d'heure ?",
+   "voice_r": "Quinze minutes !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
