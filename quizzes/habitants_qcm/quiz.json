@@ -1,0 +1,221 @@
+{
+ "title": "HABITANTS",
+ "logo": "🏘️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏘️",
+   "🗺️",
+   "🏙️",
+   "🇫🇷",
+   "👥"
+  ]
+ },
+ "accroche_screen": "COMMENT\nON LES APPELLE ?",
+ "accroche_voice": "Dix villes et pays, trouve le nom de leurs habitants. Pas si facile !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏙️",
+    "prompt": "Comment s'appellent les habitants de Marseille ?",
+    "options": [
+     "Les Marseillais",
+     "Les Marsiens",
+     "Les Marseillois",
+     "Les Marsois"
+    ],
+    "answer": 0
+   },
+   "short": "Marseillais",
+   "big": "A. LES MARSEILLAIS",
+   "voice_q": "Comment s'appellent les habitants de Marseille ?",
+   "voice_r": "Ce sont les Marseillais ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦁",
+    "prompt": "Comment s'appellent les habitants de Lyon ?",
+    "options": [
+     "Les Lyonnais",
+     "Les Lyonois",
+     "Les Lionceaux",
+     "Les Lyonnins"
+    ],
+    "answer": 0
+   },
+   "short": "Lyonnais",
+   "big": "A. LES LYONNAIS",
+   "voice_q": "Comment s'appellent les habitants de Lyon ?",
+   "voice_r": "Ce sont les Lyonnais !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍷",
+    "prompt": "Comment s'appellent les habitants de Bordeaux ?",
+    "options": [
+     "Les Bordelais",
+     "Les Bordiens",
+     "Les Bordois",
+     "Les Bordeautins"
+    ],
+    "answer": 0
+   },
+   "short": "Bordelais",
+   "big": "A. LES BORDELAIS",
+   "voice_q": "Comment s'appellent les habitants de Bordeaux ?",
+   "voice_r": "Ce sont les Bordelais ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌹",
+    "prompt": "Comment s'appellent les habitants de Toulouse ?",
+    "options": [
+     "Les Toulousains",
+     "Les Toulousiens",
+     "Les Toulois",
+     "Les Toulousais"
+    ],
+    "answer": 0
+   },
+   "short": "Toulousains",
+   "big": "A. LES TOULOUSAINS",
+   "voice_q": "Comment s'appellent les habitants de Toulouse ?",
+   "voice_r": "Ce sont les Toulousains !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏰",
+    "prompt": "Comment s'appellent les habitants de Saint-Étienne ?",
+    "options": [
+     "Les Stéphanois",
+     "Les Saint-Étiennois",
+     "Les Étiennais",
+     "Les Stéphaniens"
+    ],
+    "answer": 0
+   },
+   "short": "Stéphanois",
+   "big": "A. LES STÉPHANOIS",
+   "voice_q": "Comment s'appellent les habitants de Saint-Étienne ?",
+   "voice_r": "Ce sont les Stéphanois !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐘",
+    "prompt": "Comment s'appellent les habitants de Nantes ?",
+    "options": [
+     "Les Nantais",
+     "Les Nantois",
+     "Les Nantiens",
+     "Les Nanteurs"
+    ],
+    "answer": 0
+   },
+   "short": "Nantais",
+   "big": "A. LES NANTAIS",
+   "voice_q": "Comment s'appellent les habitants de Nantes ?",
+   "voice_r": "Ce sont les Nantais ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Comment s'appellent les habitants de Monaco ?",
+    "options": [
+     "Les Monégasques",
+     "Les Monacois",
+     "Les Monaciens",
+     "Les Monacains"
+    ],
+    "answer": 0
+   },
+   "short": "Monégasques",
+   "big": "A. LES MONÉGASQUES",
+   "voice_q": "Comment s'appellent les habitants de Monaco ?",
+   "voice_r": "Ce sont les Monégasques !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏔️",
+    "prompt": "Comment s'appellent les habitants de Chamonix ?",
+    "options": [
+     "Les Chamoniards",
+     "Les Chamoniens",
+     "Les Chamois",
+     "Les Chamonais"
+    ],
+    "answer": 0
+   },
+   "short": "Chamoniards",
+   "big": "A. LES CHAMONIARDS",
+   "voice_q": "Comment s'appellent les habitants de Chamonix ?",
+   "voice_r": "Ce sont les Chamoniards !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧀",
+    "prompt": "Comment s'appellent les habitants de Madagascar ?",
+    "options": [
+     "Les Malgaches",
+     "Les Madagascariens",
+     "Les Madécasses",
+     "Les Malgaçois"
+    ],
+    "answer": 0
+   },
+   "short": "Malgaches",
+   "big": "A. LES MALGACHES",
+   "voice_q": "Comment s'appellent les habitants de Madagascar ?",
+   "voice_r": "Ce sont les Malgaches !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌴",
+    "prompt": "Comment s'appellent les habitants de Chypre ?",
+    "options": [
+     "Les Chypriotes",
+     "Les Chypriens",
+     "Les Chyprois",
+     "Les Chypréens"
+    ],
+    "answer": 0
+   },
+   "short": "Chypriotes",
+   "big": "A. LES CHYPRIOTES",
+   "voice_q": "Comment s'appellent les habitants de Chypre ?",
+   "voice_r": "Ce sont les Chypriotes !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

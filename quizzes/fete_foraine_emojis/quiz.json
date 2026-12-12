@@ -1,0 +1,137 @@
+{
+ "title": "FÊTE FORAINE",
+ "logo": "🎡",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎡",
+   "🎢",
+   "🍭",
+   "🎠",
+   "🎯"
+  ]
+ },
+ "accroche_screen": "10 TRUCS DE LA\nFÊTE FORAINE !",
+ "accroche_voice": "Dix attractions et gourmandises de la fête foraine cachées dans les émojis. En piste !",
+ "default_qtext": "QUOI ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎡⭕🔝"
+   },
+   "short": "Grande roue",
+   "big": "LA GRANDE\nROUE",
+   "voice_r": "C'est la grande roue ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎢⬇️😱"
+   },
+   "short": "Montagnes",
+   "big": "LES MONTAGNES\nRUSSES",
+   "voice_r": "Ce sont les montagnes russes !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐴🎶🔄"
+   },
+   "short": "Manège",
+   "big": "LE MANÈGE",
+   "voice_r": "C'est le manège ! Bien joué !",
+   "voice_q": "Au suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍬☁️🩷"
+   },
+   "short": "Barbe à papa",
+   "big": "LA BARBE\nÀ PAPA",
+   "voice_r": "C'est la barbe à papa !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍎🍬🔴"
+   },
+   "short": "Pomme d'amour",
+   "big": "LA POMME\nD'AMOUR",
+   "voice_r": "C'est la pomme d'amour !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚗💥🚙"
+   },
+   "short": "Autos",
+   "big": "LES AUTOS\nTAMPONNEUSES",
+   "voice_r": "Ce sont les autos tamponneuses !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎯🔫🧸"
+   },
+   "short": "Stand de tir",
+   "big": "LE STAND\nDE TIR",
+   "voice_r": "C'est le stand de tir !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦆🎣💧"
+   },
+   "short": "Pêche aux",
+   "big": "LA PÊCHE\nAUX CANARDS",
+   "voice_r": "C'est la pêche aux canards !",
+   "voice_q": "Facile ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👻🏚️🚃"
+   },
+   "short": "Train fantôme",
+   "big": "LE TRAIN\nFANTÔME",
+   "voice_r": "C'est le train fantôme !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍩🥞🍫"
+   },
+   "short": "Gaufre",
+   "big": "LA GAUFRE",
+   "voice_r": "C'est la gaufre !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

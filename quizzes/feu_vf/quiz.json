@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🔥",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔥",
+   "🕯️",
+   "🧯",
+   "🌋",
+   "⭐"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLE FEU !",
+ "accroche_voice": "Vrai ou faux, spécial feu. Attention, ça chauffe !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔥",
+    "text": "Un feu a besoin d'oxygène pour brûler.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un feu a besoin d'oxygène pour brûler.",
+   "voice_r": "Vrai ! Sans oxygène, la flamme s'éteint !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🕯️",
+    "text": "La partie bleue d'une flamme est la plus chaude.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La partie bleue d'une flamme est la plus chaude.",
+   "voice_r": "Vrai ! Le bleu chauffe plus que le jaune !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🚀",
+    "text": "Sur la Lune, on peut allumer un feu de camp.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Sur la Lune, on peut allumer un feu de camp.",
+   "voice_r": "Faux ! Il n'y a pas d'oxygène dans l'air de la Lune !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧯",
+    "text": "On peut éteindre un feu d'huile avec de l'eau.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "On peut éteindre un feu d'huile avec de l'eau.",
+   "voice_r": "Faux ! Surtout pas, ça projette l'huile en feu !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦴",
+    "text": "Les humains maîtrisent le feu depuis des centaines de milliers d'années.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les humains maîtrisent le feu depuis des centaines de milliers d'années.",
+   "voice_r": "Vrai ! C'est une des plus vieilles découvertes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧊",
+    "text": "Il existe une glace qui peut brûler.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il existe une glace qui peut brûler.",
+   "voice_r": "Vrai ! Elle contient du gaz piégé à l'intérieur !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌲",
+    "text": "Certaines graines ont besoin du feu pour germer.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certaines graines ont besoin du feu pour germer.",
+   "voice_r": "Vrai ! Certains pins s'ouvrent seulement avec la chaleur !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🛰️",
+    "text": "Dans l'espace, une flamme forme une boule.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Dans l'espace, une flamme forme une boule.",
+   "voice_r": "Vrai ! Sans gravité, elle devient ronde et bleue !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪵",
+    "text": "Le bois mouillé brûle mieux que le bois sec.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le bois mouillé brûle mieux que le bois sec.",
+   "voice_r": "Faux ! Le bois sec brûle bien mieux !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐉",
+    "text": "Le bombardier est un insecte qui projette un liquide brûlant.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le bombardier est un insecte qui projette un liquide brûlant.",
+   "voice_r": "Vrai ! Il peut dépasser cent degrés !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

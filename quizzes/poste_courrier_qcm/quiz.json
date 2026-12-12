@@ -1,0 +1,221 @@
+{
+ "title": "LA POSTE",
+ "logo": "✉️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "✉️",
+   "📮",
+   "📦",
+   "🏤",
+   "📬"
+  ]
+ },
+ "accroche_screen": "QUE SAIS-TU\nDU COURRIER ?",
+ "accroche_voice": "Dix questions sur les lettres et le courrier. Timbre-toi bien !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📮",
+    "prompt": "De quelle couleur sont les boîtes aux lettres en France ?",
+    "options": [
+     "Jaunes",
+     "Rouges",
+     "Bleues",
+     "Vertes"
+    ],
+    "answer": 0
+   },
+   "short": "Jaunes",
+   "big": "A. JAUNES",
+   "voice_q": "De quelle couleur sont les boîtes aux lettres en France ?",
+   "voice_r": "Elles sont jaunes ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "De quelle couleur sont les boîtes aux lettres au Royaume-Uni ?",
+    "options": [
+     "Rouges",
+     "Jaunes",
+     "Noires",
+     "Bleues"
+    ],
+    "answer": 0
+   },
+   "short": "Rouges",
+   "big": "A. ROUGES",
+   "voice_q": "De quelle couleur sont les boîtes aux lettres au Royaume-Uni ?",
+   "voice_r": "Elles sont rouges !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👑",
+    "prompt": "Qui figurait sur le premier timbre du monde ?",
+    "options": [
+     "La reine Victoria",
+     "Napoléon",
+     "Louis XIV",
+     "George Washington"
+    ],
+    "answer": 0
+   },
+   "short": "Reine Victoria",
+   "big": "A. LA REINE VICTORIA",
+   "voice_q": "Qui figurait sur le premier timbre du monde ?",
+   "voice_r": "C'est la reine Victoria, en 1840 !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔢",
+    "prompt": "Combien de chiffres compte un code postal français ?",
+    "options": [
+     "5",
+     "4",
+     "6",
+     "3"
+    ],
+    "answer": 0
+   },
+   "short": "5",
+   "big": "A. 5",
+   "voice_q": "Combien de chiffres compte un code postal français ?",
+   "voice_r": "Il en compte cinq !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🖼️",
+    "prompt": "Dans quel pays la carte postale a-t-elle été inventée ?",
+    "options": [
+     "L'Autriche",
+     "La France",
+     "Les États-Unis",
+     "Le Japon"
+    ],
+    "answer": 0
+   },
+   "short": "Autriche",
+   "big": "A. L'AUTRICHE",
+   "voice_q": "Dans quel pays la carte postale a-t-elle été inventée ?",
+   "voice_r": "C'est en Autriche, en 1869 !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐎",
+    "prompt": "Comment s'appelait le service de courrier à cheval de l'Ouest américain ?",
+    "options": [
+     "Le Pony Express",
+     "Le Horse Mail",
+     "Le Cheval Rapide",
+     "Le Galop Post"
+    ],
+    "answer": 0
+   },
+   "short": "Pony Express",
+   "big": "A. LE PONY EXPRESS",
+   "voice_q": "Comment s'appelait le service de courrier à cheval de l'Ouest américain ?",
+   "voice_r": "C'est le Pony Express ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎅",
+    "prompt": "À quelle adresse les enfants écrivent-ils au père Noël en France ?",
+    "options": [
+     "Au pôle Nord",
+     "À Paris",
+     "Au Groenland",
+     "À la mairie"
+    ],
+    "answer": 0
+   },
+   "short": "Pôle Nord",
+   "big": "A. AU PÔLE NORD",
+   "voice_q": "À quelle adresse les enfants écrivent-ils au père Noël en France ?",
+   "voice_r": "Au pôle Nord, et ils reçoivent une réponse !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✍️",
+    "prompt": "Comment appelle-t-on quelqu'un qui collectionne les timbres ?",
+    "options": [
+     "Un philatéliste",
+     "Un numismate",
+     "Un cartophile",
+     "Un bibliophile"
+    ],
+    "answer": 0
+   },
+   "short": "Philatéliste",
+   "big": "A. UN PHILATÉLISTE",
+   "voice_q": "Comment appelle-t-on quelqu'un qui collectionne les timbres ?",
+   "voice_r": "C'est un philatéliste !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📨",
+    "prompt": "Que signifie « PS » à la fin d'une lettre ?",
+    "options": [
+     "Post-scriptum",
+     "Par sécurité",
+     "Petit souvenir",
+     "Pour suivre"
+    ],
+    "answer": 0
+   },
+   "short": "Post-scriptum",
+   "big": "A. POST-SCRIPTUM",
+   "voice_q": "Que signifie « PS » à la fin d'une lettre ?",
+   "voice_r": "C'est post-scriptum, écrit après !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍾",
+    "prompt": "Comment appelle-t-on un message jeté à la mer ?",
+    "options": [
+     "Une bouteille à la mer",
+     "Un colis flottant",
+     "Une lettre marine",
+     "Un pli d'eau"
+    ],
+    "answer": 0
+   },
+   "short": "Bouteille à la",
+   "big": "A. UNE BOUTEILLE À LA MER",
+   "voice_q": "Comment appelle-t-on un message jeté à la mer ?",
+   "voice_r": "C'est une bouteille à la mer !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
