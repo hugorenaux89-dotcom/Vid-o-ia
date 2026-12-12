@@ -297,7 +297,9 @@ def fabrique(chemin_script, dossier_sortie="videos"):
             place(sfx, po, a)
         if s["sc"].get("chapitre") == "Correction" or s["sc"]["ecran"][0].startswith("Correction"):
             place(sfx, di, s["debut"] + 0.1)
-    mix = piste_voix + sfx + MUSIQUE * musique(len(piste_voix) / SR)
+    mus = musique(len(piste_voix) / SR)
+    mus = np.pad(mus, (0, max(0, len(piste_voix) - len(mus))))[:len(piste_voix)]
+    mix = piste_voix + sfx + MUSIQUE * mus
     mix = mix / max(1.0, np.abs(mix).max() / 0.95)
     wav = f"{tmp}/mix.wav"
     with wave.open(wav, "wb") as w:
