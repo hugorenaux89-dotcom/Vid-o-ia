@@ -1,0 +1,221 @@
+{
+ "title": "ÉPICES",
+ "logo": "🌶️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌶️",
+   "🧄",
+   "🫚",
+   "🧂",
+   "🍛"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nPLEINES D'ÉPICES !",
+ "accroche_voice": "Dix questions sur les épices. Attention, ça pique !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🟡",
+    "prompt": "Quelle épice jaune donne sa couleur au curry ?",
+    "options": [
+     "Le curcuma",
+     "Le poivre",
+     "La cannelle",
+     "Le clou de girofle"
+    ],
+    "answer": 0
+   },
+   "short": "Curcuma",
+   "big": "A. LE CURCUMA",
+   "voice_q": "Quelle épice jaune donne sa couleur au curry ?",
+   "voice_r": "Le curcuma ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🫚",
+    "prompt": "Quelle racine piquante est souvent servie avec les sushis ?",
+    "options": [
+     "Le gingembre",
+     "La carotte",
+     "Le radis",
+     "Le navet"
+    ],
+    "answer": 0
+   },
+   "short": "Gingembre",
+   "big": "A. LE GINGEMBRE",
+   "voice_q": "Quelle racine piquante est souvent servie avec les sushis ?",
+   "voice_r": "Le gingembre !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪵",
+    "prompt": "Quelle épice est en fait l'écorce d'un arbre ?",
+    "options": [
+     "La cannelle",
+     "Le poivre",
+     "Le cumin",
+     "Le sel"
+    ],
+    "answer": 0
+   },
+   "short": "Cannelle",
+   "big": "A. LA CANNELLE",
+   "voice_q": "Quelle épice est en fait l'écorce d'un arbre ?",
+   "voice_r": "La cannelle ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚫",
+    "prompt": "De quelle couleur sont les grains de poivre les plus courants ?",
+    "options": [
+     "Noirs",
+     "Bleus",
+     "Violets",
+     "Orange"
+    ],
+    "answer": 0
+   },
+   "short": "Noirs",
+   "big": "A. NOIRS",
+   "voice_q": "De quelle couleur sont les grains de poivre les plus courants ?",
+   "voice_r": "Noirs !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌸",
+    "prompt": "Quelle épice très chère vient d'une fleur, le crocus ?",
+    "options": [
+     "Le safran",
+     "La muscade",
+     "Le paprika",
+     "L'anis"
+    ],
+    "answer": 0
+   },
+   "short": "Safran",
+   "big": "A. LE SAFRAN",
+   "voice_q": "Quelle épice très chère vient d'une fleur, le crocus ?",
+   "voice_r": "Le safran !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⭐",
+    "prompt": "Quelle épice a la forme d'une étoile ?",
+    "options": [
+     "La badiane",
+     "Le cumin",
+     "Le gingembre",
+     "La moutarde"
+    ],
+    "answer": 0
+   },
+   "short": "Badiane",
+   "big": "A. LA BADIANE",
+   "voice_q": "Quelle épice a la forme d'une étoile ?",
+   "voice_r": "La badiane, l'anis étoilé ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔨",
+    "prompt": "Quelle épice ressemble à un petit clou ?",
+    "options": [
+     "Le clou de girofle",
+     "La muscade",
+     "Le safran",
+     "La cannelle"
+    ],
+    "answer": 0
+   },
+   "short": "Clou de",
+   "big": "A. LE CLOU DE GIROFLE",
+   "voice_q": "Quelle épice ressemble à un petit clou ?",
+   "voice_r": "Le clou de girofle !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥔",
+    "prompt": "Quelle noix râpée parfume souvent la purée ?",
+    "options": [
+     "La muscade",
+     "La noix de coco",
+     "La noisette",
+     "L'amande"
+    ],
+    "answer": 0
+   },
+   "short": "Muscade",
+   "big": "A. LA MUSCADE",
+   "voice_q": "Quelle noix râpée parfume souvent la purée ?",
+   "voice_r": "La noix de muscade !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌶️",
+    "prompt": "De quelle région vient le célèbre piment d'Espelette ?",
+    "options": [
+     "Le Pays basque",
+     "La Bretagne",
+     "L'Alsace",
+     "La Normandie"
+    ],
+    "answer": 0
+   },
+   "short": "Pays basque",
+   "big": "A. LE PAYS BASQUE",
+   "voice_q": "De quelle région vient le célèbre piment d'Espelette ?",
+   "voice_r": "Du Pays basque !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛵",
+    "prompt": "Pourquoi les grands explorateurs cherchaient-ils la route des Indes ?",
+    "options": [
+     "Pour les épices",
+     "Pour la neige",
+     "Pour le fromage",
+     "Pour le vin"
+    ],
+    "answer": 0
+   },
+   "short": "Les épices",
+   "big": "A. POUR LES ÉPICES",
+   "voice_q": "Pourquoi les grands explorateurs cherchaient-ils la route des Indes ?",
+   "voice_r": "Pour les épices, qui valaient très cher !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🦣",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦣",
+   "🔥",
+   "🪨",
+   "🏹",
+   "🖐️"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLA PRÉHISTOIRE !",
+ "accroche_voice": "Vrai ou faux, spécial préhistoire. On remonte le temps !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦖",
+    "text": "Les hommes préhistoriques chassaient les dinosaures.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les hommes préhistoriques chassaient les dinosaures.",
+   "voice_r": "Faux ! Les dinosaures avaient disparu bien avant !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🖐️",
+    "text": "La grotte de Lascaux est célèbre pour ses peintures d'animaux.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La grotte de Lascaux est célèbre pour ses peintures d'animaux.",
+   "voice_r": "Vrai ! Des chevaux, des taureaux, des cerfs !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪨",
+    "text": "Le silex servait à fabriquer des outils tranchants.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le silex servait à fabriquer des outils tranchants.",
+   "voice_r": "Vrai ! On le taillait pour faire des lames !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔥",
+    "text": "Les hommes préhistoriques savaient faire du feu.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les hommes préhistoriques savaient faire du feu.",
+   "voice_r": "Vrai ! Avec du silex ou en frottant du bois !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏠",
+    "text": "Tous les hommes préhistoriques vivaient dans des grottes.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Tous les hommes préhistoriques vivaient dans des grottes.",
+   "voice_r": "Faux ! Beaucoup vivaient dans des huttes ou des tentes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐕",
+    "text": "Le chien a été le premier animal domestiqué.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le chien a été le premier animal domestiqué.",
+   "voice_r": "Vrai ! Il y a plus de quinze mille ans !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌾",
+    "text": "L'agriculture est apparue à la fin de la préhistoire.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'agriculture est apparue à la fin de la préhistoire.",
+   "voice_r": "Vrai ! Au néolithique, il y a environ dix mille ans !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎣",
+    "text": "Les hommes préhistoriques pêchaient avec des harpons en os.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les hommes préhistoriques pêchaient avec des harpons en os.",
+   "voice_r": "Vrai ! Taillés dans des bois de rennes !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📝",
+    "text": "Les hommes préhistoriques écrivaient des livres.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les hommes préhistoriques écrivaient des livres.",
+   "voice_r": "Faux ! L'écriture marque justement la fin de la préhistoire !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧥",
+    "text": "Ils fabriquaient des vêtements avec des peaux de bêtes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Ils fabriquaient des vêtements avec des peaux de bêtes.",
+   "voice_r": "Vrai ! Cousues avec des aiguilles en os !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

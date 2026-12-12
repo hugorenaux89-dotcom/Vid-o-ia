@@ -1,0 +1,221 @@
+{
+ "title": "MÉTIERS D'AUTREFOIS",
+ "logo": "🕯️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🕯️",
+   "⚒️",
+   "🐴",
+   "🧺",
+   "🏚️"
+  ]
+ },
+ "accroche_screen": "10 MÉTIERS\nD'AUTREFOIS !",
+ "accroche_voice": "Dix métiers d'autrefois. Retour au temps de nos arrière-grands-parents !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔥",
+    "prompt": "Qui travaillait le fer chaud avec un marteau et une enclume ?",
+    "options": [
+     "Le forgeron",
+     "Le boulanger",
+     "Le meunier",
+     "Le potier"
+    ],
+    "answer": 0
+   },
+   "short": "Forgeron",
+   "big": "A. LE FORGERON",
+   "voice_q": "Qui travaillait le fer chaud avec un marteau et une enclume ?",
+   "voice_r": "Le forgeron ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌾",
+    "prompt": "Qui transformait le blé en farine dans un moulin ?",
+    "options": [
+     "Le meunier",
+     "Le berger",
+     "Le tailleur",
+     "Le pêcheur"
+    ],
+    "answer": 0
+   },
+   "short": "Meunier",
+   "big": "A. LE MEUNIER",
+   "voice_q": "Qui transformait le blé en farine dans un moulin ?",
+   "voice_r": "Le meunier !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧺",
+    "prompt": "Comment s'appelait la femme qui lavait le linge à la rivière ?",
+    "options": [
+     "La lavandière",
+     "La couturière",
+     "La fermière",
+     "La dentellière"
+    ],
+    "answer": 0
+   },
+   "short": "Lavandière",
+   "big": "A. LA LAVANDIÈRE",
+   "voice_q": "Comment s'appelait la femme qui lavait le linge à la rivière ?",
+   "voice_r": "La lavandière ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏮",
+    "prompt": "Qui allumait les lampes des rues chaque soir ?",
+    "options": [
+     "L'allumeur de réverbères",
+     "Le pompier",
+     "Le facteur",
+     "Le veilleur"
+    ],
+    "answer": 0
+   },
+   "short": "Allumeur",
+   "big": "A. L'ALLUMEUR DE RÉVERBÈRES",
+   "voice_q": "Qui allumait les lampes des rues chaque soir ?",
+   "voice_r": "L'allumeur de réverbères !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏠",
+    "prompt": "Qui grimpait sur les toits pour nettoyer les cheminées ?",
+    "options": [
+     "Le ramoneur",
+     "Le couvreur",
+     "Le maçon",
+     "Le vitrier"
+    ],
+    "answer": 0
+   },
+   "short": "Ramoneur",
+   "big": "A. LE RAMONEUR",
+   "voice_q": "Qui grimpait sur les toits pour nettoyer les cheminées ?",
+   "voice_r": "Le ramoneur !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛢️",
+    "prompt": "Qui fabriquait des tonneaux en bois ?",
+    "options": [
+     "Le tonnelier",
+     "Le menuisier",
+     "Le charpentier",
+     "Le bûcheron"
+    ],
+    "answer": 0
+   },
+   "short": "Tonnelier",
+   "big": "A. LE TONNELIER",
+   "voice_q": "Qui fabriquait des tonneaux en bois ?",
+   "voice_r": "Le tonnelier ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔪",
+    "prompt": "Qui passait dans les rues pour aiguiser les couteaux ?",
+    "options": [
+     "Le rémouleur",
+     "Le boucher",
+     "Le forgeron",
+     "Le coutelier"
+    ],
+    "answer": 0
+   },
+   "short": "Rémouleur",
+   "big": "A. LE RÉMOULEUR",
+   "voice_q": "Qui passait dans les rues pour aiguiser les couteaux ?",
+   "voice_r": "Le rémouleur !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👞",
+    "prompt": "Qui fabriquait des chaussures en bois ?",
+    "options": [
+     "Le sabotier",
+     "Le cordonnier",
+     "Le tailleur",
+     "Le menuisier"
+    ],
+    "answer": 0
+   },
+   "short": "Sabotier",
+   "big": "A. LE SABOTIER",
+   "voice_q": "Qui fabriquait des chaussures en bois ?",
+   "voice_r": "Le sabotier !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📢",
+    "prompt": "Qui annonçait les nouvelles en criant sur la place du village ?",
+    "options": [
+     "Le crieur public",
+     "Le maire",
+     "Le curé",
+     "Le maître d'école"
+    ],
+    "answer": 0
+   },
+   "short": "Crieur public",
+   "big": "A. LE CRIEUR PUBLIC",
+   "voice_q": "Qui annonçait les nouvelles en criant sur la place du village ?",
+   "voice_r": "Le crieur public !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛞",
+    "prompt": "Qui fabriquait les roues et les charrettes ?",
+    "options": [
+     "Le charron",
+     "Le cocher",
+     "Le forgeron",
+     "Le meunier"
+    ],
+    "answer": 0
+   },
+   "short": "Charron",
+   "big": "A. LE CHARRON",
+   "voice_q": "Qui fabriquait les roues et les charrettes ?",
+   "voice_r": "Le charron !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

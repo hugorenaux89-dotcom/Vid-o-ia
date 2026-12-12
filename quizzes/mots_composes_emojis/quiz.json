@@ -1,0 +1,137 @@
+{
+ "title": "MOTS COMPOSÉS",
+ "logo": "🧩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧩",
+   "🔤",
+   "➕",
+   "💡",
+   "✏️"
+  ]
+ },
+ "accroche_screen": "10 MOTS COMPOSÉS\nEN EMOJIS !",
+ "accroche_voice": "Dix mots composés cachés dans les émojis. Assemble les morceaux !",
+ "default_qtext": "QUEL\nMOT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥬🌸"
+   },
+   "short": "Chou-fleur",
+   "big": "LE CHOU-\nFLEUR",
+   "voice_r": "C'est le chou-fleur ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚪💶"
+   },
+   "short": "Porte-monnaie",
+   "big": "LE PORTE-\nMONNAIE",
+   "voice_r": "C'est le porte-monnaie !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⚪❄️"
+   },
+   "short": "Boule de neige",
+   "big": "LA BOULE\nDE NEIGE",
+   "voice_r": "C'est la boule de neige ! Bien joué !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💂👗"
+   },
+   "short": "Garde-robe",
+   "big": "LA GARDE-\nROBE",
+   "voice_r": "C'est la garde-robe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍎🌍"
+   },
+   "short": "Pomme de terre",
+   "big": "LA POMME\nDE TERRE",
+   "voice_r": "C'est la pomme de terre !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌹⬇️👄"
+   },
+   "short": "Bouche-à-oreil",
+   "big": "LE BOUCHE-\nÀ-OREILLE",
+   "voice_r": "C'est le bouche-à-oreille ! Bravo !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔴🐦"
+   },
+   "short": "Rouge-gorge",
+   "big": "LE ROUGE-\nGORGE",
+   "voice_r": "C'est le rouge-gorge !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏭🏙️☁️"
+   },
+   "short": "Gratte-ciel",
+   "big": "LE GRATTE-\nCIEL",
+   "voice_r": "C'est le gratte-ciel !",
+   "voice_q": "Allez !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐞🙏"
+   },
+   "short": "Bête à bon",
+   "big": "LA BÊTE À\nBON DIEU",
+   "voice_r": "C'est la bête à bon Dieu, la coccinelle !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚗🛡️💨"
+   },
+   "short": "Pare-brise",
+   "big": "LE PARE-\nBRISE",
+   "voice_r": "C'est le pare-brise !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
