@@ -1,0 +1,221 @@
+{
+ "title": "PÉROU",
+ "logo": "🇵🇪",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇵🇪",
+   "🦙",
+   "⛰️",
+   "🌽",
+   "🦅"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LE PÉROU !",
+ "accroche_voice": "Dix questions sur le Pérou. Vamos, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👑",
+    "prompt": "Quel grand peuple a bâti un empire dans les montagnes du Pérou ?",
+    "options": [
+     "Les Incas",
+     "Les Romains",
+     "Les Vikings",
+     "Les Celtes"
+    ],
+    "answer": 0
+   },
+   "short": "Incas",
+   "big": "A. LES INCAS",
+   "voice_q": "Quel grand peuple a bâti un empire dans les montagnes du Pérou ?",
+   "voice_r": "Les Incas ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦅",
+    "prompt": "Quel immense oiseau planeur vit dans les montagnes péruviennes ?",
+    "options": [
+     "Le condor des Andes",
+     "L'autruche",
+     "Le flamant rose",
+     "Le pingouin"
+    ],
+    "answer": 0
+   },
+   "short": "Condor",
+   "big": "A. LE CONDOR DES ANDES",
+   "voice_q": "Quel immense oiseau planeur vit dans les montagnes péruviennes ?",
+   "voice_r": "Le condor des Andes !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛸",
+    "prompt": "Comment s'appellent les géants dessins tracés dans le désert, visibles du ciel ?",
+    "options": [
+     "Les lignes de Nazca",
+     "Les cercles de culture",
+     "Les pyramides",
+     "Les menhirs"
+    ],
+    "answer": 0
+   },
+   "short": "Nazca",
+   "big": "A. LES LIGNES DE NAZCA",
+   "voice_q": "Comment s'appellent les géants dessins tracés dans le désert, visibles du ciel ?",
+   "voice_r": "Les lignes de Nazca ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💰",
+    "prompt": "Comment s'appelle la monnaie du Pérou ?",
+    "options": [
+     "Le sol",
+     "Le peso",
+     "Le réal",
+     "L'euro"
+    ],
+    "answer": 0
+   },
+   "short": "Sol",
+   "big": "A. LE SOL",
+   "voice_q": "Comment s'appelle la monnaie du Pérou ?",
+   "voice_r": "Le sol, comme le soleil en espagnol !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐑",
+    "prompt": "Quel cousin du lama au pelage très doux vit au Pérou ?",
+    "options": [
+     "L'alpaga",
+     "Le mouton",
+     "La chèvre",
+     "Le yak"
+    ],
+    "answer": 0
+   },
+   "short": "Alpaga",
+   "big": "A. L'ALPAGA",
+   "voice_q": "Quel cousin du lama au pelage très doux vit au Pérou ?",
+   "voice_r": "L'alpaga !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌽",
+    "prompt": "Avec quel maïs de couleur prépare-t-on la boisson chicha morada ?",
+    "options": [
+     "Le maïs violet",
+     "Le maïs bleu",
+     "Le maïs rouge",
+     "Le maïs blanc"
+    ],
+    "answer": 0
+   },
+   "short": "Maïs violet",
+   "big": "A. LE MAÏS VIOLET",
+   "voice_q": "Avec quel maïs de couleur prépare-t-on la boisson chicha morada ?",
+   "voice_r": "Le maïs violet ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥔",
+    "prompt": "Quel légume très courant vient à l'origine des Andes du Pérou ?",
+    "options": [
+     "La pomme de terre",
+     "La carotte",
+     "Le chou",
+     "Le poireau"
+    ],
+    "answer": 0
+   },
+   "short": "Pomme de terre",
+   "big": "A. LA POMME DE TERRE",
+   "voice_q": "Quel légume très courant vient à l'origine des Andes du Pérou ?",
+   "voice_r": "La pomme de terre !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☀️",
+    "prompt": "Quel dieu les Incas vénéraient-ils le plus ?",
+    "options": [
+     "Le Soleil",
+     "La Lune",
+     "La mer",
+     "Le vent"
+    ],
+    "answer": 0
+   },
+   "short": "Soleil",
+   "big": "A. LE SOLEIL",
+   "voice_q": "Quel dieu les Incas vénéraient-ils le plus ?",
+   "voice_r": "Le dieu Soleil, Inti !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗣️",
+    "prompt": "Quelle langue est la plus parlée au Pérou ?",
+    "options": [
+     "L'espagnol",
+     "Le portugais",
+     "L'anglais",
+     "Le français"
+    ],
+    "answer": 0
+   },
+   "short": "Espagnol",
+   "big": "A. L'ESPAGNOL",
+   "voice_q": "Quelle langue est la plus parlée au Pérou ?",
+   "voice_r": "L'espagnol !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏙️",
+    "prompt": "Quelle ancienne capitale des Incas se trouve dans les montagnes ?",
+    "options": [
+     "Cuzco",
+     "Lima",
+     "Quito",
+     "Bogota"
+    ],
+    "answer": 0
+   },
+   "short": "Cuzco",
+   "big": "A. CUZCO",
+   "voice_q": "Quelle ancienne capitale des Incas se trouve dans les montagnes ?",
+   "voice_r": "C'est Cuzco !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

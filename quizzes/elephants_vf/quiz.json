@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐘",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐘",
+   "🌍",
+   "💧",
+   "🌿",
+   "🥜"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES ÉLÉPHANTS !",
+ "accroche_voice": "Vrai ou faux, spécial éléphants. Ils n'oublient jamais !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧠",
+    "text": "Les éléphants ont une excellente mémoire.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les éléphants ont une excellente mémoire.",
+   "voice_r": "Vrai ! Ils se souviennent des points d'eau pendant des années !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🚿",
+    "text": "L'éléphant peut se doucher avec sa trompe.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'éléphant peut se doucher avec sa trompe.",
+   "voice_r": "Vrai ! Il aspire l'eau et s'arrose !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👂",
+    "text": "Les grandes oreilles de l'éléphant d'Afrique l'aident à se rafraîchir.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les grandes oreilles de l'éléphant d'Afrique l'aident à se rafraîchir.",
+   "voice_r": "Vrai ! Il les agite comme des éventails !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥜",
+    "text": "Les éléphants adorent les cacahuètes dans la nature.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les éléphants adorent les cacahuètes dans la nature.",
+   "voice_r": "Faux ! Dans la nature, ils mangent herbes, feuilles et écorces !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⏰",
+    "text": "Un bébé éléphant reste près de deux ans dans le ventre de sa mère.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un bébé éléphant reste près de deux ans dans le ventre de sa mère.",
+   "voice_r": "Vrai ! C'est la plus longue grossesse des mammifères !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😢",
+    "text": "Les éléphants semblent pleurer leurs morts.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les éléphants semblent pleurer leurs morts.",
+   "voice_r": "Vrai ! Ils restent près d'eux et les touchent avec leur trompe !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👣",
+    "text": "Les éléphants entendent avec leurs pieds.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les éléphants entendent avec leurs pieds.",
+   "voice_r": "Vrai ! Ils sentent les vibrations du sol !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌏",
+    "text": "L'éléphant d'Asie a de plus grandes oreilles que celui d'Afrique.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "L'éléphant d'Asie a de plus grandes oreilles que celui d'Afrique.",
+   "voice_r": "Faux ! C'est l'inverse : l'africain a les plus grandes !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍽️",
+    "text": "Un éléphant mange plus de cent kilos de nourriture par jour.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un éléphant mange plus de cent kilos de nourriture par jour.",
+   "voice_r": "Vrai ! Il passe la majeure partie de la journée à manger !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦷",
+    "text": "Les défenses de l'éléphant sont des dents.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les défenses de l'éléphant sont des dents.",
+   "voice_r": "Vrai ! Ce sont des incisives géantes !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

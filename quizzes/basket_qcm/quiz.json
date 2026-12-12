@@ -1,0 +1,221 @@
+{
+ "title": "BASKET",
+ "logo": "🏀",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏀",
+   "🏆",
+   "👟",
+   "⛹️",
+   "🔥"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LE BASKET !",
+ "accroche_voice": "Dix questions sur le basket. Shoote, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "Comment s'appelle le célèbre championnat de basket américain ?",
+    "options": [
+     "La NBA",
+     "La NFL",
+     "La FIFA",
+     "La NHL"
+    ],
+    "answer": 0
+   },
+   "short": "NBA",
+   "big": "A. LA NBA",
+   "voice_q": "Comment s'appelle le célèbre championnat de basket américain ?",
+   "voice_r": "La NBA ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛹️",
+    "prompt": "Comment appelle-t-on le fait de faire rebondir le ballon en avançant ?",
+    "options": [
+     "Dribbler",
+     "Plonger",
+     "Sauter",
+     "Lober"
+    ],
+    "answer": 0
+   },
+   "short": "Dribbler",
+   "big": "A. DRIBBLER",
+   "voice_q": "Comment appelle-t-on le fait de faire rebondir le ballon en avançant ?",
+   "voice_r": "Dribbler !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💥",
+    "prompt": "Comment s'appelle le tir où le joueur met le ballon dans le panier en s'y accrochant ?",
+    "options": [
+     "Le dunk",
+     "Le penalty",
+     "Le service",
+     "Le lancer franc"
+    ],
+    "answer": 0
+   },
+   "short": "Dunk",
+   "big": "A. LE DUNK",
+   "voice_q": "Comment s'appelle le tir où le joueur met le ballon dans le panier en s'y accrochant ?",
+   "voice_r": "Le dunk, ou smash ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📏",
+    "prompt": "À quelle hauteur environ se trouve le panier ?",
+    "options": [
+     "Trois mètres",
+     "Un mètre",
+     "Cinq mètres",
+     "Dix mètres"
+    ],
+    "answer": 0
+   },
+   "short": "Trois mètres",
+   "big": "A. TROIS MÈTRES",
+   "voice_q": "À quelle hauteur environ se trouve le panier ?",
+   "voice_r": "Environ trois mètres !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "1️⃣",
+    "prompt": "Combien de points vaut un lancer franc réussi ?",
+    "options": [
+     "Un point",
+     "Deux points",
+     "Trois points",
+     "Cinq points"
+    ],
+    "answer": 0
+   },
+   "short": "Un point",
+   "big": "A. UN POINT",
+   "voice_q": "Combien de points vaut un lancer franc réussi ?",
+   "voice_r": "Un point !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧺",
+    "prompt": "À l'origine, le premier panier de basket était...",
+    "options": [
+     "Un panier à pêches",
+     "Un seau",
+     "Un chapeau",
+     "Une poubelle"
+    ],
+    "answer": 0
+   },
+   "short": "Panier à",
+   "big": "A. UN PANIER À PÊCHES",
+   "voice_q": "À l'origine, le premier panier de basket était...",
+   "voice_r": "Un panier à pêches ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐂",
+    "prompt": "Quel numéro portait Michael Jordan avec les Chicago Bulls ?",
+    "options": [
+     "Le vingt-trois",
+     "Le dix",
+     "Le sept",
+     "Le un"
+    ],
+    "answer": 0
+   },
+   "short": "23",
+   "big": "A. LE VINGT-TROIS",
+   "voice_q": "Quel numéro portait Michael Jordan avec les Chicago Bulls ?",
+   "voice_r": "Le numéro vingt-trois !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚶",
+    "prompt": "Comment appelle-t-on la faute de marcher avec le ballon sans dribbler ?",
+    "options": [
+     "Le marcher",
+     "Le hors-jeu",
+     "Le carton",
+     "La touche"
+    ],
+    "answer": 0
+   },
+   "short": "Marcher",
+   "big": "A. LE MARCHER",
+   "voice_q": "Comment appelle-t-on la faute de marcher avec le ballon sans dribbler ?",
+   "voice_r": "C'est un marcher !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⏱️",
+    "prompt": "Combien de quart-temps compte un match de basket ?",
+    "options": [
+     "Quatre",
+     "Deux",
+     "Trois",
+     "Six"
+    ],
+    "answer": 0
+   },
+   "short": "Quatre",
+   "big": "A. QUATRE",
+   "voice_q": "Combien de quart-temps compte un match de basket ?",
+   "voice_r": "Quatre quart-temps !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Quel très grand joueur français a été élu meilleur débutant de la NBA ?",
+    "options": [
+     "Victor Wembanyama",
+     "Kylian Mbappé",
+     "Teddy Riner",
+     "Antoine Dupont"
+    ],
+    "answer": 0
+   },
+   "short": "Wembanyama",
+   "big": "A. VICTOR WEMBANYAMA",
+   "voice_q": "Quel très grand joueur français a été élu meilleur débutant de la NBA ?",
+   "voice_r": "Victor Wembanyama !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
