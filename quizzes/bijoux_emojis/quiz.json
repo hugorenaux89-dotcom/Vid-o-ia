@@ -1,0 +1,137 @@
+{
+ "title": "BIJOUX",
+ "logo": "💍",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "💍",
+   "📿",
+   "💎",
+   "⌚",
+   "✨"
+  ]
+ },
+ "accroche_screen": "10 BIJOUX\nEN EMOJIS !",
+ "accroche_voice": "Dix bijoux et accessoires cachés dans les émojis. Ça brille !",
+ "default_qtext": "QUEL\nBIJOU ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💍💒"
+   },
+   "short": "Alliance",
+   "big": "L'ALLIANCE",
+   "voice_r": "C'est l'alliance des mariés ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📿🦢"
+   },
+   "short": "Collier",
+   "big": "LE\nCOLLIER",
+   "voice_r": "C'est le collier !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👂💎"
+   },
+   "short": "Boucles",
+   "big": "LES BOUCLES\nD'OREILLES",
+   "voice_r": "Ce sont les boucles d'oreilles !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💪⭕✨"
+   },
+   "short": "Bracelet",
+   "big": "LE\nBRACELET",
+   "voice_r": "C'est le bracelet !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⌚✋"
+   },
+   "short": "Montre",
+   "big": "LA\nMONTRE",
+   "voice_r": "C'est la montre !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦶⭕"
+   },
+   "short": "Chaîne de",
+   "big": "LA CHAÎNE\nDE CHEVILLE",
+   "voice_r": "C'est la chaîne de cheville ! Bravo !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👃⭕"
+   },
+   "short": "Piercing",
+   "big": "LE\nPIERCING",
+   "voice_r": "C'est le piercing !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔒❤️📸"
+   },
+   "short": "Médaillon",
+   "big": "LE\nMÉDAILLON",
+   "voice_r": "C'est le médaillon !",
+   "voice_q": "On enchaîne !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👕📌🌸"
+   },
+   "short": "Broche",
+   "big": "LA\nBROCHE",
+   "voice_r": "C'est la broche !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👸💎👑"
+   },
+   "short": "Diadème",
+   "big": "LE\nDIADÈME",
+   "voice_r": "C'est le diadème !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

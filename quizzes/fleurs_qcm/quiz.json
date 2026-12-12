@@ -1,0 +1,221 @@
+{
+ "title": "FLEURS",
+ "logo": "🌷",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌷",
+   "🌹",
+   "🌼",
+   "🌸",
+   "💐"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES FLEURS !",
+ "accroche_voice": "Dix questions sur les fleurs. Ça sent bon !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💜",
+    "prompt": "Quelle fleur violette parfume les champs de Provence ?",
+    "options": [
+     "La lavande",
+     "La rose",
+     "Le muguet",
+     "La violette"
+    ],
+    "answer": 0
+   },
+   "short": "Lavande",
+   "big": "A. LA LAVANDE",
+   "voice_q": "Quelle fleur violette parfume les champs de Provence ?",
+   "voice_r": "La lavande ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔴",
+    "prompt": "Quelle fleur rouge pousse souvent au bord des champs de blé ?",
+    "options": [
+     "Le coquelicot",
+     "La tulipe",
+     "Le bleuet",
+     "L'œillet"
+    ],
+    "answer": 0
+   },
+   "short": "Coquelicot",
+   "big": "A. LE COQUELICOT",
+   "voice_q": "Quelle fleur rouge pousse souvent au bord des champs de blé ?",
+   "voice_r": "Le coquelicot !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏔️",
+    "prompt": "Quelle fleur blanche et duveteuse pousse en haute montagne ?",
+    "options": [
+     "L'edelweiss",
+     "La rose",
+     "Le lys",
+     "Le jasmin"
+    ],
+    "answer": 0
+   },
+   "short": "Edelweiss",
+   "big": "A. L'EDELWEISS",
+   "voice_q": "Quelle fleur blanche et duveteuse pousse en haute montagne ?",
+   "voice_r": "L'edelweiss ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌹",
+    "prompt": "Quelle fleur a des épines sur sa tige ?",
+    "options": [
+     "La rose",
+     "La tulipe",
+     "La marguerite",
+     "La pâquerette"
+    ],
+    "answer": 0
+   },
+   "short": "Rose",
+   "big": "A. LA ROSE",
+   "voice_q": "Quelle fleur a des épines sur sa tige ?",
+   "voice_r": "La rose !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💨",
+    "prompt": "Sur quelle fleur souffle-t-on pour envoler ses graines ?",
+    "options": [
+     "Le pissenlit",
+     "La rose",
+     "Le muguet",
+     "L'orchidée"
+    ],
+    "answer": 0
+   },
+   "short": "Pissenlit",
+   "big": "A. LE PISSENLIT",
+   "voice_q": "Sur quelle fleur souffle-t-on pour envoler ses graines ?",
+   "voice_r": "Le pissenlit !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚜️",
+    "prompt": "Quelle fleur est le symbole des rois de France ?",
+    "options": [
+     "Le lys",
+     "La rose",
+     "Le coquelicot",
+     "La tulipe"
+    ],
+    "answer": 0
+   },
+   "short": "Lys",
+   "big": "A. LE LYS",
+   "voice_q": "Quelle fleur est le symbole des rois de France ?",
+   "voice_r": "La fleur de lys ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔵",
+    "prompt": "Quelle petite fleur bleue pousse dans les champs de céréales ?",
+    "options": [
+     "Le bleuet",
+     "Le coquelicot",
+     "Le tournesol",
+     "La jonquille"
+    ],
+    "answer": 0
+   },
+   "short": "Bleuet",
+   "big": "A. LE BLEUET",
+   "voice_q": "Quelle petite fleur bleue pousse dans les champs de céréales ?",
+   "voice_r": "Le bleuet !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌼",
+    "prompt": "Quelle fleur jaune annonce le printemps ?",
+    "options": [
+     "La jonquille",
+     "Le chrysanthème",
+     "Le houx",
+     "Le gui"
+    ],
+    "answer": 0
+   },
+   "short": "Jonquille",
+   "big": "A. LA JONQUILLE",
+   "voice_q": "Quelle fleur jaune annonce le printemps ?",
+   "voice_r": "La jonquille !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦋",
+    "prompt": "Quelle fleur exotique est très appréciée en pot dans les maisons ?",
+    "options": [
+     "L'orchidée",
+     "Le chardon",
+     "L'ortie",
+     "Le trèfle"
+    ],
+    "answer": 0
+   },
+   "short": "Orchidée",
+   "big": "A. L'ORCHIDÉE",
+   "voice_q": "Quelle fleur exotique est très appréciée en pot dans les maisons ?",
+   "voice_r": "L'orchidée !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌸",
+    "prompt": "Comment s'appellent les parties colorées d'une fleur ?",
+    "options": [
+     "Les pétales",
+     "Les racines",
+     "Les épines",
+     "Les bourgeons"
+    ],
+    "answer": 0
+   },
+   "short": "Pétales",
+   "big": "A. LES PÉTALES",
+   "voice_q": "Comment s'appellent les parties colorées d'une fleur ?",
+   "voice_r": "Les pétales !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

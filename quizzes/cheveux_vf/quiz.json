@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "💇",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "💇",
+   "✂️",
+   "🪮",
+   "👱",
+   "🧑‍🦰"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES CHEVEUX !",
+ "accroche_voice": "Vrai ou faux, spécial cheveux. Attention, ça décoiffe !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📏",
+    "text": "Les cheveux poussent d'environ un centimètre par mois.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les cheveux poussent d'environ un centimètre par mois.",
+   "voice_r": "Vrai ! À peu près un centimètre par mois !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔢",
+    "text": "On a environ cent mille cheveux sur la tête.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On a environ cent mille cheveux sur la tête.",
+   "voice_r": "Vrai ! Entre cent mille et cent cinquante mille !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍂",
+    "text": "Perdre quelques dizaines de cheveux par jour est normal.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Perdre quelques dizaines de cheveux par jour est normal.",
+   "voice_r": "Vrai ! Ils sont remplacés par de nouveaux !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "✂️",
+    "text": "Couper ses cheveux les fait pousser plus vite.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Couper ses cheveux les fait pousser plus vite.",
+   "voice_r": "Faux ! Ça ne change pas leur vitesse de pousse !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧑‍🦰",
+    "text": "Les roux sont la couleur de cheveux naturelle la plus rare.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les roux sont la couleur de cheveux naturelle la plus rare.",
+   "voice_r": "Vrai ! Environ deux personnes sur cent !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😱",
+    "text": "Les cheveux peuvent blanchir en une seule nuit à cause d'une grosse peur.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les cheveux peuvent blanchir en une seule nuit à cause d'une grosse peur.",
+   "voice_r": "Faux ! C'est une légende, ça prend beaucoup plus de temps !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💪",
+    "text": "Un cheveu est très solide pour sa taille.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un cheveu est très solide pour sa taille.",
+   "voice_r": "Vrai ! Il peut supporter le poids d'une pomme !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧊",
+    "text": "Les cheveux mouillés sont plus fragiles.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les cheveux mouillés sont plus fragiles.",
+   "voice_r": "Vrai ! Mieux vaut les démêler doucement !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧬",
+    "text": "La couleur des cheveux dépend en partie des parents.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La couleur des cheveux dépend en partie des parents.",
+   "voice_r": "Vrai ! C'est une question de gènes !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🩸",
+    "text": "On ressent de la douleur quand on coupe ses cheveux.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "On ressent de la douleur quand on coupe ses cheveux.",
+   "voice_r": "Faux ! Les cheveux sont faits de cellules mortes !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

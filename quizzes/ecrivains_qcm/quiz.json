@@ -1,0 +1,221 @@
+{
+ "title": "ÉCRIVAINS",
+ "logo": "📚",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📚",
+   "✒️",
+   "📖",
+   "🎭",
+   "🖋️"
+  ]
+ },
+ "accroche_screen": "QUI A ÉCRIT\nCES LIVRES ?",
+ "accroche_voice": "Dix livres célèbres. Qui les a écrits ? Ouvre bien ta bibliothèque !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐢",
+    "prompt": "Qui a écrit les célèbres fables comme « Le Lièvre et la Tortue » ?",
+    "options": [
+     "Jean de La Fontaine",
+     "Molière",
+     "Victor Hugo",
+     "Émile Zola"
+    ],
+    "answer": 0
+   },
+   "short": "La Fontaine",
+   "big": "A. JEAN DE LA FONTAINE",
+   "voice_q": "Qui a écrit les célèbres fables comme « Le Lièvre et la Tortue » ?",
+   "voice_r": "Jean de La Fontaine ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚔️",
+    "prompt": "Qui a écrit « Les Trois Mousquetaires » ?",
+    "options": [
+     "Alexandre Dumas",
+     "Jules Verne",
+     "Molière",
+     "Balzac"
+    ],
+    "answer": 0
+   },
+   "short": "Dumas",
+   "big": "A. ALEXANDRE DUMAS",
+   "voice_q": "Qui a écrit « Les Trois Mousquetaires » ?",
+   "voice_r": "Alexandre Dumas !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎭",
+    "prompt": "Quel auteur de théâtre a écrit « Le Bourgeois gentilhomme » ?",
+    "options": [
+     "Molière",
+     "Racine",
+     "Corneille",
+     "Rostand"
+    ],
+    "answer": 0
+   },
+   "short": "Molière",
+   "big": "A. MOLIÈRE",
+   "voice_q": "Quel auteur de théâtre a écrit « Le Bourgeois gentilhomme » ?",
+   "voice_r": "Molière ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👃",
+    "prompt": "Qui a écrit « Cyrano de Bergerac », le héros au grand nez ?",
+    "options": [
+     "Edmond Rostand",
+     "Molière",
+     "Alexandre Dumas",
+     "Voltaire"
+    ],
+    "answer": 0
+   },
+   "short": "Rostand",
+   "big": "A. EDMOND ROSTAND",
+   "voice_q": "Qui a écrit « Cyrano de Bergerac », le héros au grand nez ?",
+   "voice_r": "Edmond Rostand !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛏️",
+    "prompt": "Qui a écrit « Germinal », sur les mineurs ?",
+    "options": [
+     "Émile Zola",
+     "Victor Hugo",
+     "Jules Verne",
+     "Flaubert"
+    ],
+    "answer": 0
+   },
+   "short": "Zola",
+   "big": "A. ÉMILE ZOLA",
+   "voice_q": "Qui a écrit « Germinal », sur les mineurs ?",
+   "voice_r": "Émile Zola !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💔",
+    "prompt": "Qui a écrit « Roméo et Juliette » ?",
+    "options": [
+     "William Shakespeare",
+     "Charles Dickens",
+     "Molière",
+     "Goethe"
+    ],
+    "answer": 0
+   },
+   "short": "Shakespeare",
+   "big": "A. WILLIAM SHAKESPEARE",
+   "voice_q": "Qui a écrit « Roméo et Juliette » ?",
+   "voice_r": "William Shakespeare ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎄",
+    "prompt": "Qui a écrit « Un chant de Noël » avec le grincheux Scrooge ?",
+    "options": [
+     "Charles Dickens",
+     "Shakespeare",
+     "Andersen",
+     "Grimm"
+    ],
+    "answer": 0
+   },
+   "short": "Dickens",
+   "big": "A. CHARLES DICKENS",
+   "voice_q": "Qui a écrit « Un chant de Noël » avec le grincheux Scrooge ?",
+   "voice_r": "Charles Dickens !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦢",
+    "prompt": "Qui a écrit le conte « Le Vilain Petit Canard » ?",
+    "options": [
+     "Hans Christian Andersen",
+     "Charles Perrault",
+     "les frères Grimm",
+     "Lewis Carroll"
+    ],
+    "answer": 0
+   },
+   "short": "Andersen",
+   "big": "A. HANS CHRISTIAN ANDERSEN",
+   "voice_q": "Qui a écrit le conte « Le Vilain Petit Canard » ?",
+   "voice_r": "Andersen, un Danois !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐺",
+    "prompt": "Qui a écrit « Croc-Blanc », l'histoire d'un chien-loup ?",
+    "options": [
+     "Jack London",
+     "Jules Verne",
+     "Mark Twain",
+     "Kipling"
+    ],
+    "answer": 0
+   },
+   "short": "Jack London",
+   "big": "A. JACK LONDON",
+   "voice_q": "Qui a écrit « Croc-Blanc », l'histoire d'un chien-loup ?",
+   "voice_r": "Jack London !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐯",
+    "prompt": "Qui a écrit « Le Livre de la jungle » ?",
+    "options": [
+     "Rudyard Kipling",
+     "Jack London",
+     "Dickens",
+     "Andersen"
+    ],
+    "answer": 0
+   },
+   "short": "Kipling",
+   "big": "A. RUDYARD KIPLING",
+   "voice_q": "Qui a écrit « Le Livre de la jungle » ?",
+   "voice_r": "Rudyard Kipling !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
