@@ -1,0 +1,221 @@
+{
+ "title": "CHINE",
+ "logo": "🇨🇳",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇨🇳",
+   "🐼",
+   "🏮",
+   "🥢",
+   "🐉"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LA CHINE !",
+ "accroche_voice": "Dix questions sur la Chine. Ni hao, c'est parti !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏯",
+    "prompt": "Comment s'appelle l'immense palais des empereurs au cœur de Pékin ?",
+    "options": [
+     "La Cité interdite",
+     "Le Palais royal",
+     "Le Kremlin",
+     "L'Alhambra"
+    ],
+    "answer": 0
+   },
+   "short": "Cité interdite",
+   "big": "A. LA CITÉ INTERDITE",
+   "voice_q": "Comment s'appelle l'immense palais des empereurs au cœur de Pékin ?",
+   "voice_r": "C'est la Cité interdite ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗿",
+    "prompt": "Quelle armée de statues a été retrouvée dans le tombeau d'un empereur chinois ?",
+    "options": [
+     "L'armée de terre cuite",
+     "L'armée de marbre",
+     "L'armée d'or",
+     "L'armée de bois"
+    ],
+    "answer": 0
+   },
+   "short": "Terre cuite",
+   "big": "A. L'ARMÉE DE TERRE CUITE",
+   "voice_q": "Quelle armée de statues a été retrouvée dans le tombeau d'un empereur chinois ?",
+   "voice_r": "L'armée de terre cuite !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐀",
+    "prompt": "Combien d'animaux compte le zodiaque chinois ?",
+    "options": [
+     "Douze",
+     "Sept",
+     "Dix",
+     "Vingt"
+    ],
+    "answer": 0
+   },
+   "short": "Douze",
+   "big": "A. DOUZE",
+   "voice_q": "Combien d'animaux compte le zodiaque chinois ?",
+   "voice_r": "Douze animaux ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥋",
+    "prompt": "Quel art martial chinois est célèbre dans les films d'action ?",
+    "options": [
+     "Le kung-fu",
+     "Le judo",
+     "Le sumo",
+     "La capoeira"
+    ],
+    "answer": 0
+   },
+   "short": "Kung-fu",
+   "big": "A. LE KUNG-FU",
+   "voice_q": "Quel art martial chinois est célèbre dans les films d'action ?",
+   "voice_r": "C'est le kung-fu !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐛",
+    "prompt": "Quel tissu précieux, fabriqué par une chenille, a été inventé en Chine ?",
+    "options": [
+     "La soie",
+     "Le coton",
+     "La laine",
+     "Le jean"
+    ],
+    "answer": 0
+   },
+   "short": "La soie",
+   "big": "A. LA SOIE",
+   "voice_q": "Quel tissu précieux, fabriqué par une chenille, a été inventé en Chine ?",
+   "voice_r": "La soie, grâce au ver à soie !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎆",
+    "prompt": "Quelle invention chinoise sert à faire des feux d'artifice ?",
+    "options": [
+     "La poudre noire",
+     "La dynamite",
+     "Le pétrole",
+     "Le charbon"
+    ],
+    "answer": 0
+   },
+   "short": "Poudre noire",
+   "big": "A. LA POUDRE NOIRE",
+   "voice_q": "Quelle invention chinoise sert à faire des feux d'artifice ?",
+   "voice_r": "La poudre noire ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏺",
+    "prompt": "Quelle céramique blanche et fine a fait la réputation de la Chine ?",
+    "options": [
+     "La porcelaine",
+     "La faïence",
+     "Le béton",
+     "Le verre"
+    ],
+    "answer": 0
+   },
+   "short": "Porcelaine",
+   "big": "A. LA PORCELAINE",
+   "voice_q": "Quelle céramique blanche et fine a fait la réputation de la Chine ?",
+   "voice_r": "La porcelaine !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏙️",
+    "prompt": "Quelle ville chinoise géante est célèbre pour ses gratte-ciel et son port ?",
+    "options": [
+     "Shanghai",
+     "Bangkok",
+     "Séoul",
+     "Tokyo"
+    ],
+    "answer": 0
+   },
+   "short": "Shanghai",
+   "big": "A. SHANGHAI",
+   "voice_q": "Quelle ville chinoise géante est célèbre pour ses gratte-ciel et son port ?",
+   "voice_r": "C'est Shanghai !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧮",
+    "prompt": "Quel ancien outil de calcul à boules coulissantes est très utilisé en Chine ?",
+    "options": [
+     "Le boulier",
+     "La calculatrice",
+     "La règle",
+     "Le compas"
+    ],
+    "answer": 0
+   },
+   "short": "Boulier",
+   "big": "A. LE BOULIER",
+   "voice_q": "Quel ancien outil de calcul à boules coulissantes est très utilisé en Chine ?",
+   "voice_r": "C'est le boulier !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥟",
+    "prompt": "Avec quoi joue-t-on au mah-jong, jeu traditionnel chinois ?",
+    "options": [
+     "Des tuiles",
+     "Des cartes",
+     "Des dés uniquement",
+     "Des billes"
+    ],
+    "answer": 0
+   },
+   "short": "Tuiles",
+   "big": "A. DES TUILES",
+   "voice_q": "Avec quoi joue-t-on au mah-jong, jeu traditionnel chinois ?",
+   "voice_r": "Avec des tuiles !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

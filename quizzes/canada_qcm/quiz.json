@@ -1,0 +1,221 @@
+{
+ "title": "CANADA",
+ "logo": "🇨🇦",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇨🇦",
+   "🍁",
+   "🏒",
+   "🦫",
+   "🏔️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LE CANADA !",
+ "accroche_voice": "Dix questions sur le Canada. C'est parti, mon chum !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏒",
+    "prompt": "Quel sport sur glace est le plus populaire au Canada ?",
+    "options": [
+     "Le hockey sur glace",
+     "Le curling",
+     "Le patinage",
+     "Le ski"
+    ],
+    "answer": 0
+   },
+   "short": "Hockey",
+   "big": "A. LE HOCKEY SUR GLACE",
+   "voice_q": "Quel sport sur glace est le plus populaire au Canada ?",
+   "voice_r": "Le hockey sur glace ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍟",
+    "prompt": "Quel plat québécois mélange frites, fromage en grains et sauce brune ?",
+    "options": [
+     "La poutine",
+     "La tartiflette",
+     "Le fish and chips",
+     "La raclette"
+    ],
+    "answer": 0
+   },
+   "short": "Poutine",
+   "big": "A. LA POUTINE",
+   "voice_q": "Quel plat québécois mélange frites, fromage en grains et sauce brune ?",
+   "voice_r": "C'est la poutine !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍁",
+    "prompt": "Quelle feuille rouge figure sur le drapeau du Canada ?",
+    "options": [
+     "La feuille d'érable",
+     "La feuille de chêne",
+     "La feuille de vigne",
+     "Le trèfle"
+    ],
+    "answer": 0
+   },
+   "short": "Érable",
+   "big": "A. LA FEUILLE D'ÉRABLE",
+   "voice_q": "Quelle feuille rouge figure sur le drapeau du Canada ?",
+   "voice_r": "La feuille d'érable ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐴",
+    "prompt": "Comment surnomme-t-on la police canadienne en tunique rouge et à cheval ?",
+    "options": [
+     "La police montée",
+     "La police verte",
+     "La garde royale",
+     "Les cow-boys"
+    ],
+    "answer": 0
+   },
+   "short": "Police montée",
+   "big": "A. LA POLICE MONTÉE",
+   "voice_q": "Comment surnomme-t-on la police canadienne en tunique rouge et à cheval ?",
+   "voice_r": "La police montée !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦌",
+    "prompt": "Quel grand cerf aux bois plats vit dans les forêts canadiennes ?",
+    "options": [
+     "L'orignal",
+     "Le renne",
+     "Le chevreuil",
+     "Le daim"
+    ],
+    "answer": 0
+   },
+   "short": "Orignal",
+   "big": "A. L'ORIGNAL",
+   "voice_q": "Quel grand cerf aux bois plats vit dans les forêts canadiennes ?",
+   "voice_r": "C'est l'orignal !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗼",
+    "prompt": "Dans quelle ville canadienne se trouve la très haute tour CN ?",
+    "options": [
+     "Toronto",
+     "Vancouver",
+     "Québec",
+     "Montréal"
+    ],
+    "answer": 0
+   },
+   "short": "Toronto",
+   "big": "A. TORONTO",
+   "voice_q": "Dans quelle ville canadienne se trouve la très haute tour CN ?",
+   "voice_r": "À Toronto ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏔️",
+    "prompt": "Quelle grande chaîne de montagnes traverse l'ouest du Canada ?",
+    "options": [
+     "Les Rocheuses",
+     "Les Alpes",
+     "Les Pyrénées",
+     "Les Andes"
+    ],
+    "answer": 0
+   },
+   "short": "Rocheuses",
+   "big": "A. LES ROCHEUSES",
+   "voice_q": "Quelle grande chaîne de montagnes traverse l'ouest du Canada ?",
+   "voice_r": "Les Rocheuses !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧊",
+    "prompt": "Quel peuple du Grand Nord canadien construisait des igloos ?",
+    "options": [
+     "Les Inuits",
+     "Les Mayas",
+     "Les Vikings",
+     "Les Celtes"
+    ],
+    "answer": 0
+   },
+   "short": "Inuits",
+   "big": "A. LES INUITS",
+   "voice_q": "Quel peuple du Grand Nord canadien construisait des igloos ?",
+   "voice_r": "Les Inuits !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗣️",
+    "prompt": "Quelle est la plus grande ville francophone du Canada ?",
+    "options": [
+     "Montréal",
+     "Toronto",
+     "Ottawa",
+     "Calgary"
+    ],
+    "answer": 0
+   },
+   "short": "Montréal",
+   "big": "A. MONTRÉAL",
+   "voice_q": "Quelle est la plus grande ville francophone du Canada ?",
+   "voice_r": "C'est Montréal !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐻‍❄️",
+    "prompt": "Quelle ville canadienne est surnommée la capitale mondiale de l'ours polaire ?",
+    "options": [
+     "Churchill",
+     "Ottawa",
+     "Vancouver",
+     "Halifax"
+    ],
+    "answer": 0
+   },
+   "short": "Churchill",
+   "big": "A. CHURCHILL",
+   "voice_q": "Quelle ville canadienne est surnommée la capitale mondiale de l'ours polaire ?",
+   "voice_r": "C'est Churchill !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

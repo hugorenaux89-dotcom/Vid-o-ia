@@ -1,0 +1,137 @@
+{
+ "title": "MÉTIERS",
+ "logo": "👷",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "👷",
+   "👩‍🍳",
+   "👮",
+   "👨‍🔧",
+   "📷"
+  ]
+ },
+ "accroche_screen": "10 MÉTIERS\nEN EMOJIS : NIVEAU 3 !",
+ "accroche_voice": "Dix métiers cachés dans les émojis, niveau trois. Au travail !",
+ "default_qtext": "QUEL\nMÉTIER ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👮🚔🚨"
+   },
+   "short": "Policier",
+   "big": "POLICIER",
+   "voice_r": "C'est le policier ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👨‍🔧🚗🔧"
+   },
+   "short": "Mécanicien",
+   "big": "MÉCANICIEN",
+   "voice_r": "C'est le mécanicien !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌷✂️🌳"
+   },
+   "short": "Jardinier",
+   "big": "JARDINIER",
+   "voice_r": "C'est le jardinier ! Bien joué !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📸🧑‍🎨"
+   },
+   "short": "Photographe",
+   "big": "PHOTO-\nGRAPHE",
+   "voice_r": "C'est le photographe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪓🌲"
+   },
+   "short": "Bûcheron",
+   "big": "BÛCHERON",
+   "voice_r": "C'est le bûcheron !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⚡💡🔌"
+   },
+   "short": "Électricien",
+   "big": "ÉLECTRICIEN",
+   "voice_r": "C'est l'électricien ! Bravo !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍽️🧑🚶"
+   },
+   "short": "Serveur",
+   "big": "SERVEUR",
+   "voice_r": "C'est le serveur !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🤡🎪🎈"
+   },
+   "short": "Clown",
+   "big": "CLOWN",
+   "voice_r": "C'est le clown !",
+   "voice_q": "Et celui-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👩‍🏫📚🏫"
+   },
+   "short": "Professeur",
+   "big": "PROFESSEUR",
+   "voice_r": "C'est le professeur !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👨‍🍳🍲🔪"
+   },
+   "short": "Cuisinier",
+   "big": "CUISINIER",
+   "voice_r": "C'est le cuisinier !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

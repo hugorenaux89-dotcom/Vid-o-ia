@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐄",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐄",
+   "🥛",
+   "🌾",
+   "🧀",
+   "🔔"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES VACHES !",
+ "accroche_voice": "Vrai ou faux, spécial vaches. Meuh, c'est parti !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌾",
+    "text": "Une vache passe environ huit heures par jour à ruminer.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une vache passe environ huit heures par jour à ruminer.",
+   "voice_r": "Vrai ! Elle remâche l'herbe déjà avalée !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍫",
+    "text": "Les vaches marron donnent du lait au chocolat.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les vaches marron donnent du lait au chocolat.",
+   "voice_r": "Faux ! Toutes les vaches donnent du lait blanc !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👃",
+    "text": "Chaque vache a une empreinte de museau unique.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Chaque vache a une empreinte de museau unique.",
+   "voice_r": "Vrai ! Comme nos empreintes digitales !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👥",
+    "text": "Les vaches ont souvent une meilleure amie dans le troupeau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les vaches ont souvent une meilleure amie dans le troupeau.",
+   "voice_r": "Vrai ! Elles sont plus calmes avec leur copine !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌈",
+    "text": "Les vaches voient le rouge très vivement.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les vaches voient le rouge très vivement.",
+   "voice_r": "Faux ! Elles distinguent mal le rouge !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥛",
+    "text": "Une vache peut donner plus de vingt litres de lait par jour.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une vache peut donner plus de vingt litres de lait par jour.",
+   "voice_r": "Vrai ! Certaines en donnent même beaucoup plus !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😴",
+    "text": "Les vaches dorment toujours debout.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les vaches dorment toujours debout.",
+   "voice_r": "Faux ! Elles somnolent debout mais dorment couchées !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍼",
+    "text": "Une vache doit avoir un veau pour produire du lait.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une vache doit avoir un veau pour produire du lait.",
+   "voice_r": "Vrai ! Comme toutes les mamans mammifères !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔔",
+    "text": "Les cloches aident les éleveurs à retrouver leurs vaches en montagne.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les cloches aident les éleveurs à retrouver leurs vaches en montagne.",
+   "voice_r": "Vrai ! On les entend de loin dans les alpages !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐄",
+    "text": "Une vache boit très peu d'eau.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Une vache boit très peu d'eau.",
+   "voice_r": "Faux ! Elle peut boire l'équivalent d'une baignoire par jour !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
