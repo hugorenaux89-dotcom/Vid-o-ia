@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏔️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏔️",
+   "🧊",
+   "❄️",
+   "🌡️",
+   "🌍"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES GLACIERS !",
+ "accroche_voice": "Vrai ou faux, spécial glaciers. Couvre-toi bien !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "❄️",
+    "text": "Un glacier est formé de neige tassée pendant des années.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un glacier est formé de neige tassée pendant des années.",
+   "voice_r": "Vrai ! La neige se transforme peu à peu en glace !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐌",
+    "text": "Les glaciers bougent, comme des rivières de glace très lentes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les glaciers bougent, comme des rivières de glace très lentes.",
+   "voice_r": "Vrai ! Ils glissent lentement vers le bas !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇷",
+    "text": "La Mer de Glace est un célèbre glacier des Alpes françaises.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La Mer de Glace est un célèbre glacier des Alpes françaises.",
+   "voice_r": "Vrai ! Près de Chamonix, au pied du mont Blanc !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💧",
+    "text": "La plupart de l'eau douce de la Terre est gelée dans les glaces.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La plupart de l'eau douce de la Terre est gelée dans les glaces.",
+   "voice_r": "Vrai ! Surtout en Antarctique et au Groenland !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌡️",
+    "text": "De nombreux glaciers fondent et reculent aujourd'hui.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "De nombreux glaciers fondent et reculent aujourd'hui.",
+   "voice_r": "Vrai ! À cause du réchauffement du climat !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔵",
+    "text": "La glace des glaciers peut paraître bleue.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La glace des glaciers peut paraître bleue.",
+   "voice_r": "Vrai ! La glace très tassée absorbe le rouge et renvoie le bleu !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏜️",
+    "text": "Il n'existe aucun glacier en Afrique.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Il n'existe aucun glacier en Afrique.",
+   "voice_r": "Faux ! Il y en a sur le Kilimandjaro, même s'ils rétrécissent !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧱",
+    "text": "Les glaciers peuvent creuser des vallées entières.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les glaciers peuvent creuser des vallées entières.",
+   "voice_r": "Vrai ! Ils creusent des vallées en forme de U !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧊",
+    "text": "On trouve parfois de l'air très ancien piégé dans la glace.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On trouve parfois de l'air très ancien piégé dans la glace.",
+   "voice_r": "Vrai ! Des bulles d'air vieilles de milliers d'années !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "☀️",
+    "text": "Les glaciers n'existent qu'aux pôles.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les glaciers n'existent qu'aux pôles.",
+   "voice_r": "Faux ! On en trouve aussi dans les hautes montagnes !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "ROCHES",
+ "logo": "🪨",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🪨",
+   "⛰️",
+   "🌋",
+   "💎",
+   "⛏️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES ROCHES !",
+ "accroche_voice": "Dix questions sur les roches et les cailloux. Solide comme un roc !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏠",
+    "prompt": "Quelle roche grise et plate recouvre souvent les toits en Bretagne ?",
+    "options": [
+     "L'ardoise",
+     "Le marbre",
+     "Le sable",
+     "La craie"
+    ],
+    "answer": 0
+   },
+   "short": "Ardoise",
+   "big": "A. L'ARDOISE",
+   "voice_q": "Quelle roche grise et plate recouvre souvent les toits en Bretagne ?",
+   "voice_r": "L'ardoise ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗿",
+    "prompt": "Dans quelle roche blanche et lisse sculptait-on les statues antiques ?",
+    "options": [
+     "Le marbre",
+     "Le charbon",
+     "L'argile",
+     "Le sel"
+    ],
+    "answer": 0
+   },
+   "short": "Marbre",
+   "big": "A. LE MARBRE",
+   "voice_q": "Dans quelle roche blanche et lisse sculptait-on les statues antiques ?",
+   "voice_r": "Le marbre !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛁",
+    "prompt": "Quelle roche volcanique est si légère qu'elle flotte sur l'eau ?",
+    "options": [
+     "La pierre ponce",
+     "Le granit",
+     "Le marbre",
+     "L'ardoise"
+    ],
+    "answer": 0
+   },
+   "short": "Pierre ponce",
+   "big": "A. LA PIERRE PONCE",
+   "voice_q": "Quelle roche volcanique est si légère qu'elle flotte sur l'eau ?",
+   "voice_r": "La pierre ponce ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⬇️",
+    "prompt": "Comment s'appelle la colonne de calcaire qui pend du plafond d'une grotte ?",
+    "options": [
+     "La stalactite",
+     "La stalagmite",
+     "La colonne",
+     "Le pilier"
+    ],
+    "answer": 0
+   },
+   "short": "Stalactite",
+   "big": "A. LA STALACTITE",
+   "voice_q": "Comment s'appelle la colonne de calcaire qui pend du plafond d'une grotte ?",
+   "voice_r": "La stalactite, elle tombe du plafond !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⬆️",
+    "prompt": "Et celle qui monte depuis le sol de la grotte ?",
+    "options": [
+     "La stalagmite",
+     "La stalactite",
+     "La racine",
+     "La cheminée"
+    ],
+    "answer": 0
+   },
+   "short": "Stalagmite",
+   "big": "A. LA STALAGMITE",
+   "voice_q": "Et celle qui monte depuis le sol de la grotte ?",
+   "voice_r": "La stalagmite, elle monte !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🖤",
+    "prompt": "Quelle roche volcanique noire et brillante ressemble à du verre ?",
+    "options": [
+     "L'obsidienne",
+     "La craie",
+     "Le calcaire",
+     "Le grès"
+    ],
+    "answer": 0
+   },
+   "short": "Obsidienne",
+   "big": "A. L'OBSIDIENNE",
+   "voice_q": "Quelle roche volcanique noire et brillante ressemble à du verre ?",
+   "voice_r": "L'obsidienne ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏖️",
+    "prompt": "En quoi se transforment les roches usées par la mer pendant très longtemps ?",
+    "options": [
+     "En sable",
+     "En sel",
+     "En lave",
+     "En boue"
+    ],
+    "answer": 0
+   },
+   "short": "En sable",
+   "big": "A. EN SABLE",
+   "voice_q": "En quoi se transforment les roches usées par la mer pendant très longtemps ?",
+   "voice_r": "En sable !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏺",
+    "prompt": "Quelle terre molle utilise-t-on pour faire des pots en céramique ?",
+    "options": [
+     "L'argile",
+     "Le marbre",
+     "Le basalte",
+     "Le quartz"
+    ],
+    "answer": 0
+   },
+   "short": "Argile",
+   "big": "A. L'ARGILE",
+   "voice_q": "Quelle terre molle utilise-t-on pour faire des pots en céramique ?",
+   "voice_r": "L'argile !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌋",
+    "prompt": "Comment s'appelle la roche fondue qui sort d'un volcan ?",
+    "options": [
+     "La lave",
+     "Le sable",
+     "La craie",
+     "L'ardoise"
+    ],
+    "answer": 0
+   },
+   "short": "Lave",
+   "big": "A. LA LAVE",
+   "voice_q": "Comment s'appelle la roche fondue qui sort d'un volcan ?",
+   "voice_r": "La lave !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏜️",
+    "prompt": "Quelle roche est faite de grains de sable collés ensemble ?",
+    "options": [
+     "Le grès",
+     "Le marbre",
+     "L'obsidienne",
+     "L'ardoise"
+    ],
+    "answer": 0
+   },
+   "short": "Grès",
+   "big": "A. LE GRÈS",
+   "voice_q": "Quelle roche est faite de grains de sable collés ensemble ?",
+   "voice_r": "Le grès !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

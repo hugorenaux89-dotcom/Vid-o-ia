@@ -1,0 +1,221 @@
+{
+ "title": "PÂTES",
+ "logo": "🍝",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🍝",
+   "🇮🇹",
+   "🧀",
+   "🍅",
+   "🥄"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nSUR LES PÂTES !",
+ "accroche_voice": "Dix questions sur les pâtes. Al dente, s'il vous plaît !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦋",
+    "prompt": "Quelles pâtes ont la forme de petits papillons ?",
+    "options": [
+     "Les farfalle",
+     "Les penne",
+     "Les spaghetti",
+     "Les coquillettes"
+    ],
+    "answer": 0
+   },
+   "short": "Farfalle",
+   "big": "A. LES FARFALLE",
+   "voice_q": "Quelles pâtes ont la forme de petits papillons ?",
+   "voice_r": "Les farfalle ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🖊️",
+    "prompt": "Quelles pâtes ressemblent à de petits tubes coupés en biais ?",
+    "options": [
+     "Les penne",
+     "Les farfalle",
+     "Les lasagnes",
+     "Les raviolis"
+    ],
+    "answer": 0
+   },
+   "short": "Penne",
+   "big": "A. LES PENNE",
+   "voice_q": "Quelles pâtes ressemblent à de petits tubes coupés en biais ?",
+   "voice_r": "Les penne !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦷",
+    "prompt": "Que veut dire « al dente » pour des pâtes ?",
+    "options": [
+     "Encore un peu fermes",
+     "Très molles",
+     "Brûlées",
+     "Crues"
+    ],
+    "answer": 0
+   },
+   "short": "Un peu fermes",
+   "big": "A. ENCORE UN PEU FERMES",
+   "voice_q": "Que veut dire « al dente » pour des pâtes ?",
+   "voice_r": "Encore un peu fermes sous la dent !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥔",
+    "prompt": "Avec quel légume fait-on souvent les gnocchis ?",
+    "options": [
+     "La pomme de terre",
+     "La carotte",
+     "Le poireau",
+     "Le chou"
+    ],
+    "answer": 0
+   },
+   "short": "Pomme de terre",
+   "big": "A. LA POMME DE TERRE",
+   "voice_q": "Avec quel légume fait-on souvent les gnocchis ?",
+   "voice_r": "La pomme de terre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧱",
+    "prompt": "Quelles grandes feuilles de pâtes empile-t-on au four ?",
+    "options": [
+     "Les lasagnes",
+     "Les penne",
+     "Les spaghetti",
+     "Les farfalle"
+    ],
+    "answer": 0
+   },
+   "short": "Lasagnes",
+   "big": "A. LES LASAGNES",
+   "voice_q": "Quelles grandes feuilles de pâtes empile-t-on au four ?",
+   "voice_r": "Les lasagnes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥟",
+    "prompt": "Quelles pâtes carrées sont farcies ?",
+    "options": [
+     "Les raviolis",
+     "Les penne",
+     "Les spaghetti",
+     "Les tagliatelles"
+    ],
+    "answer": 0
+   },
+   "short": "Raviolis",
+   "big": "A. LES RAVIOLIS",
+   "voice_q": "Quelles pâtes carrées sont farcies ?",
+   "voice_r": "Les raviolis ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌯",
+    "prompt": "Quels gros tubes de pâtes farcit-on avant de les gratiner ?",
+    "options": [
+     "Les cannellonis",
+     "Les farfalle",
+     "Les coquillettes",
+     "Les vermicelles"
+    ],
+    "answer": 0
+   },
+   "short": "Cannellonis",
+   "big": "A. LES CANNELLONIS",
+   "voice_q": "Quels gros tubes de pâtes farcit-on avant de les gratiner ?",
+   "voice_r": "Les cannellonis !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐚",
+    "prompt": "Quelles petites pâtes courbées les enfants mangent souvent avec du jambon ?",
+    "options": [
+     "Les coquillettes",
+     "Les lasagnes",
+     "Les cannellonis",
+     "Les gnocchis"
+    ],
+    "answer": 0
+   },
+   "short": "Coquillettes",
+   "big": "A. LES COQUILLETTES",
+   "voice_q": "Quelles petites pâtes courbées les enfants mangent souvent avec du jambon ?",
+   "voice_r": "Les coquillettes !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⏲️",
+    "prompt": "Combien de temps cuisent environ des spaghetti ?",
+    "options": [
+     "Dix minutes",
+     "Une minute",
+     "Une heure",
+     "Trois heures"
+    ],
+    "answer": 0
+   },
+   "short": "10 minutes",
+   "big": "A. DIX MINUTES",
+   "voice_q": "Combien de temps cuisent environ des spaghetti ?",
+   "voice_r": "Environ dix minutes !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎀",
+    "prompt": "Quelles longues pâtes plates ressemblent à des rubans ?",
+    "options": [
+     "Les tagliatelles",
+     "Les penne",
+     "Les raviolis",
+     "Les gnocchis"
+    ],
+    "answer": 0
+   },
+   "short": "Tagliatelles",
+   "big": "A. LES TAGLIATELLES",
+   "voice_q": "Quelles longues pâtes plates ressemblent à des rubans ?",
+   "voice_r": "Les tagliatelles !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

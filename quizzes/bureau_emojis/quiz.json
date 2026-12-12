@@ -1,0 +1,137 @@
+{
+ "title": "AU BUREAU",
+ "logo": "🗂️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🗂️",
+   "📎",
+   "🖨️",
+   "💼",
+   "✏️"
+  ]
+ },
+ "accroche_screen": "10 OBJETS\nDE BUREAU !",
+ "accroche_voice": "Dix objets de bureau cachés dans les émojis. Au travail !",
+ "default_qtext": "QUEL\nOBJET ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📄📄🔩"
+   },
+   "short": "Agrafeuse",
+   "big": "L'AGRAFEUSE",
+   "voice_r": "C'est l'agrafeuse ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📎"
+   },
+   "short": "Trombone",
+   "big": "LE\nTROMBONE",
+   "voice_r": "C'est le trombone !",
+   "voice_q": "Au suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📄🕳️🕳️"
+   },
+   "short": "Perforatrice",
+   "big": "LA PERFORA-\nTRICE",
+   "voice_r": "C'est la perforatrice ! Bien joué !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🟨📝"
+   },
+   "short": "Post-it",
+   "big": "LE\nPOST-IT",
+   "voice_r": "C'est le post-it !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🗂️📄"
+   },
+   "short": "Classeur",
+   "big": "LE\nCLASSEUR",
+   "voice_r": "C'est le classeur !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📄🖨️"
+   },
+   "short": "Imprimante",
+   "big": "L'IMPRI-\nMANTE",
+   "voice_r": "C'est l'imprimante ! Bravo !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎞️✂️📦"
+   },
+   "short": "Ruban adhésif",
+   "big": "LE RUBAN\nADHÉSIF",
+   "voice_r": "C'est le ruban adhésif !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🖋️🔴📄"
+   },
+   "short": "Tampon",
+   "big": "LE\nTAMPON",
+   "voice_r": "C'est le tampon !",
+   "voice_q": "Facile ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪑🔄"
+   },
+   "short": "Chaise de",
+   "big": "LA CHAISE\nPIVOTANTE",
+   "voice_r": "C'est la chaise pivotante !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🖱️💻"
+   },
+   "short": "Souris",
+   "big": "LA\nSOURIS",
+   "voice_r": "C'est la souris de l'ordinateur !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
