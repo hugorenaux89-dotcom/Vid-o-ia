@@ -1,0 +1,221 @@
+{
+ "title": "PIERRES PRÉCIEUSES",
+ "logo": "💎",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "💎",
+   "💍",
+   "👑",
+   "✨",
+   "⛏️"
+  ]
+ },
+ "accroche_screen": "10 QUESTIONS\nQUI BRILLENT !",
+ "accroche_voice": "Dix questions sur les pierres précieuses. Ça va briller !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔴",
+    "prompt": "De quelle couleur est un rubis ?",
+    "options": [
+     "Rouge",
+     "Vert",
+     "Bleu",
+     "Jaune"
+    ],
+    "answer": 0
+   },
+   "short": "Rouge",
+   "big": "A. ROUGE",
+   "voice_q": "De quelle couleur est un rubis ?",
+   "voice_r": "Rouge ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🟢",
+    "prompt": "Quelle pierre précieuse est verte ?",
+    "options": [
+     "L'émeraude",
+     "Le rubis",
+     "Le saphir",
+     "L'opale"
+    ],
+    "answer": 0
+   },
+   "short": "Émeraude",
+   "big": "A. L'ÉMERAUDE",
+   "voice_q": "Quelle pierre précieuse est verte ?",
+   "voice_r": "L'émeraude !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔵",
+    "prompt": "Quelle pierre précieuse est le plus souvent bleue ?",
+    "options": [
+     "Le saphir",
+     "Le rubis",
+     "L'émeraude",
+     "L'ambre"
+    ],
+    "answer": 0
+   },
+   "short": "Saphir",
+   "big": "A. LE SAPHIR",
+   "voice_q": "Quelle pierre précieuse est le plus souvent bleue ?",
+   "voice_r": "Le saphir ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🟣",
+    "prompt": "De quelle couleur est l'améthyste ?",
+    "options": [
+     "Violette",
+     "Orange",
+     "Blanche",
+     "Noire"
+    ],
+    "answer": 0
+   },
+   "short": "Violette",
+   "big": "A. VIOLETTE",
+   "voice_q": "De quelle couleur est l'améthyste ?",
+   "voice_r": "Violette !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦟",
+    "prompt": "Quelle matière dorée peut contenir des insectes très anciens ?",
+    "options": [
+     "L'ambre",
+     "Le jade",
+     "Le quartz",
+     "La perle"
+    ],
+    "answer": 0
+   },
+   "short": "Ambre",
+   "big": "A. L'AMBRE",
+   "voice_q": "Quelle matière dorée peut contenir des insectes très anciens ?",
+   "voice_r": "L'ambre, de la résine fossile !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦪",
+    "prompt": "Quel animal fabrique les perles ?",
+    "options": [
+     "L'huître",
+     "Le crabe",
+     "La méduse",
+     "L'oursin"
+    ],
+    "answer": 0
+   },
+   "short": "Huître",
+   "big": "A. L'HUÎTRE",
+   "voice_q": "Quel animal fabrique les perles ?",
+   "voice_r": "L'huître ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐉",
+    "prompt": "Quelle pierre verte est très précieuse en Chine ?",
+    "options": [
+     "Le jade",
+     "Le rubis",
+     "Le saphir",
+     "Le diamant"
+    ],
+    "answer": 0
+   },
+   "short": "Jade",
+   "big": "A. LE JADE",
+   "voice_q": "Quelle pierre verte est très précieuse en Chine ?",
+   "voice_r": "Le jade !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌈",
+    "prompt": "Quelle pierre brille de toutes les couleurs comme un arc-en-ciel ?",
+    "options": [
+     "L'opale",
+     "Le charbon",
+     "Le granit",
+     "La craie"
+    ],
+    "answer": 0
+   },
+   "short": "Opale",
+   "big": "A. L'OPALE",
+   "voice_q": "Quelle pierre brille de toutes les couleurs comme un arc-en-ciel ?",
+   "voice_r": "L'opale !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚫",
+    "prompt": "Le diamant est fait du même élément que...",
+    "options": [
+     "Le charbon",
+     "Le fer",
+     "Le sel",
+     "L'or"
+    ],
+    "answer": 0
+   },
+   "short": "Charbon",
+   "big": "A. LE CHARBON",
+   "voice_q": "Le diamant est fait du même élément que...",
+   "voice_r": "Le charbon, du carbone !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚖️",
+    "prompt": "Comment s'appelle un spécialiste qui taille les pierres précieuses ?",
+    "options": [
+     "Un lapidaire",
+     "Un orfèvre",
+     "Un forgeron",
+     "Un potier"
+    ],
+    "answer": 0
+   },
+   "short": "Lapidaire",
+   "big": "A. UN LAPIDAIRE",
+   "voice_q": "Comment s'appelle un spécialiste qui taille les pierres précieuses ?",
+   "voice_r": "Un lapidaire !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

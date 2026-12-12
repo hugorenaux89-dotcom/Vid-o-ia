@@ -1,0 +1,221 @@
+{
+ "title": "BONJOUR DU MONDE",
+ "logo": "👋",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "👋",
+   "🌍",
+   "🗣️",
+   "😊",
+   "🌐"
+  ]
+ },
+ "accroche_screen": "DIS BONJOUR\nDANS 10 LANGUES !",
+ "accroche_voice": "Dix façons de dire bonjour dans le monde. Devine la langue !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "Comment dit-on bonjour en allemand ?",
+    "options": [
+     "Guten Tag",
+     "Buongiorno",
+     "Bom dia",
+     "Dzień dobry"
+    ],
+    "answer": 0
+   },
+   "short": "Guten Tag",
+   "big": "A. GUTEN TAG",
+   "voice_q": "Comment dit-on bonjour en allemand ?",
+   "voice_r": "Guten Tag ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "Comment dit-on bonjour le matin en italien ?",
+    "options": [
+     "Buongiorno",
+     "Guten Morgen",
+     "Bom dia",
+     "Goedemorgen"
+    ],
+    "answer": 0
+   },
+   "short": "Buongiorno",
+   "big": "A. BUONGIORNO",
+   "voice_q": "Comment dit-on bonjour le matin en italien ?",
+   "voice_r": "Buongiorno !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇷",
+    "prompt": "Comment dit-on bonjour le matin en portugais ?",
+    "options": [
+     "Bom dia",
+     "Buenos días",
+     "Buongiorno",
+     "God morgon"
+    ],
+    "answer": 0
+   },
+   "short": "Bom dia",
+   "big": "A. BOM DIA",
+   "voice_q": "Comment dit-on bonjour le matin en portugais ?",
+   "voice_r": "Bom dia ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "Quel salut se dit les mains jointes en Inde ?",
+    "options": [
+     "Namasté",
+     "Aloha",
+     "Shalom",
+     "Jambo"
+    ],
+    "answer": 0
+   },
+   "short": "Namasté",
+   "big": "A. NAMASTÉ",
+   "voice_q": "Quel salut se dit les mains jointes en Inde ?",
+   "voice_r": "Namasté !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌺",
+    "prompt": "Quel mot sert à dire bonjour à Hawaï ?",
+    "options": [
+     "Aloha",
+     "Salam",
+     "Hallo",
+     "Merhaba"
+    ],
+    "answer": 0
+   },
+   "short": "Aloha",
+   "big": "A. ALOHA",
+   "voice_q": "Quel mot sert à dire bonjour à Hawaï ?",
+   "voice_r": "Aloha !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇪",
+    "prompt": "Quel mot swahili veut dire bonjour au Kenya ?",
+    "options": [
+     "Jambo",
+     "Hej",
+     "Ahoj",
+     "Sawubona"
+    ],
+    "answer": 0
+   },
+   "short": "Jambo",
+   "big": "A. JAMBO",
+   "voice_q": "Quel mot swahili veut dire bonjour au Kenya ?",
+   "voice_r": "Jambo ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇺",
+    "prompt": "Quel mot familier veut dire salut en russe ?",
+    "options": [
+     "Privet",
+     "Merhaba",
+     "Hej",
+     "Ahoj"
+    ],
+    "answer": 0
+   },
+   "short": "Privet",
+   "big": "A. PRIVET",
+   "voice_q": "Quel mot familier veut dire salut en russe ?",
+   "voice_r": "Privet !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "Quel petit mot veut dire salut en suédois ?",
+    "options": [
+     "Hej",
+     "Hola",
+     "Ciao",
+     "Salut"
+    ],
+    "answer": 0
+   },
+   "short": "Hej",
+   "big": "A. HEJ",
+   "voice_q": "Quel petit mot veut dire salut en suédois ?",
+   "voice_r": "Hej, qui se prononce hé !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "Comment dit-on bonjour en turc ?",
+    "options": [
+     "Merhaba",
+     "Namasté",
+     "Aloha",
+     "Privet"
+    ],
+    "answer": 0
+   },
+   "short": "Merhaba",
+   "big": "A. MERHABA",
+   "voice_q": "Comment dit-on bonjour en turc ?",
+   "voice_r": "Merhaba !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇱",
+    "prompt": "Quel mot hébreu veut dire à la fois bonjour et paix ?",
+    "options": [
+     "Shalom",
+     "Salam",
+     "Jambo",
+     "Aloha"
+    ],
+    "answer": 0
+   },
+   "short": "Shalom",
+   "big": "A. SHALOM",
+   "voice_q": "Quel mot hébreu veut dire à la fois bonjour et paix ?",
+   "voice_r": "Shalom !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

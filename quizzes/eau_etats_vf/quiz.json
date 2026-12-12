@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "💧",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "💧",
+   "🧊",
+   "♨️",
+   "☁️",
+   "🌡️"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nGLACE, EAU, VAPEUR !",
+ "accroche_voice": "Vrai ou faux, spécial eau, glace et vapeur. Ça va chauffer !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧊",
+    "text": "L'eau gèle à zéro degré.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'eau gèle à zéro degré.",
+   "voice_r": "Vrai ! À zéro degré Celsius !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌿",
+    "text": "La rosée du matin vient de la pluie de la nuit.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La rosée du matin vient de la pluie de la nuit.",
+   "voice_r": "Faux ! C'est l'humidité de l'air qui se dépose au froid !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👕",
+    "text": "Le linge sèche parce que l'eau s'évapore.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le linge sèche parce que l'eau s'évapore.",
+   "voice_r": "Vrai ! L'eau part dans l'air sous forme de vapeur !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🫖",
+    "text": "Une casserole d'eau avec un couvercle bout plus vite.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une casserole d'eau avec un couvercle bout plus vite.",
+   "voice_r": "Vrai ! Le couvercle garde la chaleur !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍼",
+    "text": "Une bouteille pleine d'eau peut éclater au congélateur.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une bouteille pleine d'eau peut éclater au congélateur.",
+   "voice_r": "Vrai ! L'eau prend plus de place en gelant !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧂",
+    "text": "L'eau salée gèle plus difficilement que l'eau douce.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'eau salée gèle plus difficilement que l'eau douce.",
+   "voice_r": "Vrai ! C'est pour ça qu'on sale les routes l'hiver !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "☁️",
+    "text": "Les nuages sont faits de fumée.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les nuages sont faits de fumée.",
+   "voice_r": "Faux ! Ils sont faits de minuscules gouttes d'eau ou de glace !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪞",
+    "text": "La buée sur un miroir, c'est de la vapeur qui redevient de l'eau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La buée sur un miroir, c'est de la vapeur qui redevient de l'eau.",
+   "voice_r": "Vrai ! C'est la condensation !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "La plus grande partie de l'eau sur Terre est salée.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La plus grande partie de l'eau sur Terre est salée.",
+   "voice_r": "Vrai ! Presque toute l'eau est dans les océans !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧊",
+    "text": "Le givre se forme quand la vapeur se transforme directement en glace.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le givre se forme quand la vapeur se transforme directement en glace.",
+   "voice_r": "Vrai ! Sans passer par l'eau liquide !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

@@ -1,0 +1,137 @@
+{
+ "title": "MÉNAGE",
+ "logo": "🧹",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧹",
+   "🧽",
+   "🧺",
+   "🫧",
+   "🧼"
+  ]
+ },
+ "accroche_screen": "10 OBJETS\nDU MÉNAGE !",
+ "accroche_voice": "Dix objets du ménage cachés dans les émojis. On fait le grand nettoyage !",
+ "default_qtext": "QUEL\nOBJET ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧹🍂"
+   },
+   "short": "Balai",
+   "big": "LE\nBALAI",
+   "voice_r": "C'est le balai ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪣🧽💦"
+   },
+   "short": "Serpillière",
+   "big": "LA\nSERPILLIÈRE",
+   "voice_r": "C'est la serpillière !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🌀🔌💨"
+   },
+   "short": "Aspirateur",
+   "big": "L'ASPIRA-\nTEUR",
+   "voice_r": "C'est l'aspirateur ! Bien joué !",
+   "voice_q": "Et celle-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👕🔥📐"
+   },
+   "short": "Fer à repasser",
+   "big": "LE FER À\nREPASSER",
+   "voice_r": "C'est le fer à repasser !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👚🪢🦀"
+   },
+   "short": "Pince à linge",
+   "big": "LA PINCE\nÀ LINGE",
+   "voice_r": "C'est la pince à linge !",
+   "voice_q": "Facile ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧺👕"
+   },
+   "short": "Panier à linge",
+   "big": "LE PANIER\nÀ LINGE",
+   "voice_r": "C'est le panier à linge ! Bravo !",
+   "voice_q": "Facile ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪶🧹"
+   },
+   "short": "Plumeau",
+   "big": "LE\nPLUMEAU",
+   "voice_r": "C'est le plumeau !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍽️💦🫧"
+   },
+   "short": "Lave-vaisselle",
+   "big": "LE LAVE-\nVAISSELLE",
+   "voice_r": "C'est le lave-vaisselle !",
+   "voice_q": "On enchaîne !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🗑️♻️"
+   },
+   "short": "Poubelle",
+   "big": "LA\nPOUBELLE",
+   "voice_r": "C'est la poubelle !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧤🧼"
+   },
+   "short": "Gants de",
+   "big": "LES GANTS\nDE MÉNAGE",
+   "voice_r": "Ce sont les gants de ménage !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
