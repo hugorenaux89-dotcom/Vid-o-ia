@@ -40,7 +40,7 @@ emo("onomatopees_emojis", "ONOMATOPÉES", "💥", ["💥", "🔔", "🤧", "🐱
     ("🏎️💨", "Vroum", "VROUM !", "Vroum vroum, fait la voiture !"),
     ("🌊🏊", "Plouf", "PLOUF !", "Plouf, dans la piscine !"),
     ("😴💤", "Ronflement", "RON PSHHH", "Ron pshhh, quelqu'un ronfle !"),
-    ("🐶🦴", "Ouaf", "OUAF !", "Ouaf ouaf, fait le chien !"),
+    ("🐶🦴", "Ouaf", "OUAF !", "Ouaf, ouaf ! C'est le chien qui aboie !"),
 ])
 
 qcm("turquie_qcm", "TURQUIE", "🇹🇷", ["🇹🇷", "🕌", "🎈", "☕", "🧿"], "10 QUESTIONS\nSUR LA TURQUIE !",
