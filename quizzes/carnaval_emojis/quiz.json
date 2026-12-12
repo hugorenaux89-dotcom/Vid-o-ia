@@ -1,0 +1,137 @@
+{
+ "title": "CARNAVAL",
+ "logo": "🎭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎭",
+   "🎊",
+   "🥁",
+   "🪅",
+   "🎉"
+  ]
+ },
+ "accroche_screen": "10 TRUCS\nDU CARNAVAL !",
+ "accroche_voice": "Dix choses du carnaval cachées dans les émojis. Tout le monde déguisé !",
+ "default_qtext": "QUOI ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎊🟡🔴"
+   },
+   "short": "Confettis",
+   "big": "LES\nCONFETTIS",
+   "voice_r": "Ce sont les confettis ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎉〰️🌈"
+   },
+   "short": "Serpentins",
+   "big": "LES\nSERPENTINS",
+   "voice_r": "Ce sont les serpentins !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚚🎨🎉"
+   },
+   "short": "Char",
+   "big": "LE CHAR\nDU CARNAVAL",
+   "voice_r": "C'est le char du carnaval ! Bien joué !",
+   "voice_q": "Et celle-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦸👗🎭"
+   },
+   "short": "Déguisement",
+   "big": "LE\nDÉGUISEMENT",
+   "voice_r": "C'est le déguisement !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚶🚶🎶"
+   },
+   "short": "Défilé",
+   "big": "LE DÉFILÉ",
+   "voice_r": "C'est le défilé !",
+   "voice_q": "Facile ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥁🎺🎶"
+   },
+   "short": "Fanfare",
+   "big": "LA\nFANFARE",
+   "voice_r": "C'est la fanfare ! Bravo !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪶🦚💃"
+   },
+   "short": "Plumes",
+   "big": "LES PLUMES\nDE CARNAVAL",
+   "voice_r": "Ce sont les plumes de carnaval !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎨😃🖌️"
+   },
+   "short": "Maquillage",
+   "big": "LE\nMAQUILLAGE",
+   "voice_r": "C'est le maquillage !",
+   "voice_q": "Au suivant !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍩🧂🎉"
+   },
+   "short": "Beignets",
+   "big": "LES BEIGNETS\nDE CARNAVAL",
+   "voice_r": "Ce sont les beignets de carnaval !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👑🎭🔥"
+   },
+   "short": "Roi Carnaval",
+   "big": "LE ROI\nCARNAVAL",
+   "voice_r": "C'est le roi Carnaval !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

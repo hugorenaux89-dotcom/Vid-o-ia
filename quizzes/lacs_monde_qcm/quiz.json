@@ -1,0 +1,221 @@
+{
+ "title": "LACS",
+ "logo": "🏞️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏞️",
+   "💧",
+   "🚣",
+   "🐟",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "QUEL\nLAC ?",
+ "accroche_voice": "Dix questions sur les lacs du monde. Mets ton gilet, on rame !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦕",
+    "prompt": "Dans quel lac écossais vivrait un monstre célèbre ?",
+    "options": [
+     "Le Loch Ness",
+     "Le Loch Lomond",
+     "Le lac Léman",
+     "Le lac Baïkal"
+    ],
+    "answer": 0
+   },
+   "short": "Loch Ness",
+   "big": "A. LE LOCH NESS",
+   "voice_q": "Dans quel lac écossais vivrait un monstre célèbre ?",
+   "voice_r": "Le Loch Ness, avec Nessie ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📏",
+    "prompt": "Quel est le lac le plus profond du monde ?",
+    "options": [
+     "Le lac Baïkal",
+     "Le lac Titicaca",
+     "Le lac Supérieur",
+     "Le lac de Garde"
+    ],
+    "answer": 0
+   },
+   "short": "Baïkal",
+   "big": "A. LE LAC BAÏKAL",
+   "voice_q": "Quel est le lac le plus profond du monde ?",
+   "voice_r": "C'est le lac Baïkal, en Russie !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏔️",
+    "prompt": "Quel grand lac se trouve entre le Pérou et la Bolivie ?",
+    "options": [
+     "Le lac Titicaca",
+     "Le lac Victoria",
+     "Le lac Tchad",
+     "Le lac Malawi"
+    ],
+    "answer": 0
+   },
+   "short": "Titicaca",
+   "big": "A. LE LAC TITICACA",
+   "voice_q": "Quel grand lac se trouve entre le Pérou et la Bolivie ?",
+   "voice_r": "C'est le lac Titicaca ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "Au bord de quel lac se trouve la ville de Genève ?",
+    "options": [
+     "Le lac Léman",
+     "Le lac de Constance",
+     "Le lac de Côme",
+     "Le lac d'Annecy"
+    ],
+    "answer": 0
+   },
+   "short": "Léman",
+   "big": "A. LE LAC LÉMAN",
+   "voice_q": "Au bord de quel lac se trouve la ville de Genève ?",
+   "voice_r": "C'est le lac Léman !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Quel immense lac salé est parfois appelé une mer ?",
+    "options": [
+     "La mer Caspienne",
+     "La mer du Nord",
+     "La mer Rouge",
+     "La mer Baltique"
+    ],
+    "answer": 0
+   },
+   "short": "Caspienne",
+   "big": "A. LA MER CASPIENNE",
+   "voice_q": "Quel immense lac salé est parfois appelé une mer ?",
+   "voice_r": "C'est la mer Caspienne !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "Comment s'appelle le plus grand des Grands Lacs d'Amérique ?",
+    "options": [
+     "Le lac Supérieur",
+     "Le lac Michigan",
+     "Le lac Érié",
+     "Le lac Huron"
+    ],
+    "answer": 0
+   },
+   "short": "Supérieur",
+   "big": "A. LE LAC SUPÉRIEUR",
+   "voice_q": "Comment s'appelle le plus grand des Grands Lacs d'Amérique ?",
+   "voice_r": "C'est le lac Supérieur ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🩷",
+    "prompt": "Dans quel pays se trouve le lac Rose ?",
+    "options": [
+     "Le Sénégal",
+     "Le Maroc",
+     "Le Kenya",
+     "L'Égypte"
+    ],
+    "answer": 0
+   },
+   "short": "Sénégal",
+   "big": "A. LE SÉNÉGAL",
+   "voice_q": "Dans quel pays se trouve le lac Rose ?",
+   "voice_r": "Au Sénégal, près de Dakar !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📐",
+    "prompt": "Quel est le lac le plus long du monde ?",
+    "options": [
+     "Le lac Tanganyika",
+     "Le lac Baïkal",
+     "Le lac Léman",
+     "Le lac Titicaca"
+    ],
+    "answer": 0
+   },
+   "short": "Tanganyika",
+   "big": "A. LE LAC TANGANYIKA",
+   "voice_q": "Quel est le lac le plus long du monde ?",
+   "voice_r": "C'est le lac Tanganyika, en Afrique !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Quel est le plus grand lac naturel entièrement en France ?",
+    "options": [
+     "Le lac du Bourget",
+     "Le lac d'Annecy",
+     "Le lac Léman",
+     "Le lac de Serre-Ponçon"
+    ],
+    "answer": 0
+   },
+   "short": "Bourget",
+   "big": "A. LE LAC DU BOURGET",
+   "voice_q": "Quel est le plus grand lac naturel entièrement en France ?",
+   "voice_r": "C'est le lac du Bourget !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏜️",
+    "prompt": "Quel lac d'Afrique a beaucoup rétréci en cinquante ans ?",
+    "options": [
+     "Le lac Tchad",
+     "Le lac Victoria",
+     "Le lac Malawi",
+     "Le lac Kivu"
+    ],
+    "answer": 0
+   },
+   "short": "Tchad",
+   "big": "A. LE LAC TCHAD",
+   "voice_q": "Quel lac d'Afrique a beaucoup rétréci en cinquante ans ?",
+   "voice_r": "C'est le lac Tchad !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

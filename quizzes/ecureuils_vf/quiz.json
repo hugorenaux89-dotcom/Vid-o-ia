@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐿️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐿️",
+   "🌰",
+   "🌳",
+   "🍂",
+   "❄️"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES ÉCUREUILS !",
+ "accroche_voice": "Vrai ou faux, spécial écureuils. Grimpe vite dans l'arbre !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👀",
+    "text": "Un écureuil voit presque derrière lui sans tourner la tête.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un écureuil voit presque derrière lui sans tourner la tête.",
+   "voice_r": "Vrai ! Ses yeux sont placés sur les côtés !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦷",
+    "text": "Les dents de l'écureuil poussent toute sa vie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les dents de l'écureuil poussent toute sa vie.",
+   "voice_r": "Vrai ! Il les use en rongeant !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪂",
+    "text": "Il existe des écureuils qui planent d'arbre en arbre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il existe des écureuils qui planent d'arbre en arbre.",
+   "voice_r": "Vrai ! Ce sont les écureuils volants !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⬇️",
+    "text": "L'écureuil peut descendre d'un arbre la tête la première.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'écureuil peut descendre d'un arbre la tête la première.",
+   "voice_r": "Vrai ! Il tourne ses pattes arrière !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐿️",
+    "text": "En France, l'écureuil le plus courant est gris.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "En France, l'écureuil le plus courant est gris.",
+   "voice_r": "Faux ! C'est l'écureuil roux !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦚",
+    "text": "L'écureuil se sert de sa queue pour garder l'équilibre.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'écureuil se sert de sa queue pour garder l'équilibre.",
+   "voice_r": "Vrai ! Elle l'aide aussi à se protéger du froid !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😴",
+    "text": "L'écureuil roux hiberne tout l'hiver sans jamais se réveiller.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "L'écureuil roux hiberne tout l'hiver sans jamais se réveiller.",
+   "voice_r": "Faux ! Il se réveille souvent pour manger ses réserves !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏠",
+    "text": "Le nid de l'écureuil s'appelle une hutte.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le nid de l'écureuil s'appelle une hutte.",
+   "voice_r": "Faux ! Il s'appelle un nid, ou une boule de branches !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏃",
+    "text": "Un écureuil peut faire des bonds de plusieurs mètres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un écureuil peut faire des bonds de plusieurs mètres.",
+   "voice_r": "Vrai ! Jusqu'à cinq ou six mètres !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍄",
+    "text": "Certains écureuils font sécher des champignons sur les branches.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certains écureuils font sécher des champignons sur les branches.",
+   "voice_r": "Vrai ! Ils les gardent pour l'hiver !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

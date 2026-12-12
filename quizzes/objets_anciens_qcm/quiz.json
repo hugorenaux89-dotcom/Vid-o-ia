@@ -1,0 +1,221 @@
+{
+ "title": "AUTREFOIS",
+ "logo": "🕰️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🕰️",
+   "📻",
+   "☎️",
+   "✒️",
+   "🕯️"
+  ]
+ },
+ "accroche_screen": "À QUOI\nÇA SERVAIT ?",
+ "accroche_voice": "Dix objets d'autrefois, à toi de savoir à quoi ils servaient. Remonte le temps !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☕",
+    "prompt": "À quoi servait un moulin à café ?",
+    "options": [
+     "À moudre les grains de café",
+     "À faire du pain",
+     "À laver le linge",
+     "À couper le bois"
+    ],
+    "answer": 0
+   },
+   "short": "Moudre le café",
+   "big": "A. À MOUDRE LES GRAINS DE CAFÉ",
+   "voice_q": "À quoi servait un moulin à café ?",
+   "voice_r": "À moudre les grains de café ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕯️",
+    "prompt": "Avec quoi s'éclairait-on avant l'électricité ?",
+    "options": [
+     "Une lampe à pétrole",
+     "Une lampe solaire",
+     "Un écran",
+     "Une ampoule"
+    ],
+    "answer": 0
+   },
+   "short": "Lampe à",
+   "big": "A. UNE LAMPE À PÉTROLE",
+   "voice_q": "Avec quoi s'éclairait-on avant l'électricité ?",
+   "voice_r": "Avec une lampe à pétrole, ou des bougies !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎶",
+    "prompt": "Quel appareil jouait de la musique avec un grand pavillon ?",
+    "options": [
+     "Le gramophone",
+     "Le baladeur",
+     "Le micro",
+     "Le synthé"
+    ],
+    "answer": 0
+   },
+   "short": "Gramophone",
+   "big": "A. LE GRAMOPHONE",
+   "voice_q": "Quel appareil jouait de la musique avec un grand pavillon ?",
+   "voice_r": "C'est le gramophone ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⌨️",
+    "prompt": "Avec quoi tapait-on les lettres avant l'ordinateur ?",
+    "options": [
+     "La machine à écrire",
+     "La tablette",
+     "La photocopieuse",
+     "Le fax"
+    ],
+    "answer": 0
+   },
+   "short": "Machine à",
+   "big": "A. LA MACHINE À ÉCRIRE",
+   "voice_q": "Avec quoi tapait-on les lettres avant l'ordinateur ?",
+   "voice_r": "Avec la machine à écrire !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☎️",
+    "prompt": "Comment composait-on un numéro sur les vieux téléphones ?",
+    "options": [
+     "En tournant un cadran",
+     "En parlant",
+     "Avec un écran tactile",
+     "Avec une carte"
+    ],
+    "answer": 0
+   },
+   "short": "Un cadran",
+   "big": "A. EN TOURNANT UN CADRAN",
+   "voice_q": "Comment composait-on un numéro sur les vieux téléphones ?",
+   "voice_r": "En tournant le cadran !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧈",
+    "prompt": "À quoi servait une baratte ?",
+    "options": [
+     "À fabriquer du beurre",
+     "À faire du feu",
+     "À coudre",
+     "À peser"
+    ],
+    "answer": 0
+   },
+   "short": "Faire du",
+   "big": "A. À FABRIQUER DU BEURRE",
+   "voice_q": "À quoi servait une baratte ?",
+   "voice_r": "À fabriquer du beurre ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✒️",
+    "prompt": "Dans quoi trempait-on sa plume pour écrire ?",
+    "options": [
+     "Un encrier",
+     "Un verre d'eau",
+     "Un bol de lait",
+     "Une boîte"
+    ],
+    "answer": 0
+   },
+   "short": "Encrier",
+   "big": "A. UN ENCRIER",
+   "voice_q": "Dans quoi trempait-on sa plume pour écrire ?",
+   "voice_r": "Dans un encrier !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧺",
+    "prompt": "Où les gens allaient-ils laver leur linge au village ?",
+    "options": [
+     "Au lavoir",
+     "Au moulin",
+     "À la forge",
+     "Au marché"
+    ],
+    "answer": 0
+   },
+   "short": "Lavoir",
+   "big": "A. AU LAVOIR",
+   "voice_q": "Où les gens allaient-ils laver leur linge au village ?",
+   "voice_r": "Au lavoir !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛏️",
+    "prompt": "À quoi servait une bassinoire ?",
+    "options": [
+     "À réchauffer le lit",
+     "À faire la soupe",
+     "À arroser",
+     "À ranger les habits"
+    ],
+    "answer": 0
+   },
+   "short": "Réchauffer le",
+   "big": "A. À RÉCHAUFFER LE LIT",
+   "voice_q": "À quoi servait une bassinoire ?",
+   "voice_r": "À réchauffer le lit avec des braises !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📷",
+    "prompt": "Que fallait-il faire avant de voir ses photos argentiques ?",
+    "options": [
+     "Développer la pellicule",
+     "Les imprimer en ligne",
+     "Les envoyer par SMS",
+     "Rien du tout"
+    ],
+    "answer": 0
+   },
+   "short": "Développer la",
+   "big": "A. DÉVELOPPER LA PELLICULE",
+   "voice_q": "Que fallait-il faire avant de voir ses photos argentiques ?",
+   "voice_r": "Il fallait développer la pellicule !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
