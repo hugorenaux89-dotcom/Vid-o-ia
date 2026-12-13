@@ -1,0 +1,221 @@
+{
+ "title": "VERLAN",
+ "logo": "🔄",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔄",
+   "🗣️",
+   "😎",
+   "🔤",
+   "🤪"
+  ]
+ },
+ "accroche_screen": "TU PARLES\nVERLAN ?",
+ "accroche_voice": "Dix mots en verlan. Remets-les à l'endroit !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😩",
+    "prompt": "Que veut dire « relou » ?",
+    "options": [
+     "Lourd",
+     "Rouler",
+     "Loup",
+     "Roux"
+    ],
+    "answer": 0
+   },
+   "short": "Lourd",
+   "big": "A. LOURD",
+   "voice_q": "Que veut dire « relou » ?",
+   "voice_r": "Relou, c'est lourd à l'envers !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤨",
+    "prompt": "Que veut dire « chelou » ?",
+    "options": [
+     "Louche",
+     "Chaud",
+     "Chouette",
+     "Lâche"
+    ],
+    "answer": 0
+   },
+   "short": "Louche",
+   "big": "A. LOUCHE",
+   "voice_q": "Que veut dire « chelou » ?",
+   "voice_r": "Chelou, c'est louche !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤯",
+    "prompt": "Que veut dire « ouf » ?",
+    "options": [
+     "Fou",
+     "Fort",
+     "Fin",
+     "Faux"
+    ],
+    "answer": 0
+   },
+   "short": "Fou",
+   "big": "A. FOU",
+   "voice_q": "Que veut dire « ouf » ?",
+   "voice_r": "Ouf, c'est fou ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👽",
+    "prompt": "Que veut dire « zarbi » ?",
+    "options": [
+     "Bizarre",
+     "Rapide",
+     "Zébré",
+     "Barbu"
+    ],
+    "answer": 0
+   },
+   "short": "Bizarre",
+   "big": "A. BIZARRE",
+   "voice_q": "Que veut dire « zarbi » ?",
+   "voice_r": "Zarbi, c'est bizarre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😠",
+    "prompt": "Que veut dire « vénère » ?",
+    "options": [
+     "Énervé",
+     "Vendu",
+     "Venu",
+     "Verni"
+    ],
+    "answer": 0
+   },
+   "short": "Énervé",
+   "big": "A. ÉNERVÉ",
+   "voice_q": "Que veut dire « vénère » ?",
+   "voice_r": "Vénère, c'est énervé !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Que veut dire « céfran » ?",
+    "options": [
+     "Français",
+     "Fâché",
+     "Fin",
+     "Facile"
+    ],
+    "answer": 0
+   },
+   "short": "Français",
+   "big": "A. FRANÇAIS",
+   "voice_q": "Que veut dire « céfran » ?",
+   "voice_r": "Céfran, c'est français ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧱",
+    "prompt": "Que veut dire « laisse béton » ?",
+    "options": [
+     "Laisse tomber",
+     "Laisse le béton",
+     "Laisse passer",
+     "Laisse dormir"
+    ],
+    "answer": 0
+   },
+   "short": "Laisse tomber",
+   "big": "A. LAISSE TOMBER",
+   "voice_q": "Que veut dire « laisse béton » ?",
+   "voice_r": "Laisse béton, c'est laisse tomber !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔥",
+    "prompt": "Que veut dire « chanmé » ?",
+    "options": [
+     "Méchant",
+     "Chantier",
+     "Champion",
+     "Manger"
+    ],
+    "answer": 0
+   },
+   "short": "Méchant",
+   "big": "A. MÉCHANT",
+   "voice_q": "Que veut dire « chanmé » ?",
+   "voice_r": "Chanmé, c'est méchant, donc génial !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚇",
+    "prompt": "Que veut dire « tromé » ?",
+    "options": [
+     "Métro",
+     "Trop",
+     "Tram",
+     "Mètre"
+    ],
+    "answer": 0
+   },
+   "short": "Métro",
+   "big": "A. MÉTRO",
+   "voice_q": "Que veut dire « tromé » ?",
+   "voice_r": "Tromé, c'est le métro !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔄",
+    "prompt": "Comment s'appelle ce langage qui met les mots à l'envers ?",
+    "options": [
+     "Le verlan",
+     "Le patois",
+     "Le latin",
+     "Le morse"
+    ],
+    "answer": 0
+   },
+   "short": "Verlan",
+   "big": "A. LE VERLAN",
+   "voice_q": "Comment s'appelle ce langage qui met les mots à l'envers ?",
+   "voice_r": "Le verlan, c'est l'envers à l'envers !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

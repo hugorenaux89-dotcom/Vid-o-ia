@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐨",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐨",
+   "🌿",
+   "🇦🇺",
+   "💤",
+   "🌳"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES KOALAS !",
+ "accroche_voice": "Vrai ou faux, spécial koalas. Direction l'Australie !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐻",
+    "text": "Le koala est une sorte d'ours.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le koala est une sorte d'ours.",
+   "voice_r": "Faux ! C'est un marsupial, comme le kangourou !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💤",
+    "text": "Le koala peut dormir jusqu'à vingt heures par jour.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le koala peut dormir jusqu'à vingt heures par jour.",
+   "voice_r": "Vrai ! Ses feuilles lui donnent très peu d'énergie !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👆",
+    "text": "Les koalas ont des empreintes digitales proches des nôtres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les koalas ont des empreintes digitales proches des nôtres.",
+   "voice_r": "Vrai ! Elles se ressemblent énormément !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👜",
+    "text": "Le bébé koala grandit dans la poche de sa mère.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le bébé koala grandit dans la poche de sa mère.",
+   "voice_r": "Vrai ! Pendant environ six mois !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💧",
+    "text": "Le koala boit beaucoup d'eau chaque jour.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le koala boit beaucoup d'eau chaque jour.",
+   "voice_r": "Faux ! Il trouve presque toute son eau dans les feuilles !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "Les koalas sauvages vivent en Afrique.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les koalas sauvages vivent en Afrique.",
+   "voice_r": "Faux ! Ils vivent seulement en Australie !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👶",
+    "text": "Le bébé koala s'appelle un joey.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le bébé koala s'appelle un joey.",
+   "voice_r": "Vrai ! Comme le bébé kangourou !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "☠️",
+    "text": "Les feuilles d'eucalyptus sont toxiques pour beaucoup d'animaux.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les feuilles d'eucalyptus sont toxiques pour beaucoup d'animaux.",
+   "voice_r": "Vrai ! Le koala, lui, sait les digérer !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "✋",
+    "text": "Le koala a deux pouces sur chaque patte avant.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le koala a deux pouces sur chaque patte avant.",
+   "voice_r": "Vrai ! Parfait pour bien s'agripper aux branches !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔊",
+    "text": "Le koala mâle pousse des cris très graves.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le koala mâle pousse des cris très graves.",
+   "voice_r": "Vrai ! On l'entend de très loin !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
