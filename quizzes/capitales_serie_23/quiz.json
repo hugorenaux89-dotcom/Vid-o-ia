@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "TROUVE LA CAPITALE\nDE CES 10 PAYS !",
+ "accroche_voice": "Trouve la capitale de ces dix pays !",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇪"
+   },
+   "qtext": "CAPITALE\nDE LA BELGIQUE ?",
+   "short": "Bruxelles",
+   "big": "BRUXELLES",
+   "voice_q": "Quelle est la capitale de la Belgique ?",
+   "voice_r": "Bruxelles !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇷"
+   },
+   "qtext": "CAPITALE\nDE LA FRANCE ?",
+   "short": "Paris",
+   "big": "PARIS",
+   "voice_q": "Capitale de la France ?",
+   "voice_r": "Paris !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇿"
+   },
+   "qtext": "CAPITALE\nDE LA NOUVELLE-ZÉLANDE ?",
+   "short": "Wellington",
+   "big": "WELLINGTON",
+   "voice_q": "Capitale de la Nouvelle-Zélande ?",
+   "voice_r": "Wellington !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇦"
+   },
+   "qtext": "CAPITALE\nDE L'UKRAINE ?",
+   "short": "Kiev",
+   "big": "KIEV",
+   "voice_q": "Capitale de l'Ukraine ?",
+   "voice_r": "Kiev !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇳"
+   },
+   "qtext": "CAPITALE\nDU SÉNÉGAL ?",
+   "short": "Dakar",
+   "big": "DAKAR",
+   "voice_q": "Capitale du Sénégal ?",
+   "voice_r": "Dakar !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇻🇪"
+   },
+   "qtext": "CAPITALE\nDU VENEZUELA ?",
+   "short": "Caracas",
+   "big": "CARACAS",
+   "voice_q": "Capitale du Venezuela ?",
+   "voice_r": "Caracas !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇶🇦"
+   },
+   "qtext": "CAPITALE\nDU QATAR ?",
+   "short": "Doha",
+   "big": "DOHA",
+   "voice_q": "Capitale du Qatar ?",
+   "voice_r": "Doha !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇩"
+   },
+   "qtext": "CAPITALE\nDU BANGLADESH ?",
+   "short": "Dacca",
+   "big": "DACCA",
+   "voice_q": "Capitale du Bangladesh ?",
+   "voice_r": "Dacca !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇬"
+   },
+   "qtext": "CAPITALE\nDE LA PAPOUASIE-NOUVELLE-GUINÉE ?",
+   "short": "Port Moresby",
+   "big": "PORT MORESBY",
+   "voice_q": "Capitale de la Papouasie-Nouvelle-Guinée ?",
+   "voice_r": "Port Moresby !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇹"
+   },
+   "qtext": "CAPITALE\nDE MALTE ?",
+   "short": "La Valette",
+   "big": "LA VALETTE",
+   "voice_q": "Capitale de Malte ?",
+   "voice_r": "La Valette !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

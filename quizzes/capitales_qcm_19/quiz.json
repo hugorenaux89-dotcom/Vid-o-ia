@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "Quelle est la capitale des États-Unis ?",
+    "options": [
+     "La Havane",
+     "Port-au-Prince",
+     "Washington",
+     "Saint-Domingue"
+    ],
+    "answer": 2
+   },
+   "short": "Washington",
+   "big": "C. WASHINGTON",
+   "voice_q": "Quelle est la capitale des États-Unis ?",
+   "voice_r": "Washington !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇸",
+    "prompt": "Quelle est la capitale de l'Espagne ?",
+    "options": [
+     "Madrid",
+     "Athènes",
+     "Moscou",
+     "Oslo"
+    ],
+    "answer": 0
+   },
+   "short": "Madrid",
+   "big": "A. MADRID",
+   "voice_q": "Quelle est la capitale de l'Espagne ?",
+   "voice_r": "Madrid !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇳",
+    "prompt": "Quelle est la capitale du Sénégal ?",
+    "options": [
+     "Khartoum",
+     "Nairobi",
+     "Dakar",
+     "Niamey"
+    ],
+    "answer": 2
+   },
+   "short": "Dakar",
+   "big": "C. DAKAR",
+   "voice_q": "Quelle est la capitale du Sénégal ?",
+   "voice_r": "Dakar !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "Quelle est la capitale de l'Afrique du Sud ?",
+    "options": [
+     "Kampala",
+     "Bamako",
+     "Pretoria",
+     "Rabat"
+    ],
+    "answer": 2
+   },
+   "short": "Pretoria",
+   "big": "C. PRETORIA",
+   "voice_q": "Quelle est la capitale de l'Afrique du Sud ?",
+   "voice_r": "Pretoria !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇰",
+    "prompt": "Quelle est la capitale du Danemark ?",
+    "options": [
+     "Kiev",
+     "Tirana",
+     "Copenhague",
+     "Moscou"
+    ],
+    "answer": 2
+   },
+   "short": "Copenhague",
+   "big": "C. COPENHAGUE",
+   "voice_q": "Quelle est la capitale du Danemark ?",
+   "voice_r": "Copenhague !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇧",
+    "prompt": "Quelle est la capitale du Liban ?",
+    "options": [
+     "Vientiane",
+     "Dacca",
+     "Singapour",
+     "Beyrouth"
+    ],
+    "answer": 3
+   },
+   "short": "Beyrouth",
+   "big": "D. BEYROUTH",
+   "voice_q": "Quelle est la capitale du Liban ?",
+   "voice_r": "Beyrouth !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇺",
+    "prompt": "Quelle est la capitale du Luxembourg ?",
+    "options": [
+     "Londres",
+     "Tallinn",
+     "Moscou",
+     "Luxembourg"
+    ],
+    "answer": 3
+   },
+   "short": "Luxembourg",
+   "big": "D. LUXEMBOURG",
+   "voice_q": "Quelle est la capitale du Luxembourg ?",
+   "voice_r": "Luxembourg !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇫",
+    "prompt": "Quelle est la capitale de l'Afghanistan ?",
+    "options": [
+     "New Delhi",
+     "Bagdad",
+     "Kaboul",
+     "Riyad"
+    ],
+    "answer": 2
+   },
+   "short": "Kaboul",
+   "big": "C. KABOUL",
+   "voice_q": "Quelle est la capitale de l'Afghanistan ?",
+   "voice_r": "Kaboul !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇳",
+    "prompt": "Quelle est la capitale de la Guinée ?",
+    "options": [
+     "Port-Louis",
+     "Conakry",
+     "Abuja",
+     "Accra"
+    ],
+    "answer": 1
+   },
+   "short": "Conakry",
+   "big": "B. CONAKRY",
+   "voice_q": "Quelle est la capitale de la Guinée ?",
+   "voice_r": "Conakry !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇿",
+    "prompt": "Quelle est la capitale du Kazakhstan ?",
+    "options": [
+     "Astana",
+     "Tokyo",
+     "Amman",
+     "Jakarta"
+    ],
+    "answer": 0
+   },
+   "short": "Astana",
+   "big": "A. ASTANA",
+   "voice_q": "Quelle est la capitale du Kazakhstan ?",
+   "voice_r": "Astana !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

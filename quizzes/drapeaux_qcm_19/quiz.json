@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇦🇷",
+   "🇦🇱",
+   "🇨🇾",
+   "🇫🇯",
+   "🇲🇷"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bangladesh",
+     "Émirats arabes unis",
+     "Inde",
+     "Liban"
+    ],
+    "answer": 2
+   },
+   "short": "Inde",
+   "big": "C. INDE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "L'Inde !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Ghana",
+     "Mauritanie",
+     "Bénin",
+     "Maroc"
+    ],
+    "answer": 3
+   },
+   "short": "Maroc",
+   "big": "D. MAROC",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Maroc !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Nouvelle-Zélande",
+     "Australie",
+     "Papouasie-Nouvelle-Guinée",
+     "Fidji"
+    ],
+    "answer": 0
+   },
+   "short": "Nouvelle-Zélan",
+   "big": "A. NOUVELLE-ZÉLANDE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Nouvelle-Zélande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇲",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Afrique du Sud",
+     "Angola",
+     "Cameroun",
+     "Burkina Faso"
+    ],
+    "answer": 2
+   },
+   "short": "Cameroun",
+   "big": "C. CAMEROUN",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Cameroun !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Libye",
+     "Tunisie",
+     "Afrique du Sud",
+     "Mali"
+    ],
+    "answer": 2
+   },
+   "short": "Afrique du Sud",
+   "big": "C. AFRIQUE DU SUD",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Afrique du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇫",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tchad",
+     "Burkina Faso",
+     "Égypte",
+     "Maurice"
+    ],
+    "answer": 1
+   },
+   "short": "Burkina Faso",
+   "big": "B. BURKINA FASO",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Burkina Faso !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Afghanistan",
+     "Émirats arabes unis",
+     "Japon",
+     "Jordanie"
+    ],
+    "answer": 1
+   },
+   "short": "Émirats arabes",
+   "big": "B. ÉMIRATS ARABES UNIS",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Les Émirats arabes unis !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Kazakhstan",
+     "Jordanie",
+     "Corée du Sud",
+     "Indonésie"
+    ],
+    "answer": 1
+   },
+   "short": "Jordanie",
+   "big": "B. JORDANIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Jordanie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Biélorussie",
+     "Suisse",
+     "Allemagne",
+     "Monténégro"
+    ],
+    "answer": 0
+   },
+   "short": "Biélorussie",
+   "big": "A. BIÉLORUSSIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Biélorussie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Cuba",
+     "Jamaïque",
+     "Uruguay",
+     "Brésil"
+    ],
+    "answer": 2
+   },
+   "short": "Uruguay",
+   "big": "C. URUGUAY",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "L'Uruguay !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

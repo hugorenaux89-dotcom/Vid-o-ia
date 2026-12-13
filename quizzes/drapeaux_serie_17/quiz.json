@@ -1,0 +1,137 @@
+{
+ "title": "QUIZ DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇲🇩",
+   "🇧🇾",
+   "🇬🇹",
+   "🇹🇭",
+   "🇬🇷"
+  ]
+ },
+ "accroche_screen": "SEULS LES EXPERTS\nFONT 10/10 !",
+ "accroche_voice": "Seuls les experts font dix sur dix !",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇹"
+   },
+   "short": "Italie",
+   "big": "ITALIE",
+   "voice_r": "L'Italie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇺"
+   },
+   "short": "Russie",
+   "big": "RUSSIE",
+   "voice_r": "La Russie !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇷"
+   },
+   "short": "Argentine",
+   "big": "ARGENTINE",
+   "voice_r": "L'Argentine !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇦"
+   },
+   "short": "Ukraine",
+   "big": "UKRAINE",
+   "voice_r": "L'Ukraine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇱"
+   },
+   "short": "Pays-Bas",
+   "big": "PAYS-BAS",
+   "voice_r": "Les Pays-Bas !",
+   "voice_q": "Facile ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇸"
+   },
+   "short": "Islande",
+   "big": "ISLANDE",
+   "voice_r": "L'Islande !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇶🇦"
+   },
+   "short": "Qatar",
+   "big": "QATAR",
+   "voice_r": "Le Qatar !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇫"
+   },
+   "short": "Afghanistan",
+   "big": "AFGHANISTAN",
+   "voice_r": "L'Afghanistan !",
+   "voice_q": "Et celle-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇼"
+   },
+   "short": "Rwanda",
+   "big": "RWANDA",
+   "voice_r": "Le Rwanda !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇿"
+   },
+   "short": "Tanzanie",
+   "big": "TANZANIE",
+   "voice_r": "La Tanzanie !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

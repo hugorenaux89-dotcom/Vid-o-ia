@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nQUI FAIT 10/10 ?",
+ "accroche_voice": "Capitales ! Qui fait dix sur dix ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇧"
+   },
+   "qtext": "CAPITALE\nDU ROYAUME-UNI ?",
+   "short": "Londres",
+   "big": "LONDRES",
+   "voice_q": "Quelle est la capitale du Royaume-Uni ?",
+   "voice_r": "Londres !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇬"
+   },
+   "qtext": "CAPITALE\nDE L'ÉGYPTE ?",
+   "short": "Le Caire",
+   "big": "LE CAIRE",
+   "voice_q": "Capitale de l'Égypte ?",
+   "voice_r": "Le Caire !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇪"
+   },
+   "qtext": "CAPITALE\nDE L'IRLANDE ?",
+   "short": "Dublin",
+   "big": "DUBLIN",
+   "voice_q": "Capitale de l'Irlande ?",
+   "voice_r": "Dublin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇲"
+   },
+   "qtext": "CAPITALE\nDU CAMEROUN ?",
+   "short": "Yaoundé",
+   "big": "YAOUNDÉ",
+   "voice_q": "Capitale du Cameroun ?",
+   "voice_r": "Yaoundé !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇭"
+   },
+   "qtext": "CAPITALE\nDE LA THAÏLANDE ?",
+   "short": "Bangkok",
+   "big": "BANGKOK",
+   "voice_q": "Capitale de la Thaïlande ?",
+   "voice_r": "Bangkok !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇪"
+   },
+   "qtext": "CAPITALE\nDES ÉMIRATS ARABES UNIS ?",
+   "short": "Abou Dabi",
+   "big": "ABOU DABI",
+   "voice_q": "Capitale des Émirats arabes unis ?",
+   "voice_r": "Abou Dabi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇺"
+   },
+   "qtext": "CAPITALE\nDE CUBA ?",
+   "short": "La Havane",
+   "big": "LA HAVANE",
+   "voice_q": "Capitale de Cuba ?",
+   "voice_r": "La Havane !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇯"
+   },
+   "qtext": "CAPITALE\nDU BÉNIN ?",
+   "short": "Porto-Novo",
+   "big": "PORTO-NOVO",
+   "voice_q": "Capitale du Bénin ?",
+   "voice_r": "Porto-Novo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇹"
+   },
+   "qtext": "CAPITALE\nDU GUATEMALA ?",
+   "short": "Guatemala",
+   "big": "GUATEMALA",
+   "voice_q": "Capitale du Guatemala ?",
+   "voice_r": "Guatemala !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇮"
+   },
+   "qtext": "CAPITALE\nDE LA SLOVÉNIE ?",
+   "short": "Ljubljana",
+   "big": "LJUBLJANA",
+   "voice_q": "Capitale de la Slovénie ?",
+   "voice_r": "Ljubljana !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

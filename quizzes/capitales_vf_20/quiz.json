@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇦",
+    "text": "Washington est la capitale du Canada.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Washington est la capitale du Canada.",
+   "voice_r": "Faux ! C'est Ottawa !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇷",
+    "text": "Quito est la capitale du Brésil.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Quito est la capitale du Brésil.",
+   "voice_r": "Faux ! C'est Brasilia !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇱",
+    "text": "Amsterdam est la capitale des Pays-Bas.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Amsterdam est la capitale des Pays-Bas.",
+   "voice_r": "Vrai ! C'est bien Amsterdam !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇮",
+    "text": "Yamoussoukro est la capitale de la Côte d'Ivoire.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Yamoussoukro est la capitale de la Côte d'Ivoire.",
+   "voice_r": "Vrai ! C'est bien Yamoussoukro !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇲",
+    "text": "Yaoundé est la capitale du Cameroun.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Yaoundé est la capitale du Cameroun.",
+   "voice_r": "Vrai ! C'est bien Yaoundé !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇱🇺",
+    "text": "Luxembourg est la capitale du Luxembourg.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Luxembourg est la capitale du Luxembourg.",
+   "voice_r": "Vrai ! C'est bien Luxembourg !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇭",
+    "text": "Kaboul est la capitale des Philippines.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Kaboul est la capitale des Philippines.",
+   "voice_r": "Faux ! C'est Manille !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇷🇼",
+    "text": "Kigali est la capitale du Rwanda.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Kigali est la capitale du Rwanda.",
+   "voice_r": "Vrai ! C'est bien Kigali !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇬🇹",
+    "text": "Sucre est la capitale du Guatemala.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Sucre est la capitale du Guatemala.",
+   "voice_r": "Faux ! C'est Guatemala !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇪",
+    "text": "Berlin est la capitale du Monténégro.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Berlin est la capitale du Monténégro.",
+   "voice_r": "Faux ! C'est Podgorica !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

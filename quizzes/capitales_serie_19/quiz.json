@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nQUI FAIT 10/10 ?",
+ "accroche_voice": "Capitales ! Qui fait dix sur dix ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇵"
+   },
+   "qtext": "CAPITALE\nDU JAPON ?",
+   "short": "Tokyo",
+   "big": "TOKYO",
+   "voice_q": "Quelle est la capitale du Japon ?",
+   "voice_r": "Tokyo !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇺"
+   },
+   "qtext": "CAPITALE\nDE L'AUSTRALIE ?",
+   "short": "Canberra",
+   "big": "CANBERRA",
+   "voice_q": "Capitale de l'Australie ?",
+   "voice_r": "Canberra !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇷"
+   },
+   "qtext": "CAPITALE\nDE LA TURQUIE ?",
+   "short": "Ankara",
+   "big": "ANKARA",
+   "voice_q": "Capitale de la Turquie ?",
+   "voice_r": "Ankara !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇹"
+   },
+   "qtext": "CAPITALE\nDE L'AUTRICHE ?",
+   "short": "Vienne",
+   "big": "VIENNE",
+   "voice_q": "Capitale de l'Autriche ?",
+   "voice_r": "Vienne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇱"
+   },
+   "qtext": "CAPITALE\nDE LA POLOGNE ?",
+   "short": "Varsovie",
+   "big": "VARSOVIE",
+   "voice_q": "Capitale de la Pologne ?",
+   "voice_r": "Varsovie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇭"
+   },
+   "qtext": "CAPITALE\nDU GHANA ?",
+   "short": "Accra",
+   "big": "ACCRA",
+   "voice_q": "Capitale du Ghana ?",
+   "voice_r": "Accra !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇴"
+   },
+   "qtext": "CAPITALE\nDE LA ROUMANIE ?",
+   "short": "Bucarest",
+   "big": "BUCAREST",
+   "voice_q": "Capitale de la Roumanie ?",
+   "voice_r": "Bucarest !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇭"
+   },
+   "qtext": "CAPITALE\nDU CAMBODGE ?",
+   "short": "Phnom Penh",
+   "big": "PHNOM PENH",
+   "voice_q": "Capitale du Cambodge ?",
+   "voice_r": "Phnom Penh !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇦"
+   },
+   "qtext": "CAPITALE\nDU LAOS ?",
+   "short": "Vientiane",
+   "big": "VIENTIANE",
+   "voice_q": "Capitale du Laos ?",
+   "voice_r": "Vientiane !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇰"
+   },
+   "qtext": "CAPITALE\nDE LA SLOVAQUIE ?",
+   "short": "Bratislava",
+   "big": "BRATISLAVA",
+   "voice_q": "Capitale de la Slovaquie ?",
+   "voice_r": "Bratislava !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

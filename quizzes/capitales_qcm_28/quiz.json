@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇷",
+    "prompt": "Quelle est la capitale de la Grèce ?",
+    "options": [
+     "Sarajevo",
+     "Belgrade",
+     "Athènes",
+     "Stockholm"
+    ],
+    "answer": 2
+   },
+   "short": "Athènes",
+   "big": "C. ATHÈNES",
+   "voice_q": "Quelle est la capitale de la Grèce ?",
+   "voice_r": "Athènes !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "Quelle est la capitale de la Chine ?",
+    "options": [
+     "Pékin",
+     "Damas",
+     "Téhéran",
+     "Vientiane"
+    ],
+    "answer": 0
+   },
+   "short": "Pékin",
+   "big": "A. PÉKIN",
+   "voice_q": "Quelle est la capitale de la Chine ?",
+   "voice_r": "Pékin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "Quelle est la capitale de la Pologne ?",
+    "options": [
+     "Dublin",
+     "Tirana",
+     "Varsovie",
+     "Minsk"
+    ],
+    "answer": 2
+   },
+   "short": "Varsovie",
+   "big": "C. VARSOVIE",
+   "voice_q": "Quelle est la capitale de la Pologne ?",
+   "voice_r": "Varsovie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "Quelle est la capitale de l'Ukraine ?",
+    "options": [
+     "Bucarest",
+     "Bruxelles",
+     "Kiev",
+     "Berne"
+    ],
+    "answer": 2
+   },
+   "short": "Kiev",
+   "big": "C. KIEV",
+   "voice_q": "Quelle est la capitale de l'Ukraine ?",
+   "voice_r": "Kiev !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "Quelle est la capitale de la Côte d'Ivoire ?",
+    "options": [
+     "Yamoussoukro",
+     "Pretoria",
+     "Lomé",
+     "Tripoli"
+    ],
+    "answer": 0
+   },
+   "short": "Yamoussoukro",
+   "big": "A. YAMOUSSOUKRO",
+   "voice_q": "Quelle est la capitale de la Côte d'Ivoire ?",
+   "voice_r": "Yamoussoukro !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇬",
+    "prompt": "Quelle est la capitale du Nigeria ?",
+    "options": [
+     "Dodoma",
+     "Tunis",
+     "Abuja",
+     "Rabat"
+    ],
+    "answer": 2
+   },
+   "short": "Abuja",
+   "big": "C. ABUJA",
+   "voice_q": "Quelle est la capitale du Nigeria ?",
+   "voice_r": "Abuja !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇪",
+    "prompt": "Quelle est la capitale des Émirats arabes unis ?",
+    "options": [
+     "Bangkok",
+     "Ankara",
+     "Abou Dabi",
+     "Oulan-Bator"
+    ],
+    "answer": 2
+   },
+   "short": "Abou Dabi",
+   "big": "C. ABOU DABI",
+   "voice_q": "Quelle est la capitale des Émirats arabes unis ?",
+   "voice_r": "Abou Dabi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇷",
+    "prompt": "Quelle est la capitale de la Mauritanie ?",
+    "options": [
+     "Kinshasa",
+     "Conakry",
+     "Nouakchott",
+     "Bamako"
+    ],
+    "answer": 2
+   },
+   "short": "Nouakchott",
+   "big": "C. NOUAKCHOTT",
+   "voice_q": "Quelle est la capitale de la Mauritanie ?",
+   "voice_r": "Nouakchott !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇿",
+    "prompt": "Quelle est la capitale du Kazakhstan ?",
+    "options": [
+     "Astana",
+     "Katmandou",
+     "Oulan-Bator",
+     "Bangkok"
+    ],
+    "answer": 0
+   },
+   "short": "Astana",
+   "big": "A. ASTANA",
+   "voice_q": "Quelle est la capitale du Kazakhstan ?",
+   "voice_r": "Astana !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇬",
+    "prompt": "Quelle est la capitale de la Papouasie-Nouvelle-Guinée ?",
+    "options": [
+     "Canberra",
+     "Suva",
+     "Wellington",
+     "Port Moresby"
+    ],
+    "answer": 3
+   },
+   "short": "Port Moresby",
+   "big": "D. PORT MORESBY",
+   "voice_q": "Quelle est la capitale de la Papouasie-Nouvelle-Guinée ?",
+   "voice_r": "Port Moresby !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

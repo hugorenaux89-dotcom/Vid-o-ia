@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "Quelle est la capitale du Royaume-Uni ?",
+    "options": [
+     "Reykjavik",
+     "Copenhague",
+     "Londres",
+     "Stockholm"
+    ],
+    "answer": 2
+   },
+   "short": "Londres",
+   "big": "C. LONDRES",
+   "voice_q": "Quelle est la capitale du Royaume-Uni ?",
+   "voice_r": "Londres !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇵",
+    "prompt": "Quelle est la capitale du Japon ?",
+    "options": [
+     "Tokyo",
+     "Singapour",
+     "Tachkent",
+     "Vientiane"
+    ],
+    "answer": 0
+   },
+   "short": "Tokyo",
+   "big": "A. TOKYO",
+   "voice_q": "Quelle est la capitale du Japon ?",
+   "voice_r": "Tokyo !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇪",
+    "prompt": "Quelle est la capitale de l'Irlande ?",
+    "options": [
+     "Luxembourg",
+     "Zagreb",
+     "Riga",
+     "Dublin"
+    ],
+    "answer": 3
+   },
+   "short": "Dublin",
+   "big": "D. DUBLIN",
+   "voice_q": "Quelle est la capitale de l'Irlande ?",
+   "voice_r": "Dublin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇹",
+    "prompt": "Quelle est la capitale de l'Autriche ?",
+    "options": [
+     "Vienne",
+     "Sofia",
+     "Madrid",
+     "Stockholm"
+    ],
+    "answer": 0
+   },
+   "short": "Vienne",
+   "big": "A. VIENNE",
+   "voice_q": "Quelle est la capitale de l'Autriche ?",
+   "voice_r": "Vienne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "Quelle est la capitale de la Norvège ?",
+    "options": [
+     "Rome",
+     "Oslo",
+     "Ljubljana",
+     "Vienne"
+    ],
+    "answer": 1
+   },
+   "short": "Oslo",
+   "big": "B. OSLO",
+   "voice_q": "Quelle est la capitale de la Norvège ?",
+   "voice_r": "Oslo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇰",
+    "prompt": "Quelle est la capitale du Pakistan ?",
+    "options": [
+     "Islamabad",
+     "Abou Dabi",
+     "Vientiane",
+     "Téhéran"
+    ],
+    "answer": 0
+   },
+   "short": "Islamabad",
+   "big": "A. ISLAMABAD",
+   "voice_q": "Quelle est la capitale du Pakistan ?",
+   "voice_r": "Islamabad !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇫",
+    "prompt": "Quelle est la capitale du Burkina Faso ?",
+    "options": [
+     "Dodoma",
+     "Nairobi",
+     "Ouagadougou",
+     "N'Djaména"
+    ],
+    "answer": 2
+   },
+   "short": "Ouagadougou",
+   "big": "C. OUAGADOUGOU",
+   "voice_q": "Quelle est la capitale du Burkina Faso ?",
+   "voice_r": "Ouagadougou !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇫",
+    "prompt": "Quelle est la capitale de l'Afghanistan ?",
+    "options": [
+     "Kaboul",
+     "Katmandou",
+     "Amman",
+     "Ankara"
+    ],
+    "answer": 0
+   },
+   "short": "Kaboul",
+   "big": "A. KABOUL",
+   "voice_q": "Quelle est la capitale de l'Afghanistan ?",
+   "voice_r": "Kaboul !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇿",
+    "prompt": "Quelle est la capitale de l'Ouzbékistan ?",
+    "options": [
+     "Tachkent",
+     "Singapour",
+     "Vientiane",
+     "Phnom Penh"
+    ],
+    "answer": 0
+   },
+   "short": "Tachkent",
+   "big": "A. TACHKENT",
+   "voice_q": "Quelle est la capitale de l'Ouzbékistan ?",
+   "voice_r": "Tachkent !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇹",
+    "prompt": "Quelle est la capitale de la Lituanie ?",
+    "options": [
+     "Berne",
+     "Vilnius",
+     "La Valette",
+     "Tallinn"
+    ],
+    "answer": 1
+   },
+   "short": "Vilnius",
+   "big": "B. VILNIUS",
+   "voice_q": "Quelle est la capitale de la Lituanie ?",
+   "voice_r": "Vilnius !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

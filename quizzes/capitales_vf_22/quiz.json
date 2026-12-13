@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇺🇸",
+    "text": "Washington est la capitale des États-Unis.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Washington est la capitale des États-Unis.",
+   "voice_r": "Vrai ! C'est bien Washington !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇷🇺",
+    "text": "Moscou est la capitale de la Russie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Moscou est la capitale de la Russie.",
+   "voice_r": "Vrai ! C'est bien Moscou !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇰🇷",
+    "text": "Séoul est la capitale de la Corée du Sud.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Séoul est la capitale de la Corée du Sud.",
+   "voice_r": "Vrai ! C'est bien Séoul !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇱",
+    "text": "Skopje est la capitale de la Pologne.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Skopje est la capitale de la Pologne.",
+   "voice_r": "Faux ! C'est Varsovie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇹🇭",
+    "text": "Oulan-Bator est la capitale de la Thaïlande.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Oulan-Bator est la capitale de la Thaïlande.",
+   "voice_r": "Faux ! C'est Bangkok !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇾",
+    "text": "Kuala Lumpur est la capitale de la Malaisie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Kuala Lumpur est la capitale de la Malaisie.",
+   "voice_r": "Vrai ! C'est bien Kuala Lumpur !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇶🇦",
+    "text": "Phnom Penh est la capitale du Qatar.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Phnom Penh est la capitale du Qatar.",
+   "voice_r": "Faux ! C'est Doha !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇪🇪",
+    "text": "Riga est la capitale de l'Estonie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Riga est la capitale de l'Estonie.",
+   "voice_r": "Faux ! C'est Tallinn !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇺🇬",
+    "text": "Kampala est la capitale de l'Ouganda.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Kampala est la capitale de l'Ouganda.",
+   "voice_r": "Vrai ! C'est bien Kampala !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇪🇨",
+    "text": "Quito est la capitale de l'Équateur.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Quito est la capitale de l'Équateur.",
+   "voice_r": "Vrai ! C'est bien Quito !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

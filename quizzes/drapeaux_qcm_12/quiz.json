@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇱🇧",
+   "🇵🇰",
+   "🇱🇰",
+   "🇵🇬",
+   "🇵🇦"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Brésil",
+     "Canada",
+     "Uruguay",
+     "Haïti"
+    ],
+    "answer": 0
+   },
+   "short": "Brésil",
+   "big": "A. BRÉSIL",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Brésil !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "France",
+     "Norvège",
+     "Irlande",
+     "Slovénie"
+    ],
+    "answer": 0
+   },
+   "short": "France",
+   "big": "A. FRANCE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La France !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Ukraine",
+     "Lettonie",
+     "Norvège",
+     "Moldavie"
+    ],
+    "answer": 2
+   },
+   "short": "Norvège",
+   "big": "C. NORVÈGE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Norvège !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Malaisie",
+     "Pakistan",
+     "Thaïlande",
+     "Liban"
+    ],
+    "answer": 2
+   },
+   "short": "Thaïlande",
+   "big": "C. THAÏLANDE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Thaïlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tunisie",
+     "Sénégal",
+     "Mauritanie",
+     "Maroc"
+    ],
+    "answer": 0
+   },
+   "short": "Tunisie",
+   "big": "A. TUNISIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Tunisie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Pérou",
+     "République dominicaine",
+     "Costa Rica",
+     "Paraguay"
+    ],
+    "answer": 0
+   },
+   "short": "Pérou",
+   "big": "A. PÉROU",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Pérou !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇧",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Mongolie",
+     "Syrie",
+     "Liban",
+     "Vietnam"
+    ],
+    "answer": 2
+   },
+   "short": "Liban",
+   "big": "C. LIBAN",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Liban !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Ouzbékistan",
+     "Inde",
+     "Japon",
+     "Liban"
+    ],
+    "answer": 0
+   },
+   "short": "Ouzbékistan",
+   "big": "A. OUZBÉKISTAN",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Ouzbékistan !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇯",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Nouvelle-Zélande",
+     "Fidji",
+     "Australie",
+     "Papouasie-Nouvelle-Guinée"
+    ],
+    "answer": 1
+   },
+   "short": "Fidji",
+   "big": "B. FIDJI",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Les Fidji !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇩",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Madagascar",
+     "Bénin",
+     "Tchad",
+     "Éthiopie"
+    ],
+    "answer": 2
+   },
+   "short": "Tchad",
+   "big": "C. TCHAD",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Tchad !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

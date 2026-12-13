@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇷",
+    "prompt": "Quelle est la capitale du Brésil ?",
+    "options": [
+     "Mexico",
+     "Guatemala",
+     "Brasilia",
+     "San José"
+    ],
+    "answer": 2
+   },
+   "short": "Brasilia",
+   "big": "C. BRASILIA",
+   "voice_q": "Quelle est la capitale du Brésil ?",
+   "voice_r": "Brasilia !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "Quelle est la capitale du Portugal ?",
+    "options": [
+     "La Valette",
+     "Lisbonne",
+     "Berlin",
+     "Athènes"
+    ],
+    "answer": 1
+   },
+   "short": "Lisbonne",
+   "big": "B. LISBONNE",
+   "voice_q": "Quelle est la capitale du Portugal ?",
+   "voice_r": "Lisbonne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "Quelle est la capitale de la Croatie ?",
+    "options": [
+     "Moscou",
+     "Skopje",
+     "Monaco",
+     "Zagreb"
+    ],
+    "answer": 3
+   },
+   "short": "Zagreb",
+   "big": "D. ZAGREB",
+   "voice_q": "Quelle est la capitale de la Croatie ?",
+   "voice_r": "Zagreb !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "Quelle est la capitale de la Jamaïque ?",
+    "options": [
+     "Caracas",
+     "Santiago",
+     "Kingston",
+     "Brasilia"
+    ],
+    "answer": 2
+   },
+   "short": "Kingston",
+   "big": "C. KINGSTON",
+   "voice_q": "Quelle est la capitale de la Jamaïque ?",
+   "voice_r": "Kingston !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "Quelle est la capitale de l'Afrique du Sud ?",
+    "options": [
+     "Pretoria",
+     "Addis-Abeba",
+     "Niamey",
+     "Yamoussoukro"
+    ],
+    "answer": 0
+   },
+   "short": "Pretoria",
+   "big": "A. PRETORIA",
+   "voice_q": "Quelle est la capitale de l'Afrique du Sud ?",
+   "voice_r": "Pretoria !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇸",
+    "prompt": "Quelle est la capitale de la Serbie ?",
+    "options": [
+     "Belgrade",
+     "Riga",
+     "Bucarest",
+     "Tirana"
+    ],
+    "answer": 0
+   },
+   "short": "Belgrade",
+   "big": "A. BELGRADE",
+   "voice_q": "Quelle est la capitale de la Serbie ?",
+   "voice_r": "Belgrade !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇺",
+    "prompt": "Quelle est la capitale de Cuba ?",
+    "options": [
+     "Port-au-Prince",
+     "Bogota",
+     "Brasilia",
+     "La Havane"
+    ],
+    "answer": 3
+   },
+   "short": "La Havane",
+   "big": "D. LA HAVANE",
+   "voice_q": "Quelle est la capitale de Cuba ?",
+   "voice_r": "La Havane !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇰",
+    "prompt": "Quelle est la capitale de la Macédoine du Nord ?",
+    "options": [
+     "Copenhague",
+     "Madrid",
+     "Skopje",
+     "Vienne"
+    ],
+    "answer": 2
+   },
+   "short": "Skopje",
+   "big": "C. SKOPJE",
+   "voice_q": "Quelle est la capitale de la Macédoine du Nord ?",
+   "voice_r": "Skopje !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇪",
+    "prompt": "Quelle est la capitale de l'Estonie ?",
+    "options": [
+     "Varsovie",
+     "Tallinn",
+     "Monaco",
+     "Stockholm"
+    ],
+    "answer": 1
+   },
+   "short": "Tallinn",
+   "big": "B. TALLINN",
+   "voice_q": "Quelle est la capitale de l'Estonie ?",
+   "voice_r": "Tallinn !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇾",
+    "prompt": "Quelle est la capitale de l'Uruguay ?",
+    "options": [
+     "San José",
+     "Montevideo",
+     "Buenos Aires",
+     "Bogota"
+    ],
+    "answer": 1
+   },
+   "short": "Montevideo",
+   "big": "B. MONTEVIDEO",
+   "voice_q": "Quelle est la capitale de l'Uruguay ?",
+   "voice_r": "Montevideo !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

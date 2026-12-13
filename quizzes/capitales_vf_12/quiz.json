@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇩🇿",
+    "text": "Ouagadougou est la capitale de l'Algérie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Ouagadougou est la capitale de l'Algérie.",
+   "voice_r": "Faux ! C'est Alger !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇦",
+    "text": "Ottawa est la capitale du Canada.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Ottawa est la capitale du Canada.",
+   "voice_r": "Vrai ! C'est bien Ottawa !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇱",
+    "text": "Varsovie est la capitale de la Pologne.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Varsovie est la capitale de la Pologne.",
+   "voice_r": "Vrai ! C'est bien Varsovie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇱",
+    "text": "Amsterdam est la capitale des Pays-Bas.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Amsterdam est la capitale des Pays-Bas.",
+   "voice_r": "Vrai ! C'est bien Amsterdam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇷",
+    "text": "Buenos Aires est la capitale de l'Argentine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Buenos Aires est la capitale de l'Argentine.",
+   "voice_r": "Vrai ! C'est bien Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇬",
+    "text": "Khartoum est la capitale de Madagascar.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Khartoum est la capitale de Madagascar.",
+   "voice_r": "Faux ! C'est Antananarivo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇿",
+    "text": "Stockholm est la capitale de la Tchéquie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Stockholm est la capitale de la Tchéquie.",
+   "voice_r": "Faux ! C'est Prague !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇱🇻",
+    "text": "Podgorica est la capitale de la Lettonie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Podgorica est la capitale de la Lettonie.",
+   "voice_r": "Faux ! C'est Riga !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇺",
+    "text": "Port-Louis est la capitale de Maurice.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Port-Louis est la capitale de Maurice.",
+   "voice_r": "Vrai ! C'est bien Port-Louis !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇾",
+    "text": "La Havane est la capitale du Paraguay.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La Havane est la capitale du Paraguay.",
+   "voice_r": "Faux ! C'est Asuncion !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

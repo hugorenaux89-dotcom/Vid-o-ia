@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇰🇪",
+   "🇳🇿",
+   "🇳🇪",
+   "🇧🇬",
+   "🇲🇨"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tchéquie",
+     "Italie",
+     "Finlande",
+     "Monténégro"
+    ],
+    "answer": 1
+   },
+   "short": "Italie",
+   "big": "B. ITALIE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "L'Italie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇽",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Canada",
+     "Uruguay",
+     "Venezuela",
+     "Mexique"
+    ],
+    "answer": 3
+   },
+   "short": "Mexique",
+   "big": "D. MEXIQUE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Mexique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Vietnam",
+     "Corée du Sud",
+     "Japon",
+     "Ouzbékistan"
+    ],
+    "answer": 1
+   },
+   "short": "Corée du Sud",
+   "big": "B. CORÉE DU SUD",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Corée du Sud !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Pays-Bas",
+     "Monténégro",
+     "Ukraine",
+     "Irlande"
+    ],
+    "answer": 0
+   },
+   "short": "Pays-Bas",
+   "big": "A. PAYS-BAS",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Les Pays-Bas !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Norvège",
+     "Pays-Bas",
+     "Moldavie",
+     "Finlande"
+    ],
+    "answer": 0
+   },
+   "short": "Norvège",
+   "big": "A. NORVÈGE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Norvège !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇩",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Togo",
+     "Tchad",
+     "RD Congo",
+     "Niger"
+    ],
+    "answer": 2
+   },
+   "short": "RD Congo",
+   "big": "C. RD CONGO",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La RD Congo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Costa Rica",
+     "Panama",
+     "Argentine",
+     "République dominicaine"
+    ],
+    "answer": 1
+   },
+   "short": "Panama",
+   "big": "B. PANAMA",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Panama !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tunisie",
+     "Côte d'Ivoire",
+     "Niger",
+     "Sénégal"
+    ],
+    "answer": 2
+   },
+   "short": "Niger",
+   "big": "C. NIGER",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Niger !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Émirats arabes unis",
+     "Chine",
+     "Mongolie",
+     "Iran"
+    ],
+    "answer": 2
+   },
+   "short": "Mongolie",
+   "big": "C. MONGOLIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Mongolie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Estonie",
+     "Serbie",
+     "Russie",
+     "Albanie"
+    ],
+    "answer": 3
+   },
+   "short": "Albanie",
+   "big": "D. ALBANIE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "L'Albanie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

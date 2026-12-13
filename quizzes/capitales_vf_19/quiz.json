@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇪",
+    "text": "Paris est la capitale de la Belgique.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Paris est la capitale de la Belgique.",
+   "voice_r": "Faux ! C'est Bruxelles !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇪🇸",
+    "text": "Minsk est la capitale de l'Espagne.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Minsk est la capitale de l'Espagne.",
+   "voice_r": "Faux ! C'est Madrid !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇭",
+    "text": "Berne est la capitale de la Suisse.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Berne est la capitale de la Suisse.",
+   "voice_r": "Vrai ! C'est bien Berne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇷",
+    "text": "Buenos Aires est la capitale de l'Argentine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Buenos Aires est la capitale de l'Argentine.",
+   "voice_r": "Vrai ! C'est bien Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇭🇷",
+    "text": "Bucarest est la capitale de la Croatie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Bucarest est la capitale de la Croatie.",
+   "voice_r": "Faux ! C'est Zagreb !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇭🇹",
+    "text": "Brasilia est la capitale d'Haïti.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Brasilia est la capitale d'Haïti.",
+   "voice_r": "Faux ! C'est Port-au-Prince !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇪🇹",
+    "text": "Libreville est la capitale de l'Éthiopie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Libreville est la capitale de l'Éthiopie.",
+   "voice_r": "Faux ! C'est Addis-Abeba !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇹",
+    "text": "Thimphou est la capitale du Bhoutan.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Thimphou est la capitale du Bhoutan.",
+   "voice_r": "Vrai ! C'est bien Thimphou !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇴",
+    "text": "Luanda est la capitale de l'Angola.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Luanda est la capitale de l'Angola.",
+   "voice_r": "Vrai ! C'est bien Luanda !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇩🇴",
+    "text": "Port-au-Prince est la capitale de la République dominicaine.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Port-au-Prince est la capitale de la République dominicaine.",
+   "voice_r": "Faux ! C'est Saint-Domingue !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇨🇲",
+   "🇲🇾",
+   "🇦🇹",
+   "🇦🇫",
+   "🇳🇵"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Guatemala",
+     "Bolivie",
+     "États-Unis",
+     "Canada"
+    ],
+    "answer": 3
+   },
+   "short": "Canada",
+   "big": "D. CANADA",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Canada !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Pologne",
+     "Russie",
+     "Hongrie",
+     "Danemark"
+    ],
+    "answer": 1
+   },
+   "short": "Russie",
+   "big": "B. RUSSIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Russie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Afrique du Sud",
+     "Maurice",
+     "Gabon",
+     "Guinée"
+    ],
+    "answer": 0
+   },
+   "short": "Afrique du Sud",
+   "big": "A. AFRIQUE DU SUD",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Afrique du Sud !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇲",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Mali",
+     "Libye",
+     "Cameroun",
+     "Rwanda"
+    ],
+    "answer": 2
+   },
+   "short": "Cameroun",
+   "big": "C. CAMEROUN",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Cameroun !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Papouasie-Nouvelle-Guinée",
+     "Fidji",
+     "Nouvelle-Zélande",
+     "Australie"
+    ],
+    "answer": 2
+   },
+   "short": "Nouvelle-Zélan",
+   "big": "C. NOUVELLE-ZÉLANDE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Nouvelle-Zélande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇶🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Qatar",
+     "Cambodge",
+     "Thaïlande",
+     "Corée du Sud"
+    ],
+    "answer": 0
+   },
+   "short": "Qatar",
+   "big": "A. QATAR",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Qatar !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇨",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Suède",
+     "Croatie",
+     "Hongrie",
+     "Monaco"
+    ],
+    "answer": 3
+   },
+   "short": "Monaco",
+   "big": "D. MONACO",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Monaco !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Irak",
+     "Laos",
+     "Cambodge",
+     "Afghanistan"
+    ],
+    "answer": 1
+   },
+   "short": "Laos",
+   "big": "B. LAOS",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Laos !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇬",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Fidji",
+     "Papouasie-Nouvelle-Guinée",
+     "Nouvelle-Zélande",
+     "Australie"
+    ],
+    "answer": 1
+   },
+   "short": "Papouasie-Nouv",
+   "big": "B. PAPOUASIE-NOUVELLE-GUINÉE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Papouasie-Nouvelle-Guinée !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Venezuela",
+     "Paraguay",
+     "Canada",
+     "Jamaïque"
+    ],
+    "answer": 1
+   },
+   "short": "Paraguay",
+   "big": "B. PARAGUAY",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Paraguay !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

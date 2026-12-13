@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "TROUVE LA CAPITALE\nDE CES 10 PAYS !",
+ "accroche_voice": "Trouve la capitale de ces dix pays !",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇦"
+   },
+   "qtext": "CAPITALE\nDU CANADA ?",
+   "short": "Ottawa",
+   "big": "OTTAWA",
+   "voice_q": "Quelle est la capitale du Canada ?",
+   "voice_r": "Ottawa !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇸"
+   },
+   "qtext": "CAPITALE\nDES ÉTATS-UNIS ?",
+   "short": "Washington",
+   "big": "WASHINGTON",
+   "voice_q": "Capitale des États-Unis ?",
+   "voice_r": "Washington !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇪"
+   },
+   "qtext": "CAPITALE\nDE LA SUÈDE ?",
+   "short": "Stockholm",
+   "big": "STOCKHOLM",
+   "voice_q": "Capitale de la Suède ?",
+   "voice_r": "Stockholm !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇰"
+   },
+   "qtext": "CAPITALE\nDU DANEMARK ?",
+   "short": "Copenhague",
+   "big": "COPENHAGUE",
+   "voice_q": "Capitale du Danemark ?",
+   "voice_r": "Copenhague !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇷"
+   },
+   "qtext": "CAPITALE\nDE L'ARGENTINE ?",
+   "short": "Buenos Aires",
+   "big": "BUENOS AIRES",
+   "voice_q": "Capitale de l'Argentine ?",
+   "voice_r": "Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇾"
+   },
+   "qtext": "CAPITALE\nDE LA MALAISIE ?",
+   "short": "Kuala Lumpur",
+   "big": "KUALA LUMPUR",
+   "voice_q": "Capitale de la Malaisie ?",
+   "voice_r": "Kuala Lumpur !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇪"
+   },
+   "qtext": "CAPITALE\nDU KENYA ?",
+   "short": "Nairobi",
+   "big": "NAIROBI",
+   "voice_q": "Capitale du Kenya ?",
+   "voice_r": "Nairobi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇼"
+   },
+   "qtext": "CAPITALE\nDU RWANDA ?",
+   "short": "Kigali",
+   "big": "KIGALI",
+   "voice_q": "Capitale du Rwanda ?",
+   "voice_r": "Kigali !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇬"
+   },
+   "qtext": "CAPITALE\nDU TOGO ?",
+   "short": "Lomé",
+   "big": "LOMÉ",
+   "voice_q": "Capitale du Togo ?",
+   "voice_r": "Lomé !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇯"
+   },
+   "qtext": "CAPITALE\nDES FIDJI ?",
+   "short": "Suva",
+   "big": "SUVA",
+   "voice_q": "Capitale des Fidji ?",
+   "voice_r": "Suva !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

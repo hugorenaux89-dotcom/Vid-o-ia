@@ -1,0 +1,137 @@
+{
+ "title": "QUIZ DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇵🇪",
+   "🇨🇩",
+   "🇫🇷",
+   "🇦🇫",
+   "🇧🇬"
+  ]
+ },
+ "accroche_screen": "SEULS LES EXPERTS\nFONT 10/10 !",
+ "accroche_voice": "Seuls les experts font dix sur dix !",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇸"
+   },
+   "short": "États-Unis",
+   "big": "ÉTATS-UNIS",
+   "voice_r": "Les États-Unis !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇷"
+   },
+   "short": "France",
+   "big": "FRANCE",
+   "voice_r": "La France !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇮"
+   },
+   "short": "Finlande",
+   "big": "FINLANDE",
+   "voice_r": "La Finlande !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇪"
+   },
+   "short": "Suède",
+   "big": "SUÈDE",
+   "voice_r": "La Suède !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇳"
+   },
+   "short": "Sénégal",
+   "big": "SÉNÉGAL",
+   "voice_r": "Le Sénégal !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇪"
+   },
+   "short": "Kenya",
+   "big": "KENYA",
+   "voice_r": "Le Kenya !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇱"
+   },
+   "short": "Chili",
+   "big": "CHILI",
+   "voice_r": "Le Chili !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇪"
+   },
+   "short": "Niger",
+   "big": "NIGER",
+   "voice_r": "Le Niger !",
+   "voice_q": "Au suivant !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇾"
+   },
+   "short": "Syrie",
+   "big": "SYRIE",
+   "voice_r": "La Syrie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇬"
+   },
+   "short": "Papouasie-Nouv",
+   "big": "PAPOUASIE-\nNOUVELLE-\nGUINÉE",
+   "voice_r": "La Papouasie-Nouvelle-Guinée !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -1,0 +1,137 @@
+{
+ "title": "100 % DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇧🇾",
+   "🇹🇳",
+   "🇰🇭",
+   "🇬🇹",
+   "🇦🇷"
+  ]
+ },
+ "accroche_screen": "TU RECONNAIS\nCES 10 DRAPEAUX ?",
+ "accroche_voice": "Tu reconnais ces dix drapeaux ?",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇽"
+   },
+   "short": "Mexique",
+   "big": "MEXIQUE",
+   "voice_r": "Le Mexique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇬"
+   },
+   "short": "Égypte",
+   "big": "ÉGYPTE",
+   "voice_r": "L'Égypte !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇲"
+   },
+   "short": "Jamaïque",
+   "big": "JAMAÏQUE",
+   "voice_r": "La Jamaïque !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇱"
+   },
+   "short": "Pays-Bas",
+   "big": "PAYS-BAS",
+   "voice_r": "Les Pays-Bas !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇷"
+   },
+   "short": "Croatie",
+   "big": "CROATIE",
+   "voice_r": "La Croatie !",
+   "voice_q": "Le suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇶"
+   },
+   "short": "Irak",
+   "big": "IRAK",
+   "voice_r": "L'Irak !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇪"
+   },
+   "short": "Pérou",
+   "big": "PÉROU",
+   "voice_r": "Le Pérou !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇳"
+   },
+   "short": "Mongolie",
+   "big": "MONGOLIE",
+   "voice_r": "La Mongolie !",
+   "voice_q": "Et celui-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇰"
+   },
+   "short": "Macédoine du",
+   "big": "MACÉDOINE DU NORD",
+   "voice_r": "La Macédoine du Nord !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇹"
+   },
+   "short": "Bhoutan",
+   "big": "BHOUTAN",
+   "voice_r": "Le Bhoutan !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

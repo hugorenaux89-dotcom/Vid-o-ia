@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇽",
+    "text": "Mexico est la capitale du Mexique.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Mexico est la capitale du Mexique.",
+   "voice_r": "Vrai ! C'est bien Mexico !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇷",
+    "text": "Lima est la capitale du Brésil.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Lima est la capitale du Brésil.",
+   "voice_r": "Faux ! C'est Brasilia !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇿🇦",
+    "text": "Pretoria est la capitale de l'Afrique du Sud.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Pretoria est la capitale de l'Afrique du Sud.",
+   "voice_r": "Vrai ! C'est bien Pretoria !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇯🇲",
+    "text": "Washington est la capitale de la Jamaïque.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Washington est la capitale de la Jamaïque.",
+   "voice_r": "Faux ! C'est Kingston !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇮",
+    "text": "Helsinki est la capitale de la Finlande.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Helsinki est la capitale de la Finlande.",
+   "voice_r": "Vrai ! C'est bien Helsinki !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇰",
+    "text": "Séoul est la capitale du Pakistan.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Séoul est la capitale du Pakistan.",
+   "voice_r": "Faux ! C'est Islamabad !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇪",
+    "text": "Saint-Domingue est la capitale du Pérou.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Saint-Domingue est la capitale du Pérou.",
+   "voice_r": "Faux ! C'est Lima !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇷",
+    "text": "San José est la capitale du Costa Rica.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "San José est la capitale du Costa Rica.",
+   "voice_r": "Vrai ! C'est bien San José !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇰🇭",
+    "text": "Kuala Lumpur est la capitale du Cambodge.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Kuala Lumpur est la capitale du Cambodge.",
+   "voice_r": "Faux ! C'est Phnom Penh !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇸🇰",
+    "text": "Bratislava est la capitale de la Slovaquie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Bratislava est la capitale de la Slovaquie.",
+   "voice_r": "Vrai ! C'est bien Bratislava !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

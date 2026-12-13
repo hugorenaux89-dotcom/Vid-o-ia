@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Quelle est la capitale de la France ?",
+    "options": [
+     "Reykjavik",
+     "Paris",
+     "Londres",
+     "Luxembourg"
+    ],
+    "answer": 1
+   },
+   "short": "Paris",
+   "big": "B. PARIS",
+   "voice_q": "Quelle est la capitale de la France ?",
+   "voice_r": "Paris !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "Quelle est la capitale de l'Allemagne ?",
+    "options": [
+     "Lisbonne",
+     "Berlin",
+     "Minsk",
+     "Sofia"
+    ],
+    "answer": 1
+   },
+   "short": "Berlin",
+   "big": "B. BERLIN",
+   "voice_q": "Quelle est la capitale de l'Allemagne ?",
+   "voice_r": "Berlin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "Quelle est la capitale de l'Afrique du Sud ?",
+    "options": [
+     "Kampala",
+     "Porto-Novo",
+     "Luanda",
+     "Pretoria"
+    ],
+    "answer": 3
+   },
+   "short": "Pretoria",
+   "big": "D. PRETORIA",
+   "voice_q": "Quelle est la capitale de l'Afrique du Sud ?",
+   "voice_r": "Pretoria !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "Quelle est la capitale de l'Argentine ?",
+    "options": [
+     "Buenos Aires",
+     "Lima",
+     "Washington",
+     "Ottawa"
+    ],
+    "answer": 0
+   },
+   "short": "Buenos Aires",
+   "big": "A. BUENOS AIRES",
+   "voice_q": "Quelle est la capitale de l'Argentine ?",
+   "voice_r": "Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "Quelle est la capitale de la Croatie ?",
+    "options": [
+     "Zagreb",
+     "Chisinau",
+     "Londres",
+     "Ljubljana"
+    ],
+    "answer": 0
+   },
+   "short": "Zagreb",
+   "big": "A. ZAGREB",
+   "voice_q": "Quelle est la capitale de la Croatie ?",
+   "voice_r": "Zagreb !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇾",
+    "prompt": "Quelle est la capitale de la Malaisie ?",
+    "options": [
+     "Islamabad",
+     "Amman",
+     "Kuala Lumpur",
+     "Phnom Penh"
+    ],
+    "answer": 2
+   },
+   "short": "Kuala Lumpur",
+   "big": "C. KUALA LUMPUR",
+   "voice_q": "Quelle est la capitale de la Malaisie ?",
+   "voice_r": "Kuala Lumpur !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇴",
+    "prompt": "Quelle est la capitale de la Colombie ?",
+    "options": [
+     "Ottawa",
+     "Mexico",
+     "Bogota",
+     "Port-au-Prince"
+    ],
+    "answer": 2
+   },
+   "short": "Bogota",
+   "big": "C. BOGOTA",
+   "voice_q": "Quelle est la capitale de la Colombie ?",
+   "voice_r": "Bogota !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇮",
+    "prompt": "Quelle est la capitale de la Slovénie ?",
+    "options": [
+     "Podgorica",
+     "Moscou",
+     "Amsterdam",
+     "Ljubljana"
+    ],
+    "answer": 3
+   },
+   "short": "Ljubljana",
+   "big": "D. LJUBLJANA",
+   "voice_q": "Quelle est la capitale de la Slovénie ?",
+   "voice_r": "Ljubljana !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇨",
+    "prompt": "Quelle est la capitale de l'Équateur ?",
+    "options": [
+     "Port-au-Prince",
+     "Montevideo",
+     "Guatemala",
+     "Quito"
+    ],
+    "answer": 3
+   },
+   "short": "Quito",
+   "big": "D. QUITO",
+   "voice_q": "Quelle est la capitale de l'Équateur ?",
+   "voice_r": "Quito !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇪",
+    "prompt": "Quelle est la capitale de l'Estonie ?",
+    "options": [
+     "Oslo",
+     "Tirana",
+     "Bruxelles",
+     "Tallinn"
+    ],
+    "answer": 3
+   },
+   "short": "Tallinn",
+   "big": "D. TALLINN",
+   "voice_q": "Quelle est la capitale de l'Estonie ?",
+   "voice_r": "Tallinn !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

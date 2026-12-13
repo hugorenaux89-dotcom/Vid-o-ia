@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nQUI FAIT 10/10 ?",
+ "accroche_voice": "Capitales ! Qui fait dix sur dix ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇿"
+   },
+   "qtext": "CAPITALE\nDE L'ALGÉRIE ?",
+   "short": "Alger",
+   "big": "ALGER",
+   "voice_q": "Quelle est la capitale de l'Algérie ?",
+   "voice_r": "Alger !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇸"
+   },
+   "qtext": "CAPITALE\nDES ÉTATS-UNIS ?",
+   "short": "Washington",
+   "big": "WASHINGTON",
+   "voice_q": "Capitale des États-Unis ?",
+   "voice_r": "Washington !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇻🇳"
+   },
+   "qtext": "CAPITALE\nDU VIETNAM ?",
+   "short": "Hanoï",
+   "big": "HANOÏ",
+   "voice_q": "Capitale du Vietnam ?",
+   "voice_r": "Hanoï !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇪"
+   },
+   "qtext": "CAPITALE\nDE L'IRLANDE ?",
+   "short": "Dublin",
+   "big": "DUBLIN",
+   "voice_q": "Capitale de l'Irlande ?",
+   "voice_r": "Dublin !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇰"
+   },
+   "qtext": "CAPITALE\nDU DANEMARK ?",
+   "short": "Copenhague",
+   "big": "COPENHAGUE",
+   "voice_q": "Capitale du Danemark ?",
+   "voice_r": "Copenhague !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇵"
+   },
+   "qtext": "CAPITALE\nDU NÉPAL ?",
+   "short": "Katmandou",
+   "big": "KATMANDOU",
+   "voice_q": "Capitale du Népal ?",
+   "voice_r": "Katmandou !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇬"
+   },
+   "qtext": "CAPITALE\nDU NIGERIA ?",
+   "short": "Abuja",
+   "big": "ABUJA",
+   "voice_q": "Capitale du Nigeria ?",
+   "voice_r": "Abuja !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇾"
+   },
+   "qtext": "CAPITALE\nDU PARAGUAY ?",
+   "short": "Asuncion",
+   "big": "ASUNCION",
+   "voice_q": "Capitale du Paraguay ?",
+   "voice_r": "Asuncion !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇯"
+   },
+   "qtext": "CAPITALE\nDES FIDJI ?",
+   "short": "Suva",
+   "big": "SUVA",
+   "voice_q": "Capitale des Fidji ?",
+   "voice_r": "Suva !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇺"
+   },
+   "qtext": "CAPITALE\nDE MAURICE ?",
+   "short": "Port-Louis",
+   "big": "PORT-LOUIS",
+   "voice_q": "Capitale de Maurice ?",
+   "voice_r": "Port-Louis !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -1,0 +1,137 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇨🇮",
+   "🇹🇬",
+   "🇦🇹",
+   "🇦🇪",
+   "🇱🇦"
+  ]
+ },
+ "accroche_screen": "10 DRAPEAUX :\nTU LES CONNAIS ?",
+ "accroche_voice": "Dix drapeaux. Tu les connais tous ?",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇷"
+   },
+   "short": "Grèce",
+   "big": "GRÈCE",
+   "voice_r": "La Grèce !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇪"
+   },
+   "short": "Belgique",
+   "big": "BELGIQUE",
+   "voice_r": "La Belgique !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇷"
+   },
+   "short": "Croatie",
+   "big": "CROATIE",
+   "voice_r": "La Croatie !",
+   "voice_q": "Au suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇷"
+   },
+   "short": "Corée du Sud",
+   "big": "CORÉE DU SUD",
+   "voice_r": "La Corée du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇮"
+   },
+   "short": "Finlande",
+   "big": "FINLANDE",
+   "voice_r": "La Finlande !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇦"
+   },
+   "short": "Panama",
+   "big": "PANAMA",
+   "voice_r": "Le Panama !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇬"
+   },
+   "short": "Madagascar",
+   "big": "MADAGASCAR",
+   "voice_r": "Madagascar !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇮"
+   },
+   "short": "Slovénie",
+   "big": "SLOVÉNIE",
+   "voice_r": "La Slovénie !",
+   "voice_q": "Et celle-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇰"
+   },
+   "short": "Macédoine du",
+   "big": "MACÉDOINE DU NORD",
+   "voice_r": "La Macédoine du Nord !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇾"
+   },
+   "short": "Paraguay",
+   "big": "PARAGUAY",
+   "voice_r": "Le Paraguay !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

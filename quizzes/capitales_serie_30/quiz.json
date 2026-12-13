@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "10 CAPITALES :\nZÉRO FAUTE ?",
+ "accroche_voice": "Dix capitales. Zéro faute ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇦"
+   },
+   "qtext": "CAPITALE\nDU MAROC ?",
+   "short": "Rabat",
+   "big": "RABAT",
+   "voice_q": "Quelle est la capitale du Maroc ?",
+   "voice_r": "Rabat !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇹"
+   },
+   "qtext": "CAPITALE\nDE L'ITALIE ?",
+   "short": "Rome",
+   "big": "ROME",
+   "voice_q": "Capitale de l'Italie ?",
+   "voice_r": "Rome !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇦"
+   },
+   "qtext": "CAPITALE\nDE L'UKRAINE ?",
+   "short": "Kiev",
+   "big": "KIEV",
+   "voice_q": "Capitale de l'Ukraine ?",
+   "voice_r": "Kiev !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇮"
+   },
+   "qtext": "CAPITALE\nDE LA FINLANDE ?",
+   "short": "Helsinki",
+   "big": "HELSINKI",
+   "voice_q": "Capitale de la Finlande ?",
+   "voice_r": "Helsinki !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇷"
+   },
+   "qtext": "CAPITALE\nDE LA CROATIE ?",
+   "short": "Zagreb",
+   "big": "ZAGREB",
+   "voice_q": "Capitale de la Croatie ?",
+   "voice_r": "Zagreb !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇩"
+   },
+   "qtext": "CAPITALE\nDE LA RD CONGO ?",
+   "short": "Kinshasa",
+   "big": "KINSHASA",
+   "voice_q": "Capitale de la RD Congo ?",
+   "voice_r": "Kinshasa !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇬"
+   },
+   "qtext": "CAPITALE\nDE SINGAPOUR ?",
+   "short": "Singapour",
+   "big": "SINGAPOUR",
+   "voice_q": "Capitale de Singapour ?",
+   "voice_r": "Singapour !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇫"
+   },
+   "qtext": "CAPITALE\nDE L'AFGHANISTAN ?",
+   "short": "Kaboul",
+   "big": "KABOUL",
+   "voice_q": "Capitale de l'Afghanistan ?",
+   "voice_r": "Kaboul !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇹"
+   },
+   "qtext": "CAPITALE\nDU GUATEMALA ?",
+   "short": "Guatemala",
+   "big": "GUATEMALA",
+   "voice_q": "Capitale du Guatemala ?",
+   "voice_r": "Guatemala !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇭"
+   },
+   "qtext": "CAPITALE\nDU CAMBODGE ?",
+   "short": "Phnom Penh",
+   "big": "PHNOM PENH",
+   "voice_q": "Capitale du Cambodge ?",
+   "voice_r": "Phnom Penh !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

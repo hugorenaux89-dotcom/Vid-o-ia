@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "10 CAPITALES :\nZÉRO FAUTE ?",
+ "accroche_voice": "Dix capitales. Zéro faute ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇽"
+   },
+   "qtext": "CAPITALE\nDU MEXIQUE ?",
+   "short": "Mexico",
+   "big": "MEXICO",
+   "voice_q": "Quelle est la capitale du Mexique ?",
+   "voice_r": "Mexico !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇸"
+   },
+   "qtext": "CAPITALE\nDE L'ESPAGNE ?",
+   "short": "Madrid",
+   "big": "MADRID",
+   "voice_q": "Capitale de l'Espagne ?",
+   "voice_r": "Madrid !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇷"
+   },
+   "qtext": "CAPITALE\nDE L'ARGENTINE ?",
+   "short": "Buenos Aires",
+   "big": "BUENOS AIRES",
+   "voice_q": "Capitale de l'Argentine ?",
+   "voice_r": "Buenos Aires !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇮"
+   },
+   "qtext": "CAPITALE\nDE LA CÔTE D'IVOIRE ?",
+   "short": "Yamoussoukro",
+   "big": "YAMOUSSOUKRO",
+   "voice_q": "Capitale de la Côte d'Ivoire ?",
+   "voice_r": "Yamoussoukro !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇷"
+   },
+   "qtext": "CAPITALE\nDE LA CROATIE ?",
+   "short": "Zagreb",
+   "big": "ZAGREB",
+   "voice_q": "Capitale de la Croatie ?",
+   "voice_r": "Zagreb !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇪"
+   },
+   "qtext": "CAPITALE\nDU PÉROU ?",
+   "short": "Lima",
+   "big": "LIMA",
+   "voice_q": "Capitale du Pérou ?",
+   "voice_r": "Lima !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇸"
+   },
+   "qtext": "CAPITALE\nDE LA SERBIE ?",
+   "short": "Belgrade",
+   "big": "BELGRADE",
+   "voice_q": "Capitale de la Serbie ?",
+   "voice_r": "Belgrade !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇿"
+   },
+   "qtext": "CAPITALE\nDE LA TANZANIE ?",
+   "short": "Dodoma",
+   "big": "DODOMA",
+   "voice_q": "Capitale de la Tanzanie ?",
+   "voice_r": "Dodoma !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇩"
+   },
+   "qtext": "CAPITALE\nDE LA MOLDAVIE ?",
+   "short": "Chisinau",
+   "big": "CHISINAU",
+   "voice_q": "Capitale de la Moldavie ?",
+   "voice_r": "Chisinau !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇦"
+   },
+   "qtext": "CAPITALE\nDU GABON ?",
+   "short": "Libreville",
+   "big": "LIBREVILLE",
+   "voice_q": "Capitale du Gabon ?",
+   "voice_r": "Libreville !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

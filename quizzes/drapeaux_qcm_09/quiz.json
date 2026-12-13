@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇧🇦",
+   "🇪🇹",
+   "🇩🇴",
+   "🇯🇲",
+   "🇲🇩"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Lettonie",
+     "Danemark",
+     "Allemagne",
+     "Croatie"
+    ],
+    "answer": 2
+   },
+   "short": "Allemagne",
+   "big": "C. ALLEMAGNE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "L'Allemagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Angola",
+     "Ouganda",
+     "Côte d'Ivoire",
+     "Algérie"
+    ],
+    "answer": 3
+   },
+   "short": "Algérie",
+   "big": "D. ALGÉRIE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "L'Algérie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Roumanie",
+     "Italie",
+     "Monaco",
+     "Pologne"
+    ],
+    "answer": 3
+   },
+   "short": "Pologne",
+   "big": "D. POLOGNE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Pologne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tchad",
+     "Côte d'Ivoire",
+     "Ouganda",
+     "Ghana"
+    ],
+    "answer": 1
+   },
+   "short": "Côte d'Ivoire",
+   "big": "B. CÔTE D'IVOIRE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Côte d'Ivoire !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Roumanie",
+     "Allemagne",
+     "Pays-Bas",
+     "Ukraine"
+    ],
+    "answer": 3
+   },
+   "short": "Ukraine",
+   "big": "D. UKRAINE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Ukraine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Équateur",
+     "Chili",
+     "États-Unis",
+     "Colombie"
+    ],
+    "answer": 3
+   },
+   "short": "Colombie",
+   "big": "D. COLOMBIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Colombie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Ghana",
+     "Togo",
+     "Afrique du Sud",
+     "Mauritanie"
+    ],
+    "answer": 0
+   },
+   "short": "Ghana",
+   "big": "A. GHANA",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Ghana !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Ghana",
+     "Rwanda",
+     "Libye",
+     "Angola"
+    ],
+    "answer": 3
+   },
+   "short": "Angola",
+   "big": "D. ANGOLA",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Angola !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇰",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Singapour",
+     "Sri Lanka",
+     "Iran",
+     "Bangladesh"
+    ],
+    "answer": 1
+   },
+   "short": "Sri Lanka",
+   "big": "B. SRI LANKA",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Sri Lanka !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "République dominicaine",
+     "Cuba",
+     "Équateur",
+     "Costa Rica"
+    ],
+    "answer": 3
+   },
+   "short": "Costa Rica",
+   "big": "D. COSTA RICA",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Costa Rica !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

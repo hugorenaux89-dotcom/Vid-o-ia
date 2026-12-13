@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "Quelle est la capitale de l'Italie ?",
+    "options": [
+     "Rome",
+     "Stockholm",
+     "Monaco",
+     "Oslo"
+    ],
+    "answer": 0
+   },
+   "short": "Rome",
+   "big": "A. ROME",
+   "voice_q": "Quelle est la capitale de l'Italie ?",
+   "voice_r": "Rome !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "Quelle est la capitale du Portugal ?",
+    "options": [
+     "Rome",
+     "Budapest",
+     "Lisbonne",
+     "Paris"
+    ],
+    "answer": 2
+   },
+   "short": "Lisbonne",
+   "big": "C. LISBONNE",
+   "voice_q": "Quelle est la capitale du Portugal ?",
+   "voice_r": "Lisbonne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "Quelle est la capitale de la Côte d'Ivoire ?",
+    "options": [
+     "Rabat",
+     "Tunis",
+     "Kinshasa",
+     "Yamoussoukro"
+    ],
+    "answer": 3
+   },
+   "short": "Yamoussoukro",
+   "big": "D. YAMOUSSOUKRO",
+   "voice_q": "Quelle est la capitale de la Côte d'Ivoire ?",
+   "voice_r": "Yamoussoukro !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "Quelle est la capitale de la Suède ?",
+    "options": [
+     "Monaco",
+     "Stockholm",
+     "Sarajevo",
+     "Lisbonne"
+    ],
+    "answer": 1
+   },
+   "short": "Stockholm",
+   "big": "B. STOCKHOLM",
+   "voice_q": "Quelle est la capitale de la Suède ?",
+   "voice_r": "Stockholm !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇰",
+    "prompt": "Quelle est la capitale du Danemark ?",
+    "options": [
+     "Amsterdam",
+     "Copenhague",
+     "Kiev",
+     "Londres"
+    ],
+    "answer": 1
+   },
+   "short": "Copenhague",
+   "big": "B. COPENHAGUE",
+   "voice_q": "Quelle est la capitale du Danemark ?",
+   "voice_r": "Copenhague !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇦",
+    "prompt": "Quelle est la capitale du Panama ?",
+    "options": [
+     "Ottawa",
+     "Brasilia",
+     "Panama",
+     "Asuncion"
+    ],
+    "answer": 2
+   },
+   "short": "Panama",
+   "big": "C. PANAMA",
+   "voice_q": "Quelle est la capitale du Panama ?",
+   "voice_r": "Panama !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇪",
+    "prompt": "Quelle est la capitale du Pérou ?",
+    "options": [
+     "Lima",
+     "Ottawa",
+     "Caracas",
+     "Buenos Aires"
+    ],
+    "answer": 0
+   },
+   "short": "Lima",
+   "big": "A. LIMA",
+   "voice_q": "Quelle est la capitale du Pérou ?",
+   "voice_r": "Lima !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇳",
+    "prompt": "Quelle est la capitale de la Mongolie ?",
+    "options": [
+     "Oulan-Bator",
+     "New Delhi",
+     "Amman",
+     "Kaboul"
+    ],
+    "answer": 0
+   },
+   "short": "Oulan-Bator",
+   "big": "A. OULAN-BATOR",
+   "voice_q": "Quelle est la capitale de la Mongolie ?",
+   "voice_r": "Oulan-Bator !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇰",
+    "prompt": "Quelle est la capitale de la Macédoine du Nord ?",
+    "options": [
+     "Skopje",
+     "Podgorica",
+     "Berne",
+     "Ljubljana"
+    ],
+    "answer": 0
+   },
+   "short": "Skopje",
+   "big": "A. SKOPJE",
+   "voice_q": "Quelle est la capitale de la Macédoine du Nord ?",
+   "voice_r": "Skopje !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇺",
+    "prompt": "Quelle est la capitale de Maurice ?",
+    "options": [
+     "Ouagadougou",
+     "Port-Louis",
+     "Antananarivo",
+     "Nouakchott"
+    ],
+    "answer": 1
+   },
+   "short": "Port-Louis",
+   "big": "B. PORT-LOUIS",
+   "voice_q": "Quelle est la capitale de Maurice ?",
+   "voice_r": "Port-Louis !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇪🇪",
+   "🇲🇬",
+   "🇮🇹",
+   "🇵🇾",
+   "🇧🇦"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇸",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Espagne",
+     "Allemagne",
+     "Estonie",
+     "Chypre"
+    ],
+    "answer": 0
+   },
+   "short": "Espagne",
+   "big": "A. ESPAGNE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "L'Espagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "France",
+     "Hongrie",
+     "Pays-Bas",
+     "Suisse"
+    ],
+    "answer": 0
+   },
+   "short": "France",
+   "big": "A. FRANCE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La France !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Italie",
+     "Lituanie",
+     "Malte",
+     "Irlande"
+    ],
+    "answer": 3
+   },
+   "short": "Irlande",
+   "big": "D. IRLANDE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Irlande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Liban",
+     "Laos",
+     "Vietnam",
+     "Sri Lanka"
+    ],
+    "answer": 2
+   },
+   "short": "Vietnam",
+   "big": "C. VIETNAM",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Vietnam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇰",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Danemark",
+     "Suisse",
+     "Irlande",
+     "Albanie"
+    ],
+    "answer": 0
+   },
+   "short": "Danemark",
+   "big": "A. DANEMARK",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Danemark !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇸",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Islande",
+     "Pays-Bas",
+     "Portugal",
+     "Belgique"
+    ],
+    "answer": 0
+   },
+   "short": "Islande",
+   "big": "A. ISLANDE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "L'Islande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Corée du Sud",
+     "Inde",
+     "Jordanie",
+     "Iran"
+    ],
+    "answer": 3
+   },
+   "short": "Iran",
+   "big": "D. IRAN",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Iran !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇩",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Roumanie",
+     "Moldavie",
+     "Royaume-Uni",
+     "Ukraine"
+    ],
+    "answer": 1
+   },
+   "short": "Moldavie",
+   "big": "B. MOLDAVIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Moldavie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Sénégal",
+     "Maurice",
+     "Burkina Faso",
+     "Tunisie"
+    ],
+    "answer": 1
+   },
+   "short": "Maurice",
+   "big": "B. MAURICE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Maurice !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇰",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Moldavie",
+     "Hongrie",
+     "Slovaquie",
+     "Bulgarie"
+    ],
+    "answer": 2
+   },
+   "short": "Slovaquie",
+   "big": "C. SLOVAQUIE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Slovaquie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

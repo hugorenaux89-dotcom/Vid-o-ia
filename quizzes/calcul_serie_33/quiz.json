@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "10 CALCULS :\nSANS CALCULATRICE !",
+ "accroche_voice": "Dix calculs, sans calculatrice !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "43 − 8 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "43 − 8 = 35"
+   },
+   "short": "35",
+   "big": "35",
+   "voice_q": "Quarante-trois moins huit ?",
+   "voice_r": "Trente-cinq !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "8 × 2 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "8 × 2 = 16"
+   },
+   "short": "16",
+   "big": "16",
+   "voice_q": "Huit fois deux ?",
+   "voice_r": "Seize !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "2 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "2 × 5 = 10"
+   },
+   "short": "10",
+   "big": "10",
+   "voice_q": "Deux fois cinq ?",
+   "voice_r": "Dix !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "3 + 3 × 2 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "3 + 3 × 2 = 9"
+   },
+   "short": "9",
+   "big": "9",
+   "voice_q": "Attention ! trois plus trois fois deux ?",
+   "voice_r": "Neuf !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "14 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "14 × 5 = 70"
+   },
+   "short": "70",
+   "big": "70",
+   "voice_q": "Quatorze fois cinq ?",
+   "voice_r": "Soixante-dix !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "2 + 4 × 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "2 + 4 × 4 = 18"
+   },
+   "short": "18",
+   "big": "18",
+   "voice_q": "Attention ! deux plus quatre fois quatre ?",
+   "voice_r": "Dix-huit !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "50 % de 200 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "50 % de 200 = 100"
+   },
+   "short": "100",
+   "big": "100",
+   "voice_q": "Cinquante pour cent de deux cents ?",
+   "voice_r": "Cent !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "14 × 19 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "14 × 19 = 266"
+   },
+   "short": "266",
+   "big": "266",
+   "voice_q": "Quatorze fois dix-neuf ?",
+   "voice_r": "Deux cent soixante-six !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(5 + 16) × 7 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(5 + 16) × 7 = 147"
+   },
+   "short": "147",
+   "big": "147",
+   "voice_q": "Cinq plus seize, le tout fois sept ?",
+   "voice_r": "Cent quarante-sept !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 20 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 20 = 210"
+   },
+   "short": "210",
+   "big": "210",
+   "voice_q": "Le dernier ! La somme des nombres de un à vingt ?",
+   "voice_r": "Deux cent dix !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

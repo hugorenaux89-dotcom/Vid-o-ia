@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "10 CALCULS :\nSANS CALCULATRICE !",
+ "accroche_voice": "Dix calculs, sans calculatrice !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "9 × 7 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "9 × 7 = 63"
+   },
+   "short": "63",
+   "big": "63",
+   "voice_q": "Neuf fois sept ?",
+   "voice_r": "Soixante-trois !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "8 × 8 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "8 × 8 = 64"
+   },
+   "short": "64",
+   "big": "64",
+   "voice_q": "Huit fois huit ?",
+   "voice_r": "Soixante-quatre !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "4 + 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "4 + 5 = 9"
+   },
+   "short": "9",
+   "big": "9",
+   "voice_q": "Quatre plus cinq ?",
+   "voice_r": "Neuf !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "21 ÷ 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "21 ÷ 3 = 7"
+   },
+   "short": "7",
+   "big": "7",
+   "voice_q": "Vingt et un divisé par trois ?",
+   "voice_r": "Sept !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "60 ÷ 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "60 ÷ 6 = 10"
+   },
+   "short": "10",
+   "big": "10",
+   "voice_q": "Soixante divisé par six ?",
+   "voice_r": "Dix !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "71 + 30 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "71 + 30 = 101"
+   },
+   "short": "101",
+   "big": "101",
+   "voice_q": "Soixante et onze plus trente ?",
+   "voice_r": "Cent un !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "19 × 19 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "19 × 19 = 361"
+   },
+   "short": "361",
+   "big": "361",
+   "voice_q": "Dix-neuf fois dix-neuf ?",
+   "voice_r": "Trois cent soixante et un !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "11² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "11² = 121"
+   },
+   "short": "121",
+   "big": "121",
+   "voice_q": "Onze au carré ?",
+   "voice_r": "Cent vingt et un !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 12 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 12 = 78"
+   },
+   "short": "78",
+   "big": "78",
+   "voice_q": "La somme des nombres de un à douze ?",
+   "voice_r": "Soixante-dix-huit !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 10 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 10 = 55"
+   },
+   "short": "55",
+   "big": "55",
+   "voice_q": "Le dernier ! La somme des nombres de un à dix ?",
+   "voice_r": "Cinquante-cinq !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

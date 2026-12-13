@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇸",
+    "prompt": "Quelle est la capitale de l'Espagne ?",
+    "options": [
+     "Ljubljana",
+     "Madrid",
+     "Sarajevo",
+     "Reykjavik"
+    ],
+    "answer": 1
+   },
+   "short": "Madrid",
+   "big": "B. MADRID",
+   "voice_q": "Quelle est la capitale de l'Espagne ?",
+   "voice_r": "Madrid !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇵",
+    "prompt": "Quelle est la capitale du Japon ?",
+    "options": [
+     "Vientiane",
+     "Tokyo",
+     "Doha",
+     "Téhéran"
+    ],
+    "answer": 1
+   },
+   "short": "Tokyo",
+   "big": "B. TOKYO",
+   "voice_q": "Quelle est la capitale du Japon ?",
+   "voice_r": "Tokyo !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇷",
+    "prompt": "Quelle est la capitale de la Corée du Sud ?",
+    "options": [
+     "Hanoï",
+     "Ankara",
+     "Bangkok",
+     "Séoul"
+    ],
+    "answer": 3
+   },
+   "short": "Séoul",
+   "big": "D. SÉOUL",
+   "voice_q": "Quelle est la capitale de la Corée du Sud ?",
+   "voice_r": "Séoul !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "Quelle est la capitale de la Turquie ?",
+    "options": [
+     "Kaboul",
+     "Bangkok",
+     "Ankara",
+     "Astana"
+    ],
+    "answer": 2
+   },
+   "short": "Ankara",
+   "big": "C. ANKARA",
+   "voice_q": "Quelle est la capitale de la Turquie ?",
+   "voice_r": "Ankara !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "Quelle est la capitale des Pays-Bas ?",
+    "options": [
+     "Tallinn",
+     "Amsterdam",
+     "Varsovie",
+     "Podgorica"
+    ],
+    "answer": 1
+   },
+   "short": "Amsterdam",
+   "big": "B. AMSTERDAM",
+   "voice_q": "Quelle est la capitale des Pays-Bas ?",
+   "voice_r": "Amsterdam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇺",
+    "prompt": "Quelle est la capitale de la Hongrie ?",
+    "options": [
+     "Budapest",
+     "Bucarest",
+     "Dublin",
+     "Helsinki"
+    ],
+    "answer": 0
+   },
+   "short": "Budapest",
+   "big": "A. BUDAPEST",
+   "voice_q": "Quelle est la capitale de la Hongrie ?",
+   "voice_r": "Budapest !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇸",
+    "prompt": "Quelle est la capitale de l'Islande ?",
+    "options": [
+     "Skopje",
+     "Madrid",
+     "Londres",
+     "Reykjavik"
+    ],
+    "answer": 3
+   },
+   "short": "Reykjavik",
+   "big": "D. REYKJAVIK",
+   "voice_q": "Quelle est la capitale de l'Islande ?",
+   "voice_r": "Reykjavik !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇩",
+    "prompt": "Quelle est la capitale du Soudan ?",
+    "options": [
+     "Khartoum",
+     "Dodoma",
+     "Alger",
+     "Pretoria"
+    ],
+    "answer": 0
+   },
+   "short": "Khartoum",
+   "big": "A. KHARTOUM",
+   "voice_q": "Quelle est la capitale du Soudan ?",
+   "voice_r": "Khartoum !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇦",
+    "prompt": "Quelle est la capitale de la Bosnie-Herzégovine ?",
+    "options": [
+     "Vienne",
+     "Kiev",
+     "Dublin",
+     "Sarajevo"
+    ],
+    "answer": 3
+   },
+   "short": "Sarajevo",
+   "big": "D. SARAJEVO",
+   "voice_q": "Quelle est la capitale de la Bosnie-Herzégovine ?",
+   "voice_r": "Sarajevo !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇹",
+    "prompt": "Quelle est la capitale de Malte ?",
+    "options": [
+     "Zagreb",
+     "La Valette",
+     "Stockholm",
+     "Sofia"
+    ],
+    "answer": 1
+   },
+   "short": "La Valette",
+   "big": "B. LA VALETTE",
+   "voice_q": "Quelle est la capitale de Malte ?",
+   "voice_r": "La Valette !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

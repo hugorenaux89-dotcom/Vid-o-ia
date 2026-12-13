@@ -1,0 +1,221 @@
+{
+ "title": "QUEL CONTINENT ?",
+ "logo": "🧭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧭",
+   "🌍",
+   "🌎",
+   "🌏",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "SUR QUEL CONTINENT ?\n10 PAYS !",
+ "accroche_voice": "Sur quel continent se trouvent ces dix pays ?",
+ "default_qtext": "QUEL\nCONTINENT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Sur quel continent se trouve la France ?",
+    "options": [
+     "Asie",
+     "Europe",
+     "Océanie",
+     "Afrique"
+    ],
+    "answer": 1
+   },
+   "short": "Europe",
+   "big": "B. EUROPE",
+   "voice_q": "Où se trouve la France ?",
+   "voice_r": "En Europe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇬",
+    "prompt": "Sur quel continent se trouve l'Égypte ?",
+    "options": [
+     "Afrique",
+     "Europe",
+     "Amérique",
+     "Asie"
+    ],
+    "answer": 0
+   },
+   "short": "Afrique",
+   "big": "A. AFRIQUE",
+   "voice_q": "Où se trouve l'Égypte ?",
+   "voice_r": "En Afrique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "Sur quel continent se trouve le Vietnam ?",
+    "options": [
+     "Amérique",
+     "Europe",
+     "Asie",
+     "Océanie"
+    ],
+    "answer": 2
+   },
+   "short": "Asie",
+   "big": "C. ASIE",
+   "voice_q": "Où se trouve le Vietnam ?",
+   "voice_r": "En Asie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇹",
+    "prompt": "Sur quel continent se trouve l'Autriche ?",
+    "options": [
+     "Europe",
+     "Asie",
+     "Océanie",
+     "Afrique"
+    ],
+    "answer": 0
+   },
+   "short": "Europe",
+   "big": "A. EUROPE",
+   "voice_q": "Où se trouve l'Autriche ?",
+   "voice_r": "En Europe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "Sur quel continent se trouve la Jamaïque ?",
+    "options": [
+     "Océanie",
+     "Asie",
+     "Afrique",
+     "Amérique"
+    ],
+    "answer": 3
+   },
+   "short": "Amérique",
+   "big": "D. AMÉRIQUE",
+   "voice_q": "Où se trouve la Jamaïque ?",
+   "voice_r": "En Amérique !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇪",
+    "prompt": "Sur quel continent se trouve le Kenya ?",
+    "options": [
+     "Asie",
+     "Amérique",
+     "Océanie",
+     "Afrique"
+    ],
+    "answer": 3
+   },
+   "short": "Afrique",
+   "big": "D. AFRIQUE",
+   "voice_q": "Où se trouve le Kenya ?",
+   "voice_r": "En Afrique !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇾",
+    "prompt": "Sur quel continent se trouve la Malaisie ?",
+    "options": [
+     "Océanie",
+     "Asie",
+     "Afrique",
+     "Europe"
+    ],
+    "answer": 1
+   },
+   "short": "Asie",
+   "big": "B. ASIE",
+   "voice_q": "Où se trouve la Malaisie ?",
+   "voice_r": "En Asie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇦",
+    "prompt": "Sur quel continent se trouve le Laos ?",
+    "options": [
+     "Europe",
+     "Océanie",
+     "Afrique",
+     "Asie"
+    ],
+    "answer": 3
+   },
+   "short": "Asie",
+   "big": "D. ASIE",
+   "voice_q": "Où se trouve le Laos ?",
+   "voice_r": "En Asie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇹",
+    "prompt": "Sur quel continent se trouve le Guatemala ?",
+    "options": [
+     "Amérique",
+     "Afrique",
+     "Europe",
+     "Asie"
+    ],
+    "answer": 0
+   },
+   "short": "Amérique",
+   "big": "A. AMÉRIQUE",
+   "voice_q": "Où se trouve le Guatemala ?",
+   "voice_r": "En Amérique !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇩",
+    "prompt": "Sur quel continent se trouve le Bangladesh ?",
+    "options": [
+     "Amérique",
+     "Océanie",
+     "Europe",
+     "Asie"
+    ],
+    "answer": 3
+   },
+   "short": "Asie",
+   "big": "D. ASIE",
+   "voice_q": "Où se trouve le Bangladesh ?",
+   "voice_r": "En Asie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

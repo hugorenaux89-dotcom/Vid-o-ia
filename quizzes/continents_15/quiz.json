@@ -1,0 +1,221 @@
+{
+ "title": "QUEL CONTINENT ?",
+ "logo": "🧭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧭",
+   "🌍",
+   "🌎",
+   "🌏",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "SUR QUEL CONTINENT ?\n10 PAYS !",
+ "accroche_voice": "Sur quel continent se trouvent ces dix pays ?",
+ "default_qtext": "QUEL\nCONTINENT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇦",
+    "prompt": "Sur quel continent se trouve le Maroc ?",
+    "options": [
+     "Asie",
+     "Océanie",
+     "Amérique",
+     "Afrique"
+    ],
+    "answer": 3
+   },
+   "short": "Afrique",
+   "big": "D. AFRIQUE",
+   "voice_q": "Où se trouve le Maroc ?",
+   "voice_r": "En Afrique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "Sur quel continent se trouve l'Allemagne ?",
+    "options": [
+     "Afrique",
+     "Europe",
+     "Asie",
+     "Amérique"
+    ],
+    "answer": 1
+   },
+   "short": "Europe",
+   "big": "B. EUROPE",
+   "voice_q": "Où se trouve l'Allemagne ?",
+   "voice_r": "En Europe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇲",
+    "prompt": "Sur quel continent se trouve le Cameroun ?",
+    "options": [
+     "Afrique",
+     "Amérique",
+     "Océanie",
+     "Asie"
+    ],
+    "answer": 0
+   },
+   "short": "Afrique",
+   "big": "A. AFRIQUE",
+   "voice_q": "Où se trouve le Cameroun ?",
+   "voice_r": "En Afrique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "Sur quel continent se trouve l'Argentine ?",
+    "options": [
+     "Afrique",
+     "Amérique",
+     "Europe",
+     "Asie"
+    ],
+    "answer": 1
+   },
+   "short": "Amérique",
+   "big": "B. AMÉRIQUE",
+   "voice_q": "Où se trouve l'Argentine ?",
+   "voice_r": "En Amérique !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "Sur quel continent se trouve la Jamaïque ?",
+    "options": [
+     "Afrique",
+     "Amérique",
+     "Europe",
+     "Océanie"
+    ],
+    "answer": 1
+   },
+   "short": "Amérique",
+   "big": "B. AMÉRIQUE",
+   "voice_q": "Où se trouve la Jamaïque ?",
+   "voice_r": "En Amérique !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇭",
+    "prompt": "Sur quel continent se trouvent les Philippines ?",
+    "options": [
+     "Océanie",
+     "Asie",
+     "Amérique",
+     "Europe"
+    ],
+    "answer": 1
+   },
+   "short": "Asie",
+   "big": "B. ASIE",
+   "voice_q": "Où se trouvent les Philippines ?",
+   "voice_r": "En Asie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇹",
+    "prompt": "Sur quel continent se trouve l'Éthiopie ?",
+    "options": [
+     "Amérique",
+     "Afrique",
+     "Europe",
+     "Asie"
+    ],
+    "answer": 1
+   },
+   "short": "Afrique",
+   "big": "B. AFRIQUE",
+   "voice_q": "Où se trouve l'Éthiopie ?",
+   "voice_r": "En Afrique !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇷",
+    "prompt": "Sur quel continent se trouve la Mauritanie ?",
+    "options": [
+     "Afrique",
+     "Amérique",
+     "Europe",
+     "Océanie"
+    ],
+    "answer": 0
+   },
+   "short": "Afrique",
+   "big": "A. AFRIQUE",
+   "voice_q": "Où se trouve la Mauritanie ?",
+   "voice_r": "En Afrique !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇳",
+    "prompt": "Sur quel continent se trouve la Guinée ?",
+    "options": [
+     "Europe",
+     "Afrique",
+     "Asie",
+     "Océanie"
+    ],
+    "answer": 1
+   },
+   "short": "Afrique",
+   "big": "B. AFRIQUE",
+   "voice_q": "Où se trouve la Guinée ?",
+   "voice_r": "En Afrique !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇦",
+    "prompt": "Sur quel continent se trouve la Bosnie-Herzégovine ?",
+    "options": [
+     "Asie",
+     "Europe",
+     "Amérique",
+     "Afrique"
+    ],
+    "answer": 1
+   },
+   "short": "Europe",
+   "big": "B. EUROPE",
+   "voice_q": "Où se trouve la Bosnie-Herzégovine ?",
+   "voice_r": "En Europe !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

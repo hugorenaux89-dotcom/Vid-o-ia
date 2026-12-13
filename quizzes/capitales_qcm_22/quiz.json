@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "Quelle est la capitale de la Belgique ?",
+    "options": [
+     "Sarajevo",
+     "Lisbonne",
+     "Bruxelles",
+     "Podgorica"
+    ],
+    "answer": 2
+   },
+   "short": "Bruxelles",
+   "big": "C. BRUXELLES",
+   "voice_q": "Quelle est la capitale de la Belgique ?",
+   "voice_r": "Bruxelles !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇬",
+    "prompt": "Quelle est la capitale de l'Égypte ?",
+    "options": [
+     "Porto-Novo",
+     "Pretoria",
+     "Le Caire",
+     "Tunis"
+    ],
+    "answer": 2
+   },
+   "short": "Le Caire",
+   "big": "C. LE CAIRE",
+   "voice_q": "Quelle est la capitale de l'Égypte ?",
+   "voice_r": "Le Caire !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "Quelle est la capitale de la Pologne ?",
+    "options": [
+     "Varsovie",
+     "Rome",
+     "Berlin",
+     "Copenhague"
+    ],
+    "answer": 0
+   },
+   "short": "Varsovie",
+   "big": "A. VARSOVIE",
+   "voice_q": "Quelle est la capitale de la Pologne ?",
+   "voice_r": "Varsovie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇲",
+    "prompt": "Quelle est la capitale du Cameroun ?",
+    "options": [
+     "Addis-Abeba",
+     "Yamoussoukro",
+     "Luanda",
+     "Yaoundé"
+    ],
+    "answer": 3
+   },
+   "short": "Yaoundé",
+   "big": "D. YAOUNDÉ",
+   "voice_q": "Quelle est la capitale du Cameroun ?",
+   "voice_r": "Yaoundé !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "Quelle est la capitale de la Finlande ?",
+    "options": [
+     "Helsinki",
+     "Paris",
+     "Nicosie",
+     "Varsovie"
+    ],
+    "answer": 0
+   },
+   "short": "Helsinki",
+   "big": "A. HELSINKI",
+   "voice_q": "Quelle est la capitale de la Finlande ?",
+   "voice_r": "Helsinki !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇴",
+    "prompt": "Quelle est la capitale de la Roumanie ?",
+    "options": [
+     "Sofia",
+     "Stockholm",
+     "Bucarest",
+     "Minsk"
+    ],
+    "answer": 2
+   },
+   "short": "Bucarest",
+   "big": "C. BUCAREST",
+   "voice_q": "Quelle est la capitale de la Roumanie ?",
+   "voice_r": "Bucarest !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇩",
+    "prompt": "Quelle est la capitale de l'Indonésie ?",
+    "options": [
+     "Dacca",
+     "Abou Dabi",
+     "Singapour",
+     "Jakarta"
+    ],
+    "answer": 3
+   },
+   "short": "Jakarta",
+   "big": "D. JAKARTA",
+   "voice_q": "Quelle est la capitale de l'Indonésie ?",
+   "voice_r": "Jakarta !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇿",
+    "prompt": "Quelle est la capitale de la Tanzanie ?",
+    "options": [
+     "Bamako",
+     "Dodoma",
+     "Accra",
+     "Niamey"
+    ],
+    "answer": 1
+   },
+   "short": "Dodoma",
+   "big": "B. DODOMA",
+   "voice_q": "Quelle est la capitale de la Tanzanie ?",
+   "voice_r": "Dodoma !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇿",
+    "prompt": "Quelle est la capitale de l'Ouzbékistan ?",
+    "options": [
+     "Tachkent",
+     "Katmandou",
+     "Bagdad",
+     "Riyad"
+    ],
+    "answer": 0
+   },
+   "short": "Tachkent",
+   "big": "A. TACHKENT",
+   "voice_q": "Quelle est la capitale de l'Ouzbékistan ?",
+   "voice_r": "Tachkent !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇾",
+    "prompt": "Quelle est la capitale de la Libye ?",
+    "options": [
+     "Addis-Abeba",
+     "Tripoli",
+     "Antananarivo",
+     "Kinshasa"
+    ],
+    "answer": 1
+   },
+   "short": "Tripoli",
+   "big": "B. TRIPOLI",
+   "voice_q": "Quelle est la capitale de la Libye ?",
+   "voice_r": "Tripoli !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

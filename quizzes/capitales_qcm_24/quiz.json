@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "Quelle est la capitale du Canada ?",
+    "options": [
+     "Panama",
+     "Port-au-Prince",
+     "Ottawa",
+     "Caracas"
+    ],
+    "answer": 2
+   },
+   "short": "Ottawa",
+   "big": "C. OTTAWA",
+   "voice_q": "Quelle est la capitale du Canada ?",
+   "voice_r": "Ottawa !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇺",
+    "prompt": "Quelle est la capitale de l'Australie ?",
+    "options": [
+     "Suva",
+     "Wellington",
+     "Canberra",
+     "Port Moresby"
+    ],
+    "answer": 2
+   },
+   "short": "Canberra",
+   "big": "C. CANBERRA",
+   "voice_q": "Quelle est la capitale de l'Australie ?",
+   "voice_r": "Canberra !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "Quelle est la capitale de la Nouvelle-Zélande ?",
+    "options": [
+     "Suva",
+     "Canberra",
+     "Port Moresby",
+     "Wellington"
+    ],
+    "answer": 3
+   },
+   "short": "Wellington",
+   "big": "D. WELLINGTON",
+   "voice_q": "Quelle est la capitale de la Nouvelle-Zélande ?",
+   "voice_r": "Wellington !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "Quelle est la capitale de la Turquie ?",
+    "options": [
+     "Ankara",
+     "Tachkent",
+     "Singapour",
+     "Téhéran"
+    ],
+    "answer": 0
+   },
+   "short": "Ankara",
+   "big": "A. ANKARA",
+   "voice_q": "Quelle est la capitale de la Turquie ?",
+   "voice_r": "Ankara !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "Quelle est la capitale de l'Argentine ?",
+    "options": [
+     "Kingston",
+     "Quito",
+     "Brasilia",
+     "Buenos Aires"
+    ],
+    "answer": 3
+   },
+   "short": "Buenos Aires",
+   "big": "D. BUENOS AIRES",
+   "voice_q": "Quelle est la capitale de l'Argentine ?",
+   "voice_r": "Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇨",
+    "prompt": "Quelle est la capitale de Monaco ?",
+    "options": [
+     "Monaco",
+     "Zagreb",
+     "Prague",
+     "Skopje"
+    ],
+    "answer": 0
+   },
+   "short": "Monaco",
+   "big": "A. MONACO",
+   "voice_q": "Quelle est la capitale de Monaco ?",
+   "voice_r": "Monaco !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇹",
+    "prompt": "Quelle est la capitale d'Haïti ?",
+    "options": [
+     "Bogota",
+     "Mexico",
+     "Ottawa",
+     "Port-au-Prince"
+    ],
+    "answer": 3
+   },
+   "short": "Port-au-Prince",
+   "big": "D. PORT-AU-PRINCE",
+   "voice_q": "Quelle est la capitale d'Haïti ?",
+   "voice_r": "Port-au-Prince !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇹",
+    "prompt": "Quelle est la capitale du Guatemala ?",
+    "options": [
+     "Bogota",
+     "Sucre",
+     "Guatemala",
+     "Quito"
+    ],
+    "answer": 2
+   },
+   "short": "Guatemala",
+   "big": "C. GUATEMALA",
+   "voice_q": "Quelle est la capitale du Guatemala ?",
+   "voice_r": "Guatemala !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇩",
+    "prompt": "Quelle est la capitale du Soudan ?",
+    "options": [
+     "Khartoum",
+     "Addis-Abeba",
+     "Conakry",
+     "Ouagadougou"
+    ],
+    "answer": 0
+   },
+   "short": "Khartoum",
+   "big": "A. KHARTOUM",
+   "voice_q": "Quelle est la capitale du Soudan ?",
+   "voice_r": "Khartoum !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇪",
+    "prompt": "Quelle est la capitale du Niger ?",
+    "options": [
+     "Niamey",
+     "Nairobi",
+     "Khartoum",
+     "Ouagadougou"
+    ],
+    "answer": 0
+   },
+   "short": "Niamey",
+   "big": "A. NIAMEY",
+   "voice_q": "Quelle est la capitale du Niger ?",
+   "voice_r": "Niamey !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

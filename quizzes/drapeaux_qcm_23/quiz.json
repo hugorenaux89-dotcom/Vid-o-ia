@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇦🇴",
+   "🇺🇿",
+   "🇯🇴",
+   "🇮🇱",
+   "🇰🇿"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Biélorussie",
+     "Lettonie",
+     "Albanie",
+     "Russie"
+    ],
+    "answer": 3
+   },
+   "short": "Russie",
+   "big": "D. RUSSIE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "La Russie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Allemagne",
+     "Italie",
+     "Finlande",
+     "Albanie"
+    ],
+    "answer": 0
+   },
+   "short": "Allemagne",
+   "big": "A. ALLEMAGNE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Allemagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Irlande",
+     "Croatie",
+     "Lettonie",
+     "Bosnie-Herzégovine"
+    ],
+    "answer": 1
+   },
+   "short": "Croatie",
+   "big": "B. CROATIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Croatie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Côte d'Ivoire",
+     "RD Congo",
+     "Algérie",
+     "Soudan"
+    ],
+    "answer": 0
+   },
+   "short": "Côte d'Ivoire",
+   "big": "A. CÔTE D'IVOIRE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Côte d'Ivoire !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Finlande",
+     "Moldavie",
+     "Belgique",
+     "Suède"
+    ],
+    "answer": 0
+   },
+   "short": "Finlande",
+   "big": "A. FINLANDE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Finlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Chine",
+     "Émirats arabes unis",
+     "Philippines",
+     "Cambodge"
+    ],
+    "answer": 2
+   },
+   "short": "Philippines",
+   "big": "C. PHILIPPINES",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Les Philippines !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Haïti",
+     "Uruguay",
+     "Équateur",
+     "Bolivie"
+    ],
+    "answer": 0
+   },
+   "short": "Haïti",
+   "big": "A. HAÏTI",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Haïti !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Sri Lanka",
+     "Kazakhstan",
+     "Japon",
+     "Vietnam"
+    ],
+    "answer": 1
+   },
+   "short": "Kazakhstan",
+   "big": "B. KAZAKHSTAN",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Kazakhstan !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Suède",
+     "Slovénie",
+     "Grèce",
+     "Estonie"
+    ],
+    "answer": 3
+   },
+   "short": "Estonie",
+   "big": "D. ESTONIE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "L'Estonie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇬",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Éthiopie",
+     "Rwanda",
+     "Soudan",
+     "Ouganda"
+    ],
+    "answer": 3
+   },
+   "short": "Ouganda",
+   "big": "D. OUGANDA",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Ouganda !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

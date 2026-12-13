@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "TON CERVEAU\nEST-IL RAPIDE ?",
+ "accroche_voice": "Ton cerveau est-il rapide ? Dix calculs !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "8 × 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "8 × 3 = 24"
+   },
+   "short": "24",
+   "big": "24",
+   "voice_q": "Huit fois trois ?",
+   "voice_r": "Vingt-quatre !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "53 − 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "53 − 4 = 49"
+   },
+   "short": "49",
+   "big": "49",
+   "voice_q": "Cinquante-trois moins quatre ?",
+   "voice_r": "Quarante-neuf !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "13 + 15 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "13 + 15 = 28"
+   },
+   "short": "28",
+   "big": "28",
+   "voice_q": "Treize plus quinze ?",
+   "voice_r": "Vingt-huit !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "61 + 85 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "61 + 85 = 146"
+   },
+   "short": "146",
+   "big": "146",
+   "voice_q": "Soixante et un plus quatre-vingt-cinq ?",
+   "voice_r": "Cent quarante-six !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "2 + 4 × 2 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "2 + 4 × 2 = 10"
+   },
+   "short": "10",
+   "big": "10",
+   "voice_q": "Attention ! deux plus quatre fois deux ?",
+   "voice_r": "Dix !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "75 + 51 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "75 + 51 = 126"
+   },
+   "short": "126",
+   "big": "126",
+   "voice_q": "Soixante-quinze plus cinquante et un ?",
+   "voice_r": "Cent vingt-six !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "10 % de 40 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "10 % de 40 = 4"
+   },
+   "short": "4",
+   "big": "4",
+   "voice_q": "Dix pour cent de quarante ?",
+   "voice_r": "Quatre !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "11² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "11² = 121"
+   },
+   "short": "121",
+   "big": "121",
+   "voice_q": "Onze au carré ?",
+   "voice_r": "Cent vingt et un !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(5 + 15) × 9 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(5 + 15) × 9 = 180"
+   },
+   "short": "180",
+   "big": "180",
+   "voice_q": "Cinq plus quinze, le tout fois neuf ?",
+   "voice_r": "Cent quatre-vingts !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 10 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 10 = 55"
+   },
+   "short": "55",
+   "big": "55",
+   "voice_q": "Le dernier ! La somme des nombres de un à dix ?",
+   "voice_r": "Cinquante-cinq !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

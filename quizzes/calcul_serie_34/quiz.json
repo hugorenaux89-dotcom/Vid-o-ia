@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "CALCUL MENTAL :\nTU TIENS JUSQU'AU BOUT ?",
+ "accroche_voice": "Calcul mental. Tu tiens jusqu'au bout ?",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "13 + 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "13 + 6 = 19"
+   },
+   "short": "19",
+   "big": "19",
+   "voice_q": "Treize plus six ?",
+   "voice_r": "Dix-neuf !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "7 × 9 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "7 × 9 = 63"
+   },
+   "short": "63",
+   "big": "63",
+   "voice_q": "Sept fois neuf ?",
+   "voice_r": "Soixante-trois !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "10 + 19 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "10 + 19 = 29"
+   },
+   "short": "29",
+   "big": "29",
+   "voice_q": "Dix plus dix-neuf ?",
+   "voice_r": "Vingt-neuf !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "2 + 2 × 2 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "2 + 2 × 2 = 6"
+   },
+   "short": "6",
+   "big": "6",
+   "voice_q": "Attention ! deux plus deux fois deux ?",
+   "voice_r": "Six !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "67 + 31 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "67 + 31 = 98"
+   },
+   "short": "98",
+   "big": "98",
+   "voice_q": "Soixante-sept plus trente et un ?",
+   "voice_r": "Quatre-vingt-dix-huit !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "59 + 71 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "59 + 71 = 130"
+   },
+   "short": "130",
+   "big": "130",
+   "voice_q": "Cinquante-neuf plus soixante et onze ?",
+   "voice_r": "Cent trente !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "26 × 16 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "26 × 16 = 416"
+   },
+   "short": "416",
+   "big": "416",
+   "voice_q": "Vingt-six fois seize ?",
+   "voice_r": "Quatre cent seize !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "29 × 14 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "29 × 14 = 406"
+   },
+   "short": "406",
+   "big": "406",
+   "voice_q": "Vingt-neuf fois quatorze ?",
+   "voice_r": "Quatre cent six !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 12 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 12 = 78"
+   },
+   "short": "78",
+   "big": "78",
+   "voice_q": "La somme des nombres de un à douze ?",
+   "voice_r": "Soixante-dix-huit !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 20 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 20 = 210"
+   },
+   "short": "210",
+   "big": "210",
+   "voice_q": "Le dernier ! La somme des nombres de un à vingt ?",
+   "voice_r": "Deux cent dix !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

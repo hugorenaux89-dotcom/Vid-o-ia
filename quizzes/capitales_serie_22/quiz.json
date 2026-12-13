@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nQUI FAIT 10/10 ?",
+ "accroche_voice": "Capitales ! Qui fait dix sur dix ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇦"
+   },
+   "qtext": "CAPITALE\nDU CANADA ?",
+   "short": "Ottawa",
+   "big": "OTTAWA",
+   "voice_q": "Quelle est la capitale du Canada ?",
+   "voice_r": "Ottawa !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇵"
+   },
+   "qtext": "CAPITALE\nDU JAPON ?",
+   "short": "Tokyo",
+   "big": "TOKYO",
+   "voice_q": "Capitale du Japon ?",
+   "voice_r": "Tokyo !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇮"
+   },
+   "qtext": "CAPITALE\nDE LA CÔTE D'IVOIRE ?",
+   "short": "Yamoussoukro",
+   "big": "YAMOUSSOUKRO",
+   "voice_q": "Capitale de la Côte d'Ivoire ?",
+   "voice_r": "Yamoussoukro !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇲"
+   },
+   "qtext": "CAPITALE\nDE LA JAMAÏQUE ?",
+   "short": "Kingston",
+   "big": "KINGSTON",
+   "voice_q": "Capitale de la Jamaïque ?",
+   "voice_r": "Kingston !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇱"
+   },
+   "qtext": "CAPITALE\nDES PAYS-BAS ?",
+   "short": "Amsterdam",
+   "big": "AMSTERDAM",
+   "voice_q": "Capitale des Pays-Bas ?",
+   "voice_r": "Amsterdam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇹"
+   },
+   "qtext": "CAPITALE\nD'HAÏTI ?",
+   "short": "Port-au-Prince",
+   "big": "PORT-AU-PRINCE",
+   "voice_q": "Capitale d'Haïti ?",
+   "voice_r": "Port-au-Prince !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇴"
+   },
+   "qtext": "CAPITALE\nDE LA COLOMBIE ?",
+   "short": "Bogota",
+   "big": "BOGOTA",
+   "voice_q": "Capitale de la Colombie ?",
+   "voice_r": "Bogota !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇾"
+   },
+   "qtext": "CAPITALE\nDE LA SYRIE ?",
+   "short": "Damas",
+   "big": "DAMAS",
+   "voice_q": "Capitale de la Syrie ?",
+   "voice_r": "Damas !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇩"
+   },
+   "qtext": "CAPITALE\nDU SOUDAN ?",
+   "short": "Khartoum",
+   "big": "KHARTOUM",
+   "voice_q": "Capitale du Soudan ?",
+   "voice_r": "Khartoum !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇻"
+   },
+   "qtext": "CAPITALE\nDE LA LETTONIE ?",
+   "short": "Riga",
+   "big": "RIGA",
+   "voice_q": "Capitale de la Lettonie ?",
+   "voice_r": "Riga !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

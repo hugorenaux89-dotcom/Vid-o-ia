@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇵🇱",
+   "🇸🇮",
+   "🇯🇵",
+   "🇯🇴",
+   "🇬🇧"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Malte",
+     "France",
+     "Portugal",
+     "Lituanie"
+    ],
+    "answer": 2
+   },
+   "short": "Portugal",
+   "big": "C. PORTUGAL",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Portugal !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Brésil",
+     "Argentine",
+     "Chili",
+     "Mexique"
+    ],
+    "answer": 0
+   },
+   "short": "Brésil",
+   "big": "A. BRÉSIL",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Brésil !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Luxembourg",
+     "Roumanie",
+     "Pologne",
+     "Finlande"
+    ],
+    "answer": 2
+   },
+   "short": "Pologne",
+   "big": "C. POLOGNE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Pologne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Sénégal",
+     "Kenya",
+     "Mauritanie",
+     "Éthiopie"
+    ],
+    "answer": 0
+   },
+   "short": "Sénégal",
+   "big": "A. SÉNÉGAL",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Sénégal !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Lettonie",
+     "Hongrie",
+     "Autriche",
+     "Suède"
+    ],
+    "answer": 3
+   },
+   "short": "Suède",
+   "big": "D. SUÈDE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Suède !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Cameroun",
+     "Mauritanie",
+     "Mali",
+     "RD Congo"
+    ],
+    "answer": 2
+   },
+   "short": "Mali",
+   "big": "C. MALI",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Mali !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇬",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Inde",
+     "Turquie",
+     "Singapour",
+     "Mongolie"
+    ],
+    "answer": 2
+   },
+   "short": "Singapour",
+   "big": "C. SINGAPOUR",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Singapour !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Venezuela",
+     "Argentine",
+     "Colombie",
+     "Guatemala"
+    ],
+    "answer": 3
+   },
+   "short": "Guatemala",
+   "big": "D. GUATEMALA",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Guatemala !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tchad",
+     "Rwanda",
+     "Éthiopie",
+     "Libye"
+    ],
+    "answer": 3
+   },
+   "short": "Libye",
+   "big": "D. LIBYE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Libye !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Guinée",
+     "Niger",
+     "Bénin",
+     "Tchad"
+    ],
+    "answer": 0
+   },
+   "short": "Guinée",
+   "big": "A. GUINÉE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Guinée !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇦",
+    "text": "Rabat est la capitale du Maroc.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Rabat est la capitale du Maroc.",
+   "voice_r": "Vrai ! C'est bien Rabat !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇩🇿",
+    "text": "Pretoria est la capitale de l'Algérie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Pretoria est la capitale de l'Algérie.",
+   "voice_r": "Faux ! C'est Alger !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇸🇳",
+    "text": "Dakar est la capitale du Sénégal.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Dakar est la capitale du Sénégal.",
+   "voice_r": "Vrai ! C'est bien Dakar !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇿",
+    "text": "Wellington est la capitale de la Nouvelle-Zélande.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Wellington est la capitale de la Nouvelle-Zélande.",
+   "voice_r": "Vrai ! C'est bien Wellington !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇪",
+    "text": "Dublin est la capitale de l'Irlande.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Dublin est la capitale de l'Irlande.",
+   "voice_r": "Vrai ! C'est bien Dublin !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇻🇪",
+    "text": "Mexico est la capitale du Venezuela.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Mexico est la capitale du Venezuela.",
+   "voice_r": "Faux ! C'est Caracas !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇵",
+    "text": "Katmandou est la capitale du Népal.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Katmandou est la capitale du Népal.",
+   "voice_r": "Vrai ! C'est bien Katmandou !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇬🇳",
+    "text": "Conakry est la capitale de la Guinée.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Conakry est la capitale de la Guinée.",
+   "voice_r": "Vrai ! C'est bien Conakry !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇦",
+    "text": "Monaco est la capitale de la Bosnie-Herzégovine.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Monaco est la capitale de la Bosnie-Herzégovine.",
+   "voice_r": "Faux ! C'est Sarajevo !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇳",
+    "text": "Oulan-Bator est la capitale de la Mongolie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Oulan-Bator est la capitale de la Mongolie.",
+   "voice_r": "Vrai ! C'est bien Oulan-Bator !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "Quelle est la capitale de l'Italie ?",
+    "options": [
+     "Prague",
+     "Paris",
+     "Rome",
+     "Lisbonne"
+    ],
+    "answer": 2
+   },
+   "short": "Rome",
+   "big": "C. ROME",
+   "voice_q": "Quelle est la capitale de l'Italie ?",
+   "voice_r": "Rome !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇺",
+    "prompt": "Quelle est la capitale de la Russie ?",
+    "options": [
+     "Riga",
+     "Zagreb",
+     "Varsovie",
+     "Moscou"
+    ],
+    "answer": 3
+   },
+   "short": "Moscou",
+   "big": "D. MOSCOU",
+   "voice_q": "Quelle est la capitale de la Russie ?",
+   "voice_r": "Moscou !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "Quelle est la capitale de la Suède ?",
+    "options": [
+     "Athènes",
+     "Zagreb",
+     "Stockholm",
+     "Oslo"
+    ],
+    "answer": 2
+   },
+   "short": "Stockholm",
+   "big": "C. STOCKHOLM",
+   "voice_q": "Quelle est la capitale de la Suède ?",
+   "voice_r": "Stockholm !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "Quelle est la capitale de la Turquie ?",
+    "options": [
+     "Ankara",
+     "Katmandou",
+     "Pékin",
+     "Hanoï"
+    ],
+    "answer": 0
+   },
+   "short": "Ankara",
+   "big": "A. ANKARA",
+   "voice_q": "Quelle est la capitale de la Turquie ?",
+   "voice_r": "Ankara !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "Quelle est la capitale de l'Argentine ?",
+    "options": [
+     "Buenos Aires",
+     "Kingston",
+     "Lima",
+     "Washington"
+    ],
+    "answer": 0
+   },
+   "short": "Buenos Aires",
+   "big": "A. BUENOS AIRES",
+   "voice_q": "Quelle est la capitale de l'Argentine ?",
+   "voice_r": "Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇿",
+    "prompt": "Quelle est la capitale de la Tchéquie ?",
+    "options": [
+     "Prague",
+     "Varsovie",
+     "Athènes",
+     "Londres"
+    ],
+    "answer": 0
+   },
+   "short": "Prague",
+   "big": "A. PRAGUE",
+   "voice_q": "Quelle est la capitale de la Tchéquie ?",
+   "voice_r": "Prague !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇶",
+    "prompt": "Quelle est la capitale de l'Irak ?",
+    "options": [
+     "Séoul",
+     "Bagdad",
+     "Hanoï",
+     "Jakarta"
+    ],
+    "answer": 1
+   },
+   "short": "Bagdad",
+   "big": "B. BAGDAD",
+   "voice_q": "Quelle est la capitale de l'Irak ?",
+   "voice_r": "Bagdad !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇴",
+    "prompt": "Quelle est la capitale de la Jordanie ?",
+    "options": [
+     "Pékin",
+     "Dacca",
+     "Kuala Lumpur",
+     "Amman"
+    ],
+    "answer": 3
+   },
+   "short": "Amman",
+   "big": "D. AMMAN",
+   "voice_q": "Quelle est la capitale de la Jordanie ?",
+   "voice_r": "Amman !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇬",
+    "prompt": "Quelle est la capitale du Togo ?",
+    "options": [
+     "Yamoussoukro",
+     "Ouagadougou",
+     "Lomé",
+     "Tripoli"
+    ],
+    "answer": 2
+   },
+   "short": "Lomé",
+   "big": "C. LOMÉ",
+   "voice_q": "Quelle est la capitale du Togo ?",
+   "voice_r": "Lomé !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇩",
+    "prompt": "Quelle est la capitale du Bangladesh ?",
+    "options": [
+     "Amman",
+     "Téhéran",
+     "Jakarta",
+     "Dacca"
+    ],
+    "answer": 3
+   },
+   "short": "Dacca",
+   "big": "D. DACCA",
+   "voice_q": "Quelle est la capitale du Bangladesh ?",
+   "voice_r": "Dacca !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

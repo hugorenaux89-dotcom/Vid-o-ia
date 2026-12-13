@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "Quelle est la capitale du Royaume-Uni ?",
+    "options": [
+     "Oslo",
+     "Madrid",
+     "Belgrade",
+     "Londres"
+    ],
+    "answer": 3
+   },
+   "short": "Londres",
+   "big": "D. LONDRES",
+   "voice_q": "Quelle est la capitale du Royaume-Uni ?",
+   "voice_r": "Londres !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇿",
+    "prompt": "Quelle est la capitale de l'Algérie ?",
+    "options": [
+     "Abuja",
+     "Antananarivo",
+     "Alger",
+     "Addis-Abeba"
+    ],
+    "answer": 2
+   },
+   "short": "Alger",
+   "big": "C. ALGER",
+   "voice_q": "Quelle est la capitale de l'Algérie ?",
+   "voice_r": "Alger !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "Quelle est la capitale de la Finlande ?",
+    "options": [
+     "Bratislava",
+     "Helsinki",
+     "Bruxelles",
+     "Nicosie"
+    ],
+    "answer": 1
+   },
+   "short": "Helsinki",
+   "big": "B. HELSINKI",
+   "voice_q": "Quelle est la capitale de la Finlande ?",
+   "voice_r": "Helsinki !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "Quelle est la capitale de l'Ukraine ?",
+    "options": [
+     "Madrid",
+     "La Valette",
+     "Bucarest",
+     "Kiev"
+    ],
+    "answer": 3
+   },
+   "short": "Kiev",
+   "big": "D. KIEV",
+   "voice_q": "Quelle est la capitale de l'Ukraine ?",
+   "voice_r": "Kiev !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "Quelle est la capitale de la Nouvelle-Zélande ?",
+    "options": [
+     "Canberra",
+     "Suva",
+     "Port Moresby",
+     "Wellington"
+    ],
+    "answer": 3
+   },
+   "short": "Wellington",
+   "big": "D. WELLINGTON",
+   "voice_q": "Quelle est la capitale de la Nouvelle-Zélande ?",
+   "voice_r": "Wellington !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇷",
+    "prompt": "Quelle est la capitale de l'Iran ?",
+    "options": [
+     "Astana",
+     "Ankara",
+     "Dacca",
+     "Téhéran"
+    ],
+    "answer": 3
+   },
+   "short": "Téhéran",
+   "big": "D. TÉHÉRAN",
+   "voice_q": "Quelle est la capitale de l'Iran ?",
+   "voice_r": "Téhéran !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇶🇦",
+    "prompt": "Quelle est la capitale du Qatar ?",
+    "options": [
+     "Tachkent",
+     "Ankara",
+     "Doha",
+     "Bagdad"
+    ],
+    "answer": 2
+   },
+   "short": "Doha",
+   "big": "C. DOHA",
+   "voice_q": "Quelle est la capitale du Qatar ?",
+   "voice_r": "Doha !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇾",
+    "prompt": "Quelle est la capitale de la Biélorussie ?",
+    "options": [
+     "Minsk",
+     "Riga",
+     "Budapest",
+     "Sofia"
+    ],
+    "answer": 0
+   },
+   "short": "Minsk",
+   "big": "A. MINSK",
+   "voice_q": "Quelle est la capitale de la Biélorussie ?",
+   "voice_r": "Minsk !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇾",
+    "prompt": "Quelle est la capitale de la Syrie ?",
+    "options": [
+     "Abou Dabi",
+     "Damas",
+     "Vientiane",
+     "Riyad"
+    ],
+    "answer": 1
+   },
+   "short": "Damas",
+   "big": "B. DAMAS",
+   "voice_q": "Quelle est la capitale de la Syrie ?",
+   "voice_r": "Damas !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇪",
+    "prompt": "Quelle est la capitale du Monténégro ?",
+    "options": [
+     "Prague",
+     "Vienne",
+     "Budapest",
+     "Podgorica"
+    ],
+    "answer": 3
+   },
+   "short": "Podgorica",
+   "big": "D. PODGORICA",
+   "voice_q": "Quelle est la capitale du Monténégro ?",
+   "voice_r": "Podgorica !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

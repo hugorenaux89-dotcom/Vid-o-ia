@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇺🇿",
+   "🇵🇾",
+   "🇪🇸",
+   "🇳🇵",
+   "🇹🇬"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇵",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Afghanistan",
+     "Philippines",
+     "Inde",
+     "Japon"
+    ],
+    "answer": 3
+   },
+   "short": "Japon",
+   "big": "D. JAPON",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Japon !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Russie",
+     "Belgique",
+     "Luxembourg",
+     "Malte"
+    ],
+    "answer": 1
+   },
+   "short": "Belgique",
+   "big": "B. BELGIQUE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Belgique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bulgarie",
+     "Suisse",
+     "Finlande",
+     "Albanie"
+    ],
+    "answer": 1
+   },
+   "short": "Suisse",
+   "big": "B. SUISSE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Suisse !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Turquie",
+     "Vietnam",
+     "Ouzbékistan",
+     "Népal"
+    ],
+    "answer": 0
+   },
+   "short": "Turquie",
+   "big": "A. TURQUIE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Turquie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Roumanie",
+     "Autriche",
+     "Luxembourg",
+     "France"
+    ],
+    "answer": 1
+   },
+   "short": "Autriche",
+   "big": "B. AUTRICHE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Autriche !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇬",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Madagascar",
+     "Nigeria",
+     "Libye",
+     "Maurice"
+    ],
+    "answer": 1
+   },
+   "short": "Nigeria",
+   "big": "B. NIGERIA",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Nigeria !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇸",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Albanie",
+     "Serbie",
+     "Malte",
+     "Bulgarie"
+    ],
+    "answer": 1
+   },
+   "short": "Serbie",
+   "big": "B. SERBIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Serbie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇬",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bénin",
+     "Madagascar",
+     "Tanzanie",
+     "Togo"
+    ],
+    "answer": 3
+   },
+   "short": "Togo",
+   "big": "D. TOGO",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Togo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Inde",
+     "Laos",
+     "Bhoutan",
+     "Ouzbékistan"
+    ],
+    "answer": 2
+   },
+   "short": "Bhoutan",
+   "big": "C. BHOUTAN",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Bhoutan !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇰",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bosnie-Herzégovine",
+     "Russie",
+     "Estonie",
+     "Macédoine du Nord"
+    ],
+    "answer": 3
+   },
+   "short": "Macédoine du",
+   "big": "D. MACÉDOINE DU NORD",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Macédoine du Nord !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

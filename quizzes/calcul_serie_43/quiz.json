@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "CALCUL MENTAL :\nTU TIENS JUSQU'AU BOUT ?",
+ "accroche_voice": "Calcul mental. Tu tiens jusqu'au bout ?",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "48 − 17 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "48 − 17 = 31"
+   },
+   "short": "31",
+   "big": "31",
+   "voice_q": "Quarante-huit moins dix-sept ?",
+   "voice_r": "Trente et un !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "8 × 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "8 × 6 = 48"
+   },
+   "short": "48",
+   "big": "48",
+   "voice_q": "Huit fois six ?",
+   "voice_r": "Quarante-huit !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "18 + 8 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "18 + 8 = 26"
+   },
+   "short": "26",
+   "big": "26",
+   "voice_q": "Dix-huit plus huit ?",
+   "voice_r": "Vingt-six !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "60 ÷ 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "60 ÷ 6 = 10"
+   },
+   "short": "10",
+   "big": "10",
+   "voice_q": "Soixante divisé par six ?",
+   "voice_r": "Dix !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "16 × 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "16 × 6 = 96"
+   },
+   "short": "96",
+   "big": "96",
+   "voice_q": "Seize fois six ?",
+   "voice_r": "Quatre-vingt-seize !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "5 + 5 × 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "5 + 5 × 4 = 25"
+   },
+   "short": "25",
+   "big": "25",
+   "voice_q": "Attention ! cinq plus cinq fois quatre ?",
+   "voice_r": "Vingt-cinq !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "14² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "14² = 196"
+   },
+   "short": "196",
+   "big": "196",
+   "voice_q": "Quatorze au carré ?",
+   "voice_r": "Cent quatre-vingt-seize !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "11² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "11² = 121"
+   },
+   "short": "121",
+   "big": "121",
+   "voice_q": "Onze au carré ?",
+   "voice_r": "Cent vingt et un !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "24 × 17 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "24 × 17 = 408"
+   },
+   "short": "408",
+   "big": "408",
+   "voice_q": "Vingt-quatre fois dix-sept ?",
+   "voice_r": "Quatre cent huit !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "41 × 19 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "41 × 19 = 779"
+   },
+   "short": "779",
+   "big": "779",
+   "voice_q": "Le dernier ! Quarante et un fois dix-neuf ?",
+   "voice_r": "Sept cent soixante-dix-neuf !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

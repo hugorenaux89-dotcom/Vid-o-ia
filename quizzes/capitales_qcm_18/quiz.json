@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "Quelle est la capitale des États-Unis ?",
+    "options": [
+     "La Havane",
+     "Santiago",
+     "Washington",
+     "Port-au-Prince"
+    ],
+    "answer": 2
+   },
+   "short": "Washington",
+   "big": "C. WASHINGTON",
+   "voice_q": "Quelle est la capitale des États-Unis ?",
+   "voice_r": "Washington !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇽",
+    "prompt": "Quelle est la capitale du Mexique ?",
+    "options": [
+     "Panama",
+     "Montevideo",
+     "Mexico",
+     "Asuncion"
+    ],
+    "answer": 2
+   },
+   "short": "Mexico",
+   "big": "C. MEXICO",
+   "voice_q": "Quelle est la capitale du Mexique ?",
+   "voice_r": "Mexico !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "Quelle est la capitale de la Côte d'Ivoire ?",
+    "options": [
+     "Nairobi",
+     "Ouagadougou",
+     "Tunis",
+     "Yamoussoukro"
+    ],
+    "answer": 3
+   },
+   "short": "Yamoussoukro",
+   "big": "D. YAMOUSSOUKRO",
+   "voice_q": "Quelle est la capitale de la Côte d'Ivoire ?",
+   "voice_r": "Yamoussoukro !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇹",
+    "prompt": "Quelle est la capitale de l'Autriche ?",
+    "options": [
+     "Kiev",
+     "Luxembourg",
+     "Reykjavik",
+     "Vienne"
+    ],
+    "answer": 3
+   },
+   "short": "Vienne",
+   "big": "D. VIENNE",
+   "voice_q": "Quelle est la capitale de l'Autriche ?",
+   "voice_r": "Vienne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇭",
+    "prompt": "Quelle est la capitale de la Thaïlande ?",
+    "options": [
+     "Kaboul",
+     "Bangkok",
+     "Tachkent",
+     "Vientiane"
+    ],
+    "answer": 1
+   },
+   "short": "Bangkok",
+   "big": "B. BANGKOK",
+   "voice_q": "Quelle est la capitale de la Thaïlande ?",
+   "voice_r": "Bangkok !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇭",
+    "prompt": "Quelle est la capitale des Philippines ?",
+    "options": [
+     "Jakarta",
+     "Bagdad",
+     "Abou Dabi",
+     "Manille"
+    ],
+    "answer": 3
+   },
+   "short": "Manille",
+   "big": "D. MANILLE",
+   "voice_q": "Quelle est la capitale des Philippines ?",
+   "voice_r": "Manille !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇪",
+    "prompt": "Quelle est la capitale des Émirats arabes unis ?",
+    "options": [
+     "Islamabad",
+     "Abou Dabi",
+     "Ankara",
+     "Bangkok"
+    ],
+    "answer": 1
+   },
+   "short": "Abou Dabi",
+   "big": "B. ABOU DABI",
+   "voice_q": "Quelle est la capitale des Émirats arabes unis ?",
+   "voice_r": "Abou Dabi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇯",
+    "prompt": "Quelle est la capitale du Bénin ?",
+    "options": [
+     "Antananarivo",
+     "Lomé",
+     "Conakry",
+     "Porto-Novo"
+    ],
+    "answer": 3
+   },
+   "short": "Porto-Novo",
+   "big": "D. PORTO-NOVO",
+   "voice_q": "Quelle est la capitale du Bénin ?",
+   "voice_r": "Porto-Novo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇾",
+    "prompt": "Quelle est la capitale du Paraguay ?",
+    "options": [
+     "Santiago",
+     "Quito",
+     "Asuncion",
+     "Montevideo"
+    ],
+    "answer": 2
+   },
+   "short": "Asuncion",
+   "big": "C. ASUNCION",
+   "voice_q": "Quelle est la capitale du Paraguay ?",
+   "voice_r": "Asuncion !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇹",
+    "prompt": "Quelle est la capitale du Bhoutan ?",
+    "options": [
+     "Katmandou",
+     "Jakarta",
+     "Thimphou",
+     "Dacca"
+    ],
+    "answer": 2
+   },
+   "short": "Thimphou",
+   "big": "C. THIMPHOU",
+   "voice_q": "Quelle est la capitale du Bhoutan ?",
+   "voice_r": "Thimphou !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

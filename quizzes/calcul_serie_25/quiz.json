@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "CALCUL MENTAL :\nTU TIENS JUSQU'AU BOUT ?",
+ "accroche_voice": "Calcul mental. Tu tiens jusqu'au bout ?",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "6 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "6 × 5 = 30"
+   },
+   "short": "30",
+   "big": "30",
+   "voice_q": "Six fois cinq ?",
+   "voice_r": "Trente !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "3 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "3 × 5 = 15"
+   },
+   "short": "15",
+   "big": "15",
+   "voice_q": "Trois fois cinq ?",
+   "voice_r": "Quinze !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "7 + 13 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "7 + 13 = 20"
+   },
+   "short": "20",
+   "big": "20",
+   "voice_q": "Sept plus treize ?",
+   "voice_r": "Vingt !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "45 + 75 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "45 + 75 = 120"
+   },
+   "short": "120",
+   "big": "120",
+   "voice_q": "Quarante-cinq plus soixante-quinze ?",
+   "voice_r": "Cent vingt !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "36 ÷ 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "36 ÷ 3 = 12"
+   },
+   "short": "12",
+   "big": "12",
+   "voice_q": "Trente-six divisé par trois ?",
+   "voice_r": "Douze !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "12 ÷ 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "12 ÷ 3 = 4"
+   },
+   "short": "4",
+   "big": "4",
+   "voice_q": "Douze divisé par trois ?",
+   "voice_r": "Quatre !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "50 % de 240 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "50 % de 240 = 120"
+   },
+   "short": "120",
+   "big": "120",
+   "voice_q": "Cinquante pour cent de deux cent quarante ?",
+   "voice_r": "Cent vingt !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "25 × 11 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "25 × 11 = 275"
+   },
+   "short": "275",
+   "big": "275",
+   "voice_q": "Vingt-cinq fois onze ?",
+   "voice_r": "Deux cent soixante-quinze !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 15 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 15 = 120"
+   },
+   "short": "120",
+   "big": "120",
+   "voice_q": "La somme des nombres de un à quinze ?",
+   "voice_r": "Cent vingt !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(4 + 13) × 7 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(4 + 13) × 7 = 119"
+   },
+   "short": "119",
+   "big": "119",
+   "voice_q": "Le dernier ! Quatre plus treize, le tout fois sept ?",
+   "voice_r": "Cent dix-neuf !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

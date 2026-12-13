@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇿",
+    "prompt": "Quelle est la capitale de l'Algérie ?",
+    "options": [
+     "Kigali",
+     "Conakry",
+     "Alger",
+     "Libreville"
+    ],
+    "answer": 2
+   },
+   "short": "Alger",
+   "big": "C. ALGER",
+   "voice_q": "Quelle est la capitale de l'Algérie ?",
+   "voice_r": "Alger !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Quelle est la capitale de la France ?",
+    "options": [
+     "Moscou",
+     "Paris",
+     "Sarajevo",
+     "Vienne"
+    ],
+    "answer": 1
+   },
+   "short": "Paris",
+   "big": "B. PARIS",
+   "voice_q": "Quelle est la capitale de la France ?",
+   "voice_r": "Paris !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇷",
+    "prompt": "Quelle est la capitale de la Corée du Sud ?",
+    "options": [
+     "Séoul",
+     "Islamabad",
+     "Tokyo",
+     "Doha"
+    ],
+    "answer": 0
+   },
+   "short": "Séoul",
+   "big": "A. SÉOUL",
+   "voice_q": "Quelle est la capitale de la Corée du Sud ?",
+   "voice_r": "Séoul !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇪",
+    "prompt": "Quelle est la capitale de l'Irlande ?",
+    "options": [
+     "Moscou",
+     "Prague",
+     "La Valette",
+     "Dublin"
+    ],
+    "answer": 3
+   },
+   "short": "Dublin",
+   "big": "D. DUBLIN",
+   "voice_q": "Quelle est la capitale de l'Irlande ?",
+   "voice_r": "Dublin !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "Quelle est la capitale de la Suisse ?",
+    "options": [
+     "Stockholm",
+     "Berne",
+     "Luxembourg",
+     "Kiev"
+    ],
+    "answer": 1
+   },
+   "short": "Berne",
+   "big": "B. BERNE",
+   "voice_q": "Quelle est la capitale de la Suisse ?",
+   "voice_r": "Berne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇱",
+    "prompt": "Quelle est la capitale du Chili ?",
+    "options": [
+     "Sucre",
+     "Asuncion",
+     "Santiago",
+     "Port-au-Prince"
+    ],
+    "answer": 2
+   },
+   "short": "Santiago",
+   "big": "C. SANTIAGO",
+   "voice_q": "Quelle est la capitale du Chili ?",
+   "voice_r": "Santiago !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇪",
+    "prompt": "Quelle est la capitale du Venezuela ?",
+    "options": [
+     "Kingston",
+     "San José",
+     "Caracas",
+     "Washington"
+    ],
+    "answer": 2
+   },
+   "short": "Caracas",
+   "big": "C. CARACAS",
+   "voice_q": "Quelle est la capitale du Venezuela ?",
+   "voice_r": "Caracas !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇴",
+    "prompt": "Quelle est la capitale de l'Angola ?",
+    "options": [
+     "Port-Louis",
+     "Luanda",
+     "N'Djaména",
+     "Yaoundé"
+    ],
+    "answer": 1
+   },
+   "short": "Luanda",
+   "big": "B. LUANDA",
+   "voice_q": "Quelle est la capitale de l'Angola ?",
+   "voice_r": "Luanda !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇩",
+    "prompt": "Quelle est la capitale de la Moldavie ?",
+    "options": [
+     "Chisinau",
+     "Moscou",
+     "Rome",
+     "Tallinn"
+    ],
+    "answer": 0
+   },
+   "short": "Chisinau",
+   "big": "A. CHISINAU",
+   "voice_q": "Quelle est la capitale de la Moldavie ?",
+   "voice_r": "Chisinau !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇷",
+    "prompt": "Quelle est la capitale du Costa Rica ?",
+    "options": [
+     "Bogota",
+     "Santiago",
+     "Montevideo",
+     "San José"
+    ],
+    "answer": 3
+   },
+   "short": "San José",
+   "big": "D. SAN JOSÉ",
+   "voice_q": "Quelle est la capitale du Costa Rica ?",
+   "voice_r": "San José !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

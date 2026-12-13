@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "Quelle est la capitale du Canada ?",
+    "options": [
+     "Bogota",
+     "Washington",
+     "Lima",
+     "Ottawa"
+    ],
+    "answer": 3
+   },
+   "short": "Ottawa",
+   "big": "D. OTTAWA",
+   "voice_q": "Quelle est la capitale du Canada ?",
+   "voice_r": "Ottawa !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇷",
+    "prompt": "Quelle est la capitale du Brésil ?",
+    "options": [
+     "Caracas",
+     "La Havane",
+     "Brasilia",
+     "Santiago"
+    ],
+    "answer": 2
+   },
+   "short": "Brasilia",
+   "big": "C. BRASILIA",
+   "voice_q": "Quelle est la capitale du Brésil ?",
+   "voice_r": "Brasilia !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇲",
+    "prompt": "Quelle est la capitale du Cameroun ?",
+    "options": [
+     "Abuja",
+     "Yamoussoukro",
+     "Dakar",
+     "Yaoundé"
+    ],
+    "answer": 3
+   },
+   "short": "Yaoundé",
+   "big": "D. YAOUNDÉ",
+   "voice_q": "Quelle est la capitale du Cameroun ?",
+   "voice_r": "Yaoundé !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "Quelle est la capitale de la Norvège ?",
+    "options": [
+     "Oslo",
+     "Moscou",
+     "Vilnius",
+     "Rome"
+    ],
+    "answer": 0
+   },
+   "short": "Oslo",
+   "big": "A. OSLO",
+   "voice_q": "Quelle est la capitale de la Norvège ?",
+   "voice_r": "Oslo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇳",
+    "prompt": "Quelle est la capitale de la Tunisie ?",
+    "options": [
+     "Niamey",
+     "N'Djaména",
+     "Tunis",
+     "Yamoussoukro"
+    ],
+    "answer": 2
+   },
+   "short": "Tunis",
+   "big": "C. TUNIS",
+   "voice_q": "Quelle est la capitale de la Tunisie ?",
+   "voice_r": "Tunis !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇬",
+    "prompt": "Quelle est la capitale de Singapour ?",
+    "options": [
+     "Singapour",
+     "Katmandou",
+     "Phnom Penh",
+     "Hanoï"
+    ],
+    "answer": 0
+   },
+   "short": "Singapour",
+   "big": "A. SINGAPOUR",
+   "voice_q": "Quelle est la capitale de Singapour ?",
+   "voice_r": "Singapour !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇬",
+    "prompt": "Quelle est la capitale du Nigeria ?",
+    "options": [
+     "Abuja",
+     "Port-Louis",
+     "Conakry",
+     "Yaoundé"
+    ],
+    "answer": 0
+   },
+   "short": "Abuja",
+   "big": "A. ABUJA",
+   "voice_q": "Quelle est la capitale du Nigeria ?",
+   "voice_r": "Abuja !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇩",
+    "prompt": "Quelle est la capitale du Tchad ?",
+    "options": [
+     "Port-Louis",
+     "N'Djaména",
+     "Rabat",
+     "Lomé"
+    ],
+    "answer": 1
+   },
+   "short": "N'Djaména",
+   "big": "B. N'DJAMÉNA",
+   "voice_q": "Quelle est la capitale du Tchad ?",
+   "voice_r": "N'Djaména !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇰",
+    "prompt": "Quelle est la capitale de la Slovaquie ?",
+    "options": [
+     "Zagreb",
+     "Bratislava",
+     "Sarajevo",
+     "Berne"
+    ],
+    "answer": 1
+   },
+   "short": "Bratislava",
+   "big": "B. BRATISLAVA",
+   "voice_q": "Quelle est la capitale de la Slovaquie ?",
+   "voice_r": "Bratislava !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇭",
+    "prompt": "Quelle est la capitale du Cambodge ?",
+    "options": [
+     "Ankara",
+     "Phnom Penh",
+     "Oulan-Bator",
+     "Beyrouth"
+    ],
+    "answer": 1
+   },
+   "short": "Phnom Penh",
+   "big": "B. PHNOM PENH",
+   "voice_q": "Quelle est la capitale du Cambodge ?",
+   "voice_r": "Phnom Penh !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇧🇦",
+   "🇯🇲",
+   "🇵🇰",
+   "🇲🇽",
+   "🇵🇹"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Portugal",
+     "Macédoine du Nord",
+     "Finlande",
+     "Irlande"
+    ],
+    "answer": 0
+   },
+   "short": "Portugal",
+   "big": "A. PORTUGAL",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Portugal !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Fidji",
+     "Papouasie-Nouvelle-Guinée",
+     "Nouvelle-Zélande",
+     "Australie"
+    ],
+    "answer": 3
+   },
+   "short": "Australie",
+   "big": "D. AUSTRALIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Australie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Russie",
+     "Finlande",
+     "Luxembourg",
+     "Pologne"
+    ],
+    "answer": 1
+   },
+   "short": "Finlande",
+   "big": "B. FINLANDE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Finlande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Népal",
+     "Turquie",
+     "Malaisie",
+     "Corée du Sud"
+    ],
+    "answer": 1
+   },
+   "short": "Turquie",
+   "big": "B. TURQUIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Turquie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Indonésie",
+     "Vietnam",
+     "Corée du Sud",
+     "Bhoutan"
+    ],
+    "answer": 1
+   },
+   "short": "Vietnam",
+   "big": "B. VIETNAM",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Vietnam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Luxembourg",
+     "Finlande",
+     "Lettonie",
+     "Irlande"
+    ],
+    "answer": 0
+   },
+   "short": "Luxembourg",
+   "big": "A. LUXEMBOURG",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Luxembourg !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Belgique",
+     "Hongrie",
+     "Monaco",
+     "Lettonie"
+    ],
+    "answer": 1
+   },
+   "short": "Hongrie",
+   "big": "B. HONGRIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Hongrie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇫",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Afghanistan",
+     "Jordanie",
+     "Syrie",
+     "Laos"
+    ],
+    "answer": 0
+   },
+   "short": "Afghanistan",
+   "big": "A. AFGHANISTAN",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Afghanistan !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Indonésie",
+     "Syrie",
+     "Afghanistan",
+     "Pakistan"
+    ],
+    "answer": 1
+   },
+   "short": "Syrie",
+   "big": "B. SYRIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Syrie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Lituanie",
+     "Irlande",
+     "Luxembourg",
+     "Danemark"
+    ],
+    "answer": 0
+   },
+   "short": "Lituanie",
+   "big": "A. LITUANIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Lituanie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

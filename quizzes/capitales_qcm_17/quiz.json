@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇺",
+    "prompt": "Quelle est la capitale de l'Australie ?",
+    "options": [
+     "Port Moresby",
+     "Canberra",
+     "Wellington",
+     "Suva"
+    ],
+    "answer": 1
+   },
+   "short": "Canberra",
+   "big": "B. CANBERRA",
+   "voice_q": "Quelle est la capitale de l'Australie ?",
+   "voice_r": "Canberra !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "Quelle est la capitale de la Chine ?",
+    "options": [
+     "Islamabad",
+     "Pékin",
+     "Kaboul",
+     "Phnom Penh"
+    ],
+    "answer": 1
+   },
+   "short": "Pékin",
+   "big": "B. PÉKIN",
+   "voice_q": "Quelle est la capitale de la Chine ?",
+   "voice_r": "Pékin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "Quelle est la capitale de la Croatie ?",
+    "options": [
+     "Budapest",
+     "Minsk",
+     "Zagreb",
+     "Vilnius"
+    ],
+    "answer": 2
+   },
+   "short": "Zagreb",
+   "big": "C. ZAGREB",
+   "voice_q": "Quelle est la capitale de la Croatie ?",
+   "voice_r": "Zagreb !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "Quelle est la capitale de la Jamaïque ?",
+    "options": [
+     "Kingston",
+     "Brasilia",
+     "Bogota",
+     "Port-au-Prince"
+    ],
+    "answer": 0
+   },
+   "short": "Kingston",
+   "big": "A. KINGSTON",
+   "voice_q": "Quelle est la capitale de la Jamaïque ?",
+   "voice_r": "Kingston !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "Quelle est la capitale de l'Ukraine ?",
+    "options": [
+     "Skopje",
+     "Copenhague",
+     "Kiev",
+     "Sarajevo"
+    ],
+    "answer": 2
+   },
+   "short": "Kiev",
+   "big": "C. KIEV",
+   "voice_q": "Quelle est la capitale de l'Ukraine ?",
+   "voice_r": "Kiev !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇭",
+    "prompt": "Quelle est la capitale du Ghana ?",
+    "options": [
+     "Khartoum",
+     "Accra",
+     "N'Djaména",
+     "Dodoma"
+    ],
+    "answer": 1
+   },
+   "short": "Accra",
+   "big": "B. ACCRA",
+   "voice_q": "Quelle est la capitale du Ghana ?",
+   "voice_r": "Accra !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇬",
+    "prompt": "Quelle est la capitale de la Bulgarie ?",
+    "options": [
+     "Sofia",
+     "Skopje",
+     "Bratislava",
+     "La Valette"
+    ],
+    "answer": 0
+   },
+   "short": "Sofia",
+   "big": "A. SOFIA",
+   "voice_q": "Quelle est la capitale de la Bulgarie ?",
+   "voice_r": "Sofia !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇼",
+    "prompt": "Quelle est la capitale du Rwanda ?",
+    "options": [
+     "Kigali",
+     "Ouagadougou",
+     "Kampala",
+     "Rabat"
+    ],
+    "answer": 0
+   },
+   "short": "Kigali",
+   "big": "A. KIGALI",
+   "voice_q": "Quelle est la capitale du Rwanda ?",
+   "voice_r": "Kigali !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇾",
+    "prompt": "Quelle est la capitale de Chypre ?",
+    "options": [
+     "Madrid",
+     "Berne",
+     "Amsterdam",
+     "Nicosie"
+    ],
+    "answer": 3
+   },
+   "short": "Nicosie",
+   "big": "D. NICOSIE",
+   "voice_q": "Quelle est la capitale de Chypre ?",
+   "voice_r": "Nicosie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇴",
+    "prompt": "Quelle est la capitale de la République dominicaine ?",
+    "options": [
+     "Panama",
+     "Quito",
+     "Port-au-Prince",
+     "Saint-Domingue"
+    ],
+    "answer": 3
+   },
+   "short": "Saint-Domingue",
+   "big": "D. SAINT-DOMINGUE",
+   "voice_q": "Quelle est la capitale de la République dominicaine ?",
+   "voice_r": "Saint-Domingue !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

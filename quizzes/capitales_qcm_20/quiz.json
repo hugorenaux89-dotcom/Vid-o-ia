@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇦",
+    "prompt": "Quelle est la capitale du Maroc ?",
+    "options": [
+     "Niamey",
+     "Nairobi",
+     "Ouagadougou",
+     "Rabat"
+    ],
+    "answer": 3
+   },
+   "short": "Rabat",
+   "big": "D. RABAT",
+   "voice_q": "Quelle est la capitale du Maroc ?",
+   "voice_r": "Rabat !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "Quelle est la capitale de l'Allemagne ?",
+    "options": [
+     "Lisbonne",
+     "La Valette",
+     "Vilnius",
+     "Berlin"
+    ],
+    "answer": 3
+   },
+   "short": "Berlin",
+   "big": "D. BERLIN",
+   "voice_q": "Quelle est la capitale de l'Allemagne ?",
+   "voice_r": "Berlin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇳",
+    "prompt": "Quelle est la capitale de la Tunisie ?",
+    "options": [
+     "Rabat",
+     "Tunis",
+     "Tripoli",
+     "Nairobi"
+    ],
+    "answer": 1
+   },
+   "short": "Tunis",
+   "big": "B. TUNIS",
+   "voice_q": "Quelle est la capitale de la Tunisie ?",
+   "voice_r": "Tunis !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "Quelle est la capitale de la Norvège ?",
+    "options": [
+     "Berlin",
+     "Oslo",
+     "Dublin",
+     "Chisinau"
+    ],
+    "answer": 1
+   },
+   "short": "Oslo",
+   "big": "B. OSLO",
+   "voice_q": "Quelle est la capitale de la Norvège ?",
+   "voice_r": "Oslo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "Quelle est la capitale du Vietnam ?",
+    "options": [
+     "Kaboul",
+     "Phnom Penh",
+     "Hanoï",
+     "New Delhi"
+    ],
+    "answer": 2
+   },
+   "short": "Hanoï",
+   "big": "C. HANOÏ",
+   "voice_q": "Quelle est la capitale du Vietnam ?",
+   "voice_r": "Hanoï !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇪",
+    "prompt": "Quelle est la capitale du Kenya ?",
+    "options": [
+     "Porto-Novo",
+     "Le Caire",
+     "Nairobi",
+     "Antananarivo"
+    ],
+    "answer": 2
+   },
+   "short": "Nairobi",
+   "big": "C. NAIROBI",
+   "voice_q": "Quelle est la capitale du Kenya ?",
+   "voice_r": "Nairobi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇦",
+    "prompt": "Quelle est la capitale de l'Arabie saoudite ?",
+    "options": [
+     "Singapour",
+     "Riyad",
+     "Jakarta",
+     "Manille"
+    ],
+    "answer": 1
+   },
+   "short": "Riyad",
+   "big": "B. RIYAD",
+   "voice_q": "Quelle est la capitale de l'Arabie saoudite ?",
+   "voice_r": "Riyad !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇦",
+    "prompt": "Quelle est la capitale du Laos ?",
+    "options": [
+     "Abou Dabi",
+     "Tachkent",
+     "Vientiane",
+     "Hanoï"
+    ],
+    "answer": 2
+   },
+   "short": "Vientiane",
+   "big": "C. VIENTIANE",
+   "voice_q": "Quelle est la capitale du Laos ?",
+   "voice_r": "Vientiane !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇾",
+    "prompt": "Quelle est la capitale de l'Uruguay ?",
+    "options": [
+     "Guatemala",
+     "Montevideo",
+     "Sucre",
+     "Port-au-Prince"
+    ],
+    "answer": 1
+   },
+   "short": "Montevideo",
+   "big": "B. MONTEVIDEO",
+   "voice_q": "Quelle est la capitale de l'Uruguay ?",
+   "voice_r": "Montevideo !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇻",
+    "prompt": "Quelle est la capitale de la Lettonie ?",
+    "options": [
+     "Sofia",
+     "Bucarest",
+     "Riga",
+     "Helsinki"
+    ],
+    "answer": 2
+   },
+   "short": "Riga",
+   "big": "C. RIGA",
+   "voice_q": "Quelle est la capitale de la Lettonie ?",
+   "voice_r": "Riga !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
