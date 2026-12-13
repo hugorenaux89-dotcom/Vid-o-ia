@@ -1,0 +1,221 @@
+{
+ "title": "ORTHOGRAPHE",
+ "logo": "🔢",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔢",
+   "✍️",
+   "📖",
+   "💯",
+   "🧠"
+  ]
+ },
+ "accroche_screen": "SAIS-TU ÉCRIRE\nLES NOMBRES ?",
+ "accroche_voice": "Dix nombres à écrire en lettres. Le piège est dans les détails !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "8️⃣",
+    "prompt": "Comment écrit-on 80 en lettres ?",
+    "options": [
+     "Quatre-vingts",
+     "Quatre-vingt",
+     "Quatres-vingts",
+     "Quatre-vingtz"
+    ],
+    "answer": 0
+   },
+   "short": "Quatre-vingts",
+   "big": "A. QUATRE-VINGTS",
+   "voice_q": "Comment écrit-on 80 en lettres ?",
+   "voice_r": "Quatre-vingts, avec un s ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "2️⃣",
+    "prompt": "Comment écrit-on 200 en lettres ?",
+    "options": [
+     "Deux cents",
+     "Deux cent",
+     "Deux cens",
+     "Deu cents"
+    ],
+    "answer": 0
+   },
+   "short": "Deux cents",
+   "big": "A. DEUX CENTS",
+   "voice_q": "Comment écrit-on 200 en lettres ?",
+   "voice_r": "Deux cents, avec un s !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔢",
+    "prompt": "Comment écrit-on 81 en lettres ?",
+    "options": [
+     "Quatre-vingt-un",
+     "Quatre-vingts-un",
+     "Quatre-vingt-et-un",
+     "Quatrevingt-un"
+    ],
+    "answer": 0
+   },
+   "short": "Quatre-vingt-u",
+   "big": "A. QUATRE-VINGT-UN",
+   "voice_q": "Comment écrit-on 81 en lettres ?",
+   "voice_r": "Quatre-vingt-un, sans s ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎆",
+    "prompt": "Comment écrit-on 2000 en lettres ?",
+    "options": [
+     "Deux mille",
+     "Deux milles",
+     "Deu mille",
+     "Deux-milles"
+    ],
+    "answer": 0
+   },
+   "short": "Deux mille",
+   "big": "A. DEUX MILLE",
+   "voice_q": "Comment écrit-on 2000 en lettres ?",
+   "voice_r": "Deux mille, sans s !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🃏",
+    "prompt": "Comment écrit-on 21 en lettres ?",
+    "options": [
+     "Vingt et un",
+     "Vingt-un",
+     "Vint et un",
+     "Vingt-et-uns"
+    ],
+    "answer": 0
+   },
+   "short": "Vingt et un",
+   "big": "A. VINGT ET UN",
+   "voice_q": "Comment écrit-on 21 en lettres ?",
+   "voice_r": "Vingt et un !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "7️⃣",
+    "prompt": "Comment écrit-on 70 en lettres ?",
+    "options": [
+     "Soixante-dix",
+     "Soixante-dixe",
+     "Soissante-dix",
+     "Seixante-dix"
+    ],
+    "answer": 0
+   },
+   "short": "Soixante-dix",
+   "big": "A. SOIXANTE-DIX",
+   "voice_q": "Comment écrit-on 70 en lettres ?",
+   "voice_r": "Soixante-dix ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "3️⃣",
+    "prompt": "Comment écrit-on 300 en lettres ?",
+    "options": [
+     "Trois cents",
+     "Trois cent",
+     "Troi cents",
+     "Trois sang"
+    ],
+    "answer": 0
+   },
+   "short": "Trois cents",
+   "big": "A. TROIS CENTS",
+   "voice_q": "Comment écrit-on 300 en lettres ?",
+   "voice_r": "Trois cents, avec un s !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔣",
+    "prompt": "Comment écrit-on 220 en lettres ?",
+    "options": [
+     "Deux cent vingt",
+     "Deux cents vingt",
+     "Deux cent vingts",
+     "Deux cents vingts"
+    ],
+    "answer": 0
+   },
+   "short": "Deux cent",
+   "big": "A. DEUX CENT VINGT",
+   "voice_q": "Comment écrit-on 220 en lettres ?",
+   "voice_r": "Deux cent vingt, sans aucun s !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚫",
+    "prompt": "Quel nombre ne prend jamais de s ?",
+    "options": [
+     "Mille",
+     "Cent",
+     "Vingt",
+     "Million"
+    ],
+    "answer": 0
+   },
+   "short": "Mille",
+   "big": "A. MILLE",
+   "voice_q": "Quel nombre ne prend jamais de s ?",
+   "voice_r": "Mille, il est invariable !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💰",
+    "prompt": "Faut-il un s à « million » dans « deux millions » ?",
+    "options": [
+     "Oui",
+     "Non",
+     "Seulement à l'oral",
+     "Jamais"
+    ],
+    "answer": 0
+   },
+   "short": "Oui",
+   "big": "A. OUI",
+   "voice_q": "Faut-il un s à « million » dans « deux millions » ?",
+   "voice_r": "Oui, million est un nom !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

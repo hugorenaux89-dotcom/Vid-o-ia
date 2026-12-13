@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🦦",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦦",
+   "🌊",
+   "🐟",
+   "🪨",
+   "💙"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES LOUTRES !",
+ "accroche_voice": "Vrai ou faux, spécial loutres. Plouf !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🤝",
+    "text": "Les loutres de mer se tiennent la main pour dormir.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les loutres de mer se tiennent la main pour dormir.",
+   "voice_r": "Vrai ! Pour ne pas dériver chacune de son côté !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪨",
+    "text": "La loutre de mer se sert de pierres comme outils.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La loutre de mer se sert de pierres comme outils.",
+   "voice_r": "Vrai ! Pour casser les coquillages !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧥",
+    "text": "La loutre de mer a une des fourrures les plus épaisses du monde.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La loutre de mer a une des fourrures les plus épaisses du monde.",
+   "voice_r": "Vrai ! Des milliers de poils sur un tout petit carré de peau !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔥",
+    "text": "Les loutres de mer ont une épaisse couche de graisse.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les loutres de mer ont une épaisse couche de graisse.",
+   "voice_r": "Faux ! C'est leur fourrure qui les garde au chaud !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇷",
+    "text": "La loutre d'Europe vit en France.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La loutre d'Europe vit en France.",
+   "voice_r": "Vrai ! Le long des rivières !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥬",
+    "text": "Les loutres sont végétariennes.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les loutres sont végétariennes.",
+   "voice_r": "Faux ! Elles mangent surtout du poisson !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👶",
+    "text": "Les bébés loutres savent nager dès la naissance.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les bébés loutres savent nager dès la naissance.",
+   "voice_r": "Faux ! C'est leur maman qui leur apprend !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👂",
+    "text": "La loutre peut fermer ses oreilles et son nez sous l'eau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La loutre peut fermer ses oreilles et son nez sous l'eau.",
+   "voice_r": "Vrai ! Pratique pour plonger !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👜",
+    "text": "La loutre de mer a une poche sous le bras.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La loutre de mer a une poche sous le bras.",
+   "voice_r": "Vrai ! Elle y range sa nourriture et sa pierre préférée !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🛝",
+    "text": "Les loutres adorent jouer et glisser.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les loutres adorent jouer et glisser.",
+   "voice_r": "Vrai ! Elles font du toboggan dans la boue et la neige !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
