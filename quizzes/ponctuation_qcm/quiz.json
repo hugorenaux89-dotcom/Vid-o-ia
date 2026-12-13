@@ -1,0 +1,221 @@
+{
+ "title": "PONCTUATION",
+ "logo": "✍️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "✍️",
+   "❓",
+   "❗",
+   "💬",
+   "📖"
+  ]
+ },
+ "accroche_screen": "TU MAÎTRISES LA\nPONCTUATION ?",
+ "accroche_voice": "Dix questions sur la ponctuation. Point final !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "❓",
+    "prompt": "Quel signe termine une question ?",
+    "options": [
+     "Le point d'interrogation",
+     "Le point",
+     "La virgule",
+     "Le tiret"
+    ],
+    "answer": 0
+   },
+   "short": "Point",
+   "big": "A. LE POINT D'INTERROGATION",
+   "voice_q": "Quel signe termine une question ?",
+   "voice_r": "Le point d'interrogation ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "❗",
+    "prompt": "Quel signe montre la surprise ou la colère ?",
+    "options": [
+     "Le point d'exclamation",
+     "La virgule",
+     "Les deux-points",
+     "Le point"
+    ],
+    "answer": 0
+   },
+   "short": "Point",
+   "big": "A. LE POINT D'EXCLAMATION",
+   "voice_q": "Quel signe montre la surprise ou la colère ?",
+   "voice_r": "Le point d'exclamation !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💬",
+    "prompt": "Quels signes entourent les paroles d'un personnage ?",
+    "options": [
+     "Les guillemets",
+     "Les parenthèses",
+     "Les virgules",
+     "Les points"
+    ],
+    "answer": 0
+   },
+   "short": "Guillemets",
+   "big": "A. LES GUILLEMETS",
+   "voice_q": "Quels signes entourent les paroles d'un personnage ?",
+   "voice_r": "Ce sont les guillemets ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✍️",
+    "prompt": "Quel signe marque une petite pause dans une phrase ?",
+    "options": [
+     "La virgule",
+     "Le point final",
+     "Le tiret",
+     "Le point d'exclamation"
+    ],
+    "answer": 0
+   },
+   "short": "Virgule",
+   "big": "A. LA VIRGULE",
+   "voice_q": "Quel signe marque une petite pause dans une phrase ?",
+   "voice_r": "C'est la virgule !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💭",
+    "prompt": "Comment s'appellent les trois points à la suite ?",
+    "options": [
+     "Les points de suspension",
+     "Les points doubles",
+     "Les points finaux",
+     "Les points perdus"
+    ],
+    "answer": 0
+   },
+   "short": "Points de",
+   "big": "A. LES POINTS DE SUSPENSION",
+   "voice_q": "Comment s'appellent les trois points à la suite ?",
+   "voice_r": "Les points de suspension !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔠",
+    "prompt": "Après un point, que met-on au début du mot suivant ?",
+    "options": [
+     "Une majuscule",
+     "Une virgule",
+     "Un accent",
+     "Un tiret"
+    ],
+    "answer": 0
+   },
+   "short": "Une majuscule",
+   "big": "A. UNE MAJUSCULE",
+   "voice_q": "Après un point, que met-on au début du mot suivant ?",
+   "voice_r": "Une majuscule ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📋",
+    "prompt": "Quel signe annonce une liste ou une explication ?",
+    "options": [
+     "Les deux-points",
+     "Le point-virgule",
+     "La virgule",
+     "Le tiret"
+    ],
+    "answer": 0
+   },
+   "short": "Deux-points",
+   "big": "A. LES DEUX-POINTS",
+   "voice_q": "Quel signe annonce une liste ou une explication ?",
+   "voice_r": "Ce sont les deux-points !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "➕",
+    "prompt": "Quels signes entourent une information en plus ?",
+    "options": [
+     "Les parenthèses",
+     "Les guillemets",
+     "Les accents",
+     "Les virgules"
+    ],
+    "answer": 0
+   },
+   "short": "Parenthèses",
+   "big": "A. LES PARENTHÈSES",
+   "voice_q": "Quels signes entourent une information en plus ?",
+   "voice_r": "Les parenthèses !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗣️",
+    "prompt": "Dans un dialogue, quel signe montre qu'un autre personnage parle ?",
+    "options": [
+     "Le tiret",
+     "Le point",
+     "L'apostrophe",
+     "La virgule"
+    ],
+    "answer": 0
+   },
+   "short": "Tiret",
+   "big": "A. LE TIRET",
+   "voice_q": "Dans un dialogue, quel signe montre qu'un autre personnage parle ?",
+   "voice_r": "C'est le tiret !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇸",
+    "prompt": "Dans quelle langue met-on un point d'interrogation à l'envers au début ?",
+    "options": [
+     "L'espagnol",
+     "L'anglais",
+     "L'allemand",
+     "L'italien"
+    ],
+    "answer": 0
+   },
+   "short": "Espagnol",
+   "big": "A. L'ESPAGNOL",
+   "voice_q": "Dans quelle langue met-on un point d'interrogation à l'envers au début ?",
+   "voice_r": "En espagnol !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

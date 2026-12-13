@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🦫",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦫",
+   "🌳",
+   "💧",
+   "🪵",
+   "🏞️"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES CASTORS !",
+ "accroche_voice": "Vrai ou faux, spécial castors. Au boulot, les bûcherons !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦷",
+    "text": "Les dents du castor ne s'arrêtent jamais de pousser.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les dents du castor ne s'arrêtent jamais de pousser.",
+   "voice_r": "Vrai ! Il les use en rongeant du bois !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🟠",
+    "text": "Les dents du castor sont orange.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les dents du castor sont orange.",
+   "voice_r": "Vrai ! Grâce au fer qu'elles contiennent !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐟",
+    "text": "Le castor mange des poissons.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le castor mange des poissons.",
+   "voice_r": "Faux ! Il est végétarien : écorce, feuilles et plantes !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⏱️",
+    "text": "Le castor peut rester plusieurs minutes sous l'eau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le castor peut rester plusieurs minutes sous l'eau.",
+   "voice_r": "Vrai ! Jusqu'à un quart d'heure !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🛖",
+    "text": "La maison du castor s'appelle une hutte.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La maison du castor s'appelle une hutte.",
+   "voice_r": "Vrai ! Son entrée est cachée sous l'eau !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💦",
+    "text": "Le castor tape l'eau avec sa queue pour donner l'alerte.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le castor tape l'eau avec sa queue pour donner l'alerte.",
+   "voice_r": "Vrai ! Un grand plouf pour prévenir sa famille !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌙",
+    "text": "Le castor dort la nuit et travaille le jour.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le castor dort la nuit et travaille le jour.",
+   "voice_r": "Faux ! C'est l'inverse, il travaille surtout la nuit !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇷",
+    "text": "On trouve des castors sauvages en France.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On trouve des castors sauvages en France.",
+   "voice_r": "Vrai ! Surtout le long du Rhône et de la Loire !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪶",
+    "text": "La queue du castor est couverte de poils.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La queue du castor est couverte de poils.",
+   "voice_r": "Faux ! Elle est plate et couverte d'écailles !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍁",
+    "text": "Le castor est un symbole du Canada.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le castor est un symbole du Canada.",
+   "voice_r": "Vrai ! Il est même sur une pièce de monnaie !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

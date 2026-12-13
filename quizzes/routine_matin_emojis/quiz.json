@@ -1,0 +1,137 @@
+{
+ "title": "LE MATIN",
+ "logo": "⏰",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "⏰",
+   "🪥",
+   "👕",
+   "🎒",
+   "☀️"
+  ]
+ },
+ "accroche_screen": "10 GESTES\nDU MATIN !",
+ "accroche_voice": "Dix gestes du matin cachés dans les émojis. Debout, c'est l'heure !",
+ "default_qtext": "QUOI ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⏰😴➡️😃"
+   },
+   "short": "Se réveiller",
+   "big": "SE\nRÉVEILLER",
+   "voice_r": "C'est se réveiller ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪥🦷✨"
+   },
+   "short": "Se brosser les",
+   "big": "SE BROSSER\nLES DENTS",
+   "voice_r": "C'est se brosser les dents !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛏️✨👍"
+   },
+   "short": "Faire son lit",
+   "big": "FAIRE\nSON LIT",
+   "voice_r": "C'est faire son lit ! Bien joué !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👕👖🧦"
+   },
+   "short": "S'habiller",
+   "big": "S'HABILLER",
+   "voice_r": "C'est s'habiller !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💇🪮🪞"
+   },
+   "short": "Se coiffer",
+   "big": "SE\nCOIFFER",
+   "voice_r": "C'est se coiffer !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👟🪢"
+   },
+   "short": "Lacer ses",
+   "big": "LACER SES\nCHAUSSURES",
+   "voice_r": "C'est lacer ses chaussures ! Bravo !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎒📚✏️"
+   },
+   "short": "Préparer son",
+   "big": "PRÉPARER SON\nCARTABLE",
+   "voice_r": "C'est préparer son cartable !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥣☀️🍞"
+   },
+   "short": "Prendre son",
+   "big": "PRENDRE SON\nPETIT-DÉJEUNER",
+   "voice_r": "C'est prendre son petit-déjeuner !",
+   "voice_q": "On enchaîne !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧼🙌💧"
+   },
+   "short": "Se laver les",
+   "big": "SE LAVER\nLES MAINS",
+   "voice_r": "C'est se laver les mains !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚪🔑🔒"
+   },
+   "short": "Fermer la",
+   "big": "FERMER LA\nPORTE À CLÉ",
+   "voice_r": "C'est fermer la porte à clé !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

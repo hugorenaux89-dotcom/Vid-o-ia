@@ -1,0 +1,221 @@
+{
+ "title": "PALINDROMES",
+ "logo": "🔁",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔁",
+   "🔤",
+   "🪞",
+   "↔️",
+   "🧠"
+  ]
+ },
+ "accroche_screen": "ÇA SE LIT DANS\nLES DEUX SENS !",
+ "accroche_voice": "Dix mots qui se lisent pareil dans les deux sens. À toi de les trouver !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📡",
+    "prompt": "Quel mot se lit pareil dans les deux sens ?",
+    "options": [
+     "Radar",
+     "Antenne",
+     "Écran",
+     "Signal"
+    ],
+    "answer": 0
+   },
+   "short": "Radar",
+   "big": "A. RADAR",
+   "voice_q": "Quel mot se lit pareil dans les deux sens ?",
+   "voice_r": "Radar ! R, A, D, A, R ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☀️",
+    "prompt": "Quelle saison se lit pareil dans les deux sens ?",
+    "options": [
+     "L'été",
+     "L'hiver",
+     "L'automne",
+     "Le printemps"
+    ],
+    "answer": 0
+   },
+   "short": "Été",
+   "big": "A. L'ÉTÉ",
+   "voice_q": "Quelle saison se lit pareil dans les deux sens ?",
+   "voice_r": "L'été ! É, T, É !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🙅",
+    "prompt": "Quel petit mot se lit pareil dans les deux sens ?",
+    "options": [
+     "Non",
+     "Oui",
+     "Peut-être",
+     "Jamais"
+    ],
+    "answer": 0
+   },
+   "short": "Non",
+   "big": "A. NON",
+   "voice_q": "Quel petit mot se lit pareil dans les deux sens ?",
+   "voice_r": "Non ! N, O, N ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔁",
+    "prompt": "Quel long verbe se lit pareil dans les deux sens ?",
+    "options": [
+     "Ressasser",
+     "Répéter",
+     "Redire",
+     "Raconter"
+    ],
+    "answer": 0
+   },
+   "short": "Ressasser",
+   "big": "A. RESSASSER",
+   "voice_q": "Quel long verbe se lit pareil dans les deux sens ?",
+   "voice_r": "Ressasser, le champion !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏙️",
+    "prompt": "Quelle ville française se lit pareil dans les deux sens ?",
+    "options": [
+     "Laval",
+     "Lyon",
+     "Lille",
+     "Nantes"
+    ],
+    "answer": 0
+   },
+   "short": "Laval",
+   "big": "A. LAVAL",
+   "voice_q": "Quelle ville française se lit pareil dans les deux sens ?",
+   "voice_r": "Laval ! L, A, V, A, L !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👧",
+    "prompt": "Quel prénom se lit pareil dans les deux sens ?",
+    "options": [
+     "Anna",
+     "Emma",
+     "Léa",
+     "Julie"
+    ],
+    "answer": 0
+   },
+   "short": "Anna",
+   "big": "A. ANNA",
+   "voice_q": "Quel prénom se lit pareil dans les deux sens ?",
+   "voice_r": "Anna ! A, N, N, A ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔢",
+    "prompt": "Quel nombre se lit pareil dans les deux sens ?",
+    "options": [
+     "1221",
+     "1234",
+     "1320",
+     "2013"
+    ],
+    "answer": 0
+   },
+   "short": "1221",
+   "big": "A. 1221",
+   "voice_q": "Quel nombre se lit pareil dans les deux sens ?",
+   "voice_r": "Mille deux cent vingt et un !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚁",
+    "prompt": "Quelle pièce d'hélicoptère se lit pareil dans les deux sens ?",
+    "options": [
+     "Rotor",
+     "Moteur",
+     "Hélice",
+     "Turbine"
+    ],
+    "answer": 0
+   },
+   "short": "Rotor",
+   "big": "A. ROTOR",
+   "voice_q": "Quelle pièce d'hélicoptère se lit pareil dans les deux sens ?",
+   "voice_r": "Rotor ! R, O, T, O, R !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👩",
+    "prompt": "Quel pronom se lit pareil dans les deux sens ?",
+    "options": [
+     "Elle",
+     "Lui",
+     "Nous",
+     "Vous"
+    ],
+    "answer": 0
+   },
+   "short": "Elle",
+   "big": "A. ELLE",
+   "voice_q": "Quel pronom se lit pareil dans les deux sens ?",
+   "voice_r": "Elle ! E, L, L, E !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📚",
+    "prompt": "Quel mot se lit pareil dans les deux sens ?",
+    "options": [
+     "Sagas",
+     "Contes",
+     "Récits",
+     "Fables"
+    ],
+    "answer": 0
+   },
+   "short": "Sagas",
+   "big": "A. SAGAS",
+   "voice_q": "Quel mot se lit pareil dans les deux sens ?",
+   "voice_r": "Sagas ! S, A, G, A, S !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
