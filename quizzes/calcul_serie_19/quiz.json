@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "CALCUL MENTAL :\nTU TIENS JUSQU'AU BOUT ?",
+ "accroche_voice": "Calcul mental. Tu tiens jusqu'au bout ?",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "31 − 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "31 − 3 = 28"
+   },
+   "short": "28",
+   "big": "28",
+   "voice_q": "Trente et un moins trois ?",
+   "voice_r": "Vingt-huit !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "43 − 11 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "43 − 11 = 32"
+   },
+   "short": "32",
+   "big": "32",
+   "voice_q": "Quarante-trois moins onze ?",
+   "voice_r": "Trente-deux !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "3 + 9 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "3 + 9 = 12"
+   },
+   "short": "12",
+   "big": "12",
+   "voice_q": "Trois plus neuf ?",
+   "voice_r": "Douze !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "63 ÷ 7 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "63 ÷ 7 = 9"
+   },
+   "short": "9",
+   "big": "9",
+   "voice_q": "Soixante-trois divisé par sept ?",
+   "voice_r": "Neuf !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "19 × 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "19 × 3 = 57"
+   },
+   "short": "57",
+   "big": "57",
+   "voice_q": "Dix-neuf fois trois ?",
+   "voice_r": "Cinquante-sept !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "26 + 25 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "26 + 25 = 51"
+   },
+   "short": "51",
+   "big": "51",
+   "voice_q": "Vingt-six plus vingt-cinq ?",
+   "voice_r": "Cinquante et un !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "27 × 13 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "27 × 13 = 351"
+   },
+   "short": "351",
+   "big": "351",
+   "voice_q": "Vingt-sept fois treize ?",
+   "voice_r": "Trois cent cinquante et un !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "19 × 17 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "19 × 17 = 323"
+   },
+   "short": "323",
+   "big": "323",
+   "voice_q": "Dix-neuf fois dix-sept ?",
+   "voice_r": "Trois cent vingt-trois !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(8 + 18) × 3 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(8 + 18) × 3 = 78"
+   },
+   "short": "78",
+   "big": "78",
+   "voice_q": "Huit plus dix-huit, le tout fois trois ?",
+   "voice_r": "Soixante-dix-huit !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 12 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 12 = 78"
+   },
+   "short": "78",
+   "big": "78",
+   "voice_q": "Le dernier ! La somme des nombres de un à douze ?",
+   "voice_r": "Soixante-dix-huit !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

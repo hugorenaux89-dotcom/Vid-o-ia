@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🦥",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦥",
+   "🌳",
+   "🍃",
+   "💤",
+   "🌎"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES PARESSEUX !",
+ "accroche_voice": "Vrai ou faux, spécial paresseux. Prends ton temps pour répondre !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⬇️",
+    "text": "Le paresseux descend de son arbre environ une fois par semaine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le paresseux descend de son arbre environ une fois par semaine.",
+   "voice_r": "Vrai ! Juste pour faire ses besoins !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🟩",
+    "text": "Des algues vertes poussent dans les poils du paresseux.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Des algues vertes poussent dans les poils du paresseux.",
+   "voice_r": "Vrai ! Ça l'aide à se camoufler !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏊",
+    "text": "Le paresseux est incapable de nager.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le paresseux est incapable de nager.",
+   "voice_r": "Faux ! Il nage plutôt bien !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌎",
+    "text": "Le paresseux vit en Afrique.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le paresseux vit en Afrique.",
+   "voice_r": "Faux ! Il vit en Amérique centrale et en Amérique du Sud !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍃",
+    "text": "Le paresseux mange surtout des feuilles.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le paresseux mange surtout des feuilles.",
+   "voice_r": "Vrai ! Des feuilles qu'il digère très lentement !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪝",
+    "text": "Le paresseux reste accroché à sa branche même en dormant.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le paresseux reste accroché à sa branche même en dormant.",
+   "voice_r": "Vrai ! Ses griffes le tiennent comme des crochets !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏃",
+    "text": "Un paresseux peut courir à vingt kilomètres à l'heure.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Un paresseux peut courir à vingt kilomètres à l'heure.",
+   "voice_r": "Faux ! Il avance de quelques mètres par minute !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "✌️",
+    "text": "Il existe des paresseux à deux doigts et à trois doigts.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il existe des paresseux à deux doigts et à trois doigts.",
+   "voice_r": "Vrai ! Ce sont deux familles différentes !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔄",
+    "text": "Le paresseux peut tourner beaucoup la tête, comme une chouette.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le paresseux peut tourner beaucoup la tête, comme une chouette.",
+   "voice_r": "Vrai ! Il a des vertèbres en plus dans le cou !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🙃",
+    "text": "Le paresseux passe une grande partie de sa vie la tête en bas.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le paresseux passe une grande partie de sa vie la tête en bas.",
+   "voice_r": "Vrai ! Il mange et dort suspendu !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

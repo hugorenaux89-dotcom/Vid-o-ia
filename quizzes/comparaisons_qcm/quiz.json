@@ -1,0 +1,221 @@
+{
+ "title": "EXPRESSIONS",
+ "logo": "🐒",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐒",
+   "🦚",
+   "🐌",
+   "🐂",
+   "🗣️"
+  ]
+ },
+ "accroche_screen": "COMPLÈTE\nL'EXPRESSION !",
+ "accroche_voice": "Dix expressions avec des animaux à compléter. Malin comme... toi ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐒",
+    "prompt": "Complète : « Malin comme un… »",
+    "options": [
+     "Singe",
+     "Poisson",
+     "Mouton",
+     "Hibou"
+    ],
+    "answer": 0
+   },
+   "short": "Singe",
+   "big": "A. SINGE",
+   "voice_q": "Complète : « Malin comme un… »",
+   "voice_r": "Malin comme un singe ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🫏",
+    "prompt": "Complète : « Têtu comme une… »",
+    "options": [
+     "Mule",
+     "Poule",
+     "Vache",
+     "Chèvre"
+    ],
+    "answer": 0
+   },
+   "short": "Mule",
+   "big": "A. MULE",
+   "voice_q": "Complète : « Têtu comme une… »",
+   "voice_r": "Têtu comme une mule !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦚",
+    "prompt": "Complète : « Fier comme un… »",
+    "options": [
+     "Paon",
+     "Canard",
+     "Lapin",
+     "Chat"
+    ],
+    "answer": 0
+   },
+   "short": "Paon",
+   "big": "A. PAON",
+   "voice_q": "Complète : « Fier comme un… »",
+   "voice_r": "Fier comme un paon ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐦",
+    "prompt": "Complète : « Bavard comme une… »",
+    "options": [
+     "Pie",
+     "Carpe",
+     "Taupe",
+     "Tortue"
+    ],
+    "answer": 0
+   },
+   "short": "Pie",
+   "big": "A. PIE",
+   "voice_q": "Complète : « Bavard comme une… »",
+   "voice_r": "Bavard comme une pie !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐑",
+    "prompt": "Complète : « Doux comme un… »",
+    "options": [
+     "Agneau",
+     "Loup",
+     "Ours",
+     "Taureau"
+    ],
+    "answer": 0
+   },
+   "short": "Agneau",
+   "big": "A. AGNEAU",
+   "voice_q": "Complète : « Doux comme un… »",
+   "voice_r": "Doux comme un agneau !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐂",
+    "prompt": "Complète : « Fort comme un… »",
+    "options": [
+     "Bœuf",
+     "Moineau",
+     "Escargot",
+     "Poussin"
+    ],
+    "answer": 0
+   },
+   "short": "Bœuf",
+   "big": "A. BŒUF",
+   "voice_q": "Complète : « Fort comme un… »",
+   "voice_r": "Fort comme un bœuf ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐟",
+    "prompt": "Complète : « Muet comme une… »",
+    "options": [
+     "Carpe",
+     "Pie",
+     "Cigale",
+     "Grenouille"
+    ],
+    "answer": 0
+   },
+   "short": "Carpe",
+   "big": "A. CARPE",
+   "voice_q": "Complète : « Muet comme une… »",
+   "voice_r": "Muet comme une carpe !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕳️",
+    "prompt": "Complète : « Myope comme une… »",
+    "options": [
+     "Taupe",
+     "Chouette",
+     "Girafe",
+     "Abeille"
+    ],
+    "answer": 0
+   },
+   "short": "Taupe",
+   "big": "A. TAUPE",
+   "voice_q": "Complète : « Myope comme une… »",
+   "voice_r": "Myope comme une taupe !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐌",
+    "prompt": "Complète : « Lent comme un… »",
+    "options": [
+     "Escargot",
+     "Guépard",
+     "Lièvre",
+     "Cheval"
+    ],
+    "answer": 0
+   },
+   "short": "Escargot",
+   "big": "A. ESCARGOT",
+   "voice_q": "Complète : « Lent comme un… »",
+   "voice_r": "Lent comme un escargot !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😴",
+    "prompt": "Complète : « Dormir comme un… »",
+    "options": [
+     "Loir",
+     "Coq",
+     "Moustique",
+     "Perroquet"
+    ],
+    "answer": 0
+   },
+   "short": "Loir",
+   "big": "A. LOIR",
+   "voice_q": "Complète : « Dormir comme un… »",
+   "voice_r": "Dormir comme un loir !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
