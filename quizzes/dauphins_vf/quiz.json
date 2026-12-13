@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐬",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐬",
+   "🌊",
+   "🐟",
+   "💙",
+   "🫧"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nDAUPHINS !",
+ "accroche_voice": "Vrai ou faux, spécial dauphins. Plonge avec nous !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😴",
+    "text": "Les dauphins dorment avec une moitié du cerveau éveillée.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les dauphins dorment avec une moitié du cerveau éveillée.",
+   "voice_r": "Vrai ! Une moitié se repose, l'autre surveille !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎵",
+    "text": "Chaque dauphin a un sifflement qui lui sert de prénom.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Chaque dauphin a un sifflement qui lui sert de prénom.",
+   "voice_r": "Vrai ! Un sifflement unique, comme un nom !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👄",
+    "text": "Le dauphin respire par la bouche.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le dauphin respire par la bouche.",
+   "voice_r": "Faux ! Il respire par l'évent, sur sa tête !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐋",
+    "text": "L'orque fait partie de la famille des dauphins.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'orque fait partie de la famille des dauphins.",
+   "voice_r": "Vrai ! C'est le plus grand des dauphins !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏞️",
+    "text": "Certains dauphins vivent dans les rivières.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certains dauphins vivent dans les rivières.",
+   "voice_r": "Vrai ! Comme le dauphin rose d'Amazonie !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💧",
+    "text": "Les dauphins boivent beaucoup d'eau de mer.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les dauphins boivent beaucoup d'eau de mer.",
+   "voice_r": "Faux ! Ils tirent l'eau de leur nourriture !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👶",
+    "text": "Un bébé dauphin naît la queue en premier.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un bébé dauphin naît la queue en premier.",
+   "voice_r": "Vrai ! Pour ne pas se noyer à la naissance !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦷",
+    "text": "Les dauphins n'ont pas de dents.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les dauphins n'ont pas de dents.",
+   "voice_r": "Faux ! Certains ont près de cent dents pointues !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👥",
+    "text": "Les dauphins vivent toujours seuls.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les dauphins vivent toujours seuls.",
+   "voice_r": "Faux ! Ils vivent en groupes !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪞",
+    "text": "Les dauphins peuvent se reconnaître dans un miroir.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les dauphins peuvent se reconnaître dans un miroir.",
+   "voice_r": "Vrai ! Ils sont très intelligents !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

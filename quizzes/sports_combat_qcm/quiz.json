@@ -1,0 +1,221 @@
+{
+ "title": "COMBAT",
+ "logo": "🥋",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🥋",
+   "🥊",
+   "🤼",
+   "🏆",
+   "💪"
+  ]
+ },
+ "accroche_screen": "SPORTS DE\nCOMBAT !",
+ "accroche_voice": "Dix questions sur les sports de combat. En garde !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥋",
+    "prompt": "Quelle couleur de ceinture porte un débutant au judo ?",
+    "options": [
+     "Blanche",
+     "Noire",
+     "Rouge",
+     "Verte"
+    ],
+    "answer": 0
+   },
+   "short": "Blanche",
+   "big": "A. BLANCHE",
+   "voice_q": "Quelle couleur de ceinture porte un débutant au judo ?",
+   "voice_r": "C'est la ceinture blanche ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥊",
+    "prompt": "Comment s'appelle l'espace où combattent les boxeurs ?",
+    "options": [
+     "Le ring",
+     "Le tatami",
+     "La piste",
+     "Le court"
+    ],
+    "answer": 0
+   },
+   "short": "Le ring",
+   "big": "A. LE RING",
+   "voice_q": "Comment s'appelle l'espace où combattent les boxeurs ?",
+   "voice_r": "C'est le ring, avec ses cordes !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🟩",
+    "prompt": "Sur quel tapis se pratique le judo ?",
+    "options": [
+     "Le tatami",
+     "Le ring",
+     "Le gazon",
+     "Le parquet"
+    ],
+    "answer": 0
+   },
+   "short": "Tatami",
+   "big": "A. LE TATAMI",
+   "voice_q": "Sur quel tapis se pratique le judo ?",
+   "voice_r": "Sur le tatami ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤼",
+    "prompt": "Dans quel sport faut-il plaquer les deux épaules de l'adversaire au sol ?",
+    "options": [
+     "La lutte",
+     "La boxe",
+     "Le karaté",
+     "Le kickboxing"
+    ],
+    "answer": 0
+   },
+   "short": "La lutte",
+   "big": "A. LA LUTTE",
+   "voice_q": "Dans quel sport faut-il plaquer les deux épaules de l'adversaire au sol ?",
+   "voice_r": "C'est la lutte !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Quel sport de combat français utilise les poings et les pieds ?",
+    "options": [
+     "La savate",
+     "Le karaté",
+     "Le sumo",
+     "L'aïkido"
+    ],
+    "answer": 0
+   },
+   "short": "Savate",
+   "big": "A. LA SAVATE",
+   "voice_q": "Quel sport de combat français utilise les poings et les pieds ?",
+   "voice_r": "C'est la savate, la boxe française !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔔",
+    "prompt": "Comment s'appelle une manche en boxe ?",
+    "options": [
+     "Un round",
+     "Un set",
+     "Un quart-temps",
+     "Une mi-temps"
+    ],
+    "answer": 0
+   },
+   "short": "Round",
+   "big": "A. UN ROUND",
+   "voice_q": "Comment s'appelle une manche en boxe ?",
+   "voice_r": "C'est un round ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚖️",
+    "prompt": "En boxe, comment classe-t-on les combattants ?",
+    "options": [
+     "Par leur poids",
+     "Par leur âge",
+     "Par leur taille",
+     "Par leur couleur"
+    ],
+    "answer": 0
+   },
+   "short": "Par le poids",
+   "big": "A. PAR LEUR POIDS",
+   "voice_q": "En boxe, comment classe-t-on les combattants ?",
+   "voice_r": "Par leur poids, en catégories !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦷",
+    "prompt": "Que porte un boxeur pour protéger ses dents ?",
+    "options": [
+     "Un protège-dents",
+     "Un casque de vélo",
+     "Des lunettes",
+     "Un bonnet"
+    ],
+    "answer": 0
+   },
+   "short": "Protège-dents",
+   "big": "A. UN PROTÈGE-DENTS",
+   "voice_q": "Que porte un boxeur pour protéger ses dents ?",
+   "voice_r": "Un protège-dents !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🙇",
+    "prompt": "Que fait-on avant et après un combat de judo ?",
+    "options": [
+     "On salue",
+     "On chante",
+     "On court",
+     "On mange"
+    ],
+    "answer": 0
+   },
+   "short": "On salue",
+   "big": "A. ON SALUE",
+   "voice_q": "Que fait-on avant et après un combat de judo ?",
+   "voice_r": "On salue son adversaire !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥋",
+    "prompt": "Quelle est la couleur de ceinture la plus célèbre des experts ?",
+    "options": [
+     "Noire",
+     "Rose",
+     "Blanche",
+     "Jaune"
+    ],
+    "answer": 0
+   },
+   "short": "Noire",
+   "big": "A. NOIRE",
+   "voice_q": "Quelle est la couleur de ceinture la plus célèbre des experts ?",
+   "voice_r": "C'est la ceinture noire !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

@@ -1,0 +1,137 @@
+{
+ "title": "MOTS COMPOSÉS",
+ "logo": "🔗",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔗",
+   "🧩",
+   "🔤",
+   "➕",
+   "💡"
+  ]
+ },
+ "accroche_screen": "10 MOTS\nCOMPOSÉS !",
+ "accroche_voice": "Dix mots composés cachés dans les émojis. Assemble les morceaux !",
+ "default_qtext": "QUOI ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💥🌰"
+   },
+   "short": "Casse-noisette",
+   "big": "CASSE-\nNOISETTE",
+   "voice_r": "C'est le casse-noisette ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚪🔑"
+   },
+   "short": "Porte-clés",
+   "big": "PORTE-\nCLÉS",
+   "voice_r": "C'est le porte-clés !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📌❄️🌼"
+   },
+   "short": "Perce-neige",
+   "big": "PERCE-\nNEIGE",
+   "voice_r": "C'est le perce-neige, une fleur d'hiver !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🗜️🍋"
+   },
+   "short": "Presse-agrumes",
+   "big": "PRESSE-\nAGRUMES",
+   "voice_r": "C'est le presse-agrumes !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧽🧻"
+   },
+   "short": "Essuie-tout",
+   "big": "ESSUIE-\nTOUT",
+   "voice_r": "C'est l'essuie-tout !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧰💪💰"
+   },
+   "short": "Coffre-fort",
+   "big": "COFFRE-\nFORT",
+   "voice_r": "C'est le coffre-fort ! Bravo !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐟🌕"
+   },
+   "short": "Poisson-lune",
+   "big": "POISSON-\nLUNE",
+   "voice_r": "C'est le poisson-lune !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⬆️🗣️🔊"
+   },
+   "short": "Haut-parleur",
+   "big": "HAUT-\nPARLEUR",
+   "voice_r": "C'est le haut-parleur !",
+   "voice_q": "On enchaîne !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚢✈️"
+   },
+   "short": "Porte-avions",
+   "big": "PORTE-\nAVIONS",
+   "voice_r": "C'est le porte-avions !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛏️🧣"
+   },
+   "short": "Couvre-lit",
+   "big": "COUVRE-\nLIT",
+   "voice_r": "C'est le couvre-lit !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

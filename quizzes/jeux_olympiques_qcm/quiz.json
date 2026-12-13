@@ -1,0 +1,221 @@
+{
+ "title": "JEUX OLYMPIQUES",
+ "logo": "🏅",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏅",
+   "🥇",
+   "🔥",
+   "🏃",
+   "🏟️"
+  ]
+ },
+ "accroche_screen": "SPÉCIAL\nJEUX OLYMPIQUES !",
+ "accroche_voice": "Dix questions sur les Jeux olympiques. Que les meilleurs gagnent !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔥",
+    "prompt": "Comment s'appelle le feu porté jusqu'au stade ?",
+    "options": [
+     "La flamme olympique",
+     "La torche magique",
+     "Le feu du stade",
+     "L'étincelle d'or"
+    ],
+    "answer": 0
+   },
+   "short": "Flamme",
+   "big": "A. LA FLAMME OLYMPIQUE",
+   "voice_q": "Comment s'appelle le feu porté jusqu'au stade ?",
+   "voice_r": "C'est la flamme olympique ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥈",
+    "prompt": "Quelle médaille reçoit le deuxième ?",
+    "options": [
+     "L'argent",
+     "L'or",
+     "Le bronze",
+     "Le cuivre"
+    ],
+    "answer": 0
+   },
+   "short": "Argent",
+   "big": "A. L'ARGENT",
+   "voice_q": "Quelle médaille reçoit le deuxième ?",
+   "voice_r": "La médaille d'argent !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📅",
+    "prompt": "Tous les combien d'années ont lieu les Jeux d'été ?",
+    "options": [
+     "Quatre ans",
+     "Deux ans",
+     "Un an",
+     "Dix ans"
+    ],
+    "answer": 0
+   },
+   "short": "Quatre ans",
+   "big": "A. QUATRE ANS",
+   "voice_q": "Tous les combien d'années ont lieu les Jeux d'été ?",
+   "voice_r": "Tous les quatre ans ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗼",
+    "prompt": "Quelle ville française a accueilli les Jeux d'été en deux mille vingt-quatre ?",
+    "options": [
+     "Paris",
+     "Lyon",
+     "Marseille",
+     "Nice"
+    ],
+    "answer": 0
+   },
+   "short": "Paris",
+   "big": "A. PARIS",
+   "voice_q": "Quelle ville française a accueilli les Jeux d'été en deux mille vingt-quatre ?",
+   "voice_r": "C'est Paris !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛷️",
+    "prompt": "Quelle ville française a accueilli les Jeux d'hiver en mille neuf cent quatre-vingt-douze ?",
+    "options": [
+     "Albertville",
+     "Grenoble",
+     "Chamonix",
+     "Annecy"
+    ],
+    "answer": 0
+   },
+   "short": "Albertville",
+   "big": "A. ALBERTVILLE",
+   "voice_q": "Quelle ville française a accueilli les Jeux d'hiver en mille neuf cent quatre-vingt-douze ?",
+   "voice_r": "C'est Albertville, en Savoie !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏃",
+    "prompt": "Quelle course olympique est la plus longue ?",
+    "options": [
+     "Le marathon",
+     "Le sprint",
+     "Le relais",
+     "Le cent mètres"
+    ],
+    "answer": 0
+   },
+   "short": "Marathon",
+   "big": "A. LE MARATHON",
+   "voice_q": "Quelle course olympique est la plus longue ?",
+   "voice_r": "C'est le marathon ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🗣️",
+    "prompt": "Quelle est la devise olympique ?",
+    "options": [
+     "Plus vite, plus haut, plus fort",
+     "Toujours premier",
+     "Un pour tous",
+     "Jamais seul"
+    ],
+    "answer": 0
+   },
+   "short": "Plus vite,",
+   "big": "A. PLUS VITE, PLUS HAUT, PLUS FORT",
+   "voice_q": "Quelle est la devise olympique ?",
+   "voice_r": "Plus vite, plus haut, plus fort !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎩",
+    "prompt": "Quel Français a recréé les Jeux olympiques modernes ?",
+    "options": [
+     "Pierre de Coubertin",
+     "Victor Hugo",
+     "Louis Pasteur",
+     "Jules Verne"
+    ],
+    "answer": 0
+   },
+   "short": "Coubertin",
+   "big": "A. PIERRE DE COUBERTIN",
+   "voice_q": "Quel Français a recréé les Jeux olympiques modernes ?",
+   "voice_r": "C'est Pierre de Coubertin !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥉",
+    "prompt": "Quelle médaille reçoit le troisième ?",
+    "options": [
+     "Le bronze",
+     "L'argent",
+     "L'or",
+     "Le fer"
+    ],
+    "answer": 0
+   },
+   "short": "Bronze",
+   "big": "A. LE BRONZE",
+   "voice_q": "Quelle médaille reçoit le troisième ?",
+   "voice_r": "La médaille de bronze !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "♿",
+    "prompt": "Comment s'appellent les Jeux des athlètes en situation de handicap ?",
+    "options": [
+     "Les Jeux paralympiques",
+     "Les Jeux mondiaux",
+     "Les Jeux d'été",
+     "Les Jeux juniors"
+    ],
+    "answer": 0
+   },
+   "short": "Paralympiques",
+   "big": "A. LES JEUX PARALYMPIQUES",
+   "voice_q": "Comment s'appellent les Jeux des athlètes en situation de handicap ?",
+   "voice_r": "Les Jeux paralympiques !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
