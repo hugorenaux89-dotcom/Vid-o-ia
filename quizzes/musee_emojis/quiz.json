@@ -1,0 +1,137 @@
+{
+ "title": "MUSÉE",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🖼️",
+   "🗿",
+   "🦖",
+   "🎟️"
+  ]
+ },
+ "accroche_screen": "10 TRUCS\nDU MUSÉE !",
+ "accroche_voice": "Dix choses du musée cachées dans les émojis. Chut, on ne touche pas !",
+ "default_qtext": "QUOI ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🖼️🎨🧑‍🎨"
+   },
+   "short": "Tableau",
+   "big": "LE\nTABLEAU",
+   "voice_r": "C'est le tableau ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🗿🏛️🪨"
+   },
+   "short": "Statue",
+   "big": "LA STATUE",
+   "voice_r": "C'est la statue !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦖🦴🏛️"
+   },
+   "short": "Squelette de",
+   "big": "LE SQUELETTE\nDE DINOSAURE",
+   "voice_r": "C'est le squelette de dinosaure !",
+   "voice_q": "Et celle-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎧🗣️🏛️"
+   },
+   "short": "Audioguide",
+   "big": "L'AUDIO-\nGUIDE",
+   "voice_r": "C'est l'audioguide !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪟💎🔒"
+   },
+   "short": "Vitrine",
+   "big": "LA\nVITRINE",
+   "voice_r": "C'est la vitrine !",
+   "voice_q": "Le suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👮🏛️👀"
+   },
+   "short": "Gardien",
+   "big": "LE GARDIEN\nDU MUSÉE",
+   "voice_r": "C'est le gardien du musée ! Bravo !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚫✋🖼️"
+   },
+   "short": "Ne pas toucher",
+   "big": "NE PAS\nTOUCHER",
+   "voice_r": "C'est interdit de toucher !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🗺️🏛️📍"
+   },
+   "short": "Plan du musée",
+   "big": "LE PLAN\nDU MUSÉE",
+   "voice_r": "C'est le plan du musée !",
+   "voice_q": "Et celle-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛍️🏛️🎁"
+   },
+   "short": "Boutique",
+   "big": "LA BOUTIQUE\nDU MUSÉE",
+   "voice_r": "C'est la boutique du musée !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧑‍🏫👥🏛️"
+   },
+   "short": "Visite guidée",
+   "big": "LA VISITE\nGUIDÉE",
+   "voice_r": "C'est la visite guidée !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

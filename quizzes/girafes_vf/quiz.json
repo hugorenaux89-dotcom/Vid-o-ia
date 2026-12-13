@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🦒",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦒",
+   "🌳",
+   "🌍",
+   "😴",
+   "💧"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES GIRAFES !",
+ "accroche_voice": "Vrai ou faux, spécial girafes. Lève bien la tête !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👅",
+    "text": "La girafe peut se nettoyer les oreilles avec sa langue.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La girafe peut se nettoyer les oreilles avec sa langue.",
+   "voice_r": "Vrai ! Sa langue mesure environ cinquante centimètres !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦒",
+    "text": "Les cornes de la girafe sont recouvertes de peau et de poils.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les cornes de la girafe sont recouvertes de peau et de poils.",
+   "voice_r": "Vrai ! On les appelle des ossicônes !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👶",
+    "text": "Un bébé girafe tombe de presque deux mètres à la naissance.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un bébé girafe tombe de presque deux mètres à la naissance.",
+   "voice_r": "Vrai ! Sa maman accouche debout !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💧",
+    "text": "Les girafes doivent boire de l'eau tous les jours.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les girafes doivent boire de l'eau tous les jours.",
+   "voice_r": "Faux ! Elles trouvent beaucoup d'eau dans les feuilles !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌳",
+    "text": "La girafe adore les feuilles d'acacia.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La girafe adore les feuilles d'acacia.",
+   "voice_r": "Vrai ! Malgré leurs épines !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦶",
+    "text": "La girafe peut donner des coups de pied très puissants.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La girafe peut donner des coups de pied très puissants.",
+   "voice_r": "Vrai ! Même un lion s'en méfie !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔇",
+    "text": "La girafe ne fait jamais aucun bruit.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La girafe ne fait jamais aucun bruit.",
+   "voice_r": "Faux ! Elle fredonne, surtout la nuit !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐮",
+    "text": "La girafe rumine comme la vache.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La girafe rumine comme la vache.",
+   "voice_r": "Vrai ! Elle mâche plusieurs fois sa nourriture !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🟫",
+    "text": "Toutes les girafes ont exactement les mêmes taches.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Toutes les girafes ont exactement les mêmes taches.",
+   "voice_r": "Faux ! Chaque girafe a ses propres taches !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏃",
+    "text": "La girafe peut courir plus vite qu'un cheval de course.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La girafe peut courir plus vite qu'un cheval de course.",
+   "voice_r": "Faux ! Elle est rapide, mais un peu moins !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

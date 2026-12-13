@@ -1,0 +1,221 @@
+{
+ "title": "MONTAGNES",
+ "logo": "⛰️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "⛰️",
+   "🏔️",
+   "🥾",
+   "🇫🇷",
+   "🐐"
+  ]
+ },
+ "accroche_screen": "MONTAGNES\nDE FRANCE !",
+ "accroche_voice": "Dix questions sur les montagnes de France. Chausse tes chaussures de marche !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌋",
+    "prompt": "Quel massif du centre de la France est fait d'anciens volcans ?",
+    "options": [
+     "Le Massif central",
+     "Le Jura",
+     "Les Vosges",
+     "Les Alpes"
+    ],
+    "answer": 0
+   },
+   "short": "Massif central",
+   "big": "A. LE MASSIF CENTRAL",
+   "voice_q": "Quel massif du centre de la France est fait d'anciens volcans ?",
+   "voice_r": "C'est le Massif central ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚴",
+    "prompt": "Quel mont de Provence est célèbre dans le Tour de France ?",
+    "options": [
+     "Le mont Ventoux",
+     "Le mont Blanc",
+     "Le Canigou",
+     "Le mont Aigoual"
+    ],
+    "answer": 0
+   },
+   "short": "Ventoux",
+   "big": "A. LE MONT VENTOUX",
+   "voice_q": "Quel mont de Provence est célèbre dans le Tour de France ?",
+   "voice_r": "C'est le mont Ventoux !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚡",
+    "prompt": "Quel célèbre sommet près de Chamonix porte un téléphérique très haut ?",
+    "options": [
+     "L'Aiguille du Midi",
+     "Le Vignemale",
+     "Le Ballon d'Alsace",
+     "Le Grand Colombier"
+    ],
+    "answer": 0
+   },
+   "short": "Aiguille du",
+   "big": "A. L'AIGUILLE DU MIDI",
+   "voice_q": "Quel célèbre sommet près de Chamonix porte un téléphérique très haut ?",
+   "voice_r": "C'est l'Aiguille du Midi ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧀",
+    "prompt": "Quel massif entre la France et la Suisse a donné son nom à une période des dinosaures ?",
+    "options": [
+     "Le Jura",
+     "Les Vosges",
+     "Le Morvan",
+     "Les Cévennes"
+    ],
+    "answer": 0
+   },
+   "short": "Jura",
+   "big": "A. LE JURA",
+   "voice_q": "Quel massif entre la France et la Suisse a donné son nom à une période des dinosaures ?",
+   "voice_r": "C'est le Jura, comme le Jurassique !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇸",
+    "prompt": "Quelle chaîne de montagnes sépare la France de l'Espagne ?",
+    "options": [
+     "Les Pyrénées",
+     "Les Alpes",
+     "Le Jura",
+     "Les Vosges"
+    ],
+    "answer": 0
+   },
+   "short": "Pyrénées",
+   "big": "A. LES PYRÉNÉES",
+   "voice_q": "Quelle chaîne de montagnes sépare la France de l'Espagne ?",
+   "voice_r": "Ce sont les Pyrénées !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐏",
+    "prompt": "Quel est le premier parc national créé en France, en 1963 ?",
+    "options": [
+     "La Vanoise",
+     "Les Écrins",
+     "Le Mercantour",
+     "Les Cévennes"
+    ],
+    "answer": 0
+   },
+   "short": "Vanoise",
+   "big": "A. LA VANOISE",
+   "voice_q": "Quel est le premier parc national créé en France, en 1963 ?",
+   "voice_r": "C'est la Vanoise ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🫏",
+    "prompt": "Dans quelles montagnes l'écrivain Stevenson a-t-il voyagé avec une ânesse ?",
+    "options": [
+     "Les Cévennes",
+     "Les Alpes",
+     "Le Jura",
+     "Les Pyrénées"
+    ],
+    "answer": 0
+   },
+   "short": "Cévennes",
+   "big": "A. LES CÉVENNES",
+   "voice_q": "Dans quelles montagnes l'écrivain Stevenson a-t-il voyagé avec une ânesse ?",
+   "voice_r": "Dans les Cévennes !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌲",
+    "prompt": "Quel massif d'Alsace et de Lorraine a des sommets appelés « ballons » ?",
+    "options": [
+     "Les Vosges",
+     "Le Jura",
+     "Le Morvan",
+     "Le Massif central"
+    ],
+    "answer": 0
+   },
+   "short": "Vosges",
+   "big": "A. LES VOSGES",
+   "voice_q": "Quel massif d'Alsace et de Lorraine a des sommets appelés « ballons » ?",
+   "voice_r": "Ce sont les Vosges !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "Quelle chaîne de montagnes est la plus haute de France ?",
+    "options": [
+     "Les Alpes",
+     "Les Pyrénées",
+     "Le Massif central",
+     "Le Jura"
+    ],
+    "answer": 0
+   },
+   "short": "Alpes",
+   "big": "A. LES ALPES",
+   "voice_q": "Quelle chaîne de montagnes est la plus haute de France ?",
+   "voice_r": "Ce sont les Alpes !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏝️",
+    "prompt": "Sur quelle île française se trouve le piton des Neiges ?",
+    "options": [
+     "La Réunion",
+     "La Corse",
+     "La Martinique",
+     "La Guadeloupe"
+    ],
+    "answer": 0
+   },
+   "short": "Réunion",
+   "big": "A. LA RÉUNION",
+   "voice_q": "Sur quelle île française se trouve le piton des Neiges ?",
+   "voice_r": "À La Réunion !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

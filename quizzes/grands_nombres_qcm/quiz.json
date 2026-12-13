@@ -1,0 +1,221 @@
+{
+ "title": "NOMBRES",
+ "logo": "🔢",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔢",
+   "♾️",
+   "🧮",
+   "💯",
+   "🧠"
+  ]
+ },
+ "accroche_screen": "LES TRÈS\nGRANDS NOMBRES !",
+ "accroche_voice": "Dix questions sur les grands nombres. Ça donne le vertige !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "0️⃣",
+    "prompt": "Combien de zéros y a-t-il dans un million ?",
+    "options": [
+     "6",
+     "5",
+     "7",
+     "9"
+    ],
+    "answer": 0
+   },
+   "short": "6",
+   "big": "A. 6",
+   "voice_q": "Combien de zéros y a-t-il dans un million ?",
+   "voice_r": "Six zéros ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✖️",
+    "prompt": "Combien font mille fois mille ?",
+    "options": [
+     "Un million",
+     "Cent mille",
+     "Dix mille",
+     "Un milliard"
+    ],
+    "answer": 0
+   },
+   "short": "Un million",
+   "big": "A. UN MILLION",
+   "voice_q": "Combien font mille fois mille ?",
+   "voice_r": "Un million !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔎",
+    "prompt": "Comment appelle-t-on un 1 suivi de cent zéros ?",
+    "options": [
+     "Un gogol",
+     "Un infini",
+     "Un trillion",
+     "Un zillion"
+    ],
+    "answer": 0
+   },
+   "short": "Gogol",
+   "big": "A. UN GOGOL",
+   "voice_q": "Comment appelle-t-on un 1 suivi de cent zéros ?",
+   "voice_r": "Un gogol ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔟",
+    "prompt": "Combien de zéros y a-t-il dans cent mille ?",
+    "options": [
+     "5",
+     "4",
+     "6",
+     "3"
+    ],
+    "answer": 0
+   },
+   "short": "5",
+   "big": "A. 5",
+   "voice_q": "Combien de zéros y a-t-il dans cent mille ?",
+   "voice_r": "Cinq zéros !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💯",
+    "prompt": "Combien y a-t-il de centaines dans mille ?",
+    "options": [
+     "10",
+     "100",
+     "1 000",
+     "5"
+    ],
+    "answer": 0
+   },
+   "short": "10",
+   "big": "A. 10",
+   "voice_q": "Combien y a-t-il de centaines dans mille ?",
+   "voice_r": "Dix centaines !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌍",
+    "prompt": "Combien d'habitants environ compte la Terre ?",
+    "options": [
+     "8 milliards",
+     "800 millions",
+     "80 milliards",
+     "1 milliard"
+    ],
+    "answer": 0
+   },
+   "short": "8 milliards",
+   "big": "A. 8 MILLIARDS",
+   "voice_q": "Combien d'habitants environ compte la Terre ?",
+   "voice_r": "Environ huit milliards ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⏳",
+    "prompt": "Combien de jours font environ un million de secondes ?",
+    "options": [
+     "Environ 11 jours",
+     "Environ 1 an",
+     "Environ 1 jour",
+     "Environ 100 jours"
+    ],
+    "answer": 0
+   },
+   "short": "11 jours",
+   "big": "A. ENVIRON 11 JOURS",
+   "voice_q": "Combien de jours font environ un million de secondes ?",
+   "voice_r": "Environ onze jours et demi !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧮",
+    "prompt": "Quel nombre vient juste après neuf cent quatre-vingt-dix-neuf mille neuf cent quatre-vingt-dix-neuf ?",
+    "options": [
+     "Un million",
+     "Dix mille",
+     "Cent mille",
+     "Un milliard"
+    ],
+    "answer": 0
+   },
+   "short": "Un million",
+   "big": "A. UN MILLION",
+   "voice_q": "Quel nombre vient juste après neuf cent quatre-vingt-dix-neuf mille neuf cent quatre-vingt-dix-neuf ?",
+   "voice_r": "Un million !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌌",
+    "prompt": "Combien d'étoiles environ compte notre galaxie ?",
+    "options": [
+     "Des centaines de milliards",
+     "Mille",
+     "Un million",
+     "Cent"
+    ],
+    "answer": 0
+   },
+   "short": "Centaines de",
+   "big": "A. DES CENTAINES DE MILLIARDS",
+   "voice_q": "Combien d'étoiles environ compte notre galaxie ?",
+   "voice_r": "Des centaines de milliards !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💶",
+    "prompt": "Combien de billets de cent euros faut-il pour faire un million d'euros ?",
+    "options": [
+     "10 000",
+     "1 000",
+     "100 000",
+     "100"
+    ],
+    "answer": 0
+   },
+   "short": "10 000",
+   "big": "A. 10 000",
+   "voice_q": "Combien de billets de cent euros faut-il pour faire un million d'euros ?",
+   "voice_r": "Dix mille billets !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
