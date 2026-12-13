@@ -14,7 +14,7 @@ qcm("verlan_qcm", "VERLAN", "🔄", ["🔄", "🗣️", "😎", "🔤", "🤪"],
     ("🇫🇷", "Que veut dire « céfran » ?", ["Français", "Fâché", "Fin", "Facile"], 0, "Français", "Céfran, c'est français !", ""),
     ("🧱", "Que veut dire « laisse béton » ?", ["Laisse tomber", "Laisse le béton", "Laisse passer", "Laisse dormir"], 0, "Laisse tomber", "Laisse béton, c'est laisse tomber !", ""),
     ("🔥", "Que veut dire « chanmé » ?", ["Méchant", "Chantier", "Champion", "Manger"], 0, "Méchant", "Chanmé, c'est méchant, donc génial !", ""),
-    ("🚇", "Que veut dire « tromé » ?", ["Métro", "Trop", "Tram", "Mètre"], 0, "Métro", "Tromé, c'est le métro !", ""),
+    ("🚇", "Que veut dire « tromé » ?", ["Métro", "Trop", "Tram", "Mètre"], 0, "Métro", "Le mot tromé, c'est le métro !", ""),
     ("🔄", "Comment s'appelle ce langage qui met les mots à l'envers ?", ["Le verlan", "Le patois", "Le latin", "Le morse"], 0, "Verlan", "Le verlan, c'est l'envers à l'envers !", ""),
 ])
 
