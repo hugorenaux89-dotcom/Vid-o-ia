@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐫",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐫",
+   "🏜️",
+   "☀️",
+   "💧",
+   "🌵"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES CHAMEAUX !",
+ "accroche_voice": "Vrai ou faux, spécial chameaux. En route dans le désert !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💧",
+    "text": "Un chameau peut boire plus de cent litres d'eau en quelques minutes.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un chameau peut boire plus de cent litres d'eau en quelques minutes.",
+   "voice_r": "Vrai ! Il fait le plein d'un coup !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👁️",
+    "text": "Le chameau a deux rangées de cils.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le chameau a deux rangées de cils.",
+   "voice_r": "Vrai ! Pour protéger ses yeux du sable !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👃",
+    "text": "Le chameau peut fermer ses narines.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le chameau peut fermer ses narines.",
+   "voice_r": "Vrai ! Pour bloquer le sable pendant les tempêtes !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "Les chameaux vivent seulement en Afrique.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les chameaux vivent seulement en Afrique.",
+   "voice_r": "Faux ! Le chameau à deux bosses vit en Asie !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😤",
+    "text": "Un chameau énervé peut cracher.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un chameau énervé peut cracher.",
+   "voice_r": "Vrai ! Un mélange de salive et de nourriture, beurk !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥛",
+    "text": "On peut boire du lait de chamelle.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "On peut boire du lait de chamelle.",
+   "voice_r": "Vrai ! On en boit dans de nombreux pays du désert !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥵",
+    "text": "Le chameau transpire beaucoup quand il fait chaud.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le chameau transpire beaucoup quand il fait chaud.",
+   "voice_r": "Faux ! Il transpire très peu, pour garder son eau !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐴",
+    "text": "Le chameau a des sabots durs, comme le cheval.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le chameau a des sabots durs, comme le cheval.",
+   "voice_r": "Faux ! Il a de larges coussinets pour ne pas s'enfoncer dans le sable !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👶",
+    "text": "Le bébé chameau naît sans vraie bosse.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le bébé chameau naît sans vraie bosse.",
+   "voice_r": "Vrai ! Sa bosse grandit quand il commence à manger !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌡️",
+    "text": "La température du chameau change dans la journée.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La température du chameau change dans la journée.",
+   "voice_r": "Vrai ! Ça l'aide à économiser son eau !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

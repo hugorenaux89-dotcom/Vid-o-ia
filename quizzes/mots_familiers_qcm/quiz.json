@@ -1,0 +1,221 @@
+{
+ "title": "LANGAGE",
+ "logo": "🗣️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🗣️",
+   "📖",
+   "😎",
+   "🎩",
+   "🔤"
+  ]
+ },
+ "accroche_screen": "TRADUIS LE\nMOT FAMILIER !",
+ "accroche_voice": "Dix mots familiers, trouve le mot courant. Attention à ton langage !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚗",
+    "prompt": "Quel est le mot courant pour « bagnole » ?",
+    "options": [
+     "Voiture",
+     "Vélo",
+     "Bateau",
+     "Camion"
+    ],
+    "answer": 0
+   },
+   "short": "Voiture",
+   "big": "A. VOITURE",
+   "voice_q": "Quel est le mot courant pour « bagnole » ?",
+   "voice_r": "Une bagnole, c'est une voiture !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💼",
+    "prompt": "Quel est le mot courant pour « boulot » ?",
+    "options": [
+     "Travail",
+     "Gâteau",
+     "Ballon",
+     "Bureau"
+    ],
+    "answer": 0
+   },
+   "short": "Travail",
+   "big": "A. TRAVAIL",
+   "voice_q": "Quel est le mot courant pour « boulot » ?",
+   "voice_r": "Le boulot, c'est le travail !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💶",
+    "prompt": "Quel est le mot courant pour « fric » ?",
+    "options": [
+     "Argent",
+     "Frites",
+     "Froid",
+     "Fromage"
+    ],
+    "answer": 0
+   },
+   "short": "Argent",
+   "big": "A. ARGENT",
+   "voice_q": "Quel est le mot courant pour « fric » ?",
+   "voice_r": "Le fric, c'est l'argent ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👞",
+    "prompt": "Quel est le mot courant pour « godasses » ?",
+    "options": [
+     "Chaussures",
+     "Chaussettes",
+     "Gants",
+     "Bonnets"
+    ],
+    "answer": 0
+   },
+   "short": "Chaussures",
+   "big": "A. CHAUSSURES",
+   "voice_q": "Quel est le mot courant pour « godasses » ?",
+   "voice_r": "Les godasses, ce sont les chaussures !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📚",
+    "prompt": "Quel est le mot courant pour « bouquin » ?",
+    "options": [
+     "Livre",
+     "Bouquet",
+     "Bonbon",
+     "Cahier"
+    ],
+    "answer": 0
+   },
+   "short": "Livre",
+   "big": "A. LIVRE",
+   "voice_q": "Quel est le mot courant pour « bouquin » ?",
+   "voice_r": "Un bouquin, c'est un livre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👦",
+    "prompt": "Quel est le mot courant pour « frangin » ?",
+    "options": [
+     "Frère",
+     "Cousin",
+     "Voisin",
+     "Copain"
+    ],
+    "answer": 0
+   },
+   "short": "Frère",
+   "big": "A. FRÈRE",
+   "voice_q": "Quel est le mot courant pour « frangin » ?",
+   "voice_r": "Un frangin, c'est un frère ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍽️",
+    "prompt": "Quel est le mot courant pour « bouffer » ?",
+    "options": [
+     "Manger",
+     "Souffler",
+     "Bouger",
+     "Boire"
+    ],
+    "answer": 0
+   },
+   "short": "Manger",
+   "big": "A. MANGER",
+   "voice_q": "Quel est le mot courant pour « bouffer » ?",
+   "voice_r": "Bouffer, c'est manger !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😴",
+    "prompt": "Quel est le mot courant pour « roupiller » ?",
+    "options": [
+     "Dormir",
+     "Rouler",
+     "Courir",
+     "Ronfler"
+    ],
+    "answer": 0
+   },
+   "short": "Dormir",
+   "big": "A. DORMIR",
+   "voice_q": "Quel est le mot courant pour « roupiller » ?",
+   "voice_r": "Roupiller, c'est dormir !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧒",
+    "prompt": "Quel est le mot courant pour « gamin » ?",
+    "options": [
+     "Enfant",
+     "Gâteau",
+     "Gardien",
+     "Grand-père"
+    ],
+    "answer": 0
+   },
+   "short": "Enfant",
+   "big": "A. ENFANT",
+   "voice_q": "Quel est le mot courant pour « gamin » ?",
+   "voice_r": "Un gamin, c'est un enfant !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏠",
+    "prompt": "Quel est le mot courant pour « baraque » ?",
+    "options": [
+     "Maison",
+     "Barque",
+     "Barrière",
+     "Baguette"
+    ],
+    "answer": 0
+   },
+   "short": "Maison",
+   "big": "A. MAISON",
+   "voice_q": "Quel est le mot courant pour « baraque » ?",
+   "voice_r": "Une baraque, c'est une maison !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
