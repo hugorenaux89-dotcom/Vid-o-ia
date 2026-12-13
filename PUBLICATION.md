@@ -595,3 +595,289 @@ Le Titanic transportait plus de 2 200 personnes. Ses canots de sauvetage pouvaie
 - Library of Congress — [Photocopy of hand-written account by Captain of R.M.S. CARPATHIA describing his response to the distress signal of the  — https://www.loc.gov/pictures/item/2001704336/
 - Library of Congress — [Photograph of front page of The world 16 April 1912 headlining the sinking of the Titanic] — https://www.loc.gov/pictures/item/96508534/
 - Library of Congress — [The Titanic sailing in ocean] — https://www.loc.gov/pictures/item/96503908/
+
+---
+
+## 021 — Dust Bowl : quand le ciel des États-Unis est devenu noir
+
+**Fichier :** 021_dust-bowl.mp4
+
+**Titre :** Dust Bowl : quand le ciel des États-Unis est devenu noir
+
+**Description :**
+
+Dans les années 1930, au cœur des États-Unis, des murs de poussière hauts de plusieurs centaines de mètres avalent des villes entières. En plein jour, il fait nuit. C'est le Dust Bowl. Abonne-toi pour la suite !
+
+#histoire #anecdote #culturegenerale #dust #apprendre
+
+**Crédits images :**
+
+- Library of Congress — Abandoned farm in the dust bowl area. Oklahoma — https://www.loc.gov/pictures/item/2017760347/
+- Library of Congress — Approaching dust storm in middle west — https://www.loc.gov/pictures/item/2013646367/
+- Library of Congress — Cimarron County, Oklahoma. April, 1936. Dust Bowl — https://www.loc.gov/pictures/item/2004674127/
+- Library of Congress — Dust bowl farmer driving tractor with young son, near Cland [i.e. Claud?], New Mexico.  "I left cotton growing east of W — https://www.loc.gov/pictures/item/2017770647/
+- Library of Congress — Dust bowl farmer raising fence to keep it from being buried under drifting sand. Cimarron County, Oklahoma — https://www.loc.gov/pictures/item/2017760334/
+- Library of Congress — Dust bowl refugee from Chickasaw, Oklahoma. Imperial Valley, California. "Black Sunday, 1934, that was the awfullest dus — https://www.loc.gov/pictures/item/2017769808/
+- Library of Congress — Dust storm approaching Springfield, Colo. — https://www.loc.gov/pictures/item/2013646368/
+- Library of Congress — Dust storm. Boise City, Oklahoma — https://www.loc.gov/pictures/item/2017760350/
+- Library of Congress — Farmer and sons walking in the face of a dust storm. Cimarron County, Oklahoma — https://www.loc.gov/pictures/item/2017760335/
+- Library of Congress — Liberal (vicinity), Kan. Soil blown by dust bowl winds piled up in large drifts on a farm — https://www.loc.gov/pictures/item/2012647036/
+- Library of Congress — Liberal, Kansas--Apr. 10, 1935--A dust storm approaching, ... one mile away — https://www.loc.gov/pictures/item/97504004/
+- Library of Congress — One of the pioneer women of the Oklahoma Panhandle dust bowl — https://www.loc.gov/pictures/item/2017760319/
+- Library of Congress — Son of farmer in dust bowl area. Cimarron County, Oklahoma — https://www.loc.gov/pictures/item/2017760330/
+- Library of Congress — [Street view, during dust storm, Scott City, Kansas] — https://www.loc.gov/pictures/item/95512706/
+- Library of Congress — [Two men hold on to their hats in field during dust storm, Topeka, Kansas] — https://www.loc.gov/pictures/item/95504243/
+
+---
+
+## 022 — Le pont de Brooklyn : une famille brisée pour le construire
+
+**Fichier :** 022_pont-de-brooklyn.mp4
+
+**Titre :** Le pont de Brooklyn : une famille brisée pour le construire
+
+**Description :**
+
+Le pont de Brooklyn a tué son architecte avant même le début du chantier. Il a paralysé son fils. Et c'est une femme qui l'a terminé, à une époque où presque aucune femme ne pouvait devenir ingénieure. Abonne-toi pour la suite !
+
+#histoire #anecdote #culturegenerale #pont #apprendre
+
+**Crédits images :**
+
+- Library of Congress — Brooklyn Bridge — https://www.loc.gov/pictures/item/2017648960/
+- Library of Congress — East River Bridge — https://www.loc.gov/pictures/item/93510895/
+- Library of Congress — East River Bridge — https://www.loc.gov/pictures/item/93510897/
+- Library of Congress — East River Bridge — https://www.loc.gov/pictures/item/93510898/
+- Library of Congress — Inside views of the East River Bridge caisson, Brooklyn, N.Y. — https://www.loc.gov/pictures/item/99472666/
+- Library of Congress — New York--completing a great work--lashing the stays of the Brooklyn Bridge — https://www.loc.gov/pictures/item/90715548/
+- Library of Congress — The East River Bridge--demolition of buildings for the New York approach — https://www.loc.gov/pictures/item/90715542/
+- Library of Congress — View of Lower Manhattan from the Manhattan Bridge, August 2012 — https://www.loc.gov/pictures/item/2016650973/
+- Library of Congress — View of Lower Manhattan from the Manhattan Bridge, May 2013 — https://www.loc.gov/pictures/item/2016650974/
+- Library of Congress — [Images of the construction of the Brooklyn Bridge (East River Bridge), New York City] — https://www.loc.gov/pictures/item/99471867/
+
+---
+
+## 023 — Le Colisée : ce que les films ne montrent pas
+
+**Fichier :** 023_colisee-secrets.mp4
+
+**Titre :** Le Colisée : ce que les films ne montrent pas
+
+**Description :**
+
+Le Colisée ne s'appelait pas le Colisée. Le pouce baissé des films n'a probablement jamais voulu dire « tuez-le ». Et ses murs sont troués comme du gruyère pour une raison étonnante. Abonne-toi pour la suite !
+
+#histoire #anecdote #culturegenerale #colisee #apprendre
+
+**Crédits images :**
+
+- Art Institute of Chicago (domaine public) — An Artist Seated in the Ruins of the Colosseum — Hubert Robert
+- Art Institute of Chicago (domaine public) — Colosseum, Rome, 2nd View — Rev. Calvert R. Jones
+- Art Institute of Chicago (domaine public) — Flavian ampitheater, called the Colosseum. 1. Arch of Constantine. 2. Palatine Hill, plate 12 from Some Views of Triumphal Arches and other Monuments — Giovanni Battista Piranesi
+- Art Institute of Chicago (domaine public) — Inside the Colosseum — Franz Ludwig Catel (German, 1778–1856)
+- Art Institute of Chicago (domaine public) — Interior view of the Colosseum, from Views of Rome — Giovanni Battista Piranesi
+- Art Institute of Chicago (domaine public) — Ruins of the Colosseum in Rome — Circle of Willem van Nieuwlandt, II
+- Art Institute of Chicago (domaine public) — View of Roman Colosseum and Arch of Titus, with Couple in Foreground — Attributed to Giuseppe Fini
+- Art Institute of Chicago (domaine public) — View of the Flavian Amphitheater, called the Colosseum, from Views of Rome — Giovanni Battista Piranesi
+- Library of Congress — Colosseum, Rome (Amphitheatre of Flavius) — https://www.loc.gov/pictures/item/97506527/
+- Library of Congress — The Colosseum, Rome, during Ulysses S. Grant's world tour — https://www.loc.gov/pictures/item/96524030/
+- Library of Congress — Underground dens of the Colosseum, Rome, Italy — https://www.loc.gov/pictures/item/2020683344/
+- Library of Congress — [Colosseum, Rome, Italy] — https://www.loc.gov/pictures/item/92501337/
+- Library of Congress — [Victorious gladiator standing on defeated gladiator with crowd giving thumbs down signal, at the Colosseum, Rome, Italy — https://www.loc.gov/pictures/item/98510496/
+
+---
+
+## 024 — Pétra : la ville taillée dans la roche, oubliée pendant des siècles
+
+**Fichier :** 024_petra-cite-perdue.mp4
+
+**Titre :** Pétra : la ville taillée dans la roche, oubliée pendant des siècles
+
+**Description :**
+
+Une ville entière sculptée dans une falaise rose. Elle a été oubliée par l'Occident pendant des siècles, et un explorateur a dû se déguiser pour la retrouver. Voici Pétra. Abonne-toi pour la suite !
+
+#histoire #anecdote #culturegenerale #petra #apprendre
+
+**Crédits images :**
+
+- Library of Congress — Excavated mansions of Petra, Petra, March 7, 1839 — https://www.loc.gov/pictures/item/2002698303/
+- Library of Congress — Petra (Wadi Musa). Es-Siyyagh Valley. Looking up the valley toward Petra — https://www.loc.gov/pictures/item/2019696428/
+- Library of Congress — Petra Der Sîk natürliche Felsspalte, etwa 2500 m lang, östlicher Zugang zur Stadt. — https://www.loc.gov/pictures/item/2014648755/
+- Library of Congress — Petra Fassade (ca. 25 m hoch) eines Felsentempels der Isis, etwa 130 n. Chr. (von den Arabern Chazne oder Ǧarre genannt) — https://www.loc.gov/pictures/item/2014648756/
+- Library of Congress — Petra in Transjordan. Mountains of Petra from Elji — https://www.loc.gov/pictures/item/2019691709/
+- Library of Congress — Petra, Mt. Hor and Akabah. Petra Mountain Ridge, Mount Seir. Gen. 14:5-6, 32:3 — https://www.loc.gov/pictures/item/2019705663/
+- Library of Congress — Petra, Mt. Hor and Akabah. Petra, highly colored veining in sandstone — https://www.loc.gov/pictures/item/2019705665/
+- Library of Congress — Petra. General view of mountains of Petra — https://www.loc.gov/pictures/item/2019698196/
+- Library of Congress — Petra. Panorama of mountains of Petra, in three sections — https://www.loc.gov/pictures/item/2019698091/
+- Library of Congress — Petra. Panorama of mountains of Petra, in three sections — https://www.loc.gov/pictures/item/2019698198/
+- Library of Congress — Trans-Jordan. Petra. The Wilderness west of Petra. (El Deir in the distance) — https://www.loc.gov/pictures/item/2019697205/
+
+---
+
+## 025 — Hindenburg : 34 secondes qui ont tué les dirigeables
+
+**Fichier :** 025_hindenburg-fin-dirigeables.mp4
+
+**Titre :** Hindenburg : 34 secondes qui ont tué les dirigeables
+
+**Description :**
+
+Le 6 mai 1937, le plus grand engin volant jamais construit prend feu au moment d'atterrir. En une trentaine de secondes, il n'en reste qu'un squelette de métal. Et avec lui, c'est toute une époque qui disparaît. Abonne-toi pour la suite !
+
+#histoire #anecdote #culturegenerale #hindenburg #apprendre
+
+**Crédits images :**
+
+- Library of Congress — Hindenburg disaster — https://www.loc.gov/pictures/item/2009632155/
+- Library of Congress — The Graf Zeppelin in the hangar at Lakehurst, N.J., after completing flight from Germany — https://www.loc.gov/pictures/item/2002721846/
+- Library of Congress — The two sisters [Airships] in their quarters: GRAF ZEPPELIN housed with LOS ANGELES in hangar at Lakehurst, [N.J.] — https://www.loc.gov/pictures/item/2002721428/
+- Library of Congress — U.S. Navy airships and the "Graf Zeppelin" at Naval Air Station, Lakehurst, New Jersey — https://www.loc.gov/pictures/item/2005689930/
+- Library of Congress — [Group next to airplane with package addressed to "Dr. Hugo Eckener, Graf-Zeppelin, Lakehurst, N.J.] — https://www.loc.gov/pictures/item/2016889067/
+- Library of Congress — [Lakehurst, N.J. GRAF ZEPPELIN flying over hangar; U.S. Army dirigible LOS ANGELES moored alongside] — https://www.loc.gov/pictures/item/2002721845/
+- Library of Congress — [The Hindenburg hits the ground in flames in Lakehurst, N.J.] — https://www.loc.gov/pictures/item/00653389/
+
+---
+
+## 026 — Les chutes du Niagara se sont déjà arrêtées
+
+**Fichier :** 026_niagara-histoires-folles.mp4
+
+**Titre :** Les chutes du Niagara se sont déjà arrêtées
+
+**Description :**
+
+Les chutes du Niagara se sont déjà arrêtées de couler. Des gens y ont traversé sur un fil, sont tombés dedans dans un tonneau, et ont même marché dessus en hiver. Abonne-toi pour la suite !
+
+#geographie #carte #monde #niagara #apprendre
+
+**Crédits images :**
+
+- Art Institute of Chicago (domaine public) — Distant View of Niagara Falls — Thomas Cole (American, born England, 1801–1848)
+- Art Institute of Chicago (domaine public) — Niagara Falls in Winter — Jasper Francis Cropsey
+- Art Institute of Chicago (domaine public) — Untitled (Couple Standing next to Niagara Falls) — Unknown maker
+- Art Institute of Chicago (domaine public) — Untitled (Group at Niagara falls) — Artist unknown
+- Art Institute of Chicago (domaine public) — Untitled (Man at Niagara Falls) — Rockwood
+- Art Institute of Chicago (domaine public) — Untitled (Niagara Falls) — Platt D. Babbitt
+- Art Institute of Chicago (domaine public) — Untitled (Niagara Falls) — Unknown maker
+- Library of Congress — Ice mountain, Niagara Falls, N.Y. U.S.A. — https://www.loc.gov/pictures/item/96509496/
+- Library of Congress — New York State views — https://www.loc.gov/pictures/item/88706016/
+- Library of Congress — Niagara in winter — https://www.loc.gov/pictures/item/2017657235/
+- Library of Congress — Niagara, Florida and other American scenery / — https://www.loc.gov/pictures/item/2005688286/
+- Library of Congress — Niagara, great ice bridge & American Falls — https://www.loc.gov/pictures/item/2017657254/
+- Library of Congress — The coming man's presidential career, a la Blondin [Cartoon of Lincoln dressed as the famous tight-rope walker Blondin,  — https://www.loc.gov/pictures/item/99614253/
+- Library of Congress — [Stereographs of Niagara Falls] — https://www.loc.gov/pictures/item/2017657308/
+
+---
+
+## 027 — Ellis Island : l'examen de 6 secondes qui décidait de ta vie
+
+**Fichier :** 027_ellis-island.mp4
+
+**Titre :** Ellis Island : l'examen de 6 secondes qui décidait de ta vie
+
+**Description :**
+
+Imagine : après des semaines de bateau, un médecin t'observe pendant quelques secondes, puis trace une lettre à la craie sur ton manteau. Cette lettre peut te renvoyer chez toi. Bienvenue à Ellis Island. Abonne-toi pour la suite !
+
+#histoire #anecdote #culturegenerale #ellis #apprendre
+
+**Crédits images :**
+
+- Library of Congress — Boat unloading immigrants at Ellis Island, New York Harbor — https://www.loc.gov/pictures/item/2008675318/
+- Library of Congress — Detained immigrants on Ellis Island, New York harbor — https://www.loc.gov/pictures/item/93502986/
+- Library of Congress — Dining Hall, Ellis Island - immigrants awaiting admission to America, New York — https://www.loc.gov/pictures/item/2022637421/
+- Library of Congress — Ellis Island, N.Y. - immigrants from "Princess Irene" — https://www.loc.gov/pictures/item/2001704429/
+- Library of Congress — Immigrants - Ellis Island — https://www.loc.gov/pictures/item/2001704437/
+- Library of Congress — Immigrants at Ellis Island — https://www.loc.gov/pictures/item/97501640/
+- Library of Congress — Immigrants just arrived from foreign countries - Immigrant Building, Ellis Island, New York Harbor — https://www.loc.gov/pictures/item/97501095/
+- Library of Congress — Immigrants just arrived, awaiting examination, Ellis Island, New York harbor — https://www.loc.gov/pictures/item/2017660810/
+- Library of Congress — Immigrants, Ellis Island — https://www.loc.gov/pictures/item/2012646353/
+- Library of Congress — U.S. inspectors examining eyes of immigrants, Ellis Island, New York Harbor — https://www.loc.gov/pictures/item/97501532/
+- Library of Congress — [Italian immigrant family at Ellis Island] — https://www.loc.gov/pictures/item/97501656/
+- Library of Congress — [New York, N.Y., immigrants' landing, Ellis Island] — https://www.loc.gov/pictures/item/2016796928/
+- Library of Congress — [Physicians examining a group of Jewish immigrants] — https://www.loc.gov/pictures/item/2012646350/
+
+---
+
+## 028 — Le Grand Canyon : 2 milliards d'années sous tes pieds
+
+**Fichier :** 028_grand-canyon.mp4
+
+**Titre :** Le Grand Canyon : 2 milliards d'années sous tes pieds
+
+**Description :**
+
+Une fissure si grande qu'on la voit depuis l'espace. Le Grand Canyon, c'est presque 2 milliards d'années d'histoire de la Terre, empilées comme les pages d'un livre. Abonne-toi pour la suite !
+
+#geographie #carte #monde #grand #apprendre
+
+**Crédits images :**
+
+- Library of Congress — "A tangled skein of Mountain Ranges" - up Grand Cañon of Arizona from Moran's Cove — https://www.loc.gov/pictures/item/2006686141/
+- Library of Congress — In the Canyon's depths, looking up to Zoroaster Tower from the Colorado's brink, Grand Canyon of Arizona — https://www.loc.gov/pictures/item/2006686142/
+- Library of Congress — On Granger Point, Grand Canyon, Arizona — https://www.loc.gov/pictures/item/90709759/
+- Library of Congress — Overlooking the Grand Canyon of the Colorado, Arizona, U.S.A. — https://www.loc.gov/pictures/item/00651052/
+- Library of Congress — Venturing a little too near the yawning chasm, Grand Canyon, Arizona, U.S.A. — https://www.loc.gov/pictures/item/90709757/
+- NASA — A Spacebird-eye View of the Grand Canyon from NASA Terra Spacecraft (PIA14897)
+- NASA — Grand Canyon Similar to Mount Sharp (PIA16098)
+- NASA — Grand Canyon, Arizona as seen from STS-66 (sts066-90-083)
+- NASA — Lake Powell, Colorado River, Utah and Grand Canyon, Arizona (SL2-04-018)
+- NASA — NASA Satellite Reveals Grandeur of Arizona Grand Canyon (PIA14896)
+- NASA — The Grand Canyon in Arizona pictured from the International Space Station (iss074e0208848)
+
+---
+
+## 029 — Chicago 1871 : la vache accusée à tort
+
+**Fichier :** 029_incendie-chicago-1871.mp4
+
+**Titre :** Chicago 1871 : la vache accusée à tort
+
+**Description :**
+
+En 1871, Chicago brûle pendant deux jours. Pendant plus d'un siècle, on a accusé une vache d'avoir tout déclenché. Sauf que cette histoire… a été inventée par un journaliste. Abonne-toi pour la suite !
+
+#histoire #anecdote #culturegenerale #incendie #apprendre
+
+**Crédits images :**
+
+- Library of Congress — Court House after the Chicago fire of Oct. 1871 — https://www.loc.gov/pictures/item/2024665945/
+- Library of Congress — Destruction of Chicago by fire, Oct. 1871 — https://www.loc.gov/pictures/item/2003662862/
+- Library of Congress — Origin of the Chicago fire, Oct. 9th, 1871 — https://www.loc.gov/pictures/item/2023640474/
+- Library of Congress — The Chicago fire of October 1871 — https://www.loc.gov/pictures/item/2004678818/
+- Library of Congress — [Ruins of court house after Chicago fire of 1871] — https://www.loc.gov/pictures/item/2022886701/
+- Library of Congress — [The Chicago Fire, 1871. Plate no. 1] — https://www.loc.gov/pictures/item/2016647673/
+- Library of Congress — [The Chicago Fire, 1871. Plate no. 2] — https://www.loc.gov/pictures/item/2016647669/
+- Library of Congress — [The Chicago Fire, 1871. Plate no. 3] — https://www.loc.gov/pictures/item/2016647671/
+- Library of Congress — [The Chicago Fire, 1871. Plate no. 4] — https://www.loc.gov/pictures/item/2016647672/
+- Library of Congress — [The Chicago Fire, 1871. Plate no. 5] — https://www.loc.gov/pictures/item/2016647676/
+- Library of Congress — [The Chicago Fire, 1871. Plate no. 6] — https://www.loc.gov/pictures/item/2016647675/
+- Library of Congress — [The Chicago Fire, 1871. Plate no. 7] — https://www.loc.gov/pictures/item/2016647670/
+- Library of Congress — [The Chicago Fire, 1871. Plate no. 8] — https://www.loc.gov/pictures/item/2016647674/
+
+---
+
+## 030 — Le mont Rushmore : les secrets des visages géants
+
+**Fichier :** 030_mont-rushmore.mp4
+
+**Titre :** Le mont Rushmore : les secrets des visages géants
+
+**Description :**
+
+Quatre présidents américains sculptés dans une montagne. Mais il devait y avoir des corps jusqu'à la taille, un des visages a été dynamité puis refait ailleurs, et une salle secrète se cache derrière les têtes. Abonne-toi pour la suite !
+
+#histoire #anecdote #culturegenerale #mont #apprendre
+
+**Crédits images :**
+
+- Library of Congress — Aerial view of Mount Rushmore, South Dakota — https://www.loc.gov/pictures/item/2010630615/
+- Library of Congress — Aerial view of Mount Rushmore, South Dakota — https://www.loc.gov/pictures/item/2010630616/
+- Library of Congress — Aerial view of Mount Rushmore, South Dakota — https://www.loc.gov/pictures/item/2010630617/
+- Library of Congress — Aerial view of Mount Rushmore, South Dakota — https://www.loc.gov/pictures/item/2010630620/
+- Library of Congress — Aerial view, Mount Rushmore, near Keystone, South Dakota — https://www.loc.gov/pictures/item/2010630783/
+- Library of Congress — Gutzon Borglum and supt. inspecting work on face [nose] of Washington, Mt. Rushmore, S.D. — https://www.loc.gov/pictures/item/2005688919/
+- Library of Congress — Mount Rushmore, South Dakota — https://www.loc.gov/pictures/item/2011632454/
+- Library of Congress — [Closeup of workmen carving the head of Abraham Lincoln on the granite face of Mount Rushmore] — https://www.loc.gov/pictures/item/2001695484/
+- Library of Congress — [Sculpted face of Abraham Lincoln and construction equipment on Mount Rushmore, South Dakota] — https://www.loc.gov/pictures/item/90714813/
