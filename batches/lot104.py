@@ -12,7 +12,7 @@ qcm("mots_familiers_qcm", "LANGAGE", "🗣️", ["🗣️", "📖", "😎", "�
     ("👞", "Quel est le mot courant pour « godasses » ?", ["Chaussures", "Chaussettes", "Gants", "Bonnets"], 0, "Chaussures", "Les godasses, ce sont les chaussures !", ""),
     ("📚", "Quel est le mot courant pour « bouquin » ?", ["Livre", "Bouquet", "Bonbon", "Cahier"], 0, "Livre", "Un bouquin, c'est un livre !", ""),
     ("👦", "Quel est le mot courant pour « frangin » ?", ["Frère", "Cousin", "Voisin", "Copain"], 0, "Frère", "Un frangin, c'est un frère !", ""),
-    ("🍽️", "Quel est le mot courant pour « bouffer » ?", ["Manger", "Souffler", "Bouger", "Boire"], 0, "Manger", "Bouffer, c'est manger !", ""),
+    ("🍽️", "Quel est le mot courant pour « bouffer » ?", ["Manger", "Souffler", "Bouger", "Boire"], 0, "Manger", "Quand on bouffe, on mange !", ""),
     ("😴", "Quel est le mot courant pour « roupiller » ?", ["Dormir", "Rouler", "Courir", "Ronfler"], 0, "Dormir", "Roupiller, c'est dormir !", ""),
     ("🧒", "Quel est le mot courant pour « gamin » ?", ["Enfant", "Gâteau", "Gardien", "Grand-père"], 0, "Enfant", "Un gamin, c'est un enfant !", ""),
     ("🏠", "Quel est le mot courant pour « baraque » ?", ["Maison", "Barque", "Barrière", "Baguette"], 0, "Maison", "Une baraque, c'est une maison !", ""),
