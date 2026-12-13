@@ -6,7 +6,7 @@ qcm("animaux_caches_qcm", "ANIMAUX CACHÉS", "🔍", ["🔍", "🐱", "🐺", "�
     ("🤭", "Quel animal se cache dans le mot « chatouille » ?", ["Le chat", "Le chien", "Le loup", "Le rat"], 0, "Chat", "Le chat ! Chat-ouille !", ""),
     ("🔍", "Quel animal se cache dans le mot « loupe » ?", ["Le loup", "Le pou", "Le lion", "L'ours"], 0, "Loup", "Le loup ! Loup-e !", ""),
     ("🏃", "Quel animal se cache dans le mot « rattraper » ?", ["Le rat", "Le chat", "Le cerf", "Le coq"], 0, "Rat", "Le rat ! Rat-traper !", ""),
-    ("🤪", "Quel animal se cache dans le mot « ânerie » ?", ["L'âne", "Le lapin", "Le canard", "Le cheval"], 0, "Âne", "L'âne ! Âne-rie !", ""),
+    ("🤪", "Quel animal se cache dans le mot « ânerie » ?", ["L'âne", "Le lapin", "Le canard", "Le cheval"], 0, "Âne", "C'est l'âne, caché dans ânerie !", ""),
     ("🌿", "Quel animal se cache dans le mot « chiendent » ?", ["Le chien", "Le chat", "Le loup", "Le phoque"], 0, "Chien", "Le chien ! Chien-dent !", ""),
     ("👍", "Quel animal se cache dans le mot « pouce » ?", ["Le pou", "Le lion", "Le coq", "Le hibou"], 0, "Pou", "Le pou ! Pou-ce !", ""),
     ("➰", "Quel animal se cache dans le mot « boucle » ?", ["Le bouc", "Le loup", "Le bœuf", "Le daim"], 0, "Bouc", "Le bouc ! Bouc-le !", ""),
