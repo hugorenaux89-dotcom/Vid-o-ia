@@ -1,0 +1,221 @@
+{
+ "title": "FAMILLES DE MOTS",
+ "logo": "🌳",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌳",
+   "🔤",
+   "📖",
+   "✏️",
+   "👨‍👩‍👧"
+  ]
+ },
+ "accroche_screen": "LES FAMILLES\nDE MOTS !",
+ "accroche_voice": "Dix questions sur les familles de mots. Cherche le bon cousin !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌍",
+    "prompt": "Quel mot vient de la même famille que « terre » ?",
+    "options": [
+     "Terrain",
+     "Tarte",
+     "Terreur",
+     "Tirer"
+    ],
+    "answer": 0
+   },
+   "short": "Terrain",
+   "big": "A. TERRAIN",
+   "voice_q": "Quel mot vient de la même famille que « terre » ?",
+   "voice_r": "C'est terrain ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Quel mot vient de la même famille que « mer » ?",
+    "options": [
+     "Marin",
+     "Mère",
+     "Merci",
+     "Mercredi"
+    ],
+    "answer": 0
+   },
+   "short": "Marin",
+   "big": "A. MARIN",
+   "voice_q": "Quel mot vient de la même famille que « mer » ?",
+   "voice_r": "C'est marin !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦷",
+    "prompt": "Quel mot vient de la même famille que « dent » ?",
+    "options": [
+     "Dentiste",
+     "Dentelle",
+     "Danser",
+     "Dedans"
+    ],
+    "answer": 0
+   },
+   "short": "Dentiste",
+   "big": "A. DENTISTE",
+   "voice_q": "Quel mot vient de la même famille que « dent » ?",
+   "voice_r": "C'est dentiste ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌸",
+    "prompt": "Quel mot vient de la même famille que « fleur » ?",
+    "options": [
+     "Fleuriste",
+     "Fleuve",
+     "Flûte",
+     "Flamme"
+    ],
+    "answer": 0
+   },
+   "short": "Fleuriste",
+   "big": "A. FLEURISTE",
+   "voice_q": "Quel mot vient de la même famille que « fleur » ?",
+   "voice_r": "C'est fleuriste !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍞",
+    "prompt": "Quel mot vient de la même famille que « pain » ?",
+    "options": [
+     "Panier",
+     "Panneau",
+     "Panique",
+     "Pantalon"
+    ],
+    "answer": 0
+   },
+   "short": "Panier",
+   "big": "A. PANIER",
+   "voice_q": "Quel mot vient de la même famille que « pain » ?",
+   "voice_r": "C'est panier, autrefois pour le pain !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌙",
+    "prompt": "Quel mot vient de la même famille que « lune » ?",
+    "options": [
+     "Lunaire",
+     "Lunettes",
+     "Lundi",
+     "Lutin"
+    ],
+    "answer": 0
+   },
+   "short": "Lunaire",
+   "big": "A. LUNAIRE",
+   "voice_q": "Quel mot vient de la même famille que « lune » ?",
+   "voice_r": "C'est lunaire ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💧",
+    "prompt": "Quel mot vient de la même famille que « eau » ?",
+    "options": [
+     "Aquatique",
+     "Eaux-fortes",
+     "Oiseau",
+     "Bateau"
+    ],
+    "answer": 0
+   },
+   "short": "Aquatique",
+   "big": "A. AQUATIQUE",
+   "voice_q": "Quel mot vient de la même famille que « eau » ?",
+   "voice_r": "C'est aquatique, du latin aqua !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎵",
+    "prompt": "Quel mot vient de la même famille que « chant » ?",
+    "options": [
+     "Chanteur",
+     "Chandail",
+     "Champ",
+     "Chantier"
+    ],
+    "answer": 0
+   },
+   "short": "Chanteur",
+   "big": "A. CHANTEUR",
+   "voice_q": "Quel mot vient de la même famille que « chant » ?",
+   "voice_r": "C'est chanteur !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐟",
+    "prompt": "Quel mot vient de la même famille que « poisson » ?",
+    "options": [
+     "Poissonnerie",
+     "Poison",
+     "Poisseux",
+     "Poinçon"
+    ],
+    "answer": 0
+   },
+   "short": "Poissonnerie",
+   "big": "A. POISSONNERIE",
+   "voice_q": "Quel mot vient de la même famille que « poisson » ?",
+   "voice_r": "C'est poissonnerie !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⏰",
+    "prompt": "Quel mot vient de la même famille que « jour » ?",
+    "options": [
+     "Journal",
+     "Jouet",
+     "Joueur",
+     "Jour férié"
+    ],
+    "answer": 0
+   },
+   "short": "Journal",
+   "big": "A. JOURNAL",
+   "voice_q": "Quel mot vient de la même famille que « jour » ?",
+   "voice_r": "C'est journal, les nouvelles du jour !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -1,0 +1,137 @@
+{
+ "title": "VERBES",
+ "logo": "🏃",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏃",
+   "💃",
+   "🎤",
+   "😴",
+   "👏"
+  ]
+ },
+ "accroche_screen": "10 VERBES\nEN ÉMOJIS !",
+ "accroche_voice": "Dix verbes d'action cachés dans les émojis. À toi de jouer !",
+ "default_qtext": "QUOI ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🤧💨"
+   },
+   "short": "Éternuer",
+   "big": "ÉTERNUER",
+   "voice_r": "C'est éternuer ! À tes souhaits !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥱😮"
+   },
+   "short": "Bâiller",
+   "big": "BÂILLER",
+   "voice_r": "C'est bâiller !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "👏👏🎉"
+   },
+   "short": "Applaudir",
+   "big": "APPLAUDIR",
+   "voice_r": "C'est applaudir ! Bien joué !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "😴💤🐗"
+   },
+   "short": "Ronfler",
+   "big": "RONFLER",
+   "voice_r": "C'est ronfler, très fort !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🤫👂🗣️"
+   },
+   "short": "Chuchoter",
+   "big": "CHUCHOTER",
+   "voice_r": "C'est chuchoter, tout bas !",
+   "voice_q": "Facile ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "😢💧"
+   },
+   "short": "Pleurer",
+   "big": "PLEURER",
+   "voice_r": "C'est pleurer ! Bravo !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💃🎶🕺"
+   },
+   "short": "Danser",
+   "big": "DANSER",
+   "voice_r": "C'est danser !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎤🎵😃"
+   },
+   "short": "Chanter",
+   "big": "CHANTER",
+   "voice_r": "C'est chanter !",
+   "voice_q": "Et maintenant ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧗⬆️🌳"
+   },
+   "short": "Grimper",
+   "big": "GRIMPER",
+   "voice_r": "C'est grimper !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "😴💭🦄"
+   },
+   "short": "Rêver",
+   "big": "RÊVER",
+   "voice_r": "C'est rêver !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

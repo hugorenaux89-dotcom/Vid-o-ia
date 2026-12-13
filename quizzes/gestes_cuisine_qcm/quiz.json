@@ -1,0 +1,221 @@
+{
+ "title": "EN CUISINE",
+ "logo": "👩‍🍳",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "👩‍🍳",
+   "🥕",
+   "🍳",
+   "🧈",
+   "🥄"
+  ]
+ },
+ "accroche_screen": "LES GESTES\nDE CUISINE !",
+ "accroche_voice": "Dix gestes de cuisine, à toi de les reconnaître. Tablier sur le dos !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥕",
+    "prompt": "Que fait-on quand on enlève la peau d'une carotte ?",
+    "options": [
+     "On l'épluche",
+     "On la râpe",
+     "On la fouette",
+     "On la pétrit"
+    ],
+    "answer": 0
+   },
+   "short": "Éplucher",
+   "big": "A. ON L'ÉPLUCHE",
+   "voice_q": "Que fait-on quand on enlève la peau d'une carotte ?",
+   "voice_r": "On l'épluche ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍞",
+    "prompt": "Comment appelle-t-on le geste de travailler la pâte à pain avec les mains ?",
+    "options": [
+     "Pétrir",
+     "Fouetter",
+     "Tamiser",
+     "Égoutter"
+    ],
+    "answer": 0
+   },
+   "short": "Pétrir",
+   "big": "A. PÉTRIR",
+   "voice_q": "Comment appelle-t-on le geste de travailler la pâte à pain avec les mains ?",
+   "voice_r": "On pétrit la pâte !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧀",
+    "prompt": "Quel geste transforme le fromage en petits filaments ?",
+    "options": [
+     "Râper",
+     "Bouillir",
+     "Pétrir",
+     "Égoutter"
+    ],
+    "answer": 0
+   },
+   "short": "Râper",
+   "big": "A. RÂPER",
+   "voice_q": "Quel geste transforme le fromage en petits filaments ?",
+   "voice_r": "On le râpe ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍝",
+    "prompt": "Que fait-on aux pâtes cuites pour enlever l'eau ?",
+    "options": [
+     "On les égoutte",
+     "On les pétrit",
+     "On les râpe",
+     "On les épluche"
+    ],
+    "answer": 0
+   },
+   "short": "Égoutter",
+   "big": "A. ON LES ÉGOUTTE",
+   "voice_q": "Que fait-on aux pâtes cuites pour enlever l'eau ?",
+   "voice_r": "On les égoutte !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍋",
+    "prompt": "Que fait-on à un citron pour récupérer son jus ?",
+    "options": [
+     "On le presse",
+     "On le râpe",
+     "On le pétrit",
+     "On l'égoutte"
+    ],
+    "answer": 0
+   },
+   "short": "Presser",
+   "big": "A. ON LE PRESSE",
+   "voice_q": "Que fait-on à un citron pour récupérer son jus ?",
+   "voice_r": "On le presse !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌾",
+    "prompt": "Pourquoi tamise-t-on la farine ?",
+    "options": [
+     "Pour enlever les grumeaux",
+     "Pour la colorer",
+     "Pour la saler",
+     "Pour la chauffer"
+    ],
+    "answer": 0
+   },
+   "short": "Enlever les",
+   "big": "A. POUR ENLEVER LES GRUMEAUX",
+   "voice_q": "Pourquoi tamise-t-on la farine ?",
+   "voice_r": "Pour enlever les grumeaux ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧈",
+    "prompt": "Que fait-on au beurre pour qu'il devienne liquide ?",
+    "options": [
+     "On le fait fondre",
+     "On le râpe",
+     "On le pétrit",
+     "On le tamise"
+    ],
+    "answer": 0
+   },
+   "short": "Le faire",
+   "big": "A. ON LE FAIT FONDRE",
+   "voice_q": "Que fait-on au beurre pour qu'il devienne liquide ?",
+   "voice_r": "On le fait fondre !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧅",
+    "prompt": "Que veut dire « faire revenir » des oignons ?",
+    "options": [
+     "Les dorer à la poêle",
+     "Les rapporter au magasin",
+     "Les congeler",
+     "Les laver"
+    ],
+    "answer": 0
+   },
+   "short": "Les dorer",
+   "big": "A. LES DORER À LA POÊLE",
+   "voice_q": "Que veut dire « faire revenir » des oignons ?",
+   "voice_r": "Les faire dorer à la poêle !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥗",
+    "prompt": "Quelle expression veut dire mélanger la salade avec sa sauce ?",
+    "options": [
+     "La fatiguer",
+     "La réveiller",
+     "La coucher",
+     "La gronder"
+    ],
+    "answer": 0
+   },
+   "short": "La fatiguer",
+   "big": "A. LA FATIGUER",
+   "voice_q": "Quelle expression veut dire mélanger la salade avec sa sauce ?",
+   "voice_r": "On dit fatiguer la salade !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍰",
+    "prompt": "Comment vérifier qu'un gâteau est cuit ?",
+    "options": [
+     "On plante un couteau",
+     "On le secoue",
+     "On le pèse",
+     "On l'écoute"
+    ],
+    "answer": 0
+   },
+   "short": "Planter un",
+   "big": "A. ON PLANTE UN COUTEAU",
+   "voice_q": "Comment vérifier qu'un gâteau est cuit ?",
+   "voice_r": "On plante la lame d'un couteau !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

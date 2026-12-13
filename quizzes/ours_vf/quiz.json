@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐻",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐻",
+   "🐻‍❄️",
+   "🍯",
+   "🌲",
+   "🐾"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES OURS !",
+ "accroche_voice": "Vrai ou faux, spécial ours. Attention aux griffes !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐻‍❄️",
+    "text": "Sous ses poils, l'ours polaire a la peau noire.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Sous ses poils, l'ours polaire a la peau noire.",
+   "voice_r": "Vrai ! Sa peau noire capte la chaleur du soleil !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "❄️",
+    "text": "Les poils de l'ours polaire sont blancs comme la neige.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les poils de l'ours polaire sont blancs comme la neige.",
+   "voice_r": "Faux ! Ils sont transparents et reflètent la lumière !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👃",
+    "text": "L'ours brun peut sentir la nourriture à des kilomètres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'ours brun peut sentir la nourriture à des kilomètres.",
+   "voice_r": "Vrai ! Son odorat est incroyable !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏠",
+    "text": "Les oursons naissent en plein hiver, dans la tanière.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les oursons naissent en plein hiver, dans la tanière.",
+   "voice_r": "Vrai ! Bien au chaud contre leur maman !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⚖️",
+    "text": "À la naissance, un ourson brun pèse plus lourd qu'un chat.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "À la naissance, un ourson brun pèse plus lourd qu'un chat.",
+   "voice_r": "Faux ! Il pèse moins d'un demi-kilo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌲",
+    "text": "Les ours sont incapables de grimper aux arbres.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les ours sont incapables de grimper aux arbres.",
+   "voice_r": "Faux ! Beaucoup d'ours grimpent très bien !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏊",
+    "text": "L'ours polaire est un excellent nageur.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'ours polaire est un excellent nageur.",
+   "voice_r": "Vrai ! Il peut nager pendant des heures !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥩",
+    "text": "Les ours mangent seulement de la viande.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les ours mangent seulement de la viande.",
+   "voice_r": "Faux ! Ils mangent aussi des baies et des racines !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🕶️",
+    "text": "L'ours à lunettes vit en Amérique du Sud.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'ours à lunettes vit en Amérique du Sud.",
+   "voice_r": "Vrai ! Dans les montagnes des Andes !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧍",
+    "text": "Un ours peut se tenir debout sur ses pattes arrière.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un ours peut se tenir debout sur ses pattes arrière.",
+   "voice_r": "Vrai ! Pour mieux voir et mieux sentir !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
