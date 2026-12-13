@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐅",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐅",
+   "🌿",
+   "🇮🇳",
+   "🐾",
+   "🌊"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES TIGRES !",
+ "accroche_voice": "Vrai ou faux, spécial tigres. Attention, il rôde !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦓",
+    "text": "Chaque tigre a des rayures uniques.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Chaque tigre a des rayures uniques.",
+   "voice_r": "Vrai ! Comme nos empreintes digitales !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌊",
+    "text": "Les tigres adorent nager.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les tigres adorent nager.",
+   "voice_r": "Vrai ! Ils peuvent traverser des rivières !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐅",
+    "text": "Le tigre est le plus grand des félins.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le tigre est le plus grand des félins.",
+   "voice_r": "Vrai ! Plus grand que le lion !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦁",
+    "text": "Les tigres vivent en grands groupes comme les lions.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les tigres vivent en grands groupes comme les lions.",
+   "voice_r": "Faux ! Ils vivent surtout seuls !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧡",
+    "text": "Même la peau du tigre est rayée.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Même la peau du tigre est rayée.",
+   "voice_r": "Vrai ! Les rayures sont aussi sur sa peau !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "On trouve des tigres sauvages en Afrique.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "On trouve des tigres sauvages en Afrique.",
+   "voice_r": "Faux ! Ils vivent seulement en Asie !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐾",
+    "text": "Les tigres chassent surtout la nuit.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les tigres chassent surtout la nuit.",
+   "voice_r": "Vrai ! Ce sont des chasseurs nocturnes !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇳",
+    "text": "Le tigre est l'animal national de l'Inde.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le tigre est l'animal national de l'Inde.",
+   "voice_r": "Vrai ! Le tigre du Bengale !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😺",
+    "text": "Le tigre peut ronronner comme un chat.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le tigre peut ronronner comme un chat.",
+   "voice_r": "Faux ! Il ne ronronne pas, mais il rugit !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👶",
+    "text": "Les bébés tigres naissent aveugles.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les bébés tigres naissent aveugles.",
+   "voice_r": "Vrai ! Ils ouvrent les yeux après une ou deux semaines !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "INVENTIONS",
+ "logo": "💡",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "💡",
+   "🖊️",
+   "📝",
+   "🔥",
+   "🧷"
+  ]
+ },
+ "accroche_screen": "D'OÙ VIENT\nCET OBJET ?",
+ "accroche_voice": "Dix histoires d'objets du quotidien. Tu vas être surpris !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌿",
+    "prompt": "Quelle plante a inspiré l'invention du Velcro ?",
+    "options": [
+     "La bardane",
+     "La rose",
+     "Le cactus",
+     "Le lierre"
+    ],
+    "answer": 0
+   },
+   "short": "Bardane",
+   "big": "A. LA BARDANE",
+   "voice_q": "Quelle plante a inspiré l'invention du Velcro ?",
+   "voice_r": "La bardane, qui s'accroche aux poils !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📝",
+    "prompt": "Le post-it est né d'une colle…",
+    "options": [
+     "Ratée, qui collait mal",
+     "Super forte",
+     "Comestible",
+     "Magnétique"
+    ],
+    "answer": 0
+   },
+   "short": "Ratée",
+   "big": "A. RATÉE, QUI COLLAIT MAL",
+   "voice_q": "Le post-it est né d'une colle…",
+   "voice_r": "D'une colle ratée qui collait mal !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🖊️",
+    "prompt": "De quel pays venait l'inventeur du stylo à bille, László Biro ?",
+    "options": [
+     "La Hongrie",
+     "La France",
+     "Les États-Unis",
+     "Le Japon"
+    ],
+    "answer": 0
+   },
+   "short": "Hongrie",
+   "big": "A. LA HONGRIE",
+   "voice_q": "De quel pays venait l'inventeur du stylo à bille, László Biro ?",
+   "voice_r": "De Hongrie ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧷",
+    "prompt": "Quel petit objet a été inventé pour tenir les vêtements sans se piquer ?",
+    "options": [
+     "L'épingle à nourrice",
+     "Le trombone",
+     "La punaise",
+     "L'aiguille"
+    ],
+    "answer": 0
+   },
+   "short": "Épingle à",
+   "big": "A. L'ÉPINGLE À NOURRICE",
+   "voice_q": "Quel petit objet a été inventé pour tenir les vêtements sans se piquer ?",
+   "voice_r": "L'épingle à nourrice !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔥",
+    "prompt": "Que fallait-il frotter pour allumer les premières allumettes ?",
+    "options": [
+     "Une surface rugueuse",
+     "De l'eau",
+     "Un aimant",
+     "De la glace"
+    ],
+    "answer": 0
+   },
+   "short": "Surface",
+   "big": "A. UNE SURFACE RUGUEUSE",
+   "voice_q": "Que fallait-il frotter pour allumer les premières allumettes ?",
+   "voice_r": "Une surface rugueuse !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥫",
+    "prompt": "Quel objet a été inventé avant l'ouvre-boîte ?",
+    "options": [
+     "La boîte de conserve",
+     "Le frigo",
+     "Le micro-ondes",
+     "Le grille-pain"
+    ],
+    "answer": 0
+   },
+   "short": "Boîte de",
+   "big": "A. LA BOÎTE DE CONSERVE",
+   "voice_q": "Quel objet a été inventé avant l'ouvre-boîte ?",
+   "voice_r": "La boîte de conserve, des dizaines d'années avant !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🫧",
+    "prompt": "Comment est né le papier bulle au départ ?",
+    "options": [
+     "Comme un papier peint raté",
+     "Comme un jouet",
+     "Comme un emballage",
+     "Comme un vêtement"
+    ],
+    "answer": 0
+   },
+   "short": "Papier peint",
+   "big": "A. COMME UN PAPIER PEINT RATÉ",
+   "voice_q": "Comment est né le papier bulle au départ ?",
+   "voice_r": "Comme un papier peint raté !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍦",
+    "prompt": "Selon l'histoire, comment est né le cornet de glace ?",
+    "options": [
+     "Avec une gaufre roulée",
+     "Avec du pain",
+     "Avec du papier",
+     "Avec une feuille"
+    ],
+    "answer": 0
+   },
+   "short": "Gaufre roulée",
+   "big": "A. AVEC UNE GAUFRE ROULÉE",
+   "voice_q": "Selon l'histoire, comment est né le cornet de glace ?",
+   "voice_r": "Avec une gaufre roulée !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧽",
+    "prompt": "En quoi étaient faites les premières éponges ?",
+    "options": [
+     "En animal marin",
+     "En plastique",
+     "En papier",
+     "En coton"
+    ],
+    "answer": 0
+   },
+   "short": "Animal marin",
+   "big": "A. EN ANIMAL MARIN",
+   "voice_q": "En quoi étaient faites les premières éponges ?",
+   "voice_r": "Les éponges sont des animaux marins !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥤",
+    "prompt": "En quoi étaient faites les premières pailles ?",
+    "options": [
+     "En tige de plante",
+     "En plastique",
+     "En métal",
+     "En verre"
+    ],
+    "answer": 0
+   },
+   "short": "Tige de plante",
+   "big": "A. EN TIGE DE PLANTE",
+   "voice_q": "En quoi étaient faites les premières pailles ?",
+   "voice_r": "En tige de plante, comme le seigle !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

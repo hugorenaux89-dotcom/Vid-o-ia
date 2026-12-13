@@ -1,0 +1,221 @@
+{
+ "title": "MÉTIERS",
+ "logo": "🧑‍🔧",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧑‍🔧",
+   "👃",
+   "🦅",
+   "🧗",
+   "🔥"
+  ]
+ },
+ "accroche_screen": "QUEL\nMÉTIER ?",
+ "accroche_voice": "Dix métiers étonnants, à toi de les reconnaître. Tu connais celui-là ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👃",
+    "prompt": "Comment appelle-t-on l'expert qui invente des parfums ?",
+    "options": [
+     "Un nez",
+     "Un œil",
+     "Une oreille",
+     "Une langue"
+    ],
+    "answer": 0
+   },
+   "short": "Un nez",
+   "big": "A. UN NEZ",
+   "voice_q": "Comment appelle-t-on l'expert qui invente des parfums ?",
+   "voice_r": "On l'appelle un nez ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧗",
+    "prompt": "Quel ouvrier travaille suspendu à des cordes sur les façades ?",
+    "options": [
+     "Le cordiste",
+     "Le grimpeur",
+     "Le couvreur",
+     "Le grutier"
+    ],
+    "answer": 0
+   },
+   "short": "Cordiste",
+   "big": "A. LE CORDISTE",
+   "voice_q": "Quel ouvrier travaille suspendu à des cordes sur les façades ?",
+   "voice_r": "C'est le cordiste !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔥",
+    "prompt": "Quel artisan façonne le verre en soufflant dans une canne ?",
+    "options": [
+     "Le souffleur de verre",
+     "Le vitrier",
+     "Le potier",
+     "Le forgeron"
+    ],
+    "answer": 0
+   },
+   "short": "Souffleur de",
+   "big": "A. LE SOUFFLEUR DE VERRE",
+   "voice_q": "Quel artisan façonne le verre en soufflant dans une canne ?",
+   "voice_r": "C'est le souffleur de verre ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦅",
+    "prompt": "Quel métier consiste à dresser des rapaces ?",
+    "options": [
+     "Fauconnier",
+     "Ornithologue",
+     "Éleveur",
+     "Garde forestier"
+    ],
+    "answer": 0
+   },
+   "short": "Fauconnier",
+   "big": "A. FAUCONNIER",
+   "voice_q": "Quel métier consiste à dresser des rapaces ?",
+   "voice_r": "C'est le fauconnier !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎙️",
+    "prompt": "Qui prête sa voix aux acteurs étrangers dans les films ?",
+    "options": [
+     "Le comédien de doublage",
+     "Le chanteur",
+     "Le présentateur",
+     "Le souffleur"
+    ],
+    "answer": 0
+   },
+   "short": "Doublage",
+   "big": "A. LE COMÉDIEN DE DOUBLAGE",
+   "voice_q": "Qui prête sa voix aux acteurs étrangers dans les films ?",
+   "voice_r": "Le comédien de doublage !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⌚",
+    "prompt": "Quel artisan répare les montres et les horloges ?",
+    "options": [
+     "L'horloger",
+     "Le bijoutier",
+     "L'orfèvre",
+     "Le serrurier"
+    ],
+    "answer": 0
+   },
+   "short": "Horloger",
+   "big": "A. L'HORLOGER",
+   "voice_q": "Quel artisan répare les montres et les horloges ?",
+   "voice_r": "C'est l'horloger ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍫",
+    "prompt": "Comment s'appelle l'expert qui goûte le chocolat pour juger sa qualité ?",
+    "options": [
+     "Un dégustateur",
+     "Un cuisinier",
+     "Un confiseur",
+     "Un boulanger"
+    ],
+    "answer": 0
+   },
+   "short": "Dégustateur",
+   "big": "A. UN DÉGUSTATEUR",
+   "voice_q": "Comment s'appelle l'expert qui goûte le chocolat pour juger sa qualité ?",
+   "voice_r": "C'est un dégustateur !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛢️",
+    "prompt": "Comment s'appelle l'artisan qui fabrique des tonneaux ?",
+    "options": [
+     "Le tonnelier",
+     "Le luthier",
+     "Le charpentier",
+     "Le potier"
+    ],
+    "answer": 0
+   },
+   "short": "Tonnelier",
+   "big": "A. LE TONNELIER",
+   "voice_q": "Comment s'appelle l'artisan qui fabrique des tonneaux ?",
+   "voice_r": "C'est le tonnelier !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🛟",
+    "prompt": "Qui surveille les nageurs à la plage ?",
+    "options": [
+     "Le sauveteur",
+     "Le marin",
+     "Le pêcheur",
+     "Le capitaine"
+    ],
+    "answer": 0
+   },
+   "short": "Sauveteur",
+   "big": "A. LE SAUVETEUR",
+   "voice_q": "Qui surveille les nageurs à la plage ?",
+   "voice_r": "C'est le sauveteur !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌳",
+    "prompt": "Quel métier consiste à soigner et tailler les grands arbres ?",
+    "options": [
+     "Élagueur",
+     "Fleuriste",
+     "Bûcheron",
+     "Paysagiste"
+    ],
+    "answer": 0
+   },
+   "short": "Élagueur",
+   "big": "A. ÉLAGUEUR",
+   "voice_q": "Quel métier consiste à soigner et tailler les grands arbres ?",
+   "voice_r": "C'est l'élagueur !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
