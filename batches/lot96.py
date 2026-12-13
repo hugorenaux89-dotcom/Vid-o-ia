@@ -54,5 +54,5 @@ qcm("familles_mots_qcm", "FAMILLES DE MOTS", "🌳", ["🌳", "🔤", "📖", "�
     ("💧", "Quel mot vient de la même famille que « eau » ?", ["Aquatique", "Aube", "Oiseau", "Bateau"], 0, "Aquatique", "C'est aquatique, du latin aqua !", ""),
     ("🎵", "Quel mot vient de la même famille que « chant » ?", ["Chanteur", "Chandail", "Champ", "Chantier"], 0, "Chanteur", "C'est chanteur !", ""),
     ("🐟", "Quel mot vient de la même famille que « poisson » ?", ["Poissonnerie", "Poison", "Poisseux", "Poinçon"], 0, "Poissonnerie", "C'est poissonnerie !", ""),
-    ("⏰", "Quel mot vient de la même famille que « jour » ?", ["Journal", "Jouet", "Joueur", "Jouir"], 0, "Journal", "C'est journal, les nouvelles du jour !", ""),
+    ("⏰", "Quel mot vient de la même famille que « jour » ?", ["Journal", "Jouet", "Joueur", "Joue"], 0, "Journal", "C'est journal, les nouvelles du jour !", ""),
 ])
