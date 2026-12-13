@@ -20,3 +20,4 @@ assets/voice_cache/
 drive_queue/
 build/*.new
 output/*.mp4
+batches/__pycache__/
