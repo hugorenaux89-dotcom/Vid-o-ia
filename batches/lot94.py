@@ -48,7 +48,7 @@ qcm("conjugaison_qcm", "CONJUGAISON", "✏️", ["✏️", "📝", "📚", "⏳"
     ("🚶", "Complète : « Hier, nous … au parc. »", ["sommes allés", "avons allé", "sommes allé", "avons allés"], 0, "Sommes allés", "Nous sommes allés !", ""),
     ("🍽️", "Complète au futur : « Demain, je … une pizza. »", ["mangerai", "mangerais", "mangeait", "mange"], 0, "Mangerai", "Je mangerai !", ""),
     ("🏃", "Complète au présent : « Vous … très vite. »", ["courez", "courrez", "courrais", "court"], 0, "Courez", "Vous courez !", ""),
-    ("👀", "Complète au présent : « Ils … la mer. »", ["voient", "voyent", "voit", "voyons"], 0, "Voient", "Ils voient !", ""),
+    ("👀", "Complète au présent : « Ils … la mer. »", ["voient", "voyent", "voit", "voyons"], 0, "Voient", "Ils voient la mer !", ""),
     ("🎨", "Complète au présent : « Vous … un dessin. »", ["faites", "faisez", "fesez", "faite"], 0, "Faites", "Vous faites !", ""),
     ("📢", "Complète au présent : « Vous … la vérité. »", ["dites", "disez", "dits", "disiez"], 0, "Dites", "Vous dites !", ""),
     ("⏳", "Quel temps est utilisé dans « Il était une fois » ?", ["L'imparfait", "Le futur", "Le présent", "Le passé simple"], 0, "Imparfait", "C'est l'imparfait !", ""),
