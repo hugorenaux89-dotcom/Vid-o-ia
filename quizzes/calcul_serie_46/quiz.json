@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "CALCUL MENTAL :\nTU TIENS JUSQU'AU BOUT ?",
+ "accroche_voice": "Calcul mental. Tu tiens jusqu'au bout ?",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "4 + 13 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "4 + 13 = 17"
+   },
+   "short": "17",
+   "big": "17",
+   "voice_q": "Quatre plus treize ?",
+   "voice_r": "Dix-sept !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "6 × 8 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "6 × 8 = 48"
+   },
+   "short": "48",
+   "big": "48",
+   "voice_q": "Six fois huit ?",
+   "voice_r": "Quarante-huit !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "2 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "2 × 5 = 10"
+   },
+   "short": "10",
+   "big": "10",
+   "voice_q": "Deux fois cinq ?",
+   "voice_r": "Dix !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "54 ÷ 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "54 ÷ 6 = 9"
+   },
+   "short": "9",
+   "big": "9",
+   "voice_q": "Cinquante-quatre divisé par six ?",
+   "voice_r": "Neuf !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "14 × 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "14 × 4 = 56"
+   },
+   "short": "56",
+   "big": "56",
+   "voice_q": "Quatorze fois quatre ?",
+   "voice_r": "Cinquante-six !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "21 ÷ 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "21 ÷ 3 = 7"
+   },
+   "short": "7",
+   "big": "7",
+   "voice_q": "Vingt et un divisé par trois ?",
+   "voice_r": "Sept !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "27 × 18 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "27 × 18 = 486"
+   },
+   "short": "486",
+   "big": "486",
+   "voice_q": "Vingt-sept fois dix-huit ?",
+   "voice_r": "Quatre cent quatre-vingt-six !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "12² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "12² = 144"
+   },
+   "short": "144",
+   "big": "144",
+   "voice_q": "Douze au carré ?",
+   "voice_r": "Cent quarante-quatre !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(8 + 17) × 8 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(8 + 17) × 8 = 200"
+   },
+   "short": "200",
+   "big": "200",
+   "voice_q": "Huit plus dix-sept, le tout fois huit ?",
+   "voice_r": "Deux cents !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "35 × 16 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "35 × 16 = 560"
+   },
+   "short": "560",
+   "big": "560",
+   "voice_q": "Le dernier ! Trente-cinq fois seize ?",
+   "voice_r": "Cinq cent soixante !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nQUI FAIT 10/10 ?",
+ "accroche_voice": "Capitales ! Qui fait dix sur dix ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇺"
+   },
+   "qtext": "CAPITALE\nDE L'AUSTRALIE ?",
+   "short": "Canberra",
+   "big": "CANBERRA",
+   "voice_q": "Quelle est la capitale de l'Australie ?",
+   "voice_r": "Canberra !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇵"
+   },
+   "qtext": "CAPITALE\nDU JAPON ?",
+   "short": "Tokyo",
+   "big": "TOKYO",
+   "voice_q": "Capitale du Japon ?",
+   "voice_r": "Tokyo !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇿"
+   },
+   "qtext": "CAPITALE\nDE LA NOUVELLE-ZÉLANDE ?",
+   "short": "Wellington",
+   "big": "WELLINGTON",
+   "voice_q": "Capitale de la Nouvelle-Zélande ?",
+   "voice_r": "Wellington !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇪"
+   },
+   "qtext": "CAPITALE\nDE L'IRLANDE ?",
+   "short": "Dublin",
+   "big": "DUBLIN",
+   "voice_q": "Capitale de l'Irlande ?",
+   "voice_r": "Dublin !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇷"
+   },
+   "qtext": "CAPITALE\nDE L'ARGENTINE ?",
+   "short": "Buenos Aires",
+   "big": "BUENOS AIRES",
+   "voice_q": "Capitale de l'Argentine ?",
+   "voice_r": "Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇵"
+   },
+   "qtext": "CAPITALE\nDU NÉPAL ?",
+   "short": "Katmandou",
+   "big": "KATMANDOU",
+   "voice_q": "Capitale du Népal ?",
+   "voice_r": "Katmandou !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇪"
+   },
+   "qtext": "CAPITALE\nDES ÉMIRATS ARABES UNIS ?",
+   "short": "Abou Dabi",
+   "big": "ABOU DABI",
+   "voice_q": "Capitale des Émirats arabes unis ?",
+   "voice_r": "Abou Dabi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇾"
+   },
+   "qtext": "CAPITALE\nDU PARAGUAY ?",
+   "short": "Asuncion",
+   "big": "ASUNCION",
+   "voice_q": "Capitale du Paraguay ?",
+   "voice_r": "Asuncion !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇴"
+   },
+   "qtext": "CAPITALE\nDE LA JORDANIE ?",
+   "short": "Amman",
+   "big": "AMMAN",
+   "voice_q": "Capitale de la Jordanie ?",
+   "voice_r": "Amman !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇳"
+   },
+   "qtext": "CAPITALE\nDE LA GUINÉE ?",
+   "short": "Conakry",
+   "big": "CONAKRY",
+   "voice_q": "Capitale de la Guinée ?",
+   "voice_r": "Conakry !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

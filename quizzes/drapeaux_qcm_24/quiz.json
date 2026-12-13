@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇦🇹",
+   "🇧🇾",
+   "🇳🇱",
+   "🇦🇴",
+   "🇿🇦"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Costa Rica",
+     "Chili",
+     "Cuba",
+     "Canada"
+    ],
+    "answer": 3
+   },
+   "short": "Canada",
+   "big": "D. CANADA",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Canada !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇸",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Espagne",
+     "Estonie",
+     "Irlande",
+     "Lituanie"
+    ],
+    "answer": 0
+   },
+   "short": "Espagne",
+   "big": "A. ESPAGNE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Espagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Cuba",
+     "Jamaïque",
+     "Panama",
+     "États-Unis"
+    ],
+    "answer": 1
+   },
+   "short": "Jamaïque",
+   "big": "B. JAMAÏQUE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Jamaïque !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Espagne",
+     "Albanie",
+     "Suisse",
+     "France"
+    ],
+    "answer": 2
+   },
+   "short": "Suisse",
+   "big": "C. SUISSE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Suisse !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇲",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Mali",
+     "Niger",
+     "Cameroun",
+     "Angola"
+    ],
+    "answer": 2
+   },
+   "short": "Cameroun",
+   "big": "C. CAMEROUN",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Cameroun !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Panama",
+     "Pérou",
+     "Mexique",
+     "Chili"
+    ],
+    "answer": 3
+   },
+   "short": "Chili",
+   "big": "D. CHILI",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Chili !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Israël",
+     "Arabie saoudite",
+     "Philippines",
+     "Irak"
+    ],
+    "answer": 0
+   },
+   "short": "Israël",
+   "big": "A. ISRAËL",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Israël !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇰",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Macédoine du Nord",
+     "Islande",
+     "Bosnie-Herzégovine",
+     "Serbie"
+    ],
+    "answer": 0
+   },
+   "short": "Macédoine du",
+   "big": "A. MACÉDOINE DU NORD",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Macédoine du Nord !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇩",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Mali",
+     "Kenya",
+     "Tchad",
+     "Sénégal"
+    ],
+    "answer": 2
+   },
+   "short": "Tchad",
+   "big": "C. TCHAD",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Tchad !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Libye",
+     "Maurice",
+     "Maroc",
+     "Mali"
+    ],
+    "answer": 0
+   },
+   "short": "Libye",
+   "big": "A. LIBYE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Libye !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

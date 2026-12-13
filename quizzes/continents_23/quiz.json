@@ -1,0 +1,221 @@
+{
+ "title": "QUEL CONTINENT ?",
+ "logo": "🧭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧭",
+   "🌍",
+   "🌎",
+   "🌏",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "SUR QUEL CONTINENT ?\n10 PAYS !",
+ "accroche_voice": "Sur quel continent se trouvent ces dix pays ?",
+ "default_qtext": "QUEL\nCONTINENT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "Sur quel continent se trouvent les États-Unis ?",
+    "options": [
+     "Asie",
+     "Europe",
+     "Océanie",
+     "Amérique"
+    ],
+    "answer": 3
+   },
+   "short": "Amérique",
+   "big": "D. AMÉRIQUE",
+   "voice_q": "Où se trouvent les États-Unis ?",
+   "voice_r": "En Amérique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "Sur quel continent se trouve le Portugal ?",
+    "options": [
+     "Amérique",
+     "Europe",
+     "Océanie",
+     "Asie"
+    ],
+    "answer": 1
+   },
+   "short": "Europe",
+   "big": "B. EUROPE",
+   "voice_q": "Où se trouve le Portugal ?",
+   "voice_r": "En Europe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇪",
+    "prompt": "Sur quel continent se trouve l'Irlande ?",
+    "options": [
+     "Amérique",
+     "Afrique",
+     "Europe",
+     "Océanie"
+    ],
+    "answer": 2
+   },
+   "short": "Europe",
+   "big": "C. EUROPE",
+   "voice_q": "Où se trouve l'Irlande ?",
+   "voice_r": "En Europe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "Sur quel continent se trouve la Nouvelle-Zélande ?",
+    "options": [
+     "Europe",
+     "Amérique",
+     "Océanie",
+     "Asie"
+    ],
+    "answer": 2
+   },
+   "short": "Océanie",
+   "big": "C. OCÉANIE",
+   "voice_q": "Où se trouve la Nouvelle-Zélande ?",
+   "voice_r": "En Océanie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "Sur quel continent se trouve la Finlande ?",
+    "options": [
+     "Asie",
+     "Europe",
+     "Amérique",
+     "Afrique"
+    ],
+    "answer": 1
+   },
+   "short": "Europe",
+   "big": "B. EUROPE",
+   "voice_q": "Où se trouve la Finlande ?",
+   "voice_r": "En Europe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇶🇦",
+    "prompt": "Sur quel continent se trouve le Qatar ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Europe",
+     "Océanie"
+    ],
+    "answer": 1
+   },
+   "short": "Asie",
+   "big": "B. ASIE",
+   "voice_q": "Où se trouve le Qatar ?",
+   "voice_r": "En Asie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇫",
+    "prompt": "Sur quel continent se trouve le Burkina Faso ?",
+    "options": [
+     "Amérique",
+     "Océanie",
+     "Asie",
+     "Afrique"
+    ],
+    "answer": 3
+   },
+   "short": "Afrique",
+   "big": "D. AFRIQUE",
+   "voice_q": "Où se trouve le Burkina Faso ?",
+   "voice_r": "En Afrique !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇩",
+    "prompt": "Sur quel continent se trouve le Bangladesh ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Océanie",
+     "Amérique"
+    ],
+    "answer": 1
+   },
+   "short": "Asie",
+   "big": "B. ASIE",
+   "voice_q": "Où se trouve le Bangladesh ?",
+   "voice_r": "En Asie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇾",
+    "prompt": "Sur quel continent se trouve le Paraguay ?",
+    "options": [
+     "Océanie",
+     "Europe",
+     "Afrique",
+     "Amérique"
+    ],
+    "answer": 3
+   },
+   "short": "Amérique",
+   "big": "D. AMÉRIQUE",
+   "voice_q": "Où se trouve le Paraguay ?",
+   "voice_r": "En Amérique !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇪",
+    "prompt": "Sur quel continent se trouve le Niger ?",
+    "options": [
+     "Asie",
+     "Océanie",
+     "Afrique",
+     "Amérique"
+    ],
+    "answer": 2
+   },
+   "short": "Afrique",
+   "big": "C. AFRIQUE",
+   "voice_q": "Où se trouve le Niger ?",
+   "voice_r": "En Afrique !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

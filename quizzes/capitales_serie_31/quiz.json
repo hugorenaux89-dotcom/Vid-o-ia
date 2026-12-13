@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nQUI FAIT 10/10 ?",
+ "accroche_voice": "Capitales ! Qui fait dix sur dix ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇦"
+   },
+   "qtext": "CAPITALE\nDU CANADA ?",
+   "short": "Ottawa",
+   "big": "OTTAWA",
+   "voice_q": "Quelle est la capitale du Canada ?",
+   "voice_r": "Ottawa !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇺"
+   },
+   "qtext": "CAPITALE\nDE LA RUSSIE ?",
+   "short": "Moscou",
+   "big": "MOSCOU",
+   "voice_q": "Capitale de la Russie ?",
+   "voice_r": "Moscou !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇹"
+   },
+   "qtext": "CAPITALE\nDE L'AUTRICHE ?",
+   "short": "Vienne",
+   "big": "VIENNE",
+   "voice_q": "Capitale de l'Autriche ?",
+   "voice_r": "Vienne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇳"
+   },
+   "qtext": "CAPITALE\nDE LA TUNISIE ?",
+   "short": "Tunis",
+   "big": "TUNIS",
+   "voice_q": "Capitale de la Tunisie ?",
+   "voice_r": "Tunis !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇱"
+   },
+   "qtext": "CAPITALE\nDES PAYS-BAS ?",
+   "short": "Amsterdam",
+   "big": "AMSTERDAM",
+   "voice_q": "Capitale des Pays-Bas ?",
+   "voice_r": "Amsterdam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇷"
+   },
+   "qtext": "CAPITALE\nDE L'IRAN ?",
+   "short": "Téhéran",
+   "big": "TÉHÉRAN",
+   "voice_q": "Capitale de l'Iran ?",
+   "voice_r": "Téhéran !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇱"
+   },
+   "qtext": "CAPITALE\nDU MALI ?",
+   "short": "Bamako",
+   "big": "BAMAKO",
+   "voice_q": "Capitale du Mali ?",
+   "voice_r": "Bamako !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇾"
+   },
+   "qtext": "CAPITALE\nDE CHYPRE ?",
+   "short": "Nicosie",
+   "big": "NICOSIE",
+   "voice_q": "Capitale de Chypre ?",
+   "voice_r": "Nicosie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇩"
+   },
+   "qtext": "CAPITALE\nDU SOUDAN ?",
+   "short": "Khartoum",
+   "big": "KHARTOUM",
+   "voice_q": "Capitale du Soudan ?",
+   "voice_r": "Khartoum !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇬"
+   },
+   "qtext": "CAPITALE\nDE LA PAPOUASIE-NOUVELLE-GUINÉE ?",
+   "short": "Port Moresby",
+   "big": "PORT MORESBY",
+   "voice_q": "Capitale de la Papouasie-Nouvelle-Guinée ?",
+   "voice_r": "Port Moresby !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇿",
+    "prompt": "Quelle est la capitale de l'Algérie ?",
+    "options": [
+     "Port-Louis",
+     "Pretoria",
+     "Libreville",
+     "Alger"
+    ],
+    "answer": 3
+   },
+   "short": "Alger",
+   "big": "D. ALGER",
+   "voice_q": "Quelle est la capitale de l'Algérie ?",
+   "voice_r": "Alger !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "Quelle est la capitale des États-Unis ?",
+    "options": [
+     "Sucre",
+     "Bogota",
+     "Washington",
+     "Lima"
+    ],
+    "answer": 2
+   },
+   "short": "Washington",
+   "big": "C. WASHINGTON",
+   "voice_q": "Quelle est la capitale des États-Unis ?",
+   "voice_r": "Washington !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "Quelle est la capitale des Pays-Bas ?",
+    "options": [
+     "Bratislava",
+     "Amsterdam",
+     "Moscou",
+     "La Valette"
+    ],
+    "answer": 1
+   },
+   "short": "Amsterdam",
+   "big": "B. AMSTERDAM",
+   "voice_q": "Quelle est la capitale des Pays-Bas ?",
+   "voice_r": "Amsterdam !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇹",
+    "prompt": "Quelle est la capitale de l'Autriche ?",
+    "options": [
+     "Podgorica",
+     "Bucarest",
+     "Vienne",
+     "Budapest"
+    ],
+    "answer": 2
+   },
+   "short": "Vienne",
+   "big": "C. VIENNE",
+   "voice_q": "Quelle est la capitale de l'Autriche ?",
+   "voice_r": "Vienne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "Quelle est la capitale de la Finlande ?",
+    "options": [
+     "Helsinki",
+     "Bruxelles",
+     "Monaco",
+     "Rome"
+    ],
+    "answer": 0
+   },
+   "short": "Helsinki",
+   "big": "A. HELSINKI",
+   "voice_q": "Quelle est la capitale de la Finlande ?",
+   "voice_r": "Helsinki !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇦",
+    "prompt": "Quelle est la capitale de l'Arabie saoudite ?",
+    "options": [
+     "Bagdad",
+     "Riyad",
+     "Kuala Lumpur",
+     "Doha"
+    ],
+    "answer": 1
+   },
+   "short": "Riyad",
+   "big": "B. RIYAD",
+   "voice_q": "Quelle est la capitale de l'Arabie saoudite ?",
+   "voice_r": "Riyad !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇦",
+    "prompt": "Quelle est la capitale du Panama ?",
+    "options": [
+     "Panama",
+     "Quito",
+     "La Havane",
+     "Washington"
+    ],
+    "answer": 0
+   },
+   "short": "Panama",
+   "big": "A. PANAMA",
+   "voice_q": "Quelle est la capitale du Panama ?",
+   "voice_r": "Panama !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇾",
+    "prompt": "Quelle est la capitale de la Syrie ?",
+    "options": [
+     "Manille",
+     "Vientiane",
+     "Ankara",
+     "Damas"
+    ],
+    "answer": 3
+   },
+   "short": "Damas",
+   "big": "D. DAMAS",
+   "voice_q": "Quelle est la capitale de la Syrie ?",
+   "voice_r": "Damas !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇾",
+    "prompt": "Quelle est la capitale de la Libye ?",
+    "options": [
+     "Pretoria",
+     "Luanda",
+     "Niamey",
+     "Tripoli"
+    ],
+    "answer": 3
+   },
+   "short": "Tripoli",
+   "big": "D. TRIPOLI",
+   "voice_q": "Quelle est la capitale de la Libye ?",
+   "voice_r": "Tripoli !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇦",
+    "prompt": "Quelle est la capitale de la Bosnie-Herzégovine ?",
+    "options": [
+     "Skopje",
+     "Sarajevo",
+     "Copenhague",
+     "Rome"
+    ],
+    "answer": 1
+   },
+   "short": "Sarajevo",
+   "big": "B. SARAJEVO",
+   "voice_q": "Quelle est la capitale de la Bosnie-Herzégovine ?",
+   "voice_r": "Sarajevo !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

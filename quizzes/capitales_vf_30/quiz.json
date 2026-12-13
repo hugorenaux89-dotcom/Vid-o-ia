@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇷🇺",
+    "text": "Dublin est la capitale de la Russie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Dublin est la capitale de la Russie.",
+   "voice_r": "Faux ! C'est Moscou !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇳",
+    "text": "Pékin est la capitale de la Chine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Pékin est la capitale de la Chine.",
+   "voice_r": "Vrai ! C'est bien Pékin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇭🇷",
+    "text": "Zagreb est la capitale de la Croatie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Zagreb est la capitale de la Croatie.",
+   "voice_r": "Vrai ! C'est bien Zagreb !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇪",
+    "text": "Dublin est la capitale de l'Irlande.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Dublin est la capitale de l'Irlande.",
+   "voice_r": "Vrai ! C'est bien Dublin !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇩🇰",
+    "text": "Copenhague est la capitale du Danemark.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Copenhague est la capitale du Danemark.",
+   "voice_r": "Vrai ! C'est bien Copenhague !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇭",
+    "text": "Thimphou est la capitale des Philippines.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Thimphou est la capitale des Philippines.",
+   "voice_r": "Faux ! C'est Manille !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇷",
+    "text": "Riyad est la capitale de l'Iran.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Riyad est la capitale de l'Iran.",
+   "voice_r": "Faux ! C'est Téhéran !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇯🇴",
+    "text": "Singapour est la capitale de la Jordanie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Singapour est la capitale de la Jordanie.",
+   "voice_r": "Faux ! C'est Amman !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇹🇿",
+    "text": "Libreville est la capitale de la Tanzanie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Libreville est la capitale de la Tanzanie.",
+   "voice_r": "Faux ! C'est Dodoma !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇹🇬",
+    "text": "Lomé est la capitale du Togo.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Lomé est la capitale du Togo.",
+   "voice_r": "Vrai ! C'est bien Lomé !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "10 CAPITALES :\nZÉRO FAUTE ?",
+ "accroche_voice": "Dix capitales. Zéro faute ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇸"
+   },
+   "qtext": "CAPITALE\nDES ÉTATS-UNIS ?",
+   "short": "Washington",
+   "big": "WASHINGTON",
+   "voice_q": "Quelle est la capitale des États-Unis ?",
+   "voice_r": "Washington !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇷"
+   },
+   "qtext": "CAPITALE\nDE LA FRANCE ?",
+   "short": "Paris",
+   "big": "PARIS",
+   "voice_q": "Capitale de la France ?",
+   "voice_r": "Paris !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇷"
+   },
+   "qtext": "CAPITALE\nDE LA CROATIE ?",
+   "short": "Zagreb",
+   "big": "ZAGREB",
+   "voice_q": "Capitale de la Croatie ?",
+   "voice_r": "Zagreb !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇮"
+   },
+   "qtext": "CAPITALE\nDE LA FINLANDE ?",
+   "short": "Helsinki",
+   "big": "HELSINKI",
+   "voice_q": "Capitale de la Finlande ?",
+   "voice_r": "Helsinki !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇱"
+   },
+   "qtext": "CAPITALE\nDE LA POLOGNE ?",
+   "short": "Varsovie",
+   "big": "VARSOVIE",
+   "voice_q": "Capitale de la Pologne ?",
+   "voice_r": "Varsovie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇺"
+   },
+   "qtext": "CAPITALE\nDE CUBA ?",
+   "short": "La Havane",
+   "big": "LA HAVANE",
+   "voice_q": "Capitale de Cuba ?",
+   "voice_r": "La Havane !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇿"
+   },
+   "qtext": "CAPITALE\nDE LA TCHÉQUIE ?",
+   "short": "Prague",
+   "big": "PRAGUE",
+   "voice_q": "Capitale de la Tchéquie ?",
+   "voice_r": "Prague !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇳"
+   },
+   "qtext": "CAPITALE\nDE LA MONGOLIE ?",
+   "short": "Oulan-Bator",
+   "big": "OULAN-BATOR",
+   "voice_q": "Capitale de la Mongolie ?",
+   "voice_r": "Oulan-Bator !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇾"
+   },
+   "qtext": "CAPITALE\nDE LA BIÉLORUSSIE ?",
+   "short": "Minsk",
+   "big": "MINSK",
+   "voice_q": "Capitale de la Biélorussie ?",
+   "voice_r": "Minsk !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇪"
+   },
+   "qtext": "CAPITALE\nDE L'ESTONIE ?",
+   "short": "Tallinn",
+   "big": "TALLINN",
+   "voice_q": "Capitale de l'Estonie ?",
+   "voice_r": "Tallinn !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

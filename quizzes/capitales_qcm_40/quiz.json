@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "Quelle est la capitale de la Belgique ?",
+    "options": [
+     "Lisbonne",
+     "Bruxelles",
+     "Belgrade",
+     "Skopje"
+    ],
+    "answer": 1
+   },
+   "short": "Bruxelles",
+   "big": "B. BRUXELLES",
+   "voice_q": "Quelle est la capitale de la Belgique ?",
+   "voice_r": "Bruxelles !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇺",
+    "prompt": "Quelle est la capitale de la Russie ?",
+    "options": [
+     "Skopje",
+     "Bruxelles",
+     "Moscou",
+     "Kiev"
+    ],
+    "answer": 2
+   },
+   "short": "Moscou",
+   "big": "C. MOSCOU",
+   "voice_q": "Quelle est la capitale de la Russie ?",
+   "voice_r": "Moscou !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "Quelle est la capitale de la Turquie ?",
+    "options": [
+     "Katmandou",
+     "Astana",
+     "Ankara",
+     "Islamabad"
+    ],
+    "answer": 2
+   },
+   "short": "Ankara",
+   "big": "C. ANKARA",
+   "voice_q": "Quelle est la capitale de la Turquie ?",
+   "voice_r": "Ankara !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "Quelle est la capitale de l'Afrique du Sud ?",
+    "options": [
+     "N'Djaména",
+     "Libreville",
+     "Pretoria",
+     "Tripoli"
+    ],
+    "answer": 2
+   },
+   "short": "Pretoria",
+   "big": "C. PRETORIA",
+   "voice_q": "Quelle est la capitale de l'Afrique du Sud ?",
+   "voice_r": "Pretoria !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "Quelle est la capitale de la Jamaïque ?",
+    "options": [
+     "Kingston",
+     "Buenos Aires",
+     "Montevideo",
+     "Guatemala"
+    ],
+    "answer": 0
+   },
+   "short": "Kingston",
+   "big": "A. KINGSTON",
+   "voice_q": "Quelle est la capitale de la Jamaïque ?",
+   "voice_r": "Kingston !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇵",
+    "prompt": "Quelle est la capitale du Népal ?",
+    "options": [
+     "Phnom Penh",
+     "Katmandou",
+     "Oulan-Bator",
+     "Beyrouth"
+    ],
+    "answer": 1
+   },
+   "short": "Katmandou",
+   "big": "B. KATMANDOU",
+   "voice_q": "Quelle est la capitale du Népal ?",
+   "voice_r": "Katmandou !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇬",
+    "prompt": "Quelle est la capitale du Nigeria ?",
+    "options": [
+     "Tripoli",
+     "Ouagadougou",
+     "Abuja",
+     "Alger"
+    ],
+    "answer": 2
+   },
+   "short": "Abuja",
+   "big": "C. ABUJA",
+   "voice_q": "Quelle est la capitale du Nigeria ?",
+   "voice_r": "Abuja !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇬",
+    "prompt": "Quelle est la capitale du Togo ?",
+    "options": [
+     "N'Djaména",
+     "Lomé",
+     "Ouagadougou",
+     "Libreville"
+    ],
+    "answer": 1
+   },
+   "short": "Lomé",
+   "big": "B. LOMÉ",
+   "voice_q": "Quelle est la capitale du Togo ?",
+   "voice_r": "Lomé !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇼",
+    "prompt": "Quelle est la capitale du Rwanda ?",
+    "options": [
+     "Yamoussoukro",
+     "Kampala",
+     "Kigali",
+     "Accra"
+    ],
+    "answer": 2
+   },
+   "short": "Kigali",
+   "big": "C. KIGALI",
+   "voice_q": "Quelle est la capitale du Rwanda ?",
+   "voice_r": "Kigali !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇿",
+    "prompt": "Quelle est la capitale de l'Ouzbékistan ?",
+    "options": [
+     "Tachkent",
+     "New Delhi",
+     "Amman",
+     "Beyrouth"
+    ],
+    "answer": 0
+   },
+   "short": "Tachkent",
+   "big": "A. TACHKENT",
+   "voice_q": "Quelle est la capitale de l'Ouzbékistan ?",
+   "voice_r": "Tachkent !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

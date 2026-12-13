@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇽",
+    "prompt": "Quelle est la capitale du Mexique ?",
+    "options": [
+     "Quito",
+     "Washington",
+     "Mexico",
+     "La Havane"
+    ],
+    "answer": 2
+   },
+   "short": "Mexico",
+   "big": "C. MEXICO",
+   "voice_q": "Quelle est la capitale du Mexique ?",
+   "voice_r": "Mexico !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇬",
+    "prompt": "Quelle est la capitale de l'Égypte ?",
+    "options": [
+     "Nairobi",
+     "Yamoussoukro",
+     "Antananarivo",
+     "Le Caire"
+    ],
+    "answer": 3
+   },
+   "short": "Le Caire",
+   "big": "D. LE CAIRE",
+   "voice_q": "Quelle est la capitale de l'Égypte ?",
+   "voice_r": "Le Caire !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "Quelle est la capitale de la Turquie ?",
+    "options": [
+     "Ankara",
+     "Hanoï",
+     "Pékin",
+     "Islamabad"
+    ],
+    "answer": 0
+   },
+   "short": "Ankara",
+   "big": "A. ANKARA",
+   "voice_q": "Quelle est la capitale de la Turquie ?",
+   "voice_r": "Ankara !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "Quelle est la capitale de la Norvège ?",
+    "options": [
+     "Oslo",
+     "Monaco",
+     "Stockholm",
+     "Prague"
+    ],
+    "answer": 0
+   },
+   "short": "Oslo",
+   "big": "A. OSLO",
+   "voice_q": "Quelle est la capitale de la Norvège ?",
+   "voice_r": "Oslo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "Quelle est la capitale de la Croatie ?",
+    "options": [
+     "Moscou",
+     "Zagreb",
+     "Vienne",
+     "Bratislava"
+    ],
+    "answer": 1
+   },
+   "short": "Zagreb",
+   "big": "B. ZAGREB",
+   "voice_q": "Quelle est la capitale de la Croatie ?",
+   "voice_r": "Zagreb !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇱",
+    "prompt": "Quelle est la capitale du Mali ?",
+    "options": [
+     "Kigali",
+     "Lomé",
+     "Bamako",
+     "Nouakchott"
+    ],
+    "answer": 2
+   },
+   "short": "Bamako",
+   "big": "C. BAMAKO",
+   "voice_q": "Quelle est la capitale du Mali ?",
+   "voice_r": "Bamako !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇩",
+    "prompt": "Quelle est la capitale de la RD Congo ?",
+    "options": [
+     "Nairobi",
+     "Luanda",
+     "Kinshasa",
+     "Nouakchott"
+    ],
+    "answer": 2
+   },
+   "short": "Kinshasa",
+   "big": "C. KINSHASA",
+   "voice_q": "Quelle est la capitale de la RD Congo ?",
+   "voice_r": "Kinshasa !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇷",
+    "prompt": "Quelle est la capitale du Costa Rica ?",
+    "options": [
+     "Guatemala",
+     "La Havane",
+     "Mexico",
+     "San José"
+    ],
+    "answer": 3
+   },
+   "short": "San José",
+   "big": "D. SAN JOSÉ",
+   "voice_q": "Quelle est la capitale du Costa Rica ?",
+   "voice_r": "San José !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇪",
+    "prompt": "Quelle est la capitale de l'Estonie ?",
+    "options": [
+     "Sarajevo",
+     "Tallinn",
+     "Budapest",
+     "Bruxelles"
+    ],
+    "answer": 1
+   },
+   "short": "Tallinn",
+   "big": "B. TALLINN",
+   "voice_q": "Quelle est la capitale de l'Estonie ?",
+   "voice_r": "Tallinn !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇰",
+    "prompt": "Quelle est la capitale de la Slovaquie ?",
+    "options": [
+     "Vienne",
+     "Belgrade",
+     "Bratislava",
+     "Chisinau"
+    ],
+    "answer": 2
+   },
+   "short": "Bratislava",
+   "big": "C. BRATISLAVA",
+   "voice_q": "Quelle est la capitale de la Slovaquie ?",
+   "voice_r": "Bratislava !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇯🇵",
+    "text": "Tokyo est la capitale du Japon.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Tokyo est la capitale du Japon.",
+   "voice_r": "Vrai ! C'est bien Tokyo !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇩🇪",
+    "text": "Berlin est la capitale de l'Allemagne.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Berlin est la capitale de l'Allemagne.",
+   "voice_r": "Vrai ! C'est bien Berlin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇭",
+    "text": "Berne est la capitale de la Suisse.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Berne est la capitale de la Suisse.",
+   "voice_r": "Vrai ! C'est bien Berne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇻🇳",
+    "text": "Abou Dabi est la capitale du Vietnam.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Abou Dabi est la capitale du Vietnam.",
+   "voice_r": "Faux ! C'est Hanoï !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇱",
+    "text": "Reykjavik est la capitale de la Pologne.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Reykjavik est la capitale de la Pologne.",
+   "voice_r": "Faux ! C'est Varsovie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇺",
+    "text": "La Havane est la capitale de Cuba.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La Havane est la capitale de Cuba.",
+   "voice_r": "Vrai ! C'est bien La Havane !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇷🇸",
+    "text": "Copenhague est la capitale de la Serbie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Copenhague est la capitale de la Serbie.",
+   "voice_r": "Faux ! C'est Belgrade !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇪",
+    "text": "Copenhague est la capitale du Monténégro.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Copenhague est la capitale du Monténégro.",
+   "voice_r": "Faux ! C'est Podgorica !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇱🇾",
+    "text": "Conakry est la capitale de la Libye.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Conakry est la capitale de la Libye.",
+   "voice_r": "Faux ! C'est Tripoli !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇩🇴",
+    "text": "Saint-Domingue est la capitale de la République dominicaine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Saint-Domingue est la capitale de la République dominicaine.",
+   "voice_r": "Vrai ! C'est bien Saint-Domingue !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

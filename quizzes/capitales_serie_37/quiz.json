@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nQUI FAIT 10/10 ?",
+ "accroche_voice": "Capitales ! Qui fait dix sur dix ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇦"
+   },
+   "qtext": "CAPITALE\nDU MAROC ?",
+   "short": "Rabat",
+   "big": "RABAT",
+   "voice_q": "Quelle est la capitale du Maroc ?",
+   "voice_r": "Rabat !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇹"
+   },
+   "qtext": "CAPITALE\nDU PORTUGAL ?",
+   "short": "Lisbonne",
+   "big": "LISBONNE",
+   "voice_q": "Capitale du Portugal ?",
+   "voice_r": "Lisbonne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇱"
+   },
+   "qtext": "CAPITALE\nDE LA POLOGNE ?",
+   "short": "Varsovie",
+   "big": "VARSOVIE",
+   "voice_q": "Capitale de la Pologne ?",
+   "voice_r": "Varsovie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇭"
+   },
+   "qtext": "CAPITALE\nDE LA SUISSE ?",
+   "short": "Berne",
+   "big": "BERNE",
+   "voice_q": "Capitale de la Suisse ?",
+   "voice_r": "Berne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇷"
+   },
+   "qtext": "CAPITALE\nDE LA TURQUIE ?",
+   "short": "Ankara",
+   "big": "ANKARA",
+   "voice_q": "Capitale de la Turquie ?",
+   "voice_r": "Ankara !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇶"
+   },
+   "qtext": "CAPITALE\nDE L'IRAK ?",
+   "short": "Bagdad",
+   "big": "BAGDAD",
+   "voice_q": "Capitale de l'Irak ?",
+   "voice_r": "Bagdad !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇦"
+   },
+   "qtext": "CAPITALE\nDE L'ARABIE SAOUDITE ?",
+   "short": "Riyad",
+   "big": "RIYAD",
+   "voice_q": "Capitale de l'Arabie saoudite ?",
+   "voice_r": "Riyad !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇮"
+   },
+   "qtext": "CAPITALE\nDE LA SLOVÉNIE ?",
+   "short": "Ljubljana",
+   "big": "LJUBLJANA",
+   "voice_q": "Capitale de la Slovénie ?",
+   "voice_r": "Ljubljana !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇨"
+   },
+   "qtext": "CAPITALE\nDE L'ÉQUATEUR ?",
+   "short": "Quito",
+   "big": "QUITO",
+   "voice_q": "Capitale de l'Équateur ?",
+   "voice_r": "Quito !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇹"
+   },
+   "qtext": "CAPITALE\nDE MALTE ?",
+   "short": "La Valette",
+   "big": "LA VALETTE",
+   "voice_q": "Capitale de Malte ?",
+   "voice_r": "La Valette !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

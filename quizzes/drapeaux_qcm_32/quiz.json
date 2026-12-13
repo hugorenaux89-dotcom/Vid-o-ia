@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇹🇬",
+   "🇨🇾",
+   "🇨🇲",
+   "🇬🇭",
+   "🇭🇹"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Jamaïque",
+     "Guatemala",
+     "Brésil",
+     "États-Unis"
+    ],
+    "answer": 3
+   },
+   "short": "États-Unis",
+   "big": "D. ÉTATS-UNIS",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Les États-Unis !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Allemagne",
+     "Danemark",
+     "Lettonie",
+     "Espagne"
+    ],
+    "answer": 0
+   },
+   "short": "Allemagne",
+   "big": "A. ALLEMAGNE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "L'Allemagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Inde",
+     "Corée du Sud",
+     "Thaïlande",
+     "Irak"
+    ],
+    "answer": 2
+   },
+   "short": "Thaïlande",
+   "big": "C. THAÏLANDE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Thaïlande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Luxembourg",
+     "Bosnie-Herzégovine",
+     "Pays-Bas",
+     "Norvège"
+    ],
+    "answer": 2
+   },
+   "short": "Pays-Bas",
+   "big": "C. PAYS-BAS",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Les Pays-Bas !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Serbie",
+     "Hongrie",
+     "Croatie",
+     "Russie"
+    ],
+    "answer": 2
+   },
+   "short": "Croatie",
+   "big": "C. CROATIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Croatie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇸",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Hongrie",
+     "Lituanie",
+     "Islande",
+     "Irlande"
+    ],
+    "answer": 2
+   },
+   "short": "Islande",
+   "big": "C. ISLANDE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Islande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇧",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Émirats arabes unis",
+     "Liban",
+     "Bhoutan",
+     "Mongolie"
+    ],
+    "answer": 1
+   },
+   "short": "Liban",
+   "big": "B. LIBAN",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Liban !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Burkina Faso",
+     "Éthiopie",
+     "Gabon",
+     "Togo"
+    ],
+    "answer": 2
+   },
+   "short": "Gabon",
+   "big": "C. GABON",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Gabon !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Danemark",
+     "Lituanie",
+     "Estonie",
+     "Pologne"
+    ],
+    "answer": 2
+   },
+   "short": "Estonie",
+   "big": "C. ESTONIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Estonie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Grèce",
+     "Chypre",
+     "Suisse",
+     "Malte"
+    ],
+    "answer": 1
+   },
+   "short": "Chypre",
+   "big": "B. CHYPRE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Chypre !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

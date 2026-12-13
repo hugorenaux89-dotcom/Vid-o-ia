@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "10 CALCULS :\nSANS CALCULATRICE !",
+ "accroche_voice": "Dix calculs, sans calculatrice !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "3 + 7 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "3 + 7 = 10"
+   },
+   "short": "10",
+   "big": "10",
+   "voice_q": "Trois plus sept ?",
+   "voice_r": "Dix !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "54 − 13 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "54 − 13 = 41"
+   },
+   "short": "41",
+   "big": "41",
+   "voice_q": "Cinquante-quatre moins treize ?",
+   "voice_r": "Quarante et un !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "9 + 14 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "9 + 14 = 23"
+   },
+   "short": "23",
+   "big": "23",
+   "voice_q": "Neuf plus quatorze ?",
+   "voice_r": "Vingt-trois !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "74 + 33 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "74 + 33 = 107"
+   },
+   "short": "107",
+   "big": "107",
+   "voice_q": "Soixante-quatorze plus trente-trois ?",
+   "voice_r": "Cent sept !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "64 + 30 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "64 + 30 = 94"
+   },
+   "short": "94",
+   "big": "94",
+   "voice_q": "Soixante-quatre plus trente ?",
+   "voice_r": "Quatre-vingt-quatorze !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "42 ÷ 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "42 ÷ 6 = 7"
+   },
+   "short": "7",
+   "big": "7",
+   "voice_q": "Quarante-deux divisé par six ?",
+   "voice_r": "Sept !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "14² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "14² = 196"
+   },
+   "short": "196",
+   "big": "196",
+   "voice_q": "Quatorze au carré ?",
+   "voice_r": "Cent quatre-vingt-seize !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "14 × 15 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "14 × 15 = 210"
+   },
+   "short": "210",
+   "big": "210",
+   "voice_q": "Quatorze fois quinze ?",
+   "voice_r": "Deux cent dix !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 10 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 10 = 55"
+   },
+   "short": "55",
+   "big": "55",
+   "voice_q": "La somme des nombres de un à dix ?",
+   "voice_r": "Cinquante-cinq !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "48 × 16 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "48 × 16 = 768"
+   },
+   "short": "768",
+   "big": "768",
+   "voice_q": "Le dernier ! Quarante-huit fois seize ?",
+   "voice_r": "Sept cent soixante-huit !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

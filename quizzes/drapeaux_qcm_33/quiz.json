@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇨🇲",
+   "🇶🇦",
+   "🇮🇷",
+   "🇩🇴",
+   "🇭🇺"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Pérou",
+     "Costa Rica",
+     "Venezuela",
+     "Brésil"
+    ],
+    "answer": 3
+   },
+   "short": "Brésil",
+   "big": "D. BRÉSIL",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Brésil !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Belgique",
+     "Croatie",
+     "Monaco",
+     "Italie"
+    ],
+    "answer": 0
+   },
+   "short": "Belgique",
+   "big": "A. BELGIQUE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Belgique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Turquie",
+     "Singapour",
+     "Népal",
+     "Laos"
+    ],
+    "answer": 0
+   },
+   "short": "Turquie",
+   "big": "A. TURQUIE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Turquie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Biélorussie",
+     "Norvège",
+     "Russie",
+     "Espagne"
+    ],
+    "answer": 1
+   },
+   "short": "Norvège",
+   "big": "B. NORVÈGE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Norvège !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Fidji",
+     "Papouasie-Nouvelle-Guinée",
+     "Nouvelle-Zélande",
+     "Australie"
+    ],
+    "answer": 2
+   },
+   "short": "Nouvelle-Zélan",
+   "big": "C. NOUVELLE-ZÉLANDE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Nouvelle-Zélande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Pérou",
+     "Venezuela",
+     "Guatemala",
+     "Canada"
+    ],
+    "answer": 1
+   },
+   "short": "Venezuela",
+   "big": "B. VENEZUELA",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Venezuela !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "RD Congo",
+     "Éthiopie",
+     "Maroc",
+     "Kenya"
+    ],
+    "answer": 3
+   },
+   "short": "Kenya",
+   "big": "D. KENYA",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Kenya !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Turquie",
+     "Liban",
+     "Philippines",
+     "Ouzbékistan"
+    ],
+    "answer": 3
+   },
+   "short": "Ouzbékistan",
+   "big": "D. OUZBÉKISTAN",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Ouzbékistan !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Brésil",
+     "Haïti",
+     "Venezuela",
+     "Guatemala"
+    ],
+    "answer": 3
+   },
+   "short": "Guatemala",
+   "big": "D. GUATEMALA",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Guatemala !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇯",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Nouvelle-Zélande",
+     "Papouasie-Nouvelle-Guinée",
+     "Australie",
+     "Fidji"
+    ],
+    "answer": 3
+   },
+   "short": "Fidji",
+   "big": "D. FIDJI",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Les Fidji !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

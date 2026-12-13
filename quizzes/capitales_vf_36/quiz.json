@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇦",
+    "text": "Ottawa est la capitale du Canada.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Ottawa est la capitale du Canada.",
+   "voice_r": "Vrai ! C'est bien Ottawa !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇪",
+    "text": "Sarajevo est la capitale de la Belgique.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Sarajevo est la capitale de la Belgique.",
+   "voice_r": "Faux ! C'est Bruxelles !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇿🇦",
+    "text": "Pretoria est la capitale de l'Afrique du Sud.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Pretoria est la capitale de l'Afrique du Sud.",
+   "voice_r": "Vrai ! C'est bien Pretoria !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇮",
+    "text": "Kigali est la capitale de la Côte d'Ivoire.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Kigali est la capitale de la Côte d'Ivoire.",
+   "voice_r": "Faux ! C'est Yamoussoukro !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇭",
+    "text": "Berne est la capitale de la Suisse.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Berne est la capitale de la Suisse.",
+   "voice_r": "Vrai ! C'est bien Berne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇭🇹",
+    "text": "Lima est la capitale d'Haïti.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Lima est la capitale d'Haïti.",
+   "voice_r": "Faux ! C'est Port-au-Prince !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇬",
+    "text": "Abuja est la capitale du Nigeria.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Abuja est la capitale du Nigeria.",
+   "voice_r": "Vrai ! C'est bien Abuja !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇷",
+    "text": "Nouakchott est la capitale de la Mauritanie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Nouakchott est la capitale de la Mauritanie.",
+   "voice_r": "Vrai ! C'est bien Nouakchott !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇺🇬",
+    "text": "Tunis est la capitale de l'Ouganda.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Tunis est la capitale de l'Ouganda.",
+   "voice_r": "Faux ! C'est Kampala !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇸🇩",
+    "text": "Rabat est la capitale du Soudan.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Rabat est la capitale du Soudan.",
+   "voice_r": "Faux ! C'est Khartoum !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

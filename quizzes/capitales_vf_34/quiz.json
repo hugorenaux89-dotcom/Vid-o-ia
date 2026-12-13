@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇳",
+    "text": "New Delhi est la capitale de l'Inde.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "New Delhi est la capitale de l'Inde.",
+   "voice_r": "Vrai ! C'est bien New Delhi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇷🇺",
+    "text": "Moscou est la capitale de la Russie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Moscou est la capitale de la Russie.",
+   "voice_r": "Vrai ! C'est bien Moscou !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇮",
+    "text": "Stockholm est la capitale de la Finlande.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Stockholm est la capitale de la Finlande.",
+   "voice_r": "Faux ! C'est Helsinki !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇹🇳",
+    "text": "Niamey est la capitale de la Tunisie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Niamey est la capitale de la Tunisie.",
+   "voice_r": "Faux ! C'est Tunis !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇸🇪",
+    "text": "Athènes est la capitale de la Suède.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Athènes est la capitale de la Suède.",
+   "voice_r": "Faux ! C'est Stockholm !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇬",
+    "text": "Antananarivo est la capitale de Madagascar.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Antananarivo est la capitale de Madagascar.",
+   "voice_r": "Vrai ! C'est bien Antananarivo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇷🇴",
+    "text": "Bucarest est la capitale de la Roumanie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Bucarest est la capitale de la Roumanie.",
+   "voice_r": "Vrai ! C'est bien Bucarest !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇺",
+    "text": "Khartoum est la capitale de Maurice.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Khartoum est la capitale de Maurice.",
+   "voice_r": "Faux ! C'est Port-Louis !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇾",
+    "text": "Minsk est la capitale de la Biélorussie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Minsk est la capitale de la Biélorussie.",
+   "voice_r": "Vrai ! C'est bien Minsk !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇳",
+    "text": "Manille est la capitale de la Mongolie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Manille est la capitale de la Mongolie.",
+   "voice_r": "Faux ! C'est Oulan-Bator !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

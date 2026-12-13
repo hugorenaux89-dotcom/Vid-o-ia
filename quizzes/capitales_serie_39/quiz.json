@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "10 CAPITALES :\nZÉRO FAUTE ?",
+ "accroche_voice": "Dix capitales. Zéro faute ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇪"
+   },
+   "qtext": "CAPITALE\nDE LA BELGIQUE ?",
+   "short": "Bruxelles",
+   "big": "BRUXELLES",
+   "voice_q": "Quelle est la capitale de la Belgique ?",
+   "voice_r": "Bruxelles !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇺"
+   },
+   "qtext": "CAPITALE\nDE L'AUSTRALIE ?",
+   "short": "Canberra",
+   "big": "CANBERRA",
+   "voice_q": "Capitale de l'Australie ?",
+   "voice_r": "Canberra !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇱"
+   },
+   "qtext": "CAPITALE\nDES PAYS-BAS ?",
+   "short": "Amsterdam",
+   "big": "AMSTERDAM",
+   "voice_q": "Capitale des Pays-Bas ?",
+   "voice_r": "Amsterdam !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇰"
+   },
+   "qtext": "CAPITALE\nDU DANEMARK ?",
+   "short": "Copenhague",
+   "big": "COPENHAGUE",
+   "voice_q": "Capitale du Danemark ?",
+   "voice_r": "Copenhague !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇴"
+   },
+   "qtext": "CAPITALE\nDE LA NORVÈGE ?",
+   "short": "Oslo",
+   "big": "OSLO",
+   "voice_q": "Capitale de la Norvège ?",
+   "voice_r": "Oslo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇬"
+   },
+   "qtext": "CAPITALE\nDE MADAGASCAR ?",
+   "short": "Antananarivo",
+   "big": "ANTANANARIVO",
+   "voice_q": "Capitale de Madagascar ?",
+   "voice_r": "Antananarivo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇻🇪"
+   },
+   "qtext": "CAPITALE\nDU VENEZUELA ?",
+   "short": "Caracas",
+   "big": "CARACAS",
+   "voice_q": "Capitale du Venezuela ?",
+   "voice_r": "Caracas !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇻"
+   },
+   "qtext": "CAPITALE\nDE LA LETTONIE ?",
+   "short": "Riga",
+   "big": "RIGA",
+   "voice_q": "Capitale de la Lettonie ?",
+   "voice_r": "Riga !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇼"
+   },
+   "qtext": "CAPITALE\nDU RWANDA ?",
+   "short": "Kigali",
+   "big": "KIGALI",
+   "voice_q": "Capitale du Rwanda ?",
+   "voice_r": "Kigali !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇴"
+   },
+   "qtext": "CAPITALE\nDE LA BOLIVIE ?",
+   "short": "Sucre",
+   "big": "SUCRE",
+   "voice_q": "Capitale de la Bolivie ?",
+   "voice_r": "Sucre !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

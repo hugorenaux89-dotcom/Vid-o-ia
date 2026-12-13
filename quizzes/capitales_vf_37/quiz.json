@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇷",
+    "text": "Paris est la capitale de la France.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Paris est la capitale de la France.",
+   "voice_r": "Vrai ! C'est bien Paris !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇪🇸",
+    "text": "Kiev est la capitale de l'Espagne.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Kiev est la capitale de l'Espagne.",
+   "voice_r": "Faux ! C'est Madrid !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇿",
+    "text": "Wellington est la capitale de la Nouvelle-Zélande.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Wellington est la capitale de la Nouvelle-Zélande.",
+   "voice_r": "Vrai ! C'est bien Wellington !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇱",
+    "text": "Vienne est la capitale des Pays-Bas.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Vienne est la capitale des Pays-Bas.",
+   "voice_r": "Faux ! C'est Amsterdam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇺🇦",
+    "text": "Kiev est la capitale de l'Ukraine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Kiev est la capitale de l'Ukraine.",
+   "voice_r": "Vrai ! C'est bien Kiev !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇶🇦",
+    "text": "Doha est la capitale du Qatar.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Doha est la capitale du Qatar.",
+   "voice_r": "Vrai ! C'est bien Doha !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇾",
+    "text": "Riyad est la capitale de la Malaisie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Riyad est la capitale de la Malaisie.",
+   "voice_r": "Faux ! C'est Kuala Lumpur !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇯",
+    "text": "Porto-Novo est la capitale du Bénin.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Porto-Novo est la capitale du Bénin.",
+   "voice_r": "Vrai ! C'est bien Porto-Novo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇱🇦",
+    "text": "Vientiane est la capitale du Laos.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Vientiane est la capitale du Laos.",
+   "voice_r": "Vrai ! C'est bien Vientiane !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇴",
+    "text": "Sucre est la capitale de la Bolivie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Sucre est la capitale de la Bolivie.",
+   "voice_r": "Vrai ! C'est bien Sucre !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

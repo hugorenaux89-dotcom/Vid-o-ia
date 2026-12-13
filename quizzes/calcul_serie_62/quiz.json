@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "TON CERVEAU\nEST-IL RAPIDE ?",
+ "accroche_voice": "Ton cerveau est-il rapide ? Dix calculs !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "4 × 9 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "4 × 9 = 36"
+   },
+   "short": "36",
+   "big": "36",
+   "voice_q": "Quatre fois neuf ?",
+   "voice_r": "Trente-six !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "10 + 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "10 + 5 = 15"
+   },
+   "short": "15",
+   "big": "15",
+   "voice_q": "Dix plus cinq ?",
+   "voice_r": "Quinze !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "31 − 13 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "31 − 13 = 18"
+   },
+   "short": "18",
+   "big": "18",
+   "voice_q": "Trente et un moins treize ?",
+   "voice_r": "Dix-huit !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "72 ÷ 9 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "72 ÷ 9 = 8"
+   },
+   "short": "8",
+   "big": "8",
+   "voice_q": "Soixante-douze divisé par neuf ?",
+   "voice_r": "Huit !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "19 × 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "19 × 3 = 57"
+   },
+   "short": "57",
+   "big": "57",
+   "voice_q": "Dix-neuf fois trois ?",
+   "voice_r": "Cinquante-sept !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "84 ÷ 7 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "84 ÷ 7 = 12"
+   },
+   "short": "12",
+   "big": "12",
+   "voice_q": "Quatre-vingt-quatre divisé par sept ?",
+   "voice_r": "Douze !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "20 % de 120 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "20 % de 120 = 24"
+   },
+   "short": "24",
+   "big": "24",
+   "voice_q": "Vingt pour cent de cent vingt ?",
+   "voice_r": "Vingt-quatre !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "17 × 12 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "17 × 12 = 204"
+   },
+   "short": "204",
+   "big": "204",
+   "voice_q": "Dix-sept fois douze ?",
+   "voice_r": "Deux cent quatre !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 20 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 20 = 210"
+   },
+   "short": "210",
+   "big": "210",
+   "voice_q": "La somme des nombres de un à vingt ?",
+   "voice_r": "Deux cent dix !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "46 × 12 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "46 × 12 = 552"
+   },
+   "short": "552",
+   "big": "552",
+   "voice_q": "Le dernier ! Quarante-six fois douze ?",
+   "voice_r": "Cinq cent cinquante-deux !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

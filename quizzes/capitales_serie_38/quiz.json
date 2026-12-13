@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "TROUVE LA CAPITALE\nDE CES 10 PAYS !",
+ "accroche_voice": "Trouve la capitale de ces dix pays !",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇧"
+   },
+   "qtext": "CAPITALE\nDU ROYAUME-UNI ?",
+   "short": "Londres",
+   "big": "LONDRES",
+   "voice_q": "Quelle est la capitale du Royaume-Uni ?",
+   "voice_r": "Londres !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇽"
+   },
+   "qtext": "CAPITALE\nDU MEXIQUE ?",
+   "short": "Mexico",
+   "big": "MEXICO",
+   "voice_q": "Capitale du Mexique ?",
+   "voice_r": "Mexico !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇷"
+   },
+   "qtext": "CAPITALE\nDE LA CORÉE DU SUD ?",
+   "short": "Séoul",
+   "big": "SÉOUL",
+   "voice_q": "Capitale de la Corée du Sud ?",
+   "voice_r": "Séoul !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇲"
+   },
+   "qtext": "CAPITALE\nDU CAMEROUN ?",
+   "short": "Yaoundé",
+   "big": "YAOUNDÉ",
+   "voice_q": "Capitale du Cameroun ?",
+   "voice_r": "Yaoundé !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇿🇦"
+   },
+   "qtext": "CAPITALE\nDE L'AFRIQUE DU SUD ?",
+   "short": "Pretoria",
+   "big": "PRETORIA",
+   "voice_q": "Capitale de l'Afrique du Sud ?",
+   "voice_r": "Pretoria !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇹"
+   },
+   "qtext": "CAPITALE\nDE L'ÉTHIOPIE ?",
+   "short": "Addis-Abeba",
+   "big": "ADDIS-ABEBA",
+   "voice_q": "Capitale de l'Éthiopie ?",
+   "voice_r": "Addis-Abeba !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇴"
+   },
+   "qtext": "CAPITALE\nDE LA COLOMBIE ?",
+   "short": "Bogota",
+   "big": "BOGOTA",
+   "voice_q": "Capitale de la Colombie ?",
+   "voice_r": "Bogota !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇦"
+   },
+   "qtext": "CAPITALE\nDU GABON ?",
+   "short": "Libreville",
+   "big": "LIBREVILLE",
+   "voice_q": "Capitale du Gabon ?",
+   "voice_r": "Libreville !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇯"
+   },
+   "qtext": "CAPITALE\nDES FIDJI ?",
+   "short": "Suva",
+   "big": "SUVA",
+   "voice_q": "Capitale des Fidji ?",
+   "voice_r": "Suva !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇹"
+   },
+   "qtext": "CAPITALE\nDU BHOUTAN ?",
+   "short": "Thimphou",
+   "big": "THIMPHOU",
+   "voice_q": "Capitale du Bhoutan ?",
+   "voice_r": "Thimphou !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

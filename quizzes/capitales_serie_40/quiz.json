@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nQUI FAIT 10/10 ?",
+ "accroche_voice": "Capitales ! Qui fait dix sur dix ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇳"
+   },
+   "qtext": "CAPITALE\nDE L'INDE ?",
+   "short": "New Delhi",
+   "big": "NEW DELHI",
+   "voice_q": "Quelle est la capitale de l'Inde ?",
+   "voice_r": "New Delhi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇷"
+   },
+   "qtext": "CAPITALE\nDE LA GRÈCE ?",
+   "short": "Athènes",
+   "big": "ATHÈNES",
+   "voice_q": "Capitale de la Grèce ?",
+   "voice_r": "Athènes !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇭"
+   },
+   "qtext": "CAPITALE\nDE LA THAÏLANDE ?",
+   "short": "Bangkok",
+   "big": "BANGKOK",
+   "voice_q": "Capitale de la Thaïlande ?",
+   "voice_r": "Bangkok !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇷"
+   },
+   "qtext": "CAPITALE\nDE LA TURQUIE ?",
+   "short": "Ankara",
+   "big": "ANKARA",
+   "voice_q": "Capitale de la Turquie ?",
+   "voice_r": "Ankara !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇲"
+   },
+   "qtext": "CAPITALE\nDU CAMEROUN ?",
+   "short": "Yaoundé",
+   "big": "YAOUNDÉ",
+   "voice_q": "Capitale du Cameroun ?",
+   "voice_r": "Yaoundé !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇬"
+   },
+   "qtext": "CAPITALE\nDU NIGERIA ?",
+   "short": "Abuja",
+   "big": "ABUJA",
+   "voice_q": "Capitale du Nigeria ?",
+   "voice_r": "Abuja !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇪"
+   },
+   "qtext": "CAPITALE\nDU PÉROU ?",
+   "short": "Lima",
+   "big": "LIMA",
+   "voice_q": "Capitale du Pérou ?",
+   "voice_r": "Lima !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇺"
+   },
+   "qtext": "CAPITALE\nDE MAURICE ?",
+   "short": "Port-Louis",
+   "big": "PORT-LOUIS",
+   "voice_q": "Capitale de Maurice ?",
+   "voice_r": "Port-Louis !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇦"
+   },
+   "qtext": "CAPITALE\nDE LA BOSNIE-HERZÉGOVINE ?",
+   "short": "Sarajevo",
+   "big": "SARAJEVO",
+   "voice_q": "Capitale de la Bosnie-Herzégovine ?",
+   "voice_r": "Sarajevo !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇾"
+   },
+   "qtext": "CAPITALE\nDE L'URUGUAY ?",
+   "short": "Montevideo",
+   "big": "MONTEVIDEO",
+   "voice_q": "Capitale de l'Uruguay ?",
+   "voice_r": "Montevideo !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

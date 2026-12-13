@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇩🇿",
+    "text": "N'Djaména est la capitale de l'Algérie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "N'Djaména est la capitale de l'Algérie.",
+   "voice_r": "Faux ! C'est Alger !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇩🇪",
+    "text": "Skopje est la capitale de l'Allemagne.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Skopje est la capitale de l'Allemagne.",
+   "voice_r": "Faux ! C'est Berlin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇯🇲",
+    "text": "Kingston est la capitale de la Jamaïque.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Kingston est la capitale de la Jamaïque.",
+   "voice_r": "Vrai ! C'est bien Kingston !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇹🇭",
+    "text": "Islamabad est la capitale de la Thaïlande.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Islamabad est la capitale de la Thaïlande.",
+   "voice_r": "Faux ! C'est Bangkok !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇷",
+    "text": "Buenos Aires est la capitale de l'Argentine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Buenos Aires est la capitale de l'Argentine.",
+   "voice_r": "Vrai ! C'est bien Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇩",
+    "text": "Damas est la capitale de l'Indonésie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Damas est la capitale de l'Indonésie.",
+   "voice_r": "Faux ! C'est Jakarta !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇴",
+    "text": "Saint-Domingue est la capitale de la Colombie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Saint-Domingue est la capitale de la Colombie.",
+   "voice_r": "Faux ! C'est Bogota !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇬",
+    "text": "Canberra est la capitale de la Papouasie-Nouvelle-Guinée.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Canberra est la capitale de la Papouasie-Nouvelle-Guinée.",
+   "voice_r": "Faux ! C'est Port Moresby !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇹🇩",
+    "text": "Alger est la capitale du Tchad.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Alger est la capitale du Tchad.",
+   "voice_r": "Faux ! C'est N'Djaména !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇰🇭",
+    "text": "Phnom Penh est la capitale du Cambodge.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Phnom Penh est la capitale du Cambodge.",
+   "voice_r": "Vrai ! C'est bien Phnom Penh !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

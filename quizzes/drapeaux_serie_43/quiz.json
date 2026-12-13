@@ -1,0 +1,137 @@
+{
+ "title": "100 % DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇨🇮",
+   "🇮🇹",
+   "🇧🇦",
+   "🇩🇿",
+   "🇷🇸"
+  ]
+ },
+ "accroche_screen": "TU RECONNAIS\nCES 10 DRAPEAUX ?",
+ "accroche_voice": "Tu reconnais ces dix drapeaux ?",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇺"
+   },
+   "short": "Australie",
+   "big": "AUSTRALIE",
+   "voice_r": "L'Australie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇹"
+   },
+   "short": "Italie",
+   "big": "ITALIE",
+   "voice_r": "L'Italie !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇷"
+   },
+   "short": "Turquie",
+   "big": "TURQUIE",
+   "voice_r": "La Turquie !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇪"
+   },
+   "short": "Irlande",
+   "big": "IRLANDE",
+   "voice_r": "L'Irlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇪"
+   },
+   "short": "Suède",
+   "big": "SUÈDE",
+   "voice_r": "La Suède !",
+   "voice_q": "Facile ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇧"
+   },
+   "short": "Liban",
+   "big": "LIBAN",
+   "voice_r": "Le Liban !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇹"
+   },
+   "short": "Haïti",
+   "big": "HAÏTI",
+   "voice_r": "Haïti !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇪"
+   },
+   "short": "Estonie",
+   "big": "ESTONIE",
+   "voice_r": "L'Estonie !",
+   "voice_q": "Et maintenant ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇦"
+   },
+   "short": "Bosnie-Herzégo",
+   "big": "BOSNIE-\nHERZÉGOVINE",
+   "voice_r": "La Bosnie-Herzégovine !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇼"
+   },
+   "short": "Rwanda",
+   "big": "RWANDA",
+   "voice_r": "Le Rwanda !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

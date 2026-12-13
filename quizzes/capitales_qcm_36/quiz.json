@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇷",
+    "prompt": "Quelle est la capitale du Brésil ?",
+    "options": [
+     "Asuncion",
+     "Brasilia",
+     "Port-au-Prince",
+     "Santiago"
+    ],
+    "answer": 1
+   },
+   "short": "Brasilia",
+   "big": "B. BRASILIA",
+   "voice_q": "Quelle est la capitale du Brésil ?",
+   "voice_r": "Brasilia !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇸",
+    "prompt": "Quelle est la capitale de l'Espagne ?",
+    "options": [
+     "Madrid",
+     "Londres",
+     "Berlin",
+     "Budapest"
+    ],
+    "answer": 0
+   },
+   "short": "Madrid",
+   "big": "A. MADRID",
+   "voice_q": "Quelle est la capitale de l'Espagne ?",
+   "voice_r": "Madrid !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "Quelle est la capitale de l'Afrique du Sud ?",
+    "options": [
+     "Niamey",
+     "Pretoria",
+     "Nairobi",
+     "Bamako"
+    ],
+    "answer": 1
+   },
+   "short": "Pretoria",
+   "big": "B. PRETORIA",
+   "voice_q": "Quelle est la capitale de l'Afrique du Sud ?",
+   "voice_r": "Pretoria !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇭",
+    "prompt": "Quelle est la capitale de la Thaïlande ?",
+    "options": [
+     "Bagdad",
+     "Bangkok",
+     "Amman",
+     "Katmandou"
+    ],
+    "answer": 1
+   },
+   "short": "Bangkok",
+   "big": "B. BANGKOK",
+   "voice_q": "Quelle est la capitale de la Thaïlande ?",
+   "voice_r": "Bangkok !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "Quelle est la capitale des Pays-Bas ?",
+    "options": [
+     "Vilnius",
+     "Amsterdam",
+     "Podgorica",
+     "La Valette"
+    ],
+    "answer": 1
+   },
+   "short": "Amsterdam",
+   "big": "B. AMSTERDAM",
+   "voice_q": "Quelle est la capitale des Pays-Bas ?",
+   "voice_r": "Amsterdam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇫",
+    "prompt": "Quelle est la capitale du Burkina Faso ?",
+    "options": [
+     "Addis-Abeba",
+     "Ouagadougou",
+     "Nairobi",
+     "Libreville"
+    ],
+    "answer": 1
+   },
+   "short": "Ouagadougou",
+   "big": "B. OUAGADOUGOU",
+   "voice_q": "Quelle est la capitale du Burkina Faso ?",
+   "voice_r": "Ouagadougou !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇭",
+    "prompt": "Quelle est la capitale des Philippines ?",
+    "options": [
+     "Manille",
+     "Amman",
+     "Jakarta",
+     "Ankara"
+    ],
+    "answer": 0
+   },
+   "short": "Manille",
+   "big": "A. MANILLE",
+   "voice_q": "Quelle est la capitale des Philippines ?",
+   "voice_r": "Manille !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇬",
+    "prompt": "Quelle est la capitale de l'Ouganda ?",
+    "options": [
+     "Kampala",
+     "Libreville",
+     "Kigali",
+     "Abuja"
+    ],
+    "answer": 0
+   },
+   "short": "Kampala",
+   "big": "A. KAMPALA",
+   "voice_q": "Quelle est la capitale de l'Ouganda ?",
+   "voice_r": "Kampala !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇭",
+    "prompt": "Quelle est la capitale du Cambodge ?",
+    "options": [
+     "Phnom Penh",
+     "Hanoï",
+     "Bagdad",
+     "Thimphou"
+    ],
+    "answer": 0
+   },
+   "short": "Phnom Penh",
+   "big": "A. PHNOM PENH",
+   "voice_q": "Quelle est la capitale du Cambodge ?",
+   "voice_r": "Phnom Penh !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇦",
+    "prompt": "Quelle est la capitale du Gabon ?",
+    "options": [
+     "Porto-Novo",
+     "N'Djaména",
+     "Libreville",
+     "Lomé"
+    ],
+    "answer": 2
+   },
+   "short": "Libreville",
+   "big": "C. LIBREVILLE",
+   "voice_q": "Quelle est la capitale du Gabon ?",
+   "voice_r": "Libreville !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

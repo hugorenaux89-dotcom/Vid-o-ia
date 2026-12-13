@@ -1,0 +1,137 @@
+{
+ "title": "DRAPEAUX DU MONDE",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇨🇦",
+   "🇺🇬",
+   "🇮🇶",
+   "🇲🇰",
+   "🇩🇪"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nNIVEAU FACILE À EXTRÊME !",
+ "accroche_voice": "Dix drapeaux, du plus facile au plus dur !",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇦"
+   },
+   "short": "Maroc",
+   "big": "MAROC",
+   "voice_r": "Le Maroc !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇧"
+   },
+   "short": "Royaume-Uni",
+   "big": "ROYAUME-UNI",
+   "voice_r": "Le Royaume-Uni !",
+   "voice_q": "Facile ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇳"
+   },
+   "short": "Tunisie",
+   "big": "TUNISIE",
+   "voice_r": "La Tunisie !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇦"
+   },
+   "short": "Ukraine",
+   "big": "UKRAINE",
+   "voice_r": "L'Ukraine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇴"
+   },
+   "short": "Norvège",
+   "big": "NORVÈGE",
+   "voice_r": "La Norvège !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇸"
+   },
+   "short": "Islande",
+   "big": "ISLANDE",
+   "voice_r": "L'Islande !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇱"
+   },
+   "short": "Israël",
+   "big": "ISRAËL",
+   "voice_r": "Israël !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇿"
+   },
+   "short": "Ouzbékistan",
+   "big": "OUZBÉKISTAN",
+   "voice_r": "L'Ouzbékistan !",
+   "voice_q": "Concentre-toi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇳"
+   },
+   "short": "Guinée",
+   "big": "GUINÉE",
+   "voice_r": "La Guinée !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇭"
+   },
+   "short": "Cambodge",
+   "big": "CAMBODGE",
+   "voice_r": "Le Cambodge !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

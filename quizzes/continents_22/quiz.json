@@ -1,0 +1,221 @@
+{
+ "title": "QUEL CONTINENT ?",
+ "logo": "🧭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧭",
+   "🌍",
+   "🌎",
+   "🌏",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "SUR QUEL CONTINENT ?\n10 PAYS !",
+ "accroche_voice": "Sur quel continent se trouvent ces dix pays ?",
+ "default_qtext": "QUEL\nCONTINENT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇷",
+    "prompt": "Sur quel continent se trouve la Grèce ?",
+    "options": [
+     "Europe",
+     "Océanie",
+     "Asie",
+     "Amérique"
+    ],
+    "answer": 0
+   },
+   "short": "Europe",
+   "big": "A. EUROPE",
+   "voice_q": "Où se trouve la Grèce ?",
+   "voice_r": "En Europe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Sur quel continent se trouve la France ?",
+    "options": [
+     "Asie",
+     "Afrique",
+     "Océanie",
+     "Europe"
+    ],
+    "answer": 3
+   },
+   "short": "Europe",
+   "big": "D. EUROPE",
+   "voice_q": "Où se trouve la France ?",
+   "voice_r": "En Europe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇳",
+    "prompt": "Sur quel continent se trouve le Sénégal ?",
+    "options": [
+     "Europe",
+     "Amérique",
+     "Asie",
+     "Afrique"
+    ],
+    "answer": 3
+   },
+   "short": "Afrique",
+   "big": "D. AFRIQUE",
+   "voice_q": "Où se trouve le Sénégal ?",
+   "voice_r": "En Afrique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "Sur quel continent se trouve la Pologne ?",
+    "options": [
+     "Océanie",
+     "Amérique",
+     "Afrique",
+     "Europe"
+    ],
+    "answer": 3
+   },
+   "short": "Europe",
+   "big": "D. EUROPE",
+   "voice_q": "Où se trouve la Pologne ?",
+   "voice_r": "En Europe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "Sur quel continent se trouvent les Pays-Bas ?",
+    "options": [
+     "Afrique",
+     "Europe",
+     "Asie",
+     "Amérique"
+    ],
+    "answer": 1
+   },
+   "short": "Europe",
+   "big": "B. EUROPE",
+   "voice_q": "Où se trouvent les Pays-Bas ?",
+   "voice_r": "En Europe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇬",
+    "prompt": "Sur quel continent se trouve Singapour ?",
+    "options": [
+     "Amérique",
+     "Afrique",
+     "Asie",
+     "Europe"
+    ],
+    "answer": 2
+   },
+   "short": "Asie",
+   "big": "C. ASIE",
+   "voice_q": "Où se trouve Singapour ?",
+   "voice_r": "En Asie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇪",
+    "prompt": "Sur quel continent se trouve le Venezuela ?",
+    "options": [
+     "Europe",
+     "Afrique",
+     "Amérique",
+     "Océanie"
+    ],
+    "answer": 2
+   },
+   "short": "Amérique",
+   "big": "C. AMÉRIQUE",
+   "voice_q": "Où se trouve le Venezuela ?",
+   "voice_r": "En Amérique !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇿",
+    "prompt": "Sur quel continent se trouve le Kazakhstan ?",
+    "options": [
+     "Amérique",
+     "Océanie",
+     "Afrique",
+     "Asie"
+    ],
+    "answer": 3
+   },
+   "short": "Asie",
+   "big": "D. ASIE",
+   "voice_q": "Où se trouve le Kazakhstan ?",
+   "voice_r": "En Asie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇳",
+    "prompt": "Sur quel continent se trouve la Mongolie ?",
+    "options": [
+     "Europe",
+     "Océanie",
+     "Asie",
+     "Afrique"
+    ],
+    "answer": 2
+   },
+   "short": "Asie",
+   "big": "C. ASIE",
+   "voice_q": "Où se trouve la Mongolie ?",
+   "voice_r": "En Asie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇭",
+    "prompt": "Sur quel continent se trouve le Cambodge ?",
+    "options": [
+     "Océanie",
+     "Asie",
+     "Amérique",
+     "Afrique"
+    ],
+    "answer": 1
+   },
+   "short": "Asie",
+   "big": "B. ASIE",
+   "voice_q": "Où se trouve le Cambodge ?",
+   "voice_r": "En Asie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

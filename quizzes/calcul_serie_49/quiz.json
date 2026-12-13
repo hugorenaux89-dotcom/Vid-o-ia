@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "CALCUL MENTAL :\nTU TIENS JUSQU'AU BOUT ?",
+ "accroche_voice": "Calcul mental. Tu tiens jusqu'au bout ?",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "35 − 12 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "35 − 12 = 23"
+   },
+   "short": "23",
+   "big": "23",
+   "voice_q": "Trente-cinq moins douze ?",
+   "voice_r": "Vingt-trois !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "19 + 9 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "19 + 9 = 28"
+   },
+   "short": "28",
+   "big": "28",
+   "voice_q": "Dix-neuf plus neuf ?",
+   "voice_r": "Vingt-huit !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "26 − 10 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "26 − 10 = 16"
+   },
+   "short": "16",
+   "big": "16",
+   "voice_q": "Vingt-six moins dix ?",
+   "voice_r": "Seize !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "52 + 46 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "52 + 46 = 98"
+   },
+   "short": "98",
+   "big": "98",
+   "voice_q": "Cinquante-deux plus quarante-six ?",
+   "voice_r": "Quatre-vingt-dix-huit !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "72 + 75 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "72 + 75 = 147"
+   },
+   "short": "147",
+   "big": "147",
+   "voice_q": "Soixante-douze plus soixante-quinze ?",
+   "voice_r": "Cent quarante-sept !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "72 + 32 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "72 + 32 = 104"
+   },
+   "short": "104",
+   "big": "104",
+   "voice_q": "Soixante-douze plus trente-deux ?",
+   "voice_r": "Cent quatre !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "10 % de 300 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "10 % de 300 = 30"
+   },
+   "short": "30",
+   "big": "30",
+   "voice_q": "Dix pour cent de trois cents ?",
+   "voice_r": "Trente !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "13² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "13² = 169"
+   },
+   "short": "169",
+   "big": "169",
+   "voice_q": "Treize au carré ?",
+   "voice_r": "Cent soixante-neuf !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "46 × 18 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "46 × 18 = 828"
+   },
+   "short": "828",
+   "big": "828",
+   "voice_q": "Quarante-six fois dix-huit ?",
+   "voice_r": "Huit cent vingt-huit !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "49 × 12 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "49 × 12 = 588"
+   },
+   "short": "588",
+   "big": "588",
+   "voice_q": "Le dernier ! Quarante-neuf fois douze ?",
+   "voice_r": "Cinq cent quatre-vingt-huit !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

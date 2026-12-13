@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇹",
+    "text": "Varsovie est la capitale du Portugal.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Varsovie est la capitale du Portugal.",
+   "voice_r": "Faux ! C'est Lisbonne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇹",
+    "text": "Tallinn est la capitale de l'Italie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Tallinn est la capitale de l'Italie.",
+   "voice_r": "Faux ! C'est Rome !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇸🇪",
+    "text": "Stockholm est la capitale de la Suède.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Stockholm est la capitale de la Suède.",
+   "voice_r": "Vrai ! C'est bien Stockholm !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇺🇦",
+    "text": "Kiev est la capitale de l'Ukraine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Kiev est la capitale de l'Ukraine.",
+   "voice_r": "Vrai ! C'est bien Kiev !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇱",
+    "text": "Budapest est la capitale des Pays-Bas.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Budapest est la capitale des Pays-Bas.",
+   "voice_r": "Faux ! C'est Amsterdam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇨",
+    "text": "Prague est la capitale de Monaco.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Prague est la capitale de Monaco.",
+   "voice_r": "Faux ! C'est Monaco !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇶",
+    "text": "Bagdad est la capitale de l'Irak.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Bagdad est la capitale de l'Irak.",
+   "voice_r": "Vrai ! C'est bien Bagdad !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇩",
+    "text": "Chisinau est la capitale de la Moldavie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Chisinau est la capitale de la Moldavie.",
+   "voice_r": "Vrai ! C'est bien Chisinau !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇦",
+    "text": "Sarajevo est la capitale de la Bosnie-Herzégovine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Sarajevo est la capitale de la Bosnie-Herzégovine.",
+   "voice_r": "Vrai ! C'est bien Sarajevo !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇺🇿",
+    "text": "Jakarta est la capitale de l'Ouzbékistan.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Jakarta est la capitale de l'Ouzbékistan.",
+   "voice_r": "Faux ! C'est Tachkent !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

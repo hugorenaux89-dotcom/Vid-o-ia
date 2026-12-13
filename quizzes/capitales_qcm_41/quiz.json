@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "Quelle est la capitale du Portugal ?",
+    "options": [
+     "Zagreb",
+     "Varsovie",
+     "Londres",
+     "Lisbonne"
+    ],
+    "answer": 3
+   },
+   "short": "Lisbonne",
+   "big": "D. LISBONNE",
+   "voice_q": "Quelle est la capitale du Portugal ?",
+   "voice_r": "Lisbonne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇸",
+    "prompt": "Quelle est la capitale de l'Espagne ?",
+    "options": [
+     "Paris",
+     "Madrid",
+     "Lisbonne",
+     "Athènes"
+    ],
+    "answer": 1
+   },
+   "short": "Madrid",
+   "big": "B. MADRID",
+   "voice_q": "Quelle est la capitale de l'Espagne ?",
+   "voice_r": "Madrid !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "Quelle est la capitale du Vietnam ?",
+    "options": [
+     "Hanoï",
+     "Beyrouth",
+     "Téhéran",
+     "Manille"
+    ],
+    "answer": 0
+   },
+   "short": "Hanoï",
+   "big": "A. HANOÏ",
+   "voice_q": "Quelle est la capitale du Vietnam ?",
+   "voice_r": "Hanoï !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "Quelle est la capitale de la Croatie ?",
+    "options": [
+     "Monaco",
+     "Zagreb",
+     "Luxembourg",
+     "Berlin"
+    ],
+    "answer": 1
+   },
+   "short": "Zagreb",
+   "big": "B. ZAGREB",
+   "voice_q": "Quelle est la capitale de la Croatie ?",
+   "voice_r": "Zagreb !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇪",
+    "prompt": "Quelle est la capitale de l'Irlande ?",
+    "options": [
+     "Dublin",
+     "Nicosie",
+     "Minsk",
+     "Zagreb"
+    ],
+    "answer": 0
+   },
+   "short": "Dublin",
+   "big": "A. DUBLIN",
+   "voice_q": "Quelle est la capitale de l'Irlande ?",
+   "voice_r": "Dublin !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇺",
+    "prompt": "Quelle est la capitale du Luxembourg ?",
+    "options": [
+     "Ljubljana",
+     "Luxembourg",
+     "Bruxelles",
+     "Minsk"
+    ],
+    "answer": 1
+   },
+   "short": "Luxembourg",
+   "big": "B. LUXEMBOURG",
+   "voice_q": "Quelle est la capitale du Luxembourg ?",
+   "voice_r": "Luxembourg !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇷",
+    "prompt": "Quelle est la capitale de l'Iran ?",
+    "options": [
+     "Téhéran",
+     "Hanoï",
+     "Kuala Lumpur",
+     "Riyad"
+    ],
+    "answer": 0
+   },
+   "short": "Téhéran",
+   "big": "A. TÉHÉRAN",
+   "voice_q": "Quelle est la capitale de l'Iran ?",
+   "voice_r": "Téhéran !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇴",
+    "prompt": "Quelle est la capitale de la Jordanie ?",
+    "options": [
+     "Vientiane",
+     "Séoul",
+     "Amman",
+     "Manille"
+    ],
+    "answer": 2
+   },
+   "short": "Amman",
+   "big": "C. AMMAN",
+   "voice_q": "Quelle est la capitale de la Jordanie ?",
+   "voice_r": "Amman !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇷",
+    "prompt": "Quelle est la capitale de la Mauritanie ?",
+    "options": [
+     "Conakry",
+     "Nairobi",
+     "Kampala",
+     "Nouakchott"
+    ],
+    "answer": 3
+   },
+   "short": "Nouakchott",
+   "big": "D. NOUAKCHOTT",
+   "voice_q": "Quelle est la capitale de la Mauritanie ?",
+   "voice_r": "Nouakchott !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇳",
+    "prompt": "Quelle est la capitale de la Mongolie ?",
+    "options": [
+     "Tokyo",
+     "Astana",
+     "Oulan-Bator",
+     "Kuala Lumpur"
+    ],
+    "answer": 2
+   },
+   "short": "Oulan-Bator",
+   "big": "C. OULAN-BATOR",
+   "voice_q": "Quelle est la capitale de la Mongolie ?",
+   "voice_r": "Oulan-Bator !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

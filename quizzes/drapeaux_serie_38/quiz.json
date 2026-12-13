@@ -1,0 +1,137 @@
+{
+ "title": "DRAPEAUX DU MONDE",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇦🇺",
+   "🇧🇪",
+   "🇭🇹",
+   "🇮🇩",
+   "🇲🇨"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nNIVEAU FACILE À EXTRÊME !",
+ "accroche_voice": "Dix drapeaux, du plus facile au plus dur !",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇹"
+   },
+   "short": "Portugal",
+   "big": "PORTUGAL",
+   "voice_r": "Le Portugal !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇿"
+   },
+   "short": "Algérie",
+   "big": "ALGÉRIE",
+   "voice_r": "L'Algérie !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇻🇳"
+   },
+   "short": "Vietnam",
+   "big": "VIETNAM",
+   "voice_r": "Le Vietnam !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇷"
+   },
+   "short": "Argentine",
+   "big": "ARGENTINE",
+   "voice_r": "L'Argentine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇮"
+   },
+   "short": "Côte d'Ivoire",
+   "big": "CÔTE D'IVOIRE",
+   "voice_r": "La Côte d'Ivoire !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇾"
+   },
+   "short": "Malaisie",
+   "big": "MALAISIE",
+   "voice_r": "La Malaisie !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇻🇪"
+   },
+   "short": "Venezuela",
+   "big": "VENEZUELA",
+   "voice_r": "Le Venezuela !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇹"
+   },
+   "short": "Bhoutan",
+   "big": "BHOUTAN",
+   "voice_r": "Le Bhoutan !",
+   "voice_q": "Allez !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇴"
+   },
+   "short": "Jordanie",
+   "big": "JORDANIE",
+   "voice_r": "La Jordanie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇦"
+   },
+   "short": "Laos",
+   "big": "LAOS",
+   "voice_r": "Le Laos !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

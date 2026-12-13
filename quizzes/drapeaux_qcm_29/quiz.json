@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇧🇬",
+   "🇵🇭",
+   "🇵🇱",
+   "🇨🇿",
+   "🇯🇴"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Gabon",
+     "Sénégal",
+     "Niger",
+     "Algérie"
+    ],
+    "answer": 3
+   },
+   "short": "Algérie",
+   "big": "D. ALGÉRIE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "L'Algérie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Espagne",
+     "Bulgarie",
+     "Serbie",
+     "Royaume-Uni"
+    ],
+    "answer": 3
+   },
+   "short": "Royaume-Uni",
+   "big": "D. ROYAUME-UNI",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Royaume-Uni !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Fidji",
+     "Nouvelle-Zélande",
+     "Papouasie-Nouvelle-Guinée",
+     "Australie"
+    ],
+    "answer": 1
+   },
+   "short": "Nouvelle-Zélan",
+   "big": "B. NOUVELLE-ZÉLANDE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Nouvelle-Zélande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Lettonie",
+     "Danemark",
+     "Suède",
+     "Finlande"
+    ],
+    "answer": 3
+   },
+   "short": "Finlande",
+   "big": "D. FINLANDE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Finlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Espagne",
+     "Norvège",
+     "Lituanie",
+     "Islande"
+    ],
+    "answer": 1
+   },
+   "short": "Norvège",
+   "big": "B. NORVÈGE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Norvège !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇬",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Maurice",
+     "Tanzanie",
+     "Éthiopie",
+     "Nigeria"
+    ],
+    "answer": 3
+   },
+   "short": "Nigeria",
+   "big": "D. NIGERIA",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Nigeria !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bolivie",
+     "Venezuela",
+     "Argentine",
+     "Cuba"
+    ],
+    "answer": 3
+   },
+   "short": "Cuba",
+   "big": "D. CUBA",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Cuba !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇬",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Nouvelle-Zélande",
+     "Australie",
+     "Fidji",
+     "Papouasie-Nouvelle-Guinée"
+    ],
+    "answer": 3
+   },
+   "short": "Papouasie-Nouv",
+   "big": "D. PAPOUASIE-NOUVELLE-GUINÉE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Papouasie-Nouvelle-Guinée !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇯",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bénin",
+     "Burkina Faso",
+     "Maurice",
+     "Nigeria"
+    ],
+    "answer": 0
+   },
+   "short": "Bénin",
+   "big": "A. BÉNIN",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Bénin !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇬",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Rwanda",
+     "Ouganda",
+     "Angola",
+     "Togo"
+    ],
+    "answer": 3
+   },
+   "short": "Togo",
+   "big": "D. TOGO",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Togo !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇷",
+    "prompt": "Quelle est la capitale de la Grèce ?",
+    "options": [
+     "Tirana",
+     "Athènes",
+     "Lisbonne",
+     "Vilnius"
+    ],
+    "answer": 1
+   },
+   "short": "Athènes",
+   "big": "B. ATHÈNES",
+   "voice_q": "Quelle est la capitale de la Grèce ?",
+   "voice_r": "Athènes !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "Quelle est la capitale du Royaume-Uni ?",
+    "options": [
+     "Londres",
+     "Nicosie",
+     "Amsterdam",
+     "Belgrade"
+    ],
+    "answer": 0
+   },
+   "short": "Londres",
+   "big": "A. LONDRES",
+   "voice_q": "Quelle est la capitale du Royaume-Uni ?",
+   "voice_r": "Londres !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "Quelle est la capitale de la Suisse ?",
+    "options": [
+     "Prague",
+     "Helsinki",
+     "Berne",
+     "Kiev"
+    ],
+    "answer": 2
+   },
+   "short": "Berne",
+   "big": "C. BERNE",
+   "voice_q": "Quelle est la capitale de la Suisse ?",
+   "voice_r": "Berne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "Quelle est la capitale de la Suède ?",
+    "options": [
+     "Sofia",
+     "Stockholm",
+     "Sarajevo",
+     "Oslo"
+    ],
+    "answer": 1
+   },
+   "short": "Stockholm",
+   "big": "B. STOCKHOLM",
+   "voice_q": "Quelle est la capitale de la Suède ?",
+   "voice_r": "Stockholm !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇰",
+    "prompt": "Quelle est la capitale du Danemark ?",
+    "options": [
+     "Varsovie",
+     "Sofia",
+     "Copenhague",
+     "Lisbonne"
+    ],
+    "answer": 2
+   },
+   "short": "Copenhague",
+   "big": "C. COPENHAGUE",
+   "voice_q": "Quelle est la capitale du Danemark ?",
+   "voice_r": "Copenhague !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇪",
+    "prompt": "Quelle est la capitale des Émirats arabes unis ?",
+    "options": [
+     "Doha",
+     "Thimphou",
+     "Abou Dabi",
+     "Astana"
+    ],
+    "answer": 2
+   },
+   "short": "Abou Dabi",
+   "big": "C. ABOU DABI",
+   "voice_q": "Quelle est la capitale des Émirats arabes unis ?",
+   "voice_r": "Abou Dabi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇿",
+    "prompt": "Quelle est la capitale de la Tchéquie ?",
+    "options": [
+     "Dublin",
+     "Berne",
+     "Prague",
+     "Berlin"
+    ],
+    "answer": 2
+   },
+   "short": "Prague",
+   "big": "C. PRAGUE",
+   "voice_q": "Quelle est la capitale de la Tchéquie ?",
+   "voice_r": "Prague !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇮",
+    "prompt": "Quelle est la capitale de la Slovénie ?",
+    "options": [
+     "Lisbonne",
+     "Paris",
+     "Sofia",
+     "Ljubljana"
+    ],
+    "answer": 3
+   },
+   "short": "Ljubljana",
+   "big": "D. LJUBLJANA",
+   "voice_q": "Quelle est la capitale de la Slovénie ?",
+   "voice_r": "Ljubljana !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇰",
+    "prompt": "Quelle est la capitale de la Macédoine du Nord ?",
+    "options": [
+     "Skopje",
+     "Bruxelles",
+     "Tallinn",
+     "Nicosie"
+    ],
+    "answer": 0
+   },
+   "short": "Skopje",
+   "big": "A. SKOPJE",
+   "voice_q": "Quelle est la capitale de la Macédoine du Nord ?",
+   "voice_r": "Skopje !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇬",
+    "prompt": "Quelle est la capitale de la Papouasie-Nouvelle-Guinée ?",
+    "options": [
+     "Suva",
+     "Port Moresby",
+     "Wellington",
+     "Canberra"
+    ],
+    "answer": 1
+   },
+   "short": "Port Moresby",
+   "big": "B. PORT MORESBY",
+   "voice_q": "Quelle est la capitale de la Papouasie-Nouvelle-Guinée ?",
+   "voice_r": "Port Moresby !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

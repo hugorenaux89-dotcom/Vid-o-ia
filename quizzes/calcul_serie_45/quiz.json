@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "10 CALCULS :\nSANS CALCULATRICE !",
+ "accroche_voice": "Dix calculs, sans calculatrice !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "25 − 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "25 − 3 = 22"
+   },
+   "short": "22",
+   "big": "22",
+   "voice_q": "Vingt-cinq moins trois ?",
+   "voice_r": "Vingt-deux !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "27 − 12 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "27 − 12 = 15"
+   },
+   "short": "15",
+   "big": "15",
+   "voice_q": "Vingt-sept moins douze ?",
+   "voice_r": "Quinze !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "17 + 19 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "17 + 19 = 36"
+   },
+   "short": "36",
+   "big": "36",
+   "voice_q": "Dix-sept plus dix-neuf ?",
+   "voice_r": "Trente-six !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "57 + 61 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "57 + 61 = 118"
+   },
+   "short": "118",
+   "big": "118",
+   "voice_q": "Cinquante-sept plus soixante et un ?",
+   "voice_r": "Cent dix-huit !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "29 + 56 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "29 + 56 = 85"
+   },
+   "short": "85",
+   "big": "85",
+   "voice_q": "Vingt-neuf plus cinquante-six ?",
+   "voice_r": "Quatre-vingt-cinq !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "36 ÷ 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "36 ÷ 4 = 9"
+   },
+   "short": "9",
+   "big": "9",
+   "voice_q": "Trente-six divisé par quatre ?",
+   "voice_r": "Neuf !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "25 % de 60 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "25 % de 60 = 15"
+   },
+   "short": "15",
+   "big": "15",
+   "voice_q": "Vingt-cinq pour cent de soixante ?",
+   "voice_r": "Quinze !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "50 % de 400 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "50 % de 400 = 200"
+   },
+   "short": "200",
+   "big": "200",
+   "voice_q": "Cinquante pour cent de quatre cents ?",
+   "voice_r": "Deux cents !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "27 × 12 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "27 × 12 = 324"
+   },
+   "short": "324",
+   "big": "324",
+   "voice_q": "Vingt-sept fois douze ?",
+   "voice_r": "Trois cent vingt-quatre !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "26 × 14 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "26 × 14 = 364"
+   },
+   "short": "364",
+   "big": "364",
+   "voice_q": "Le dernier ! Vingt-six fois quatorze ?",
+   "voice_r": "Trois cent soixante-quatre !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

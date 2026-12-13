@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "Quelle est la capitale des États-Unis ?",
+    "options": [
+     "Washington",
+     "Santiago",
+     "Kingston",
+     "Mexico"
+    ],
+    "answer": 0
+   },
+   "short": "Washington",
+   "big": "A. WASHINGTON",
+   "voice_q": "Quelle est la capitale des États-Unis ?",
+   "voice_r": "Washington !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "Quelle est la capitale de l'Allemagne ?",
+    "options": [
+     "Berlin",
+     "Paris",
+     "Copenhague",
+     "Minsk"
+    ],
+    "answer": 0
+   },
+   "short": "Berlin",
+   "big": "A. BERLIN",
+   "voice_q": "Quelle est la capitale de l'Allemagne ?",
+   "voice_r": "Berlin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇭",
+    "prompt": "Quelle est la capitale de la Thaïlande ?",
+    "options": [
+     "Kuala Lumpur",
+     "Hanoï",
+     "Tokyo",
+     "Bangkok"
+    ],
+    "answer": 3
+   },
+   "short": "Bangkok",
+   "big": "D. BANGKOK",
+   "voice_q": "Quelle est la capitale de la Thaïlande ?",
+   "voice_r": "Bangkok !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "Quelle est la capitale de l'Argentine ?",
+    "options": [
+     "Buenos Aires",
+     "Montevideo",
+     "Caracas",
+     "Washington"
+    ],
+    "answer": 0
+   },
+   "short": "Buenos Aires",
+   "big": "A. BUENOS AIRES",
+   "voice_q": "Quelle est la capitale de l'Argentine ?",
+   "voice_r": "Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "Quelle est la capitale de la Pologne ?",
+    "options": [
+     "Amsterdam",
+     "Reykjavik",
+     "Bucarest",
+     "Varsovie"
+    ],
+    "answer": 3
+   },
+   "short": "Varsovie",
+   "big": "D. VARSOVIE",
+   "voice_q": "Quelle est la capitale de la Pologne ?",
+   "voice_r": "Varsovie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇧",
+    "prompt": "Quelle est la capitale du Liban ?",
+    "options": [
+     "Singapour",
+     "Phnom Penh",
+     "Beyrouth",
+     "Katmandou"
+    ],
+    "answer": 2
+   },
+   "short": "Beyrouth",
+   "big": "C. BEYROUTH",
+   "voice_q": "Quelle est la capitale du Liban ?",
+   "voice_r": "Beyrouth !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇪",
+    "prompt": "Quelle est la capitale du Pérou ?",
+    "options": [
+     "Caracas",
+     "San José",
+     "Lima",
+     "Santiago"
+    ],
+    "answer": 2
+   },
+   "short": "Lima",
+   "big": "C. LIMA",
+   "voice_q": "Quelle est la capitale du Pérou ?",
+   "voice_r": "Lima !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇿",
+    "prompt": "Quelle est la capitale du Kazakhstan ?",
+    "options": [
+     "Astana",
+     "New Delhi",
+     "Beyrouth",
+     "Oulan-Bator"
+    ],
+    "answer": 0
+   },
+   "short": "Astana",
+   "big": "A. ASTANA",
+   "voice_q": "Quelle est la capitale du Kazakhstan ?",
+   "voice_r": "Astana !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇺",
+    "prompt": "Quelle est la capitale de Maurice ?",
+    "options": [
+     "Nouakchott",
+     "Port-Louis",
+     "Tripoli",
+     "Le Caire"
+    ],
+    "answer": 1
+   },
+   "short": "Port-Louis",
+   "big": "B. PORT-LOUIS",
+   "voice_q": "Quelle est la capitale de Maurice ?",
+   "voice_r": "Port-Louis !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇳",
+    "prompt": "Quelle est la capitale de la Guinée ?",
+    "options": [
+     "Nairobi",
+     "Conakry",
+     "Niamey",
+     "Tunis"
+    ],
+    "answer": 1
+   },
+   "short": "Conakry",
+   "big": "B. CONAKRY",
+   "voice_q": "Quelle est la capitale de la Guinée ?",
+   "voice_r": "Conakry !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

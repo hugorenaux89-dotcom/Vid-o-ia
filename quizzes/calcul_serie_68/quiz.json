@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "TON CERVEAU\nEST-IL RAPIDE ?",
+ "accroche_voice": "Ton cerveau est-il rapide ? Dix calculs !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "13 + 7 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "13 + 7 = 20"
+   },
+   "short": "20",
+   "big": "20",
+   "voice_q": "Treize plus sept ?",
+   "voice_r": "Vingt !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "4 + 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "4 + 5 = 9"
+   },
+   "short": "9",
+   "big": "9",
+   "voice_q": "Quatre plus cinq ?",
+   "voice_r": "Neuf !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "59 − 12 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "59 − 12 = 47"
+   },
+   "short": "47",
+   "big": "47",
+   "voice_q": "Cinquante-neuf moins douze ?",
+   "voice_r": "Quarante-sept !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "4 + 5 × 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "4 + 5 × 3 = 19"
+   },
+   "short": "19",
+   "big": "19",
+   "voice_q": "Attention ! quatre plus cinq fois trois ?",
+   "voice_r": "Dix-neuf !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "19 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "19 × 5 = 95"
+   },
+   "short": "95",
+   "big": "95",
+   "voice_q": "Dix-neuf fois cinq ?",
+   "voice_r": "Quatre-vingt-quinze !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "2 + 3 × 2 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "2 + 3 × 2 = 8"
+   },
+   "short": "8",
+   "big": "8",
+   "voice_q": "Attention ! deux plus trois fois deux ?",
+   "voice_r": "Huit !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "29 × 19 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "29 × 19 = 551"
+   },
+   "short": "551",
+   "big": "551",
+   "voice_q": "Vingt-neuf fois dix-neuf ?",
+   "voice_r": "Cinq cent cinquante et un !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "20 × 17 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "20 × 17 = 340"
+   },
+   "short": "340",
+   "big": "340",
+   "voice_q": "Vingt fois dix-sept ?",
+   "voice_r": "Trois cent quarante !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 20 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 20 = 210"
+   },
+   "short": "210",
+   "big": "210",
+   "voice_q": "La somme des nombres de un à vingt ?",
+   "voice_r": "Deux cent dix !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(9 + 18) × 7 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(9 + 18) × 7 = 189"
+   },
+   "short": "189",
+   "big": "189",
+   "voice_q": "Le dernier ! Neuf plus dix-huit, le tout fois sept ?",
+   "voice_r": "Cent quatre-vingt-neuf !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

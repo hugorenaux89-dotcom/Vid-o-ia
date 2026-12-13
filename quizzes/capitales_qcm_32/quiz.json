@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "Quelle est la capitale de l'Italie ?",
+    "options": [
+     "Rome",
+     "Kiev",
+     "Budapest",
+     "Minsk"
+    ],
+    "answer": 0
+   },
+   "short": "Rome",
+   "big": "A. ROME",
+   "voice_q": "Quelle est la capitale de l'Italie ?",
+   "voice_r": "Rome !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "Quelle est la capitale de l'Inde ?",
+    "options": [
+     "New Delhi",
+     "Tokyo",
+     "Ankara",
+     "Kaboul"
+    ],
+    "answer": 0
+   },
+   "short": "New Delhi",
+   "big": "A. NEW DELHI",
+   "voice_q": "Quelle est la capitale de l'Inde ?",
+   "voice_r": "New Delhi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "Quelle est la capitale de la Suède ?",
+    "options": [
+     "Ljubljana",
+     "Bucarest",
+     "Stockholm",
+     "Lisbonne"
+    ],
+    "answer": 2
+   },
+   "short": "Stockholm",
+   "big": "C. STOCKHOLM",
+   "voice_q": "Quelle est la capitale de la Suède ?",
+   "voice_r": "Stockholm !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "Quelle est la capitale de la Nouvelle-Zélande ?",
+    "options": [
+     "Suva",
+     "Wellington",
+     "Canberra",
+     "Port Moresby"
+    ],
+    "answer": 1
+   },
+   "short": "Wellington",
+   "big": "B. WELLINGTON",
+   "voice_q": "Quelle est la capitale de la Nouvelle-Zélande ?",
+   "voice_r": "Wellington !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "Quelle est la capitale du Vietnam ?",
+    "options": [
+     "Bagdad",
+     "Hanoï",
+     "Bangkok",
+     "Amman"
+    ],
+    "answer": 1
+   },
+   "short": "Hanoï",
+   "big": "B. HANOÏ",
+   "voice_q": "Quelle est la capitale du Vietnam ?",
+   "voice_r": "Hanoï !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇩",
+    "prompt": "Quelle est la capitale de l'Indonésie ?",
+    "options": [
+     "Oulan-Bator",
+     "Singapour",
+     "Astana",
+     "Jakarta"
+    ],
+    "answer": 3
+   },
+   "short": "Jakarta",
+   "big": "D. JAKARTA",
+   "voice_q": "Quelle est la capitale de l'Indonésie ?",
+   "voice_r": "Jakarta !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇨",
+    "prompt": "Quelle est la capitale de Monaco ?",
+    "options": [
+     "Monaco",
+     "Madrid",
+     "Amsterdam",
+     "La Valette"
+    ],
+    "answer": 0
+   },
+   "short": "Monaco",
+   "big": "A. MONACO",
+   "voice_q": "Quelle est la capitale de Monaco ?",
+   "voice_r": "Monaco !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇯",
+    "prompt": "Quelle est la capitale du Bénin ?",
+    "options": [
+     "Rabat",
+     "Porto-Novo",
+     "Bamako",
+     "Ouagadougou"
+    ],
+    "answer": 1
+   },
+   "short": "Porto-Novo",
+   "big": "B. PORTO-NOVO",
+   "voice_q": "Quelle est la capitale du Bénin ?",
+   "voice_r": "Porto-Novo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇩",
+    "prompt": "Quelle est la capitale du Bangladesh ?",
+    "options": [
+     "Damas",
+     "Kaboul",
+     "Dacca",
+     "Hanoï"
+    ],
+    "answer": 2
+   },
+   "short": "Dacca",
+   "big": "C. DACCA",
+   "voice_q": "Quelle est la capitale du Bangladesh ?",
+   "voice_r": "Dacca !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇿",
+    "prompt": "Quelle est la capitale de la Tanzanie ?",
+    "options": [
+     "Porto-Novo",
+     "Dodoma",
+     "Tripoli",
+     "Yamoussoukro"
+    ],
+    "answer": 1
+   },
+   "short": "Dodoma",
+   "big": "B. DODOMA",
+   "voice_q": "Quelle est la capitale de la Tanzanie ?",
+   "voice_r": "Dodoma !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

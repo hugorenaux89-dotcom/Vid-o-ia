@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇭🇹",
+   "🇨🇮",
+   "🇲🇳",
+   "🇰🇪",
+   "🇧🇪"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Fidji",
+     "Nouvelle-Zélande",
+     "Papouasie-Nouvelle-Guinée",
+     "Australie"
+    ],
+    "answer": 3
+   },
+   "short": "Australie",
+   "big": "D. AUSTRALIE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "L'Australie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Chine",
+     "Syrie",
+     "Arabie saoudite",
+     "Japon"
+    ],
+    "answer": 0
+   },
+   "short": "Chine",
+   "big": "A. CHINE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Chine !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇰",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Danemark",
+     "Italie",
+     "France",
+     "Slovénie"
+    ],
+    "answer": 0
+   },
+   "short": "Danemark",
+   "big": "A. DANEMARK",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Danemark !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Biélorussie",
+     "Tchéquie",
+     "Estonie",
+     "Ukraine"
+    ],
+    "answer": 3
+   },
+   "short": "Ukraine",
+   "big": "D. UKRAINE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Ukraine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Niger",
+     "Burkina Faso",
+     "Afrique du Sud",
+     "Éthiopie"
+    ],
+    "answer": 2
+   },
+   "short": "Afrique du Sud",
+   "big": "C. AFRIQUE DU SUD",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Afrique du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Mali",
+     "Madagascar",
+     "Cameroun",
+     "RD Congo"
+    ],
+    "answer": 0
+   },
+   "short": "Mali",
+   "big": "A. MALI",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Mali !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇸",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Luxembourg",
+     "Roumanie",
+     "Serbie",
+     "Chypre"
+    ],
+    "answer": 2
+   },
+   "short": "Serbie",
+   "big": "C. SERBIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Serbie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Russie",
+     "Monaco",
+     "Malte",
+     "Norvège"
+    ],
+    "answer": 2
+   },
+   "short": "Malte",
+   "big": "C. MALTE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Malte !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Ouganda",
+     "Cameroun",
+     "Libye",
+     "Tanzanie"
+    ],
+    "answer": 3
+   },
+   "short": "Tanzanie",
+   "big": "D. TANZANIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Tanzanie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Jordanie",
+     "Cambodge",
+     "Népal",
+     "Inde"
+    ],
+    "answer": 1
+   },
+   "short": "Cambodge",
+   "big": "B. CAMBODGE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Cambodge !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

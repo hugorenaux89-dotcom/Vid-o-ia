@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "Quelle est la capitale de la Chine ?",
+    "options": [
+     "Pékin",
+     "Téhéran",
+     "Jakarta",
+     "Amman"
+    ],
+    "answer": 0
+   },
+   "short": "Pékin",
+   "big": "A. PÉKIN",
+   "voice_q": "Quelle est la capitale de la Chine ?",
+   "voice_r": "Pékin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "Quelle est la capitale du Canada ?",
+    "options": [
+     "San José",
+     "Kingston",
+     "Caracas",
+     "Ottawa"
+    ],
+    "answer": 3
+   },
+   "short": "Ottawa",
+   "big": "D. OTTAWA",
+   "voice_q": "Quelle est la capitale du Canada ?",
+   "voice_r": "Ottawa !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇳",
+    "prompt": "Quelle est la capitale du Sénégal ?",
+    "options": [
+     "Khartoum",
+     "Niamey",
+     "Le Caire",
+     "Dakar"
+    ],
+    "answer": 3
+   },
+   "short": "Dakar",
+   "big": "D. DAKAR",
+   "voice_q": "Quelle est la capitale du Sénégal ?",
+   "voice_r": "Dakar !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "Quelle est la capitale de la Côte d'Ivoire ?",
+    "options": [
+     "Yamoussoukro",
+     "Tripoli",
+     "Nairobi",
+     "Libreville"
+    ],
+    "answer": 0
+   },
+   "short": "Yamoussoukro",
+   "big": "A. YAMOUSSOUKRO",
+   "voice_q": "Quelle est la capitale de la Côte d'Ivoire ?",
+   "voice_r": "Yamoussoukro !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇷",
+    "prompt": "Quelle est la capitale de la Corée du Sud ?",
+    "options": [
+     "Pékin",
+     "Séoul",
+     "Manille",
+     "Doha"
+    ],
+    "answer": 1
+   },
+   "short": "Séoul",
+   "big": "B. SÉOUL",
+   "voice_q": "Quelle est la capitale de la Corée du Sud ?",
+   "voice_r": "Séoul !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇪",
+    "prompt": "Quelle est la capitale du Kenya ?",
+    "options": [
+     "Luanda",
+     "Nairobi",
+     "Alger",
+     "Libreville"
+    ],
+    "answer": 1
+   },
+   "short": "Nairobi",
+   "big": "B. NAIROBI",
+   "voice_q": "Quelle est la capitale du Kenya ?",
+   "voice_r": "Nairobi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇰",
+    "prompt": "Quelle est la capitale du Pakistan ?",
+    "options": [
+     "Islamabad",
+     "Séoul",
+     "Bangkok",
+     "Abou Dabi"
+    ],
+    "answer": 0
+   },
+   "short": "Islamabad",
+   "big": "A. ISLAMABAD",
+   "voice_q": "Quelle est la capitale du Pakistan ?",
+   "voice_r": "Islamabad !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇱",
+    "prompt": "Quelle est la capitale de l'Albanie ?",
+    "options": [
+     "Riga",
+     "Tirana",
+     "Reykjavik",
+     "Oslo"
+    ],
+    "answer": 1
+   },
+   "short": "Tirana",
+   "big": "B. TIRANA",
+   "voice_q": "Quelle est la capitale de l'Albanie ?",
+   "voice_r": "Tirana !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇾",
+    "prompt": "Quelle est la capitale du Paraguay ?",
+    "options": [
+     "Caracas",
+     "La Havane",
+     "Bogota",
+     "Asuncion"
+    ],
+    "answer": 3
+   },
+   "short": "Asuncion",
+   "big": "D. ASUNCION",
+   "voice_q": "Quelle est la capitale du Paraguay ?",
+   "voice_r": "Asuncion !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇾",
+    "prompt": "Quelle est la capitale de Chypre ?",
+    "options": [
+     "Sofia",
+     "Nicosie",
+     "Dublin",
+     "Tallinn"
+    ],
+    "answer": 1
+   },
+   "short": "Nicosie",
+   "big": "B. NICOSIE",
+   "voice_q": "Quelle est la capitale de Chypre ?",
+   "voice_r": "Nicosie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

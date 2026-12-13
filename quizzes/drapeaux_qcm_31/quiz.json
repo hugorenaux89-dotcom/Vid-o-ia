@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇬🇭",
+   "🇳🇵",
+   "🇬🇹",
+   "🇯🇲",
+   "🇺🇿"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Thaïlande",
+     "Inde",
+     "Vietnam",
+     "Mongolie"
+    ],
+    "answer": 1
+   },
+   "short": "Inde",
+   "big": "B. INDE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "L'Inde !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇬",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Afrique du Sud",
+     "Mauritanie",
+     "Égypte",
+     "Tchad"
+    ],
+    "answer": 2
+   },
+   "short": "Égypte",
+   "big": "C. ÉGYPTE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Égypte !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Irlande",
+     "Suède",
+     "Belgique",
+     "Serbie"
+    ],
+    "answer": 0
+   },
+   "short": "Irlande",
+   "big": "A. IRLANDE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Irlande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Niger",
+     "Tunisie",
+     "Libye",
+     "Côte d'Ivoire"
+    ],
+    "answer": 3
+   },
+   "short": "Côte d'Ivoire",
+   "big": "D. CÔTE D'IVOIRE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Côte d'Ivoire !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Pays-Bas",
+     "Malte",
+     "Chypre",
+     "Finlande"
+    ],
+    "answer": 3
+   },
+   "short": "Finlande",
+   "big": "D. FINLANDE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Finlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bangladesh",
+     "Iran",
+     "Malaisie",
+     "Singapour"
+    ],
+    "answer": 1
+   },
+   "short": "Iran",
+   "big": "B. IRAN",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "L'Iran !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Mali",
+     "Nigeria",
+     "Ghana",
+     "Maurice"
+    ],
+    "answer": 2
+   },
+   "short": "Ghana",
+   "big": "C. GHANA",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Ghana !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇰",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Laos",
+     "Népal",
+     "Chine",
+     "Sri Lanka"
+    ],
+    "answer": 3
+   },
+   "short": "Sri Lanka",
+   "big": "D. SRI LANKA",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Sri Lanka !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Mongolie",
+     "Chine",
+     "Laos",
+     "Malaisie"
+    ],
+    "answer": 0
+   },
+   "short": "Mongolie",
+   "big": "A. MONGOLIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Mongolie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Monténégro",
+     "Ukraine",
+     "Biélorussie",
+     "Malte"
+    ],
+    "answer": 0
+   },
+   "short": "Monténégro",
+   "big": "A. MONTÉNÉGRO",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Monténégro !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

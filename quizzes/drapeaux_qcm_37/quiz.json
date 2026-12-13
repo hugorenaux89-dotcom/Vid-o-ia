@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇨🇿",
+   "🇦🇫",
+   "🇨🇲",
+   "🇲🇳",
+   "🇲🇽"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Kenya",
+     "Bénin",
+     "Rwanda",
+     "Maroc"
+    ],
+    "answer": 3
+   },
+   "short": "Maroc",
+   "big": "D. MAROC",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Maroc !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Finlande",
+     "Belgique",
+     "Biélorussie",
+     "Russie"
+    ],
+    "answer": 1
+   },
+   "short": "Belgique",
+   "big": "B. BELGIQUE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Belgique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Moldavie",
+     "Russie",
+     "Irlande",
+     "Pologne"
+    ],
+    "answer": 3
+   },
+   "short": "Pologne",
+   "big": "D. POLOGNE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Pologne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tchéquie",
+     "Irlande",
+     "Pologne",
+     "Moldavie"
+    ],
+    "answer": 1
+   },
+   "short": "Irlande",
+   "big": "B. IRLANDE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Irlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇰",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Danemark",
+     "Monténégro",
+     "Finlande",
+     "France"
+    ],
+    "answer": 0
+   },
+   "short": "Danemark",
+   "big": "A. DANEMARK",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Danemark !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Équateur",
+     "Panama",
+     "Mexique",
+     "Jamaïque"
+    ],
+    "answer": 1
+   },
+   "short": "Panama",
+   "big": "B. PANAMA",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Panama !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Norvège",
+     "Grèce",
+     "Hongrie",
+     "Serbie"
+    ],
+    "answer": 2
+   },
+   "short": "Hongrie",
+   "big": "C. HONGRIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Hongrie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Belgique",
+     "Islande",
+     "Danemark",
+     "Biélorussie"
+    ],
+    "answer": 3
+   },
+   "short": "Biélorussie",
+   "big": "D. BIÉLORUSSIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Biélorussie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇨",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Jamaïque",
+     "Bolivie",
+     "Équateur",
+     "Panama"
+    ],
+    "answer": 2
+   },
+   "short": "Équateur",
+   "big": "C. ÉQUATEUR",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Équateur !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Kazakhstan",
+     "Syrie",
+     "Thaïlande",
+     "Vietnam"
+    ],
+    "answer": 1
+   },
+   "short": "Syrie",
+   "big": "B. SYRIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Syrie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

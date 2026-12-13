@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "Quelle est la capitale de l'Italie ?",
+    "options": [
+     "Chisinau",
+     "Rome",
+     "Bratislava",
+     "Paris"
+    ],
+    "answer": 1
+   },
+   "short": "Rome",
+   "big": "B. ROME",
+   "voice_q": "Quelle est la capitale de l'Italie ?",
+   "voice_r": "Rome !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "Quelle est la capitale de l'Inde ?",
+    "options": [
+     "Kaboul",
+     "New Delhi",
+     "Tachkent",
+     "Katmandou"
+    ],
+    "answer": 1
+   },
+   "short": "New Delhi",
+   "big": "B. NEW DELHI",
+   "voice_q": "Quelle est la capitale de l'Inde ?",
+   "voice_r": "New Delhi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇳",
+    "prompt": "Quelle est la capitale de la Tunisie ?",
+    "options": [
+     "Kampala",
+     "Tunis",
+     "Nairobi",
+     "Abuja"
+    ],
+    "answer": 1
+   },
+   "short": "Tunis",
+   "big": "B. TUNIS",
+   "voice_q": "Quelle est la capitale de la Tunisie ?",
+   "voice_r": "Tunis !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "Quelle est la capitale de la Finlande ?",
+    "options": [
+     "La Valette",
+     "Copenhague",
+     "Bucarest",
+     "Helsinki"
+    ],
+    "answer": 3
+   },
+   "short": "Helsinki",
+   "big": "D. HELSINKI",
+   "voice_q": "Quelle est la capitale de la Finlande ?",
+   "voice_r": "Helsinki !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇲",
+    "prompt": "Quelle est la capitale du Cameroun ?",
+    "options": [
+     "Porto-Novo",
+     "Nairobi",
+     "Tunis",
+     "Yaoundé"
+    ],
+    "answer": 3
+   },
+   "short": "Yaoundé",
+   "big": "D. YAOUNDÉ",
+   "voice_q": "Quelle est la capitale du Cameroun ?",
+   "voice_r": "Yaoundé !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇸",
+    "prompt": "Quelle est la capitale de la Serbie ?",
+    "options": [
+     "Belgrade",
+     "La Valette",
+     "Oslo",
+     "Tirana"
+    ],
+    "answer": 0
+   },
+   "short": "Belgrade",
+   "big": "A. BELGRADE",
+   "voice_q": "Quelle est la capitale de la Serbie ?",
+   "voice_r": "Belgrade !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇪",
+    "prompt": "Quelle est la capitale du Venezuela ?",
+    "options": [
+     "Kingston",
+     "Mexico",
+     "Caracas",
+     "Brasilia"
+    ],
+    "answer": 2
+   },
+   "short": "Caracas",
+   "big": "C. CARACAS",
+   "voice_q": "Quelle est la capitale du Venezuela ?",
+   "voice_r": "Caracas !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇦",
+    "prompt": "Quelle est la capitale du Laos ?",
+    "options": [
+     "Kuala Lumpur",
+     "Vientiane",
+     "Beyrouth",
+     "Hanoï"
+    ],
+    "answer": 1
+   },
+   "short": "Vientiane",
+   "big": "B. VIENTIANE",
+   "voice_q": "Quelle est la capitale du Laos ?",
+   "voice_r": "Vientiane !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇪",
+    "prompt": "Quelle est la capitale du Monténégro ?",
+    "options": [
+     "Podgorica",
+     "Amsterdam",
+     "Madrid",
+     "Berlin"
+    ],
+    "answer": 0
+   },
+   "short": "Podgorica",
+   "big": "A. PODGORICA",
+   "voice_q": "Quelle est la capitale du Monténégro ?",
+   "voice_r": "Podgorica !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇩",
+    "prompt": "Quelle est la capitale de la Moldavie ?",
+    "options": [
+     "La Valette",
+     "Chisinau",
+     "Dublin",
+     "Rome"
+    ],
+    "answer": 1
+   },
+   "short": "Chisinau",
+   "big": "B. CHISINAU",
+   "voice_q": "Quelle est la capitale de la Moldavie ?",
+   "voice_r": "Chisinau !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
