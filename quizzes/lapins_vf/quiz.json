@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐰",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐰",
+   "🥕",
+   "🌾",
+   "👂",
+   "🌙"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES LAPINS !",
+ "accroche_voice": "Vrai ou faux, spécial lapins. Saute dans le quiz !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦷",
+    "text": "Les dents du lapin poussent pendant toute sa vie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les dents du lapin poussent pendant toute sa vie.",
+   "voice_r": "Vrai ! Il doit ronger pour les user !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👀",
+    "text": "Le lapin peut voir presque tout autour de lui.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le lapin peut voir presque tout autour de lui.",
+   "voice_r": "Vrai ! Ses yeux sur les côtés surveillent tout !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎉",
+    "text": "Un lapin heureux peut faire des bonds en l'air.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un lapin heureux peut faire des bonds en l'air.",
+   "voice_r": "Vrai ! Il saute et se tortille de joie !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥕",
+    "text": "Les carottes sont la nourriture idéale du lapin.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les carottes sont la nourriture idéale du lapin.",
+   "voice_r": "Faux ! Il lui faut surtout du foin !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🤢",
+    "text": "Le lapin ne peut pas vomir.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le lapin ne peut pas vomir.",
+   "voice_r": "Vrai ! Il faut bien surveiller ce qu'il mange !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦶",
+    "text": "Le lapin tape le sol avec sa patte pour donner l'alerte.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le lapin tape le sol avec sa patte pour donner l'alerte.",
+   "voice_r": "Vrai ! Boum ! Attention, danger !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐇",
+    "text": "Le lièvre et le lapin sont exactement le même animal.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le lièvre et le lapin sont exactement le même animal.",
+   "voice_r": "Faux ! Ce sont deux espèces différentes !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👶",
+    "text": "Les bébés lapins naissent sans poils et les yeux fermés.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les bébés lapins naissent sans poils et les yeux fermés.",
+   "voice_r": "Vrai ! Ce sont des lapereaux tout nus !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌙",
+    "text": "Le lapin dort toute la nuit, comme nous.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le lapin dort toute la nuit, comme nous.",
+   "voice_r": "Faux ! Il est surtout actif à l'aube et au crépuscule !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👂",
+    "text": "Un lapin peut tourner ses oreilles séparément.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un lapin peut tourner ses oreilles séparément.",
+   "voice_r": "Vrai ! Chaque oreille écoute de son côté !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

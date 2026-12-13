@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐦",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐦",
+   "🏙️",
+   "✉️",
+   "🌾",
+   "🕊️"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES PIGEONS !",
+ "accroche_voice": "Vrai ou faux, spécial pigeons. Roucoule ta réponse !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "✉️",
+    "text": "Des pigeons ont porté des messages pendant les guerres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Des pigeons ont porté des messages pendant les guerres.",
+   "voice_r": "Vrai ! Certains ont même reçu des médailles !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥤",
+    "text": "Le pigeon boit en aspirant l'eau, comme avec une paille.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le pigeon boit en aspirant l'eau, comme avec une paille.",
+   "voice_r": "Vrai ! Contrairement à la plupart des oiseaux !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👓",
+    "text": "Le pigeon voit moins bien que l'humain.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le pigeon voit moins bien que l'humain.",
+   "voice_r": "Faux ! Il voit même des couleurs invisibles pour nous !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🕊️",
+    "text": "Les pigeons et les colombes sont de la même famille.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les pigeons et les colombes sont de la même famille.",
+   "voice_r": "Vrai ! Ce sont des cousins très proches !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍼",
+    "text": "Les parents pigeons nourrissent leurs petits avec une sorte de lait.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les parents pigeons nourrissent leurs petits avec une sorte de lait.",
+   "voice_r": "Vrai ! On l'appelle le lait de pigeon !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏙️",
+    "text": "Les pigeons ont toujours vécu en ville.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les pigeons ont toujours vécu en ville.",
+   "voice_r": "Faux ! Ils vivaient d'abord sur les falaises !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💨",
+    "text": "Un pigeon peut voler à plus de cent kilomètres à l'heure.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un pigeon peut voler à plus de cent kilomètres à l'heure.",
+   "voice_r": "Vrai ! Aussi vite qu'une voiture sur l'autoroute !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🚶",
+    "text": "Le pigeon bouge la tête en marchant pour mieux voir.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le pigeon bouge la tête en marchant pour mieux voir.",
+   "voice_r": "Vrai ! Sa tête reste immobile un instant à chaque pas !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥚",
+    "text": "Un pigeon pond des dizaines d'œufs à la fois.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Un pigeon pond des dizaines d'œufs à la fois.",
+   "voice_r": "Faux ! Seulement un ou deux œufs !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🙂",
+    "text": "Le pigeon peut reconnaître des visages humains.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le pigeon peut reconnaître des visages humains.",
+   "voice_r": "Vrai ! Il se souvient des gens gentils et des méchants !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

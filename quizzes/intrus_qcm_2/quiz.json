@@ -1,0 +1,221 @@
+{
+ "title": "L'INTRUS",
+ "logo": "🕵️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🕵️",
+   "🔍",
+   "❓",
+   "🧠",
+   "👀"
+  ]
+ },
+ "accroche_screen": "TROUVE\nL'INTRUS !",
+ "accroche_voice": "Dix listes, dix intrus. Sauras-tu tous les trouver ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐜",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Araignée",
+     "Fourmi",
+     "Abeille",
+     "Mouche"
+    ],
+    "answer": 0
+   },
+   "short": "Araignée",
+   "big": "A. ARAIGNÉE",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "L'araignée n'est pas un insecte !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💰",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Kilo",
+     "Euro",
+     "Dollar",
+     "Yen"
+    ],
+    "answer": 0
+   },
+   "short": "Kilo",
+   "big": "A. KILO",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "Le kilo n'est pas une monnaie !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Méditerranée",
+     "Pacifique",
+     "Atlantique",
+     "Indien"
+    ],
+    "answer": 0
+   },
+   "short": "Méditerranée",
+   "big": "A. MÉDITERRANÉE",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "La Méditerranée est une mer, pas un océan !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍂",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Décembre",
+     "Hiver",
+     "Été",
+     "Automne"
+    ],
+    "answer": 0
+   },
+   "short": "Décembre",
+   "big": "A. DÉCEMBRE",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "Décembre, c'est un mois !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚽",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Judo",
+     "Football",
+     "Tennis",
+     "Basket"
+    ],
+    "answer": 0
+   },
+   "short": "Judo",
+   "big": "A. JUDO",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "Le judo se joue sans balle !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦅",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Autruche",
+     "Aigle",
+     "Hirondelle",
+     "Mouette"
+    ],
+    "answer": 0
+   },
+   "short": "Autruche",
+   "big": "A. AUTRUCHE",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "L'autruche ne vole pas ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛏️",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Bois",
+     "Fer",
+     "Or",
+     "Argent"
+    ],
+    "answer": 0
+   },
+   "short": "Bois",
+   "big": "A. BOIS",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "Le bois n'est pas un métal !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔨",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Fourchette",
+     "Marteau",
+     "Tournevis",
+     "Scie"
+    ],
+    "answer": 0
+   },
+   "short": "Fourchette",
+   "big": "A. FOURCHETTE",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "La fourchette n'est pas un outil de bricolage !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐯",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Loup",
+     "Lion",
+     "Tigre",
+     "Panthère"
+    ],
+    "answer": 0
+   },
+   "short": "Loup",
+   "big": "A. LOUP",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "Le loup n'est pas un félin !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏞️",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Sahara",
+     "Nil",
+     "Amazone",
+     "Danube"
+    ],
+    "answer": 0
+   },
+   "short": "Sahara",
+   "big": "A. SAHARA",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "Le Sahara est un désert, pas un fleuve !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

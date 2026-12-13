@@ -1,0 +1,221 @@
+{
+ "title": "L'INTRUS",
+ "logo": "🕵️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🕵️",
+   "🔍",
+   "❓",
+   "🧠",
+   "👀"
+  ]
+ },
+ "accroche_screen": "TROUVE\nL'INTRUS !",
+ "accroche_voice": "Dans chaque liste, un intrus se cache. À toi de le démasquer !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍎",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Carotte",
+     "Pomme",
+     "Poire",
+     "Banane"
+    ],
+    "answer": 0
+   },
+   "short": "Carotte",
+   "big": "A. CAROTTE",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "La carotte, c'est un légume ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Dauphin",
+     "Requin",
+     "Thon",
+     "Saumon"
+    ],
+    "answer": 0
+   },
+   "short": "Dauphin",
+   "big": "A. DAUPHIN",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "Le dauphin, c'est un mammifère !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪐",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Lune",
+     "Mars",
+     "Vénus",
+     "Jupiter"
+    ],
+    "answer": 0
+   },
+   "short": "Lune",
+   "big": "A. LUNE",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "La Lune n'est pas une planète !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📐",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Cube",
+     "Carré",
+     "Triangle",
+     "Cercle"
+    ],
+    "answer": 0
+   },
+   "short": "Cube",
+   "big": "A. CUBE",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "Le cube, c'est un volume !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎻",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Trompette",
+     "Violon",
+     "Guitare",
+     "Harpe"
+    ],
+    "answer": 0
+   },
+   "short": "Trompette",
+   "big": "A. TROMPETTE",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "La trompette n'a pas de cordes !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📅",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Juillet",
+     "Lundi",
+     "Mardi",
+     "Jeudi"
+    ],
+    "answer": 0
+   },
+   "short": "Juillet",
+   "big": "A. JUILLET",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "Juillet, c'est un mois ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏛️",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Venise",
+     "Rome",
+     "Paris",
+     "Madrid"
+    ],
+    "answer": 0
+   },
+   "short": "Venise",
+   "big": "A. VENISE",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "Venise n'est pas une capitale !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦅",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Chauve-souris",
+     "Aigle",
+     "Pigeon",
+     "Moineau"
+    ],
+    "answer": 0
+   },
+   "short": "Chauve-souris",
+   "big": "A. CHAUVE-SOURIS",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "La chauve-souris n'est pas un oiseau !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔢",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Neuf",
+     "Sept",
+     "Onze",
+     "Treize"
+    ],
+    "answer": 0
+   },
+   "short": "Neuf",
+   "big": "A. NEUF",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "Neuf, le seul qui n'est pas un nombre premier !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦎",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Grenouille",
+     "Tortue",
+     "Serpent",
+     "Lézard"
+    ],
+    "answer": 0
+   },
+   "short": "Grenouille",
+   "big": "A. GRENOUILLE",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "La grenouille n'est pas un reptile !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
