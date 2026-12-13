@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "CALCUL MENTAL :\nTU TIENS JUSQU'AU BOUT ?",
+ "accroche_voice": "Calcul mental. Tu tiens jusqu'au bout ?",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "13 + 19 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "13 + 19 = 32"
+   },
+   "short": "32",
+   "big": "32",
+   "voice_q": "Treize plus dix-neuf ?",
+   "voice_r": "Trente-deux !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "3 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "3 × 5 = 15"
+   },
+   "short": "15",
+   "big": "15",
+   "voice_q": "Trois fois cinq ?",
+   "voice_r": "Quinze !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "8 × 9 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "8 × 9 = 72"
+   },
+   "short": "72",
+   "big": "72",
+   "voice_q": "Huit fois neuf ?",
+   "voice_r": "Soixante-douze !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "5 + 2 × 2 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "5 + 2 × 2 = 9"
+   },
+   "short": "9",
+   "big": "9",
+   "voice_q": "Attention ! cinq plus deux fois deux ?",
+   "voice_r": "Neuf !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "15 × 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "15 × 3 = 45"
+   },
+   "short": "45",
+   "big": "45",
+   "voice_q": "Quinze fois trois ?",
+   "voice_r": "Quarante-cinq !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "2 + 5 × 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "2 + 5 × 4 = 22"
+   },
+   "short": "22",
+   "big": "22",
+   "voice_q": "Attention ! deux plus cinq fois quatre ?",
+   "voice_r": "Vingt-deux !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "50 % de 160 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "50 % de 160 = 80"
+   },
+   "short": "80",
+   "big": "80",
+   "voice_q": "Cinquante pour cent de cent soixante ?",
+   "voice_r": "Quatre-vingts !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "23 × 17 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "23 × 17 = 391"
+   },
+   "short": "391",
+   "big": "391",
+   "voice_q": "Vingt-trois fois dix-sept ?",
+   "voice_r": "Trois cent quatre-vingt-onze !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(7 + 12) × 7 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(7 + 12) × 7 = 133"
+   },
+   "short": "133",
+   "big": "133",
+   "voice_q": "Sept plus douze, le tout fois sept ?",
+   "voice_r": "Cent trente-trois !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "40 × 16 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "40 × 16 = 640"
+   },
+   "short": "640",
+   "big": "640",
+   "voice_q": "Le dernier ! Quarante fois seize ?",
+   "voice_r": "Six cent quarante !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
