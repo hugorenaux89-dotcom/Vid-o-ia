@@ -1,0 +1,137 @@
+{
+ "title": "AIRE DE JEUX",
+ "logo": "🛝",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🛝",
+   "🎠",
+   "🧒",
+   "🏖️",
+   "🌳"
+  ]
+ },
+ "accroche_screen": "10 JEUX DU\nPARC !",
+ "accroche_voice": "Dix jeux de l'aire de jeux cachés dans les émojis. Tous dehors !",
+ "default_qtext": "QUOI ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧒⬆️⬇️🪢"
+   },
+   "short": "Balançoire",
+   "big": "LA\nBALANÇOIRE",
+   "voice_r": "C'est la balançoire ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔄🧒🧒"
+   },
+   "short": "Tourniquet",
+   "big": "LE\nTOURNIQUET",
+   "voice_r": "C'est le tourniquet !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏖️🪣🧒"
+   },
+   "short": "Bac à sable",
+   "big": "LE BAC\nÀ SABLE",
+   "voice_r": "C'est le bac à sable ! Bien joué !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐿️🔲🧗"
+   },
+   "short": "Cage à",
+   "big": "LA CAGE\nÀ ÉCUREUIL",
+   "voice_r": "C'est la cage à écureuil !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧒➡️🪢🌳"
+   },
+   "short": "Tyrolienne",
+   "big": "LA\nTYROLIENNE",
+   "voice_r": "C'est la tyrolienne !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐴🌀🧒"
+   },
+   "short": "Jeu à ressort",
+   "big": "LE JEU\nÀ RESSORT",
+   "voice_r": "C'est le jeu à ressort ! Bravo !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⚖️🧒🧒"
+   },
+   "short": "Bascule",
+   "big": "LA\nBASCULE",
+   "voice_r": "C'est la bascule !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧗🪨🎨"
+   },
+   "short": "Mur d'escalade",
+   "big": "LE MUR\nD'ESCALADE",
+   "voice_r": "C'est le mur d'escalade !",
+   "voice_q": "On enchaîne !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🕸️🧗🧒"
+   },
+   "short": "Filet à",
+   "big": "LE FILET\nÀ GRIMPER",
+   "voice_r": "C'est le filet à grimper !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪑🌳👨‍👩‍👧"
+   },
+   "short": "Banc des",
+   "big": "LE BANC\nDES PARENTS",
+   "voice_r": "C'est le banc des parents !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

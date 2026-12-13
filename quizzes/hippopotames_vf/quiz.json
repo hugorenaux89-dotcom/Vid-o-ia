@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🦛",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦛",
+   "🌊",
+   "🌍",
+   "☀️",
+   "🌿"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nHIPPOPOTAMES !",
+ "accroche_voice": "Vrai ou faux, spécial hippopotames. Attention, ça éclabousse !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏊",
+    "text": "L'hippopotame est un excellent nageur.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "L'hippopotame est un excellent nageur.",
+   "voice_r": "Faux ! Il ne nage pas vraiment, il marche au fond de l'eau !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "☀️",
+    "text": "La peau de l'hippopotame fabrique une sorte de crème solaire.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La peau de l'hippopotame fabrique une sorte de crème solaire.",
+   "voice_r": "Vrai ! Un liquide rougeâtre qui la protège !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌿",
+    "text": "L'hippopotame mange surtout de l'herbe.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'hippopotame mange surtout de l'herbe.",
+   "voice_r": "Vrai ! Il broute la nuit, sur la terre !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐳",
+    "text": "Le plus proche cousin de l'hippopotame est la baleine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le plus proche cousin de l'hippopotame est la baleine.",
+   "voice_r": "Vrai ! Étonnant, mais vrai !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏃",
+    "text": "Sur terre, l'hippopotame peut courir plus vite qu'un humain.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Sur terre, l'hippopotame peut courir plus vite qu'un humain.",
+   "voice_r": "Vrai ! Il peut atteindre trente kilomètres à l'heure !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "😴",
+    "text": "L'hippopotame peut dormir sous l'eau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'hippopotame peut dormir sous l'eau.",
+   "voice_r": "Vrai ! Il remonte respirer sans se réveiller !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐷",
+    "text": "Le mot hippopotame veut dire « cochon de rivière ».",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le mot hippopotame veut dire « cochon de rivière ».",
+   "voice_r": "Faux ! Il veut dire « cheval de rivière » !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👶",
+    "text": "Les bébés hippopotames peuvent naître sous l'eau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les bébés hippopotames peuvent naître sous l'eau.",
+   "voice_r": "Vrai ! Ils remontent vite respirer !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦷",
+    "text": "Les dents de l'hippopotame peuvent mesurer cinquante centimètres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les dents de l'hippopotame peuvent mesurer cinquante centimètres.",
+   "voice_r": "Vrai ! Ce sont d'énormes défenses !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "Les hippopotames sauvages vivent en Amérique du Sud.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les hippopotames sauvages vivent en Amérique du Sud.",
+   "voice_r": "Faux ! Ils vivent en Afrique !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

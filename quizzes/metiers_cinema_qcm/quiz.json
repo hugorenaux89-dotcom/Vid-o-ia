@@ -1,0 +1,221 @@
+{
+ "title": "CINÉMA",
+ "logo": "🎬",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎬",
+   "🎥",
+   "🎞️",
+   "🎙️",
+   "⭐"
+  ]
+ },
+ "accroche_screen": "QUI FAIT QUOI\nAU CINÉMA ?",
+ "accroche_voice": "Dix métiers du cinéma, à toi de les reconnaître. Silence, on tourne !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "✍️",
+    "prompt": "Qui écrit l'histoire et les dialogues d'un film ?",
+    "options": [
+     "Le scénariste",
+     "Le monteur",
+     "Le perchman",
+     "Le figurant"
+    ],
+    "answer": 0
+   },
+   "short": "Scénariste",
+   "big": "A. LE SCÉNARISTE",
+   "voice_q": "Qui écrit l'histoire et les dialogues d'un film ?",
+   "voice_r": "C'est le scénariste ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎙️",
+    "prompt": "Qui tient le long micro au-dessus des acteurs ?",
+    "options": [
+     "Le perchman",
+     "Le cascadeur",
+     "Le maquilleur",
+     "Le scénariste"
+    ],
+    "answer": 0
+   },
+   "short": "Perchman",
+   "big": "A. LE PERCHMAN",
+   "voice_q": "Qui tient le long micro au-dessus des acteurs ?",
+   "voice_r": "C'est le perchman !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎞️",
+    "prompt": "Qui assemble les images pour créer le film final ?",
+    "options": [
+     "Le monteur",
+     "Le figurant",
+     "Le bruiteur",
+     "Le producteur"
+    ],
+    "answer": 0
+   },
+   "short": "Monteur",
+   "big": "A. LE MONTEUR",
+   "voice_q": "Qui assemble les images pour créer le film final ?",
+   "voice_r": "C'est le monteur ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👥",
+    "prompt": "Comment appelle-t-on les personnes en arrière-plan sans texte ?",
+    "options": [
+     "Les figurants",
+     "Les vedettes",
+     "Les doublures",
+     "Les techniciens"
+    ],
+    "answer": 0
+   },
+   "short": "Figurants",
+   "big": "A. LES FIGURANTS",
+   "voice_q": "Comment appelle-t-on les personnes en arrière-plan sans texte ?",
+   "voice_r": "Ce sont les figurants !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥥",
+    "prompt": "Qui crée les bruits du film, comme des pas ou des portes ?",
+    "options": [
+     "Le bruiteur",
+     "Le monteur",
+     "Le perchman",
+     "Le réalisateur"
+    ],
+    "answer": 0
+   },
+   "short": "Bruiteur",
+   "big": "A. LE BRUITEUR",
+   "voice_q": "Qui crée les bruits du film, comme des pas ou des portes ?",
+   "voice_r": "C'est le bruiteur !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎬",
+    "prompt": "Que dit-on quand on frappe le clap ?",
+    "options": [
+     "Le numéro de la prise",
+     "Bonne nuit",
+     "La fin du film",
+     "Le prix du billet"
+    ],
+    "answer": 0
+   },
+   "short": "Numéro de la",
+   "big": "A. LE NUMÉRO DE LA PRISE",
+   "voice_q": "Que dit-on quand on frappe le clap ?",
+   "voice_r": "On annonce la prise ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💰",
+    "prompt": "Qui trouve l'argent pour fabriquer un film ?",
+    "options": [
+     "Le producteur",
+     "Le monteur",
+     "Le figurant",
+     "Le bruiteur"
+    ],
+    "answer": 0
+   },
+   "short": "Producteur",
+   "big": "A. LE PRODUCTEUR",
+   "voice_q": "Qui trouve l'argent pour fabriquer un film ?",
+   "voice_r": "C'est le producteur !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💄",
+    "prompt": "Qui transforme le visage des acteurs ?",
+    "options": [
+     "Le maquilleur",
+     "Le monteur",
+     "Le perchman",
+     "Le scénariste"
+    ],
+    "answer": 0
+   },
+   "short": "Maquilleur",
+   "big": "A. LE MAQUILLEUR",
+   "voice_q": "Qui transforme le visage des acteurs ?",
+   "voice_r": "C'est le maquilleur !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🟩",
+    "prompt": "À quoi sert le fond vert sur un tournage ?",
+    "options": [
+     "Remplacer le décor par ordinateur",
+     "Reposer les yeux",
+     "Faire pousser des plantes",
+     "Cacher les câbles"
+    ],
+    "answer": 0
+   },
+   "short": "Remplacer le",
+   "big": "A. REMPLACER LE DÉCOR PAR ORDINATEUR",
+   "voice_q": "À quoi sert le fond vert sur un tournage ?",
+   "voice_r": "À remplacer le décor par ordinateur !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧍",
+    "prompt": "Comment appelle-t-on la personne qui remplace l'acteur pendant les réglages ?",
+    "options": [
+     "La doublure",
+     "Le figurant",
+     "Le souffleur",
+     "Le monteur"
+    ],
+    "answer": 0
+   },
+   "short": "Doublure",
+   "big": "A. LA DOUBLURE",
+   "voice_q": "Comment appelle-t-on la personne qui remplace l'acteur pendant les réglages ?",
+   "voice_r": "C'est la doublure !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

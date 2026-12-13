@@ -1,0 +1,221 @@
+{
+ "title": "CONJUGAISON",
+ "logo": "✏️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "✏️",
+   "📝",
+   "📚",
+   "⏳",
+   "🧠"
+  ]
+ },
+ "accroche_screen": "BIEN\nCONJUGUÉ ?",
+ "accroche_voice": "Dix verbes à conjuguer. Attention aux pièges !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚶",
+    "prompt": "Complète : « Hier, nous … au parc. »",
+    "options": [
+     "sommes allés",
+     "avons allé",
+     "sommes allé",
+     "avons allés"
+    ],
+    "answer": 0
+   },
+   "short": "Sommes allés",
+   "big": "A. SOMMES ALLÉS",
+   "voice_q": "Complète : « Hier, nous … au parc. »",
+   "voice_r": "Nous sommes allés ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍽️",
+    "prompt": "Complète au futur : « Demain, je … une pizza. »",
+    "options": [
+     "mangerai",
+     "mangerais",
+     "mangeait",
+     "mange"
+    ],
+    "answer": 0
+   },
+   "short": "Mangerai",
+   "big": "A. MANGERAI",
+   "voice_q": "Complète au futur : « Demain, je … une pizza. »",
+   "voice_r": "Je mangerai !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏃",
+    "prompt": "Complète au présent : « Vous … très vite. »",
+    "options": [
+     "courez",
+     "courrez",
+     "courrais",
+     "court"
+    ],
+    "answer": 0
+   },
+   "short": "Courez",
+   "big": "A. COUREZ",
+   "voice_q": "Complète au présent : « Vous … très vite. »",
+   "voice_r": "Vous courez ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👀",
+    "prompt": "Complète au présent : « Ils … la mer. »",
+    "options": [
+     "voient",
+     "voyent",
+     "voit",
+     "voyons"
+    ],
+    "answer": 0
+   },
+   "short": "Voient",
+   "big": "A. VOIENT",
+   "voice_q": "Complète au présent : « Ils … la mer. »",
+   "voice_r": "Ils voient !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎨",
+    "prompt": "Complète au présent : « Vous … un dessin. »",
+    "options": [
+     "faites",
+     "faisez",
+     "fesez",
+     "faite"
+    ],
+    "answer": 0
+   },
+   "short": "Faites",
+   "big": "A. FAITES",
+   "voice_q": "Complète au présent : « Vous … un dessin. »",
+   "voice_r": "Vous faites !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📢",
+    "prompt": "Complète au présent : « Vous … la vérité. »",
+    "options": [
+     "dites",
+     "disez",
+     "dits",
+     "disiez"
+    ],
+    "answer": 0
+   },
+   "short": "Dites",
+   "big": "A. DITES",
+   "voice_q": "Complète au présent : « Vous … la vérité. »",
+   "voice_r": "Vous dites ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⏳",
+    "prompt": "Quel temps est utilisé dans « Il était une fois » ?",
+    "options": [
+     "L'imparfait",
+     "Le futur",
+     "Le présent",
+     "Le passé simple"
+    ],
+    "answer": 0
+   },
+   "short": "Imparfait",
+   "big": "A. L'IMPARFAIT",
+   "voice_q": "Quel temps est utilisé dans « Il était une fois » ?",
+   "voice_r": "C'est l'imparfait !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👑",
+    "prompt": "Complète au passé simple : « Le roi … un grand festin. »",
+    "options": [
+     "donna",
+     "donnat",
+     "donnait",
+     "donné"
+    ],
+    "answer": 0
+   },
+   "short": "Donna",
+   "big": "A. DONNA",
+   "voice_q": "Complète au passé simple : « Le roi … un grand festin. »",
+   "voice_r": "Le roi donna !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📦",
+    "prompt": "Complète au présent : « Je … un cadeau. »",
+    "options": [
+     "reçois",
+     "recois",
+     "reçoit",
+     "reçoie"
+    ],
+    "answer": 0
+   },
+   "short": "Reçois",
+   "big": "A. REÇOIS",
+   "voice_q": "Complète au présent : « Je … un cadeau. »",
+   "voice_r": "Je reçois, avec une cédille !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏠",
+    "prompt": "Complète : « Elles sont … à la maison. »",
+    "options": [
+     "rentrées",
+     "rentré",
+     "rentrés",
+     "rentrer"
+    ],
+    "answer": 0
+   },
+   "short": "Rentrées",
+   "big": "A. RENTRÉES",
+   "voice_q": "Complète : « Elles sont … à la maison. »",
+   "voice_r": "Elles sont rentrées !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
