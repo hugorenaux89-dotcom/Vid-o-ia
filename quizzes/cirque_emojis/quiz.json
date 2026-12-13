@@ -1,0 +1,137 @@
+{
+ "title": "CIRQUE",
+ "logo": "🎪",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎪",
+   "🤹",
+   "🦁",
+   "🔥",
+   "🎩"
+  ]
+ },
+ "accroche_screen": "10 ARTISTES\nDU CIRQUE !",
+ "accroche_voice": "Dix trucs du cirque cachés dans les émojis. Mesdames et messieurs !",
+ "default_qtext": "QUOI ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🤹⚪⚪⚪"
+   },
+   "short": "Jongleur",
+   "big": "LE\nJONGLEUR",
+   "voice_r": "C'est le jongleur ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🤸⬆️🔄"
+   },
+   "short": "Acrobate",
+   "big": "L'ACROBATE",
+   "voice_r": "C'est l'acrobate !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🦁🪑🧑"
+   },
+   "short": "Dompteur",
+   "big": "LE\nDOMPTEUR",
+   "voice_r": "C'est le dompteur ! Bien joué !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧍➖⬆️"
+   },
+   "short": "Funambule",
+   "big": "LE\nFUNAMBULE",
+   "voice_r": "C'est le funambule, sur son fil !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎪⛺🔴"
+   },
+   "short": "Chapiteau",
+   "big": "LE\nCHAPITEAU",
+   "voice_r": "C'est le chapiteau !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔥👄🧑"
+   },
+   "short": "Cracheur de",
+   "big": "LE CRACHEUR\nDE FEU",
+   "voice_r": "C'est le cracheur de feu ! Bravo !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧍🪵🪵⬆️"
+   },
+   "short": "Échasses",
+   "big": "LES\nÉCHASSES",
+   "voice_r": "Ce sont les échasses !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⭕🔄🧒"
+   },
+   "short": "Cerceau",
+   "big": "LE\nCERCEAU",
+   "voice_r": "C'est le cerceau !",
+   "voice_q": "Attention !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🥁🥁🥁"
+   },
+   "short": "Roulement de",
+   "big": "ROULEMENT\nDE TAMBOUR",
+   "voice_r": "C'est le roulement de tambour !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🎡1️⃣🚲"
+   },
+   "short": "Monocycle",
+   "big": "LE\nMONOCYCLE",
+   "voice_r": "C'est le monocycle !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

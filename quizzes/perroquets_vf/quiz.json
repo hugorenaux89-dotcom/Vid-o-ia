@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🦜",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦜",
+   "🌴",
+   "🗣️",
+   "🌈",
+   "🥜"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES PERROQUETS !",
+ "accroche_voice": "Vrai ou faux, spécial perroquets. Répète après moi !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🗣️",
+    "text": "Certains perroquets peuvent imiter la voix humaine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certains perroquets peuvent imiter la voix humaine.",
+   "voice_r": "Vrai ! Ils répètent des mots et des sons !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦶",
+    "text": "Les perroquets ont deux doigts devant et deux derrière.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les perroquets ont deux doigts devant et deux derrière.",
+   "voice_r": "Vrai ! Parfait pour grimper et attraper !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥩",
+    "text": "Le perroquet mange surtout de la viande.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le perroquet mange surtout de la viande.",
+   "voice_r": "Faux ! Il mange des graines, des fruits et des noix !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇿",
+    "text": "Le kakapo est un perroquet qui ne sait pas voler.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le kakapo est un perroquet qui ne sait pas voler.",
+   "voice_r": "Vrai ! Il vit en Nouvelle-Zélande !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪝",
+    "text": "Les perroquets se servent de leur bec pour grimper.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les perroquets se servent de leur bec pour grimper.",
+   "voice_r": "Vrai ! Comme une troisième patte !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "Les perroquets vivent seulement en Afrique.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les perroquets vivent seulement en Afrique.",
+   "voice_r": "Faux ! Il y en a aussi en Amérique, en Asie et en Australie !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🩶",
+    "text": "Le gris du Gabon est un champion pour parler.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le gris du Gabon est un champion pour parler.",
+   "voice_r": "Vrai ! Il peut apprendre des centaines de mots !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌈",
+    "text": "Les perroquets voient les couleurs.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les perroquets voient les couleurs.",
+   "voice_r": "Vrai ! Ils voient même des couleurs invisibles pour nous !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧠",
+    "text": "Un perroquet comprend tout ce qu'il dit.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Un perroquet comprend tout ce qu'il dit.",
+   "voice_r": "Faux ! Il imite surtout, sans tout comprendre !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "❤️",
+    "text": "Les aras sont de grands perroquets très colorés.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les aras sont de grands perroquets très colorés.",
+   "voice_r": "Vrai ! Rouge, bleu, jaune et vert !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

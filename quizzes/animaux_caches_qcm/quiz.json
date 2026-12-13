@@ -1,0 +1,221 @@
+{
+ "title": "ANIMAUX CACHÉS",
+ "logo": "🔍",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔍",
+   "🐱",
+   "🐺",
+   "🐀",
+   "🔤"
+  ]
+ },
+ "accroche_screen": "QUEL ANIMAL SE\nCACHE DANS LE MOT ?",
+ "accroche_voice": "Dix mots, et dans chacun un animal caché. Ouvre l'œil !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤭",
+    "prompt": "Quel animal se cache dans le mot « chatouille » ?",
+    "options": [
+     "Le chat",
+     "Le chien",
+     "Le loup",
+     "Le rat"
+    ],
+    "answer": 0
+   },
+   "short": "Chat",
+   "big": "A. LE CHAT",
+   "voice_q": "Quel animal se cache dans le mot « chatouille » ?",
+   "voice_r": "Le chat ! Chat-ouille ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔍",
+    "prompt": "Quel animal se cache dans le mot « loupe » ?",
+    "options": [
+     "Le loup",
+     "Le pou",
+     "Le lion",
+     "L'ours"
+    ],
+    "answer": 0
+   },
+   "short": "Loup",
+   "big": "A. LE LOUP",
+   "voice_q": "Quel animal se cache dans le mot « loupe » ?",
+   "voice_r": "Le loup ! Loup-e !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏃",
+    "prompt": "Quel animal se cache dans le mot « rattraper » ?",
+    "options": [
+     "Le rat",
+     "Le chat",
+     "Le cerf",
+     "Le coq"
+    ],
+    "answer": 0
+   },
+   "short": "Rat",
+   "big": "A. LE RAT",
+   "voice_q": "Quel animal se cache dans le mot « rattraper » ?",
+   "voice_r": "Le rat ! Rat-traper ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤪",
+    "prompt": "Quel animal se cache dans le mot « ânerie » ?",
+    "options": [
+     "L'âne",
+     "Le lapin",
+     "Le canard",
+     "Le cheval"
+    ],
+    "answer": 0
+   },
+   "short": "Âne",
+   "big": "A. L'ÂNE",
+   "voice_q": "Quel animal se cache dans le mot « ânerie » ?",
+   "voice_r": "L'âne ! Âne-rie !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌿",
+    "prompt": "Quel animal se cache dans le mot « chiendent » ?",
+    "options": [
+     "Le chien",
+     "Le chat",
+     "Le loup",
+     "Le phoque"
+    ],
+    "answer": 0
+   },
+   "short": "Chien",
+   "big": "A. LE CHIEN",
+   "voice_q": "Quel animal se cache dans le mot « chiendent » ?",
+   "voice_r": "Le chien ! Chien-dent !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👍",
+    "prompt": "Quel animal se cache dans le mot « pouce » ?",
+    "options": [
+     "Le pou",
+     "Le lion",
+     "Le coq",
+     "Le hibou"
+    ],
+    "answer": 0
+   },
+   "short": "Pou",
+   "big": "A. LE POU",
+   "voice_q": "Quel animal se cache dans le mot « pouce » ?",
+   "voice_r": "Le pou ! Pou-ce ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "➰",
+    "prompt": "Quel animal se cache dans le mot « boucle » ?",
+    "options": [
+     "Le bouc",
+     "Le loup",
+     "Le bœuf",
+     "Le daim"
+    ],
+    "answer": 0
+   },
+   "short": "Bouc",
+   "big": "A. LE BOUC",
+   "voice_q": "Quel animal se cache dans le mot « boucle » ?",
+   "voice_r": "Le bouc ! Bouc-le !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🟫",
+    "prompt": "Quel animal se cache dans le mot « carpette » ?",
+    "options": [
+     "La carpe",
+     "La truite",
+     "Le thon",
+     "La sole"
+    ],
+    "answer": 0
+   },
+   "short": "Carpe",
+   "big": "A. LA CARPE",
+   "voice_q": "Quel animal se cache dans le mot « carpette » ?",
+   "voice_r": "La carpe ! Carpe-ette !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧹",
+    "prompt": "Quel animal se cache dans le mot « cochonnerie » ?",
+    "options": [
+     "Le cochon",
+     "Le mouton",
+     "Le lapin",
+     "Le rat"
+    ],
+    "answer": 0
+   },
+   "short": "Cochon",
+   "big": "A. LE COCHON",
+   "voice_q": "Quel animal se cache dans le mot « cochonnerie » ?",
+   "voice_r": "Le cochon !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐮",
+    "prompt": "Quel animal se cache dans le mot « vachement » ?",
+    "options": [
+     "La vache",
+     "La chèvre",
+     "La poule",
+     "La brebis"
+    ],
+    "answer": 0
+   },
+   "short": "Vache",
+   "big": "A. LA VACHE",
+   "voice_q": "Quel animal se cache dans le mot « vachement » ?",
+   "voice_r": "La vache ! Vache-ment !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
