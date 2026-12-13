@@ -1,0 +1,221 @@
+{
+ "title": "ACCENTS",
+ "logo": "✍️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "✍️",
+   "🎩",
+   "🔤",
+   "📖",
+   "✏️"
+  ]
+ },
+ "accroche_screen": "TU CONNAIS\nTES ACCENTS ?",
+ "accroche_voice": "Dix questions sur les accents en français. À tes stylos !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☕",
+    "prompt": "Quel accent porte le e de « café » ?",
+    "options": [
+     "L'accent aigu",
+     "L'accent grave",
+     "L'accent circonflexe",
+     "Le tréma"
+    ],
+    "answer": 0
+   },
+   "short": "Aigu",
+   "big": "A. L'ACCENT AIGU",
+   "voice_q": "Quel accent porte le e de « café » ?",
+   "voice_r": "L'accent aigu ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👩",
+    "prompt": "Quel accent porte le e de « mère » ?",
+    "options": [
+     "L'accent grave",
+     "L'accent aigu",
+     "L'accent circonflexe",
+     "Le tréma"
+    ],
+    "answer": 0
+   },
+   "short": "Grave",
+   "big": "A. L'ACCENT GRAVE",
+   "voice_q": "Quel accent porte le e de « mère » ?",
+   "voice_r": "L'accent grave !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏥",
+    "prompt": "Quel accent porte le o de « hôpital » ?",
+    "options": [
+     "L'accent circonflexe",
+     "L'accent aigu",
+     "L'accent grave",
+     "Le tréma"
+    ],
+    "answer": 0
+   },
+   "short": "Circonflexe",
+   "big": "A. L'ACCENT CIRCONFLEXE",
+   "voice_q": "Quel accent porte le o de « hôpital » ?",
+   "voice_r": "L'accent circonflexe, le petit chapeau !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👦",
+    "prompt": "Comment s'appelle le petit crochet sous le c de « garçon » ?",
+    "options": [
+     "La cédille",
+     "Le tréma",
+     "L'apostrophe",
+     "Le tiret"
+    ],
+    "answer": 0
+   },
+   "short": "Cédille",
+   "big": "A. LA CÉDILLE",
+   "voice_q": "Comment s'appelle le petit crochet sous le c de « garçon » ?",
+   "voice_r": "C'est la cédille !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌽",
+    "prompt": "Comment s'appellent les deux points sur le i de « maïs » ?",
+    "options": [
+     "Le tréma",
+     "La cédille",
+     "Le circonflexe",
+     "L'accent grave"
+    ],
+    "answer": 0
+   },
+   "short": "Tréma",
+   "big": "A. LE TRÉMA",
+   "voice_q": "Comment s'appellent les deux points sur le i de « maïs » ?",
+   "voice_r": "C'est le tréma !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📍",
+    "prompt": "Pour parler d'un lieu, quel « ou » écrit-on ?",
+    "options": [
+     "Où, avec un accent",
+     "Ou, sans accent",
+     "Les deux",
+     "Aucun des deux"
+    ],
+    "answer": 0
+   },
+   "short": "Où avec accent",
+   "big": "A. OÙ, AVEC UN ACCENT",
+   "voice_q": "Pour parler d'un lieu, quel « ou » écrit-on ?",
+   "voice_r": "Où, avec l'accent grave ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌲",
+    "prompt": "Le circonflexe de « forêt » remplace une lettre disparue. Laquelle ?",
+    "options": [
+     "Le s",
+     "Le t",
+     "Le r",
+     "Le l"
+    ],
+    "answer": 0
+   },
+   "short": "Le s",
+   "big": "A. LE S",
+   "voice_q": "Le circonflexe de « forêt » remplace une lettre disparue. Laquelle ?",
+   "voice_r": "Le s ! On écrivait forest !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍰",
+    "prompt": "Quel mot s'écrit avec un accent circonflexe ?",
+    "options": [
+     "Gâteau",
+     "Bateau",
+     "Chapeau",
+     "Rideau"
+    ],
+    "answer": 0
+   },
+   "short": "Gâteau",
+   "big": "A. GÂTEAU",
+   "voice_q": "Quel mot s'écrit avec un accent circonflexe ?",
+   "voice_r": "Gâteau, avec un petit chapeau !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎓",
+    "prompt": "Combien d'accents y a-t-il dans le mot « élève » ?",
+    "options": [
+     "Deux",
+     "Un",
+     "Trois",
+     "Zéro"
+    ],
+    "answer": 0
+   },
+   "short": "Deux",
+   "big": "A. DEUX",
+   "voice_q": "Combien d'accents y a-t-il dans le mot « élève » ?",
+   "voice_r": "Deux : un aigu et un grave !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔤",
+    "prompt": "Sur quelle voyelle met-on l'accent aigu en français ?",
+    "options": [
+     "Le e",
+     "Le a",
+     "Le o",
+     "Le u"
+    ],
+    "answer": 0
+   },
+   "short": "Le e",
+   "big": "A. LE E",
+   "voice_q": "Sur quelle voyelle met-on l'accent aigu en français ?",
+   "voice_r": "Seulement sur le e !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

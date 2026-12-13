@@ -1,0 +1,221 @@
+{
+ "title": "FRUITS SECS",
+ "logo": "🌰",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌰",
+   "🥜",
+   "🥥",
+   "🍇",
+   "🌲"
+  ]
+ },
+ "accroche_screen": "SPÉCIAL\nFRUITS SECS !",
+ "accroche_voice": "Dix questions sur les noix et les fruits secs. Crac, crac !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌰",
+    "prompt": "De quel arbre tombe la châtaigne ?",
+    "options": [
+     "Le châtaignier",
+     "Le chêne",
+     "Le pommier",
+     "Le sapin"
+    ],
+    "answer": 0
+   },
+   "short": "Châtaignier",
+   "big": "A. LE CHÂTAIGNIER",
+   "voice_q": "De quel arbre tombe la châtaigne ?",
+   "voice_r": "Du châtaignier ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🟢",
+    "prompt": "Quel fruit sec est vert à l'intérieur ?",
+    "options": [
+     "La pistache",
+     "L'amande",
+     "La noisette",
+     "La noix"
+    ],
+    "answer": 0
+   },
+   "short": "Pistache",
+   "big": "A. LA PISTACHE",
+   "voice_q": "Quel fruit sec est vert à l'intérieur ?",
+   "voice_r": "La pistache !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍫",
+    "prompt": "Quel fruit sec se marie avec le chocolat dans les pâtes à tartiner ?",
+    "options": [
+     "La noisette",
+     "La pistache",
+     "La noix de coco",
+     "La châtaigne"
+    ],
+    "answer": 0
+   },
+   "short": "Noisette",
+   "big": "A. LA NOISETTE",
+   "voice_q": "Quel fruit sec se marie avec le chocolat dans les pâtes à tartiner ?",
+   "voice_r": "La noisette ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧠",
+    "prompt": "Quel fruit sec ressemble à un petit cerveau ?",
+    "options": [
+     "La noix",
+     "L'amande",
+     "La pistache",
+     "La noisette"
+    ],
+    "answer": 0
+   },
+   "short": "Noix",
+   "big": "A. LA NOIX",
+   "voice_q": "Quel fruit sec ressemble à un petit cerveau ?",
+   "voice_r": "C'est la noix !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍇",
+    "prompt": "Que devient le raisin quand on le fait sécher ?",
+    "options": [
+     "Un raisin sec",
+     "Un pruneau",
+     "Une figue",
+     "Une datte"
+    ],
+    "answer": 0
+   },
+   "short": "Raisin sec",
+   "big": "A. UN RAISIN SEC",
+   "voice_q": "Que devient le raisin quand on le fait sécher ?",
+   "voice_r": "Un raisin sec !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🟣",
+    "prompt": "Quel fruit séché était une prune ?",
+    "options": [
+     "Le pruneau",
+     "Le raisin sec",
+     "L'abricot sec",
+     "La figue"
+    ],
+    "answer": 0
+   },
+   "short": "Pruneau",
+   "big": "A. LE PRUNEAU",
+   "voice_q": "Quel fruit séché était une prune ?",
+   "voice_r": "C'est le pruneau ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🥥",
+    "prompt": "Quel gros fruit à coque pousse sur un palmier des plages ?",
+    "options": [
+     "La noix de coco",
+     "La noix",
+     "La châtaigne",
+     "Le melon"
+    ],
+    "answer": 0
+   },
+   "short": "Noix de coco",
+   "big": "A. LA NOIX DE COCO",
+   "voice_q": "Quel gros fruit à coque pousse sur un palmier des plages ?",
+   "voice_r": "La noix de coco !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍪",
+    "prompt": "Avec quelle poudre de fruit sec fait-on les macarons ?",
+    "options": [
+     "D'amande",
+     "De noix",
+     "De pistache",
+     "De châtaigne"
+    ],
+    "answer": 0
+   },
+   "short": "Amande",
+   "big": "A. D'AMANDE",
+   "voice_q": "Avec quelle poudre de fruit sec fait-on les macarons ?",
+   "voice_r": "Avec de la poudre d'amande !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌲",
+    "prompt": "Quelles petites graines se cachent dans les pommes de pin ?",
+    "options": [
+     "Les pignons",
+     "Les noisettes",
+     "Les pistaches",
+     "Les amandes"
+    ],
+    "answer": 0
+   },
+   "short": "Pignons",
+   "big": "A. LES PIGNONS",
+   "voice_q": "Quelles petites graines se cachent dans les pommes de pin ?",
+   "voice_r": "Ce sont les pignons de pin !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔥",
+    "prompt": "Que vend-on grillé dans la rue en hiver ?",
+    "options": [
+     "Des marrons chauds",
+     "Des pistaches",
+     "Des noix de coco",
+     "Des dattes"
+    ],
+    "answer": 0
+   },
+   "short": "Marrons chauds",
+   "big": "A. DES MARRONS CHAUDS",
+   "voice_q": "Que vend-on grillé dans la rue en hiver ?",
+   "voice_r": "Des marrons chauds !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

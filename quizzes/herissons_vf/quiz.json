@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🦔",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🦔",
+   "🍂",
+   "🌙",
+   "🐛",
+   "🌳"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES HÉRISSONS !",
+ "accroche_voice": "Vrai ou faux, spécial hérissons. Attention, ça pique !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📌",
+    "text": "Un hérisson a plusieurs milliers de piquants.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un hérisson a plusieurs milliers de piquants.",
+   "voice_r": "Vrai ! Entre cinq et sept mille piquants !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧬",
+    "text": "Les piquants du hérisson sont des poils transformés.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les piquants du hérisson sont des poils transformés.",
+   "voice_r": "Vrai ! Des poils devenus très durs !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🎯",
+    "text": "Le hérisson peut lancer ses piquants.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le hérisson peut lancer ses piquants.",
+   "voice_r": "Faux ! Ça, c'est une légende !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "⚽",
+    "text": "Le hérisson se met en boule quand il a peur.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le hérisson se met en boule quand il a peur.",
+   "voice_r": "Vrai ! Une vraie boule de piquants !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥛",
+    "text": "Le lait de vache est bon pour les hérissons.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le lait de vache est bon pour les hérissons.",
+   "voice_r": "Faux ! Il les rend malades, donne-leur plutôt de l'eau !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐛",
+    "text": "Le hérisson mange des insectes et des vers.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le hérisson mange des insectes et des vers.",
+   "voice_r": "Vrai ! C'est un super allié du jardin !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "❄️",
+    "text": "Le hérisson hiberne pendant l'hiver.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le hérisson hiberne pendant l'hiver.",
+   "voice_r": "Vrai ! Il dort sous un tas de feuilles !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👶",
+    "text": "Les bébés hérissons naissent avec des piquants durs.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les bébés hérissons naissent avec des piquants durs.",
+   "voice_r": "Faux ! À la naissance, leurs piquants sont mous et cachés !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏊",
+    "text": "Le hérisson sait nager.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le hérisson sait nager.",
+   "voice_r": "Vrai ! Il sait nager, et même grimper !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👀",
+    "text": "Le hérisson a une excellente vue.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le hérisson a une excellente vue.",
+   "voice_r": "Faux ! Il voit mal, mais il a un super odorat !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

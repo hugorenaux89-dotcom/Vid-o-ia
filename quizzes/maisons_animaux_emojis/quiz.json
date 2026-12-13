@@ -1,0 +1,137 @@
+{
+ "title": "MAISONS D'ANIMAUX",
+ "logo": "🏠",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏠",
+   "🐝",
+   "🐴",
+   "🐔",
+   "🐶"
+  ]
+ },
+ "accroche_screen": "OÙ VIVENT\nCES ANIMAUX ?",
+ "accroche_voice": "Dix maisons d'animaux cachées dans les émojis. Toc, toc, qui est là ?",
+ "default_qtext": "QUOI ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐝🏠🍯"
+   },
+   "short": "Ruche",
+   "big": "LA\nRUCHE",
+   "voice_r": "C'est la ruche ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐶🏠🦴"
+   },
+   "short": "Niche",
+   "big": "LA\nNICHE",
+   "voice_r": "C'est la niche !",
+   "voice_q": "Au suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐴🏠🌾"
+   },
+   "short": "Écurie",
+   "big": "L'ÉCURIE",
+   "voice_r": "C'est l'écurie ! Bien joué !",
+   "voice_q": "Au suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐄🏠🥛"
+   },
+   "short": "Étable",
+   "big": "L'ÉTABLE",
+   "voice_r": "C'est l'étable !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐔🏠🥚"
+   },
+   "short": "Poulailler",
+   "big": "LE\nPOULAILLER",
+   "voice_r": "C'est le poulailler !",
+   "voice_q": "Facile ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐇🏠🥕"
+   },
+   "short": "Clapier",
+   "big": "LE\nCLAPIER",
+   "voice_r": "C'est le clapier, la maison des lapins !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐷🏠🟤"
+   },
+   "short": "Porcherie",
+   "big": "LA\nPORCHERIE",
+   "voice_r": "C'est la porcherie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐑🏠🧶"
+   },
+   "short": "Bergerie",
+   "big": "LA\nBERGERIE",
+   "voice_r": "C'est la bergerie !",
+   "voice_q": "Concentre-toi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🕷️🕸️🏠"
+   },
+   "short": "Toile",
+   "big": "LA\nTOILE",
+   "voice_r": "C'est la toile de l'araignée !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐟🏠💧"
+   },
+   "short": "Aquarium",
+   "big": "L'AQUARIUM",
+   "voice_r": "C'est l'aquarium !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
