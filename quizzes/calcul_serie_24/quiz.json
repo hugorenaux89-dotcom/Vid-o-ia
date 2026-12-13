@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "10 CALCULS :\nSANS CALCULATRICE !",
+ "accroche_voice": "Dix calculs, sans calculatrice !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "28 − 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "28 − 6 = 22"
+   },
+   "short": "22",
+   "big": "22",
+   "voice_q": "Vingt-huit moins six ?",
+   "voice_r": "Vingt-deux !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "56 − 9 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "56 − 9 = 47"
+   },
+   "short": "47",
+   "big": "47",
+   "voice_q": "Cinquante-six moins neuf ?",
+   "voice_r": "Quarante-sept !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "43 − 15 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "43 − 15 = 28"
+   },
+   "short": "28",
+   "big": "28",
+   "voice_q": "Quarante-trois moins quinze ?",
+   "voice_r": "Vingt-huit !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "74 + 40 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "74 + 40 = 114"
+   },
+   "short": "114",
+   "big": "114",
+   "voice_q": "Soixante-quatorze plus quarante ?",
+   "voice_r": "Cent quatorze !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "86 + 56 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "86 + 56 = 142"
+   },
+   "short": "142",
+   "big": "142",
+   "voice_q": "Quatre-vingt-six plus cinquante-six ?",
+   "voice_r": "Cent quarante-deux !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "7 + 2 × 2 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "7 + 2 × 2 = 11"
+   },
+   "short": "11",
+   "big": "11",
+   "voice_q": "Attention ! sept plus deux fois deux ?",
+   "voice_r": "Onze !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "50 % de 240 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "50 % de 240 = 120"
+   },
+   "short": "120",
+   "big": "120",
+   "voice_q": "Cinquante pour cent de deux cent quarante ?",
+   "voice_r": "Cent vingt !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "23 × 11 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "23 × 11 = 253"
+   },
+   "short": "253",
+   "big": "253",
+   "voice_q": "Vingt-trois fois onze ?",
+   "voice_r": "Deux cent cinquante-trois !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "26 × 17 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "26 × 17 = 442"
+   },
+   "short": "442",
+   "big": "442",
+   "voice_q": "Vingt-six fois dix-sept ?",
+   "voice_r": "Quatre cent quarante-deux !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "47 × 13 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "47 × 13 = 611"
+   },
+   "short": "611",
+   "big": "611",
+   "voice_q": "Le dernier ! Quarante-sept fois treize ?",
+   "voice_r": "Six cent onze !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

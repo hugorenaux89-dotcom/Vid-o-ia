@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐑",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐑",
+   "🌾",
+   "🧶",
+   "⛰️",
+   "☁️"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES MOUTONS !",
+ "accroche_voice": "Vrai ou faux, spécial moutons. Ne t'endors pas en les comptant !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧶",
+    "text": "La laine d'un mouton domestique pousse sans s'arrêter.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La laine d'un mouton domestique pousse sans s'arrêter.",
+   "voice_r": "Vrai ! Il faut le tondre chaque année !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🙂",
+    "text": "Les moutons peuvent reconnaître les visages d'autres moutons.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les moutons peuvent reconnaître les visages d'autres moutons.",
+   "voice_r": "Vrai ! Ils se souviennent de dizaines de visages !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦷",
+    "text": "Le mouton a des dents devant, en haut et en bas.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Le mouton a des dents devant, en haut et en bas.",
+   "voice_r": "Faux ! Devant, il n'a des dents qu'en bas !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👁️",
+    "text": "Les moutons ont des pupilles rectangulaires.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les moutons ont des pupilles rectangulaires.",
+   "voice_r": "Vrai ! Pour voir presque tout autour d'eux !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🙃",
+    "text": "Un mouton tombé sur le dos peut avoir du mal à se relever.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un mouton tombé sur le dos peut avoir du mal à se relever.",
+   "voice_r": "Vrai ! Avec sa laine lourde, il faut parfois l'aider !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👤",
+    "text": "Les moutons préfèrent vivre seuls.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les moutons préfèrent vivre seuls.",
+   "voice_r": "Faux ! Ils vivent en troupeau !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇿",
+    "text": "En Nouvelle-Zélande, il y a plus de moutons que d'habitants.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "En Nouvelle-Zélande, il y a plus de moutons que d'habitants.",
+   "voice_r": "Vrai ! Plusieurs moutons par habitant !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌿",
+    "text": "Les moutons ruminent leur herbe.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les moutons ruminent leur herbe.",
+   "voice_r": "Vrai ! Ils la mâchent plusieurs fois !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "➡️",
+    "text": "Un mouton a tendance à suivre celui qui marche devant lui.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un mouton a tendance à suivre celui qui marche devant lui.",
+   "voice_r": "Vrai ! D'où l'expression « suivre comme un mouton » !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💧",
+    "text": "La laine du mouton contient une graisse qui repousse l'eau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La laine du mouton contient une graisse qui repousse l'eau.",
+   "voice_r": "Vrai ! C'est la lanoline !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

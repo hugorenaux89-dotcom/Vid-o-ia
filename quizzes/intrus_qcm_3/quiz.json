@@ -1,0 +1,221 @@
+{
+ "title": "L'INTRUS",
+ "logo": "🕵️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🕵️",
+   "🔍",
+   "❓",
+   "🧠",
+   "👀"
+  ]
+ },
+ "accroche_screen": "QUI EST\nL'INTRUS ?",
+ "accroche_voice": "Encore dix intrus cachés. Ouvre grand les yeux !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍴",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Casserole",
+     "Couteau",
+     "Fourchette",
+     "Cuillère"
+    ],
+    "answer": 0
+   },
+   "short": "Casserole",
+   "big": "A. CASSEROLE",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "La casserole n'est pas un couvert !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "😀",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Genou",
+     "Nez",
+     "Bouche",
+     "Oreille"
+    ],
+    "answer": 0
+   },
+   "short": "Genou",
+   "big": "A. GENOU",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "Le genou n'est pas sur le visage !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌳",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Rose",
+     "Sapin",
+     "Chêne",
+     "Bouleau"
+    ],
+    "answer": 0
+   },
+   "short": "Rose",
+   "big": "A. ROSE",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "La rose n'est pas un arbre ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚆",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Avion",
+     "Bus",
+     "Train",
+     "Métro"
+    ],
+    "answer": 0
+   },
+   "short": "Avion",
+   "big": "A. AVION",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "L'avion, le seul qui vole !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌧️",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Soleil",
+     "Neige",
+     "Grêle",
+     "Pluie"
+    ],
+    "answer": 0
+   },
+   "short": "Soleil",
+   "big": "A. SOLEIL",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "Le soleil ne tombe pas du ciel !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌎",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Égypte",
+     "Canada",
+     "Brésil",
+     "Mexique"
+    ],
+    "answer": 0
+   },
+   "short": "Égypte",
+   "big": "A. ÉGYPTE",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "L'Égypte n'est pas en Amérique !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔢",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Sept",
+     "Douze",
+     "Huit",
+     "Quatre"
+    ],
+    "answer": 0
+   },
+   "short": "Sept",
+   "big": "A. SEPT",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "Sept, le seul nombre impair !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚜",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Lion",
+     "Cheval",
+     "Vache",
+     "Mouton"
+    ],
+    "answer": 0
+   },
+   "short": "Lion",
+   "big": "A. LION",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "Le lion ne vit pas à la ferme !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎨",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Rond",
+     "Rouge",
+     "Vert",
+     "Bleu"
+    ],
+    "answer": 0
+   },
+   "short": "Rond",
+   "big": "A. ROND",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "Rond, ce n'est pas une couleur !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎼",
+    "prompt": "Qui est l'intrus ?",
+    "options": [
+     "Picasso",
+     "Mozart",
+     "Beethoven",
+     "Chopin"
+    ],
+    "answer": 0
+   },
+   "short": "Picasso",
+   "big": "A. PICASSO",
+   "voice_q": "Qui est l'intrus ?",
+   "voice_r": "Picasso était peintre, pas musicien !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
