@@ -50,9 +50,9 @@ qcm("familles_mots_qcm", "FAMILLES DE MOTS", "🌳", ["🌳", "🔤", "📖", "�
     ("🦷", "Quel mot vient de la même famille que « dent » ?", ["Dentiste", "Dentelle", "Danser", "Dedans"], 0, "Dentiste", "C'est dentiste !", ""),
     ("🌸", "Quel mot vient de la même famille que « fleur » ?", ["Fleuriste", "Fleuve", "Flûte", "Flamme"], 0, "Fleuriste", "C'est fleuriste !", ""),
     ("🍞", "Quel mot vient de la même famille que « pain » ?", ["Panier", "Panneau", "Panique", "Pantalon"], 0, "Panier", "C'est panier, autrefois pour le pain !", ""),
-    ("🌙", "Quel mot vient de la même famille que « lune » ?", ["Lunaire", "Lunettes", "Lundi", "Lutin"], 0, "Lunaire", "C'est lunaire !", ""),
-    ("💧", "Quel mot vient de la même famille que « eau » ?", ["Aquatique", "Eaux-fortes", "Oiseau", "Bateau"], 0, "Aquatique", "C'est aquatique, du latin aqua !", ""),
+    ("🌙", "Quel mot vient de la même famille que « lune » ?", ["Lunaire", "Lutte", "Lundi", "Lutin"], 0, "Lunaire", "C'est lunaire !", ""),
+    ("💧", "Quel mot vient de la même famille que « eau » ?", ["Aquatique", "Aube", "Oiseau", "Bateau"], 0, "Aquatique", "C'est aquatique, du latin aqua !", ""),
     ("🎵", "Quel mot vient de la même famille que « chant » ?", ["Chanteur", "Chandail", "Champ", "Chantier"], 0, "Chanteur", "C'est chanteur !", ""),
     ("🐟", "Quel mot vient de la même famille que « poisson » ?", ["Poissonnerie", "Poison", "Poisseux", "Poinçon"], 0, "Poissonnerie", "C'est poissonnerie !", ""),
-    ("⏰", "Quel mot vient de la même famille que « jour » ?", ["Journal", "Jouet", "Joueur", "Jour férié"], 0, "Journal", "C'est journal, les nouvelles du jour !", ""),
+    ("⏰", "Quel mot vient de la même famille que « jour » ?", ["Journal", "Jouet", "Joueur", "Jouir"], 0, "Journal", "C'est journal, les nouvelles du jour !", ""),
 ])
