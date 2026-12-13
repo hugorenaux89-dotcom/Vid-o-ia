@@ -158,20 +158,20 @@
   {
    "media": {
     "type": "choices",
-    "emoji": "🛢️",
-    "prompt": "Comment s'appelle l'artisan qui fabrique des tonneaux ?",
+    "emoji": "🏠",
+    "prompt": "Quel artisan répare les toits des maisons ?",
     "options": [
-     "Le tonnelier",
-     "Le luthier",
-     "Le charpentier",
-     "Le potier"
+     "Le couvreur",
+     "Le plombier",
+     "Le maçon",
+     "Le peintre"
     ],
     "answer": 0
    },
-   "short": "Tonnelier",
-   "big": "A. LE TONNELIER",
-   "voice_q": "Comment s'appelle l'artisan qui fabrique des tonneaux ?",
-   "voice_r": "C'est le tonnelier !",
+   "short": "Couvreur",
+   "big": "A. LE COUVREUR",
+   "voice_q": "Quel artisan répare les toits des maisons ?",
+   "voice_r": "C'est le couvreur !",
    "source": "",
    "level": "DIFFICILE"
   },

@@ -10,7 +10,7 @@ qcm("metiers_insolites_qcm", "MÉTIERS", "🧑‍🔧", ["🧑‍🔧", "👃", 
     ("🎙️", "Qui prête sa voix aux acteurs étrangers dans les films ?", ["Le comédien de doublage", "Le chanteur", "Le présentateur", "Le souffleur"], 0, "Doublage", "Le comédien de doublage !", ""),
     ("⌚", "Quel artisan répare les montres et les horloges ?", ["L'horloger", "Le bijoutier", "L'orfèvre", "Le serrurier"], 0, "Horloger", "C'est l'horloger !", ""),
     ("🍫", "Comment s'appelle l'expert qui goûte le chocolat pour juger sa qualité ?", ["Un dégustateur", "Un cuisinier", "Un confiseur", "Un boulanger"], 0, "Dégustateur", "C'est un dégustateur !", ""),
-    ("🛢️", "Comment s'appelle l'artisan qui fabrique des tonneaux ?", ["Le tonnelier", "Le luthier", "Le charpentier", "Le potier"], 0, "Tonnelier", "C'est le tonnelier !", ""),
+    ("🏠", "Quel artisan répare les toits des maisons ?", ["Le couvreur", "Le plombier", "Le maçon", "Le peintre"], 0, "Couvreur", "C'est le couvreur !", ""),
     ("🛟", "Qui surveille les nageurs à la plage ?", ["Le sauveteur", "Le marin", "Le pêcheur", "Le capitaine"], 0, "Sauveteur", "C'est le sauveteur !", ""),
     ("🌳", "Quel métier consiste à soigner et tailler les grands arbres ?", ["Élagueur", "Fleuriste", "Bûcheron", "Paysagiste"], 0, "Élagueur", "C'est l'élagueur !", ""),
 ])
