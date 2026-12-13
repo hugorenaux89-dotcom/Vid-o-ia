@@ -1,0 +1,221 @@
+{
+ "title": "MESURES",
+ "logo": "📏",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📏",
+   "⚖️",
+   "🦶",
+   "🧭",
+   "⛵"
+  ]
+ },
+ "accroche_screen": "MESURES\nD'AUTREFOIS !",
+ "accroche_voice": "Dix questions sur les mesures d'autrefois. Remonte le temps !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💪",
+    "prompt": "Quelle mesure ancienne correspondait à la longueur de l'avant-bras ?",
+    "options": [
+     "La coudée",
+     "La toise",
+     "La lieue",
+     "Le pied"
+    ],
+    "answer": 0
+   },
+   "short": "Coudée",
+   "big": "A. LA COUDÉE",
+   "voice_q": "Quelle mesure ancienne correspondait à la longueur de l'avant-bras ?",
+   "voice_r": "C'est la coudée ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧍",
+    "prompt": "Quelle mesure correspondait à la hauteur d'un homme, environ deux mètres ?",
+    "options": [
+     "La toise",
+     "La coudée",
+     "Le pouce",
+     "L'once"
+    ],
+    "answer": 0
+   },
+   "short": "Toise",
+   "big": "A. LA TOISE",
+   "voice_q": "Quelle mesure correspondait à la hauteur d'un homme, environ deux mètres ?",
+   "voice_r": "C'est la toise !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🚶",
+    "prompt": "Quelle distance correspondait à environ une heure de marche ?",
+    "options": [
+     "La lieue",
+     "Le mille",
+     "La toise",
+     "L'arpent"
+    ],
+    "answer": 0
+   },
+   "short": "Lieue",
+   "big": "A. LA LIEUE",
+   "voice_q": "Quelle distance correspondait à environ une heure de marche ?",
+   "voice_r": "C'est la lieue, environ quatre kilomètres !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⛵",
+    "prompt": "En mer, on mesure la vitesse des bateaux en…",
+    "options": [
+     "Nœuds",
+     "Kilomètres",
+     "Lieues",
+     "Brasses"
+    ],
+    "answer": 0
+   },
+   "short": "Nœuds",
+   "big": "A. NŒUDS",
+   "voice_q": "En mer, on mesure la vitesse des bateaux en…",
+   "voice_r": "En nœuds !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Combien mesure environ un mille marin ?",
+    "options": [
+     "1 852 mètres",
+     "1 000 mètres",
+     "500 mètres",
+     "3 000 mètres"
+    ],
+    "answer": 0
+   },
+   "short": "1 852 m",
+   "big": "A. 1 852 MÈTRES",
+   "voice_q": "Combien mesure environ un mille marin ?",
+   "voice_r": "Mille huit cent cinquante-deux mètres !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦶",
+    "prompt": "Combien mesure environ un pied anglais ?",
+    "options": [
+     "30 centimètres",
+     "1 mètre",
+     "10 centimètres",
+     "50 centimètres"
+    ],
+    "answer": 0
+   },
+   "short": "30 cm",
+   "big": "A. 30 CENTIMÈTRES",
+   "voice_q": "Combien mesure environ un pied anglais ?",
+   "voice_r": "Environ trente centimètres ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌾",
+    "prompt": "Quelle ancienne mesure servait pour la surface des champs ?",
+    "options": [
+     "L'arpent",
+     "La lieue",
+     "La pinte",
+     "L'once"
+    ],
+    "answer": 0
+   },
+   "short": "Arpent",
+   "big": "A. L'ARPENT",
+   "voice_q": "Quelle ancienne mesure servait pour la surface des champs ?",
+   "voice_r": "C'est l'arpent !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Quel pays a inventé le système métrique ?",
+    "options": [
+     "La France",
+     "L'Angleterre",
+     "L'Allemagne",
+     "L'Italie"
+    ],
+    "answer": 0
+   },
+   "short": "France",
+   "big": "A. LA FRANCE",
+   "voice_q": "Quel pays a inventé le système métrique ?",
+   "voice_r": "La France, à la Révolution !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "⚖️",
+    "prompt": "Une livre ancienne pesait environ…",
+    "options": [
+     "Un demi-kilo",
+     "Un kilo",
+     "Dix grammes",
+     "Cinq kilos"
+    ],
+    "answer": 0
+   },
+   "short": "Un demi-kilo",
+   "big": "A. UN DEMI-KILO",
+   "voice_q": "Une livre ancienne pesait environ…",
+   "voice_r": "Environ un demi-kilo !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏊",
+    "prompt": "Au départ, que mesurait une brasse ?",
+    "options": [
+     "L'écart des bras tendus",
+     "La longueur d'une piscine",
+     "Un pas",
+     "Un doigt"
+    ],
+    "answer": 0
+   },
+   "short": "Bras tendus",
+   "big": "A. L'ÉCART DES BRAS TENDUS",
+   "voice_q": "Au départ, que mesurait une brasse ?",
+   "voice_r": "L'écart entre les bras tendus !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

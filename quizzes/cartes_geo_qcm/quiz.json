@@ -1,0 +1,221 @@
+{
+ "title": "CARTES",
+ "logo": "🗺️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🗺️",
+   "🧭",
+   "🌐",
+   "📍",
+   "🛰️"
+  ]
+ },
+ "accroche_screen": "SAIS-TU LIRE\nUNE CARTE ?",
+ "accroche_voice": "Dix questions sur les cartes et la géographie. Sors ta boussole !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌐",
+    "prompt": "Quelle ligne imaginaire coupe la Terre en deux, nord et sud ?",
+    "options": [
+     "L'équateur",
+     "Le méridien",
+     "Le tropique",
+     "Le cercle polaire"
+    ],
+    "answer": 0
+   },
+   "short": "Équateur",
+   "big": "A. L'ÉQUATEUR",
+   "voice_q": "Quelle ligne imaginaire coupe la Terre en deux, nord et sud ?",
+   "voice_r": "C'est l'équateur ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "Par quelle ville anglaise passe le méridien zéro ?",
+    "options": [
+     "Greenwich",
+     "Oxford",
+     "Liverpool",
+     "Manchester"
+    ],
+    "answer": 0
+   },
+   "short": "Greenwich",
+   "big": "A. GREENWICH",
+   "voice_q": "Par quelle ville anglaise passe le méridien zéro ?",
+   "voice_r": "C'est Greenwich, près de Londres !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧭",
+    "prompt": "Comment s'appelle le dessin qui montre le nord, le sud, l'est et l'ouest ?",
+    "options": [
+     "La rose des vents",
+     "La légende",
+     "L'échelle",
+     "Le relief"
+    ],
+    "answer": 0
+   },
+   "short": "Rose des vents",
+   "big": "A. LA ROSE DES VENTS",
+   "voice_q": "Comment s'appelle le dessin qui montre le nord, le sud, l'est et l'ouest ?",
+   "voice_r": "C'est la rose des vents ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📏",
+    "prompt": "Sur une carte, que sert à mesurer l'échelle ?",
+    "options": [
+     "Les distances",
+     "La température",
+     "L'altitude",
+     "L'heure"
+    ],
+    "answer": 0
+   },
+   "short": "Les distances",
+   "big": "A. LES DISTANCES",
+   "voice_q": "Sur une carte, que sert à mesurer l'échelle ?",
+   "voice_r": "Les distances réelles !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔑",
+    "prompt": "Comment s'appelle l'encadré qui explique les symboles d'une carte ?",
+    "options": [
+     "La légende",
+     "Le titre",
+     "L'index",
+     "La boussole"
+    ],
+    "answer": 0
+   },
+   "short": "Légende",
+   "big": "A. LA LÉGENDE",
+   "voice_q": "Comment s'appelle l'encadré qui explique les symboles d'une carte ?",
+   "voice_r": "C'est la légende !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "↕️",
+    "prompt": "La latitude indique la position…",
+    "options": [
+     "Nord ou sud",
+     "Est ou ouest",
+     "En hauteur",
+     "Sous la mer"
+    ],
+    "answer": 0
+   },
+   "short": "Nord ou sud",
+   "big": "A. NORD OU SUD",
+   "voice_q": "La latitude indique la position…",
+   "voice_r": "Nord ou sud de l'équateur ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "☀️",
+    "prompt": "Comment s'appelle la ligne au nord de l'équateur où le soleil passe au zénith ?",
+    "options": [
+     "Le tropique du Cancer",
+     "Le tropique du Capricorne",
+     "Le cercle arctique",
+     "Le méridien"
+    ],
+    "answer": 0
+   },
+   "short": "Tropique du",
+   "big": "A. LE TROPIQUE DU CANCER",
+   "voice_q": "Comment s'appelle la ligne au nord de l'équateur où le soleil passe au zénith ?",
+   "voice_r": "C'est le tropique du Cancer !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏔️",
+    "prompt": "Sur une carte, que montrent les courbes de niveau ?",
+    "options": [
+     "Le relief",
+     "Les routes",
+     "Les villes",
+     "Les frontières"
+    ],
+    "answer": 0
+   },
+   "short": "Le relief",
+   "big": "A. LE RELIEF",
+   "voice_q": "Sur une carte, que montrent les courbes de niveau ?",
+   "voice_r": "Elles montrent le relief !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌍",
+    "prompt": "Comment appelle-t-on une moitié de la Terre ?",
+    "options": [
+     "Un hémisphère",
+     "Un continent",
+     "Un pôle",
+     "Un fuseau"
+    ],
+    "answer": 0
+   },
+   "short": "Hémisphère",
+   "big": "A. UN HÉMISPHÈRE",
+   "voice_q": "Comment appelle-t-on une moitié de la Terre ?",
+   "voice_r": "Un hémisphère !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕐",
+    "prompt": "En combien de fuseaux horaires principaux divise-t-on la Terre ?",
+    "options": [
+     "24",
+     "12",
+     "36",
+     "48"
+    ],
+    "answer": 0
+   },
+   "short": "24",
+   "big": "A. 24",
+   "voice_q": "En combien de fuseaux horaires principaux divise-t-on la Terre ?",
+   "voice_r": "Vingt-quatre, comme les heures !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

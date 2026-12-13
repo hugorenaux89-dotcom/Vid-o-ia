@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🪼",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🪼",
+   "🌊",
+   "💡",
+   "🐢",
+   "🌀"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES MÉDUSES !",
+ "accroche_voice": "Vrai ou faux, spécial méduses. Attention aux piqûres !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧠",
+    "text": "Les méduses n'ont pas de cerveau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les méduses n'ont pas de cerveau.",
+   "voice_r": "Vrai ! Ni cerveau, ni cœur, ni os !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💧",
+    "text": "Une méduse est composée à plus de quatre-vingt-quinze pour cent d'eau.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Une méduse est composée à plus de quatre-vingt-quinze pour cent d'eau.",
+   "voice_r": "Vrai ! Elle est presque transparente !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦕",
+    "text": "Les méduses existaient déjà avant les dinosaures.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les méduses existaient déjà avant les dinosaures.",
+   "voice_r": "Vrai ! Depuis des centaines de millions d'années !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "♾️",
+    "text": "Il existe une méduse qui peut redevenir jeune.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il existe une méduse qui peut redevenir jeune.",
+   "voice_r": "Vrai ! On la surnomme la méduse immortelle !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💡",
+    "text": "Certaines méduses brillent dans le noir.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certaines méduses brillent dans le noir.",
+   "voice_r": "Vrai ! C'est la bioluminescence !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐢",
+    "text": "Les tortues de mer mangent des méduses.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les tortues de mer mangent des méduses.",
+   "voice_r": "Vrai ! C'est un de leurs plats préférés !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏊",
+    "text": "Les méduses nagent très vite pour chasser.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les méduses nagent très vite pour chasser.",
+   "voice_r": "Faux ! Elles se laissent surtout porter par le courant !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐟",
+    "text": "La méduse est un poisson.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La méduse est un poisson.",
+   "voice_r": "Faux ! Ce n'est pas du tout un poisson !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "📏",
+    "text": "Certaines méduses ont des filaments de plus de trente mètres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certaines méduses ont des filaments de plus de trente mètres.",
+   "voice_r": "Vrai ! Plus long qu'une baleine bleue !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏖️",
+    "text": "Une méduse échouée sur la plage ne peut plus piquer.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Une méduse échouée sur la plage ne peut plus piquer.",
+   "voice_r": "Faux ! Elle peut encore piquer, ne la touche pas !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

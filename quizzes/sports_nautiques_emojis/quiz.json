@@ -1,0 +1,137 @@
+{
+ "title": "SPORTS NAUTIQUES",
+ "logo": "🏄",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏄",
+   "🚣",
+   "⛵",
+   "🌊",
+   "🪁"
+  ]
+ },
+ "accroche_screen": "10 SPORTS\nNAUTIQUES !",
+ "accroche_voice": "Dix sports nautiques cachés dans les émojis. Tous à l'eau !",
+ "default_qtext": "QUEL SPORT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏄🛶🧍"
+   },
+   "short": "Paddle",
+   "big": "LE\nPADDLE",
+   "voice_r": "C'est le paddle ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪁🏄💨"
+   },
+   "short": "Kitesurf",
+   "big": "LE\nKITESURF",
+   "voice_r": "C'est le kitesurf !",
+   "voice_q": "Au suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚣🚣🏁"
+   },
+   "short": "Aviron",
+   "big": "L'AVIRON",
+   "voice_r": "C'est l'aviron ! Bien joué !",
+   "voice_q": "Attention !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⛵🏄🌬️"
+   },
+   "short": "Planche à",
+   "big": "LA PLANCHE\nÀ VOILE",
+   "voice_r": "C'est la planche à voile !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚤🎿🌊"
+   },
+   "short": "Ski nautique",
+   "big": "LE SKI\nNAUTIQUE",
+   "voice_r": "C'est le ski nautique !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛶🌊🪨"
+   },
+   "short": "Rafting",
+   "big": "LE\nRAFTING",
+   "voice_r": "C'est le rafting ! Bravo !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🤿🐠🫧"
+   },
+   "short": "Snorkeling",
+   "big": "LE\nSNORKELING",
+   "voice_r": "C'est le snorkeling, avec un tuba !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🚤🏂🌊"
+   },
+   "short": "Wakeboard",
+   "big": "LE\nWAKEBOARD",
+   "voice_r": "C'est le ouèkbord !",
+   "voice_q": "On enchaîne !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🩱🎶💧"
+   },
+   "short": "Natation",
+   "big": "LA NATATION\nARTISTIQUE",
+   "voice_r": "C'est la natation artistique !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🏄🌊🟨"
+   },
+   "short": "Bodyboard",
+   "big": "LE\nBODYBOARD",
+   "voice_r": "C'est le bodybord !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}
