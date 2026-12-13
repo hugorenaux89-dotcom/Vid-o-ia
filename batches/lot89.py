@@ -48,7 +48,7 @@ qcm("mesures_anciennes_qcm", "MESURES", "📏", ["📏", "⚖️", "🦶", "🧭
     ("💪", "Quelle mesure ancienne correspondait à la longueur de l'avant-bras ?", ["La coudée", "La toise", "La lieue", "Le pied"], 0, "Coudée", "C'est la coudée !", ""),
     ("🧍", "Quelle mesure correspondait à la hauteur d'un homme, environ deux mètres ?", ["La toise", "La coudée", "Le pouce", "L'once"], 0, "Toise", "C'est la toise !", ""),
     ("🚶", "Quelle distance correspondait à environ une heure de marche ?", ["La lieue", "Le mille", "La toise", "L'arpent"], 0, "Lieue", "C'est la lieue, environ quatre kilomètres !", ""),
-    ("⛵", "En mer, on mesure la vitesse des bateaux en…", ["Nœuds", "Kilomètres", "Lieues", "Brasses"], 0, "Nœuds", "En nœuds !", ""),
+    ("⛵", "En mer, on mesure la vitesse des bateaux en…", ["Nœuds", "Kilomètres", "Lieues", "Brasses"], 0, "Nœuds", "On compte en nœuds, comme les marins !", ""),
     ("🌊", "Combien mesure environ un mille marin ?", ["1 852 mètres", "1 000 mètres", "500 mètres", "3 000 mètres"], 0, "1 852 m", "Mille huit cent cinquante-deux mètres !", ""),
     ("🦶", "Combien mesure environ un pied anglais ?", ["30 centimètres", "1 mètre", "10 centimètres", "50 centimètres"], 0, "30 cm", "Environ trente centimètres !", ""),
     ("🌾", "Quelle ancienne mesure servait pour la surface des champs ?", ["L'arpent", "La lieue", "La pinte", "L'once"], 0, "Arpent", "C'est l'arpent !", ""),
