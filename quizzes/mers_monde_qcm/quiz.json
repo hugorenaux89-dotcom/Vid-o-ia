@@ -1,0 +1,221 @@
+{
+ "title": "MERS",
+ "logo": "🌊",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌊",
+   "🐠",
+   "⛵",
+   "🗺️",
+   "🐚"
+  ]
+ },
+ "accroche_screen": "QUELLE\nMER ?",
+ "accroche_voice": "Dix questions sur les mers du monde. Hisse les voiles !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌿",
+    "prompt": "Quelle mer, au milieu de l'Atlantique, n'a aucune côte ?",
+    "options": [
+     "La mer des Sargasses",
+     "La mer Rouge",
+     "La mer Noire",
+     "La mer du Nord"
+    ],
+    "answer": 0
+   },
+   "short": "Sargasses",
+   "big": "A. LA MER DES SARGASSES",
+   "voice_q": "Quelle mer, au milieu de l'Atlantique, n'a aucune côte ?",
+   "voice_r": "La mer des Sargasses ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏜️",
+    "prompt": "Quelle mer d'Asie centrale a presque disparu ?",
+    "options": [
+     "La mer d'Aral",
+     "La mer Caspienne",
+     "La mer de Chine",
+     "La mer Noire"
+    ],
+    "answer": 0
+   },
+   "short": "Aral",
+   "big": "A. LA MER D'ARAL",
+   "voice_q": "Quelle mer d'Asie centrale a presque disparu ?",
+   "voice_r": "La mer d'Aral !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐠",
+    "prompt": "Quelle mer abrite la Grande Barrière de corail ?",
+    "options": [
+     "La mer de Corail",
+     "La mer Rouge",
+     "La mer Baltique",
+     "La mer du Nord"
+    ],
+    "answer": 0
+   },
+   "short": "Corail",
+   "big": "A. LA MER DE CORAIL",
+   "voice_q": "Quelle mer abrite la Grande Barrière de corail ?",
+   "voice_r": "La mer de Corail ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇬",
+    "prompt": "Quelle mer sépare l'Afrique de la péninsule Arabique ?",
+    "options": [
+     "La mer Rouge",
+     "La mer Noire",
+     "La mer Égée",
+     "La mer d'Arabie"
+    ],
+    "answer": 0
+   },
+   "short": "Rouge",
+   "big": "A. LA MER ROUGE",
+   "voice_q": "Quelle mer sépare l'Afrique de la péninsule Arabique ?",
+   "voice_r": "La mer Rouge !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "Quelle mer borde le nord de la Turquie ?",
+    "options": [
+     "La mer Noire",
+     "La mer Rouge",
+     "La mer Morte",
+     "La mer Blanche"
+    ],
+    "answer": 0
+   },
+   "short": "Noire",
+   "big": "A. LA MER NOIRE",
+   "voice_q": "Quelle mer borde le nord de la Turquie ?",
+   "voice_r": "La mer Noire !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇷",
+    "prompt": "Quelle mer est parsemée d'îles grecques ?",
+    "options": [
+     "La mer Égée",
+     "La mer du Nord",
+     "La mer Baltique",
+     "La mer de Corail"
+    ],
+    "answer": 0
+   },
+   "short": "Égée",
+   "big": "A. LA MER ÉGÉE",
+   "voice_q": "Quelle mer est parsemée d'îles grecques ?",
+   "voice_r": "La mer Égée ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "Quelle mer se trouve entre l'Italie et la Croatie ?",
+    "options": [
+     "La mer Adriatique",
+     "La mer Égée",
+     "La mer Noire",
+     "La mer Ligure"
+    ],
+    "answer": 0
+   },
+   "short": "Adriatique",
+   "big": "A. LA MER ADRIATIQUE",
+   "voice_q": "Quelle mer se trouve entre l'Italie et la Croatie ?",
+   "voice_r": "La mer Adriatique !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "❄️",
+    "prompt": "Quelle mer du nord de la Russie porte le nom d'une couleur ?",
+    "options": [
+     "La mer Blanche",
+     "La mer Rouge",
+     "La mer Jaune",
+     "La mer Noire"
+    ],
+    "answer": 0
+   },
+   "short": "Blanche",
+   "big": "A. LA MER BLANCHE",
+   "voice_q": "Quelle mer du nord de la Russie porte le nom d'une couleur ?",
+   "voice_r": "La mer Blanche !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "Quelle mer, entre la Chine et la Corée, porte le nom d'une couleur ?",
+    "options": [
+     "La mer Jaune",
+     "La mer Rouge",
+     "La mer Verte",
+     "La mer Bleue"
+    ],
+    "answer": 0
+   },
+   "short": "Jaune",
+   "big": "A. LA MER JAUNE",
+   "voice_q": "Quelle mer, entre la Chine et la Corée, porte le nom d'une couleur ?",
+   "voice_r": "La mer Jaune !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏴‍☠️",
+    "prompt": "Quelle mer est célèbre pour les pirates des Antilles ?",
+    "options": [
+     "La mer des Caraïbes",
+     "La mer du Nord",
+     "La mer Baltique",
+     "La mer Noire"
+    ],
+    "answer": 0
+   },
+   "short": "Caraïbes",
+   "big": "A. LA MER DES CARAÏBES",
+   "voice_q": "Quelle mer est célèbre pour les pirates des Antilles ?",
+   "voice_r": "La mer des Caraïbes !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

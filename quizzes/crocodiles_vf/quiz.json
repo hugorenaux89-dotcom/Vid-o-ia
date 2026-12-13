@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐊",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐊",
+   "🌊",
+   "🦷",
+   "🥚",
+   "☀️"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES CROCODILES !",
+ "accroche_voice": "Vrai ou faux, spécial crocodiles. Garde tes distances !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🪨",
+    "text": "Les crocodiles avalent parfois des pierres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les crocodiles avalent parfois des pierres.",
+   "voice_r": "Vrai ! Ça les aide à digérer et à plonger !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌡️",
+    "text": "Le crocodile ouvre la gueule au soleil pour se rafraîchir.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le crocodile ouvre la gueule au soleil pour se rafraîchir.",
+   "voice_r": "Vrai ! C'est un peu comme transpirer !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦷",
+    "text": "Un crocodile peut remplacer ses dents des dizaines de fois.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un crocodile peut remplacer ses dents des dizaines de fois.",
+   "voice_r": "Vrai ! Une dent tombée repousse !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🥚",
+    "text": "La température du nid décide si les bébés seront mâles ou femelles.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La température du nid décide si les bébés seront mâles ou femelles.",
+   "voice_r": "Vrai ! Plus chaud ou plus froid, ça change tout !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🏊",
+    "text": "Un crocodile peut retenir son souffle plus d'une heure.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un crocodile peut retenir son souffle plus d'une heure.",
+   "voice_r": "Vrai ! S'il reste bien calme sous l'eau !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐊",
+    "text": "L'alligator a un museau plus large et arrondi que le crocodile.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "L'alligator a un museau plus large et arrondi que le crocodile.",
+   "voice_r": "Vrai ! En forme de U, alors que le crocodile l'a en V !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🍽️",
+    "text": "Un crocodile peut rester des mois sans manger.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Un crocodile peut rester des mois sans manger.",
+   "voice_r": "Vrai ! Il dépense très peu d'énergie !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧊",
+    "text": "Les crocodiles aiment le froid.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les crocodiles aiment le froid.",
+   "voice_r": "Faux ! Ils ont besoin de chaleur pour réchauffer leur corps !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👶",
+    "text": "La maman crocodile transporte ses petits dans sa gueule.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La maman crocodile transporte ses petits dans sa gueule.",
+   "voice_r": "Vrai ! Très délicatement !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧂",
+    "text": "Certains crocodiles vivent dans l'eau de mer.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certains crocodiles vivent dans l'eau de mer.",
+   "voice_r": "Vrai ! Comme le crocodile marin !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

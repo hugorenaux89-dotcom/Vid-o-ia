@@ -1,0 +1,137 @@
+{
+ "title": "BIBLIOTHÈQUE",
+ "logo": "📚",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "📚",
+   "📖",
+   "🤫",
+   "🔖",
+   "🗂️"
+  ]
+ },
+ "accroche_screen": "10 TRUCS DE LA\nBIBLIOTHÈQUE !",
+ "accroche_voice": "Dix choses de la bibliothèque cachées dans les émojis. Chut, on lit !",
+ "default_qtext": "QUOI ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📚🪵📏"
+   },
+   "short": "Étagère",
+   "big": "L'ÉTAGÈRE",
+   "voice_r": "C'est l'étagère ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🔖📖🎀"
+   },
+   "short": "Marque-page",
+   "big": "LE MARQUE-\nPAGE",
+   "voice_r": "C'est le marque-page !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧑‍💼📚👓"
+   },
+   "short": "Bibliothécaire",
+   "big": "LE BIBLIO-\nTHÉCAIRE",
+   "voice_r": "C'est le bibliothécaire ! Bien joué !",
+   "voice_q": "Au suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💳📚🧑"
+   },
+   "short": "Carte de",
+   "big": "LA CARTE DE\nBIBLIOTHÈQUE",
+   "voice_r": "C'est la carte de bibliothèque !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🤫📚🔇"
+   },
+   "short": "Silence",
+   "big": "LE SILENCE",
+   "voice_r": "C'est le silence, on lit !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📕🔤📖"
+   },
+   "short": "Dictionnaire",
+   "big": "LE DICTION-\nNAIRE",
+   "voice_r": "C'est le dictionnaire ! Bravo !",
+   "voice_q": "Facile ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📚🌍🧠"
+   },
+   "short": "Encyclopédie",
+   "big": "L'ENCYCLO-\nPÉDIE",
+   "voice_r": "C'est l'encyclopédie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "📅📚↩️"
+   },
+   "short": "Date de retour",
+   "big": "LA DATE\nDE RETOUR",
+   "voice_r": "C'est la date de retour !",
+   "voice_q": "Facile ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧸📖👶"
+   },
+   "short": "Coin des",
+   "big": "LE COIN DES\nENFANTS",
+   "voice_r": "C'est le coin des enfants !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💡📖🌙"
+   },
+   "short": "Lampe de",
+   "big": "LA LAMPE DE\nLECTURE",
+   "voice_r": "C'est la lampe de lecture !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "PHARES",
+ "logo": "🗼",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🗼",
+   "🌊",
+   "💡",
+   "⛵",
+   "🌙"
+  ]
+ },
+ "accroche_screen": "QUE SAIS-TU\nDES PHARES ?",
+ "accroche_voice": "Dix questions sur les phares. Allume la lumière !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👑",
+    "prompt": "Quel phare français est surnommé le roi des phares ?",
+    "options": [
+     "Cordouan",
+     "Eckmühl",
+     "Ar-Men",
+     "Le Créac'h"
+    ],
+    "answer": 0
+   },
+   "short": "Cordouan",
+   "big": "A. CORDOUAN",
+   "voice_q": "Quel phare français est surnommé le roi des phares ?",
+   "voice_r": "C'est le phare de Cordouan ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧑",
+    "prompt": "Comment s'appelle la personne qui s'occupe d'un phare ?",
+    "options": [
+     "Le gardien de phare",
+     "Le capitaine",
+     "Le matelot",
+     "Le pilote"
+    ],
+    "answer": 0
+   },
+   "short": "Gardien de",
+   "big": "A. LE GARDIEN DE PHARE",
+   "voice_q": "Comment s'appelle la personne qui s'occupe d'un phare ?",
+   "voice_r": "Le gardien de phare !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💡",
+    "prompt": "À quoi sert un phare ?",
+    "options": [
+     "Guider les bateaux la nuit",
+     "Éclairer la plage",
+     "Chauffer le port",
+     "Attirer les poissons"
+    ],
+    "answer": 0
+   },
+   "short": "Guider les",
+   "big": "A. GUIDER LES BATEAUX LA NUIT",
+   "voice_q": "À quoi sert un phare ?",
+   "voice_r": "À guider les bateaux ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔦",
+    "prompt": "Comment s'appelle la grande loupe qui concentre la lumière du phare ?",
+    "options": [
+     "La lentille de Fresnel",
+     "Le miroir de Newton",
+     "La loupe de Galilée",
+     "Le prisme d'Euclide"
+    ],
+    "answer": 0
+   },
+   "short": "Lentille de",
+   "big": "A. LA LENTILLE DE FRESNEL",
+   "voice_q": "Comment s'appelle la grande loupe qui concentre la lumière du phare ?",
+   "voice_r": "La lentille de Fresnel !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌫️",
+    "prompt": "Que fait un phare quand il y a du brouillard ?",
+    "options": [
+     "Il émet un son de corne",
+     "Il s'éteint",
+     "Il change de couleur",
+     "Il tourne plus vite"
+    ],
+    "answer": 0
+   },
+   "short": "Son de corne",
+   "big": "A. IL ÉMET UN SON DE CORNE",
+   "voice_q": "Que fait un phare quand il y a du brouillard ?",
+   "voice_r": "Il fait sonner une corne de brume !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔄",
+    "prompt": "Pourquoi chaque phare a-t-il un rythme de clignotement différent ?",
+    "options": [
+     "Pour qu'on le reconnaisse",
+     "Pour faire joli",
+     "Pour économiser",
+     "Par hasard"
+    ],
+    "answer": 0
+   },
+   "short": "Pour le",
+   "big": "A. POUR QU'ON LE RECONNAISSE",
+   "voice_q": "Pourquoi chaque phare a-t-il un rythme de clignotement différent ?",
+   "voice_r": "Pour qu'on le reconnaisse ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏛️",
+    "prompt": "Combien de marches compte environ le phare de Cordouan ?",
+    "options": [
+     "Environ 300",
+     "Environ 30",
+     "Environ 3 000",
+     "Environ 10"
+    ],
+    "answer": 0
+   },
+   "short": "300",
+   "big": "A. ENVIRON 300",
+   "voice_q": "Combien de marches compte environ le phare de Cordouan ?",
+   "voice_r": "Environ trois cents marches !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Dans quelle région française y a-t-il le plus de phares ?",
+    "options": [
+     "La Bretagne",
+     "La Provence",
+     "L'Alsace",
+     "La Bourgogne"
+    ],
+    "answer": 0
+   },
+   "short": "Bretagne",
+   "big": "A. LA BRETAGNE",
+   "voice_q": "Dans quelle région française y a-t-il le plus de phares ?",
+   "voice_r": "La Bretagne !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌊",
+    "prompt": "Comment appelle-t-on un phare construit en pleine mer sur un rocher ?",
+    "options": [
+     "Un enfer",
+     "Un paradis",
+     "Un purgatoire",
+     "Un refuge"
+    ],
+    "answer": 0
+   },
+   "short": "Un enfer",
+   "big": "A. UN ENFER",
+   "voice_q": "Comment appelle-t-on un phare construit en pleine mer sur un rocher ?",
+   "voice_r": "Les gardiens l'appelaient un enfer !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🤖",
+    "prompt": "Aujourd'hui, la plupart des phares fonctionnent…",
+    "options": [
+     "Automatiquement",
+     "À la bougie",
+     "Au charbon",
+     "À la main"
+    ],
+    "answer": 0
+   },
+   "short": "Automatiquemen",
+   "big": "A. AUTOMATIQUEMENT",
+   "voice_q": "Aujourd'hui, la plupart des phares fonctionnent…",
+   "voice_r": "Automatiquement, sans gardien !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
