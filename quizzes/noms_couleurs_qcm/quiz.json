@@ -1,0 +1,221 @@
+{
+ "title": "COULEURS",
+ "logo": "🎨",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🎨",
+   "🌈",
+   "🖍️",
+   "🔵",
+   "🟣"
+  ]
+ },
+ "accroche_screen": "D'OÙ VIENT\nCETTE COULEUR ?",
+ "accroche_voice": "Dix noms de couleurs, à toi de trouver leur origine. Tout en nuances !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💎",
+    "prompt": "Quelle couleur porte le nom d'une pierre bleu-vert ?",
+    "options": [
+     "Turquoise",
+     "Indigo",
+     "Ocre",
+     "Kaki"
+    ],
+    "answer": 0
+   },
+   "short": "Turquoise",
+   "big": "A. TURQUOISE",
+   "voice_q": "Quelle couleur porte le nom d'une pierre bleu-vert ?",
+   "voice_r": "Le turquoise ! Trop facile !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌸",
+    "prompt": "Quelle couleur porte le nom d'une fleur rose vif ?",
+    "options": [
+     "Fuchsia",
+     "Carmin",
+     "Ocre",
+     "Kaki"
+    ],
+    "answer": 0
+   },
+   "short": "Fuchsia",
+   "big": "A. FUCHSIA",
+   "voice_q": "Quelle couleur porte le nom d'une fleur rose vif ?",
+   "voice_r": "Le fuchsia !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌿",
+    "prompt": "Quelle couleur porte le nom d'une plante qui donne une teinture bleu foncé ?",
+    "options": [
+     "Indigo",
+     "Turquoise",
+     "Lilas",
+     "Beige"
+    ],
+    "answer": 0
+   },
+   "short": "Indigo",
+   "big": "A. INDIGO",
+   "voice_q": "Quelle couleur porte le nom d'une plante qui donne une teinture bleu foncé ?",
+   "voice_r": "L'indigo ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪖",
+    "prompt": "Quelle couleur vient d'un mot qui veut dire « poussière » en persan ?",
+    "options": [
+     "Kaki",
+     "Beige",
+     "Ocre",
+     "Mauve"
+    ],
+    "answer": 0
+   },
+   "short": "Kaki",
+   "big": "A. KAKI",
+   "voice_q": "Quelle couleur vient d'un mot qui veut dire « poussière » en persan ?",
+   "voice_r": "Le kaki !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🪨",
+    "prompt": "Quelle couleur jaune-brun vient d'une terre naturelle ?",
+    "options": [
+     "Ocre",
+     "Fuchsia",
+     "Indigo",
+     "Lilas"
+    ],
+    "answer": 0
+   },
+   "short": "Ocre",
+   "big": "A. OCRE",
+   "voice_q": "Quelle couleur jaune-brun vient d'une terre naturelle ?",
+   "voice_r": "L'ocre !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🐞",
+    "prompt": "Quelle couleur rouge vient d'un petit insecte ?",
+    "options": [
+     "Carmin",
+     "Turquoise",
+     "Kaki",
+     "Beige"
+    ],
+    "answer": 0
+   },
+   "short": "Carmin",
+   "big": "A. CARMIN",
+   "voice_q": "Quelle couleur rouge vient d'un petit insecte ?",
+   "voice_r": "Le carmin, fait avec la cochenille !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "💜",
+    "prompt": "Quelle couleur violette porte le nom d'un arbuste parfumé ?",
+    "options": [
+     "Lilas",
+     "Indigo",
+     "Ocre",
+     "Kaki"
+    ],
+    "answer": 0
+   },
+   "short": "Lilas",
+   "big": "A. LILAS",
+   "voice_q": "Quelle couleur violette porte le nom d'un arbuste parfumé ?",
+   "voice_r": "Le lilas !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "Quelle couleur rose-violet porte le nom d'une ville d'Italie ?",
+    "options": [
+     "Magenta",
+     "Turquoise",
+     "Lilas",
+     "Indigo"
+    ],
+    "answer": 0
+   },
+   "short": "Magenta",
+   "big": "A. MAGENTA",
+   "voice_q": "Quelle couleur rose-violet porte le nom d'une ville d'Italie ?",
+   "voice_r": "Magenta, une ville d'Italie !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍷",
+    "prompt": "Quelle couleur rouge foncé porte le nom d'une ville française ?",
+    "options": [
+     "Bordeaux",
+     "Lyon",
+     "Paris",
+     "Nice"
+    ],
+    "answer": 0
+   },
+   "short": "Bordeaux",
+   "big": "A. BORDEAUX",
+   "voice_q": "Quelle couleur rouge foncé porte le nom d'une ville française ?",
+   "voice_r": "Le bordeaux !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🍫",
+    "prompt": "Comment appelle-t-on la couleur marron clair du café au lait ?",
+    "options": [
+     "Beige",
+     "Turquoise",
+     "Fuchsia",
+     "Indigo"
+    ],
+    "answer": 0
+   },
+   "short": "Beige",
+   "big": "A. BEIGE",
+   "voice_q": "Comment appelle-t-on la couleur marron clair du café au lait ?",
+   "voice_r": "Le beige !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

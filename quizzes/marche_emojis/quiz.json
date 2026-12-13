@@ -1,0 +1,137 @@
+{
+ "title": "MARCHÉ",
+ "logo": "🧺",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧺",
+   "🍅",
+   "🧀",
+   "🐟",
+   "💶"
+  ]
+ },
+ "accroche_screen": "10 TRUCS\nDU MARCHÉ !",
+ "accroche_voice": "Dix choses du marché cachées dans les émojis. Il est frais, mon poisson !",
+ "default_qtext": "QUOI ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍅🥕🍏"
+   },
+   "short": "Primeur",
+   "big": "LE PRIMEUR",
+   "voice_r": "C'est le stand du primeur ! Trop facile !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐟🧊🔪"
+   },
+   "short": "Poissonnier",
+   "big": "LE POISSON-\nNIER",
+   "voice_r": "C'est le poissonnier !",
+   "voice_q": "Et celle-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧀🔪🧑‍🍳"
+   },
+   "short": "Fromager",
+   "big": "LE STAND\nDU FROMAGER",
+   "voice_r": "C'est le stand du fromager ! Bien joué !",
+   "voice_q": "Et celle-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🧺🛒🥬"
+   },
+   "short": "Cabas",
+   "big": "LE CABAS",
+   "voice_r": "C'est le cabas, le panier à courses !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "⛺🛍️🔴"
+   },
+   "short": "Stand",
+   "big": "LE STAND",
+   "voice_r": "C'est le stand du marché !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🛍️📄🥖"
+   },
+   "short": "Sac en papier",
+   "big": "LE SAC\nEN PAPIER",
+   "voice_r": "C'est le sac en papier ! Bravo !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🪙💶🤝"
+   },
+   "short": "Monnaie",
+   "big": "LA MONNAIE",
+   "voice_r": "C'est la monnaie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🍯🐝🫙"
+   },
+   "short": "Miel du",
+   "big": "LE MIEL DU\nPRODUCTEUR",
+   "voice_r": "C'est le miel du producteur !",
+   "voice_q": "Allez !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🐔🍗🔥"
+   },
+   "short": "Poulet rôti",
+   "big": "LE POULET\nRÔTI",
+   "voice_r": "C'est le poulet rôti !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "💐🌷🌻"
+   },
+   "short": "Bouquet de",
+   "big": "LE BOUQUET\nDE FLEURS",
+   "voice_r": "C'est le bouquet de fleurs !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

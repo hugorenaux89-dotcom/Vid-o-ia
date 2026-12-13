@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🐧",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🐧",
+   "🧊",
+   "🐟",
+   "❄️",
+   "🌊"
+  ]
+ },
+ "accroche_screen": "VRAI OU FAUX :\nLES MANCHOTS !",
+ "accroche_voice": "Vrai ou faux, spécial manchots. Ça glisse !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "✈️",
+    "text": "Les manchots ne savent pas voler.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les manchots ne savent pas voler.",
+   "voice_r": "Vrai ! Mais ils volent sous l'eau !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🧂",
+    "text": "Les manchots peuvent boire de l'eau de mer.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les manchots peuvent boire de l'eau de mer.",
+   "voice_r": "Vrai ! Ils rejettent le sel par le bec !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🛷",
+    "text": "Les manchots glissent sur le ventre pour aller plus vite.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Les manchots glissent sur le ventre pour aller plus vite.",
+   "voice_r": "Vrai ! Comme une luge !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "💎",
+    "text": "Certains manchots offrent un caillou à leur amoureuse.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Certains manchots offrent un caillou à leur amoureuse.",
+   "voice_r": "Vrai ! Pour construire le nid !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🌍",
+    "text": "Il existe des manchots qui vivent près de l'équateur.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Il existe des manchots qui vivent près de l'équateur.",
+   "voice_r": "Vrai ! Aux îles Galápagos !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🤿",
+    "text": "Le manchot empereur peut plonger à plus de cinq cents mètres.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Le manchot empereur peut plonger à plus de cinq cents mètres.",
+   "voice_r": "Vrai ! C'est un champion de plongée !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🐻‍❄️",
+    "text": "Les ours polaires chassent les manchots.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les ours polaires chassent les manchots.",
+   "voice_r": "Faux ! Ils ne vivent pas au même pôle !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "👶",
+    "text": "Chez le manchot empereur, c'est le père qui garde l'œuf au chaud.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Chez le manchot empereur, c'est le père qui garde l'œuf au chaud.",
+   "voice_r": "Vrai ! Pendant tout l'hiver !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🔊",
+    "text": "Chaque manchot reconnaît la voix de son petit.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Chaque manchot reconnaît la voix de son petit.",
+   "voice_r": "Vrai ! Même au milieu de milliers d'autres !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🦶",
+    "text": "Les manchots ont les pieds gelés tout le temps.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Les manchots ont les pieds gelés tout le temps.",
+   "voice_r": "Faux ! Leurs pattes ont un système qui garde la chaleur !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

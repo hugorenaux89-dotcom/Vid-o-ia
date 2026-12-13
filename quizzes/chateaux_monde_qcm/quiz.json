@@ -1,0 +1,221 @@
+{
+ "title": "CHÂTEAUX",
+ "logo": "🏰",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏰",
+   "👑",
+   "🗺️",
+   "🛡️",
+   "🌍"
+  ]
+ },
+ "accroche_screen": "OÙ EST\nCE CHÂTEAU ?",
+ "accroche_voice": "Dix châteaux du monde, à toi de les situer. Baisse le pont-levis !",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧛",
+    "prompt": "Dans quel pays se trouve le château de Bran, lié à la légende de Dracula ?",
+    "options": [
+     "La Roumanie",
+     "La Hongrie",
+     "L'Écosse",
+     "La Pologne"
+    ],
+    "answer": 0
+   },
+   "short": "Roumanie",
+   "big": "A. LA ROUMANIE",
+   "voice_q": "Dans quel pays se trouve le château de Bran, lié à la légende de Dracula ?",
+   "voice_r": "En Roumanie, en Transylvanie !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🕊️",
+    "prompt": "Dans quel pays se trouve le château de Himeji, surnommé le Héron blanc ?",
+    "options": [
+     "Le Japon",
+     "La Chine",
+     "La Corée du Sud",
+     "La Thaïlande"
+    ],
+    "answer": 0
+   },
+   "short": "Japon",
+   "big": "A. LE JAPON",
+   "voice_q": "Dans quel pays se trouve le château de Himeji, surnommé le Héron blanc ?",
+   "voice_r": "Au Japon !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "👑",
+    "prompt": "Quel château anglais est l'une des résidences de la famille royale ?",
+    "options": [
+     "Windsor",
+     "Kronborg",
+     "Bran",
+     "Malbork"
+    ],
+    "answer": 0
+   },
+   "short": "Windsor",
+   "big": "A. WINDSOR",
+   "voice_q": "Quel château anglais est l'une des résidences de la famille royale ?",
+   "voice_r": "C'est le château de Windsor ! Bien joué !",
+   "source": "",
+   "level": "FACILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🌋",
+    "prompt": "Quel château écossais est construit sur un ancien volcan ?",
+    "options": [
+     "Le château d'Édimbourg",
+     "Le château de Windsor",
+     "Le château de Bran",
+     "Le château de Prague"
+    ],
+    "answer": 0
+   },
+   "short": "Édimbourg",
+   "big": "A. LE CHÂTEAU D'ÉDIMBOURG",
+   "voice_q": "Quel château écossais est construit sur un ancien volcan ?",
+   "voice_r": "Le château d'Édimbourg !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🎭",
+    "prompt": "Dans quel pays se trouve Kronborg, le château de Hamlet ?",
+    "options": [
+     "Le Danemark",
+     "La Suède",
+     "La Norvège",
+     "L'Allemagne"
+    ],
+    "answer": 0
+   },
+   "short": "Danemark",
+   "big": "A. LE DANEMARK",
+   "voice_q": "Dans quel pays se trouve Kronborg, le château de Hamlet ?",
+   "voice_r": "Au Danemark !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🧱",
+    "prompt": "Dans quel pays se trouve Malbork, le plus grand château en briques du monde ?",
+    "options": [
+     "La Pologne",
+     "La Russie",
+     "L'Autriche",
+     "La Belgique"
+    ],
+    "answer": 0
+   },
+   "short": "Pologne",
+   "big": "A. LA POLOGNE",
+   "voice_q": "Dans quel pays se trouve Malbork, le plus grand château en briques du monde ?",
+   "voice_r": "En Pologne ! Bravo !",
+   "source": "",
+   "level": "MOYEN"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "📏",
+    "prompt": "Quelle capitale possède l'un des plus grands châteaux du monde ?",
+    "options": [
+     "Prague",
+     "Madrid",
+     "Lisbonne",
+     "Athènes"
+    ],
+    "answer": 0
+   },
+   "short": "Prague",
+   "big": "A. PRAGUE",
+   "voice_q": "Quelle capitale possède l'un des plus grands châteaux du monde ?",
+   "voice_r": "Prague, en Tchéquie !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🦷",
+    "prompt": "Comment appelle-t-on les dents de pierre en haut des murs d'un château ?",
+    "options": [
+     "Les créneaux",
+     "Les tuiles",
+     "Les pavés",
+     "Les vitraux"
+    ],
+    "answer": 0
+   },
+   "short": "Créneaux",
+   "big": "A. LES CRÉNEAUX",
+   "voice_q": "Comment appelle-t-on les dents de pierre en haut des murs d'un château ?",
+   "voice_r": "Ce sont les créneaux !",
+   "source": "",
+   "level": "DIFFICILE"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🏹",
+    "prompt": "Par quelles fentes étroites les archers tiraient-ils ?",
+    "options": [
+     "Les meurtrières",
+     "Les fenêtres",
+     "Les cheminées",
+     "Les portes"
+    ],
+    "answer": 0
+   },
+   "short": "Meurtrières",
+   "big": "A. LES MEURTRIÈRES",
+   "voice_q": "Par quelles fentes étroites les archers tiraient-ils ?",
+   "voice_r": "Les meurtrières !",
+   "source": "",
+   "level": "EXTREME"
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🔥",
+    "prompt": "Que versait-on parfois sur les ennemis depuis les remparts ?",
+    "options": [
+     "De l'eau bouillante",
+     "Du chocolat",
+     "De la peinture",
+     "Du sable fin"
+    ],
+    "answer": 0
+   },
+   "short": "Eau bouillante",
+   "big": "A. DE L'EAU BOUILLANTE",
+   "voice_q": "Que versait-on parfois sur les ennemis depuis les remparts ?",
+   "voice_r": "De l'eau ou de l'huile bouillante !",
+   "source": "",
+   "level": "EXTREME"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}
