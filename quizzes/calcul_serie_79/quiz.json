@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "CALCUL MENTAL :\nTU TIENS JUSQU'AU BOUT ?",
+ "accroche_voice": "Calcul mental. Tu tiens jusqu'au bout ?",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "3 × 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "3 × 4 = 12"
+   },
+   "short": "12",
+   "big": "12",
+   "voice_q": "Trois fois quatre ?",
+   "voice_r": "Douze !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "13 + 7 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "13 + 7 = 20"
+   },
+   "short": "20",
+   "big": "20",
+   "voice_q": "Treize plus sept ?",
+   "voice_r": "Vingt !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "6 × 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "6 × 3 = 18"
+   },
+   "short": "18",
+   "big": "18",
+   "voice_q": "Six fois trois ?",
+   "voice_r": "Dix-huit !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "16 × 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "16 × 6 = 96"
+   },
+   "short": "96",
+   "big": "96",
+   "voice_q": "Seize fois six ?",
+   "voice_r": "Quatre-vingt-seize !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "70 ÷ 7 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "70 ÷ 7 = 10"
+   },
+   "short": "10",
+   "big": "10",
+   "voice_q": "Soixante-dix divisé par sept ?",
+   "voice_r": "Dix !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "8 + 4 × 2 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "8 + 4 × 2 = 16"
+   },
+   "short": "16",
+   "big": "16",
+   "voice_q": "Attention ! huit plus quatre fois deux ?",
+   "voice_r": "Seize !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "10 % de 300 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "10 % de 300 = 30"
+   },
+   "short": "30",
+   "big": "30",
+   "voice_q": "Dix pour cent de trois cents ?",
+   "voice_r": "Trente !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "20 % de 200 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "20 % de 200 = 40"
+   },
+   "short": "40",
+   "big": "40",
+   "voice_q": "Vingt pour cent de deux cents ?",
+   "voice_r": "Quarante !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(3 + 15) × 8 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(3 + 15) × 8 = 144"
+   },
+   "short": "144",
+   "big": "144",
+   "voice_q": "Trois plus quinze, le tout fois huit ?",
+   "voice_r": "Cent quarante-quatre !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 15 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 15 = 120"
+   },
+   "short": "120",
+   "big": "120",
+   "voice_q": "Le dernier ! La somme des nombres de un à quinze ?",
+   "voice_r": "Cent vingt !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

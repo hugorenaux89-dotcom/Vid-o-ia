@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇪",
+    "text": "Bruxelles est la capitale de la Belgique.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Bruxelles est la capitale de la Belgique.",
+   "voice_r": "Vrai ! C'est bien Bruxelles, en Belgique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇬🇧",
+    "text": "La Valette est la capitale du Royaume-Uni.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La Valette est la capitale du Royaume-Uni.",
+   "voice_r": "Faux ! C'est Londres, au Royaume-Uni !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇴",
+    "text": "Bucarest est la capitale de la Norvège.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Bucarest est la capitale de la Norvège.",
+   "voice_r": "Faux ! C'est Oslo, en Norvège !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇮",
+    "text": "Helsinki est la capitale de la Finlande.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Helsinki est la capitale de la Finlande.",
+   "voice_r": "Vrai ! C'est bien Helsinki, en Finlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇻🇳",
+    "text": "Vientiane est la capitale du Vietnam.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Vientiane est la capitale du Vietnam.",
+   "voice_r": "Faux ! C'est Hanoï, au Vietnam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇾",
+    "text": "Bangkok est la capitale de la Malaisie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Bangkok est la capitale de la Malaisie.",
+   "voice_r": "Faux ! C'est Kuala Lumpur, en Malaisie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇷🇸",
+    "text": "Belgrade est la capitale de la Serbie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Belgrade est la capitale de la Serbie.",
+   "voice_r": "Vrai ! C'est bien Belgrade, en Serbie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇱",
+    "text": "Tirana est la capitale de l'Albanie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Tirana est la capitale de l'Albanie.",
+   "voice_r": "Vrai ! C'est bien Tirana, en Albanie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇷🇼",
+    "text": "Kigali est la capitale du Rwanda.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Kigali est la capitale du Rwanda.",
+   "voice_r": "Vrai ! C'est bien Kigali, au Rwanda !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇾",
+    "text": "Minsk est la capitale de la Biélorussie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Minsk est la capitale de la Biélorussie.",
+   "voice_r": "Vrai ! C'est bien Minsk, en Biélorussie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

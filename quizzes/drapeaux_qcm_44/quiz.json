@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇲🇦",
+   "🇸🇳",
+   "🇭🇷",
+   "🇳🇪",
+   "🇩🇪"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Lituanie",
+     "Bosnie-Herzégovine",
+     "Belgique",
+     "Italie"
+    ],
+    "answer": 2
+   },
+   "short": "Belgique",
+   "big": "C. BELGIQUE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "La Belgique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Serbie",
+     "Allemagne",
+     "Royaume-Uni",
+     "Chypre"
+    ],
+    "answer": 1
+   },
+   "short": "Allemagne",
+   "big": "B. ALLEMAGNE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Allemagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Corée du Sud",
+     "Thaïlande",
+     "Vietnam",
+     "Arabie saoudite"
+    ],
+    "answer": 1
+   },
+   "short": "Thaïlande",
+   "big": "B. THAÏLANDE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Thaïlande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Népal",
+     "Turquie",
+     "Sri Lanka",
+     "Émirats arabes unis"
+    ],
+    "answer": 1
+   },
+   "short": "Turquie",
+   "big": "B. TURQUIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Turquie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Cambodge",
+     "Laos",
+     "Iran",
+     "Corée du Sud"
+    ],
+    "answer": 3
+   },
+   "short": "Corée du Sud",
+   "big": "D. CORÉE DU SUD",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Corée du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Colombie",
+     "Brésil",
+     "Pérou",
+     "Panama"
+    ],
+    "answer": 2
+   },
+   "short": "Pérou",
+   "big": "C. PÉROU",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Pérou !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Émirats arabes unis",
+     "Cambodge",
+     "Qatar",
+     "Israël"
+    ],
+    "answer": 3
+   },
+   "short": "Israël",
+   "big": "D. ISRAËL",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Israël !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇬",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Nouvelle-Zélande",
+     "Papouasie-Nouvelle-Guinée",
+     "Fidji",
+     "Australie"
+    ],
+    "answer": 1
+   },
+   "short": "Papouasie-Nouv",
+   "big": "B. PAPOUASIE-NOUVELLE-GUINÉE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Papouasie-Nouvelle-Guinée !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Lituanie",
+     "Ukraine",
+     "Monténégro",
+     "Italie"
+    ],
+    "answer": 2
+   },
+   "short": "Monténégro",
+   "big": "C. MONTÉNÉGRO",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Monténégro !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇰",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Macédoine du Nord",
+     "Finlande",
+     "Slovaquie",
+     "Luxembourg"
+    ],
+    "answer": 2
+   },
+   "short": "Slovaquie",
+   "big": "C. SLOVAQUIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Slovaquie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

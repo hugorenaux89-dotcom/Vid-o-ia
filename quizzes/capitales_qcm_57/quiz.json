@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "Quelle est la capitale de l'Inde ?",
+    "options": [
+     "Amman",
+     "New Delhi",
+     "Pékin",
+     "Bangkok"
+    ],
+    "answer": 1
+   },
+   "short": "New Delhi",
+   "big": "B. NEW DELHI",
+   "voice_q": "Quelle est la capitale de l'Inde ?",
+   "voice_r": "C'est New Delhi, en Inde !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Quelle est la capitale de la France ?",
+    "options": [
+     "Paris",
+     "Tallinn",
+     "Oslo",
+     "La Valette"
+    ],
+    "answer": 0
+   },
+   "short": "Paris",
+   "big": "A. PARIS",
+   "voice_q": "Quelle est la capitale de la France ?",
+   "voice_r": "C'est Paris, en France !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇳",
+    "prompt": "Quelle est la capitale de la Tunisie ?",
+    "options": [
+     "Tunis",
+     "Dodoma",
+     "Luanda",
+     "Conakry"
+    ],
+    "answer": 0
+   },
+   "short": "Tunis",
+   "big": "A. TUNIS",
+   "voice_q": "Quelle est la capitale de la Tunisie ?",
+   "voice_r": "C'est Tunis, en Tunisie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "Quelle est la capitale des Pays-Bas ?",
+    "options": [
+     "Luxembourg",
+     "Amsterdam",
+     "Nicosie",
+     "Chisinau"
+    ],
+    "answer": 1
+   },
+   "short": "Amsterdam",
+   "big": "B. AMSTERDAM",
+   "voice_q": "Quelle est la capitale des Pays-Bas ?",
+   "voice_r": "C'est Amsterdam, aux Pays-Bas !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "Quelle est la capitale de la Norvège ?",
+    "options": [
+     "Ljubljana",
+     "Budapest",
+     "Oslo",
+     "Rome"
+    ],
+    "answer": 2
+   },
+   "short": "Oslo",
+   "big": "C. OSLO",
+   "voice_q": "Quelle est la capitale de la Norvège ?",
+   "voice_r": "C'est Oslo, en Norvège !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇱",
+    "prompt": "Quelle est la capitale du Mali ?",
+    "options": [
+     "Abuja",
+     "Luanda",
+     "Niamey",
+     "Bamako"
+    ],
+    "answer": 3
+   },
+   "short": "Bamako",
+   "big": "D. BAMAKO",
+   "voice_q": "Quelle est la capitale du Mali ?",
+   "voice_r": "C'est Bamako, au Mali !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇸",
+    "prompt": "Quelle est la capitale de l'Islande ?",
+    "options": [
+     "Bucarest",
+     "Podgorica",
+     "Bruxelles",
+     "Reykjavik"
+    ],
+    "answer": 3
+   },
+   "short": "Reykjavik",
+   "big": "D. REYKJAVIK",
+   "voice_q": "Quelle est la capitale de l'Islande ?",
+   "voice_r": "C'est Reykjavik, en Islande !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇯",
+    "prompt": "Quelle est la capitale du Bénin ?",
+    "options": [
+     "Porto-Novo",
+     "Dakar",
+     "Luanda",
+     "Nairobi"
+    ],
+    "answer": 0
+   },
+   "short": "Porto-Novo",
+   "big": "A. PORTO-NOVO",
+   "voice_q": "Quelle est la capitale du Bénin ?",
+   "voice_r": "C'est Porto-Novo, au Bénin !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇦",
+    "prompt": "Quelle est la capitale du Gabon ?",
+    "options": [
+     "Niamey",
+     "Tripoli",
+     "Libreville",
+     "Dodoma"
+    ],
+    "answer": 2
+   },
+   "short": "Libreville",
+   "big": "C. LIBREVILLE",
+   "voice_q": "Quelle est la capitale du Gabon ?",
+   "voice_r": "C'est Libreville, au Gabon !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇰",
+    "prompt": "Quelle est la capitale de la Slovaquie ?",
+    "options": [
+     "Chisinau",
+     "Moscou",
+     "Skopje",
+     "Bratislava"
+    ],
+    "answer": 3
+   },
+   "short": "Bratislava",
+   "big": "D. BRATISLAVA",
+   "voice_q": "Quelle est la capitale de la Slovaquie ?",
+   "voice_r": "C'est Bratislava, en Slovaquie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

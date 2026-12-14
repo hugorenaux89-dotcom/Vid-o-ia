@@ -1,0 +1,137 @@
+{
+ "title": "100 % DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇲🇺",
+   "🇪🇨",
+   "🇰🇿",
+   "🇦🇫",
+   "🇭🇷"
+  ]
+ },
+ "accroche_screen": "TU RECONNAIS\nCES 10 DRAPEAUX ?",
+ "accroche_voice": "Tu reconnais ces dix drapeaux ?",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇵"
+   },
+   "short": "Japon",
+   "big": "JAPON",
+   "voice_r": "Le Japon !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇿"
+   },
+   "short": "Algérie",
+   "big": "ALGÉRIE",
+   "voice_r": "L'Algérie !",
+   "voice_q": "Au suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇱"
+   },
+   "short": "Pologne",
+   "big": "POLOGNE",
+   "voice_r": "La Pologne !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇱"
+   },
+   "short": "Pays-Bas",
+   "big": "PAYS-BAS",
+   "voice_r": "Les Pays-Bas !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇪"
+   },
+   "short": "Irlande",
+   "big": "IRLANDE",
+   "voice_r": "L'Irlande !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇸"
+   },
+   "short": "Islande",
+   "big": "ISLANDE",
+   "voice_r": "L'Islande !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇪"
+   },
+   "short": "Émirats arabes",
+   "big": "ÉMIRATS ARABES UNIS",
+   "voice_r": "Les Émirats arabes unis !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇪"
+   },
+   "short": "Monténégro",
+   "big": "MONTÉNÉGRO",
+   "voice_r": "Le Monténégro !",
+   "voice_q": "Attention !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇰"
+   },
+   "short": "Slovaquie",
+   "big": "SLOVAQUIE",
+   "voice_r": "La Slovaquie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇪"
+   },
+   "short": "Niger",
+   "big": "NIGER",
+   "voice_r": "Le Niger !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

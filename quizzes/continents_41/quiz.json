@@ -1,0 +1,221 @@
+{
+ "title": "QUEL CONTINENT ?",
+ "logo": "🧭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧭",
+   "🌍",
+   "🌎",
+   "🌏",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "SUR QUEL CONTINENT ?\n10 PAYS !",
+ "accroche_voice": "Sur quel continent se trouvent ces dix pays ?",
+ "default_qtext": "QUEL\nCONTINENT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "Sur quel continent se trouve la Chine ?",
+    "options": [
+     "Europe",
+     "Asie",
+     "Amérique",
+     "Océanie"
+    ],
+    "answer": 1
+   },
+   "short": "Asie",
+   "big": "B. ASIE",
+   "voice_q": "Où se trouve la Chine ?",
+   "voice_r": "En Asie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "Sur quel continent se trouve le Portugal ?",
+    "options": [
+     "Amérique",
+     "Asie",
+     "Océanie",
+     "Europe"
+    ],
+    "answer": 3
+   },
+   "short": "Europe",
+   "big": "D. EUROPE",
+   "voice_q": "Où se trouve le Portugal ?",
+   "voice_r": "En Europe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇪",
+    "prompt": "Sur quel continent se trouve l'Irlande ?",
+    "options": [
+     "Afrique",
+     "Amérique",
+     "Europe",
+     "Asie"
+    ],
+    "answer": 2
+   },
+   "short": "Europe",
+   "big": "C. EUROPE",
+   "voice_q": "Où se trouve l'Irlande ?",
+   "voice_r": "En Europe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "Sur quel continent se trouve la Suisse ?",
+    "options": [
+     "Océanie",
+     "Afrique",
+     "Europe",
+     "Amérique"
+    ],
+    "answer": 2
+   },
+   "short": "Europe",
+   "big": "C. EUROPE",
+   "voice_q": "Où se trouve la Suisse ?",
+   "voice_r": "En Europe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "Sur quel continent se trouve la Finlande ?",
+    "options": [
+     "Asie",
+     "Océanie",
+     "Europe",
+     "Amérique"
+    ],
+    "answer": 2
+   },
+   "short": "Europe",
+   "big": "C. EUROPE",
+   "voice_q": "Où se trouve la Finlande ?",
+   "voice_r": "En Europe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇫",
+    "prompt": "Sur quel continent se trouve le Burkina Faso ?",
+    "options": [
+     "Océanie",
+     "Amérique",
+     "Asie",
+     "Afrique"
+    ],
+    "answer": 3
+   },
+   "short": "Afrique",
+   "big": "D. AFRIQUE",
+   "voice_q": "Où se trouve le Burkina Faso ?",
+   "voice_r": "En Afrique !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇭",
+    "prompt": "Sur quel continent se trouve le Ghana ?",
+    "options": [
+     "Europe",
+     "Océanie",
+     "Asie",
+     "Afrique"
+    ],
+    "answer": 3
+   },
+   "short": "Afrique",
+   "big": "D. AFRIQUE",
+   "voice_q": "Où se trouve le Ghana ?",
+   "voice_r": "En Afrique !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇳",
+    "prompt": "Sur quel continent se trouve la Mongolie ?",
+    "options": [
+     "Amérique",
+     "Europe",
+     "Asie",
+     "Afrique"
+    ],
+    "answer": 2
+   },
+   "short": "Asie",
+   "big": "C. ASIE",
+   "voice_q": "Où se trouve la Mongolie ?",
+   "voice_r": "En Asie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇿",
+    "prompt": "Sur quel continent se trouve la Tanzanie ?",
+    "options": [
+     "Océanie",
+     "Asie",
+     "Amérique",
+     "Afrique"
+    ],
+    "answer": 3
+   },
+   "short": "Afrique",
+   "big": "D. AFRIQUE",
+   "voice_q": "Où se trouve la Tanzanie ?",
+   "voice_r": "En Afrique !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇷",
+    "prompt": "Sur quel continent se trouve la Mauritanie ?",
+    "options": [
+     "Asie",
+     "Afrique",
+     "Amérique",
+     "Europe"
+    ],
+    "answer": 1
+   },
+   "short": "Afrique",
+   "big": "B. AFRIQUE",
+   "voice_q": "Où se trouve la Mauritanie ?",
+   "voice_r": "En Afrique !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇷",
+    "text": "Paris est la capitale de la France.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Paris est la capitale de la France.",
+   "voice_r": "Vrai ! C'est bien Paris, en France !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇬🇷",
+    "text": "Tirana est la capitale de la Grèce.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Tirana est la capitale de la Grèce.",
+   "voice_r": "Faux ! C'est Athènes, en Grèce !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇲",
+    "text": "Port-Louis est la capitale du Cameroun.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Port-Louis est la capitale du Cameroun.",
+   "voice_r": "Faux ! C'est Yaoundé, au Cameroun !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇹🇭",
+    "text": "Beyrouth est la capitale de la Thaïlande.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Beyrouth est la capitale de la Thaïlande.",
+   "voice_r": "Faux ! C'est Bangkok, en Thaïlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇪",
+    "text": "Londres est la capitale de l'Irlande.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Londres est la capitale de l'Irlande.",
+   "voice_r": "Faux ! C'est Dublin, en Irlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇦",
+    "text": "Sucre est la capitale du Panama.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Sucre est la capitale du Panama.",
+   "voice_r": "Faux ! C'est Panama !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇭",
+    "text": "Kuala Lumpur est la capitale des Philippines.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Kuala Lumpur est la capitale des Philippines.",
+   "voice_r": "Faux ! C'est Manille, aux Philippines !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇰🇿",
+    "text": "Astana est la capitale du Kazakhstan.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Astana est la capitale du Kazakhstan.",
+   "voice_r": "Vrai ! C'est bien Astana, au Kazakhstan !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇪🇪",
+    "text": "Tallinn est la capitale de l'Estonie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Tallinn est la capitale de l'Estonie.",
+   "voice_r": "Vrai ! C'est bien Tallinn, en Estonie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇺🇬",
+    "text": "Tripoli est la capitale de l'Ouganda.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Tripoli est la capitale de l'Ouganda.",
+   "voice_r": "Faux ! C'est Kampala, en Ouganda !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

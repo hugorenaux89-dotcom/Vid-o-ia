@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "TROUVE LA CAPITALE\nDE CES 10 PAYS !",
+ "accroche_voice": "Trouve la capitale de ces dix pays !",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇽"
+   },
+   "qtext": "CAPITALE\nDU MEXIQUE ?",
+   "short": "Mexico",
+   "big": "MEXICO",
+   "voice_q": "Quelle est la capitale du Mexique ?",
+   "voice_r": "C'est Mexico, au Mexique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇧"
+   },
+   "qtext": "CAPITALE\nDU ROYAUME-UNI ?",
+   "short": "Londres",
+   "big": "LONDRES",
+   "voice_q": "Capitale du Royaume-Uni ?",
+   "voice_r": "C'est Londres, au Royaume-Uni !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇿"
+   },
+   "qtext": "CAPITALE\nDE LA NOUVELLE-ZÉLANDE ?",
+   "short": "Wellington",
+   "big": "WELLINGTON",
+   "voice_q": "Capitale de la Nouvelle-Zélande ?",
+   "voice_r": "C'est Wellington, en Nouvelle-Zélande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇷"
+   },
+   "qtext": "CAPITALE\nDE L'ARGENTINE ?",
+   "short": "Buenos Aires",
+   "big": "BUENOS AIRES",
+   "voice_q": "Capitale de l'Argentine ?",
+   "voice_r": "C'est Buenos Aires, en Argentine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇳"
+   },
+   "qtext": "CAPITALE\nDU SÉNÉGAL ?",
+   "short": "Dakar",
+   "big": "DAKAR",
+   "voice_q": "Capitale du Sénégal ?",
+   "voice_r": "C'est Dakar, au Sénégal !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇬"
+   },
+   "qtext": "CAPITALE\nDE SINGAPOUR ?",
+   "short": "Singapour",
+   "big": "SINGAPOUR",
+   "voice_q": "Capitale de Singapour ?",
+   "voice_r": "C'est Singapour !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇻🇪"
+   },
+   "qtext": "CAPITALE\nDU VENEZUELA ?",
+   "short": "Caracas",
+   "big": "CARACAS",
+   "voice_q": "Capitale du Venezuela ?",
+   "voice_r": "C'est Caracas, au Venezuela !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇴"
+   },
+   "qtext": "CAPITALE\nDE LA RÉPUBLIQUE DOMINICAINE ?",
+   "short": "Saint-Domingue",
+   "big": "SAINT-DOMINGUE",
+   "voice_q": "Capitale de la République dominicaine ?",
+   "voice_r": "C'est Saint-Domingue, en République dominicaine !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇿"
+   },
+   "qtext": "CAPITALE\nDU KAZAKHSTAN ?",
+   "short": "Astana",
+   "big": "ASTANA",
+   "voice_q": "Capitale du Kazakhstan ?",
+   "voice_r": "C'est Astana, au Kazakhstan !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇪"
+   },
+   "qtext": "CAPITALE\nDU NIGER ?",
+   "short": "Niamey",
+   "big": "NIAMEY",
+   "voice_q": "Capitale du Niger ?",
+   "voice_r": "C'est Niamey, au Niger !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

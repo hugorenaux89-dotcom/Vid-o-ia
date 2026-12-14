@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "10 CALCULS :\nSANS CALCULATRICE !",
+ "accroche_voice": "Dix calculs, sans calculatrice !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "17 + 17 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "17 + 17 = 34"
+   },
+   "short": "34",
+   "big": "34",
+   "voice_q": "Dix-sept plus dix-sept ?",
+   "voice_r": "Trente-quatre !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "11 + 10 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "11 + 10 = 21"
+   },
+   "short": "21",
+   "big": "21",
+   "voice_q": "Onze plus dix ?",
+   "voice_r": "Vingt et un !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "6 × 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "6 × 6 = 36"
+   },
+   "short": "36",
+   "big": "36",
+   "voice_q": "Six fois six ?",
+   "voice_r": "Trente-six !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "77 ÷ 7 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "77 ÷ 7 = 11"
+   },
+   "short": "11",
+   "big": "11",
+   "voice_q": "Soixante-dix-sept divisé par sept ?",
+   "voice_r": "Onze !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "81 + 86 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "81 + 86 = 167"
+   },
+   "short": "167",
+   "big": "167",
+   "voice_q": "Quatre-vingt-un plus quatre-vingt-six ?",
+   "voice_r": "Cent soixante-sept !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "30 + 72 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "30 + 72 = 102"
+   },
+   "short": "102",
+   "big": "102",
+   "voice_q": "Trente plus soixante-douze ?",
+   "voice_r": "Cent deux !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "19 × 19 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "19 × 19 = 361"
+   },
+   "short": "361",
+   "big": "361",
+   "voice_q": "Dix-neuf fois dix-neuf ?",
+   "voice_r": "Trois cent soixante et un !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "16 × 18 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "16 × 18 = 288"
+   },
+   "short": "288",
+   "big": "288",
+   "voice_q": "Seize fois dix-huit ?",
+   "voice_r": "Deux cent quatre-vingt-huit !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(7 + 13) × 8 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(7 + 13) × 8 = 160"
+   },
+   "short": "160",
+   "big": "160",
+   "voice_q": "Sept plus treize, le tout fois huit ?",
+   "voice_r": "Cent soixante !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(8 + 17) × 8 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(8 + 17) × 8 = 200"
+   },
+   "short": "200",
+   "big": "200",
+   "voice_q": "Le dernier ! Huit plus dix-sept, le tout fois huit ?",
+   "voice_r": "Deux cents !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "CALCUL MENTAL :\nTU TIENS JUSQU'AU BOUT ?",
+ "accroche_voice": "Calcul mental. Tu tiens jusqu'au bout ?",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "4 × 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "4 × 6 = 24"
+   },
+   "short": "24",
+   "big": "24",
+   "voice_q": "Quatre fois six ?",
+   "voice_r": "Vingt-quatre !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "23 − 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "23 − 4 = 19"
+   },
+   "short": "19",
+   "big": "19",
+   "voice_q": "Vingt-trois moins quatre ?",
+   "voice_r": "Dix-neuf !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "14 + 19 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "14 + 19 = 33"
+   },
+   "short": "33",
+   "big": "33",
+   "voice_q": "Quatorze plus dix-neuf ?",
+   "voice_r": "Trente-trois !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "5 + 2 × 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "5 + 2 × 4 = 13"
+   },
+   "short": "13",
+   "big": "13",
+   "voice_q": "Attention ! cinq plus deux fois quatre ?",
+   "voice_r": "Treize !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "67 + 26 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "67 + 26 = 93"
+   },
+   "short": "93",
+   "big": "93",
+   "voice_q": "Soixante-sept plus vingt-six ?",
+   "voice_r": "Quatre-vingt-treize !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "16 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "16 × 5 = 80"
+   },
+   "short": "80",
+   "big": "80",
+   "voice_q": "Seize fois cinq ?",
+   "voice_r": "Quatre-vingts !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "24 × 17 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "24 × 17 = 408"
+   },
+   "short": "408",
+   "big": "408",
+   "voice_q": "Vingt-quatre fois dix-sept ?",
+   "voice_r": "Quatre cent huit !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "50 % de 480 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "50 % de 480 = 240"
+   },
+   "short": "240",
+   "big": "240",
+   "voice_q": "Cinquante pour cent de quatre cent quatre-vingts ?",
+   "voice_r": "Deux cent quarante !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "43 × 17 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "43 × 17 = 731"
+   },
+   "short": "731",
+   "big": "731",
+   "voice_q": "Quarante-trois fois dix-sept ?",
+   "voice_r": "Sept cent trente et un !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "38 × 12 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "38 × 12 = 456"
+   },
+   "short": "456",
+   "big": "456",
+   "voice_q": "Le dernier ! Trente-huit fois douze ?",
+   "voice_r": "Quatre cent cinquante-six !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

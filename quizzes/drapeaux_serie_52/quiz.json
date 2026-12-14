@@ -1,0 +1,137 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇸🇮",
+   "🇫🇷",
+   "🇱🇾",
+   "🇨🇮",
+   "🇱🇺"
+  ]
+ },
+ "accroche_screen": "10 DRAPEAUX :\nTU LES CONNAIS ?",
+ "accroche_voice": "Dix drapeaux. Tu les connais tous ?",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇵"
+   },
+   "short": "Japon",
+   "big": "JAPON",
+   "voice_r": "Le Japon !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇺"
+   },
+   "short": "Russie",
+   "big": "RUSSIE",
+   "voice_r": "La Russie !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇷"
+   },
+   "short": "Croatie",
+   "big": "CROATIE",
+   "voice_r": "La Croatie !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇿"
+   },
+   "short": "Nouvelle-Zélan",
+   "big": "NOUVELLE-\nZÉLANDE",
+   "voice_r": "La Nouvelle-Zélande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇷"
+   },
+   "short": "Argentine",
+   "big": "ARGENTINE",
+   "voice_r": "L'Argentine !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇱"
+   },
+   "short": "Chili",
+   "big": "CHILI",
+   "voice_r": "Le Chili !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇬"
+   },
+   "short": "Bulgarie",
+   "big": "BULGARIE",
+   "voice_r": "La Bulgarie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇾"
+   },
+   "short": "Uruguay",
+   "big": "URUGUAY",
+   "voice_r": "L'Uruguay !",
+   "voice_q": "Concentre-toi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇩"
+   },
+   "short": "Moldavie",
+   "big": "MOLDAVIE",
+   "voice_r": "La Moldavie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇷"
+   },
+   "short": "Mauritanie",
+   "big": "MAURITANIE",
+   "voice_r": "La Mauritanie !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

@@ -1,0 +1,137 @@
+{
+ "title": "100 % DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇧🇦",
+   "🇿🇦",
+   "🇧🇫",
+   "🇨🇿",
+   "🇨🇱"
+  ]
+ },
+ "accroche_screen": "TU RECONNAIS\nCES 10 DRAPEAUX ?",
+ "accroche_voice": "Tu reconnais ces dix drapeaux ?",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇷"
+   },
+   "short": "Grèce",
+   "big": "GRÈCE",
+   "voice_r": "La Grèce !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇽"
+   },
+   "short": "Mexique",
+   "big": "MEXIQUE",
+   "voice_r": "Le Mexique !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇻🇳"
+   },
+   "short": "Vietnam",
+   "big": "VIETNAM",
+   "voice_r": "Le Vietnam !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇲"
+   },
+   "short": "Jamaïque",
+   "big": "JAMAÏQUE",
+   "voice_r": "La Jamaïque !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇹"
+   },
+   "short": "Autriche",
+   "big": "AUTRICHE",
+   "voice_r": "L'Autriche !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇿"
+   },
+   "short": "Tchéquie",
+   "big": "TCHÉQUIE",
+   "voice_r": "La Tchéquie !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇴"
+   },
+   "short": "Roumanie",
+   "big": "ROUMANIE",
+   "voice_r": "La Roumanie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇿"
+   },
+   "short": "Ouzbékistan",
+   "big": "OUZBÉKISTAN",
+   "voice_r": "L'Ouzbékistan !",
+   "voice_q": "Le suivant !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇹"
+   },
+   "short": "Guatemala",
+   "big": "GUATEMALA",
+   "voice_r": "Le Guatemala !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇴"
+   },
+   "short": "Bolivie",
+   "big": "BOLIVIE",
+   "voice_r": "La Bolivie !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

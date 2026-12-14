@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇺🇸",
+    "text": "Buenos Aires est la capitale des États-Unis.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Buenos Aires est la capitale des États-Unis.",
+   "voice_r": "Faux ! C'est Washington, aux États-Unis !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇪",
+    "text": "Skopje est la capitale de la Belgique.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Skopje est la capitale de la Belgique.",
+   "voice_r": "Faux ! C'est Bruxelles, en Belgique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇪",
+    "text": "Prague est la capitale de l'Irlande.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Prague est la capitale de l'Irlande.",
+   "voice_r": "Faux ! C'est Dublin, en Irlande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇱",
+    "text": "Sofia est la capitale de la Pologne.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Sofia est la capitale de la Pologne.",
+   "voice_r": "Faux ! C'est Varsovie, en Pologne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇮",
+    "text": "Helsinki est la capitale de la Finlande.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Helsinki est la capitale de la Finlande.",
+   "voice_r": "Vrai ! C'est bien Helsinki, en Finlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇩",
+    "text": "Jakarta est la capitale de l'Indonésie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Jakarta est la capitale de l'Indonésie.",
+   "voice_r": "Vrai ! C'est bien Jakarta, en Indonésie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇰",
+    "text": "Kuala Lumpur est la capitale du Pakistan.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Kuala Lumpur est la capitale du Pakistan.",
+   "voice_r": "Faux ! C'est Islamabad, au Pakistan !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇯",
+    "text": "Kinshasa est la capitale du Bénin.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Kinshasa est la capitale du Bénin.",
+   "voice_r": "Faux ! C'est Porto-Novo, au Bénin !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇯🇴",
+    "text": "Amman est la capitale de la Jordanie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Amman est la capitale de la Jordanie.",
+   "voice_r": "Vrai ! C'est bien Amman, en Jordanie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇬🇦",
+    "text": "Libreville est la capitale du Gabon.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Libreville est la capitale du Gabon.",
+   "voice_r": "Vrai ! C'est bien Libreville, au Gabon !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "10 CAPITALES :\nZÉRO FAUTE ?",
+ "accroche_voice": "Dix capitales. Zéro faute ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇸"
+   },
+   "qtext": "CAPITALE\nDES ÉTATS-UNIS ?",
+   "short": "Washington",
+   "big": "WASHINGTON",
+   "voice_q": "Quelle est la capitale des États-Unis ?",
+   "voice_r": "C'est Washington, aux États-Unis !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇷"
+   },
+   "qtext": "CAPITALE\nDE LA FRANCE ?",
+   "short": "Paris",
+   "big": "PARIS",
+   "voice_q": "Capitale de la France ?",
+   "voice_r": "C'est Paris, en France !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇷"
+   },
+   "qtext": "CAPITALE\nDE L'ARGENTINE ?",
+   "short": "Buenos Aires",
+   "big": "BUENOS AIRES",
+   "voice_q": "Capitale de l'Argentine ?",
+   "voice_r": "C'est Buenos Aires, en Argentine !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇳"
+   },
+   "qtext": "CAPITALE\nDE LA TUNISIE ?",
+   "short": "Tunis",
+   "big": "TUNIS",
+   "voice_q": "Capitale de la Tunisie ?",
+   "voice_r": "C'est Tunis, en Tunisie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇿🇦"
+   },
+   "qtext": "CAPITALE\nDE L'AFRIQUE DU SUD ?",
+   "short": "Pretoria",
+   "big": "PRETORIA",
+   "voice_q": "Capitale de l'Afrique du Sud ?",
+   "voice_r": "C'est Pretoria, en Afrique du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇶🇦"
+   },
+   "qtext": "CAPITALE\nDU QATAR ?",
+   "short": "Doha",
+   "big": "DOHA",
+   "voice_q": "Capitale du Qatar ?",
+   "voice_r": "C'est Doha, au Qatar !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇨"
+   },
+   "qtext": "CAPITALE\nDE MONACO ?",
+   "short": "Monaco",
+   "big": "MONACO",
+   "voice_q": "Capitale de Monaco ?",
+   "voice_r": "C'est Monaco !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇾"
+   },
+   "qtext": "CAPITALE\nDU PARAGUAY ?",
+   "short": "Asuncion",
+   "big": "ASUNCION",
+   "voice_q": "Capitale du Paraguay ?",
+   "voice_r": "C'est Asuncion, au Paraguay !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇿"
+   },
+   "qtext": "CAPITALE\nDE LA TANZANIE ?",
+   "short": "Dodoma",
+   "big": "DODOMA",
+   "voice_q": "Capitale de la Tanzanie ?",
+   "voice_r": "C'est Dodoma, en Tanzanie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇯"
+   },
+   "qtext": "CAPITALE\nDES FIDJI ?",
+   "short": "Suva",
+   "big": "SUVA",
+   "voice_q": "Capitale des Fidji ?",
+   "voice_r": "C'est Suva, aux Fidji !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

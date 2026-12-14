@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "Quelle est la capitale de l'Inde ?",
+    "options": [
+     "Damas",
+     "Abou Dabi",
+     "Beyrouth",
+     "New Delhi"
+    ],
+    "answer": 3
+   },
+   "short": "New Delhi",
+   "big": "D. NEW DELHI",
+   "voice_q": "Quelle est la capitale de l'Inde ?",
+   "voice_r": "C'est New Delhi, en Inde !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "Quelle est la capitale de la Chine ?",
+    "options": [
+     "Singapour",
+     "Katmandou",
+     "Hanoï",
+     "Pékin"
+    ],
+    "answer": 3
+   },
+   "short": "Pékin",
+   "big": "D. PÉKIN",
+   "voice_q": "Quelle est la capitale de la Chine ?",
+   "voice_r": "C'est Pékin, en Chine !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "Quelle est la capitale de la Jamaïque ?",
+    "options": [
+     "Saint-Domingue",
+     "Port-au-Prince",
+     "Kingston",
+     "Guatemala"
+    ],
+    "answer": 2
+   },
+   "short": "Kingston",
+   "big": "C. KINGSTON",
+   "voice_q": "Quelle est la capitale de la Jamaïque ?",
+   "voice_r": "C'est Kingston, en Jamaïque !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "Quelle est la capitale de la Côte d'Ivoire ?",
+    "options": [
+     "Porto-Novo",
+     "Accra",
+     "Yamoussoukro",
+     "Niamey"
+    ],
+    "answer": 2
+   },
+   "short": "Yamoussoukro",
+   "big": "C. YAMOUSSOUKRO",
+   "voice_q": "Quelle est la capitale de la Côte d'Ivoire ?",
+   "voice_r": "C'est Yamoussoukro, en Côte d'Ivoire !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "Quelle est la capitale de la Pologne ?",
+    "options": [
+     "Londres",
+     "Varsovie",
+     "Tallinn",
+     "Bruxelles"
+    ],
+    "answer": 1
+   },
+   "short": "Varsovie",
+   "big": "B. VARSOVIE",
+   "voice_q": "Quelle est la capitale de la Pologne ?",
+   "voice_r": "C'est Varsovie, en Pologne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇩",
+    "prompt": "Quelle est la capitale de l'Indonésie ?",
+    "options": [
+     "Abou Dabi",
+     "Jakarta",
+     "New Delhi",
+     "Dacca"
+    ],
+    "answer": 1
+   },
+   "short": "Jakarta",
+   "big": "B. JAKARTA",
+   "voice_q": "Quelle est la capitale de l'Indonésie ?",
+   "voice_r": "C'est Jakarta, en Indonésie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇬",
+    "prompt": "Quelle est la capitale de la Bulgarie ?",
+    "options": [
+     "Luxembourg",
+     "Monaco",
+     "Sofia",
+     "Moscou"
+    ],
+    "answer": 2
+   },
+   "short": "Sofia",
+   "big": "C. SOFIA",
+   "voice_q": "Quelle est la capitale de la Bulgarie ?",
+   "voice_r": "C'est Sofia, en Bulgarie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇹",
+    "prompt": "Quelle est la capitale du Bhoutan ?",
+    "options": [
+     "Riyad",
+     "Ankara",
+     "Thimphou",
+     "Oulan-Bator"
+    ],
+    "answer": 2
+   },
+   "short": "Thimphou",
+   "big": "C. THIMPHOU",
+   "voice_q": "Quelle est la capitale du Bhoutan ?",
+   "voice_r": "C'est Thimphou, au Bhoutan !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇿",
+    "prompt": "Quelle est la capitale du Kazakhstan ?",
+    "options": [
+     "Astana",
+     "Amman",
+     "Tachkent",
+     "Ankara"
+    ],
+    "answer": 0
+   },
+   "short": "Astana",
+   "big": "A. ASTANA",
+   "voice_q": "Quelle est la capitale du Kazakhstan ?",
+   "voice_r": "C'est Astana, au Kazakhstan !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇬",
+    "prompt": "Quelle est la capitale de la Papouasie-Nouvelle-Guinée ?",
+    "options": [
+     "Wellington",
+     "Suva",
+     "Canberra",
+     "Port Moresby"
+    ],
+    "answer": 3
+   },
+   "short": "Port Moresby",
+   "big": "D. PORT MORESBY",
+   "voice_q": "Quelle est la capitale de la Papouasie-Nouvelle-Guinée ?",
+   "voice_r": "C'est Port Moresby, en Papouasie-Nouvelle-Guinée !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

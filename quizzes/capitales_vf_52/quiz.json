@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇬🇷",
+    "text": "Madrid est la capitale de la Grèce.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Madrid est la capitale de la Grèce.",
+   "voice_r": "Faux ! C'est Athènes, en Grèce !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇹",
+    "text": "Lisbonne est la capitale du Portugal.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Lisbonne est la capitale du Portugal.",
+   "voice_r": "Vrai ! C'est bien Lisbonne, au Portugal !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇴",
+    "text": "Oslo est la capitale de la Norvège.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Oslo est la capitale de la Norvège.",
+   "voice_r": "Vrai ! C'est bien Oslo, en Norvège !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇩🇰",
+    "text": "Copenhague est la capitale du Danemark.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Copenhague est la capitale du Danemark.",
+   "voice_r": "Vrai ! C'est bien Copenhague, au Danemark !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇺🇦",
+    "text": "Bucarest est la capitale de l'Ukraine.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Bucarest est la capitale de l'Ukraine.",
+   "voice_r": "Faux ! C'est Kiev, en Ukraine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇷🇸",
+    "text": "Belgrade est la capitale de la Serbie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Belgrade est la capitale de la Serbie.",
+   "voice_r": "Vrai ! C'est bien Belgrade, en Serbie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇷",
+    "text": "Dacca est la capitale de l'Iran.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Dacca est la capitale de l'Iran.",
+   "voice_r": "Faux ! C'est Téhéran, en Iran !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇸🇮",
+    "text": "Vilnius est la capitale de la Slovénie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Vilnius est la capitale de la Slovénie.",
+   "voice_r": "Faux ! C'est Ljubljana, en Slovénie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇰🇭",
+    "text": "Phnom Penh est la capitale du Cambodge.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Phnom Penh est la capitale du Cambodge.",
+   "voice_r": "Vrai ! C'est bien Phnom Penh, au Cambodge !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇩",
+    "text": "Prague est la capitale de la Moldavie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Prague est la capitale de la Moldavie.",
+   "voice_r": "Faux ! C'est Chisinau, en Moldavie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

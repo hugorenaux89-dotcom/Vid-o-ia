@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "10 CAPITALES :\nZÉRO FAUTE ?",
+ "accroche_voice": "Dix capitales. Zéro faute ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇿"
+   },
+   "qtext": "CAPITALE\nDE L'ALGÉRIE ?",
+   "short": "Alger",
+   "big": "ALGER",
+   "voice_q": "Quelle est la capitale de l'Algérie ?",
+   "voice_r": "C'est Alger, en Algérie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇪"
+   },
+   "qtext": "CAPITALE\nDE LA BELGIQUE ?",
+   "short": "Bruxelles",
+   "big": "BRUXELLES",
+   "voice_q": "Capitale de la Belgique ?",
+   "voice_r": "C'est Bruxelles, en Belgique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇿🇦"
+   },
+   "qtext": "CAPITALE\nDE L'AFRIQUE DU SUD ?",
+   "short": "Pretoria",
+   "big": "PRETORIA",
+   "voice_q": "Capitale de l'Afrique du Sud ?",
+   "voice_r": "C'est Pretoria, en Afrique du Sud !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇲"
+   },
+   "qtext": "CAPITALE\nDE LA JAMAÏQUE ?",
+   "short": "Kingston",
+   "big": "KINGSTON",
+   "voice_q": "Capitale de la Jamaïque ?",
+   "voice_r": "C'est Kingston, en Jamaïque !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇷"
+   },
+   "qtext": "CAPITALE\nDE L'ARGENTINE ?",
+   "short": "Buenos Aires",
+   "big": "BUENOS AIRES",
+   "voice_q": "Capitale de l'Argentine ?",
+   "voice_r": "C'est Buenos Aires, en Argentine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇩"
+   },
+   "qtext": "CAPITALE\nDE LA RD CONGO ?",
+   "short": "Kinshasa",
+   "big": "KINSHASA",
+   "voice_q": "Capitale de la RD Congo ?",
+   "voice_r": "C'est Kinshasa, en RD Congo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇵"
+   },
+   "qtext": "CAPITALE\nDU NÉPAL ?",
+   "short": "Katmandou",
+   "big": "KATMANDOU",
+   "voice_q": "Capitale du Népal ?",
+   "voice_r": "C'est Katmandou, au Népal !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇾"
+   },
+   "qtext": "CAPITALE\nDE L'URUGUAY ?",
+   "short": "Montevideo",
+   "big": "MONTEVIDEO",
+   "voice_q": "Capitale de l'Uruguay ?",
+   "voice_r": "C'est Montevideo, en Uruguay !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇭"
+   },
+   "qtext": "CAPITALE\nDU CAMBODGE ?",
+   "short": "Phnom Penh",
+   "big": "PHNOM PENH",
+   "voice_q": "Capitale du Cambodge ?",
+   "voice_r": "C'est Phnom Penh, au Cambodge !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇬"
+   },
+   "qtext": "CAPITALE\nDE LA PAPOUASIE-NOUVELLE-GUINÉE ?",
+   "short": "Port Moresby",
+   "big": "PORT MORESBY",
+   "voice_q": "Capitale de la Papouasie-Nouvelle-Guinée ?",
+   "voice_r": "C'est Port Moresby, en Papouasie-Nouvelle-Guinée !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -1,0 +1,137 @@
+{
+ "title": "DRAPEAUX DU MONDE",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇲🇱",
+   "🇬🇳",
+   "🇮🇪",
+   "🇰🇪",
+   "🇱🇧"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nNIVEAU FACILE À EXTRÊME !",
+ "accroche_voice": "Dix drapeaux, du plus facile au plus dur !",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇪"
+   },
+   "short": "Allemagne",
+   "big": "ALLEMAGNE",
+   "voice_r": "L'Allemagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇦"
+   },
+   "short": "Canada",
+   "big": "CANADA",
+   "voice_r": "Le Canada !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇷"
+   },
+   "short": "Turquie",
+   "big": "TURQUIE",
+   "voice_r": "La Turquie !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇷"
+   },
+   "short": "Corée du Sud",
+   "big": "CORÉE DU SUD",
+   "voice_r": "La Corée du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇭"
+   },
+   "short": "Suisse",
+   "big": "SUISSE",
+   "voice_r": "La Suisse !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇶"
+   },
+   "short": "Irak",
+   "big": "IRAK",
+   "voice_r": "L'Irak !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇻🇪"
+   },
+   "short": "Venezuela",
+   "big": "VENEZUELA",
+   "voice_r": "Le Venezuela !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇹"
+   },
+   "short": "Bhoutan",
+   "big": "BHOUTAN",
+   "voice_r": "Le Bhoutan !",
+   "voice_q": "Concentre-toi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇯"
+   },
+   "short": "Bénin",
+   "big": "BÉNIN",
+   "voice_r": "Le Bénin !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇴"
+   },
+   "short": "République",
+   "big": "RÉPUBLIQUE DOMINICAINE",
+   "voice_r": "La République dominicaine !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

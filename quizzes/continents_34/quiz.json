@@ -1,0 +1,221 @@
+{
+ "title": "QUEL CONTINENT ?",
+ "logo": "🧭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧭",
+   "🌍",
+   "🌎",
+   "🌏",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "SUR QUEL CONTINENT ?\n10 PAYS !",
+ "accroche_voice": "Sur quel continent se trouvent ces dix pays ?",
+ "default_qtext": "QUEL\nCONTINENT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "Sur quel continent se trouve le Canada ?",
+    "options": [
+     "Europe",
+     "Afrique",
+     "Océanie",
+     "Amérique"
+    ],
+    "answer": 3
+   },
+   "short": "Amérique",
+   "big": "D. AMÉRIQUE",
+   "voice_q": "Où se trouve le Canada ?",
+   "voice_r": "En Amérique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "Sur quel continent se trouve l'Allemagne ?",
+    "options": [
+     "Amérique",
+     "Europe",
+     "Afrique",
+     "Asie"
+    ],
+    "answer": 1
+   },
+   "short": "Europe",
+   "big": "B. EUROPE",
+   "voice_q": "Où se trouve l'Allemagne ?",
+   "voice_r": "En Europe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇹",
+    "prompt": "Sur quel continent se trouve l'Autriche ?",
+    "options": [
+     "Amérique",
+     "Europe",
+     "Océanie",
+     "Afrique"
+    ],
+    "answer": 1
+   },
+   "short": "Europe",
+   "big": "B. EUROPE",
+   "voice_q": "Où se trouve l'Autriche ?",
+   "voice_r": "En Europe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "Sur quel continent se trouve la Pologne ?",
+    "options": [
+     "Afrique",
+     "Europe",
+     "Amérique",
+     "Océanie"
+    ],
+    "answer": 1
+   },
+   "short": "Europe",
+   "big": "B. EUROPE",
+   "voice_q": "Où se trouve la Pologne ?",
+   "voice_r": "En Europe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "Sur quel continent se trouve l'Ukraine ?",
+    "options": [
+     "Océanie",
+     "Europe",
+     "Amérique",
+     "Asie"
+    ],
+    "answer": 1
+   },
+   "short": "Europe",
+   "big": "B. EUROPE",
+   "voice_q": "Où se trouve l'Ukraine ?",
+   "voice_r": "En Europe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇱",
+    "prompt": "Sur quel continent se trouve Israël ?",
+    "options": [
+     "Europe",
+     "Asie",
+     "Afrique",
+     "Océanie"
+    ],
+    "answer": 1
+   },
+   "short": "Asie",
+   "big": "B. ASIE",
+   "voice_q": "Où se trouve Israël ?",
+   "voice_r": "En Asie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇪",
+    "prompt": "Sur quel continent se trouve le Kenya ?",
+    "options": [
+     "Europe",
+     "Asie",
+     "Afrique",
+     "Amérique"
+    ],
+    "answer": 2
+   },
+   "short": "Afrique",
+   "big": "C. AFRIQUE",
+   "voice_q": "Où se trouve le Kenya ?",
+   "voice_r": "En Afrique !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇼",
+    "prompt": "Sur quel continent se trouve le Rwanda ?",
+    "options": [
+     "Asie",
+     "Europe",
+     "Afrique",
+     "Océanie"
+    ],
+    "answer": 2
+   },
+   "short": "Afrique",
+   "big": "C. AFRIQUE",
+   "voice_q": "Où se trouve le Rwanda ?",
+   "voice_r": "En Afrique !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇾",
+    "prompt": "Sur quel continent se trouve le Paraguay ?",
+    "options": [
+     "Océanie",
+     "Amérique",
+     "Europe",
+     "Asie"
+    ],
+    "answer": 1
+   },
+   "short": "Amérique",
+   "big": "B. AMÉRIQUE",
+   "voice_q": "Où se trouve le Paraguay ?",
+   "voice_r": "En Amérique !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇪",
+    "prompt": "Sur quel continent se trouve le Monténégro ?",
+    "options": [
+     "Europe",
+     "Océanie",
+     "Afrique",
+     "Amérique"
+    ],
+    "answer": 0
+   },
+   "short": "Europe",
+   "big": "A. EUROPE",
+   "voice_q": "Où se trouve le Monténégro ?",
+   "voice_r": "En Europe !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

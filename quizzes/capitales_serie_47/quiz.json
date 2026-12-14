@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "TROUVE LA CAPITALE\nDE CES 10 PAYS !",
+ "accroche_voice": "Trouve la capitale de ces dix pays !",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇿"
+   },
+   "qtext": "CAPITALE\nDE L'ALGÉRIE ?",
+   "short": "Alger",
+   "big": "ALGER",
+   "voice_q": "Quelle est la capitale de l'Algérie ?",
+   "voice_r": "C'est Alger, en Algérie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇷"
+   },
+   "qtext": "CAPITALE\nDU BRÉSIL ?",
+   "short": "Brasilia",
+   "big": "BRASILIA",
+   "voice_q": "Capitale du Brésil ?",
+   "voice_r": "C'est Brasilia, au Brésil !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇷"
+   },
+   "qtext": "CAPITALE\nDE LA CROATIE ?",
+   "short": "Zagreb",
+   "big": "ZAGREB",
+   "voice_q": "Capitale de la Croatie ?",
+   "voice_r": "C'est Zagreb, en Croatie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇴"
+   },
+   "qtext": "CAPITALE\nDE LA NORVÈGE ?",
+   "short": "Oslo",
+   "big": "OSLO",
+   "voice_q": "Capitale de la Norvège ?",
+   "voice_r": "C'est Oslo, en Norvège !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇷"
+   },
+   "qtext": "CAPITALE\nDE LA CORÉE DU SUD ?",
+   "short": "Séoul",
+   "big": "SÉOUL",
+   "voice_q": "Capitale de la Corée du Sud ?",
+   "voice_r": "C'est Séoul, en Corée du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇪"
+   },
+   "qtext": "CAPITALE\nDU KENYA ?",
+   "short": "Nairobi",
+   "big": "NAIROBI",
+   "voice_q": "Capitale du Kenya ?",
+   "voice_r": "C'est Nairobi, au Kenya !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇪"
+   },
+   "qtext": "CAPITALE\nDES ÉMIRATS ARABES UNIS ?",
+   "short": "Abou Dabi",
+   "big": "ABOU DABI",
+   "voice_q": "Capitale des Émirats arabes unis ?",
+   "voice_r": "C'est Abou Dabi, aux Émirats arabes unis !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇨"
+   },
+   "qtext": "CAPITALE\nDE L'ÉQUATEUR ?",
+   "short": "Quito",
+   "big": "QUITO",
+   "voice_q": "Capitale de l'Équateur ?",
+   "voice_r": "C'est Quito, en Équateur !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇪"
+   },
+   "qtext": "CAPITALE\nDE L'ESTONIE ?",
+   "short": "Tallinn",
+   "big": "TALLINN",
+   "voice_q": "Capitale de l'Estonie ?",
+   "voice_r": "C'est Tallinn, en Estonie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇷"
+   },
+   "qtext": "CAPITALE\nDE LA MAURITANIE ?",
+   "short": "Nouakchott",
+   "big": "NOUAKCHOTT",
+   "voice_q": "Capitale de la Mauritanie ?",
+   "voice_r": "C'est Nouakchott, en Mauritanie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

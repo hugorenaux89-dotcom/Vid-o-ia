@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇬🇳",
+   "🇧🇩",
+   "🇫🇮",
+   "🇲🇾",
+   "🇭🇺"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Brésil",
+     "Canada",
+     "Pérou",
+     "Mexique"
+    ],
+    "answer": 1
+   },
+   "short": "Canada",
+   "big": "B. CANADA",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Canada !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Slovénie",
+     "Croatie",
+     "Pays-Bas",
+     "Grèce"
+    ],
+    "answer": 3
+   },
+   "short": "Grèce",
+   "big": "D. GRÈCE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Grèce !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Équateur",
+     "États-Unis",
+     "Cuba",
+     "Argentine"
+    ],
+    "answer": 3
+   },
+   "short": "Argentine",
+   "big": "D. ARGENTINE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Argentine !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Estonie",
+     "Slovaquie",
+     "Croatie",
+     "Norvège"
+    ],
+    "answer": 3
+   },
+   "short": "Norvège",
+   "big": "D. NORVÈGE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Norvège !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Danemark",
+     "Autriche",
+     "Pays-Bas",
+     "Croatie"
+    ],
+    "answer": 1
+   },
+   "short": "Autriche",
+   "big": "B. AUTRICHE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Autriche !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Luxembourg",
+     "Russie",
+     "Pays-Bas",
+     "Albanie"
+    ],
+    "answer": 0
+   },
+   "short": "Luxembourg",
+   "big": "A. LUXEMBOURG",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Luxembourg !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Éthiopie",
+     "Tunisie",
+     "Tanzanie",
+     "Burkina Faso"
+    ],
+    "answer": 0
+   },
+   "short": "Éthiopie",
+   "big": "A. ÉTHIOPIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Éthiopie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇩",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Laos",
+     "Bangladesh",
+     "Turquie",
+     "Pakistan"
+    ],
+    "answer": 1
+   },
+   "short": "Bangladesh",
+   "big": "B. BANGLADESH",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Bangladesh !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Indonésie",
+     "Singapour",
+     "Cambodge",
+     "Israël"
+    ],
+    "answer": 2
+   },
+   "short": "Cambodge",
+   "big": "C. CAMBODGE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Cambodge !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Turquie",
+     "Jordanie",
+     "Bhoutan",
+     "Vietnam"
+    ],
+    "answer": 1
+   },
+   "short": "Jordanie",
+   "big": "B. JORDANIE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Jordanie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

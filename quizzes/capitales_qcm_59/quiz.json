@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "Quelle est la capitale du Canada ?",
+    "options": [
+     "Lima",
+     "Ottawa",
+     "Saint-Domingue",
+     "Guatemala"
+    ],
+    "answer": 1
+   },
+   "short": "Ottawa",
+   "big": "B. OTTAWA",
+   "voice_q": "Quelle est la capitale du Canada ?",
+   "voice_r": "C'est Ottawa, au Canada !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "Quelle est la capitale de la Chine ?",
+    "options": [
+     "Damas",
+     "Bagdad",
+     "Vientiane",
+     "Pékin"
+    ],
+    "answer": 3
+   },
+   "short": "Pékin",
+   "big": "D. PÉKIN",
+   "voice_q": "Quelle est la capitale de la Chine ?",
+   "voice_r": "C'est Pékin, en Chine !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "Quelle est la capitale de la Côte d'Ivoire ?",
+    "options": [
+     "Yamoussoukro",
+     "Dakar",
+     "Tunis",
+     "Kinshasa"
+    ],
+    "answer": 0
+   },
+   "short": "Yamoussoukro",
+   "big": "A. YAMOUSSOUKRO",
+   "voice_q": "Quelle est la capitale de la Côte d'Ivoire ?",
+   "voice_r": "C'est Yamoussoukro, en Côte d'Ivoire !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇪",
+    "prompt": "Quelle est la capitale de l'Irlande ?",
+    "options": [
+     "Paris",
+     "Dublin",
+     "Budapest",
+     "Sarajevo"
+    ],
+    "answer": 1
+   },
+   "short": "Dublin",
+   "big": "B. DUBLIN",
+   "voice_q": "Quelle est la capitale de l'Irlande ?",
+   "voice_r": "C'est Dublin, en Irlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "Quelle est la capitale de la Finlande ?",
+    "options": [
+     "Helsinki",
+     "Kiev",
+     "Madrid",
+     "Lisbonne"
+    ],
+    "answer": 0
+   },
+   "short": "Helsinki",
+   "big": "A. HELSINKI",
+   "voice_q": "Quelle est la capitale de la Finlande ?",
+   "voice_r": "C'est Helsinki, en Finlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇶🇦",
+    "prompt": "Quelle est la capitale du Qatar ?",
+    "options": [
+     "Pékin",
+     "Singapour",
+     "Doha",
+     "Séoul"
+    ],
+    "answer": 2
+   },
+   "short": "Doha",
+   "big": "C. DOHA",
+   "voice_q": "Quelle est la capitale du Qatar ?",
+   "voice_r": "C'est Doha, au Qatar !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇬",
+    "prompt": "Quelle est la capitale du Nigeria ?",
+    "options": [
+     "Yamoussoukro",
+     "Alger",
+     "Abuja",
+     "Nairobi"
+    ],
+    "answer": 2
+   },
+   "short": "Abuja",
+   "big": "C. ABUJA",
+   "voice_q": "Quelle est la capitale du Nigeria ?",
+   "voice_r": "C'est Abuja, au Nigeria !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇪",
+    "prompt": "Quelle est la capitale de l'Estonie ?",
+    "options": [
+     "Tallinn",
+     "Bratislava",
+     "Sarajevo",
+     "Bucarest"
+    ],
+    "answer": 0
+   },
+   "short": "Tallinn",
+   "big": "A. TALLINN",
+   "voice_q": "Quelle est la capitale de l'Estonie ?",
+   "voice_r": "C'est Tallinn, en Estonie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇪",
+    "prompt": "Quelle est la capitale du Niger ?",
+    "options": [
+     "N'Djaména",
+     "Kampala",
+     "Accra",
+     "Niamey"
+    ],
+    "answer": 3
+   },
+   "short": "Niamey",
+   "big": "D. NIAMEY",
+   "voice_q": "Quelle est la capitale du Niger ?",
+   "voice_r": "C'est Niamey, au Niger !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇹",
+    "prompt": "Quelle est la capitale du Bhoutan ?",
+    "options": [
+     "Thimphou",
+     "Beyrouth",
+     "New Delhi",
+     "Vientiane"
+    ],
+    "answer": 0
+   },
+   "short": "Thimphou",
+   "big": "A. THIMPHOU",
+   "voice_q": "Quelle est la capitale du Bhoutan ?",
+   "voice_r": "C'est Thimphou, au Bhoutan !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

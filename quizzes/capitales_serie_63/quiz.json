@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "10 CAPITALES :\nZÉRO FAUTE ?",
+ "accroche_voice": "Dix capitales. Zéro faute ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇹"
+   },
+   "qtext": "CAPITALE\nDE L'ITALIE ?",
+   "short": "Rome",
+   "big": "ROME",
+   "voice_q": "Quelle est la capitale de l'Italie ?",
+   "voice_r": "C'est Rome, en Italie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇷"
+   },
+   "qtext": "CAPITALE\nDU BRÉSIL ?",
+   "short": "Brasilia",
+   "big": "BRASILIA",
+   "voice_q": "Capitale du Brésil ?",
+   "voice_r": "C'est Brasilia, au Brésil !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇴"
+   },
+   "qtext": "CAPITALE\nDE LA NORVÈGE ?",
+   "short": "Oslo",
+   "big": "OSLO",
+   "voice_q": "Capitale de la Norvège ?",
+   "voice_r": "C'est Oslo, en Norvège !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇹"
+   },
+   "qtext": "CAPITALE\nDE L'AUTRICHE ?",
+   "short": "Vienne",
+   "big": "VIENNE",
+   "voice_q": "Capitale de l'Autriche ?",
+   "voice_r": "C'est Vienne, en Autriche !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇪"
+   },
+   "qtext": "CAPITALE\nDE LA SUÈDE ?",
+   "short": "Stockholm",
+   "big": "STOCKHOLM",
+   "voice_q": "Capitale de la Suède ?",
+   "voice_r": "C'est Stockholm, en Suède !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇷"
+   },
+   "qtext": "CAPITALE\nDE L'IRAN ?",
+   "short": "Téhéran",
+   "big": "TÉHÉRAN",
+   "voice_q": "Capitale de l'Iran ?",
+   "voice_r": "C'est Téhéran, en Iran !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇬"
+   },
+   "qtext": "CAPITALE\nDU NIGERIA ?",
+   "short": "Abuja",
+   "big": "ABUJA",
+   "voice_q": "Capitale du Nigeria ?",
+   "voice_r": "C'est Abuja, au Nigeria !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇻"
+   },
+   "qtext": "CAPITALE\nDE LA LETTONIE ?",
+   "short": "Riga",
+   "big": "RIGA",
+   "voice_q": "Capitale de la Lettonie ?",
+   "voice_r": "C'est Riga, en Lettonie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇬"
+   },
+   "qtext": "CAPITALE\nDE L'OUGANDA ?",
+   "short": "Kampala",
+   "big": "KAMPALA",
+   "voice_q": "Capitale de l'Ouganda ?",
+   "voice_r": "C'est Kampala, en Ouganda !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇴"
+   },
+   "qtext": "CAPITALE\nDE LA RÉPUBLIQUE DOMINICAINE ?",
+   "short": "Saint-Domingue",
+   "big": "SAINT-DOMINGUE",
+   "voice_q": "Capitale de la République dominicaine ?",
+   "voice_r": "C'est Saint-Domingue, en République dominicaine !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

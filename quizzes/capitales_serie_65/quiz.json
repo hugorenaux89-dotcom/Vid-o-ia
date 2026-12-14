@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "TROUVE LA CAPITALE\nDE CES 10 PAYS !",
+ "accroche_voice": "Trouve la capitale de ces dix pays !",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇦"
+   },
+   "qtext": "CAPITALE\nDU CANADA ?",
+   "short": "Ottawa",
+   "big": "OTTAWA",
+   "voice_q": "Quelle est la capitale du Canada ?",
+   "voice_r": "C'est Ottawa, au Canada !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇬"
+   },
+   "qtext": "CAPITALE\nDE L'ÉGYPTE ?",
+   "short": "Le Caire",
+   "big": "LE CAIRE",
+   "voice_q": "Capitale de l'Égypte ?",
+   "voice_r": "C'est Le Caire, en Égypte !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇳"
+   },
+   "qtext": "CAPITALE\nDU SÉNÉGAL ?",
+   "short": "Dakar",
+   "big": "DAKAR",
+   "voice_q": "Capitale du Sénégal ?",
+   "voice_r": "C'est Dakar, au Sénégal !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇭"
+   },
+   "qtext": "CAPITALE\nDE LA THAÏLANDE ?",
+   "short": "Bangkok",
+   "big": "BANGKOK",
+   "voice_q": "Capitale de la Thaïlande ?",
+   "voice_r": "C'est Bangkok, en Thaïlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇲"
+   },
+   "qtext": "CAPITALE\nDU CAMEROUN ?",
+   "short": "Yaoundé",
+   "big": "YAOUNDÉ",
+   "voice_q": "Capitale du Cameroun ?",
+   "voice_r": "C'est Yaoundé, au Cameroun !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇧"
+   },
+   "qtext": "CAPITALE\nDU LIBAN ?",
+   "short": "Beyrouth",
+   "big": "BEYROUTH",
+   "voice_q": "Capitale du Liban ?",
+   "voice_r": "C'est Beyrouth, au Liban !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇬"
+   },
+   "qtext": "CAPITALE\nDE MADAGASCAR ?",
+   "short": "Antananarivo",
+   "big": "ANTANANARIVO",
+   "voice_q": "Capitale de Madagascar ?",
+   "voice_r": "C'est Antananarivo, à Madagascar !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇩"
+   },
+   "qtext": "CAPITALE\nDU BANGLADESH ?",
+   "short": "Dacca",
+   "big": "DACCA",
+   "voice_q": "Capitale du Bangladesh ?",
+   "voice_r": "C'est Dacca, au Bangladesh !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇾"
+   },
+   "qtext": "CAPITALE\nDE LA BIÉLORUSSIE ?",
+   "short": "Minsk",
+   "big": "MINSK",
+   "voice_q": "Capitale de la Biélorussie ?",
+   "voice_r": "C'est Minsk, en Biélorussie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇼"
+   },
+   "qtext": "CAPITALE\nDU RWANDA ?",
+   "short": "Kigali",
+   "big": "KIGALI",
+   "voice_q": "Capitale du Rwanda ?",
+   "voice_r": "C'est Kigali, au Rwanda !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

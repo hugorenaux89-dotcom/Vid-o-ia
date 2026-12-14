@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "TON CERVEAU\nEST-IL RAPIDE ?",
+ "accroche_voice": "Ton cerveau est-il rapide ? Dix calculs !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "2 × 2 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "2 × 2 = 4"
+   },
+   "short": "4",
+   "big": "4",
+   "voice_q": "Deux fois deux ?",
+   "voice_r": "Quatre !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "6 × 9 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "6 × 9 = 54"
+   },
+   "short": "54",
+   "big": "54",
+   "voice_q": "Six fois neuf ?",
+   "voice_r": "Cinquante-quatre !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "6 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "6 × 5 = 30"
+   },
+   "short": "30",
+   "big": "30",
+   "voice_q": "Six fois cinq ?",
+   "voice_r": "Trente !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "40 ÷ 8 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "40 ÷ 8 = 5"
+   },
+   "short": "5",
+   "big": "5",
+   "voice_q": "Quarante divisé par huit ?",
+   "voice_r": "Cinq !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "74 + 31 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "74 + 31 = 105"
+   },
+   "short": "105",
+   "big": "105",
+   "voice_q": "Soixante-quatorze plus trente et un ?",
+   "voice_r": "Cent cinq !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "5 + 4 × 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "5 + 4 × 3 = 17"
+   },
+   "short": "17",
+   "big": "17",
+   "voice_q": "Attention ! cinq plus quatre fois trois ?",
+   "voice_r": "Dix-sept !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "12² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "12² = 144"
+   },
+   "short": "144",
+   "big": "144",
+   "voice_q": "Douze au carré ?",
+   "voice_r": "Cent quarante-quatre !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "11² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "11² = 121"
+   },
+   "short": "121",
+   "big": "121",
+   "voice_q": "Onze au carré ?",
+   "voice_r": "Cent vingt et un !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(6 + 11) × 8 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(6 + 11) × 8 = 136"
+   },
+   "short": "136",
+   "big": "136",
+   "voice_q": "Six plus onze, le tout fois huit ?",
+   "voice_r": "Cent trente-six !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(3 + 14) × 9 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(3 + 14) × 9 = 153"
+   },
+   "short": "153",
+   "big": "153",
+   "voice_q": "Le dernier ! Trois plus quatorze, le tout fois neuf ?",
+   "voice_r": "Cent cinquante-trois !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

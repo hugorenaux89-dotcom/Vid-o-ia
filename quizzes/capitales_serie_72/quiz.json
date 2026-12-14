@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "10 CAPITALES :\nZÉRO FAUTE ?",
+ "accroche_voice": "Dix capitales. Zéro faute ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇦"
+   },
+   "qtext": "CAPITALE\nDU MAROC ?",
+   "short": "Rabat",
+   "big": "RABAT",
+   "voice_q": "Quelle est la capitale du Maroc ?",
+   "voice_r": "C'est Rabat, au Maroc !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇳"
+   },
+   "qtext": "CAPITALE\nDE L'INDE ?",
+   "short": "New Delhi",
+   "big": "NEW DELHI",
+   "voice_q": "Capitale de l'Inde ?",
+   "voice_r": "C'est New Delhi, en Inde !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇳"
+   },
+   "qtext": "CAPITALE\nDU SÉNÉGAL ?",
+   "short": "Dakar",
+   "big": "DAKAR",
+   "voice_q": "Capitale du Sénégal ?",
+   "voice_r": "C'est Dakar, au Sénégal !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇷"
+   },
+   "qtext": "CAPITALE\nDE LA CORÉE DU SUD ?",
+   "short": "Séoul",
+   "big": "SÉOUL",
+   "voice_q": "Capitale de la Corée du Sud ?",
+   "voice_r": "C'est Séoul, en Corée du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇷"
+   },
+   "qtext": "CAPITALE\nDE LA TURQUIE ?",
+   "short": "Ankara",
+   "big": "ANKARA",
+   "voice_q": "Capitale de la Turquie ?",
+   "voice_r": "C'est Ankara, en Turquie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇭"
+   },
+   "qtext": "CAPITALE\nDES PHILIPPINES ?",
+   "short": "Manille",
+   "big": "MANILLE",
+   "voice_q": "Capitale des Philippines ?",
+   "voice_r": "C'est Manille, aux Philippines !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇪"
+   },
+   "qtext": "CAPITALE\nDU KENYA ?",
+   "short": "Nairobi",
+   "big": "NAIROBI",
+   "voice_q": "Capitale du Kenya ?",
+   "voice_r": "C'est Nairobi, au Kenya !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇴"
+   },
+   "qtext": "CAPITALE\nDE LA JORDANIE ?",
+   "short": "Amman",
+   "big": "AMMAN",
+   "voice_q": "Capitale de la Jordanie ?",
+   "voice_r": "C'est Amman, en Jordanie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇰"
+   },
+   "qtext": "CAPITALE\nDE LA SLOVAQUIE ?",
+   "short": "Bratislava",
+   "big": "BRATISLAVA",
+   "voice_q": "Capitale de la Slovaquie ?",
+   "voice_r": "C'est Bratislava, en Slovaquie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇿"
+   },
+   "qtext": "CAPITALE\nDE L'OUZBÉKISTAN ?",
+   "short": "Tachkent",
+   "big": "TACHKENT",
+   "voice_q": "Capitale de l'Ouzbékistan ?",
+   "voice_r": "C'est Tachkent, en Ouzbékistan !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

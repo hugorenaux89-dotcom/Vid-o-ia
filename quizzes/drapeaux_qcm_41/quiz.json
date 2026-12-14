@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇬🇭",
+   "🇱🇺",
+   "🇵🇱",
+   "🇺🇾",
+   "🇨🇲"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Inde",
+     "Bangladesh",
+     "Chine",
+     "Philippines"
+    ],
+    "answer": 2
+   },
+   "short": "Chine",
+   "big": "C. CHINE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "La Chine !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Russie",
+     "Roumanie",
+     "Biélorussie",
+     "Chypre"
+    ],
+    "answer": 0
+   },
+   "short": "Russie",
+   "big": "A. RUSSIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Russie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Russie",
+     "Portugal",
+     "Hongrie",
+     "Suède"
+    ],
+    "answer": 3
+   },
+   "short": "Suède",
+   "big": "D. SUÈDE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Suède !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Finlande",
+     "Suède",
+     "Chypre",
+     "Autriche"
+    ],
+    "answer": 0
+   },
+   "short": "Finlande",
+   "big": "A. FINLANDE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Finlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Monténégro",
+     "Croatie",
+     "Suisse",
+     "Irlande"
+    ],
+    "answer": 1
+   },
+   "short": "Croatie",
+   "big": "B. CROATIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Croatie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇧",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Mongolie",
+     "Bhoutan",
+     "Liban",
+     "Inde"
+    ],
+    "answer": 2
+   },
+   "short": "Liban",
+   "big": "C. LIBAN",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Liban !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Vietnam",
+     "Émirats arabes unis",
+     "Sri Lanka",
+     "Afghanistan"
+    ],
+    "answer": 1
+   },
+   "short": "Émirats arabes",
+   "big": "B. ÉMIRATS ARABES UNIS",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Les Émirats arabes unis !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Costa Rica",
+     "Chili",
+     "États-Unis",
+     "Haïti"
+    ],
+    "answer": 0
+   },
+   "short": "Costa Rica",
+   "big": "A. COSTA RICA",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Costa Rica !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Russie",
+     "Grèce",
+     "Lituanie",
+     "Espagne"
+    ],
+    "answer": 2
+   },
+   "short": "Lituanie",
+   "big": "C. LITUANIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Lituanie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Irak",
+     "Vietnam",
+     "Syrie",
+     "Ouzbékistan"
+    ],
+    "answer": 2
+   },
+   "short": "Syrie",
+   "big": "C. SYRIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Syrie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

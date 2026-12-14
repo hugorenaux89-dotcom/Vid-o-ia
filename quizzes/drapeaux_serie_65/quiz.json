@@ -1,0 +1,137 @@
+{
+ "title": "QUIZ DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇨🇴",
+   "🇧🇴",
+   "🇮🇱",
+   "🇵🇹",
+   "🇸🇰"
+  ]
+ },
+ "accroche_screen": "SEULS LES EXPERTS\nFONT 10/10 !",
+ "accroche_voice": "Seuls les experts font dix sur dix !",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇺"
+   },
+   "short": "Australie",
+   "big": "AUSTRALIE",
+   "voice_r": "L'Australie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇹"
+   },
+   "short": "Portugal",
+   "big": "PORTUGAL",
+   "voice_r": "Le Portugal !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇿"
+   },
+   "short": "Nouvelle-Zélan",
+   "big": "NOUVELLE-\nZÉLANDE",
+   "voice_r": "La Nouvelle-Zélande !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇮"
+   },
+   "short": "Côte d'Ivoire",
+   "big": "CÔTE D'IVOIRE",
+   "voice_r": "La Côte d'Ivoire !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇪"
+   },
+   "short": "Irlande",
+   "big": "IRLANDE",
+   "voice_r": "L'Irlande !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇸"
+   },
+   "short": "Serbie",
+   "big": "SERBIE",
+   "voice_r": "La Serbie !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇻🇪"
+   },
+   "short": "Venezuela",
+   "big": "VENEZUELA",
+   "voice_r": "Le Venezuela !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇭"
+   },
+   "short": "Cambodge",
+   "big": "CAMBODGE",
+   "voice_r": "Le Cambodge !",
+   "voice_q": "Le suivant !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇦"
+   },
+   "short": "Gabon",
+   "big": "GABON",
+   "voice_r": "Le Gabon !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇪"
+   },
+   "short": "Estonie",
+   "big": "ESTONIE",
+   "voice_r": "L'Estonie !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇸🇰",
+   "🇮🇸",
+   "🇱🇹",
+   "🇸🇦",
+   "🇧🇩"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Kenya",
+     "Maroc",
+     "Libye",
+     "Madagascar"
+    ],
+    "answer": 1
+   },
+   "short": "Maroc",
+   "big": "B. MAROC",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Maroc !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Cameroun",
+     "Ouganda",
+     "Nigeria",
+     "Algérie"
+    ],
+    "answer": 3
+   },
+   "short": "Algérie",
+   "big": "D. ALGÉRIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Algérie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Allemagne",
+     "Russie",
+     "Albanie",
+     "Pays-Bas"
+    ],
+    "answer": 3
+   },
+   "short": "Pays-Bas",
+   "big": "D. PAYS-BAS",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Les Pays-Bas !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Espagne",
+     "Norvège",
+     "Italie",
+     "Finlande"
+    ],
+    "answer": 1
+   },
+   "short": "Norvège",
+   "big": "B. NORVÈGE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Norvège !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Ukraine",
+     "Macédoine du Nord",
+     "Espagne",
+     "Suède"
+    ],
+    "answer": 3
+   },
+   "short": "Suède",
+   "big": "D. SUÈDE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Suède !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bénin",
+     "Togo",
+     "Mali",
+     "RD Congo"
+    ],
+    "answer": 2
+   },
+   "short": "Mali",
+   "big": "C. MALI",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Mali !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Costa Rica",
+     "Pérou",
+     "Panama",
+     "Jamaïque"
+    ],
+    "answer": 2
+   },
+   "short": "Panama",
+   "big": "C. PANAMA",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Panama !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Maroc",
+     "Tunisie",
+     "Ghana",
+     "Angola"
+    ],
+    "answer": 3
+   },
+   "short": "Angola",
+   "big": "D. ANGOLA",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Angola !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇰",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Singapour",
+     "Liban",
+     "Inde",
+     "Sri Lanka"
+    ],
+    "answer": 3
+   },
+   "short": "Sri Lanka",
+   "big": "D. SRI LANKA",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Sri Lanka !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Maurice",
+     "Cameroun",
+     "Mali",
+     "Soudan"
+    ],
+    "answer": 0
+   },
+   "short": "Maurice",
+   "big": "A. MAURICE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Maurice !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

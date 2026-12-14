@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "TON CERVEAU\nEST-IL RAPIDE ?",
+ "accroche_voice": "Ton cerveau est-il rapide ? Dix calculs !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "37 − 12 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "37 − 12 = 25"
+   },
+   "short": "25",
+   "big": "25",
+   "voice_q": "Trente-sept moins douze ?",
+   "voice_r": "Vingt-cinq !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "18 + 17 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "18 + 17 = 35"
+   },
+   "short": "35",
+   "big": "35",
+   "voice_q": "Dix-huit plus dix-sept ?",
+   "voice_r": "Trente-cinq !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "19 + 12 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "19 + 12 = 31"
+   },
+   "short": "31",
+   "big": "31",
+   "voice_q": "Dix-neuf plus douze ?",
+   "voice_r": "Trente et un !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "11 × 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "11 × 3 = 33"
+   },
+   "short": "33",
+   "big": "33",
+   "voice_q": "Onze fois trois ?",
+   "voice_r": "Trente-trois !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "20 ÷ 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "20 ÷ 5 = 4"
+   },
+   "short": "4",
+   "big": "4",
+   "voice_q": "Vingt divisé par cinq ?",
+   "voice_r": "Quatre !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "17 × 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "17 × 3 = 51"
+   },
+   "short": "51",
+   "big": "51",
+   "voice_q": "Dix-sept fois trois ?",
+   "voice_r": "Cinquante et un !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "10 % de 160 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "10 % de 160 = 16"
+   },
+   "short": "16",
+   "big": "16",
+   "voice_q": "Dix pour cent de cent soixante ?",
+   "voice_r": "Seize !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "50 % de 360 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "50 % de 360 = 180"
+   },
+   "short": "180",
+   "big": "180",
+   "voice_q": "Cinquante pour cent de trois cent soixante ?",
+   "voice_r": "Cent quatre-vingts !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(9 + 15) × 8 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(9 + 15) × 8 = 192"
+   },
+   "short": "192",
+   "big": "192",
+   "voice_q": "Neuf plus quinze, le tout fois huit ?",
+   "voice_r": "Cent quatre-vingt-douze !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(5 + 16) × 6 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(5 + 16) × 6 = 126"
+   },
+   "short": "126",
+   "big": "126",
+   "voice_q": "Le dernier ! Cinq plus seize, le tout fois six ?",
+   "voice_r": "Cent vingt-six !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

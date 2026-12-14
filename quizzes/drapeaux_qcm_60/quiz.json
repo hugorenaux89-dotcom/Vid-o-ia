@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇳🇪",
+   "🇳🇬",
+   "🇱🇻",
+   "🇬🇹",
+   "🇱🇦"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇽",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Guatemala",
+     "Paraguay",
+     "États-Unis",
+     "Mexique"
+    ],
+    "answer": 3
+   },
+   "short": "Mexique",
+   "big": "D. MEXIQUE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Mexique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Israël",
+     "Kazakhstan",
+     "Chine",
+     "Ouzbékistan"
+    ],
+    "answer": 2
+   },
+   "short": "Chine",
+   "big": "C. CHINE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Chine !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tchéquie",
+     "Pologne",
+     "Italie",
+     "Hongrie"
+    ],
+    "answer": 1
+   },
+   "short": "Pologne",
+   "big": "B. POLOGNE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Pologne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Népal",
+     "Corée du Sud",
+     "Philippines",
+     "Ouzbékistan"
+    ],
+    "answer": 1
+   },
+   "short": "Corée du Sud",
+   "big": "B. CORÉE DU SUD",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Corée du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Jordanie",
+     "Corée du Sud",
+     "Thaïlande",
+     "Vietnam"
+    ],
+    "answer": 2
+   },
+   "short": "Thaïlande",
+   "big": "C. THAÏLANDE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Thaïlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Mexique",
+     "Venezuela",
+     "Haïti",
+     "États-Unis"
+    ],
+    "answer": 2
+   },
+   "short": "Haïti",
+   "big": "C. HAÏTI",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Haïti !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bolivie",
+     "Haïti",
+     "Venezuela",
+     "Colombie"
+    ],
+    "answer": 2
+   },
+   "short": "Venezuela",
+   "big": "C. VENEZUELA",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Venezuela !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇬",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Togo",
+     "Sénégal",
+     "Libye",
+     "Égypte"
+    ],
+    "answer": 0
+   },
+   "short": "Togo",
+   "big": "A. TOGO",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Togo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Danemark",
+     "Lettonie",
+     "Monténégro",
+     "Portugal"
+    ],
+    "answer": 2
+   },
+   "short": "Monténégro",
+   "big": "C. MONTÉNÉGRO",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Monténégro !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Kazakhstan",
+     "Laos",
+     "Arabie saoudite",
+     "Népal"
+    ],
+    "answer": 1
+   },
+   "short": "Laos",
+   "big": "B. LAOS",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Laos !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

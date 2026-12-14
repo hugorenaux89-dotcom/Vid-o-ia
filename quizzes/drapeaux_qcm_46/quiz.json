@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇷🇺",
+   "🇵🇦",
+   "🇷🇼",
+   "🇰🇷",
+   "🇳🇴"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Algérie",
+     "Sénégal",
+     "Mali",
+     "Tanzanie"
+    ],
+    "answer": 0
+   },
+   "short": "Algérie",
+   "big": "A. ALGÉRIE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "L'Algérie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bénin",
+     "Algérie",
+     "Maroc",
+     "Afrique du Sud"
+    ],
+    "answer": 2
+   },
+   "short": "Maroc",
+   "big": "C. MAROC",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Maroc !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Nouvelle-Zélande",
+     "Australie",
+     "Papouasie-Nouvelle-Guinée",
+     "Fidji"
+    ],
+    "answer": 0
+   },
+   "short": "Nouvelle-Zélan",
+   "big": "A. NOUVELLE-ZÉLANDE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Nouvelle-Zélande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Pays-Bas",
+     "Lituanie",
+     "France",
+     "Bulgarie"
+    ],
+    "answer": 0
+   },
+   "short": "Pays-Bas",
+   "big": "A. PAYS-BAS",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Les Pays-Bas !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Venezuela",
+     "Argentine",
+     "Équateur",
+     "Bolivie"
+    ],
+    "answer": 1
+   },
+   "short": "Argentine",
+   "big": "B. ARGENTINE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Argentine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇸",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Portugal",
+     "Irlande",
+     "Macédoine du Nord",
+     "Serbie"
+    ],
+    "answer": 3
+   },
+   "short": "Serbie",
+   "big": "D. SERBIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Serbie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇬",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Rwanda",
+     "Cameroun",
+     "Afrique du Sud",
+     "Nigeria"
+    ],
+    "answer": 3
+   },
+   "short": "Nigeria",
+   "big": "D. NIGERIA",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Nigeria !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇩",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Soudan",
+     "Maurice",
+     "Guinée",
+     "Égypte"
+    ],
+    "answer": 0
+   },
+   "short": "Soudan",
+   "big": "A. SOUDAN",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Soudan !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Cambodge",
+     "Singapour",
+     "Bhoutan",
+     "Irak"
+    ],
+    "answer": 2
+   },
+   "short": "Bhoutan",
+   "big": "C. BHOUTAN",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Bhoutan !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇨",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Colombie",
+     "Bolivie",
+     "Équateur",
+     "Haïti"
+    ],
+    "answer": 2
+   },
+   "short": "Équateur",
+   "big": "C. ÉQUATEUR",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Équateur !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

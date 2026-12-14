@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇳",
+    "text": "Hanoï est la capitale de l'Inde.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Hanoï est la capitale de l'Inde.",
+   "voice_r": "Faux ! C'est New Delhi, en Inde !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇷",
+    "text": "Sucre est la capitale du Brésil.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Sucre est la capitale du Brésil.",
+   "voice_r": "Faux ! C'est Brasilia, au Brésil !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇰🇷",
+    "text": "Astana est la capitale de la Corée du Sud.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Astana est la capitale de la Corée du Sud.",
+   "voice_r": "Faux ! C'est Séoul, en Corée du Sud !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇩🇰",
+    "text": "Copenhague est la capitale du Danemark.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Copenhague est la capitale du Danemark.",
+   "voice_r": "Vrai ! C'est bien Copenhague, au Danemark !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇹🇳",
+    "text": "Tunis est la capitale de la Tunisie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Tunis est la capitale de la Tunisie.",
+   "voice_r": "Vrai ! C'est bien Tunis, en Tunisie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇬",
+    "text": "Antananarivo est la capitale de Madagascar.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Antananarivo est la capitale de Madagascar.",
+   "voice_r": "Vrai ! C'est bien Antananarivo, à Madagascar !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇵",
+    "text": "Katmandou est la capitale du Népal.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Katmandou est la capitale du Népal.",
+   "voice_r": "Vrai ! C'est bien Katmandou, au Népal !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇹🇿",
+    "text": "Niamey est la capitale de la Tanzanie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Niamey est la capitale de la Tanzanie.",
+   "voice_r": "Faux ! C'est Dodoma, en Tanzanie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇱",
+    "text": "Tirana est la capitale de l'Albanie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Tirana est la capitale de l'Albanie.",
+   "voice_r": "Vrai ! C'est bien Tirana, en Albanie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇾",
+    "text": "Asuncion est la capitale du Paraguay.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Asuncion est la capitale du Paraguay.",
+   "voice_r": "Vrai ! C'est bien Asuncion, au Paraguay !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

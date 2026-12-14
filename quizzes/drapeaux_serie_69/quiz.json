@@ -1,0 +1,137 @@
+{
+ "title": "QUIZ DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇱🇺",
+   "🇲🇽",
+   "🇧🇴",
+   "🇩🇪",
+   "🇦🇴"
+  ]
+ },
+ "accroche_screen": "SEULS LES EXPERTS\nFONT 10/10 !",
+ "accroche_voice": "Seuls les experts font dix sur dix !",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇷"
+   },
+   "short": "Grèce",
+   "big": "GRÈCE",
+   "voice_r": "La Grèce !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇽"
+   },
+   "short": "Mexique",
+   "big": "MEXIQUE",
+   "voice_r": "Le Mexique !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇱"
+   },
+   "short": "Pologne",
+   "big": "POLOGNE",
+   "voice_r": "La Pologne !",
+   "voice_q": "Et celle-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇪"
+   },
+   "short": "Suède",
+   "big": "SUÈDE",
+   "voice_r": "La Suède !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇷"
+   },
+   "short": "Argentine",
+   "big": "ARGENTINE",
+   "voice_r": "L'Argentine !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇱"
+   },
+   "short": "Mali",
+   "big": "MALI",
+   "voice_r": "Le Mali !",
+   "voice_q": "Facile ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇴"
+   },
+   "short": "Colombie",
+   "big": "COLOMBIE",
+   "voice_r": "La Colombie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇹"
+   },
+   "short": "Lituanie",
+   "big": "LITUANIE",
+   "voice_r": "La Lituanie !",
+   "voice_q": "Et celle-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇳"
+   },
+   "short": "Guinée",
+   "big": "GUINÉE",
+   "voice_r": "La Guinée !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇾"
+   },
+   "short": "Libye",
+   "big": "LIBYE",
+   "voice_r": "La Libye !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

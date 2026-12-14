@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇺🇸",
+    "text": "Washington est la capitale des États-Unis.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Washington est la capitale des États-Unis.",
+   "voice_r": "Vrai ! C'est bien Washington, aux États-Unis !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇪🇬",
+    "text": "Port-Louis est la capitale de l'Égypte.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Port-Louis est la capitale de l'Égypte.",
+   "voice_r": "Faux ! C'est Le Caire, en Égypte !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇹🇷",
+    "text": "Hanoï est la capitale de la Turquie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Hanoï est la capitale de la Turquie.",
+   "voice_r": "Faux ! C'est Ankara, en Turquie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇰🇷",
+    "text": "Manille est la capitale de la Corée du Sud.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Manille est la capitale de la Corée du Sud.",
+   "voice_r": "Faux ! C'est Séoul, en Corée du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇸🇳",
+    "text": "Antananarivo est la capitale du Sénégal.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Antananarivo est la capitale du Sénégal.",
+   "voice_r": "Faux ! C'est Dakar, au Sénégal !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇰🇪",
+    "text": "Addis-Abeba est la capitale du Kenya.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Addis-Abeba est la capitale du Kenya.",
+   "voice_r": "Faux ! C'est Nairobi, au Kenya !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇶🇦",
+    "text": "Téhéran est la capitale du Qatar.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Téhéran est la capitale du Qatar.",
+   "voice_r": "Faux ! C'est Doha, au Qatar !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇺🇬",
+    "text": "Rabat est la capitale de l'Ouganda.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Rabat est la capitale de l'Ouganda.",
+   "voice_r": "Faux ! C'est Kampala, en Ouganda !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇦",
+    "text": "Sarajevo est la capitale de la Bosnie-Herzégovine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Sarajevo est la capitale de la Bosnie-Herzégovine.",
+   "voice_r": "Vrai ! C'est bien Sarajevo, en Bosnie-Herzégovine !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇬🇦",
+    "text": "Alger est la capitale du Gabon.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Alger est la capitale du Gabon.",
+   "voice_r": "Faux ! C'est Libreville, au Gabon !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

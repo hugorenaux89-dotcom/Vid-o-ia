@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇫🇯",
+   "🇭🇹",
+   "🇱🇻",
+   "🇨🇭",
+   "🇿🇦"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Gabon",
+     "Kenya",
+     "Algérie",
+     "Afrique du Sud"
+    ],
+    "answer": 2
+   },
+   "short": "Algérie",
+   "big": "C. ALGÉRIE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "L'Algérie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Gabon",
+     "Maroc",
+     "Niger",
+     "Ouganda"
+    ],
+    "answer": 1
+   },
+   "short": "Maroc",
+   "big": "B. MAROC",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Maroc !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Ghana",
+     "Afrique du Sud",
+     "Mali",
+     "Soudan"
+    ],
+    "answer": 1
+   },
+   "short": "Afrique du Sud",
+   "big": "B. AFRIQUE DU SUD",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Afrique du Sud !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Paraguay",
+     "Haïti",
+     "Argentine",
+     "Chili"
+    ],
+    "answer": 2
+   },
+   "short": "Argentine",
+   "big": "C. ARGENTINE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Argentine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Moldavie",
+     "Monaco",
+     "Tchéquie",
+     "Finlande"
+    ],
+    "answer": 3
+   },
+   "short": "Finlande",
+   "big": "D. FINLANDE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Finlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇸",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Hongrie",
+     "Estonie",
+     "Macédoine du Nord",
+     "Islande"
+    ],
+    "answer": 3
+   },
+   "short": "Islande",
+   "big": "D. ISLANDE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Islande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇩",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "RD Congo",
+     "Niger",
+     "Égypte",
+     "Tanzanie"
+    ],
+    "answer": 0
+   },
+   "short": "RD Congo",
+   "big": "A. RD CONGO",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La RD Congo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Jordanie",
+     "Bangladesh",
+     "Arabie saoudite",
+     "Vietnam"
+    ],
+    "answer": 0
+   },
+   "short": "Jordanie",
+   "big": "A. JORDANIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Jordanie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇩",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Finlande",
+     "Moldavie",
+     "Lettonie",
+     "Royaume-Uni"
+    ],
+    "answer": 1
+   },
+   "short": "Moldavie",
+   "big": "B. MOLDAVIE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Moldavie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇩",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bangladesh",
+     "Vietnam",
+     "Qatar",
+     "Pakistan"
+    ],
+    "answer": 0
+   },
+   "short": "Bangladesh",
+   "big": "A. BANGLADESH",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Bangladesh !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

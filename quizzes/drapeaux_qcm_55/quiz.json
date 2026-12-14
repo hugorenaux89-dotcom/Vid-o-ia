@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇸🇪",
+   "🇮🇩",
+   "🇨🇴",
+   "🇭🇺",
+   "🇫🇯"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Ouzbékistan",
+     "Malaisie",
+     "Chine",
+     "Vietnam"
+    ],
+    "answer": 2
+   },
+   "short": "Chine",
+   "big": "C. CHINE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "La Chine !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Belgique",
+     "Albanie",
+     "Islande",
+     "Chypre"
+    ],
+    "answer": 0
+   },
+   "short": "Belgique",
+   "big": "A. BELGIQUE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Belgique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Uruguay",
+     "Jamaïque",
+     "Canada",
+     "Équateur"
+    ],
+    "answer": 1
+   },
+   "short": "Jamaïque",
+   "big": "B. JAMAÏQUE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Jamaïque !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Irlande",
+     "Portugal",
+     "France",
+     "Malte"
+    ],
+    "answer": 0
+   },
+   "short": "Irlande",
+   "big": "A. IRLANDE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Irlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Mali",
+     "Sénégal",
+     "Côte d'Ivoire",
+     "Niger"
+    ],
+    "answer": 2
+   },
+   "short": "Côte d'Ivoire",
+   "big": "C. CÔTE D'IVOIRE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Côte d'Ivoire !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Colombie",
+     "Chili",
+     "Jamaïque",
+     "Costa Rica"
+    ],
+    "answer": 1
+   },
+   "short": "Chili",
+   "big": "B. CHILI",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Chili !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇰",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Afghanistan",
+     "Pakistan",
+     "Liban",
+     "Corée du Sud"
+    ],
+    "answer": 1
+   },
+   "short": "Pakistan",
+   "big": "B. PAKISTAN",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Pakistan !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Malte",
+     "Suisse",
+     "France",
+     "Croatie"
+    ],
+    "answer": 0
+   },
+   "short": "Malte",
+   "big": "A. MALTE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Malte !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Chili",
+     "Uruguay",
+     "Canada",
+     "Jamaïque"
+    ],
+    "answer": 1
+   },
+   "short": "Uruguay",
+   "big": "B. URUGUAY",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Uruguay !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Biélorussie",
+     "Monténégro",
+     "Malte",
+     "Moldavie"
+    ],
+    "answer": 0
+   },
+   "short": "Biélorussie",
+   "big": "A. BIÉLORUSSIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Biélorussie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

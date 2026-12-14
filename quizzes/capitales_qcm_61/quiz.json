@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "Quelle est la capitale du Royaume-Uni ?",
+    "options": [
+     "Londres",
+     "Riga",
+     "Tallinn",
+     "Copenhague"
+    ],
+    "answer": 0
+   },
+   "short": "Londres",
+   "big": "A. LONDRES",
+   "voice_q": "Quelle est la capitale du Royaume-Uni ?",
+   "voice_r": "C'est Londres, au Royaume-Uni !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇦",
+    "prompt": "Quelle est la capitale du Maroc ?",
+    "options": [
+     "Kampala",
+     "Rabat",
+     "Kinshasa",
+     "Tripoli"
+    ],
+    "answer": 1
+   },
+   "short": "Rabat",
+   "big": "B. RABAT",
+   "voice_q": "Quelle est la capitale du Maroc ?",
+   "voice_r": "C'est Rabat, au Maroc !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "Quelle est la capitale de l'Afrique du Sud ?",
+    "options": [
+     "Luanda",
+     "Kampala",
+     "Accra",
+     "Pretoria"
+    ],
+    "answer": 3
+   },
+   "short": "Pretoria",
+   "big": "D. PRETORIA",
+   "voice_q": "Quelle est la capitale de l'Afrique du Sud ?",
+   "voice_r": "C'est Pretoria, en Afrique du Sud !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "Quelle est la capitale du Vietnam ?",
+    "options": [
+     "Abou Dabi",
+     "Amman",
+     "Hanoï",
+     "Kuala Lumpur"
+    ],
+    "answer": 2
+   },
+   "short": "Hanoï",
+   "big": "C. HANOÏ",
+   "voice_q": "Quelle est la capitale du Vietnam ?",
+   "voice_r": "C'est Hanoï, au Vietnam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "Quelle est la capitale de la Suède ?",
+    "options": [
+     "Copenhague",
+     "Tirana",
+     "Stockholm",
+     "Madrid"
+    ],
+    "answer": 2
+   },
+   "short": "Stockholm",
+   "big": "C. STOCKHOLM",
+   "voice_q": "Quelle est la capitale de la Suède ?",
+   "voice_r": "C'est Stockholm, en Suède !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇿",
+    "prompt": "Quelle est la capitale de la Tchéquie ?",
+    "options": [
+     "Prague",
+     "Bucarest",
+     "Vilnius",
+     "Dublin"
+    ],
+    "answer": 0
+   },
+   "short": "Prague",
+   "big": "A. PRAGUE",
+   "voice_q": "Quelle est la capitale de la Tchéquie ?",
+   "voice_r": "C'est Prague, en Tchéquie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇩",
+    "prompt": "Quelle est la capitale de la RD Congo ?",
+    "options": [
+     "Niamey",
+     "Kinshasa",
+     "Kigali",
+     "Nouakchott"
+    ],
+    "answer": 1
+   },
+   "short": "Kinshasa",
+   "big": "B. KINSHASA",
+   "voice_q": "Quelle est la capitale de la RD Congo ?",
+   "voice_r": "C'est Kinshasa, en RD Congo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇩",
+    "prompt": "Quelle est la capitale du Soudan ?",
+    "options": [
+     "Luanda",
+     "Khartoum",
+     "Port-Louis",
+     "Accra"
+    ],
+    "answer": 1
+   },
+   "short": "Khartoum",
+   "big": "B. KHARTOUM",
+   "voice_q": "Quelle est la capitale du Soudan ?",
+   "voice_r": "C'est Khartoum, au Soudan !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇦",
+    "prompt": "Quelle est la capitale de la Bosnie-Herzégovine ?",
+    "options": [
+     "Sarajevo",
+     "Tirana",
+     "Vilnius",
+     "Berne"
+    ],
+    "answer": 0
+   },
+   "short": "Sarajevo",
+   "big": "A. SARAJEVO",
+   "voice_q": "Quelle est la capitale de la Bosnie-Herzégovine ?",
+   "voice_r": "C'est Sarajevo, en Bosnie-Herzégovine !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇳",
+    "prompt": "Quelle est la capitale de la Guinée ?",
+    "options": [
+     "Libreville",
+     "Nouakchott",
+     "Conakry",
+     "Antananarivo"
+    ],
+    "answer": 2
+   },
+   "short": "Conakry",
+   "big": "C. CONAKRY",
+   "voice_q": "Quelle est la capitale de la Guinée ?",
+   "voice_r": "C'est Conakry, en Guinée !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

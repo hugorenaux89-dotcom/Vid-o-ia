@@ -1,0 +1,137 @@
+{
+ "title": "QUIZ DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇨🇳",
+   "🇫🇮",
+   "🇧🇪",
+   "🇩🇴",
+   "🇮🇳"
+  ]
+ },
+ "accroche_screen": "SEULS LES EXPERTS\nFONT 10/10 !",
+ "accroche_voice": "Seuls les experts font dix sur dix !",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇿"
+   },
+   "short": "Algérie",
+   "big": "ALGÉRIE",
+   "voice_r": "L'Algérie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇵"
+   },
+   "short": "Japon",
+   "big": "JAPON",
+   "voice_r": "Le Japon !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇲"
+   },
+   "short": "Cameroun",
+   "big": "CAMEROUN",
+   "voice_r": "Le Cameroun !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇷"
+   },
+   "short": "Argentine",
+   "big": "ARGENTINE",
+   "voice_r": "L'Argentine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇿"
+   },
+   "short": "Nouvelle-Zélan",
+   "big": "NOUVELLE-\nZÉLANDE",
+   "voice_r": "La Nouvelle-Zélande !",
+   "voice_q": "Au suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇨"
+   },
+   "short": "Monaco",
+   "big": "MONACO",
+   "voice_r": "Monaco !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇸"
+   },
+   "short": "Islande",
+   "big": "ISLANDE",
+   "voice_r": "L'Islande !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇳"
+   },
+   "short": "Mongolie",
+   "big": "MONGOLIE",
+   "voice_r": "La Mongolie !",
+   "voice_q": "Allez !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇷"
+   },
+   "short": "Costa Rica",
+   "big": "COSTA RICA",
+   "voice_r": "Le Costa Rica !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇬"
+   },
+   "short": "Papouasie-Nouv",
+   "big": "PAPOUASIE-\nNOUVELLE-\nGUINÉE",
+   "voice_r": "La Papouasie-Nouvelle-Guinée !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

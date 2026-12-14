@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "CALCUL MENTAL :\nTU TIENS JUSQU'AU BOUT ?",
+ "accroche_voice": "Calcul mental. Tu tiens jusqu'au bout ?",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "28 − 10 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "28 − 10 = 18"
+   },
+   "short": "18",
+   "big": "18",
+   "voice_q": "Vingt-huit moins dix ?",
+   "voice_r": "Dix-huit !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "45 − 19 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "45 − 19 = 26"
+   },
+   "short": "26",
+   "big": "26",
+   "voice_q": "Quarante-cinq moins dix-neuf ?",
+   "voice_r": "Ça fait vingt-six !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "32 − 7 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "32 − 7 = 25"
+   },
+   "short": "25",
+   "big": "25",
+   "voice_q": "Trente-deux moins sept ?",
+   "voice_r": "Vingt-cinq !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "108 ÷ 9 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "108 ÷ 9 = 12"
+   },
+   "short": "12",
+   "big": "12",
+   "voice_q": "Cent huit divisé par neuf ?",
+   "voice_r": "Douze !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "15 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "15 × 5 = 75"
+   },
+   "short": "75",
+   "big": "75",
+   "voice_q": "Quinze fois cinq ?",
+   "voice_r": "Soixante-quinze !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "13 × 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "13 × 3 = 39"
+   },
+   "short": "39",
+   "big": "39",
+   "voice_q": "Treize fois trois ?",
+   "voice_r": "Trente-neuf !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "10 % de 360 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "10 % de 360 = 36"
+   },
+   "short": "36",
+   "big": "36",
+   "voice_q": "Dix pour cent de trois cent soixante ?",
+   "voice_r": "Trente-six !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "16 × 13 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "16 × 13 = 208"
+   },
+   "short": "208",
+   "big": "208",
+   "voice_q": "Seize fois treize ?",
+   "voice_r": "Deux cent huit !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "27 × 18 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "27 × 18 = 486"
+   },
+   "short": "486",
+   "big": "486",
+   "voice_q": "Vingt-sept fois dix-huit ?",
+   "voice_r": "Quatre cent quatre-vingt-six !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(9 + 15) × 3 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(9 + 15) × 3 = 72"
+   },
+   "short": "72",
+   "big": "72",
+   "voice_q": "Le dernier ! Neuf plus quinze, le tout fois trois ?",
+   "voice_r": "Soixante-douze !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

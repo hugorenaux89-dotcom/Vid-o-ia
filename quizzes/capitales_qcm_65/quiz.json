@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇸",
+    "prompt": "Quelle est la capitale de l'Espagne ?",
+    "options": [
+     "Madrid",
+     "Londres",
+     "Varsovie",
+     "Monaco"
+    ],
+    "answer": 0
+   },
+   "short": "Madrid",
+   "big": "A. MADRID",
+   "voice_q": "Quelle est la capitale de l'Espagne ?",
+   "voice_r": "C'est Madrid, en Espagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "Quelle est la capitale de l'Inde ?",
+    "options": [
+     "New Delhi",
+     "Jakarta",
+     "Bagdad",
+     "Islamabad"
+    ],
+    "answer": 0
+   },
+   "short": "New Delhi",
+   "big": "A. NEW DELHI",
+   "voice_q": "Quelle est la capitale de l'Inde ?",
+   "voice_r": "C'est New Delhi, en Inde !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "Quelle est la capitale de la Croatie ?",
+    "options": [
+     "Prague",
+     "Rome",
+     "Zagreb",
+     "Tirana"
+    ],
+    "answer": 2
+   },
+   "short": "Zagreb",
+   "big": "C. ZAGREB",
+   "voice_q": "Quelle est la capitale de la Croatie ?",
+   "voice_r": "C'est Zagreb, en Croatie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇭",
+    "prompt": "Quelle est la capitale de la Thaïlande ?",
+    "options": [
+     "Phnom Penh",
+     "Oulan-Bator",
+     "Manille",
+     "Bangkok"
+    ],
+    "answer": 3
+   },
+   "short": "Bangkok",
+   "big": "D. BANGKOK",
+   "voice_q": "Quelle est la capitale de la Thaïlande ?",
+   "voice_r": "C'est Bangkok, en Thaïlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇳",
+    "prompt": "Quelle est la capitale de la Tunisie ?",
+    "options": [
+     "Port-Louis",
+     "Tunis",
+     "Nairobi",
+     "Ouagadougou"
+    ],
+    "answer": 1
+   },
+   "short": "Tunis",
+   "big": "B. TUNIS",
+   "voice_q": "Quelle est la capitale de la Tunisie ?",
+   "voice_r": "C'est Tunis, en Tunisie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇪",
+    "prompt": "Quelle est la capitale du Kenya ?",
+    "options": [
+     "Alger",
+     "Lomé",
+     "Nairobi",
+     "Porto-Novo"
+    ],
+    "answer": 2
+   },
+   "short": "Nairobi",
+   "big": "C. NAIROBI",
+   "voice_q": "Quelle est la capitale du Kenya ?",
+   "voice_r": "C'est Nairobi, au Kenya !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇺",
+    "prompt": "Quelle est la capitale de la Hongrie ?",
+    "options": [
+     "Budapest",
+     "Rome",
+     "Monaco",
+     "Bratislava"
+    ],
+    "answer": 0
+   },
+   "short": "Budapest",
+   "big": "A. BUDAPEST",
+   "voice_q": "Quelle est la capitale de la Hongrie ?",
+   "voice_r": "C'est Budapest, en Hongrie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇴",
+    "prompt": "Quelle est la capitale de l'Angola ?",
+    "options": [
+     "Le Caire",
+     "Ouagadougou",
+     "Antananarivo",
+     "Luanda"
+    ],
+    "answer": 3
+   },
+   "short": "Luanda",
+   "big": "D. LUANDA",
+   "voice_q": "Quelle est la capitale de l'Angola ?",
+   "voice_r": "C'est Luanda, en Angola !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇹",
+    "prompt": "Quelle est la capitale du Guatemala ?",
+    "options": [
+     "Guatemala",
+     "Brasilia",
+     "Montevideo",
+     "Kingston"
+    ],
+    "answer": 0
+   },
+   "short": "Guatemala",
+   "big": "A. GUATEMALA",
+   "voice_q": "Quelle est la capitale du Guatemala ?",
+   "voice_r": "C'est Guatemala !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇿",
+    "prompt": "Quelle est la capitale de l'Ouzbékistan ?",
+    "options": [
+     "Tokyo",
+     "Hanoï",
+     "Tachkent",
+     "Abou Dabi"
+    ],
+    "answer": 2
+   },
+   "short": "Tachkent",
+   "big": "C. TACHKENT",
+   "voice_q": "Quelle est la capitale de l'Ouzbékistan ?",
+   "voice_r": "C'est Tachkent, en Ouzbékistan !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

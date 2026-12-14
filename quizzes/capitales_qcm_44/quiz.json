@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "Quelle est la capitale de l'Allemagne ?",
+    "options": [
+     "La Valette",
+     "Nicosie",
+     "Skopje",
+     "Berlin"
+    ],
+    "answer": 3
+   },
+   "short": "Berlin",
+   "big": "D. BERLIN",
+   "voice_q": "Quelle est la capitale de l'Allemagne ?",
+   "voice_r": "C'est Berlin, en Allemagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇿",
+    "prompt": "Quelle est la capitale de l'Algérie ?",
+    "options": [
+     "Alger",
+     "Kigali",
+     "Rabat",
+     "Libreville"
+    ],
+    "answer": 0
+   },
+   "short": "Alger",
+   "big": "A. ALGER",
+   "voice_q": "Quelle est la capitale de l'Algérie ?",
+   "voice_r": "C'est Alger, en Algérie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "Quelle est la capitale de la Suède ?",
+    "options": [
+     "Stockholm",
+     "Berne",
+     "Copenhague",
+     "Minsk"
+    ],
+    "answer": 0
+   },
+   "short": "Stockholm",
+   "big": "A. STOCKHOLM",
+   "voice_q": "Quelle est la capitale de la Suède ?",
+   "voice_r": "C'est Stockholm, en Suède !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "Quelle est la capitale des Pays-Bas ?",
+    "options": [
+     "Amsterdam",
+     "Bruxelles",
+     "Sofia",
+     "Paris"
+    ],
+    "answer": 0
+   },
+   "short": "Amsterdam",
+   "big": "A. AMSTERDAM",
+   "voice_q": "Quelle est la capitale des Pays-Bas ?",
+   "voice_r": "C'est Amsterdam, aux Pays-Bas !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "Quelle est la capitale du Vietnam ?",
+    "options": [
+     "Hanoï",
+     "Damas",
+     "Beyrouth",
+     "Bangkok"
+    ],
+    "answer": 0
+   },
+   "short": "Hanoï",
+   "big": "A. HANOÏ",
+   "voice_q": "Quelle est la capitale du Vietnam ?",
+   "voice_r": "C'est Hanoï, au Vietnam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇺",
+    "prompt": "Quelle est la capitale de la Hongrie ?",
+    "options": [
+     "Berlin",
+     "Paris",
+     "Budapest",
+     "Luxembourg"
+    ],
+    "answer": 2
+   },
+   "short": "Budapest",
+   "big": "C. BUDAPEST",
+   "voice_q": "Quelle est la capitale de la Hongrie ?",
+   "voice_r": "C'est Budapest, en Hongrie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇷",
+    "prompt": "Quelle est la capitale de l'Iran ?",
+    "options": [
+     "Pékin",
+     "Tachkent",
+     "Téhéran",
+     "Tokyo"
+    ],
+    "answer": 2
+   },
+   "short": "Téhéran",
+   "big": "C. TÉHÉRAN",
+   "voice_q": "Quelle est la capitale de l'Iran ?",
+   "voice_r": "C'est Téhéran, en Iran !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇾",
+    "prompt": "Quelle est la capitale de Chypre ?",
+    "options": [
+     "Podgorica",
+     "Nicosie",
+     "Stockholm",
+     "Belgrade"
+    ],
+    "answer": 1
+   },
+   "short": "Nicosie",
+   "big": "B. NICOSIE",
+   "voice_q": "Quelle est la capitale de Chypre ?",
+   "voice_r": "C'est Nicosie, à Chypre !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇳",
+    "prompt": "Quelle est la capitale de la Guinée ?",
+    "options": [
+     "Porto-Novo",
+     "Conakry",
+     "Antananarivo",
+     "Ouagadougou"
+    ],
+    "answer": 1
+   },
+   "short": "Conakry",
+   "big": "B. CONAKRY",
+   "voice_q": "Quelle est la capitale de la Guinée ?",
+   "voice_r": "C'est Conakry, en Guinée !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇦",
+    "prompt": "Quelle est la capitale de la Bosnie-Herzégovine ?",
+    "options": [
+     "Tirana",
+     "La Valette",
+     "Riga",
+     "Sarajevo"
+    ],
+    "answer": 3
+   },
+   "short": "Sarajevo",
+   "big": "D. SARAJEVO",
+   "voice_q": "Quelle est la capitale de la Bosnie-Herzégovine ?",
+   "voice_r": "C'est Sarajevo, en Bosnie-Herzégovine !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

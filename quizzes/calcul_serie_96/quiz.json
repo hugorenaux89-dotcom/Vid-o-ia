@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "10 CALCULS :\nSANS CALCULATRICE !",
+ "accroche_voice": "Dix calculs, sans calculatrice !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "30 − 12 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "30 − 12 = 18"
+   },
+   "short": "18",
+   "big": "18",
+   "voice_q": "Trente moins douze ?",
+   "voice_r": "Dix-huit !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "58 − 15 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "58 − 15 = 43"
+   },
+   "short": "43",
+   "big": "43",
+   "voice_q": "Cinquante-huit moins quinze ?",
+   "voice_r": "Quarante-trois !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "42 − 8 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "42 − 8 = 34"
+   },
+   "short": "34",
+   "big": "34",
+   "voice_q": "Quarante-deux moins huit ?",
+   "voice_r": "Trente-quatre !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "15 × 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "15 × 4 = 60"
+   },
+   "short": "60",
+   "big": "60",
+   "voice_q": "Quinze fois quatre ?",
+   "voice_r": "Soixante !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "80 ÷ 8 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "80 ÷ 8 = 10"
+   },
+   "short": "10",
+   "big": "10",
+   "voice_q": "Quatre-vingts divisé par huit ?",
+   "voice_r": "Dix !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "30 ÷ 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "30 ÷ 3 = 10"
+   },
+   "short": "10",
+   "big": "10",
+   "voice_q": "Trente divisé par trois ?",
+   "voice_r": "Dix !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "11² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "11² = 121"
+   },
+   "short": "121",
+   "big": "121",
+   "voice_q": "Onze au carré ?",
+   "voice_r": "Cent vingt et un !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "13² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "13² = 169"
+   },
+   "short": "169",
+   "big": "169",
+   "voice_q": "Treize au carré ?",
+   "voice_r": "Cent soixante-neuf !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(8 + 16) × 7 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(8 + 16) × 7 = 168"
+   },
+   "short": "168",
+   "big": "168",
+   "voice_q": "Huit plus seize, le tout fois sept ?",
+   "voice_r": "Cent soixante-huit !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(8 + 19) × 8 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(8 + 19) × 8 = 216"
+   },
+   "short": "216",
+   "big": "216",
+   "voice_q": "Le dernier ! Huit plus dix-neuf, le tout fois huit ?",
+   "voice_r": "Deux cent seize !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

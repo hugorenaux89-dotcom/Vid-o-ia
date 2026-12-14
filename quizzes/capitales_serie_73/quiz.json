@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nQUI FAIT 10/10 ?",
+ "accroche_voice": "Capitales ! Qui fait dix sur dix ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇹"
+   },
+   "qtext": "CAPITALE\nDU PORTUGAL ?",
+   "short": "Lisbonne",
+   "big": "LISBONNE",
+   "voice_q": "Quelle est la capitale du Portugal ?",
+   "voice_r": "C'est Lisbonne, au Portugal !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇪"
+   },
+   "qtext": "CAPITALE\nDE LA BELGIQUE ?",
+   "short": "Bruxelles",
+   "big": "BRUXELLES",
+   "voice_q": "Capitale de la Belgique ?",
+   "voice_r": "C'est Bruxelles, en Belgique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇪"
+   },
+   "qtext": "CAPITALE\nDE LA SUÈDE ?",
+   "short": "Stockholm",
+   "big": "STOCKHOLM",
+   "voice_q": "Capitale de la Suède ?",
+   "voice_r": "C'est Stockholm, en Suède !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇷"
+   },
+   "qtext": "CAPITALE\nDE LA CROATIE ?",
+   "short": "Zagreb",
+   "big": "ZAGREB",
+   "voice_q": "Capitale de la Croatie ?",
+   "voice_r": "C'est Zagreb, en Croatie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇱"
+   },
+   "qtext": "CAPITALE\nDE LA POLOGNE ?",
+   "short": "Varsovie",
+   "big": "VARSOVIE",
+   "voice_q": "Capitale de la Pologne ?",
+   "voice_r": "C'est Varsovie, en Pologne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇹"
+   },
+   "qtext": "CAPITALE\nDE L'ÉTHIOPIE ?",
+   "short": "Addis-Abeba",
+   "big": "ADDIS-ABEBA",
+   "voice_q": "Capitale de l'Éthiopie ?",
+   "voice_r": "C'est Addis-Abeba, en Éthiopie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇭"
+   },
+   "qtext": "CAPITALE\nDU GHANA ?",
+   "short": "Accra",
+   "big": "ACCRA",
+   "voice_q": "Capitale du Ghana ?",
+   "voice_r": "C'est Accra, au Ghana !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇺"
+   },
+   "qtext": "CAPITALE\nDE MAURICE ?",
+   "short": "Port-Louis",
+   "big": "PORT-LOUIS",
+   "voice_q": "Capitale de Maurice ?",
+   "voice_r": "C'est Port-Louis, à l'île Maurice !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇹"
+   },
+   "qtext": "CAPITALE\nDE LA LITUANIE ?",
+   "short": "Vilnius",
+   "big": "VILNIUS",
+   "voice_q": "Capitale de la Lituanie ?",
+   "voice_r": "C'est Vilnius, en Lituanie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇪"
+   },
+   "qtext": "CAPITALE\nDU NIGER ?",
+   "short": "Niamey",
+   "big": "NIAMEY",
+   "voice_q": "Capitale du Niger ?",
+   "voice_r": "C'est Niamey, au Niger !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

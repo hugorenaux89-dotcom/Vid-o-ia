@@ -1,0 +1,221 @@
+{
+ "title": "QUEL CONTINENT ?",
+ "logo": "🧭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧭",
+   "🌍",
+   "🌎",
+   "🌏",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "SUR QUEL CONTINENT ?\n10 PAYS !",
+ "accroche_voice": "Sur quel continent se trouvent ces dix pays ?",
+ "default_qtext": "QUEL\nCONTINENT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇵",
+    "prompt": "Sur quel continent se trouve le Japon ?",
+    "options": [
+     "Asie",
+     "Océanie",
+     "Europe",
+     "Afrique"
+    ],
+    "answer": 0
+   },
+   "short": "Asie",
+   "big": "A. ASIE",
+   "voice_q": "Où se trouve le Japon ?",
+   "voice_r": "En Asie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "Sur quel continent se trouve le Portugal ?",
+    "options": [
+     "Afrique",
+     "Europe",
+     "Amérique",
+     "Océanie"
+    ],
+    "answer": 1
+   },
+   "short": "Europe",
+   "big": "B. EUROPE",
+   "voice_q": "Où se trouve le Portugal ?",
+   "voice_r": "En Europe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "Sur quel continent se trouve la Suisse ?",
+    "options": [
+     "Asie",
+     "Océanie",
+     "Afrique",
+     "Europe"
+    ],
+    "answer": 3
+   },
+   "short": "Europe",
+   "big": "D. EUROPE",
+   "voice_q": "Où se trouve la Suisse ?",
+   "voice_r": "En Europe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "Sur quel continent se trouve la Croatie ?",
+    "options": [
+     "Amérique",
+     "Océanie",
+     "Europe",
+     "Asie"
+    ],
+    "answer": 2
+   },
+   "short": "Europe",
+   "big": "C. EUROPE",
+   "voice_q": "Où se trouve la Croatie ?",
+   "voice_r": "En Europe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "Sur quel continent se trouve l'Afrique du Sud ?",
+    "options": [
+     "Europe",
+     "Océanie",
+     "Afrique",
+     "Asie"
+    ],
+    "answer": 2
+   },
+   "short": "Afrique",
+   "big": "C. AFRIQUE",
+   "voice_q": "Où se trouve l'Afrique du Sud ?",
+   "voice_r": "En Afrique !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇺",
+    "prompt": "Sur quel continent se trouve Cuba ?",
+    "options": [
+     "Océanie",
+     "Amérique",
+     "Europe",
+     "Asie"
+    ],
+    "answer": 1
+   },
+   "short": "Amérique",
+   "big": "B. AMÉRIQUE",
+   "voice_q": "Où se trouve Cuba ?",
+   "voice_r": "En Amérique !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇪",
+    "prompt": "Sur quel continent se trouvent les Émirats arabes unis ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Océanie",
+     "Amérique"
+    ],
+    "answer": 1
+   },
+   "short": "Asie",
+   "big": "B. ASIE",
+   "voice_q": "Où se trouvent les Émirats arabes unis ?",
+   "voice_r": "En Asie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇿",
+    "prompt": "Sur quel continent se trouve l'Ouzbékistan ?",
+    "options": [
+     "Afrique",
+     "Europe",
+     "Asie",
+     "Amérique"
+    ],
+    "answer": 2
+   },
+   "short": "Asie",
+   "big": "C. ASIE",
+   "voice_q": "Où se trouve l'Ouzbékistan ?",
+   "voice_r": "En Asie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇦",
+    "prompt": "Sur quel continent se trouve le Laos ?",
+    "options": [
+     "Europe",
+     "Afrique",
+     "Asie",
+     "Océanie"
+    ],
+    "answer": 2
+   },
+   "short": "Asie",
+   "big": "C. ASIE",
+   "voice_q": "Où se trouve le Laos ?",
+   "voice_r": "En Asie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇯",
+    "prompt": "Sur quel continent se trouvent les Fidji ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Océanie",
+     "Europe"
+    ],
+    "answer": 2
+   },
+   "short": "Océanie",
+   "big": "C. OCÉANIE",
+   "voice_q": "Où se trouvent les Fidji ?",
+   "voice_r": "En Océanie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

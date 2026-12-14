@@ -1,0 +1,137 @@
+{
+ "title": "QUIZ DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇨🇦",
+   "🇵🇪",
+   "🇮🇸",
+   "🇪🇨",
+   "🇵🇭"
+  ]
+ },
+ "accroche_screen": "SEULS LES EXPERTS\nFONT 10/10 !",
+ "accroche_voice": "Seuls les experts font dix sur dix !",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇪"
+   },
+   "short": "Belgique",
+   "big": "BELGIQUE",
+   "voice_r": "La Belgique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇳"
+   },
+   "short": "Chine",
+   "big": "CHINE",
+   "voice_r": "La Chine !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇪"
+   },
+   "short": "Suède",
+   "big": "SUÈDE",
+   "voice_r": "La Suède !",
+   "voice_q": "Allez !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇳"
+   },
+   "short": "Sénégal",
+   "big": "SÉNÉGAL",
+   "voice_r": "Le Sénégal !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇷"
+   },
+   "short": "Corée du Sud",
+   "big": "CORÉE DU SUD",
+   "voice_r": "La Corée du Sud !",
+   "voice_q": "Et celle-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇪"
+   },
+   "short": "Kenya",
+   "big": "KENYA",
+   "voice_r": "Le Kenya !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇺"
+   },
+   "short": "Luxembourg",
+   "big": "LUXEMBOURG",
+   "voice_r": "Le Luxembourg !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇪"
+   },
+   "short": "Monténégro",
+   "big": "MONTÉNÉGRO",
+   "voice_r": "Le Monténégro !",
+   "voice_q": "Et maintenant ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇯"
+   },
+   "short": "Fidji",
+   "big": "FIDJI",
+   "voice_r": "Les Fidji !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇰"
+   },
+   "short": "Macédoine du",
+   "big": "MACÉDOINE DU NORD",
+   "voice_r": "La Macédoine du Nord !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

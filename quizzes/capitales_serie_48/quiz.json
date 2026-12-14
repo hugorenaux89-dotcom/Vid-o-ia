@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "10 CAPITALES :\nZÉRO FAUTE ?",
+ "accroche_voice": "Dix capitales. Zéro faute ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇸"
+   },
+   "qtext": "CAPITALE\nDE L'ESPAGNE ?",
+   "short": "Madrid",
+   "big": "MADRID",
+   "voice_q": "Quelle est la capitale de l'Espagne ?",
+   "voice_r": "C'est Madrid, en Espagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇦"
+   },
+   "qtext": "CAPITALE\nDU MAROC ?",
+   "short": "Rabat",
+   "big": "RABAT",
+   "voice_q": "Capitale du Maroc ?",
+   "voice_r": "C'est Rabat, au Maroc !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇲"
+   },
+   "qtext": "CAPITALE\nDU CAMEROUN ?",
+   "short": "Yaoundé",
+   "big": "YAOUNDÉ",
+   "voice_q": "Capitale du Cameroun ?",
+   "voice_r": "C'est Yaoundé, au Cameroun !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇮"
+   },
+   "qtext": "CAPITALE\nDE LA FINLANDE ?",
+   "short": "Helsinki",
+   "big": "HELSINKI",
+   "voice_q": "Capitale de la Finlande ?",
+   "voice_r": "C'est Helsinki, en Finlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇦"
+   },
+   "qtext": "CAPITALE\nDE L'UKRAINE ?",
+   "short": "Kiev",
+   "big": "KIEV",
+   "voice_q": "Capitale de l'Ukraine ?",
+   "voice_r": "C'est Kiev, en Ukraine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇭"
+   },
+   "qtext": "CAPITALE\nDU GHANA ?",
+   "short": "Accra",
+   "big": "ACCRA",
+   "voice_q": "Capitale du Ghana ?",
+   "voice_r": "C'est Accra, au Ghana !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇹"
+   },
+   "qtext": "CAPITALE\nDE L'ÉTHIOPIE ?",
+   "short": "Addis-Abeba",
+   "big": "ADDIS-ABEBA",
+   "voice_q": "Capitale de l'Éthiopie ?",
+   "voice_r": "C'est Addis-Abeba, en Éthiopie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇪"
+   },
+   "qtext": "CAPITALE\nDU MONTÉNÉGRO ?",
+   "short": "Podgorica",
+   "big": "PODGORICA",
+   "voice_q": "Capitale du Monténégro ?",
+   "voice_r": "C'est Podgorica, au Monténégro !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇹"
+   },
+   "qtext": "CAPITALE\nDE LA LITUANIE ?",
+   "short": "Vilnius",
+   "big": "VILNIUS",
+   "voice_q": "Capitale de la Lituanie ?",
+   "voice_r": "C'est Vilnius, en Lituanie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇰"
+   },
+   "qtext": "CAPITALE\nDE LA SLOVAQUIE ?",
+   "short": "Bratislava",
+   "big": "BRATISLAVA",
+   "voice_q": "Capitale de la Slovaquie ?",
+   "voice_r": "C'est Bratislava, en Slovaquie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

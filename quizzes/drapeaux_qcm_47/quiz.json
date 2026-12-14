@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇧🇫",
+   "🇸🇳",
+   "🇫🇯",
+   "🇰🇪",
+   "🇨🇺"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Norvège",
+     "Bosnie-Herzégovine",
+     "Portugal",
+     "Espagne"
+    ],
+    "answer": 2
+   },
+   "short": "Portugal",
+   "big": "C. PORTUGAL",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Portugal !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Pérou",
+     "Brésil",
+     "Équateur",
+     "Haïti"
+    ],
+    "answer": 1
+   },
+   "short": "Brésil",
+   "big": "B. BRÉSIL",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Brésil !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tunisie",
+     "Maroc",
+     "Côte d'Ivoire",
+     "Tanzanie"
+    ],
+    "answer": 2
+   },
+   "short": "Côte d'Ivoire",
+   "big": "C. CÔTE D'IVOIRE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Côte d'Ivoire !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Nouvelle-Zélande",
+     "Papouasie-Nouvelle-Guinée",
+     "Australie",
+     "Fidji"
+    ],
+    "answer": 0
+   },
+   "short": "Nouvelle-Zélan",
+   "big": "A. NOUVELLE-ZÉLANDE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Nouvelle-Zélande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Croatie",
+     "France",
+     "Biélorussie",
+     "Islande"
+    ],
+    "answer": 0
+   },
+   "short": "Croatie",
+   "big": "A. CROATIE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Croatie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇶🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Inde",
+     "Népal",
+     "Mongolie",
+     "Qatar"
+    ],
+    "answer": 3
+   },
+   "short": "Qatar",
+   "big": "D. QATAR",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Qatar !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Haïti",
+     "Uruguay",
+     "Venezuela",
+     "Cuba"
+    ],
+    "answer": 2
+   },
+   "short": "Venezuela",
+   "big": "C. VENEZUELA",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Venezuela !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Italie",
+     "Malte",
+     "Bosnie-Herzégovine",
+     "France"
+    ],
+    "answer": 2
+   },
+   "short": "Bosnie-Herzégo",
+   "big": "C. BOSNIE-HERZÉGOVINE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Bosnie-Herzégovine !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇯",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Papouasie-Nouvelle-Guinée",
+     "Nouvelle-Zélande",
+     "Australie",
+     "Fidji"
+    ],
+    "answer": 3
+   },
+   "short": "Fidji",
+   "big": "D. FIDJI",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Les Fidji !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Ouganda",
+     "Guinée",
+     "Niger",
+     "Bénin"
+    ],
+    "answer": 2
+   },
+   "short": "Niger",
+   "big": "C. NIGER",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Niger !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "Quelle est la capitale du Royaume-Uni ?",
+    "options": [
+     "Budapest",
+     "Londres",
+     "Minsk",
+     "Sarajevo"
+    ],
+    "answer": 1
+   },
+   "short": "Londres",
+   "big": "B. LONDRES",
+   "voice_q": "Quelle est la capitale du Royaume-Uni ?",
+   "voice_r": "C'est Londres, au Royaume-Uni !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "Quelle est la capitale du Portugal ?",
+    "options": [
+     "Amsterdam",
+     "Sofia",
+     "Lisbonne",
+     "Dublin"
+    ],
+    "answer": 2
+   },
+   "short": "Lisbonne",
+   "big": "C. LISBONNE",
+   "voice_q": "Quelle est la capitale du Portugal ?",
+   "voice_r": "C'est Lisbonne, au Portugal !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "Quelle est la capitale de la Croatie ?",
+    "options": [
+     "Chisinau",
+     "Oslo",
+     "Dublin",
+     "Zagreb"
+    ],
+    "answer": 3
+   },
+   "short": "Zagreb",
+   "big": "D. ZAGREB",
+   "voice_q": "Quelle est la capitale de la Croatie ?",
+   "voice_r": "C'est Zagreb, en Croatie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇪",
+    "prompt": "Quelle est la capitale de l'Irlande ?",
+    "options": [
+     "Podgorica",
+     "Dublin",
+     "Belgrade",
+     "Sofia"
+    ],
+    "answer": 1
+   },
+   "short": "Dublin",
+   "big": "B. DUBLIN",
+   "voice_q": "Quelle est la capitale de l'Irlande ?",
+   "voice_r": "C'est Dublin, en Irlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇲",
+    "prompt": "Quelle est la capitale du Cameroun ?",
+    "options": [
+     "Yaoundé",
+     "Antananarivo",
+     "Lomé",
+     "Port-Louis"
+    ],
+    "answer": 0
+   },
+   "short": "Yaoundé",
+   "big": "A. YAOUNDÉ",
+   "voice_q": "Quelle est la capitale du Cameroun ?",
+   "voice_r": "C'est Yaoundé, au Cameroun !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇭",
+    "prompt": "Quelle est la capitale du Ghana ?",
+    "options": [
+     "Accra",
+     "Pretoria",
+     "Lomé",
+     "Kigali"
+    ],
+    "answer": 0
+   },
+   "short": "Accra",
+   "big": "A. ACCRA",
+   "voice_q": "Quelle est la capitale du Ghana ?",
+   "voice_r": "C'est Accra, au Ghana !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇺",
+    "prompt": "Quelle est la capitale de Cuba ?",
+    "options": [
+     "Panama",
+     "Saint-Domingue",
+     "Ottawa",
+     "La Havane"
+    ],
+    "answer": 3
+   },
+   "short": "La Havane",
+   "big": "D. LA HAVANE",
+   "voice_q": "Quelle est la capitale de Cuba ?",
+   "voice_r": "C'est La Havane, à Cuba !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇯",
+    "prompt": "Quelle est la capitale des Fidji ?",
+    "options": [
+     "Canberra",
+     "Port Moresby",
+     "Wellington",
+     "Suva"
+    ],
+    "answer": 3
+   },
+   "short": "Suva",
+   "big": "D. SUVA",
+   "voice_q": "Quelle est la capitale des Fidji ?",
+   "voice_r": "C'est Suva, aux Fidji !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇳",
+    "prompt": "Quelle est la capitale de la Mongolie ?",
+    "options": [
+     "Oulan-Bator",
+     "Katmandou",
+     "Doha",
+     "Beyrouth"
+    ],
+    "answer": 0
+   },
+   "short": "Oulan-Bator",
+   "big": "A. OULAN-BATOR",
+   "voice_q": "Quelle est la capitale de la Mongolie ?",
+   "voice_r": "C'est Oulan-Bator, en Mongolie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇾",
+    "prompt": "Quelle est la capitale de la Syrie ?",
+    "options": [
+     "Amman",
+     "Damas",
+     "Abou Dabi",
+     "Dacca"
+    ],
+    "answer": 1
+   },
+   "short": "Damas",
+   "big": "B. DAMAS",
+   "voice_q": "Quelle est la capitale de la Syrie ?",
+   "voice_r": "C'est Damas, en Syrie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

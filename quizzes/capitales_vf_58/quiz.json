@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇪",
+    "text": "Budapest est la capitale de la Belgique.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Budapest est la capitale de la Belgique.",
+   "voice_r": "Faux ! C'est Bruxelles, en Belgique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇽",
+    "text": "Mexico est la capitale du Mexique.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Mexico est la capitale du Mexique.",
+   "voice_r": "Vrai ! C'est bien Mexico, au Mexique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇹",
+    "text": "Vienne est la capitale de l'Autriche.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Vienne est la capitale de l'Autriche.",
+   "voice_r": "Vrai ! C'est bien Vienne, en Autriche !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇹🇳",
+    "text": "Accra est la capitale de la Tunisie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Accra est la capitale de la Tunisie.",
+   "voice_r": "Faux ! C'est Tunis, en Tunisie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇿",
+    "text": "Wellington est la capitale de la Nouvelle-Zélande.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Wellington est la capitale de la Nouvelle-Zélande.",
+   "voice_r": "Vrai ! C'est bien Wellington, en Nouvelle-Zélande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇱🇧",
+    "text": "Hanoï est la capitale du Liban.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Hanoï est la capitale du Liban.",
+   "voice_r": "Faux ! C'est Beyrouth, au Liban !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇺",
+    "text": "La Havane est la capitale de Cuba.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La Havane est la capitale de Cuba.",
+   "voice_r": "Vrai ! C'est bien La Havane, à Cuba !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇩",
+    "text": "Bucarest est la capitale de la Moldavie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Bucarest est la capitale de la Moldavie.",
+   "voice_r": "Faux ! C'est Chisinau, en Moldavie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇯",
+    "text": "Porto-Novo est la capitale du Bénin.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Porto-Novo est la capitale du Bénin.",
+   "voice_r": "Vrai ! C'est bien Porto-Novo, au Bénin !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇱🇾",
+    "text": "Alger est la capitale de la Libye.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Alger est la capitale de la Libye.",
+   "voice_r": "Faux ! C'est Tripoli, en Libye !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇬🇧",
+    "text": "Stockholm est la capitale du Royaume-Uni.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Stockholm est la capitale du Royaume-Uni.",
+   "voice_r": "Faux ! C'est Londres, au Royaume-Uni !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇺",
+    "text": "Canberra est la capitale de l'Australie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Canberra est la capitale de l'Australie.",
+   "voice_r": "Vrai ! C'est bien Canberra, en Australie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇮",
+    "text": "Helsinki est la capitale de la Finlande.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Helsinki est la capitale de la Finlande.",
+   "voice_r": "Vrai ! C'est bien Helsinki, en Finlande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇮",
+    "text": "Yamoussoukro est la capitale de la Côte d'Ivoire.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Yamoussoukro est la capitale de la Côte d'Ivoire.",
+   "voice_r": "Vrai ! C'est bien Yamoussoukro, en Côte d'Ivoire !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇯🇲",
+    "text": "Port-au-Prince est la capitale de la Jamaïque.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Port-au-Prince est la capitale de la Jamaïque.",
+   "voice_r": "Faux ! C'est Kingston, en Jamaïque !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇬",
+    "text": "Sofia est la capitale de la Bulgarie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Sofia est la capitale de la Bulgarie.",
+   "voice_r": "Vrai ! C'est bien Sofia, en Bulgarie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇸🇬",
+    "text": "Abou Dabi est la capitale de Singapour.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Abou Dabi est la capitale de Singapour.",
+   "voice_r": "Faux ! C'est Singapour !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇱🇻",
+    "text": "Riga est la capitale de la Lettonie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Riga est la capitale de la Lettonie.",
+   "voice_r": "Vrai ! C'est bien Riga, en Lettonie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇹",
+    "text": "Zagreb est la capitale de Malte.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Zagreb est la capitale de Malte.",
+   "voice_r": "Faux ! C'est La Valette, à Malte !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇹🇬",
+    "text": "Lomé est la capitale du Togo.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Lomé est la capitale du Togo.",
+   "voice_r": "Vrai ! C'est bien Lomé, au Togo !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

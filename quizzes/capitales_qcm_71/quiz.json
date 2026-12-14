@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Quelle est la capitale de la France ?",
+    "options": [
+     "La Valette",
+     "Nicosie",
+     "Sarajevo",
+     "Paris"
+    ],
+    "answer": 3
+   },
+   "short": "Paris",
+   "big": "D. PARIS",
+   "voice_q": "Quelle est la capitale de la France ?",
+   "voice_r": "C'est Paris, en France !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "Quelle est la capitale du Portugal ?",
+    "options": [
+     "Berne",
+     "Lisbonne",
+     "Bratislava",
+     "Sofia"
+    ],
+    "answer": 1
+   },
+   "short": "Lisbonne",
+   "big": "B. LISBONNE",
+   "voice_q": "Quelle est la capitale du Portugal ?",
+   "voice_r": "C'est Lisbonne, au Portugal !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "Quelle est la capitale du Vietnam ?",
+    "options": [
+     "Damas",
+     "Hanoï",
+     "Abou Dabi",
+     "Phnom Penh"
+    ],
+    "answer": 1
+   },
+   "short": "Hanoï",
+   "big": "B. HANOÏ",
+   "voice_q": "Quelle est la capitale du Vietnam ?",
+   "voice_r": "C'est Hanoï, au Vietnam !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "Quelle est la capitale de la Nouvelle-Zélande ?",
+    "options": [
+     "Canberra",
+     "Suva",
+     "Port Moresby",
+     "Wellington"
+    ],
+    "answer": 3
+   },
+   "short": "Wellington",
+   "big": "D. WELLINGTON",
+   "voice_q": "Quelle est la capitale de la Nouvelle-Zélande ?",
+   "voice_r": "C'est Wellington, en Nouvelle-Zélande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇲",
+    "prompt": "Quelle est la capitale du Cameroun ?",
+    "options": [
+     "Addis-Abeba",
+     "Yaoundé",
+     "Rabat",
+     "Tunis"
+    ],
+    "answer": 1
+   },
+   "short": "Yaoundé",
+   "big": "B. YAOUNDÉ",
+   "voice_q": "Quelle est la capitale du Cameroun ?",
+   "voice_r": "C'est Yaoundé, au Cameroun !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇭",
+    "prompt": "Quelle est la capitale du Ghana ?",
+    "options": [
+     "Accra",
+     "Ouagadougou",
+     "Yaoundé",
+     "Yamoussoukro"
+    ],
+    "answer": 0
+   },
+   "short": "Accra",
+   "big": "A. ACCRA",
+   "voice_q": "Quelle est la capitale du Ghana ?",
+   "voice_r": "C'est Accra, au Ghana !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇬",
+    "prompt": "Quelle est la capitale de Madagascar ?",
+    "options": [
+     "Porto-Novo",
+     "Yamoussoukro",
+     "Antananarivo",
+     "Libreville"
+    ],
+    "answer": 2
+   },
+   "short": "Antananarivo",
+   "big": "C. ANTANANARIVO",
+   "voice_q": "Quelle est la capitale de Madagascar ?",
+   "voice_r": "C'est Antananarivo, à Madagascar !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇼",
+    "prompt": "Quelle est la capitale du Rwanda ?",
+    "options": [
+     "Addis-Abeba",
+     "Kinshasa",
+     "Kigali",
+     "Abuja"
+    ],
+    "answer": 2
+   },
+   "short": "Kigali",
+   "big": "C. KIGALI",
+   "voice_q": "Quelle est la capitale du Rwanda ?",
+   "voice_r": "C'est Kigali, au Rwanda !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇪",
+    "prompt": "Quelle est la capitale de l'Estonie ?",
+    "options": [
+     "Luxembourg",
+     "Zagreb",
+     "Tallinn",
+     "Ljubljana"
+    ],
+    "answer": 2
+   },
+   "short": "Tallinn",
+   "big": "C. TALLINN",
+   "voice_q": "Quelle est la capitale de l'Estonie ?",
+   "voice_r": "C'est Tallinn, en Estonie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇦",
+    "prompt": "Quelle est la capitale du Laos ?",
+    "options": [
+     "Katmandou",
+     "Vientiane",
+     "Kuala Lumpur",
+     "Islamabad"
+    ],
+    "answer": 1
+   },
+   "short": "Vientiane",
+   "big": "B. VIENTIANE",
+   "voice_q": "Quelle est la capitale du Laos ?",
+   "voice_r": "C'est Vientiane, au Laos !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

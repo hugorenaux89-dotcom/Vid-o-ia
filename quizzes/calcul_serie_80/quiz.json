@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "TON CERVEAU\nEST-IL RAPIDE ?",
+ "accroche_voice": "Ton cerveau est-il rapide ? Dix calculs !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "44 − 9 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "44 − 9 = 35"
+   },
+   "short": "35",
+   "big": "35",
+   "voice_q": "Quarante-quatre moins neuf ?",
+   "voice_r": "Trente-cinq !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "45 − 15 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "45 − 15 = 30"
+   },
+   "short": "30",
+   "big": "30",
+   "voice_q": "Quarante-cinq moins quinze ?",
+   "voice_r": "Trente !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "3 × 7 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "3 × 7 = 21"
+   },
+   "short": "21",
+   "big": "21",
+   "voice_q": "Trois fois sept ?",
+   "voice_r": "Vingt et un !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "13 × 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "13 × 4 = 52"
+   },
+   "short": "52",
+   "big": "52",
+   "voice_q": "Treize fois quatre ?",
+   "voice_r": "Cinquante-deux !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "17 × 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "17 × 6 = 102"
+   },
+   "short": "102",
+   "big": "102",
+   "voice_q": "Dix-sept fois six ?",
+   "voice_r": "Cent deux !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "13 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "13 × 5 = 65"
+   },
+   "short": "65",
+   "big": "65",
+   "voice_q": "Treize fois cinq ?",
+   "voice_r": "Soixante-cinq !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "23 × 18 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "23 × 18 = 414"
+   },
+   "short": "414",
+   "big": "414",
+   "voice_q": "Vingt-trois fois dix-huit ?",
+   "voice_r": "Quatre cent quatorze !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "18 × 11 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "18 × 11 = 198"
+   },
+   "short": "198",
+   "big": "198",
+   "voice_q": "Dix-huit fois onze ?",
+   "voice_r": "Cent quatre-vingt-dix-huit !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(3 + 18) × 7 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(3 + 18) × 7 = 147"
+   },
+   "short": "147",
+   "big": "147",
+   "voice_q": "Trois plus dix-huit, le tout fois sept ?",
+   "voice_r": "Cent quarante-sept !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(7 + 17) × 3 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(7 + 17) × 3 = 72"
+   },
+   "short": "72",
+   "big": "72",
+   "voice_q": "Le dernier ! Sept plus dix-sept, le tout fois trois ?",
+   "voice_r": "Soixante-douze !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

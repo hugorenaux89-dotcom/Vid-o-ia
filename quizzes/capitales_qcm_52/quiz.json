@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇽",
+    "prompt": "Quelle est la capitale du Mexique ?",
+    "options": [
+     "Asuncion",
+     "San José",
+     "Mexico",
+     "Saint-Domingue"
+    ],
+    "answer": 2
+   },
+   "short": "Mexico",
+   "big": "C. MEXICO",
+   "voice_q": "Quelle est la capitale du Mexique ?",
+   "voice_r": "C'est Mexico, au Mexique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "Quelle est la capitale du Canada ?",
+    "options": [
+     "Ottawa",
+     "La Havane",
+     "Sucre",
+     "Bogota"
+    ],
+    "answer": 0
+   },
+   "short": "Ottawa",
+   "big": "A. OTTAWA",
+   "voice_q": "Quelle est la capitale du Canada ?",
+   "voice_r": "C'est Ottawa, au Canada !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇪",
+    "prompt": "Quelle est la capitale de l'Irlande ?",
+    "options": [
+     "Dublin",
+     "Copenhague",
+     "Luxembourg",
+     "Oslo"
+    ],
+    "answer": 0
+   },
+   "short": "Dublin",
+   "big": "A. DUBLIN",
+   "voice_q": "Quelle est la capitale de l'Irlande ?",
+   "voice_r": "C'est Dublin, en Irlande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "Quelle est la capitale du Vietnam ?",
+    "options": [
+     "Hanoï",
+     "Singapour",
+     "Thimphou",
+     "Pékin"
+    ],
+    "answer": 0
+   },
+   "short": "Hanoï",
+   "big": "A. HANOÏ",
+   "voice_q": "Quelle est la capitale du Vietnam ?",
+   "voice_r": "C'est Hanoï, au Vietnam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "Quelle est la capitale de l'Ukraine ?",
+    "options": [
+     "Budapest",
+     "Tallinn",
+     "Kiev",
+     "Chisinau"
+    ],
+    "answer": 2
+   },
+   "short": "Kiev",
+   "big": "C. KIEV",
+   "voice_q": "Quelle est la capitale de l'Ukraine ?",
+   "voice_r": "C'est Kiev, en Ukraine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇪",
+    "prompt": "Quelle est la capitale du Kenya ?",
+    "options": [
+     "Nairobi",
+     "Ouagadougou",
+     "Antananarivo",
+     "Kinshasa"
+    ],
+    "answer": 0
+   },
+   "short": "Nairobi",
+   "big": "A. NAIROBI",
+   "voice_q": "Quelle est la capitale du Kenya ?",
+   "voice_r": "C'est Nairobi, au Kenya !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇧",
+    "prompt": "Quelle est la capitale du Liban ?",
+    "options": [
+     "Tokyo",
+     "Amman",
+     "Beyrouth",
+     "Ankara"
+    ],
+    "answer": 2
+   },
+   "short": "Beyrouth",
+   "big": "C. BEYROUTH",
+   "voice_q": "Quelle est la capitale du Liban ?",
+   "voice_r": "C'est Beyrouth, au Liban !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇨",
+    "prompt": "Quelle est la capitale de l'Équateur ?",
+    "options": [
+     "Quito",
+     "Santiago",
+     "Buenos Aires",
+     "Guatemala"
+    ],
+    "answer": 0
+   },
+   "short": "Quito",
+   "big": "A. QUITO",
+   "voice_q": "Quelle est la capitale de l'Équateur ?",
+   "voice_r": "C'est Quito, en Équateur !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇾",
+    "prompt": "Quelle est la capitale de l'Uruguay ?",
+    "options": [
+     "Montevideo",
+     "Buenos Aires",
+     "Port-au-Prince",
+     "Caracas"
+    ],
+    "answer": 0
+   },
+   "short": "Montevideo",
+   "big": "A. MONTEVIDEO",
+   "voice_q": "Quelle est la capitale de l'Uruguay ?",
+   "voice_r": "C'est Montevideo, en Uruguay !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇩",
+    "prompt": "Quelle est la capitale du Bangladesh ?",
+    "options": [
+     "Phnom Penh",
+     "Oulan-Bator",
+     "Dacca",
+     "Astana"
+    ],
+    "answer": 2
+   },
+   "short": "Dacca",
+   "big": "C. DACCA",
+   "voice_q": "Quelle est la capitale du Bangladesh ?",
+   "voice_r": "C'est Dacca, au Bangladesh !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

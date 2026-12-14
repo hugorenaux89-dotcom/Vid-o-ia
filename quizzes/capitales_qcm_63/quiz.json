@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇷",
+    "prompt": "Quelle est la capitale du Brésil ?",
+    "options": [
+     "Brasilia",
+     "Montevideo",
+     "Caracas",
+     "Lima"
+    ],
+    "answer": 0
+   },
+   "short": "Brasilia",
+   "big": "A. BRASILIA",
+   "voice_q": "Quelle est la capitale du Brésil ?",
+   "voice_r": "C'est Brasilia, au Brésil !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇸",
+    "prompt": "Quelle est la capitale de l'Espagne ?",
+    "options": [
+     "Minsk",
+     "Madrid",
+     "Athènes",
+     "Varsovie"
+    ],
+    "answer": 1
+   },
+   "short": "Madrid",
+   "big": "B. MADRID",
+   "voice_q": "Quelle est la capitale de l'Espagne ?",
+   "voice_r": "C'est Madrid, en Espagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "Quelle est la capitale de la Turquie ?",
+    "options": [
+     "Tokyo",
+     "Riyad",
+     "Ankara",
+     "Beyrouth"
+    ],
+    "answer": 2
+   },
+   "short": "Ankara",
+   "big": "C. ANKARA",
+   "voice_q": "Quelle est la capitale de la Turquie ?",
+   "voice_r": "C'est Ankara, en Turquie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "Quelle est la capitale des Pays-Bas ?",
+    "options": [
+     "Dublin",
+     "Zagreb",
+     "Athènes",
+     "Amsterdam"
+    ],
+    "answer": 3
+   },
+   "short": "Amsterdam",
+   "big": "D. AMSTERDAM",
+   "voice_q": "Quelle est la capitale des Pays-Bas ?",
+   "voice_r": "C'est Amsterdam, aux Pays-Bas !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "Quelle est la capitale de l'Ukraine ?",
+    "options": [
+     "Kiev",
+     "Bratislava",
+     "Madrid",
+     "Luxembourg"
+    ],
+    "answer": 0
+   },
+   "short": "Kiev",
+   "big": "A. KIEV",
+   "voice_q": "Quelle est la capitale de l'Ukraine ?",
+   "voice_r": "C'est Kiev, en Ukraine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇬",
+    "prompt": "Quelle est la capitale de la Bulgarie ?",
+    "options": [
+     "Zagreb",
+     "Prague",
+     "Sofia",
+     "Oslo"
+    ],
+    "answer": 2
+   },
+   "short": "Sofia",
+   "big": "C. SOFIA",
+   "voice_q": "Quelle est la capitale de la Bulgarie ?",
+   "voice_r": "C'est Sofia, en Bulgarie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇴",
+    "prompt": "Quelle est la capitale de la Colombie ?",
+    "options": [
+     "Bogota",
+     "Lima",
+     "Panama",
+     "Buenos Aires"
+    ],
+    "answer": 0
+   },
+   "short": "Bogota",
+   "big": "A. BOGOTA",
+   "voice_q": "Quelle est la capitale de la Colombie ?",
+   "voice_r": "C'est Bogota, en Colombie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇰",
+    "prompt": "Quelle est la capitale de la Slovaquie ?",
+    "options": [
+     "Bratislava",
+     "Bruxelles",
+     "Copenhague",
+     "Kiev"
+    ],
+    "answer": 0
+   },
+   "short": "Bratislava",
+   "big": "A. BRATISLAVA",
+   "voice_q": "Quelle est la capitale de la Slovaquie ?",
+   "voice_r": "C'est Bratislava, en Slovaquie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇭",
+    "prompt": "Quelle est la capitale du Cambodge ?",
+    "options": [
+     "Phnom Penh",
+     "New Delhi",
+     "Damas",
+     "Jakarta"
+    ],
+    "answer": 0
+   },
+   "short": "Phnom Penh",
+   "big": "A. PHNOM PENH",
+   "voice_q": "Quelle est la capitale du Cambodge ?",
+   "voice_r": "C'est Phnom Penh, au Cambodge !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇬",
+    "prompt": "Quelle est la capitale de la Papouasie-Nouvelle-Guinée ?",
+    "options": [
+     "Canberra",
+     "Wellington",
+     "Suva",
+     "Port Moresby"
+    ],
+    "answer": 3
+   },
+   "short": "Port Moresby",
+   "big": "D. PORT MORESBY",
+   "voice_q": "Quelle est la capitale de la Papouasie-Nouvelle-Guinée ?",
+   "voice_r": "C'est Port Moresby, en Papouasie-Nouvelle-Guinée !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

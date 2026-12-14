@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇬",
+    "prompt": "Quelle est la capitale de l'Égypte ?",
+    "options": [
+     "Le Caire",
+     "Porto-Novo",
+     "Bamako",
+     "Nouakchott"
+    ],
+    "answer": 0
+   },
+   "short": "Le Caire",
+   "big": "A. LE CAIRE",
+   "voice_q": "Quelle est la capitale de l'Égypte ?",
+   "voice_r": "C'est Le Caire, en Égypte !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "Quelle est la capitale de la Belgique ?",
+    "options": [
+     "Amsterdam",
+     "Stockholm",
+     "Bruxelles",
+     "Luxembourg"
+    ],
+    "answer": 2
+   },
+   "short": "Bruxelles",
+   "big": "C. BRUXELLES",
+   "voice_q": "Quelle est la capitale de la Belgique ?",
+   "voice_r": "C'est Bruxelles, en Belgique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "Quelle est la capitale de la Suisse ?",
+    "options": [
+     "Berne",
+     "Bratislava",
+     "Reykjavik",
+     "Podgorica"
+    ],
+    "answer": 0
+   },
+   "short": "Berne",
+   "big": "A. BERNE",
+   "voice_q": "Quelle est la capitale de la Suisse ?",
+   "voice_r": "C'est Berne, en Suisse !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "Quelle est la capitale de l'Ukraine ?",
+    "options": [
+     "Prague",
+     "Kiev",
+     "Budapest",
+     "Rome"
+    ],
+    "answer": 1
+   },
+   "short": "Kiev",
+   "big": "B. KIEV",
+   "voice_q": "Quelle est la capitale de l'Ukraine ?",
+   "voice_r": "C'est Kiev, en Ukraine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "Quelle est la capitale de l'Argentine ?",
+    "options": [
+     "Kingston",
+     "Sucre",
+     "Buenos Aires",
+     "Guatemala"
+    ],
+    "answer": 2
+   },
+   "short": "Buenos Aires",
+   "big": "C. BUENOS AIRES",
+   "voice_q": "Quelle est la capitale de l'Argentine ?",
+   "voice_r": "C'est Buenos Aires, en Argentine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇶",
+    "prompt": "Quelle est la capitale de l'Irak ?",
+    "options": [
+     "New Delhi",
+     "Astana",
+     "Ankara",
+     "Bagdad"
+    ],
+    "answer": 3
+   },
+   "short": "Bagdad",
+   "big": "D. BAGDAD",
+   "voice_q": "Quelle est la capitale de l'Irak ?",
+   "voice_r": "C'est Bagdad, en Irak !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇵",
+    "prompt": "Quelle est la capitale du Népal ?",
+    "options": [
+     "Katmandou",
+     "Doha",
+     "Abou Dabi",
+     "Thimphou"
+    ],
+    "answer": 0
+   },
+   "short": "Katmandou",
+   "big": "A. KATMANDOU",
+   "voice_q": "Quelle est la capitale du Népal ?",
+   "voice_r": "C'est Katmandou, au Népal !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇼",
+    "prompt": "Quelle est la capitale du Rwanda ?",
+    "options": [
+     "Kigali",
+     "Antananarivo",
+     "Khartoum",
+     "Alger"
+    ],
+    "answer": 0
+   },
+   "short": "Kigali",
+   "big": "A. KIGALI",
+   "voice_q": "Quelle est la capitale du Rwanda ?",
+   "voice_r": "C'est Kigali, au Rwanda !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇴",
+    "prompt": "Quelle est la capitale de la Jordanie ?",
+    "options": [
+     "Amman",
+     "Katmandou",
+     "Phnom Penh",
+     "Singapour"
+    ],
+    "answer": 0
+   },
+   "short": "Amman",
+   "big": "A. AMMAN",
+   "voice_q": "Quelle est la capitale de la Jordanie ?",
+   "voice_r": "C'est Amman, en Jordanie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇷",
+    "prompt": "Quelle est la capitale du Costa Rica ?",
+    "options": [
+     "San José",
+     "Washington",
+     "La Havane",
+     "Lima"
+    ],
+    "answer": 0
+   },
+   "short": "San José",
+   "big": "A. SAN JOSÉ",
+   "voice_q": "Quelle est la capitale du Costa Rica ?",
+   "voice_r": "C'est San José, au Costa Rica !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

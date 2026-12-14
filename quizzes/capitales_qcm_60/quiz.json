@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "Quelle est la capitale de l'Allemagne ?",
+    "options": [
+     "Berlin",
+     "Berne",
+     "Tallinn",
+     "La Valette"
+    ],
+    "answer": 0
+   },
+   "short": "Berlin",
+   "big": "A. BERLIN",
+   "voice_q": "Quelle est la capitale de l'Allemagne ?",
+   "voice_r": "C'est Berlin, en Allemagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇺",
+    "prompt": "Quelle est la capitale de la Russie ?",
+    "options": [
+     "Riga",
+     "Tirana",
+     "Moscou",
+     "Budapest"
+    ],
+    "answer": 2
+   },
+   "short": "Moscou",
+   "big": "C. MOSCOU",
+   "voice_q": "Quelle est la capitale de la Russie ?",
+   "voice_r": "C'est Moscou, en Russie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "Quelle est la capitale de la Jamaïque ?",
+    "options": [
+     "Saint-Domingue",
+     "Caracas",
+     "Kingston",
+     "Asuncion"
+    ],
+    "answer": 2
+   },
+   "short": "Kingston",
+   "big": "C. KINGSTON",
+   "voice_q": "Quelle est la capitale de la Jamaïque ?",
+   "voice_r": "C'est Kingston, en Jamaïque !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇹",
+    "prompt": "Quelle est la capitale de l'Autriche ?",
+    "options": [
+     "Tallinn",
+     "Vienne",
+     "Helsinki",
+     "Bruxelles"
+    ],
+    "answer": 1
+   },
+   "short": "Vienne",
+   "big": "B. VIENNE",
+   "voice_q": "Quelle est la capitale de l'Autriche ?",
+   "voice_r": "C'est Vienne, en Autriche !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "Quelle est la capitale de la Pologne ?",
+    "options": [
+     "Bruxelles",
+     "Paris",
+     "Athènes",
+     "Varsovie"
+    ],
+    "answer": 3
+   },
+   "short": "Varsovie",
+   "big": "D. VARSOVIE",
+   "voice_q": "Quelle est la capitale de la Pologne ?",
+   "voice_r": "C'est Varsovie, en Pologne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇾",
+    "prompt": "Quelle est la capitale de la Malaisie ?",
+    "options": [
+     "New Delhi",
+     "Ankara",
+     "Hanoï",
+     "Kuala Lumpur"
+    ],
+    "answer": 3
+   },
+   "short": "Kuala Lumpur",
+   "big": "D. KUALA LUMPUR",
+   "voice_q": "Quelle est la capitale de la Malaisie ?",
+   "voice_r": "C'est Kuala Lumpur, en Malaisie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇴",
+    "prompt": "Quelle est la capitale de la Roumanie ?",
+    "options": [
+     "Bruxelles",
+     "Bucarest",
+     "Chisinau",
+     "Tallinn"
+    ],
+    "answer": 1
+   },
+   "short": "Bucarest",
+   "big": "B. BUCAREST",
+   "voice_q": "Quelle est la capitale de la Roumanie ?",
+   "voice_r": "C'est Bucarest, en Roumanie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇰",
+    "prompt": "Quelle est la capitale de la Macédoine du Nord ?",
+    "options": [
+     "Skopje",
+     "Budapest",
+     "Prague",
+     "Minsk"
+    ],
+    "answer": 0
+   },
+   "short": "Skopje",
+   "big": "A. SKOPJE",
+   "voice_q": "Quelle est la capitale de la Macédoine du Nord ?",
+   "voice_r": "C'est Skopje, en Macédoine du Nord !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇹",
+    "prompt": "Quelle est la capitale de la Lituanie ?",
+    "options": [
+     "Bratislava",
+     "Bruxelles",
+     "Helsinki",
+     "Vilnius"
+    ],
+    "answer": 3
+   },
+   "short": "Vilnius",
+   "big": "D. VILNIUS",
+   "voice_q": "Quelle est la capitale de la Lituanie ?",
+   "voice_r": "C'est Vilnius, en Lituanie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇾",
+    "prompt": "Quelle est la capitale de l'Uruguay ?",
+    "options": [
+     "Santiago",
+     "Montevideo",
+     "Port-au-Prince",
+     "Mexico"
+    ],
+    "answer": 1
+   },
+   "short": "Montevideo",
+   "big": "B. MONTEVIDEO",
+   "voice_q": "Quelle est la capitale de l'Uruguay ?",
+   "voice_r": "C'est Montevideo, en Uruguay !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

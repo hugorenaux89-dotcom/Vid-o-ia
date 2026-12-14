@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇷🇺",
+    "text": "Moscou est la capitale de la Russie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Moscou est la capitale de la Russie.",
+   "voice_r": "Vrai ! C'est bien Moscou, en Russie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇯🇵",
+    "text": "Kuala Lumpur est la capitale du Japon.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Kuala Lumpur est la capitale du Japon.",
+   "voice_r": "Faux ! C'est Tokyo, au Japon !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇸🇪",
+    "text": "Stockholm est la capitale de la Suède.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Stockholm est la capitale de la Suède.",
+   "voice_r": "Vrai ! C'est bien Stockholm, en Suède !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇺🇦",
+    "text": "Kiev est la capitale de l'Ukraine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Kiev est la capitale de l'Ukraine.",
+   "voice_r": "Vrai ! C'est bien Kiev, en Ukraine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇿",
+    "text": "Port Moresby est la capitale de la Nouvelle-Zélande.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Port Moresby est la capitale de la Nouvelle-Zélande.",
+   "voice_r": "Faux ! C'est Wellington, en Nouvelle-Zélande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇰🇪",
+    "text": "Libreville est la capitale du Kenya.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Libreville est la capitale du Kenya.",
+   "voice_r": "Faux ! C'est Nairobi, au Kenya !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇫",
+    "text": "Ouagadougou est la capitale du Burkina Faso.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Ouagadougou est la capitale du Burkina Faso.",
+   "voice_r": "Vrai ! C'est bien Ouagadougou, au Burkina Faso !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇪🇨",
+    "text": "Quito est la capitale de l'Équateur.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Quito est la capitale de l'Équateur.",
+   "voice_r": "Vrai ! C'est bien Quito, en Équateur !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇴",
+    "text": "Kingston est la capitale de la Bolivie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Kingston est la capitale de la Bolivie.",
+   "voice_r": "Faux ! C'est Sucre, en Bolivie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇺",
+    "text": "Dakar est la capitale de Maurice.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Dakar est la capitale de Maurice.",
+   "voice_r": "Faux ! C'est Port-Louis, à l'île Maurice !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

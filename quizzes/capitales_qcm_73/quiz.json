@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇺",
+    "prompt": "Quelle est la capitale de la Russie ?",
+    "options": [
+     "Moscou",
+     "Bratislava",
+     "Berlin",
+     "Sofia"
+    ],
+    "answer": 0
+   },
+   "short": "Moscou",
+   "big": "A. MOSCOU",
+   "voice_q": "Quelle est la capitale de la Russie ?",
+   "voice_r": "C'est Moscou, en Russie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇬",
+    "prompt": "Quelle est la capitale de l'Égypte ?",
+    "options": [
+     "Antananarivo",
+     "Dakar",
+     "Le Caire",
+     "Libreville"
+    ],
+    "answer": 2
+   },
+   "short": "Le Caire",
+   "big": "C. LE CAIRE",
+   "voice_q": "Quelle est la capitale de l'Égypte ?",
+   "voice_r": "C'est Le Caire, en Égypte !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇳",
+    "prompt": "Quelle est la capitale de la Tunisie ?",
+    "options": [
+     "N'Djaména",
+     "Tunis",
+     "Alger",
+     "Dakar"
+    ],
+    "answer": 1
+   },
+   "short": "Tunis",
+   "big": "B. TUNIS",
+   "voice_q": "Quelle est la capitale de la Tunisie ?",
+   "voice_r": "C'est Tunis, en Tunisie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇪",
+    "prompt": "Quelle est la capitale de l'Irlande ?",
+    "options": [
+     "Dublin",
+     "Moscou",
+     "Tirana",
+     "Madrid"
+    ],
+    "answer": 0
+   },
+   "short": "Dublin",
+   "big": "A. DUBLIN",
+   "voice_q": "Quelle est la capitale de l'Irlande ?",
+   "voice_r": "C'est Dublin, en Irlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "Quelle est la capitale de la Pologne ?",
+    "options": [
+     "Londres",
+     "Varsovie",
+     "Bucarest",
+     "Moscou"
+    ],
+    "answer": 1
+   },
+   "short": "Varsovie",
+   "big": "B. VARSOVIE",
+   "voice_q": "Quelle est la capitale de la Pologne ?",
+   "voice_r": "C'est Varsovie, en Pologne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇰",
+    "prompt": "Quelle est la capitale du Pakistan ?",
+    "options": [
+     "Manille",
+     "Hanoï",
+     "Islamabad",
+     "Dacca"
+    ],
+    "answer": 2
+   },
+   "short": "Islamabad",
+   "big": "C. ISLAMABAD",
+   "voice_q": "Quelle est la capitale du Pakistan ?",
+   "voice_r": "C'est Islamabad, au Pakistan !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇾",
+    "prompt": "Quelle est la capitale de la Malaisie ?",
+    "options": [
+     "Kuala Lumpur",
+     "Oulan-Bator",
+     "Pékin",
+     "Amman"
+    ],
+    "answer": 0
+   },
+   "short": "Kuala Lumpur",
+   "big": "A. KUALA LUMPUR",
+   "voice_q": "Quelle est la capitale de la Malaisie ?",
+   "voice_r": "C'est Kuala Lumpur, en Malaisie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇾",
+    "prompt": "Quelle est la capitale du Paraguay ?",
+    "options": [
+     "Santiago",
+     "Mexico",
+     "Asuncion",
+     "Kingston"
+    ],
+    "answer": 2
+   },
+   "short": "Asuncion",
+   "big": "C. ASUNCION",
+   "voice_q": "Quelle est la capitale du Paraguay ?",
+   "voice_r": "C'est Asuncion, au Paraguay !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇦",
+    "prompt": "Quelle est la capitale du Gabon ?",
+    "options": [
+     "Pretoria",
+     "N'Djaména",
+     "Libreville",
+     "Bamako"
+    ],
+    "answer": 2
+   },
+   "short": "Libreville",
+   "big": "C. LIBREVILLE",
+   "voice_q": "Quelle est la capitale du Gabon ?",
+   "voice_r": "C'est Libreville, au Gabon !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇫",
+    "prompt": "Quelle est la capitale de l'Afghanistan ?",
+    "options": [
+     "Islamabad",
+     "Thimphou",
+     "Manille",
+     "Kaboul"
+    ],
+    "answer": 3
+   },
+   "short": "Kaboul",
+   "big": "D. KABOUL",
+   "voice_q": "Quelle est la capitale de l'Afghanistan ?",
+   "voice_r": "C'est Kaboul, en Afghanistan !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

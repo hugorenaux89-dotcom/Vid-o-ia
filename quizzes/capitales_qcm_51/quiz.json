@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "Quelle est la capitale de l'Italie ?",
+    "options": [
+     "Rome",
+     "Belgrade",
+     "Tallinn",
+     "Zagreb"
+    ],
+    "answer": 0
+   },
+   "short": "Rome",
+   "big": "A. ROME",
+   "voice_q": "Quelle est la capitale de l'Italie ?",
+   "voice_r": "C'est Rome, en Italie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇸",
+    "prompt": "Quelle est la capitale de l'Espagne ?",
+    "options": [
+     "Madrid",
+     "Sarajevo",
+     "Tirana",
+     "Chisinau"
+    ],
+    "answer": 0
+   },
+   "short": "Madrid",
+   "big": "A. MADRID",
+   "voice_q": "Quelle est la capitale de l'Espagne ?",
+   "voice_r": "C'est Madrid, en Espagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "Quelle est la capitale de la Turquie ?",
+    "options": [
+     "Pékin",
+     "Ankara",
+     "Hanoï",
+     "Séoul"
+    ],
+    "answer": 1
+   },
+   "short": "Ankara",
+   "big": "B. ANKARA",
+   "voice_q": "Quelle est la capitale de la Turquie ?",
+   "voice_r": "C'est Ankara, en Turquie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "Quelle est la capitale de la Norvège ?",
+    "options": [
+     "Podgorica",
+     "Oslo",
+     "Bucarest",
+     "Bratislava"
+    ],
+    "answer": 1
+   },
+   "short": "Oslo",
+   "big": "B. OSLO",
+   "voice_q": "Quelle est la capitale de la Norvège ?",
+   "voice_r": "C'est Oslo, en Norvège !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇷",
+    "prompt": "Quelle est la capitale de la Corée du Sud ?",
+    "options": [
+     "Téhéran",
+     "Doha",
+     "Séoul",
+     "Tachkent"
+    ],
+    "answer": 2
+   },
+   "short": "Séoul",
+   "big": "C. SÉOUL",
+   "voice_q": "Quelle est la capitale de la Corée du Sud ?",
+   "voice_r": "C'est Séoul, en Corée du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇸",
+    "prompt": "Quelle est la capitale de la Serbie ?",
+    "options": [
+     "Lisbonne",
+     "Stockholm",
+     "Belgrade",
+     "Amsterdam"
+    ],
+    "answer": 2
+   },
+   "short": "Belgrade",
+   "big": "C. BELGRADE",
+   "voice_q": "Quelle est la capitale de la Serbie ?",
+   "voice_r": "C'est Belgrade, en Serbie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇱",
+    "prompt": "Quelle est la capitale du Chili ?",
+    "options": [
+     "Santiago",
+     "Guatemala",
+     "San José",
+     "Panama"
+    ],
+    "answer": 0
+   },
+   "short": "Santiago",
+   "big": "A. SANTIAGO",
+   "voice_q": "Quelle est la capitale du Chili ?",
+   "voice_r": "C'est Santiago, au Chili !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇮",
+    "prompt": "Quelle est la capitale de la Slovénie ?",
+    "options": [
+     "Kiev",
+     "Riga",
+     "Vilnius",
+     "Ljubljana"
+    ],
+    "answer": 3
+   },
+   "short": "Ljubljana",
+   "big": "D. LJUBLJANA",
+   "voice_q": "Quelle est la capitale de la Slovénie ?",
+   "voice_r": "C'est Ljubljana, en Slovénie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇴",
+    "prompt": "Quelle est la capitale de la République dominicaine ?",
+    "options": [
+     "Saint-Domingue",
+     "Washington",
+     "Asuncion",
+     "Quito"
+    ],
+    "answer": 0
+   },
+   "short": "Saint-Domingue",
+   "big": "A. SAINT-DOMINGUE",
+   "voice_q": "Quelle est la capitale de la République dominicaine ?",
+   "voice_r": "C'est Saint-Domingue, en République dominicaine !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇬",
+    "prompt": "Quelle est la capitale de l'Ouganda ?",
+    "options": [
+     "Kampala",
+     "Tripoli",
+     "Tunis",
+     "Yamoussoukro"
+    ],
+    "answer": 0
+   },
+   "short": "Kampala",
+   "big": "A. KAMPALA",
+   "voice_q": "Quelle est la capitale de l'Ouganda ?",
+   "voice_r": "C'est Kampala, en Ouganda !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

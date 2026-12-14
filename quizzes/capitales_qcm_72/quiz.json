@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "Quelle est la capitale de l'Italie ?",
+    "options": [
+     "Rome",
+     "Budapest",
+     "Sarajevo",
+     "Londres"
+    ],
+    "answer": 0
+   },
+   "short": "Rome",
+   "big": "A. ROME",
+   "voice_q": "Quelle est la capitale de l'Italie ?",
+   "voice_r": "C'est Rome, en Italie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "Quelle est la capitale du Canada ?",
+    "options": [
+     "Ottawa",
+     "Washington",
+     "San José",
+     "Saint-Domingue"
+    ],
+    "answer": 0
+   },
+   "short": "Ottawa",
+   "big": "A. OTTAWA",
+   "voice_q": "Quelle est la capitale du Canada ?",
+   "voice_r": "C'est Ottawa, au Canada !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "Quelle est la capitale de la Finlande ?",
+    "options": [
+     "Helsinki",
+     "Podgorica",
+     "Madrid",
+     "Tirana"
+    ],
+    "answer": 0
+   },
+   "short": "Helsinki",
+   "big": "A. HELSINKI",
+   "voice_q": "Quelle est la capitale de la Finlande ?",
+   "voice_r": "C'est Helsinki, en Finlande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "Quelle est la capitale de la Jamaïque ?",
+    "options": [
+     "Kingston",
+     "Bogota",
+     "Sucre",
+     "Guatemala"
+    ],
+    "answer": 0
+   },
+   "short": "Kingston",
+   "big": "A. KINGSTON",
+   "voice_q": "Quelle est la capitale de la Jamaïque ?",
+   "voice_r": "C'est Kingston, en Jamaïque !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "Quelle est la capitale de la Suisse ?",
+    "options": [
+     "Varsovie",
+     "Dublin",
+     "Berne",
+     "Minsk"
+    ],
+    "answer": 2
+   },
+   "short": "Berne",
+   "big": "C. BERNE",
+   "voice_q": "Quelle est la capitale de la Suisse ?",
+   "voice_r": "C'est Berne, en Suisse !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇺",
+    "prompt": "Quelle est la capitale du Luxembourg ?",
+    "options": [
+     "Berne",
+     "Luxembourg",
+     "Bruxelles",
+     "Podgorica"
+    ],
+    "answer": 1
+   },
+   "short": "Luxembourg",
+   "big": "B. LUXEMBOURG",
+   "voice_q": "Quelle est la capitale du Luxembourg ?",
+   "voice_r": "C'est Luxembourg !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇪",
+    "prompt": "Quelle est la capitale du Pérou ?",
+    "options": [
+     "Asuncion",
+     "Lima",
+     "Quito",
+     "Brasilia"
+    ],
+    "answer": 1
+   },
+   "short": "Lima",
+   "big": "B. LIMA",
+   "voice_q": "Quelle est la capitale du Pérou ?",
+   "voice_r": "C'est Lima, au Pérou !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇷",
+    "prompt": "Quelle est la capitale du Costa Rica ?",
+    "options": [
+     "San José",
+     "Kingston",
+     "Guatemala",
+     "Asuncion"
+    ],
+    "answer": 0
+   },
+   "short": "San José",
+   "big": "A. SAN JOSÉ",
+   "voice_q": "Quelle est la capitale du Costa Rica ?",
+   "voice_r": "C'est San José, au Costa Rica !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇺",
+    "prompt": "Quelle est la capitale de Maurice ?",
+    "options": [
+     "N'Djaména",
+     "Kinshasa",
+     "Libreville",
+     "Port-Louis"
+    ],
+    "answer": 3
+   },
+   "short": "Port-Louis",
+   "big": "D. PORT-LOUIS",
+   "voice_q": "Quelle est la capitale de Maurice ?",
+   "voice_r": "C'est Port-Louis, à l'île Maurice !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇬",
+    "prompt": "Quelle est la capitale de l'Ouganda ?",
+    "options": [
+     "Kigali",
+     "Lomé",
+     "Kampala",
+     "N'Djaména"
+    ],
+    "answer": 2
+   },
+   "short": "Kampala",
+   "big": "C. KAMPALA",
+   "voice_q": "Quelle est la capitale de l'Ouganda ?",
+   "voice_r": "C'est Kampala, en Ouganda !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

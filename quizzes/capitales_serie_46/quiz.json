@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nQUI FAIT 10/10 ?",
+ "accroche_voice": "Capitales ! Qui fait dix sur dix ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇷"
+   },
+   "qtext": "CAPITALE\nDE LA FRANCE ?",
+   "short": "Paris",
+   "big": "PARIS",
+   "voice_q": "Quelle est la capitale de la France ?",
+   "voice_r": "C'est Paris, en France !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇹"
+   },
+   "qtext": "CAPITALE\nDE L'ITALIE ?",
+   "short": "Rome",
+   "big": "ROME",
+   "voice_q": "Capitale de l'Italie ?",
+   "voice_r": "C'est Rome, en Italie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇪"
+   },
+   "qtext": "CAPITALE\nDE L'IRLANDE ?",
+   "short": "Dublin",
+   "big": "DUBLIN",
+   "voice_q": "Capitale de l'Irlande ?",
+   "voice_r": "C'est Dublin, en Irlande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇷"
+   },
+   "qtext": "CAPITALE\nDE LA TURQUIE ?",
+   "short": "Ankara",
+   "big": "ANKARA",
+   "voice_q": "Capitale de la Turquie ?",
+   "voice_r": "C'est Ankara, en Turquie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇹"
+   },
+   "qtext": "CAPITALE\nDE L'AUTRICHE ?",
+   "short": "Vienne",
+   "big": "VIENNE",
+   "voice_q": "Capitale de l'Autriche ?",
+   "voice_r": "C'est Vienne, en Autriche !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇭"
+   },
+   "qtext": "CAPITALE\nDES PHILIPPINES ?",
+   "short": "Manille",
+   "big": "MANILLE",
+   "voice_q": "Capitale des Philippines ?",
+   "voice_r": "C'est Manille, aux Philippines !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇫"
+   },
+   "qtext": "CAPITALE\nDU BURKINA FASO ?",
+   "short": "Ouagadougou",
+   "big": "OUAGADOUGOU",
+   "voice_q": "Capitale du Burkina Faso ?",
+   "voice_r": "C'est Ouagadougou, au Burkina Faso !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇴"
+   },
+   "qtext": "CAPITALE\nDE L'ANGOLA ?",
+   "short": "Luanda",
+   "big": "LUANDA",
+   "voice_q": "Capitale de l'Angola ?",
+   "voice_r": "C'est Luanda, en Angola !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇬"
+   },
+   "qtext": "CAPITALE\nDE L'OUGANDA ?",
+   "short": "Kampala",
+   "big": "KAMPALA",
+   "voice_q": "Capitale de l'Ouganda ?",
+   "voice_r": "C'est Kampala, en Ouganda !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇳"
+   },
+   "qtext": "CAPITALE\nDE LA MONGOLIE ?",
+   "short": "Oulan-Bator",
+   "big": "OULAN-BATOR",
+   "voice_q": "Capitale de la Mongolie ?",
+   "voice_r": "C'est Oulan-Bator, en Mongolie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇷",
+    "text": "Brasilia est la capitale du Brésil.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Brasilia est la capitale du Brésil.",
+   "voice_r": "Vrai ! C'est bien Brasilia, au Brésil !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇺",
+    "text": "Canberra est la capitale de l'Australie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Canberra est la capitale de l'Australie.",
+   "voice_r": "Vrai ! C'est bien Canberra, en Australie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇸🇪",
+    "text": "Stockholm est la capitale de la Suède.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Stockholm est la capitale de la Suède.",
+   "voice_r": "Vrai ! C'est bien Stockholm, en Suède !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇹🇳",
+    "text": "Alger est la capitale de la Tunisie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Alger est la capitale de la Tunisie.",
+   "voice_r": "Faux ! C'est Tunis, en Tunisie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇿🇦",
+    "text": "Tunis est la capitale de l'Afrique du Sud.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Tunis est la capitale de l'Afrique du Sud.",
+   "voice_r": "Faux ! C'est Pretoria, en Afrique du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇬",
+    "text": "Abuja est la capitale du Nigeria.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Abuja est la capitale du Nigeria.",
+   "voice_r": "Vrai ! C'est bien Abuja, au Nigeria !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇪🇹",
+    "text": "Addis-Abeba est la capitale de l'Éthiopie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Addis-Abeba est la capitale de l'Éthiopie.",
+   "voice_r": "Vrai ! C'est bien Addis-Abeba, en Éthiopie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇬🇹",
+    "text": "San José est la capitale du Guatemala.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "San José est la capitale du Guatemala.",
+   "voice_r": "Faux ! C'est Guatemala !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇩🇴",
+    "text": "Saint-Domingue est la capitale de la République dominicaine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Saint-Domingue est la capitale de la République dominicaine.",
+   "voice_r": "Vrai ! C'est bien Saint-Domingue, en République dominicaine !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇹🇿",
+    "text": "Dodoma est la capitale de la Tanzanie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Dodoma est la capitale de la Tanzanie.",
+   "voice_r": "Vrai ! C'est bien Dodoma, en Tanzanie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

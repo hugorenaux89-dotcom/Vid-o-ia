@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "Quelle est la capitale du Portugal ?",
+    "options": [
+     "Chisinau",
+     "Skopje",
+     "Bruxelles",
+     "Lisbonne"
+    ],
+    "answer": 3
+   },
+   "short": "Lisbonne",
+   "big": "D. LISBONNE",
+   "voice_q": "Quelle est la capitale du Portugal ?",
+   "voice_r": "C'est Lisbonne, au Portugal !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "Quelle est la capitale des États-Unis ?",
+    "options": [
+     "Panama",
+     "San José",
+     "Washington",
+     "La Havane"
+    ],
+    "answer": 2
+   },
+   "short": "Washington",
+   "big": "C. WASHINGTON",
+   "voice_q": "Quelle est la capitale des États-Unis ?",
+   "voice_r": "C'est Washington, aux États-Unis !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇷",
+    "prompt": "Quelle est la capitale de la Corée du Sud ?",
+    "options": [
+     "Vientiane",
+     "Tokyo",
+     "Thimphou",
+     "Séoul"
+    ],
+    "answer": 3
+   },
+   "short": "Séoul",
+   "big": "D. SÉOUL",
+   "voice_q": "Quelle est la capitale de la Corée du Sud ?",
+   "voice_r": "C'est Séoul, en Corée du Sud !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "Quelle est la capitale de la Côte d'Ivoire ?",
+    "options": [
+     "Pretoria",
+     "Dodoma",
+     "Yamoussoukro",
+     "Khartoum"
+    ],
+    "answer": 2
+   },
+   "short": "Yamoussoukro",
+   "big": "C. YAMOUSSOUKRO",
+   "voice_q": "Quelle est la capitale de la Côte d'Ivoire ?",
+   "voice_r": "C'est Yamoussoukro, en Côte d'Ivoire !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇲",
+    "prompt": "Quelle est la capitale du Cameroun ?",
+    "options": [
+     "Kampala",
+     "Lomé",
+     "Pretoria",
+     "Yaoundé"
+    ],
+    "answer": 3
+   },
+   "short": "Yaoundé",
+   "big": "D. YAOUNDÉ",
+   "voice_q": "Quelle est la capitale du Cameroun ?",
+   "voice_r": "C'est Yaoundé, au Cameroun !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇱",
+    "prompt": "Quelle est la capitale du Mali ?",
+    "options": [
+     "Bamako",
+     "Kigali",
+     "Antananarivo",
+     "Kinshasa"
+    ],
+    "answer": 0
+   },
+   "short": "Bamako",
+   "big": "A. BAMAKO",
+   "voice_q": "Quelle est la capitale du Mali ?",
+   "voice_r": "C'est Bamako, au Mali !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇨",
+    "prompt": "Quelle est la capitale de Monaco ?",
+    "options": [
+     "Monaco",
+     "Ljubljana",
+     "Dublin",
+     "Vilnius"
+    ],
+    "answer": 0
+   },
+   "short": "Monaco",
+   "big": "A. MONACO",
+   "voice_q": "Quelle est la capitale de Monaco ?",
+   "voice_r": "C'est Monaco !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇿",
+    "prompt": "Quelle est la capitale de la Tanzanie ?",
+    "options": [
+     "Yamoussoukro",
+     "Dodoma",
+     "Nairobi",
+     "Khartoum"
+    ],
+    "answer": 1
+   },
+   "short": "Dodoma",
+   "big": "B. DODOMA",
+   "voice_q": "Quelle est la capitale de la Tanzanie ?",
+   "voice_r": "C'est Dodoma, en Tanzanie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇯",
+    "prompt": "Quelle est la capitale des Fidji ?",
+    "options": [
+     "Canberra",
+     "Wellington",
+     "Suva",
+     "Port Moresby"
+    ],
+    "answer": 2
+   },
+   "short": "Suva",
+   "big": "C. SUVA",
+   "voice_q": "Quelle est la capitale des Fidji ?",
+   "voice_r": "C'est Suva, aux Fidji !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇮",
+    "prompt": "Quelle est la capitale de la Slovénie ?",
+    "options": [
+     "Reykjavik",
+     "Paris",
+     "Ljubljana",
+     "Minsk"
+    ],
+    "answer": 2
+   },
+   "short": "Ljubljana",
+   "big": "C. LJUBLJANA",
+   "voice_q": "Quelle est la capitale de la Slovénie ?",
+   "voice_r": "C'est Ljubljana, en Slovénie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

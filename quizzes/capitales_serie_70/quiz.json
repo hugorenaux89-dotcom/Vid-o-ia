@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nQUI FAIT 10/10 ?",
+ "accroche_voice": "Capitales ! Qui fait dix sur dix ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇹"
+   },
+   "qtext": "CAPITALE\nDE L'ITALIE ?",
+   "short": "Rome",
+   "big": "ROME",
+   "voice_q": "Quelle est la capitale de l'Italie ?",
+   "voice_r": "C'est Rome, en Italie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇪"
+   },
+   "qtext": "CAPITALE\nDE L'ALLEMAGNE ?",
+   "short": "Berlin",
+   "big": "BERLIN",
+   "voice_q": "Capitale de l'Allemagne ?",
+   "voice_r": "C'est Berlin, en Allemagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇻🇳"
+   },
+   "qtext": "CAPITALE\nDU VIETNAM ?",
+   "short": "Hanoï",
+   "big": "HANOÏ",
+   "voice_q": "Capitale du Vietnam ?",
+   "voice_r": "C'est Hanoï, au Vietnam !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇭"
+   },
+   "qtext": "CAPITALE\nDE LA SUISSE ?",
+   "short": "Berne",
+   "big": "BERNE",
+   "voice_q": "Capitale de la Suisse ?",
+   "voice_r": "C'est Berne, en Suisse !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇹"
+   },
+   "qtext": "CAPITALE\nDE L'AUTRICHE ?",
+   "short": "Vienne",
+   "big": "VIENNE",
+   "voice_q": "Capitale de l'Autriche ?",
+   "voice_r": "C'est Vienne, en Autriche !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇹"
+   },
+   "qtext": "CAPITALE\nD'HAÏTI ?",
+   "short": "Port-au-Prince",
+   "big": "PORT-AU-PRINCE",
+   "voice_q": "Capitale d'Haïti ?",
+   "voice_r": "C'est Port-au-Prince, en Haïti !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇦"
+   },
+   "qtext": "CAPITALE\nDE L'ARABIE SAOUDITE ?",
+   "short": "Riyad",
+   "big": "RIYAD",
+   "voice_q": "Capitale de l'Arabie saoudite ?",
+   "voice_r": "C'est Riyad, en Arabie saoudite !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇾"
+   },
+   "qtext": "CAPITALE\nDE L'URUGUAY ?",
+   "short": "Montevideo",
+   "big": "MONTEVIDEO",
+   "voice_q": "Capitale de l'Uruguay ?",
+   "voice_r": "C'est Montevideo, en Uruguay !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇭"
+   },
+   "qtext": "CAPITALE\nDU CAMBODGE ?",
+   "short": "Phnom Penh",
+   "big": "PHNOM PENH",
+   "voice_q": "Capitale du Cambodge ?",
+   "voice_r": "C'est Phnom Penh, au Cambodge !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇹"
+   },
+   "qtext": "CAPITALE\nDU GUATEMALA ?",
+   "short": "Guatemala",
+   "big": "GUATEMALA",
+   "voice_q": "Capitale du Guatemala ?",
+   "voice_r": "C'est Guatemala !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

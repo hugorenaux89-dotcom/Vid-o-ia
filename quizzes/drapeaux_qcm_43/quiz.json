@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇬🇧",
+   "🇩🇰",
+   "🇨🇩",
+   "🇳🇿",
+   "🇸🇬"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Allemagne",
+     "Suisse",
+     "Norvège",
+     "Royaume-Uni"
+    ],
+    "answer": 3
+   },
+   "short": "Royaume-Uni",
+   "big": "D. ROYAUME-UNI",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Royaume-Uni !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Mongolie",
+     "Thaïlande",
+     "Chine",
+     "Inde"
+    ],
+    "answer": 3
+   },
+   "short": "Inde",
+   "big": "D. INDE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Inde !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Vietnam",
+     "Thaïlande",
+     "Israël",
+     "Chine"
+    ],
+    "answer": 0
+   },
+   "short": "Vietnam",
+   "big": "A. VIETNAM",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Vietnam !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "France",
+     "Finlande",
+     "Ukraine",
+     "Royaume-Uni"
+    ],
+    "answer": 2
+   },
+   "short": "Ukraine",
+   "big": "C. UKRAINE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Ukraine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Kenya",
+     "Côte d'Ivoire",
+     "Niger",
+     "Algérie"
+    ],
+    "answer": 1
+   },
+   "short": "Côte d'Ivoire",
+   "big": "B. CÔTE D'IVOIRE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Côte d'Ivoire !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Ghana",
+     "Togo",
+     "Tchad",
+     "Afrique du Sud"
+    ],
+    "answer": 0
+   },
+   "short": "Ghana",
+   "big": "A. GHANA",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Ghana !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇩",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Arabie saoudite",
+     "Ouzbékistan",
+     "Indonésie",
+     "Syrie"
+    ],
+    "answer": 2
+   },
+   "short": "Indonésie",
+   "big": "C. INDONÉSIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Indonésie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Roumanie",
+     "Chypre",
+     "Norvège",
+     "Islande"
+    ],
+    "answer": 1
+   },
+   "short": "Chypre",
+   "big": "B. CHYPRE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Chypre !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Slovaquie",
+     "Biélorussie",
+     "Finlande",
+     "Roumanie"
+    ],
+    "answer": 1
+   },
+   "short": "Biélorussie",
+   "big": "B. BIÉLORUSSIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Biélorussie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇼",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Rwanda",
+     "Libye",
+     "Éthiopie",
+     "Tunisie"
+    ],
+    "answer": 0
+   },
+   "short": "Rwanda",
+   "big": "A. RWANDA",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Rwanda !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

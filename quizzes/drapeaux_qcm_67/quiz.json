@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇲🇾",
+   "🇱🇦",
+   "🇱🇺",
+   "🇵🇬",
+   "🇵🇰"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Allemagne",
+     "Biélorussie",
+     "Portugal",
+     "Danemark"
+    ],
+    "answer": 0
+   },
+   "short": "Allemagne",
+   "big": "A. ALLEMAGNE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "L'Allemagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Biélorussie",
+     "France",
+     "Portugal",
+     "Islande"
+    ],
+    "answer": 1
+   },
+   "short": "France",
+   "big": "B. FRANCE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La France !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Croatie",
+     "Grèce",
+     "Norvège",
+     "France"
+    ],
+    "answer": 0
+   },
+   "short": "Croatie",
+   "big": "A. CROATIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Croatie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Islande",
+     "Norvège",
+     "Slovénie",
+     "Chypre"
+    ],
+    "answer": 1
+   },
+   "short": "Norvège",
+   "big": "B. NORVÈGE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Norvège !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Estonie",
+     "Belgique",
+     "Albanie",
+     "Suède"
+    ],
+    "answer": 3
+   },
+   "short": "Suède",
+   "big": "D. SUÈDE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Suède !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bhoutan",
+     "Philippines",
+     "Laos",
+     "Népal"
+    ],
+    "answer": 1
+   },
+   "short": "Philippines",
+   "big": "B. PHILIPPINES",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Les Philippines !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Moldavie",
+     "Slovénie",
+     "Monaco",
+     "Tchéquie"
+    ],
+    "answer": 3
+   },
+   "short": "Tchéquie",
+   "big": "D. TCHÉQUIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Tchéquie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇰",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Slovaquie",
+     "Moldavie",
+     "Autriche",
+     "Slovénie"
+    ],
+    "answer": 0
+   },
+   "short": "Slovaquie",
+   "big": "A. SLOVAQUIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Slovaquie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Guatemala",
+     "Canada",
+     "Jamaïque",
+     "Haïti"
+    ],
+    "answer": 0
+   },
+   "short": "Guatemala",
+   "big": "A. GUATEMALA",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Guatemala !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Islande",
+     "Albanie",
+     "Slovénie",
+     "Allemagne"
+    ],
+    "answer": 1
+   },
+   "short": "Albanie",
+   "big": "B. ALBANIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Albanie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

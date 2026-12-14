@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇲🇦",
+   "🇬🇦",
+   "🇵🇹",
+   "🇸🇾",
+   "🇨🇿"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇸",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bulgarie",
+     "Espagne",
+     "Islande",
+     "Danemark"
+    ],
+    "answer": 1
+   },
+   "short": "Espagne",
+   "big": "B. ESPAGNE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "L'Espagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Haïti",
+     "Argentine",
+     "Canada",
+     "Brésil"
+    ],
+    "answer": 2
+   },
+   "short": "Canada",
+   "big": "C. CANADA",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Canada !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Lettonie",
+     "Monaco",
+     "Roumanie",
+     "Ukraine"
+    ],
+    "answer": 3
+   },
+   "short": "Ukraine",
+   "big": "D. UKRAINE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Ukraine !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Serbie",
+     "Luxembourg",
+     "Grèce",
+     "Irlande"
+    ],
+    "answer": 3
+   },
+   "short": "Irlande",
+   "big": "D. IRLANDE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Irlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Pays-Bas",
+     "Serbie",
+     "Ukraine",
+     "Autriche"
+    ],
+    "answer": 3
+   },
+   "short": "Autriche",
+   "big": "D. AUTRICHE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "L'Autriche !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Canada",
+     "Guatemala",
+     "Pérou",
+     "Chili"
+    ],
+    "answer": 3
+   },
+   "short": "Chili",
+   "big": "D. CHILI",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Chili !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Éthiopie",
+     "Ghana",
+     "Soudan",
+     "Mauritanie"
+    ],
+    "answer": 0
+   },
+   "short": "Éthiopie",
+   "big": "A. ÉTHIOPIE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "L'Éthiopie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Éthiopie",
+     "Guinée",
+     "Gabon",
+     "Bénin"
+    ],
+    "answer": 1
+   },
+   "short": "Guinée",
+   "big": "B. GUINÉE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Guinée !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Uruguay",
+     "Bolivie",
+     "Canada",
+     "Jamaïque"
+    ],
+    "answer": 1
+   },
+   "short": "Bolivie",
+   "big": "B. BOLIVIE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Bolivie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Islande",
+     "Lituanie",
+     "Pays-Bas",
+     "Irlande"
+    ],
+    "answer": 1
+   },
+   "short": "Lituanie",
+   "big": "B. LITUANIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Lituanie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

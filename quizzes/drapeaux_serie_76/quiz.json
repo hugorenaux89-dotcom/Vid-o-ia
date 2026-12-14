@@ -1,0 +1,137 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇧🇹",
+   "🇦🇫",
+   "🇧🇷",
+   "🇨🇮",
+   "🇺🇸"
+  ]
+ },
+ "accroche_screen": "10 DRAPEAUX :\nTU LES CONNAIS ?",
+ "accroche_voice": "Dix drapeaux. Tu les connais tous ?",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇸"
+   },
+   "short": "Espagne",
+   "big": "ESPAGNE",
+   "voice_r": "L'Espagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇹"
+   },
+   "short": "Italie",
+   "big": "ITALIE",
+   "voice_r": "L'Italie !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇭"
+   },
+   "short": "Thaïlande",
+   "big": "THAÏLANDE",
+   "voice_r": "La Thaïlande !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇪"
+   },
+   "short": "Suède",
+   "big": "SUÈDE",
+   "voice_r": "La Suède !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇷"
+   },
+   "short": "Argentine",
+   "big": "ARGENTINE",
+   "voice_r": "L'Argentine !",
+   "voice_q": "Et maintenant ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇸"
+   },
+   "short": "Serbie",
+   "big": "SERBIE",
+   "voice_r": "La Serbie !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇾"
+   },
+   "short": "Malaisie",
+   "big": "MALAISIE",
+   "voice_r": "La Malaisie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇾"
+   },
+   "short": "Uruguay",
+   "big": "URUGUAY",
+   "voice_r": "L'Uruguay !",
+   "voice_q": "Allez !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇴"
+   },
+   "short": "Jordanie",
+   "big": "JORDANIE",
+   "voice_r": "La Jordanie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇩"
+   },
+   "short": "Soudan",
+   "big": "SOUDAN",
+   "voice_r": "Le Soudan !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

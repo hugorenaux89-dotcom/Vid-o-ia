@@ -1,0 +1,137 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇪🇬",
+   "🇵🇭",
+   "🇨🇲",
+   "🇻🇪",
+   "🇫🇮"
+  ]
+ },
+ "accroche_screen": "10 DRAPEAUX :\nTU LES CONNAIS ?",
+ "accroche_voice": "Dix drapeaux. Tu les connais tous ?",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇷"
+   },
+   "short": "Grèce",
+   "big": "GRÈCE",
+   "voice_r": "La Grèce !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇸"
+   },
+   "short": "Espagne",
+   "big": "ESPAGNE",
+   "voice_r": "L'Espagne !",
+   "voice_q": "Concentre-toi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇻🇳"
+   },
+   "short": "Vietnam",
+   "big": "VIETNAM",
+   "voice_r": "Le Vietnam !",
+   "voice_q": "Au suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇳"
+   },
+   "short": "Sénégal",
+   "big": "SÉNÉGAL",
+   "voice_r": "Le Sénégal !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇰"
+   },
+   "short": "Danemark",
+   "big": "DANEMARK",
+   "voice_r": "Le Danemark !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇹"
+   },
+   "short": "Haïti",
+   "big": "HAÏTI",
+   "voice_r": "Haïti !",
+   "voice_q": "Concentre-toi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇦"
+   },
+   "short": "Panama",
+   "big": "PANAMA",
+   "voice_r": "Le Panama !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇫"
+   },
+   "short": "Afghanistan",
+   "big": "AFGHANISTAN",
+   "voice_r": "L'Afghanistan !",
+   "voice_q": "Et celui-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇴"
+   },
+   "short": "Jordanie",
+   "big": "JORDANIE",
+   "voice_r": "La Jordanie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇳"
+   },
+   "short": "Guinée",
+   "big": "GUINÉE",
+   "voice_r": "La Guinée !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "10 CAPITALES :\nZÉRO FAUTE ?",
+ "accroche_voice": "Dix capitales. Zéro faute ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇵"
+   },
+   "qtext": "CAPITALE\nDU JAPON ?",
+   "short": "Tokyo",
+   "big": "TOKYO",
+   "voice_q": "Quelle est la capitale du Japon ?",
+   "voice_r": "C'est Tokyo, au Japon !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇳"
+   },
+   "qtext": "CAPITALE\nDE LA CHINE ?",
+   "short": "Pékin",
+   "big": "PÉKIN",
+   "voice_q": "Capitale de la Chine ?",
+   "voice_r": "C'est Pékin, en Chine !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇭"
+   },
+   "qtext": "CAPITALE\nDE LA SUISSE ?",
+   "short": "Berne",
+   "big": "BERNE",
+   "voice_q": "Capitale de la Suisse ?",
+   "voice_r": "C'est Berne, en Suisse !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇿🇦"
+   },
+   "qtext": "CAPITALE\nDE L'AFRIQUE DU SUD ?",
+   "short": "Pretoria",
+   "big": "PRETORIA",
+   "voice_q": "Capitale de l'Afrique du Sud ?",
+   "voice_r": "C'est Pretoria, en Afrique du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇳"
+   },
+   "qtext": "CAPITALE\nDE LA TUNISIE ?",
+   "short": "Tunis",
+   "big": "TUNIS",
+   "voice_q": "Capitale de la Tunisie ?",
+   "voice_r": "C'est Tunis, en Tunisie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇸"
+   },
+   "qtext": "CAPITALE\nDE LA SERBIE ?",
+   "short": "Belgrade",
+   "big": "BELGRADE",
+   "voice_q": "Capitale de la Serbie ?",
+   "voice_r": "C'est Belgrade, en Serbie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇴"
+   },
+   "qtext": "CAPITALE\nDE LA COLOMBIE ?",
+   "short": "Bogota",
+   "big": "BOGOTA",
+   "voice_q": "Capitale de la Colombie ?",
+   "voice_r": "C'est Bogota, en Colombie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇫"
+   },
+   "qtext": "CAPITALE\nDE L'AFGHANISTAN ?",
+   "short": "Kaboul",
+   "big": "KABOUL",
+   "voice_q": "Capitale de l'Afghanistan ?",
+   "voice_r": "C'est Kaboul, en Afghanistan !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇼"
+   },
+   "qtext": "CAPITALE\nDU RWANDA ?",
+   "short": "Kigali",
+   "big": "KIGALI",
+   "voice_q": "Capitale du Rwanda ?",
+   "voice_r": "C'est Kigali, au Rwanda !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇱"
+   },
+   "qtext": "CAPITALE\nDE L'ALBANIE ?",
+   "short": "Tirana",
+   "big": "TIRANA",
+   "voice_q": "Capitale de l'Albanie ?",
+   "voice_r": "C'est Tirana, en Albanie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

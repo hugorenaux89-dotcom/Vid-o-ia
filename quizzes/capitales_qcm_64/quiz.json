@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "Quelle est la capitale de l'Allemagne ?",
+    "options": [
+     "Zagreb",
+     "Kiev",
+     "Berlin",
+     "Amsterdam"
+    ],
+    "answer": 2
+   },
+   "short": "Berlin",
+   "big": "C. BERLIN",
+   "voice_q": "Quelle est la capitale de l'Allemagne ?",
+   "voice_r": "C'est Berlin, en Allemagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇵",
+    "prompt": "Quelle est la capitale du Japon ?",
+    "options": [
+     "Abou Dabi",
+     "Tachkent",
+     "Téhéran",
+     "Tokyo"
+    ],
+    "answer": 3
+   },
+   "short": "Tokyo",
+   "big": "D. TOKYO",
+   "voice_q": "Quelle est la capitale du Japon ?",
+   "voice_r": "C'est Tokyo, au Japon !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "Quelle est la capitale de la Suisse ?",
+    "options": [
+     "Monaco",
+     "Berne",
+     "Madrid",
+     "Skopje"
+    ],
+    "answer": 1
+   },
+   "short": "Berne",
+   "big": "B. BERNE",
+   "voice_q": "Quelle est la capitale de la Suisse ?",
+   "voice_r": "C'est Berne, en Suisse !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "Quelle est la capitale de la Norvège ?",
+    "options": [
+     "Helsinki",
+     "Podgorica",
+     "Minsk",
+     "Oslo"
+    ],
+    "answer": 3
+   },
+   "short": "Oslo",
+   "big": "D. OSLO",
+   "voice_q": "Quelle est la capitale de la Norvège ?",
+   "voice_r": "C'est Oslo, en Norvège !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "Quelle est la capitale de l'Argentine ?",
+    "options": [
+     "Buenos Aires",
+     "Bogota",
+     "Caracas",
+     "Kingston"
+    ],
+    "answer": 0
+   },
+   "short": "Buenos Aires",
+   "big": "A. BUENOS AIRES",
+   "voice_q": "Quelle est la capitale de l'Argentine ?",
+   "voice_r": "C'est Buenos Aires, en Argentine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇷",
+    "prompt": "Quelle est la capitale de l'Iran ?",
+    "options": [
+     "Abou Dabi",
+     "Tokyo",
+     "Thimphou",
+     "Téhéran"
+    ],
+    "answer": 3
+   },
+   "short": "Téhéran",
+   "big": "D. TÉHÉRAN",
+   "voice_q": "Quelle est la capitale de l'Iran ?",
+   "voice_r": "C'est Téhéran, en Iran !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇦",
+    "prompt": "Quelle est la capitale de l'Arabie saoudite ?",
+    "options": [
+     "Riyad",
+     "Jakarta",
+     "New Delhi",
+     "Damas"
+    ],
+    "answer": 0
+   },
+   "short": "Riyad",
+   "big": "A. RIYAD",
+   "voice_q": "Quelle est la capitale de l'Arabie saoudite ?",
+   "voice_r": "C'est Riyad, en Arabie saoudite !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇾",
+    "prompt": "Quelle est la capitale de la Libye ?",
+    "options": [
+     "Le Caire",
+     "Yaoundé",
+     "Tripoli",
+     "Kampala"
+    ],
+    "answer": 2
+   },
+   "short": "Tripoli",
+   "big": "C. TRIPOLI",
+   "voice_q": "Quelle est la capitale de la Libye ?",
+   "voice_r": "C'est Tripoli, en Libye !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇪",
+    "prompt": "Quelle est la capitale du Monténégro ?",
+    "options": [
+     "Podgorica",
+     "Bratislava",
+     "Oslo",
+     "Bruxelles"
+    ],
+    "answer": 0
+   },
+   "short": "Podgorica",
+   "big": "A. PODGORICA",
+   "voice_q": "Quelle est la capitale du Monténégro ?",
+   "voice_r": "C'est Podgorica, au Monténégro !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇾",
+    "prompt": "Quelle est la capitale de la Biélorussie ?",
+    "options": [
+     "Dublin",
+     "Minsk",
+     "Chisinau",
+     "Sofia"
+    ],
+    "answer": 1
+   },
+   "short": "Minsk",
+   "big": "B. MINSK",
+   "voice_q": "Quelle est la capitale de la Biélorussie ?",
+   "voice_r": "C'est Minsk, en Biélorussie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇪🇪",
+   "🇬🇧",
+   "🇲🇩",
+   "🇩🇪",
+   "🇷🇺"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Estonie",
+     "Slovaquie",
+     "Pays-Bas",
+     "Grèce"
+    ],
+    "answer": 3
+   },
+   "short": "Grèce",
+   "big": "D. GRÈCE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "La Grèce !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "États-Unis",
+     "Venezuela",
+     "Uruguay",
+     "Brésil"
+    ],
+    "answer": 0
+   },
+   "short": "États-Unis",
+   "big": "A. ÉTATS-UNIS",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Les États-Unis !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Malaisie",
+     "Vietnam",
+     "Bangladesh",
+     "Turquie"
+    ],
+    "answer": 3
+   },
+   "short": "Turquie",
+   "big": "D. TURQUIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Turquie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇲",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tanzanie",
+     "Cameroun",
+     "Côte d'Ivoire",
+     "Nigeria"
+    ],
+    "answer": 1
+   },
+   "short": "Cameroun",
+   "big": "B. CAMEROUN",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Cameroun !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Suisse",
+     "Macédoine du Nord",
+     "Estonie",
+     "Tchéquie"
+    ],
+    "answer": 0
+   },
+   "short": "Suisse",
+   "big": "A. SUISSE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Suisse !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Iran",
+     "Liban",
+     "Malaisie",
+     "Turquie"
+    ],
+    "answer": 2
+   },
+   "short": "Malaisie",
+   "big": "C. MALAISIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Malaisie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Libye",
+     "Kenya",
+     "Rwanda",
+     "Mauritanie"
+    ],
+    "answer": 1
+   },
+   "short": "Kenya",
+   "big": "B. KENYA",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Kenya !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Canada",
+     "Paraguay",
+     "République dominicaine",
+     "Bolivie"
+    ],
+    "answer": 1
+   },
+   "short": "Paraguay",
+   "big": "B. PARAGUAY",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Paraguay !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Togo",
+     "Maurice",
+     "Mali",
+     "Ghana"
+    ],
+    "answer": 1
+   },
+   "short": "Maurice",
+   "big": "B. MAURICE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Maurice !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Guinée",
+     "Mali",
+     "Mauritanie",
+     "Algérie"
+    ],
+    "answer": 2
+   },
+   "short": "Mauritanie",
+   "big": "C. MAURITANIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Mauritanie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

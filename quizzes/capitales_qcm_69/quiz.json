@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇦",
+    "prompt": "Quelle est la capitale du Maroc ?",
+    "options": [
+     "Pretoria",
+     "Le Caire",
+     "Rabat",
+     "N'Djaména"
+    ],
+    "answer": 2
+   },
+   "short": "Rabat",
+   "big": "C. RABAT",
+   "voice_q": "Quelle est la capitale du Maroc ?",
+   "voice_r": "C'est Rabat, au Maroc !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇷",
+    "prompt": "Quelle est la capitale de la Grèce ?",
+    "options": [
+     "Oslo",
+     "Varsovie",
+     "Athènes",
+     "Vilnius"
+    ],
+    "answer": 2
+   },
+   "short": "Athènes",
+   "big": "C. ATHÈNES",
+   "voice_q": "Quelle est la capitale de la Grèce ?",
+   "voice_r": "C'est Athènes, en Grèce !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇭",
+    "prompt": "Quelle est la capitale de la Thaïlande ?",
+    "options": [
+     "Bangkok",
+     "Jakarta",
+     "Ankara",
+     "Dacca"
+    ],
+    "answer": 0
+   },
+   "short": "Bangkok",
+   "big": "A. BANGKOK",
+   "voice_q": "Quelle est la capitale de la Thaïlande ?",
+   "voice_r": "C'est Bangkok, en Thaïlande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "Quelle est la capitale de l'Afrique du Sud ?",
+    "options": [
+     "Tripoli",
+     "Pretoria",
+     "Dodoma",
+     "Khartoum"
+    ],
+    "answer": 1
+   },
+   "short": "Pretoria",
+   "big": "B. PRETORIA",
+   "voice_q": "Quelle est la capitale de l'Afrique du Sud ?",
+   "voice_r": "C'est Pretoria, en Afrique du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "Quelle est la capitale de la Suède ?",
+    "options": [
+     "Madrid",
+     "Minsk",
+     "Stockholm",
+     "Dublin"
+    ],
+    "answer": 2
+   },
+   "short": "Stockholm",
+   "big": "C. STOCKHOLM",
+   "voice_q": "Quelle est la capitale de la Suède ?",
+   "voice_r": "C'est Stockholm, en Suède !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇸",
+    "prompt": "Quelle est la capitale de l'Islande ?",
+    "options": [
+     "Minsk",
+     "Prague",
+     "Reykjavik",
+     "Helsinki"
+    ],
+    "answer": 2
+   },
+   "short": "Reykjavik",
+   "big": "C. REYKJAVIK",
+   "voice_q": "Quelle est la capitale de l'Islande ?",
+   "voice_r": "C'est Reykjavik, en Islande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇬",
+    "prompt": "Quelle est la capitale du Nigeria ?",
+    "options": [
+     "Addis-Abeba",
+     "Kinshasa",
+     "Abuja",
+     "Dodoma"
+    ],
+    "answer": 2
+   },
+   "short": "Abuja",
+   "big": "C. ABUJA",
+   "voice_q": "Quelle est la capitale du Nigeria ?",
+   "voice_r": "C'est Abuja, au Nigeria !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇬",
+    "prompt": "Quelle est la capitale du Togo ?",
+    "options": [
+     "Nairobi",
+     "Tripoli",
+     "Libreville",
+     "Lomé"
+    ],
+    "answer": 3
+   },
+   "short": "Lomé",
+   "big": "D. LOMÉ",
+   "voice_q": "Quelle est la capitale du Togo ?",
+   "voice_r": "C'est Lomé, au Togo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇻",
+    "prompt": "Quelle est la capitale de la Lettonie ?",
+    "options": [
+     "Riga",
+     "Varsovie",
+     "Berlin",
+     "Minsk"
+    ],
+    "answer": 0
+   },
+   "short": "Riga",
+   "big": "A. RIGA",
+   "voice_q": "Quelle est la capitale de la Lettonie ?",
+   "voice_r": "C'est Riga, en Lettonie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇯",
+    "prompt": "Quelle est la capitale du Bénin ?",
+    "options": [
+     "Abuja",
+     "Porto-Novo",
+     "Niamey",
+     "Kampala"
+    ],
+    "answer": 1
+   },
+   "short": "Porto-Novo",
+   "big": "B. PORTO-NOVO",
+   "voice_q": "Quelle est la capitale du Bénin ?",
+   "voice_r": "C'est Porto-Novo, au Bénin !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

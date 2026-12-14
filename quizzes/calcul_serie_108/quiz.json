@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "10 CALCULS :\nSANS CALCULATRICE !",
+ "accroche_voice": "Dix calculs, sans calculatrice !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "15 + 16 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "15 + 16 = 31"
+   },
+   "short": "31",
+   "big": "31",
+   "voice_q": "Quinze plus seize ?",
+   "voice_r": "Trente et un !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "30 − 14 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "30 − 14 = 16"
+   },
+   "short": "16",
+   "big": "16",
+   "voice_q": "Trente moins quatorze ?",
+   "voice_r": "Seize !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "2 × 9 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "2 × 9 = 18"
+   },
+   "short": "18",
+   "big": "18",
+   "voice_q": "Deux fois neuf ?",
+   "voice_r": "Dix-huit !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "84 ÷ 7 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "84 ÷ 7 = 12"
+   },
+   "short": "12",
+   "big": "12",
+   "voice_q": "Quatre-vingt-quatre divisé par sept ?",
+   "voice_r": "Douze !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "4 + 5 × 2 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "4 + 5 × 2 = 14"
+   },
+   "short": "14",
+   "big": "14",
+   "voice_q": "Attention ! quatre plus cinq fois deux ?",
+   "voice_r": "Quatorze !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "30 + 37 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "30 + 37 = 67"
+   },
+   "short": "67",
+   "big": "67",
+   "voice_q": "Trente plus trente-sept ?",
+   "voice_r": "Soixante-sept !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "50 % de 240 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "50 % de 240 = 120"
+   },
+   "short": "120",
+   "big": "120",
+   "voice_q": "Cinquante pour cent de deux cent quarante ?",
+   "voice_r": "Cent vingt !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "14² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "14² = 196"
+   },
+   "short": "196",
+   "big": "196",
+   "voice_q": "Quatorze au carré ?",
+   "voice_r": "Cent quatre-vingt-seize !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(4 + 19) × 3 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(4 + 19) × 3 = 69"
+   },
+   "short": "69",
+   "big": "69",
+   "voice_q": "Quatre plus dix-neuf, le tout fois trois ?",
+   "voice_r": "Soixante-neuf !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "30 × 19 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "30 × 19 = 570"
+   },
+   "short": "570",
+   "big": "570",
+   "voice_q": "Le dernier ! Trente fois dix-neuf ?",
+   "voice_r": "Cinq cent soixante-dix !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

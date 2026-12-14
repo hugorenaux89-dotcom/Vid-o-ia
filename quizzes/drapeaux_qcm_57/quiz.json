@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇹🇭",
+   "🇧🇾",
+   "🇸🇳",
+   "🇬🇷",
+   "🇺🇾"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Ukraine",
+     "Lituanie",
+     "Royaume-Uni",
+     "Pologne"
+    ],
+    "answer": 2
+   },
+   "short": "Royaume-Uni",
+   "big": "C. ROYAUME-UNI",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Royaume-Uni !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Kazakhstan",
+     "Ouzbékistan",
+     "Jordanie",
+     "Inde"
+    ],
+    "answer": 3
+   },
+   "short": "Inde",
+   "big": "D. INDE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Inde !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Suisse",
+     "Autriche",
+     "Russie",
+     "Irlande"
+    ],
+    "answer": 0
+   },
+   "short": "Suisse",
+   "big": "A. SUISSE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Suisse !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Pays-Bas",
+     "Bulgarie",
+     "Hongrie",
+     "Moldavie"
+    ],
+    "answer": 0
+   },
+   "short": "Pays-Bas",
+   "big": "A. PAYS-BAS",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Les Pays-Bas !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Espagne",
+     "Croatie",
+     "Autriche",
+     "Bosnie-Herzégovine"
+    ],
+    "answer": 2
+   },
+   "short": "Autriche",
+   "big": "C. AUTRICHE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Autriche !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Népal",
+     "Israël",
+     "Thaïlande",
+     "Iran"
+    ],
+    "answer": 1
+   },
+   "short": "Israël",
+   "big": "B. ISRAËL",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Israël !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇶🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Chine",
+     "Japon",
+     "Jordanie",
+     "Qatar"
+    ],
+    "answer": 3
+   },
+   "short": "Qatar",
+   "big": "D. QATAR",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Qatar !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇯",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Nouvelle-Zélande",
+     "Australie",
+     "Fidji",
+     "Papouasie-Nouvelle-Guinée"
+    ],
+    "answer": 2
+   },
+   "short": "Fidji",
+   "big": "C. FIDJI",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Les Fidji !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Canada",
+     "République dominicaine",
+     "Jamaïque",
+     "États-Unis"
+    ],
+    "answer": 1
+   },
+   "short": "République",
+   "big": "B. RÉPUBLIQUE DOMINICAINE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La République dominicaine !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Maroc",
+     "Gabon",
+     "Algérie",
+     "Afrique du Sud"
+    ],
+    "answer": 1
+   },
+   "short": "Gabon",
+   "big": "B. GABON",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Gabon !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

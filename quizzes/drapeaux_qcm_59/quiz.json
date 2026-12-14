@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇧🇦",
+   "🇬🇷",
+   "🇵🇾",
+   "🇧🇹",
+   "🇹🇩"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Portugal",
+     "Bosnie-Herzégovine",
+     "Macédoine du Nord",
+     "Allemagne"
+    ],
+    "answer": 0
+   },
+   "short": "Portugal",
+   "big": "A. PORTUGAL",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Portugal !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Finlande",
+     "Royaume-Uni",
+     "Bosnie-Herzégovine",
+     "Chypre"
+    ],
+    "answer": 1
+   },
+   "short": "Royaume-Uni",
+   "big": "B. ROYAUME-UNI",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Royaume-Uni !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Égypte",
+     "RD Congo",
+     "Sénégal",
+     "Bénin"
+    ],
+    "answer": 2
+   },
+   "short": "Sénégal",
+   "big": "C. SÉNÉGAL",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Sénégal !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Nigeria",
+     "Guinée",
+     "Afrique du Sud",
+     "Libye"
+    ],
+    "answer": 2
+   },
+   "short": "Afrique du Sud",
+   "big": "C. AFRIQUE DU SUD",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Afrique du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Vietnam",
+     "Irak",
+     "Laos",
+     "Ouzbékistan"
+    ],
+    "answer": 0
+   },
+   "short": "Vietnam",
+   "big": "A. VIETNAM",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Vietnam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇶",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Indonésie",
+     "Irak",
+     "Bangladesh",
+     "Israël"
+    ],
+    "answer": 1
+   },
+   "short": "Irak",
+   "big": "B. IRAK",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Irak !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "États-Unis",
+     "Cuba",
+     "Pérou",
+     "Colombie"
+    ],
+    "answer": 2
+   },
+   "short": "Pérou",
+   "big": "C. PÉROU",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Pérou !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bosnie-Herzégovine",
+     "Irlande",
+     "Slovénie",
+     "Chypre"
+    ],
+    "answer": 0
+   },
+   "short": "Bosnie-Herzégo",
+   "big": "A. BOSNIE-HERZÉGOVINE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Bosnie-Herzégovine !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Turquie",
+     "Bangladesh",
+     "Cambodge",
+     "Ouzbékistan"
+    ],
+    "answer": 2
+   },
+   "short": "Cambodge",
+   "big": "C. CAMBODGE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Cambodge !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇬",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Nouvelle-Zélande",
+     "Fidji",
+     "Australie",
+     "Papouasie-Nouvelle-Guinée"
+    ],
+    "answer": 3
+   },
+   "short": "Papouasie-Nouv",
+   "big": "D. PAPOUASIE-NOUVELLE-GUINÉE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Papouasie-Nouvelle-Guinée !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇵",
+    "prompt": "Quelle est la capitale du Japon ?",
+    "options": [
+     "Oulan-Bator",
+     "Pékin",
+     "Kuala Lumpur",
+     "Tokyo"
+    ],
+    "answer": 3
+   },
+   "short": "Tokyo",
+   "big": "D. TOKYO",
+   "voice_q": "Quelle est la capitale du Japon ?",
+   "voice_r": "C'est Tokyo, au Japon !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇿",
+    "prompt": "Quelle est la capitale de l'Algérie ?",
+    "options": [
+     "Alger",
+     "Antananarivo",
+     "Luanda",
+     "Port-Louis"
+    ],
+    "answer": 0
+   },
+   "short": "Alger",
+   "big": "A. ALGER",
+   "voice_q": "Quelle est la capitale de l'Algérie ?",
+   "voice_r": "C'est Alger, en Algérie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇰",
+    "prompt": "Quelle est la capitale du Danemark ?",
+    "options": [
+     "Copenhague",
+     "Skopje",
+     "Vienne",
+     "Berne"
+    ],
+    "answer": 0
+   },
+   "short": "Copenhague",
+   "big": "A. COPENHAGUE",
+   "voice_q": "Quelle est la capitale du Danemark ?",
+   "voice_r": "C'est Copenhague, au Danemark !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "Quelle est la capitale de la Suisse ?",
+    "options": [
+     "Riga",
+     "Budapest",
+     "Berne",
+     "La Valette"
+    ],
+    "answer": 2
+   },
+   "short": "Berne",
+   "big": "C. BERNE",
+   "voice_q": "Quelle est la capitale de la Suisse ?",
+   "voice_r": "C'est Berne, en Suisse !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "Quelle est la capitale de la Pologne ?",
+    "options": [
+     "Copenhague",
+     "Skopje",
+     "Varsovie",
+     "Madrid"
+    ],
+    "answer": 2
+   },
+   "short": "Varsovie",
+   "big": "C. VARSOVIE",
+   "voice_q": "Quelle est la capitale de la Pologne ?",
+   "voice_r": "C'est Varsovie, en Pologne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇬",
+    "prompt": "Quelle est la capitale de Singapour ?",
+    "options": [
+     "Riyad",
+     "Singapour",
+     "Vientiane",
+     "Tachkent"
+    ],
+    "answer": 1
+   },
+   "short": "Singapour",
+   "big": "B. SINGAPOUR",
+   "voice_q": "Quelle est la capitale de Singapour ?",
+   "voice_r": "C'est Singapour !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇹",
+    "prompt": "Quelle est la capitale de l'Éthiopie ?",
+    "options": [
+     "Alger",
+     "Kampala",
+     "Nairobi",
+     "Addis-Abeba"
+    ],
+    "answer": 3
+   },
+   "short": "Addis-Abeba",
+   "big": "D. ADDIS-ABEBA",
+   "voice_q": "Quelle est la capitale de l'Éthiopie ?",
+   "voice_r": "C'est Addis-Abeba, en Éthiopie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇪",
+    "prompt": "Quelle est la capitale du Niger ?",
+    "options": [
+     "Dakar",
+     "Bamako",
+     "Niamey",
+     "Le Caire"
+    ],
+    "answer": 2
+   },
+   "short": "Niamey",
+   "big": "C. NIAMEY",
+   "voice_q": "Quelle est la capitale du Niger ?",
+   "voice_r": "C'est Niamey, au Niger !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇾",
+    "prompt": "Quelle est la capitale du Paraguay ?",
+    "options": [
+     "Ottawa",
+     "Bogota",
+     "Washington",
+     "Asuncion"
+    ],
+    "answer": 3
+   },
+   "short": "Asuncion",
+   "big": "D. ASUNCION",
+   "voice_q": "Quelle est la capitale du Paraguay ?",
+   "voice_r": "C'est Asuncion, au Paraguay !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇱",
+    "prompt": "Quelle est la capitale de l'Albanie ?",
+    "options": [
+     "Bucarest",
+     "Berne",
+     "Tirana",
+     "Sofia"
+    ],
+    "answer": 2
+   },
+   "short": "Tirana",
+   "big": "C. TIRANA",
+   "voice_q": "Quelle est la capitale de l'Albanie ?",
+   "voice_r": "C'est Tirana, en Albanie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

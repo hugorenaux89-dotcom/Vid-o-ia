@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "Quelle est la capitale des États-Unis ?",
+    "options": [
+     "Bogota",
+     "Washington",
+     "Santiago",
+     "La Havane"
+    ],
+    "answer": 1
+   },
+   "short": "Washington",
+   "big": "B. WASHINGTON",
+   "voice_q": "Quelle est la capitale des États-Unis ?",
+   "voice_r": "C'est Washington, aux États-Unis !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇦",
+    "prompt": "Quelle est la capitale du Maroc ?",
+    "options": [
+     "Nouakchott",
+     "Conakry",
+     "Rabat",
+     "Dakar"
+    ],
+    "answer": 2
+   },
+   "short": "Rabat",
+   "big": "C. RABAT",
+   "voice_q": "Quelle est la capitale du Maroc ?",
+   "voice_r": "C'est Rabat, au Maroc !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇭",
+    "prompt": "Quelle est la capitale de la Thaïlande ?",
+    "options": [
+     "Bagdad",
+     "Dacca",
+     "Bangkok",
+     "Oulan-Bator"
+    ],
+    "answer": 2
+   },
+   "short": "Bangkok",
+   "big": "C. BANGKOK",
+   "voice_q": "Quelle est la capitale de la Thaïlande ?",
+   "voice_r": "C'est Bangkok, en Thaïlande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇹",
+    "prompt": "Quelle est la capitale de l'Autriche ?",
+    "options": [
+     "Vienne",
+     "Monaco",
+     "Bucarest",
+     "Paris"
+    ],
+    "answer": 0
+   },
+   "short": "Vienne",
+   "big": "A. VIENNE",
+   "voice_q": "Quelle est la capitale de l'Autriche ?",
+   "voice_r": "C'est Vienne, en Autriche !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "Quelle est la capitale de l'Afrique du Sud ?",
+    "options": [
+     "Kampala",
+     "Yaoundé",
+     "Pretoria",
+     "Abuja"
+    ],
+    "answer": 2
+   },
+   "short": "Pretoria",
+   "big": "C. PRETORIA",
+   "voice_q": "Quelle est la capitale de l'Afrique du Sud ?",
+   "voice_r": "C'est Pretoria, en Afrique du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇦",
+    "prompt": "Quelle est la capitale du Panama ?",
+    "options": [
+     "La Havane",
+     "Panama",
+     "Bogota",
+     "Washington"
+    ],
+    "answer": 1
+   },
+   "short": "Panama",
+   "big": "B. PANAMA",
+   "voice_q": "Quelle est la capitale du Panama ?",
+   "voice_r": "C'est Panama !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇪",
+    "prompt": "Quelle est la capitale du Pérou ?",
+    "options": [
+     "Mexico",
+     "Santiago",
+     "Bogota",
+     "Lima"
+    ],
+    "answer": 3
+   },
+   "short": "Lima",
+   "big": "D. LIMA",
+   "voice_q": "Quelle est la capitale du Pérou ?",
+   "voice_r": "C'est Lima, au Pérou !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇷",
+    "prompt": "Quelle est la capitale de la Mauritanie ?",
+    "options": [
+     "Tripoli",
+     "Nouakchott",
+     "Khartoum",
+     "Antananarivo"
+    ],
+    "answer": 1
+   },
+   "short": "Nouakchott",
+   "big": "B. NOUAKCHOTT",
+   "voice_q": "Quelle est la capitale de la Mauritanie ?",
+   "voice_r": "C'est Nouakchott, en Mauritanie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇿",
+    "prompt": "Quelle est la capitale de la Tanzanie ?",
+    "options": [
+     "N'Djaména",
+     "Dodoma",
+     "Pretoria",
+     "Kigali"
+    ],
+    "answer": 1
+   },
+   "short": "Dodoma",
+   "big": "B. DODOMA",
+   "voice_q": "Quelle est la capitale de la Tanzanie ?",
+   "voice_r": "C'est Dodoma, en Tanzanie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇿",
+    "prompt": "Quelle est la capitale de l'Ouzbékistan ?",
+    "options": [
+     "Manille",
+     "Tachkent",
+     "Amman",
+     "Bagdad"
+    ],
+    "answer": 1
+   },
+   "short": "Tachkent",
+   "big": "B. TACHKENT",
+   "voice_q": "Quelle est la capitale de l'Ouzbékistan ?",
+   "voice_r": "C'est Tachkent, en Ouzbékistan !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

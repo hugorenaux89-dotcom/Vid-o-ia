@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇬",
+    "prompt": "Quelle est la capitale de l'Égypte ?",
+    "options": [
+     "Kampala",
+     "Kigali",
+     "Lomé",
+     "Le Caire"
+    ],
+    "answer": 3
+   },
+   "short": "Le Caire",
+   "big": "D. LE CAIRE",
+   "voice_q": "Quelle est la capitale de l'Égypte ?",
+   "voice_r": "C'est Le Caire, en Égypte !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇺",
+    "prompt": "Quelle est la capitale de l'Australie ?",
+    "options": [
+     "Wellington",
+     "Suva",
+     "Port Moresby",
+     "Canberra"
+    ],
+    "answer": 3
+   },
+   "short": "Canberra",
+   "big": "D. CANBERRA",
+   "voice_q": "Quelle est la capitale de l'Australie ?",
+   "voice_r": "C'est Canberra, en Australie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇭",
+    "prompt": "Quelle est la capitale de la Thaïlande ?",
+    "options": [
+     "Jakarta",
+     "Beyrouth",
+     "Bangkok",
+     "Bagdad"
+    ],
+    "answer": 2
+   },
+   "short": "Bangkok",
+   "big": "C. BANGKOK",
+   "voice_q": "Quelle est la capitale de la Thaïlande ?",
+   "voice_r": "C'est Bangkok, en Thaïlande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "Quelle est la capitale de la Suède ?",
+    "options": [
+     "Madrid",
+     "Stockholm",
+     "Belgrade",
+     "Prague"
+    ],
+    "answer": 1
+   },
+   "short": "Stockholm",
+   "big": "B. STOCKHOLM",
+   "voice_q": "Quelle est la capitale de la Suède ?",
+   "voice_r": "C'est Stockholm, en Suède !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "Quelle est la capitale de la Nouvelle-Zélande ?",
+    "options": [
+     "Wellington",
+     "Suva",
+     "Port Moresby",
+     "Canberra"
+    ],
+    "answer": 0
+   },
+   "short": "Wellington",
+   "big": "A. WELLINGTON",
+   "voice_q": "Quelle est la capitale de la Nouvelle-Zélande ?",
+   "voice_r": "C'est Wellington, en Nouvelle-Zélande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇪",
+    "prompt": "Quelle est la capitale du Venezuela ?",
+    "options": [
+     "Mexico",
+     "Port-au-Prince",
+     "Caracas",
+     "Guatemala"
+    ],
+    "answer": 2
+   },
+   "short": "Caracas",
+   "big": "C. CARACAS",
+   "voice_q": "Quelle est la capitale du Venezuela ?",
+   "voice_r": "C'est Caracas, au Venezuela !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇪",
+    "prompt": "Quelle est la capitale des Émirats arabes unis ?",
+    "options": [
+     "Riyad",
+     "Dacca",
+     "Beyrouth",
+     "Abou Dabi"
+    ],
+    "answer": 3
+   },
+   "short": "Abou Dabi",
+   "big": "D. ABOU DABI",
+   "voice_q": "Quelle est la capitale des Émirats arabes unis ?",
+   "voice_r": "C'est Abou Dabi, aux Émirats arabes unis !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇴",
+    "prompt": "Quelle est la capitale de l'Angola ?",
+    "options": [
+     "Luanda",
+     "Kampala",
+     "Nouakchott",
+     "Kigali"
+    ],
+    "answer": 0
+   },
+   "short": "Luanda",
+   "big": "A. LUANDA",
+   "voice_q": "Quelle est la capitale de l'Angola ?",
+   "voice_r": "C'est Luanda, en Angola !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇬",
+    "prompt": "Quelle est la capitale du Togo ?",
+    "options": [
+     "Addis-Abeba",
+     "Kampala",
+     "Lomé",
+     "Kinshasa"
+    ],
+    "answer": 2
+   },
+   "short": "Lomé",
+   "big": "C. LOMÉ",
+   "voice_q": "Quelle est la capitale du Togo ?",
+   "voice_r": "C'est Lomé, au Togo !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇹",
+    "prompt": "Quelle est la capitale de Malte ?",
+    "options": [
+     "La Valette",
+     "Prague",
+     "Londres",
+     "Nicosie"
+    ],
+    "answer": 0
+   },
+   "short": "La Valette",
+   "big": "A. LA VALETTE",
+   "voice_q": "Quelle est la capitale de Malte ?",
+   "voice_r": "C'est La Valette, à Malte !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

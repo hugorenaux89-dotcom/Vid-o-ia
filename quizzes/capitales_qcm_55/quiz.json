@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "Quelle est la capitale de la Belgique ?",
+    "options": [
+     "Amsterdam",
+     "Rome",
+     "Budapest",
+     "Bruxelles"
+    ],
+    "answer": 3
+   },
+   "short": "Bruxelles",
+   "big": "D. BRUXELLES",
+   "voice_q": "Quelle est la capitale de la Belgique ?",
+   "voice_r": "C'est Bruxelles, en Belgique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇽",
+    "prompt": "Quelle est la capitale du Mexique ?",
+    "options": [
+     "Panama",
+     "Mexico",
+     "Lima",
+     "Port-au-Prince"
+    ],
+    "answer": 1
+   },
+   "short": "Mexico",
+   "big": "B. MEXICO",
+   "voice_q": "Quelle est la capitale du Mexique ?",
+   "voice_r": "C'est Mexico, au Mexique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "Quelle est la capitale de la Turquie ?",
+    "options": [
+     "Manille",
+     "Tachkent",
+     "Ankara",
+     "Dacca"
+    ],
+    "answer": 2
+   },
+   "short": "Ankara",
+   "big": "C. ANKARA",
+   "voice_q": "Quelle est la capitale de la Turquie ?",
+   "voice_r": "C'est Ankara, en Turquie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "Quelle est la capitale de la Finlande ?",
+    "options": [
+     "Madrid",
+     "Athènes",
+     "Bratislava",
+     "Helsinki"
+    ],
+    "answer": 3
+   },
+   "short": "Helsinki",
+   "big": "D. HELSINKI",
+   "voice_q": "Quelle est la capitale de la Finlande ?",
+   "voice_r": "C'est Helsinki, en Finlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇳",
+    "prompt": "Quelle est la capitale du Sénégal ?",
+    "options": [
+     "Khartoum",
+     "Dakar",
+     "Porto-Novo",
+     "Bamako"
+    ],
+    "answer": 1
+   },
+   "short": "Dakar",
+   "big": "B. DAKAR",
+   "voice_q": "Quelle est la capitale du Sénégal ?",
+   "voice_r": "C'est Dakar, au Sénégal !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇫",
+    "prompt": "Quelle est la capitale du Burkina Faso ?",
+    "options": [
+     "Bamako",
+     "Ouagadougou",
+     "Abuja",
+     "Dodoma"
+    ],
+    "answer": 1
+   },
+   "short": "Ouagadougou",
+   "big": "B. OUAGADOUGOU",
+   "voice_q": "Quelle est la capitale du Burkina Faso ?",
+   "voice_r": "C'est Ouagadougou, au Burkina Faso !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇬",
+    "prompt": "Quelle est la capitale de Madagascar ?",
+    "options": [
+     "Antananarivo",
+     "Alger",
+     "Pretoria",
+     "Kampala"
+    ],
+    "answer": 0
+   },
+   "short": "Antananarivo",
+   "big": "A. ANTANANARIVO",
+   "voice_q": "Quelle est la capitale de Madagascar ?",
+   "voice_r": "C'est Antananarivo, à Madagascar !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇺",
+    "prompt": "Quelle est la capitale de Maurice ?",
+    "options": [
+     "Conakry",
+     "Nairobi",
+     "Rabat",
+     "Port-Louis"
+    ],
+    "answer": 3
+   },
+   "short": "Port-Louis",
+   "big": "D. PORT-LOUIS",
+   "voice_q": "Quelle est la capitale de Maurice ?",
+   "voice_r": "C'est Port-Louis, à l'île Maurice !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇦",
+    "prompt": "Quelle est la capitale du Laos ?",
+    "options": [
+     "Kaboul",
+     "Vientiane",
+     "Amman",
+     "Riyad"
+    ],
+    "answer": 1
+   },
+   "short": "Vientiane",
+   "big": "B. VIENTIANE",
+   "voice_q": "Quelle est la capitale du Laos ?",
+   "voice_r": "C'est Vientiane, au Laos !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇴",
+    "prompt": "Quelle est la capitale de la Bolivie ?",
+    "options": [
+     "Kingston",
+     "Panama",
+     "Sucre",
+     "Mexico"
+    ],
+    "answer": 2
+   },
+   "short": "Sucre",
+   "big": "C. SUCRE",
+   "voice_q": "Quelle est la capitale de la Bolivie ?",
+   "voice_r": "C'est Sucre, en Bolivie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

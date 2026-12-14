@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "Quelle est la capitale de la Chine ?",
+    "options": [
+     "Séoul",
+     "Oulan-Bator",
+     "Pékin",
+     "Tokyo"
+    ],
+    "answer": 2
+   },
+   "short": "Pékin",
+   "big": "C. PÉKIN",
+   "voice_q": "Quelle est la capitale de la Chine ?",
+   "voice_r": "C'est Pékin, en Chine !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "Quelle est la capitale de la Belgique ?",
+    "options": [
+     "Skopje",
+     "Tirana",
+     "Bucarest",
+     "Bruxelles"
+    ],
+    "answer": 3
+   },
+   "short": "Bruxelles",
+   "big": "D. BRUXELLES",
+   "voice_q": "Quelle est la capitale de la Belgique ?",
+   "voice_r": "C'est Bruxelles, en Belgique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "Quelle est la capitale de la Côte d'Ivoire ?",
+    "options": [
+     "Antananarivo",
+     "Kampala",
+     "Khartoum",
+     "Yamoussoukro"
+    ],
+    "answer": 3
+   },
+   "short": "Yamoussoukro",
+   "big": "D. YAMOUSSOUKRO",
+   "voice_q": "Quelle est la capitale de la Côte d'Ivoire ?",
+   "voice_r": "C'est Yamoussoukro, en Côte d'Ivoire !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "Quelle est la capitale de l'Ukraine ?",
+    "options": [
+     "Reykjavik",
+     "Skopje",
+     "Dublin",
+     "Kiev"
+    ],
+    "answer": 3
+   },
+   "short": "Kiev",
+   "big": "D. KIEV",
+   "voice_q": "Quelle est la capitale de l'Ukraine ?",
+   "voice_r": "C'est Kiev, en Ukraine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇹",
+    "prompt": "Quelle est la capitale de l'Autriche ?",
+    "options": [
+     "Moscou",
+     "Vienne",
+     "Londres",
+     "Berne"
+    ],
+    "answer": 1
+   },
+   "short": "Vienne",
+   "big": "B. VIENNE",
+   "voice_q": "Quelle est la capitale de l'Autriche ?",
+   "voice_r": "C'est Vienne, en Autriche !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇧",
+    "prompt": "Quelle est la capitale du Liban ?",
+    "options": [
+     "Tachkent",
+     "Katmandou",
+     "Singapour",
+     "Beyrouth"
+    ],
+    "answer": 3
+   },
+   "short": "Beyrouth",
+   "big": "D. BEYROUTH",
+   "voice_q": "Quelle est la capitale du Liban ?",
+   "voice_r": "C'est Beyrouth, au Liban !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇦",
+    "prompt": "Quelle est la capitale du Panama ?",
+    "options": [
+     "San José",
+     "La Havane",
+     "Panama",
+     "Mexico"
+    ],
+    "answer": 2
+   },
+   "short": "Panama",
+   "big": "C. PANAMA",
+   "voice_q": "Quelle est la capitale du Panama ?",
+   "voice_r": "C'est Panama !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇹",
+    "prompt": "Quelle est la capitale de Malte ?",
+    "options": [
+     "Oslo",
+     "Bucarest",
+     "Bratislava",
+     "La Valette"
+    ],
+    "answer": 3
+   },
+   "short": "La Valette",
+   "big": "D. LA VALETTE",
+   "voice_q": "Quelle est la capitale de Malte ?",
+   "voice_r": "C'est La Valette, à Malte !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇨",
+    "prompt": "Quelle est la capitale de l'Équateur ?",
+    "options": [
+     "Caracas",
+     "Kingston",
+     "Montevideo",
+     "Quito"
+    ],
+    "answer": 3
+   },
+   "short": "Quito",
+   "big": "D. QUITO",
+   "voice_q": "Quelle est la capitale de l'Équateur ?",
+   "voice_r": "C'est Quito, en Équateur !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇴",
+    "prompt": "Quelle est la capitale de la Jordanie ?",
+    "options": [
+     "Oulan-Bator",
+     "Amman",
+     "Bagdad",
+     "Riyad"
+    ],
+    "answer": 1
+   },
+   "short": "Amman",
+   "big": "B. AMMAN",
+   "voice_q": "Quelle est la capitale de la Jordanie ?",
+   "voice_r": "C'est Amman, en Jordanie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇺",
+    "prompt": "Quelle est la capitale de l'Australie ?",
+    "options": [
+     "Wellington",
+     "Canberra",
+     "Port Moresby",
+     "Suva"
+    ],
+    "answer": 1
+   },
+   "short": "Canberra",
+   "big": "B. CANBERRA",
+   "voice_q": "Quelle est la capitale de l'Australie ?",
+   "voice_r": "C'est Canberra, en Australie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇷",
+    "prompt": "Quelle est la capitale du Brésil ?",
+    "options": [
+     "Ottawa",
+     "Brasilia",
+     "San José",
+     "Lima"
+    ],
+    "answer": 1
+   },
+   "short": "Brasilia",
+   "big": "B. BRASILIA",
+   "voice_q": "Quelle est la capitale du Brésil ?",
+   "voice_r": "C'est Brasilia, au Brésil !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇰",
+    "prompt": "Quelle est la capitale du Danemark ?",
+    "options": [
+     "Athènes",
+     "Vienne",
+     "Copenhague",
+     "Bruxelles"
+    ],
+    "answer": 2
+   },
+   "short": "Copenhague",
+   "big": "C. COPENHAGUE",
+   "voice_q": "Quelle est la capitale du Danemark ?",
+   "voice_r": "C'est Copenhague, au Danemark !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇳",
+    "prompt": "Quelle est la capitale du Sénégal ?",
+    "options": [
+     "Tunis",
+     "Dakar",
+     "Kampala",
+     "Kigali"
+    ],
+    "answer": 1
+   },
+   "short": "Dakar",
+   "big": "B. DAKAR",
+   "voice_q": "Quelle est la capitale du Sénégal ?",
+   "voice_r": "C'est Dakar, au Sénégal !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "Quelle est la capitale de la Croatie ?",
+    "options": [
+     "Zagreb",
+     "Podgorica",
+     "Prague",
+     "Rome"
+    ],
+    "answer": 0
+   },
+   "short": "Zagreb",
+   "big": "A. ZAGREB",
+   "voice_q": "Quelle est la capitale de la Croatie ?",
+   "voice_r": "C'est Zagreb, en Croatie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇱",
+    "prompt": "Quelle est la capitale du Chili ?",
+    "options": [
+     "Panama",
+     "La Havane",
+     "Santiago",
+     "Sucre"
+    ],
+    "answer": 2
+   },
+   "short": "Santiago",
+   "big": "C. SANTIAGO",
+   "voice_q": "Quelle est la capitale du Chili ?",
+   "voice_r": "C'est Santiago, au Chili !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇩",
+    "prompt": "Quelle est la capitale de l'Indonésie ?",
+    "options": [
+     "New Delhi",
+     "Damas",
+     "Jakarta",
+     "Dacca"
+    ],
+    "answer": 2
+   },
+   "short": "Jakarta",
+   "big": "C. JAKARTA",
+   "voice_q": "Quelle est la capitale de l'Indonésie ?",
+   "voice_r": "C'est Jakarta, en Indonésie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇳",
+    "prompt": "Quelle est la capitale de la Mongolie ?",
+    "options": [
+     "Islamabad",
+     "Phnom Penh",
+     "Oulan-Bator",
+     "Bagdad"
+    ],
+    "answer": 2
+   },
+   "short": "Oulan-Bator",
+   "big": "C. OULAN-BATOR",
+   "voice_q": "Quelle est la capitale de la Mongolie ?",
+   "voice_r": "C'est Oulan-Bator, en Mongolie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇾",
+    "prompt": "Quelle est la capitale de Chypre ?",
+    "options": [
+     "Kiev",
+     "Nicosie",
+     "La Valette",
+     "Sarajevo"
+    ],
+    "answer": 1
+   },
+   "short": "Nicosie",
+   "big": "B. NICOSIE",
+   "voice_q": "Quelle est la capitale de Chypre ?",
+   "voice_r": "C'est Nicosie, à Chypre !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇱",
+    "prompt": "Quelle est la capitale de l'Albanie ?",
+    "options": [
+     "Monaco",
+     "Tirana",
+     "Dublin",
+     "Zagreb"
+    ],
+    "answer": 1
+   },
+   "short": "Tirana",
+   "big": "B. TIRANA",
+   "voice_q": "Quelle est la capitale de l'Albanie ?",
+   "voice_r": "C'est Tirana, en Albanie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

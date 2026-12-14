@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "Quelle est la capitale des États-Unis ?",
+    "options": [
+     "Caracas",
+     "Washington",
+     "La Havane",
+     "Buenos Aires"
+    ],
+    "answer": 1
+   },
+   "short": "Washington",
+   "big": "B. WASHINGTON",
+   "voice_q": "Quelle est la capitale des États-Unis ?",
+   "voice_r": "C'est Washington, aux États-Unis !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "Quelle est la capitale du Royaume-Uni ?",
+    "options": [
+     "Londres",
+     "Skopje",
+     "Copenhague",
+     "Bratislava"
+    ],
+    "answer": 0
+   },
+   "short": "Londres",
+   "big": "A. LONDRES",
+   "voice_q": "Quelle est la capitale du Royaume-Uni ?",
+   "voice_r": "C'est Londres, au Royaume-Uni !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇰",
+    "prompt": "Quelle est la capitale du Danemark ?",
+    "options": [
+     "Copenhague",
+     "Rome",
+     "Sofia",
+     "Podgorica"
+    ],
+    "answer": 0
+   },
+   "short": "Copenhague",
+   "big": "A. COPENHAGUE",
+   "voice_q": "Quelle est la capitale du Danemark ?",
+   "voice_r": "C'est Copenhague, au Danemark !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "Quelle est la capitale de la Nouvelle-Zélande ?",
+    "options": [
+     "Port Moresby",
+     "Canberra",
+     "Wellington",
+     "Suva"
+    ],
+    "answer": 2
+   },
+   "short": "Wellington",
+   "big": "C. WELLINGTON",
+   "voice_q": "Quelle est la capitale de la Nouvelle-Zélande ?",
+   "voice_r": "C'est Wellington, en Nouvelle-Zélande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇳",
+    "prompt": "Quelle est la capitale du Sénégal ?",
+    "options": [
+     "Abuja",
+     "N'Djaména",
+     "Dakar",
+     "Nairobi"
+    ],
+    "answer": 2
+   },
+   "short": "Dakar",
+   "big": "C. DAKAR",
+   "voice_q": "Quelle est la capitale du Sénégal ?",
+   "voice_r": "C'est Dakar, au Sénégal !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇭",
+    "prompt": "Quelle est la capitale des Philippines ?",
+    "options": [
+     "Séoul",
+     "Hanoï",
+     "Bangkok",
+     "Manille"
+    ],
+    "answer": 3
+   },
+   "short": "Manille",
+   "big": "D. MANILLE",
+   "voice_q": "Quelle est la capitale des Philippines ?",
+   "voice_r": "C'est Manille, aux Philippines !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇴",
+    "prompt": "Quelle est la capitale de la Roumanie ?",
+    "options": [
+     "Londres",
+     "Bratislava",
+     "Bucarest",
+     "Helsinki"
+    ],
+    "answer": 2
+   },
+   "short": "Bucarest",
+   "big": "C. BUCAREST",
+   "voice_q": "Quelle est la capitale de la Roumanie ?",
+   "voice_r": "C'est Bucarest, en Roumanie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇷",
+    "prompt": "Quelle est la capitale de la Mauritanie ?",
+    "options": [
+     "Pretoria",
+     "Tunis",
+     "Nouakchott",
+     "Dakar"
+    ],
+    "answer": 2
+   },
+   "short": "Nouakchott",
+   "big": "C. NOUAKCHOTT",
+   "voice_q": "Quelle est la capitale de la Mauritanie ?",
+   "voice_r": "C'est Nouakchott, en Mauritanie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇴",
+    "prompt": "Quelle est la capitale de la Bolivie ?",
+    "options": [
+     "Panama",
+     "Sucre",
+     "Santiago",
+     "Brasilia"
+    ],
+    "answer": 1
+   },
+   "short": "Sucre",
+   "big": "B. SUCRE",
+   "voice_q": "Quelle est la capitale de la Bolivie ?",
+   "voice_r": "C'est Sucre, en Bolivie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇩",
+    "prompt": "Quelle est la capitale du Bangladesh ?",
+    "options": [
+     "Katmandou",
+     "Dacca",
+     "Bagdad",
+     "Ankara"
+    ],
+    "answer": 1
+   },
+   "short": "Dacca",
+   "big": "B. DACCA",
+   "voice_q": "Quelle est la capitale du Bangladesh ?",
+   "voice_r": "C'est Dacca, au Bangladesh !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

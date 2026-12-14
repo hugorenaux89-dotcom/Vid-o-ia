@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "Quelle est la capitale de l'Italie ?",
+    "options": [
+     "Lisbonne",
+     "Rome",
+     "Chisinau",
+     "Londres"
+    ],
+    "answer": 1
+   },
+   "short": "Rome",
+   "big": "B. ROME",
+   "voice_q": "Quelle est la capitale de l'Italie ?",
+   "voice_r": "C'est Rome, en Italie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇷",
+    "prompt": "Quelle est la capitale de la Grèce ?",
+    "options": [
+     "Madrid",
+     "Athènes",
+     "Bratislava",
+     "Nicosie"
+    ],
+    "answer": 1
+   },
+   "short": "Athènes",
+   "big": "B. ATHÈNES",
+   "voice_q": "Quelle est la capitale de la Grèce ?",
+   "voice_r": "C'est Athènes, en Grèce !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "Quelle est la capitale de l'Afrique du Sud ?",
+    "options": [
+     "Yaoundé",
+     "Abuja",
+     "Pretoria",
+     "Tripoli"
+    ],
+    "answer": 2
+   },
+   "short": "Pretoria",
+   "big": "C. PRETORIA",
+   "voice_q": "Quelle est la capitale de l'Afrique du Sud ?",
+   "voice_r": "C'est Pretoria, en Afrique du Sud !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "Quelle est la capitale de la Jamaïque ?",
+    "options": [
+     "Buenos Aires",
+     "Brasilia",
+     "San José",
+     "Kingston"
+    ],
+    "answer": 3
+   },
+   "short": "Kingston",
+   "big": "D. KINGSTON",
+   "voice_q": "Quelle est la capitale de la Jamaïque ?",
+   "voice_r": "C'est Kingston, en Jamaïque !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "Quelle est la capitale de l'Argentine ?",
+    "options": [
+     "Buenos Aires",
+     "Montevideo",
+     "Guatemala",
+     "Kingston"
+    ],
+    "answer": 0
+   },
+   "short": "Buenos Aires",
+   "big": "A. BUENOS AIRES",
+   "voice_q": "Quelle est la capitale de l'Argentine ?",
+   "voice_r": "C'est Buenos Aires, en Argentine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇺",
+    "prompt": "Quelle est la capitale du Luxembourg ?",
+    "options": [
+     "Paris",
+     "Luxembourg",
+     "Bratislava",
+     "Ljubljana"
+    ],
+    "answer": 1
+   },
+   "short": "Luxembourg",
+   "big": "B. LUXEMBOURG",
+   "voice_q": "Quelle est la capitale du Luxembourg ?",
+   "voice_r": "C'est Luxembourg !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇦",
+    "prompt": "Quelle est la capitale de l'Arabie saoudite ?",
+    "options": [
+     "Phnom Penh",
+     "Jakarta",
+     "Riyad",
+     "Hanoï"
+    ],
+    "answer": 2
+   },
+   "short": "Riyad",
+   "big": "C. RIYAD",
+   "voice_q": "Quelle est la capitale de l'Arabie saoudite ?",
+   "voice_r": "C'est Riyad, en Arabie saoudite !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇫",
+    "prompt": "Quelle est la capitale de l'Afghanistan ?",
+    "options": [
+     "Riyad",
+     "Dacca",
+     "Oulan-Bator",
+     "Kaboul"
+    ],
+    "answer": 3
+   },
+   "short": "Kaboul",
+   "big": "D. KABOUL",
+   "voice_q": "Quelle est la capitale de l'Afghanistan ?",
+   "voice_r": "C'est Kaboul, en Afghanistan !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇪",
+    "prompt": "Quelle est la capitale du Monténégro ?",
+    "options": [
+     "Bratislava",
+     "Kiev",
+     "Berlin",
+     "Podgorica"
+    ],
+    "answer": 3
+   },
+   "short": "Podgorica",
+   "big": "D. PODGORICA",
+   "voice_q": "Quelle est la capitale du Monténégro ?",
+   "voice_r": "C'est Podgorica, au Monténégro !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇹",
+    "prompt": "Quelle est la capitale du Guatemala ?",
+    "options": [
+     "Asuncion",
+     "Santiago",
+     "Guatemala",
+     "Washington"
+    ],
+    "answer": 2
+   },
+   "short": "Guatemala",
+   "big": "C. GUATEMALA",
+   "voice_q": "Quelle est la capitale du Guatemala ?",
+   "voice_r": "C'est Guatemala !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

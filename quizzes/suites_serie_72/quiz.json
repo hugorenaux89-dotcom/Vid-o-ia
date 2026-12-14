@@ -1,0 +1,171 @@
+{
+ "title": "LOGIQUE",
+ "logo": "🔢",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🔢",
+   "🧠",
+   "❓",
+   "➡️",
+   "💡"
+  ]
+ },
+ "accroche_screen": "QUEL NOMBRE\nVIENT ENSUITE ?",
+ "accroche_voice": "Quel nombre vient ensuite ? Dix suites !",
+ "default_qtext": "LE SUIVANT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "6, 11, 16, 21, ?",
+    "reveal_emoji": "💡",
+    "size": 85,
+    "reveal_text": "6, 11, 16, 21, 26"
+   },
+   "short": "26",
+   "big": "26",
+   "voice_q": "Six, onze, seize, vingt et un...",
+   "voice_r": "Ça fait vingt-six !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "3, 7, 11, 15, ?",
+    "reveal_emoji": "💡",
+    "size": 85,
+    "reveal_text": "3, 7, 11, 15, 19"
+   },
+   "short": "19",
+   "big": "19",
+   "voice_q": "Trois, sept, onze, quinze...",
+   "voice_r": "Dix-neuf !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "83, 76, 69, 62, ?",
+    "reveal_emoji": "💡",
+    "size": 85,
+    "reveal_text": "83, 76, 69, 62, 55"
+   },
+   "short": "55",
+   "big": "55",
+   "voice_q": "Quatre-vingt-trois, soixante-seize, soixante-neuf, soixante-deux...",
+   "voice_r": "Cinquante-cinq !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1, 3, 5, 7, ?",
+    "reveal_emoji": "💡",
+    "size": 85,
+    "reveal_text": "1, 3, 5, 7, 9"
+   },
+   "short": "9",
+   "big": "9",
+   "voice_q": "Un, trois, cinq, sept...",
+   "voice_r": "Neuf !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "3, 9, 27, 81, ?",
+    "reveal_emoji": "💡",
+    "size": 85,
+    "reveal_text": "3, 9, 27, 81, 243"
+   },
+   "short": "243",
+   "big": "243",
+   "voice_q": "Trois, neuf, vingt-sept, quatre-vingt-un...",
+   "voice_r": "Deux cent quarante-trois !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1, 4, 8, 13, ?",
+    "reveal_emoji": "💡",
+    "size": 85,
+    "reveal_text": "1, 4, 8, 13, 19"
+   },
+   "short": "19",
+   "big": "19",
+   "voice_q": "Un, quatre, huit, treize...",
+   "voice_r": "Dix-neuf !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "4, 9, 16, 25, ?",
+    "reveal_emoji": "💡",
+    "size": 85,
+    "reveal_text": "4, 9, 16, 25, 36"
+   },
+   "short": "36",
+   "big": "36",
+   "voice_q": "Quatre, neuf, seize, vingt-cinq...",
+   "voice_r": "Trente-six !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "2, 4, 8, 16, ?",
+    "reveal_emoji": "💡",
+    "size": 85,
+    "reveal_text": "2, 4, 8, 16, 32"
+   },
+   "short": "32",
+   "big": "32",
+   "voice_q": "Deux, quatre, huit, seize...",
+   "voice_r": "Trente-deux !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "4, 2, 6, 8, 14, ?",
+    "reveal_emoji": "💡",
+    "size": 85,
+    "reveal_text": "4, 2, 6, 8, 14, 22"
+   },
+   "short": "22",
+   "big": "22",
+   "voice_q": "Quatre, deux, six, huit, quatorze...",
+   "voice_r": "Vingt-deux !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "5, 6, 8, 11, ?",
+    "reveal_emoji": "💡",
+    "size": 85,
+    "reveal_text": "5, 6, 8, 11, 15"
+   },
+   "short": "15",
+   "big": "15",
+   "voice_q": "Le dernier ! Cinq, six, huit, onze...",
+   "voice_r": "Quinze !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

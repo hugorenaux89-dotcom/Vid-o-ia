@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇺",
+    "prompt": "Quelle est la capitale de l'Australie ?",
+    "options": [
+     "Suva",
+     "Port Moresby",
+     "Canberra",
+     "Wellington"
+    ],
+    "answer": 2
+   },
+   "short": "Canberra",
+   "big": "C. CANBERRA",
+   "voice_q": "Quelle est la capitale de l'Australie ?",
+   "voice_r": "C'est Canberra, en Australie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇷",
+    "prompt": "Quelle est la capitale de la Grèce ?",
+    "options": [
+     "Athènes",
+     "Riga",
+     "Oslo",
+     "Helsinki"
+    ],
+    "answer": 0
+   },
+   "short": "Athènes",
+   "big": "A. ATHÈNES",
+   "voice_q": "Quelle est la capitale de la Grèce ?",
+   "voice_r": "C'est Athènes, en Grèce !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇰",
+    "prompt": "Quelle est la capitale du Danemark ?",
+    "options": [
+     "Copenhague",
+     "Helsinki",
+     "Berne",
+     "Tallinn"
+    ],
+    "answer": 0
+   },
+   "short": "Copenhague",
+   "big": "A. COPENHAGUE",
+   "voice_q": "Quelle est la capitale du Danemark ?",
+   "voice_r": "C'est Copenhague, au Danemark !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "Quelle est la capitale de la Nouvelle-Zélande ?",
+    "options": [
+     "Port Moresby",
+     "Suva",
+     "Canberra",
+     "Wellington"
+    ],
+    "answer": 3
+   },
+   "short": "Wellington",
+   "big": "D. WELLINGTON",
+   "voice_q": "Quelle est la capitale de la Nouvelle-Zélande ?",
+   "voice_r": "C'est Wellington, en Nouvelle-Zélande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇳",
+    "prompt": "Quelle est la capitale du Sénégal ?",
+    "options": [
+     "Niamey",
+     "Dakar",
+     "Bamako",
+     "Yaoundé"
+    ],
+    "answer": 1
+   },
+   "short": "Dakar",
+   "big": "B. DAKAR",
+   "voice_q": "Quelle est la capitale du Sénégal ?",
+   "voice_r": "C'est Dakar, au Sénégal !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇨",
+    "prompt": "Quelle est la capitale de Monaco ?",
+    "options": [
+     "Varsovie",
+     "Helsinki",
+     "Monaco",
+     "Chisinau"
+    ],
+    "answer": 2
+   },
+   "short": "Monaco",
+   "big": "C. MONACO",
+   "voice_q": "Quelle est la capitale de Monaco ?",
+   "voice_r": "C'est Monaco !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇴",
+    "prompt": "Quelle est la capitale de la Colombie ?",
+    "options": [
+     "Mexico",
+     "Kingston",
+     "Bogota",
+     "Asuncion"
+    ],
+    "answer": 2
+   },
+   "short": "Bogota",
+   "big": "C. BOGOTA",
+   "voice_q": "Quelle est la capitale de la Colombie ?",
+   "voice_r": "C'est Bogota, en Colombie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇩",
+    "prompt": "Quelle est la capitale du Soudan ?",
+    "options": [
+     "Dakar",
+     "Khartoum",
+     "Ouagadougou",
+     "N'Djaména"
+    ],
+    "answer": 1
+   },
+   "short": "Khartoum",
+   "big": "B. KHARTOUM",
+   "voice_q": "Quelle est la capitale du Soudan ?",
+   "voice_r": "C'est Khartoum, au Soudan !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇹",
+    "prompt": "Quelle est la capitale de la Lituanie ?",
+    "options": [
+     "Bruxelles",
+     "Vilnius",
+     "Berlin",
+     "Reykjavik"
+    ],
+    "answer": 1
+   },
+   "short": "Vilnius",
+   "big": "B. VILNIUS",
+   "voice_q": "Quelle est la capitale de la Lituanie ?",
+   "voice_r": "C'est Vilnius, en Lituanie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇾",
+    "prompt": "Quelle est la capitale de la Biélorussie ?",
+    "options": [
+     "Minsk",
+     "Helsinki",
+     "Berlin",
+     "Luxembourg"
+    ],
+    "answer": 0
+   },
+   "short": "Minsk",
+   "big": "A. MINSK",
+   "voice_q": "Quelle est la capitale de la Biélorussie ?",
+   "voice_r": "C'est Minsk, en Biélorussie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

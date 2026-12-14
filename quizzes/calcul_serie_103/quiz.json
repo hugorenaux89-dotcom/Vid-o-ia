@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "CALCUL MENTAL :\nTU TIENS JUSQU'AU BOUT ?",
+ "accroche_voice": "Calcul mental. Tu tiens jusqu'au bout ?",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "13 + 11 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "13 + 11 = 24"
+   },
+   "short": "24",
+   "big": "24",
+   "voice_q": "Treize plus onze ?",
+   "voice_r": "Vingt-quatre !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "33 − 11 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "33 − 11 = 22"
+   },
+   "short": "22",
+   "big": "22",
+   "voice_q": "Trente-trois moins onze ?",
+   "voice_r": "Vingt-deux !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "41 − 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "41 − 3 = 38"
+   },
+   "short": "38",
+   "big": "38",
+   "voice_q": "Quarante et un moins trois ?",
+   "voice_r": "Trente-huit !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "45 ÷ 9 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "45 ÷ 9 = 5"
+   },
+   "short": "5",
+   "big": "5",
+   "voice_q": "Quarante-cinq divisé par neuf ?",
+   "voice_r": "Cinq !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "28 ÷ 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "28 ÷ 4 = 7"
+   },
+   "short": "7",
+   "big": "7",
+   "voice_q": "Vingt-huit divisé par quatre ?",
+   "voice_r": "Sept !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "7 + 3 × 2 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "7 + 3 × 2 = 13"
+   },
+   "short": "13",
+   "big": "13",
+   "voice_q": "Attention ! sept plus trois fois deux ?",
+   "voice_r": "Treize !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "19 × 13 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "19 × 13 = 247"
+   },
+   "short": "247",
+   "big": "247",
+   "voice_q": "Dix-neuf fois treize ?",
+   "voice_r": "Deux cent quarante-sept !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "20 × 15 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "20 × 15 = 300"
+   },
+   "short": "300",
+   "big": "300",
+   "voice_q": "Vingt fois quinze ?",
+   "voice_r": "Trois cents !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 15 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 15 = 120"
+   },
+   "short": "120",
+   "big": "120",
+   "voice_q": "La somme des nombres de un à quinze ?",
+   "voice_r": "Cent vingt !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "44 × 13 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "44 × 13 = 572"
+   },
+   "short": "572",
+   "big": "572",
+   "voice_q": "Le dernier ! Quarante-quatre fois treize ?",
+   "voice_r": "Cinq cent soixante-douze !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

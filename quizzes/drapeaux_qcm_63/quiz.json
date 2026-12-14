@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇧🇦",
+   "🇬🇦",
+   "🇬🇷",
+   "🇨🇴",
+   "🇲🇱"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Pérou",
+     "États-Unis",
+     "Colombie",
+     "Jamaïque"
+    ],
+    "answer": 1
+   },
+   "short": "États-Unis",
+   "big": "B. ÉTATS-UNIS",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Les États-Unis !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇵",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Japon",
+     "Israël",
+     "Pakistan",
+     "Thaïlande"
+    ],
+    "answer": 0
+   },
+   "short": "Japon",
+   "big": "A. JAPON",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Japon !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Albanie",
+     "Allemagne",
+     "Grèce",
+     "Pays-Bas"
+    ],
+    "answer": 3
+   },
+   "short": "Pays-Bas",
+   "big": "D. PAYS-BAS",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Les Pays-Bas !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇰",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Islande",
+     "Biélorussie",
+     "Portugal",
+     "Danemark"
+    ],
+    "answer": 3
+   },
+   "short": "Danemark",
+   "big": "D. DANEMARK",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Danemark !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Nigeria",
+     "Angola",
+     "Kenya",
+     "Côte d'Ivoire"
+    ],
+    "answer": 3
+   },
+   "short": "Côte d'Ivoire",
+   "big": "D. CÔTE D'IVOIRE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Côte d'Ivoire !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇰",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Qatar",
+     "Pakistan",
+     "Mongolie",
+     "Japon"
+    ],
+    "answer": 1
+   },
+   "short": "Pakistan",
+   "big": "B. PAKISTAN",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Pakistan !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Laos",
+     "Émirats arabes unis",
+     "Mongolie",
+     "Kazakhstan"
+    ],
+    "answer": 1
+   },
+   "short": "Émirats arabes",
+   "big": "B. ÉMIRATS ARABES UNIS",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Les Émirats arabes unis !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇫",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bangladesh",
+     "Afghanistan",
+     "Mongolie",
+     "Sri Lanka"
+    ],
+    "answer": 1
+   },
+   "short": "Afghanistan",
+   "big": "B. AFGHANISTAN",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Afghanistan !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Kenya",
+     "Gabon",
+     "Angola",
+     "RD Congo"
+    ],
+    "answer": 2
+   },
+   "short": "Angola",
+   "big": "C. ANGOLA",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "L'Angola !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Cambodge",
+     "Indonésie",
+     "Bhoutan",
+     "Afghanistan"
+    ],
+    "answer": 2
+   },
+   "short": "Bhoutan",
+   "big": "C. BHOUTAN",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Bhoutan !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

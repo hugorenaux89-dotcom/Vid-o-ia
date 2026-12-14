@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "10 CALCULS :\nSANS CALCULATRICE !",
+ "accroche_voice": "Dix calculs, sans calculatrice !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "4 × 7 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "4 × 7 = 28"
+   },
+   "short": "28",
+   "big": "28",
+   "voice_q": "Quatre fois sept ?",
+   "voice_r": "Vingt-huit !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "23 − 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "23 − 3 = 20"
+   },
+   "short": "20",
+   "big": "20",
+   "voice_q": "Vingt-trois moins trois ?",
+   "voice_r": "Vingt !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "3 × 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "3 × 3 = 9"
+   },
+   "short": "9",
+   "big": "9",
+   "voice_q": "Trois fois trois ?",
+   "voice_r": "Neuf !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "73 + 26 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "73 + 26 = 99"
+   },
+   "short": "99",
+   "big": "99",
+   "voice_q": "Soixante-treize plus vingt-six ?",
+   "voice_r": "Quatre-vingt-dix-neuf !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "11 × 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "11 × 6 = 66"
+   },
+   "short": "66",
+   "big": "66",
+   "voice_q": "Onze fois six ?",
+   "voice_r": "Soixante-six !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "33 + 50 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "33 + 50 = 83"
+   },
+   "short": "83",
+   "big": "83",
+   "voice_q": "Trente-trois plus cinquante ?",
+   "voice_r": "Quatre-vingt-trois !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "21 × 12 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "21 × 12 = 252"
+   },
+   "short": "252",
+   "big": "252",
+   "voice_q": "Vingt et un fois douze ?",
+   "voice_r": "Deux cent cinquante-deux !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "24 × 19 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "24 × 19 = 456"
+   },
+   "short": "456",
+   "big": "456",
+   "voice_q": "Vingt-quatre fois dix-neuf ?",
+   "voice_r": "Quatre cent cinquante-six !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "40 × 12 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "40 × 12 = 480"
+   },
+   "short": "480",
+   "big": "480",
+   "voice_q": "Quarante fois douze ?",
+   "voice_r": "Quatre cent quatre-vingts !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(8 + 14) × 8 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(8 + 14) × 8 = 176"
+   },
+   "short": "176",
+   "big": "176",
+   "voice_q": "Le dernier ! Huit plus quatorze, le tout fois huit ?",
+   "voice_r": "Cent soixante-seize !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "CALCUL MENTAL :\nTU TIENS JUSQU'AU BOUT ?",
+ "accroche_voice": "Calcul mental. Tu tiens jusqu'au bout ?",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "17 + 17 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "17 + 17 = 34"
+   },
+   "short": "34",
+   "big": "34",
+   "voice_q": "Dix-sept plus dix-sept ?",
+   "voice_r": "Trente-quatre !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "26 − 14 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "26 − 14 = 12"
+   },
+   "short": "12",
+   "big": "12",
+   "voice_q": "Vingt-six moins quatorze ?",
+   "voice_r": "Douze !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "10 + 12 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "10 + 12 = 22"
+   },
+   "short": "22",
+   "big": "22",
+   "voice_q": "Dix plus douze ?",
+   "voice_r": "Vingt-deux !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "14 × 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "14 × 6 = 84"
+   },
+   "short": "84",
+   "big": "84",
+   "voice_q": "Quatorze fois six ?",
+   "voice_r": "Quatre-vingt-quatre !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "58 + 40 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "58 + 40 = 98"
+   },
+   "short": "98",
+   "big": "98",
+   "voice_q": "Cinquante-huit plus quarante ?",
+   "voice_r": "Quatre-vingt-dix-huit !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "13 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "13 × 5 = 65"
+   },
+   "short": "65",
+   "big": "65",
+   "voice_q": "Treize fois cinq ?",
+   "voice_r": "Soixante-cinq !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "17 × 18 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "17 × 18 = 306"
+   },
+   "short": "306",
+   "big": "306",
+   "voice_q": "Dix-sept fois dix-huit ?",
+   "voice_r": "Trois cent six !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "12 × 15 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "12 × 15 = 180"
+   },
+   "short": "180",
+   "big": "180",
+   "voice_q": "Douze fois quinze ?",
+   "voice_r": "Cent quatre-vingts !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "32 × 19 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "32 × 19 = 608"
+   },
+   "short": "608",
+   "big": "608",
+   "voice_q": "Trente-deux fois dix-neuf ?",
+   "voice_r": "Six cent huit !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 12 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 12 = 78"
+   },
+   "short": "78",
+   "big": "78",
+   "voice_q": "Le dernier ! La somme des nombres de un à douze ?",
+   "voice_r": "Soixante-dix-huit !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}
