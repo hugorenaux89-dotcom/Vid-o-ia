@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Hanoï est la capitale de l'Inde.",
-   "voice_r": "Faux ! C'est New Delhi !",
+   "voice_r": "Faux ! C'est New Delhi, en Inde !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Lima est la capitale des États-Unis.",
-   "voice_r": "Faux ! C'est Washington !",
+   "voice_r": "Faux ! C'est Washington, aux États-Unis !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Ankara est la capitale du Vietnam.",
-   "voice_r": "Faux ! C'est Hanoï !",
+   "voice_r": "Faux ! C'est Hanoï, au Vietnam !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Monaco est la capitale de l'Ukraine.",
-   "voice_r": "Faux ! C'est Kiev !",
+   "voice_r": "Faux ! C'est Kiev, en Ukraine !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Athènes est la capitale de la Suède.",
-   "voice_r": "Faux ! C'est Stockholm !",
+   "voice_r": "Faux ! C'est Stockholm, en Suède !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Riga est la capitale de la Serbie.",
-   "voice_r": "Faux ! C'est Belgrade !",
+   "voice_r": "Faux ! C'est Belgrade, en Serbie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Nairobi est la capitale du Kenya.",
-   "voice_r": "Vrai ! C'est bien Nairobi !",
+   "voice_r": "Vrai ! C'est bien Nairobi, au Kenya !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Libreville est la capitale du Gabon.",
-   "voice_r": "Vrai ! C'est bien Libreville !",
+   "voice_r": "Vrai ! C'est bien Libreville, au Gabon !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "La Valette est la capitale de Malte.",
-   "voice_r": "Vrai ! C'est bien La Valette !",
+   "voice_r": "Vrai ! C'est bien La Valette, à Malte !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Kingston est la capitale de l'Uruguay.",
-   "voice_r": "Faux ! C'est Montevideo !",
+   "voice_r": "Faux ! C'est Montevideo, en Uruguay !",
    "level": "EXTREME",
    "source": ""
   }

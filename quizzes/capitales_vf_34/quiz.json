@@ -25,7 +25,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "New Delhi est la capitale de l'Inde.",
-   "voice_r": "Vrai ! C'est bien New Delhi !",
+   "voice_r": "Vrai ! C'est bien New Delhi, en Inde !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Moscou est la capitale de la Russie.",
-   "voice_r": "Vrai ! C'est bien Moscou !",
+   "voice_r": "Vrai ! C'est bien Moscou, en Russie !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Stockholm est la capitale de la Finlande.",
-   "voice_r": "Faux ! C'est Helsinki !",
+   "voice_r": "Faux ! C'est Helsinki, en Finlande !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Niamey est la capitale de la Tunisie.",
-   "voice_r": "Faux ! C'est Tunis !",
+   "voice_r": "Faux ! C'est Tunis, en Tunisie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Athènes est la capitale de la Suède.",
-   "voice_r": "Faux ! C'est Stockholm !",
+   "voice_r": "Faux ! C'est Stockholm, en Suède !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Antananarivo est la capitale de Madagascar.",
-   "voice_r": "Vrai ! C'est bien Antananarivo !",
+   "voice_r": "Vrai ! C'est bien Antananarivo, à Madagascar !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Bucarest est la capitale de la Roumanie.",
-   "voice_r": "Vrai ! C'est bien Bucarest !",
+   "voice_r": "Vrai ! C'est bien Bucarest, en Roumanie !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Khartoum est la capitale de Maurice.",
-   "voice_r": "Faux ! C'est Port-Louis !",
+   "voice_r": "Faux ! C'est Port-Louis, à Maurice !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Minsk est la capitale de la Biélorussie.",
-   "voice_r": "Vrai ! C'est bien Minsk !",
+   "voice_r": "Vrai ! C'est bien Minsk, en Biélorussie !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Manille est la capitale de la Mongolie.",
-   "voice_r": "Faux ! C'est Oulan-Bator !",
+   "voice_r": "Faux ! C'est Oulan-Bator, en Mongolie !",
    "level": "EXTREME",
    "source": ""
   }

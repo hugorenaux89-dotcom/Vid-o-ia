@@ -25,7 +25,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Madrid est la capitale de l'Espagne.",
-   "voice_r": "Vrai ! C'est bien Madrid !",
+   "voice_r": "Vrai ! C'est bien Madrid, en Espagne !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Suva est la capitale de l'Australie.",
-   "voice_r": "Faux ! C'est Canberra !",
+   "voice_r": "Faux ! C'est Canberra, en Australie !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Helsinki est la capitale de la Finlande.",
-   "voice_r": "Vrai ! C'est bien Helsinki !",
+   "voice_r": "Vrai ! C'est bien Helsinki, en Finlande !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Ankara est la capitale de la Turquie.",
-   "voice_r": "Vrai ! C'est bien Ankara !",
+   "voice_r": "Vrai ! C'est bien Ankara, en Turquie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Skopje est la capitale de la Pologne.",
-   "voice_r": "Faux ! C'est Varsovie !",
+   "voice_r": "Faux ! C'est Varsovie, en Pologne !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Nairobi est la capitale du Kenya.",
-   "voice_r": "Vrai ! C'est bien Nairobi !",
+   "voice_r": "Vrai ! C'est bien Nairobi, au Kenya !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Quito est la capitale du Pérou.",
-   "voice_r": "Faux ! C'est Lima !",
+   "voice_r": "Faux ! C'est Lima, au Pérou !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Le Caire est la capitale du Niger.",
-   "voice_r": "Faux ! C'est Niamey !",
+   "voice_r": "Faux ! C'est Niamey, au Niger !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Belgrade est la capitale de Chypre.",
-   "voice_r": "Faux ! C'est Nicosie !",
+   "voice_r": "Faux ! C'est Nicosie, à Chypre !",
    "level": "EXTREME",
    "source": ""
   }

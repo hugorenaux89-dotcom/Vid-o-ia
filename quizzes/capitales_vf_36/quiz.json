@@ -25,7 +25,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Ottawa est la capitale du Canada.",
-   "voice_r": "Vrai ! C'est bien Ottawa !",
+   "voice_r": "Vrai ! C'est bien Ottawa, au Canada !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Sarajevo est la capitale de la Belgique.",
-   "voice_r": "Faux ! C'est Bruxelles !",
+   "voice_r": "Faux ! C'est Bruxelles, en Belgique !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Pretoria est la capitale de l'Afrique du Sud.",
-   "voice_r": "Vrai ! C'est bien Pretoria !",
+   "voice_r": "Vrai ! C'est bien Pretoria, en Afrique du Sud !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Kigali est la capitale de la Côte d'Ivoire.",
-   "voice_r": "Faux ! C'est Yamoussoukro !",
+   "voice_r": "Faux ! C'est Yamoussoukro, en Côte d'Ivoire !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Berne est la capitale de la Suisse.",
-   "voice_r": "Vrai ! C'est bien Berne !",
+   "voice_r": "Vrai ! C'est bien Berne, en Suisse !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Lima est la capitale d'Haïti.",
-   "voice_r": "Faux ! C'est Port-au-Prince !",
+   "voice_r": "Faux ! C'est Port-au-Prince, en Haïti !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Abuja est la capitale du Nigeria.",
-   "voice_r": "Vrai ! C'est bien Abuja !",
+   "voice_r": "Vrai ! C'est bien Abuja, au Nigeria !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Nouakchott est la capitale de la Mauritanie.",
-   "voice_r": "Vrai ! C'est bien Nouakchott !",
+   "voice_r": "Vrai ! C'est bien Nouakchott, en Mauritanie !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Tunis est la capitale de l'Ouganda.",
-   "voice_r": "Faux ! C'est Kampala !",
+   "voice_r": "Faux ! C'est Kampala, en Ouganda !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Rabat est la capitale du Soudan.",
-   "voice_r": "Faux ! C'est Khartoum !",
+   "voice_r": "Faux ! C'est Khartoum, au Soudan !",
    "level": "EXTREME",
    "source": ""
   }

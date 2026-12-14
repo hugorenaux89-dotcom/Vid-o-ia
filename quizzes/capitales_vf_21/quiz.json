@@ -25,7 +25,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Mexico est la capitale du Mexique.",
-   "voice_r": "Vrai ! C'est bien Mexico !",
+   "voice_r": "Vrai ! C'est bien Mexico, au Mexique !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Athènes est la capitale de la Grèce.",
-   "voice_r": "Vrai ! C'est bien Athènes !",
+   "voice_r": "Vrai ! C'est bien Athènes, en Grèce !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Bruxelles est la capitale de la Finlande.",
-   "voice_r": "Faux ! C'est Helsinki !",
+   "voice_r": "Faux ! C'est Helsinki, en Finlande !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Tunis est la capitale de la Tunisie.",
-   "voice_r": "Vrai ! C'est bien Tunis !",
+   "voice_r": "Vrai ! C'est bien Tunis, en Tunisie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Rome est la capitale de la Norvège.",
-   "voice_r": "Faux ! C'est Oslo !",
+   "voice_r": "Faux ! C'est Oslo, en Norvège !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Jakarta est la capitale de l'Indonésie.",
-   "voice_r": "Vrai ! C'est bien Jakarta !",
+   "voice_r": "Vrai ! C'est bien Jakarta, en Indonésie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Bamako est la capitale du Mali.",
-   "voice_r": "Vrai ! C'est bien Bamako !",
+   "voice_r": "Vrai ! C'est bien Bamako, au Mali !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Porto-Novo est la capitale de la Tanzanie.",
-   "voice_r": "Faux ! C'est Dodoma !",
+   "voice_r": "Faux ! C'est Dodoma, en Tanzanie !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Dacca est la capitale du Bangladesh.",
-   "voice_r": "Vrai ! C'est bien Dacca !",
+   "voice_r": "Vrai ! C'est bien Dacca, au Bangladesh !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Niamey est la capitale du Niger.",
-   "voice_r": "Vrai ! C'est bien Niamey !",
+   "voice_r": "Vrai ! C'est bien Niamey, au Niger !",
    "level": "EXTREME",
    "source": ""
   }

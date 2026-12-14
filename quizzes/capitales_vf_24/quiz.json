@@ -25,7 +25,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Athènes est la capitale de la Grèce.",
-   "voice_r": "Vrai ! C'est bien Athènes !",
+   "voice_r": "Vrai ! C'est bien Athènes, en Grèce !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Mexico est la capitale du Mexique.",
-   "voice_r": "Vrai ! C'est bien Mexico !",
+   "voice_r": "Vrai ! C'est bien Mexico, au Mexique !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Dakar est la capitale du Sénégal.",
-   "voice_r": "Vrai ! C'est bien Dakar !",
+   "voice_r": "Vrai ! C'est bien Dakar, au Sénégal !",
    "level": "FACILE",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Berne est la capitale de l'Autriche.",
-   "voice_r": "Faux ! C'est Vienne !",
+   "voice_r": "Faux ! C'est Vienne, en Autriche !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Amman est la capitale du Pakistan.",
-   "voice_r": "Faux ! C'est Islamabad !",
+   "voice_r": "Faux ! C'est Islamabad, au Pakistan !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Quito est la capitale du Panama.",
-   "voice_r": "Faux ! C'est Panama !",
+   "voice_r": "Faux ! C'est Panama, au Panama !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Tachkent est la capitale du Bangladesh.",
-   "voice_r": "Faux ! C'est Dacca !",
+   "voice_r": "Faux ! C'est Dacca, au Bangladesh !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Tirana est la capitale de l'Albanie.",
-   "voice_r": "Vrai ! C'est bien Tirana !",
+   "voice_r": "Vrai ! C'est bien Tirana, en Albanie !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Conakry est la capitale de la Guinée.",
-   "voice_r": "Vrai ! C'est bien Conakry !",
+   "voice_r": "Vrai ! C'est bien Conakry, en Guinée !",
    "level": "EXTREME",
    "source": ""
   }

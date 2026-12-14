@@ -25,7 +25,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Londres est la capitale du Royaume-Uni.",
-   "voice_r": "Vrai ! C'est bien Londres !",
+   "voice_r": "Vrai ! C'est bien Londres, au Royaume-Uni !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Brasilia est la capitale du Brésil.",
-   "voice_r": "Vrai ! C'est bien Brasilia !",
+   "voice_r": "Vrai ! C'est bien Brasilia, au Brésil !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Ankara est la capitale de la Turquie.",
-   "voice_r": "Vrai ! C'est bien Ankara !",
+   "voice_r": "Vrai ! C'est bien Ankara, en Turquie !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Zagreb est la capitale de la Croatie.",
-   "voice_r": "Vrai ! C'est bien Zagreb !",
+   "voice_r": "Vrai ! C'est bien Zagreb, en Croatie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Vienne est la capitale de l'Autriche.",
-   "voice_r": "Vrai ! C'est bien Vienne !",
+   "voice_r": "Vrai ! C'est bien Vienne, en Autriche !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Kigali est la capitale de l'Éthiopie.",
-   "voice_r": "Faux ! C'est Addis-Abeba !",
+   "voice_r": "Faux ! C'est Addis-Abeba, en Éthiopie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Santiago est la capitale du Chili.",
-   "voice_r": "Vrai ! C'est bien Santiago !",
+   "voice_r": "Vrai ! C'est bien Santiago, au Chili !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Wellington est la capitale des Fidji.",
-   "voice_r": "Faux ! C'est Suva !",
+   "voice_r": "Faux ! C'est Suva, aux Fidji !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "La Valette est la capitale de Malte.",
-   "voice_r": "Vrai ! C'est bien La Valette !",
+   "voice_r": "Vrai ! C'est bien La Valette, à Malte !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Riyad est la capitale du Kazakhstan.",
-   "voice_r": "Faux ! C'est Astana !",
+   "voice_r": "Faux ! C'est Astana, au Kazakhstan !",
    "level": "EXTREME",
    "source": ""
   }

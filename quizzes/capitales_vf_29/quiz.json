@@ -25,7 +25,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Ottawa est la capitale du Canada.",
-   "voice_r": "Vrai ! C'est bien Ottawa !",
+   "voice_r": "Vrai ! C'est bien Ottawa, au Canada !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Budapest est la capitale de la France.",
-   "voice_r": "Faux ! C'est Paris !",
+   "voice_r": "Faux ! C'est Paris, en France !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Bagdad est la capitale de la Corée du Sud.",
-   "voice_r": "Faux ! C'est Séoul !",
+   "voice_r": "Faux ! C'est Séoul, en Corée du Sud !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Suva est la capitale de la Nouvelle-Zélande.",
-   "voice_r": "Faux ! C'est Wellington !",
+   "voice_r": "Faux ! C'est Wellington, en Nouvelle-Zélande !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Antananarivo est la capitale du Cameroun.",
-   "voice_r": "Faux ! C'est Yaoundé !",
+   "voice_r": "Faux ! C'est Yaoundé, au Cameroun !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Singapour est la capitale de Singapour.",
-   "voice_r": "Vrai ! C'est bien Singapour !",
+   "voice_r": "Vrai ! C'est bien Singapour, à Singapour !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Riga est la capitale du Luxembourg.",
-   "voice_r": "Faux ! C'est Luxembourg !",
+   "voice_r": "Faux ! C'est Luxembourg, au Luxembourg !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Skopje est la capitale de la Macédoine du Nord.",
-   "voice_r": "Vrai ! C'est bien Skopje !",
+   "voice_r": "Vrai ! C'est bien Skopje, en Macédoine du Nord !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Brasilia est la capitale de l'Équateur.",
-   "voice_r": "Faux ! C'est Quito !",
+   "voice_r": "Faux ! C'est Quito, en Équateur !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Port-Louis est la capitale de l'Angola.",
-   "voice_r": "Faux ! C'est Luanda !",
+   "voice_r": "Faux ! C'est Luanda, en Angola !",
    "level": "EXTREME",
    "source": ""
   }

@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Port Moresby est la capitale de l'Australie.",
-   "voice_r": "Faux ! C'est Canberra !",
+   "voice_r": "Faux ! C'est Canberra, en Australie !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Lisbonne est la capitale du Portugal.",
-   "voice_r": "Vrai ! C'est bien Lisbonne !",
+   "voice_r": "Vrai ! C'est bien Lisbonne, au Portugal !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Hanoï est la capitale du Vietnam.",
-   "voice_r": "Vrai ! C'est bien Hanoï !",
+   "voice_r": "Vrai ! C'est bien Hanoï, au Vietnam !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Dakar est la capitale du Sénégal.",
-   "voice_r": "Vrai ! C'est bien Dakar !",
+   "voice_r": "Vrai ! C'est bien Dakar, au Sénégal !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Riga est la capitale du Danemark.",
-   "voice_r": "Faux ! C'est Copenhague !",
+   "voice_r": "Faux ! C'est Copenhague, au Danemark !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Abou Dabi est la capitale des Émirats arabes unis.",
-   "voice_r": "Vrai ! C'est bien Abou Dabi !",
+   "voice_r": "Vrai ! C'est bien Abou Dabi, aux Émirats arabes unis !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Libreville est la capitale du Ghana.",
-   "voice_r": "Faux ! C'est Accra !",
+   "voice_r": "Faux ! C'est Accra, au Ghana !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Thimphou est la capitale de la Syrie.",
-   "voice_r": "Faux ! C'est Damas !",
+   "voice_r": "Faux ! C'est Damas, en Syrie !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Panama est la capitale du Paraguay.",
-   "voice_r": "Faux ! C'est Asuncion !",
+   "voice_r": "Faux ! C'est Asuncion, au Paraguay !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Vilnius est la capitale de la Lituanie.",
-   "voice_r": "Vrai ! C'est bien Vilnius !",
+   "voice_r": "Vrai ! C'est bien Vilnius, en Lituanie !",
    "level": "EXTREME",
    "source": ""
   }

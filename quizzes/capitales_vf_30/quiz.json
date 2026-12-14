@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Dublin est la capitale de la Russie.",
-   "voice_r": "Faux ! C'est Moscou !",
+   "voice_r": "Faux ! C'est Moscou, en Russie !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Pékin est la capitale de la Chine.",
-   "voice_r": "Vrai ! C'est bien Pékin !",
+   "voice_r": "Vrai ! C'est bien Pékin, en Chine !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Zagreb est la capitale de la Croatie.",
-   "voice_r": "Vrai ! C'est bien Zagreb !",
+   "voice_r": "Vrai ! C'est bien Zagreb, en Croatie !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Dublin est la capitale de l'Irlande.",
-   "voice_r": "Vrai ! C'est bien Dublin !",
+   "voice_r": "Vrai ! C'est bien Dublin, en Irlande !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Copenhague est la capitale du Danemark.",
-   "voice_r": "Vrai ! C'est bien Copenhague !",
+   "voice_r": "Vrai ! C'est bien Copenhague, au Danemark !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Thimphou est la capitale des Philippines.",
-   "voice_r": "Faux ! C'est Manille !",
+   "voice_r": "Faux ! C'est Manille, aux Philippines !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Riyad est la capitale de l'Iran.",
-   "voice_r": "Faux ! C'est Téhéran !",
+   "voice_r": "Faux ! C'est Téhéran, en Iran !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Singapour est la capitale de la Jordanie.",
-   "voice_r": "Faux ! C'est Amman !",
+   "voice_r": "Faux ! C'est Amman, en Jordanie !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Libreville est la capitale de la Tanzanie.",
-   "voice_r": "Faux ! C'est Dodoma !",
+   "voice_r": "Faux ! C'est Dodoma, en Tanzanie !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Lomé est la capitale du Togo.",
-   "voice_r": "Vrai ! C'est bien Lomé !",
+   "voice_r": "Vrai ! C'est bien Lomé, au Togo !",
    "level": "EXTREME",
    "source": ""
   }

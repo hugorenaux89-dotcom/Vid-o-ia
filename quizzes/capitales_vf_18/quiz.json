@@ -25,7 +25,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Rabat est la capitale du Maroc.",
-   "voice_r": "Vrai ! C'est bien Rabat !",
+   "voice_r": "Vrai ! C'est bien Rabat, au Maroc !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Yamoussoukro est la capitale de l'Égypte.",
-   "voice_r": "Faux ! C'est Le Caire !",
+   "voice_r": "Faux ! C'est Le Caire, en Égypte !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Vienne est la capitale de l'Autriche.",
-   "voice_r": "Vrai ! C'est bien Vienne !",
+   "voice_r": "Vrai ! C'est bien Vienne, en Autriche !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Vilnius est la capitale du Danemark.",
-   "voice_r": "Faux ! C'est Copenhague !",
+   "voice_r": "Faux ! C'est Copenhague, au Danemark !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Luanda est la capitale de l'Afrique du Sud.",
-   "voice_r": "Faux ! C'est Pretoria !",
+   "voice_r": "Faux ! C'est Pretoria, en Afrique du Sud !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Sarajevo est la capitale de la Roumanie.",
-   "voice_r": "Faux ! C'est Bucarest !",
+   "voice_r": "Faux ! C'est Bucarest, en Roumanie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Tunis est la capitale de la RD Congo.",
-   "voice_r": "Faux ! C'est Kinshasa !",
+   "voice_r": "Faux ! C'est Kinshasa, en RD Congo !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Lisbonne est la capitale de la Lituanie.",
-   "voice_r": "Faux ! C'est Vilnius !",
+   "voice_r": "Faux ! C'est Vilnius, en Lituanie !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Nairobi est la capitale du Tchad.",
-   "voice_r": "Faux ! C'est N'Djaména !",
+   "voice_r": "Faux ! C'est N'Djaména, au Tchad !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Nouakchott est la capitale de la Mauritanie.",
-   "voice_r": "Vrai ! C'est bien Nouakchott !",
+   "voice_r": "Vrai ! C'est bien Nouakchott, en Mauritanie !",
    "level": "EXTREME",
    "source": ""
   }

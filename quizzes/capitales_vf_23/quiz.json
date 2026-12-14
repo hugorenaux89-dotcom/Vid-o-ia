@@ -25,7 +25,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Rabat est la capitale du Maroc.",
-   "voice_r": "Vrai ! C'est bien Rabat !",
+   "voice_r": "Vrai ! C'est bien Rabat, au Maroc !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Pretoria est la capitale de l'Algérie.",
-   "voice_r": "Faux ! C'est Alger !",
+   "voice_r": "Faux ! C'est Alger, en Algérie !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Dakar est la capitale du Sénégal.",
-   "voice_r": "Vrai ! C'est bien Dakar !",
+   "voice_r": "Vrai ! C'est bien Dakar, au Sénégal !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Wellington est la capitale de la Nouvelle-Zélande.",
-   "voice_r": "Vrai ! C'est bien Wellington !",
+   "voice_r": "Vrai ! C'est bien Wellington, en Nouvelle-Zélande !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Dublin est la capitale de l'Irlande.",
-   "voice_r": "Vrai ! C'est bien Dublin !",
+   "voice_r": "Vrai ! C'est bien Dublin, en Irlande !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Mexico est la capitale du Venezuela.",
-   "voice_r": "Faux ! C'est Caracas !",
+   "voice_r": "Faux ! C'est Caracas, au Venezuela !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Katmandou est la capitale du Népal.",
-   "voice_r": "Vrai ! C'est bien Katmandou !",
+   "voice_r": "Vrai ! C'est bien Katmandou, au Népal !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Conakry est la capitale de la Guinée.",
-   "voice_r": "Vrai ! C'est bien Conakry !",
+   "voice_r": "Vrai ! C'est bien Conakry, en Guinée !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Monaco est la capitale de la Bosnie-Herzégovine.",
-   "voice_r": "Faux ! C'est Sarajevo !",
+   "voice_r": "Faux ! C'est Sarajevo, en Bosnie-Herzégovine !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Oulan-Bator est la capitale de la Mongolie.",
-   "voice_r": "Vrai ! C'est bien Oulan-Bator !",
+   "voice_r": "Vrai ! C'est bien Oulan-Bator, en Mongolie !",
    "level": "EXTREME",
    "source": ""
   }

@@ -25,7 +25,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Paris est la capitale de la France.",
-   "voice_r": "Vrai ! C'est bien Paris !",
+   "voice_r": "Vrai ! C'est bien Paris, en France !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Kiev est la capitale de l'Espagne.",
-   "voice_r": "Faux ! C'est Madrid !",
+   "voice_r": "Faux ! C'est Madrid, en Espagne !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Wellington est la capitale de la Nouvelle-Zélande.",
-   "voice_r": "Vrai ! C'est bien Wellington !",
+   "voice_r": "Vrai ! C'est bien Wellington, en Nouvelle-Zélande !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Vienne est la capitale des Pays-Bas.",
-   "voice_r": "Faux ! C'est Amsterdam !",
+   "voice_r": "Faux ! C'est Amsterdam, aux Pays-Bas !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Kiev est la capitale de l'Ukraine.",
-   "voice_r": "Vrai ! C'est bien Kiev !",
+   "voice_r": "Vrai ! C'est bien Kiev, en Ukraine !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Doha est la capitale du Qatar.",
-   "voice_r": "Vrai ! C'est bien Doha !",
+   "voice_r": "Vrai ! C'est bien Doha, au Qatar !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Riyad est la capitale de la Malaisie.",
-   "voice_r": "Faux ! C'est Kuala Lumpur !",
+   "voice_r": "Faux ! C'est Kuala Lumpur, en Malaisie !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Porto-Novo est la capitale du Bénin.",
-   "voice_r": "Vrai ! C'est bien Porto-Novo !",
+   "voice_r": "Vrai ! C'est bien Porto-Novo, au Bénin !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Vientiane est la capitale du Laos.",
-   "voice_r": "Vrai ! C'est bien Vientiane !",
+   "voice_r": "Vrai ! C'est bien Vientiane, au Laos !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Sucre est la capitale de la Bolivie.",
-   "voice_r": "Vrai ! C'est bien Sucre !",
+   "voice_r": "Vrai ! C'est bien Sucre, en Bolivie !",
    "level": "EXTREME",
    "source": ""
   }

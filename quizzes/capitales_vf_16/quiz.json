@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Rome est la capitale de la France.",
-   "voice_r": "Faux ! C'est Paris !",
+   "voice_r": "Faux ! C'est Paris, en France !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Oslo est la capitale du Royaume-Uni.",
-   "voice_r": "Faux ! C'est Londres !",
+   "voice_r": "Faux ! C'est Londres, au Royaume-Uni !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Berne est la capitale de la Suisse.",
-   "voice_r": "Vrai ! C'est bien Berne !",
+   "voice_r": "Vrai ! C'est bien Berne, en Suisse !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Wellington est la capitale de la Nouvelle-Zélande.",
-   "voice_r": "Vrai ! C'est bien Wellington !",
+   "voice_r": "Vrai ! C'est bien Wellington, en Nouvelle-Zélande !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Kingston est la capitale de la Jamaïque.",
-   "voice_r": "Vrai ! C'est bien Kingston !",
+   "voice_r": "Vrai ! C'est bien Kingston, en Jamaïque !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Riyad est la capitale des Émirats arabes unis.",
-   "voice_r": "Faux ! C'est Abou Dabi !",
+   "voice_r": "Faux ! C'est Abou Dabi, aux Émirats arabes unis !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Yaoundé est la capitale du Burkina Faso.",
-   "voice_r": "Faux ! C'est Ouagadougou !",
+   "voice_r": "Faux ! C'est Ouagadougou, au Burkina Faso !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Bratislava est la capitale de l'Albanie.",
-   "voice_r": "Faux ! C'est Tirana !",
+   "voice_r": "Faux ! C'est Tirana, en Albanie !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Ljubljana est la capitale de la Slovénie.",
-   "voice_r": "Vrai ! C'est bien Ljubljana !",
+   "voice_r": "Vrai ! C'est bien Ljubljana, en Slovénie !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Berlin est la capitale de la Macédoine du Nord.",
-   "voice_r": "Faux ! C'est Skopje !",
+   "voice_r": "Faux ! C'est Skopje, en Macédoine du Nord !",
    "level": "EXTREME",
    "source": ""
   }

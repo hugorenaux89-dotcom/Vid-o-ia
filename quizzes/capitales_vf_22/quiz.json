@@ -25,7 +25,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Washington est la capitale des États-Unis.",
-   "voice_r": "Vrai ! C'est bien Washington !",
+   "voice_r": "Vrai ! C'est bien Washington, aux États-Unis !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Moscou est la capitale de la Russie.",
-   "voice_r": "Vrai ! C'est bien Moscou !",
+   "voice_r": "Vrai ! C'est bien Moscou, en Russie !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Séoul est la capitale de la Corée du Sud.",
-   "voice_r": "Vrai ! C'est bien Séoul !",
+   "voice_r": "Vrai ! C'est bien Séoul, en Corée du Sud !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Skopje est la capitale de la Pologne.",
-   "voice_r": "Faux ! C'est Varsovie !",
+   "voice_r": "Faux ! C'est Varsovie, en Pologne !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Kuala Lumpur est la capitale de la Malaisie.",
-   "voice_r": "Vrai ! C'est bien Kuala Lumpur !",
+   "voice_r": "Vrai ! C'est bien Kuala Lumpur, en Malaisie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Phnom Penh est la capitale du Qatar.",
-   "voice_r": "Faux ! C'est Doha !",
+   "voice_r": "Faux ! C'est Doha, au Qatar !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Riga est la capitale de l'Estonie.",
-   "voice_r": "Faux ! C'est Tallinn !",
+   "voice_r": "Faux ! C'est Tallinn, en Estonie !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Kampala est la capitale de l'Ouganda.",
-   "voice_r": "Vrai ! C'est bien Kampala !",
+   "voice_r": "Vrai ! C'est bien Kampala, en Ouganda !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Quito est la capitale de l'Équateur.",
-   "voice_r": "Vrai ! C'est bien Quito !",
+   "voice_r": "Vrai ! C'est bien Quito, en Équateur !",
    "level": "EXTREME",
    "source": ""
   }

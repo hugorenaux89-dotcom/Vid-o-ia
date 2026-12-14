@@ -25,7 +25,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Tokyo est la capitale du Japon.",
-   "voice_r": "Vrai ! C'est bien Tokyo !",
+   "voice_r": "Vrai ! C'est bien Tokyo, au Japon !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Berlin est la capitale de l'Allemagne.",
-   "voice_r": "Vrai ! C'est bien Berlin !",
+   "voice_r": "Vrai ! C'est bien Berlin, en Allemagne !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Berne est la capitale de la Suisse.",
-   "voice_r": "Vrai ! C'est bien Berne !",
+   "voice_r": "Vrai ! C'est bien Berne, en Suisse !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Abou Dabi est la capitale du Vietnam.",
-   "voice_r": "Faux ! C'est Hanoï !",
+   "voice_r": "Faux ! C'est Hanoï, au Vietnam !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Reykjavik est la capitale de la Pologne.",
-   "voice_r": "Faux ! C'est Varsovie !",
+   "voice_r": "Faux ! C'est Varsovie, en Pologne !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "La Havane est la capitale de Cuba.",
-   "voice_r": "Vrai ! C'est bien La Havane !",
+   "voice_r": "Vrai ! C'est bien La Havane, à Cuba !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Copenhague est la capitale de la Serbie.",
-   "voice_r": "Faux ! C'est Belgrade !",
+   "voice_r": "Faux ! C'est Belgrade, en Serbie !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Copenhague est la capitale du Monténégro.",
-   "voice_r": "Faux ! C'est Podgorica !",
+   "voice_r": "Faux ! C'est Podgorica, au Monténégro !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Conakry est la capitale de la Libye.",
-   "voice_r": "Faux ! C'est Tripoli !",
+   "voice_r": "Faux ! C'est Tripoli, en Libye !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Saint-Domingue est la capitale de la République dominicaine.",
-   "voice_r": "Vrai ! C'est bien Saint-Domingue !",
+   "voice_r": "Vrai ! C'est bien Saint-Domingue, en République dominicaine !",
    "level": "EXTREME",
    "source": ""
   }

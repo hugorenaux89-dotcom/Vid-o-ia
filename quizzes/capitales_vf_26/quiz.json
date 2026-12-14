@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Varsovie est la capitale du Portugal.",
-   "voice_r": "Faux ! C'est Lisbonne !",
+   "voice_r": "Faux ! C'est Lisbonne, au Portugal !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Tallinn est la capitale de l'Italie.",
-   "voice_r": "Faux ! C'est Rome !",
+   "voice_r": "Faux ! C'est Rome, en Italie !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Stockholm est la capitale de la Suède.",
-   "voice_r": "Vrai ! C'est bien Stockholm !",
+   "voice_r": "Vrai ! C'est bien Stockholm, en Suède !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Kiev est la capitale de l'Ukraine.",
-   "voice_r": "Vrai ! C'est bien Kiev !",
+   "voice_r": "Vrai ! C'est bien Kiev, en Ukraine !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Budapest est la capitale des Pays-Bas.",
-   "voice_r": "Faux ! C'est Amsterdam !",
+   "voice_r": "Faux ! C'est Amsterdam, aux Pays-Bas !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Prague est la capitale de Monaco.",
-   "voice_r": "Faux ! C'est Monaco !",
+   "voice_r": "Faux ! C'est Monaco, à Monaco !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Bagdad est la capitale de l'Irak.",
-   "voice_r": "Vrai ! C'est bien Bagdad !",
+   "voice_r": "Vrai ! C'est bien Bagdad, en Irak !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Chisinau est la capitale de la Moldavie.",
-   "voice_r": "Vrai ! C'est bien Chisinau !",
+   "voice_r": "Vrai ! C'est bien Chisinau, en Moldavie !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Sarajevo est la capitale de la Bosnie-Herzégovine.",
-   "voice_r": "Vrai ! C'est bien Sarajevo !",
+   "voice_r": "Vrai ! C'est bien Sarajevo, en Bosnie-Herzégovine !",
    "level": "EXTREME",
    "source": ""
   },

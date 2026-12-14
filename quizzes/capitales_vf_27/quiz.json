@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Copenhague est la capitale de la Belgique.",
-   "voice_r": "Faux ! C'est Bruxelles !",
+   "voice_r": "Faux ! C'est Bruxelles, en Belgique !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Accra est la capitale du Maroc.",
-   "voice_r": "Faux ! C'est Rabat !",
+   "voice_r": "Faux ! C'est Rabat, au Maroc !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Madrid est la capitale de la Norvège.",
-   "voice_r": "Faux ! C'est Oslo !",
+   "voice_r": "Faux ! C'est Oslo, en Norvège !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Bogota est la capitale de l'Argentine.",
-   "voice_r": "Faux ! C'est Buenos Aires !",
+   "voice_r": "Faux ! C'est Buenos Aires, en Argentine !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Buenos Aires est la capitale de la Jamaïque.",
-   "voice_r": "Faux ! C'est Kingston !",
+   "voice_r": "Faux ! C'est Kingston, en Jamaïque !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Nicosie est la capitale de l'Islande.",
-   "voice_r": "Faux ! C'est Reykjavik !",
+   "voice_r": "Faux ! C'est Reykjavik, en Islande !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Bamako est la capitale du Mali.",
-   "voice_r": "Vrai ! C'est bien Bamako !",
+   "voice_r": "Vrai ! C'est bien Bamako, au Mali !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Guatemala est la capitale du Guatemala.",
-   "voice_r": "Vrai ! C'est bien Guatemala !",
+   "voice_r": "Vrai ! C'est bien Guatemala, au Guatemala !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Berlin est la capitale de la Slovénie.",
-   "voice_r": "Faux ! C'est Ljubljana !",
+   "voice_r": "Faux ! C'est Ljubljana, en Slovénie !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Niamey est la capitale du Rwanda.",
-   "voice_r": "Faux ! C'est Kigali !",
+   "voice_r": "Faux ! C'est Kigali, au Rwanda !",
    "level": "EXTREME",
    "source": ""
   }

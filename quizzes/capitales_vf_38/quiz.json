@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "N'Djaména est la capitale de l'Algérie.",
-   "voice_r": "Faux ! C'est Alger !",
+   "voice_r": "Faux ! C'est Alger, en Algérie !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Skopje est la capitale de l'Allemagne.",
-   "voice_r": "Faux ! C'est Berlin !",
+   "voice_r": "Faux ! C'est Berlin, en Allemagne !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Kingston est la capitale de la Jamaïque.",
-   "voice_r": "Vrai ! C'est bien Kingston !",
+   "voice_r": "Vrai ! C'est bien Kingston, en Jamaïque !",
    "level": "FACILE",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Buenos Aires est la capitale de l'Argentine.",
-   "voice_r": "Vrai ! C'est bien Buenos Aires !",
+   "voice_r": "Vrai ! C'est bien Buenos Aires, en Argentine !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Damas est la capitale de l'Indonésie.",
-   "voice_r": "Faux ! C'est Jakarta !",
+   "voice_r": "Faux ! C'est Jakarta, en Indonésie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Saint-Domingue est la capitale de la Colombie.",
-   "voice_r": "Faux ! C'est Bogota !",
+   "voice_r": "Faux ! C'est Bogota, en Colombie !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Canberra est la capitale de la Papouasie-Nouvelle-Guinée.",
-   "voice_r": "Faux ! C'est Port Moresby !",
+   "voice_r": "Faux ! C'est Port Moresby, en Papouasie-Nouvelle-Guinée !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Alger est la capitale du Tchad.",
-   "voice_r": "Faux ! C'est N'Djaména !",
+   "voice_r": "Faux ! C'est N'Djaména, au Tchad !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Phnom Penh est la capitale du Cambodge.",
-   "voice_r": "Vrai ! C'est bien Phnom Penh !",
+   "voice_r": "Vrai ! C'est bien Phnom Penh, au Cambodge !",
    "level": "EXTREME",
    "source": ""
   }

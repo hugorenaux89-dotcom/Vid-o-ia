@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Paris est la capitale de la Belgique.",
-   "voice_r": "Faux ! C'est Bruxelles !",
+   "voice_r": "Faux ! C'est Bruxelles, en Belgique !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Minsk est la capitale de l'Espagne.",
-   "voice_r": "Faux ! C'est Madrid !",
+   "voice_r": "Faux ! C'est Madrid, en Espagne !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Berne est la capitale de la Suisse.",
-   "voice_r": "Vrai ! C'est bien Berne !",
+   "voice_r": "Vrai ! C'est bien Berne, en Suisse !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Buenos Aires est la capitale de l'Argentine.",
-   "voice_r": "Vrai ! C'est bien Buenos Aires !",
+   "voice_r": "Vrai ! C'est bien Buenos Aires, en Argentine !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Bucarest est la capitale de la Croatie.",
-   "voice_r": "Faux ! C'est Zagreb !",
+   "voice_r": "Faux ! C'est Zagreb, en Croatie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Brasilia est la capitale d'Haïti.",
-   "voice_r": "Faux ! C'est Port-au-Prince !",
+   "voice_r": "Faux ! C'est Port-au-Prince, en Haïti !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Libreville est la capitale de l'Éthiopie.",
-   "voice_r": "Faux ! C'est Addis-Abeba !",
+   "voice_r": "Faux ! C'est Addis-Abeba, en Éthiopie !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Thimphou est la capitale du Bhoutan.",
-   "voice_r": "Vrai ! C'est bien Thimphou !",
+   "voice_r": "Vrai ! C'est bien Thimphou, au Bhoutan !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Luanda est la capitale de l'Angola.",
-   "voice_r": "Vrai ! C'est bien Luanda !",
+   "voice_r": "Vrai ! C'est bien Luanda, en Angola !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Port-au-Prince est la capitale de la République dominicaine.",
-   "voice_r": "Faux ! C'est Saint-Domingue !",
+   "voice_r": "Faux ! C'est Saint-Domingue, en République dominicaine !",
    "level": "EXTREME",
    "source": ""
   }

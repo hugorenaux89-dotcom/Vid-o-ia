@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Port-au-Prince est la capitale des États-Unis.",
-   "voice_r": "Faux ! C'est Washington !",
+   "voice_r": "Faux ! C'est Washington, aux États-Unis !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "New Delhi est la capitale de l'Inde.",
-   "voice_r": "Vrai ! C'est bien New Delhi !",
+   "voice_r": "Vrai ! C'est bien New Delhi, en Inde !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Yaoundé est la capitale du Cameroun.",
-   "voice_r": "Vrai ! C'est bien Yaoundé !",
+   "voice_r": "Vrai ! C'est bien Yaoundé, au Cameroun !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Varsovie est la capitale de l'Irlande.",
-   "voice_r": "Faux ! C'est Dublin !",
+   "voice_r": "Faux ! C'est Dublin, en Irlande !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Bagdad est la capitale de la Corée du Sud.",
-   "voice_r": "Faux ! C'est Séoul !",
+   "voice_r": "Faux ! C'est Séoul, en Corée du Sud !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Dakar est la capitale du Burkina Faso.",
-   "voice_r": "Faux ! C'est Ouagadougou !",
+   "voice_r": "Faux ! C'est Ouagadougou, au Burkina Faso !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Riyad est la capitale de l'Arabie saoudite.",
-   "voice_r": "Vrai ! C'est bien Riyad !",
+   "voice_r": "Vrai ! C'est bien Riyad, en Arabie saoudite !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Bratislava est la capitale de l'Estonie.",
-   "voice_r": "Faux ! C'est Tallinn !",
+   "voice_r": "Faux ! C'est Tallinn, en Estonie !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "La Havane est la capitale de l'Uruguay.",
-   "voice_r": "Faux ! C'est Montevideo !",
+   "voice_r": "Faux ! C'est Montevideo, en Uruguay !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Panama est la capitale du Costa Rica.",
-   "voice_r": "Faux ! C'est San José !",
+   "voice_r": "Faux ! C'est San José, au Costa Rica !",
    "level": "EXTREME",
    "source": ""
   }

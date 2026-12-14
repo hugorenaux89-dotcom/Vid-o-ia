@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Washington est la capitale du Canada.",
-   "voice_r": "Faux ! C'est Ottawa !",
+   "voice_r": "Faux ! C'est Ottawa, au Canada !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Quito est la capitale du Brésil.",
-   "voice_r": "Faux ! C'est Brasilia !",
+   "voice_r": "Faux ! C'est Brasilia, au Brésil !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Amsterdam est la capitale des Pays-Bas.",
-   "voice_r": "Vrai ! C'est bien Amsterdam !",
+   "voice_r": "Vrai ! C'est bien Amsterdam, aux Pays-Bas !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Yamoussoukro est la capitale de la Côte d'Ivoire.",
-   "voice_r": "Vrai ! C'est bien Yamoussoukro !",
+   "voice_r": "Vrai ! C'est bien Yamoussoukro, en Côte d'Ivoire !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Yaoundé est la capitale du Cameroun.",
-   "voice_r": "Vrai ! C'est bien Yaoundé !",
+   "voice_r": "Vrai ! C'est bien Yaoundé, au Cameroun !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Luxembourg est la capitale du Luxembourg.",
-   "voice_r": "Vrai ! C'est bien Luxembourg !",
+   "voice_r": "Vrai ! C'est bien Luxembourg, au Luxembourg !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Kaboul est la capitale des Philippines.",
-   "voice_r": "Faux ! C'est Manille !",
+   "voice_r": "Faux ! C'est Manille, aux Philippines !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Vrai",
    "big": "VRAI !",
    "voice_q": "Kigali est la capitale du Rwanda.",
-   "voice_r": "Vrai ! C'est bien Kigali !",
+   "voice_r": "Vrai ! C'est bien Kigali, au Rwanda !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Sucre est la capitale du Guatemala.",
-   "voice_r": "Faux ! C'est Guatemala !",
+   "voice_r": "Faux ! C'est Guatemala, au Guatemala !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Berlin est la capitale du Monténégro.",
-   "voice_r": "Faux ! C'est Podgorica !",
+   "voice_r": "Faux ! C'est Podgorica, au Monténégro !",
    "level": "EXTREME",
    "source": ""
   }
