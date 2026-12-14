@@ -24,7 +24,7 @@
    "short": "Rabat",
    "big": "RABAT",
    "voice_q": "Quelle est la capitale du Maroc ?",
-   "voice_r": "Rabat !",
+   "voice_r": "C'est Rabat !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Brasilia",
    "big": "BRASILIA",
    "voice_q": "Capitale du Brésil ?",
-   "voice_r": "Brasilia !",
+   "voice_r": "C'est Brasilia !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Kingston",
    "big": "KINGSTON",
    "voice_q": "Capitale de la Jamaïque ?",
-   "voice_r": "Kingston !",
+   "voice_r": "C'est Kingston !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Stockholm",
    "big": "STOCKHOLM",
    "voice_q": "Capitale de la Suède ?",
-   "voice_r": "Stockholm !",
+   "voice_r": "C'est Stockholm !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Berne",
    "big": "BERNE",
    "voice_q": "Capitale de la Suisse ?",
-   "voice_r": "Berne !",
+   "voice_r": "C'est Berne !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Manille",
    "big": "MANILLE",
    "voice_q": "Capitale des Philippines ?",
-   "voice_r": "Manille !",
+   "voice_r": "C'est Manille !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Singapour",
    "big": "SINGAPOUR",
    "voice_q": "Capitale de Singapour ?",
-   "voice_r": "Singapour !",
+   "voice_r": "C'est Singapour !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Dacca",
    "big": "DACCA",
    "voice_q": "Capitale du Bangladesh ?",
-   "voice_r": "Dacca !",
+   "voice_r": "C'est Dacca !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Podgorica",
    "big": "PODGORICA",
    "voice_q": "Capitale du Monténégro ?",
-   "voice_r": "Podgorica !",
+   "voice_r": "C'est Podgorica !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Kaboul",
    "big": "KABOUL",
    "voice_q": "Capitale de l'Afghanistan ?",
-   "voice_r": "Kaboul !",
+   "voice_r": "C'est Kaboul !",
    "level": "EXTREME",
    "source": ""
   }

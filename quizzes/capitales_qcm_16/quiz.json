@@ -31,7 +31,7 @@
    "short": "Madrid",
    "big": "B. MADRID",
    "voice_q": "Quelle est la capitale de l'Espagne ?",
-   "voice_r": "Madrid !",
+   "voice_r": "C'est Madrid !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Tokyo",
    "big": "B. TOKYO",
    "voice_q": "Quelle est la capitale du Japon ?",
-   "voice_r": "Tokyo !",
+   "voice_r": "C'est Tokyo !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Séoul",
    "big": "D. SÉOUL",
    "voice_q": "Quelle est la capitale de la Corée du Sud ?",
-   "voice_r": "Séoul !",
+   "voice_r": "C'est Séoul !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Ankara",
    "big": "C. ANKARA",
    "voice_q": "Quelle est la capitale de la Turquie ?",
-   "voice_r": "Ankara !",
+   "voice_r": "C'est Ankara !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Amsterdam",
    "big": "B. AMSTERDAM",
    "voice_q": "Quelle est la capitale des Pays-Bas ?",
-   "voice_r": "Amsterdam !",
+   "voice_r": "C'est Amsterdam !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Budapest",
    "big": "A. BUDAPEST",
    "voice_q": "Quelle est la capitale de la Hongrie ?",
-   "voice_r": "Budapest !",
+   "voice_r": "C'est Budapest !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Reykjavik",
    "big": "D. REYKJAVIK",
    "voice_q": "Quelle est la capitale de l'Islande ?",
-   "voice_r": "Reykjavik !",
+   "voice_r": "C'est Reykjavik !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Khartoum",
    "big": "A. KHARTOUM",
    "voice_q": "Quelle est la capitale du Soudan ?",
-   "voice_r": "Khartoum !",
+   "voice_r": "C'est Khartoum !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Sarajevo",
    "big": "D. SARAJEVO",
    "voice_q": "Quelle est la capitale de la Bosnie-Herzégovine ?",
-   "voice_r": "Sarajevo !",
+   "voice_r": "C'est Sarajevo !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "La Valette",
    "big": "B. LA VALETTE",
    "voice_q": "Quelle est la capitale de Malte ?",
-   "voice_r": "La Valette !",
+   "voice_r": "C'est La Valette !",
    "level": "EXTREME",
    "source": ""
   }

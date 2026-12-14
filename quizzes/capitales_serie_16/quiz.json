@@ -24,7 +24,7 @@
    "short": "Paris",
    "big": "PARIS",
    "voice_q": "Quelle est la capitale de la France ?",
-   "voice_r": "Paris !",
+   "voice_r": "C'est Paris !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Le Caire",
    "big": "LE CAIRE",
    "voice_q": "Capitale de l'Égypte ?",
-   "voice_r": "Le Caire !",
+   "voice_r": "C'est Le Caire !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Ankara",
    "big": "ANKARA",
    "voice_q": "Capitale de la Turquie ?",
-   "voice_r": "Ankara !",
+   "voice_r": "C'est Ankara !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Pretoria",
    "big": "PRETORIA",
    "voice_q": "Capitale de l'Afrique du Sud ?",
-   "voice_r": "Pretoria !",
+   "voice_r": "C'est Pretoria !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Bangkok",
    "big": "BANGKOK",
    "voice_q": "Capitale de la Thaïlande ?",
-   "voice_r": "Bangkok !",
+   "voice_r": "C'est Bangkok !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Téhéran",
    "big": "TÉHÉRAN",
    "voice_q": "Capitale de l'Iran ?",
-   "voice_r": "Téhéran !",
+   "voice_r": "C'est Téhéran !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Reykjavik",
    "big": "REYKJAVIK",
    "voice_q": "Capitale de l'Islande ?",
-   "voice_r": "Reykjavik !",
+   "voice_r": "C'est Reykjavik !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Podgorica",
    "big": "PODGORICA",
    "voice_q": "Capitale du Monténégro ?",
-   "voice_r": "Podgorica !",
+   "voice_r": "C'est Podgorica !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Tachkent",
    "big": "TACHKENT",
    "voice_q": "Capitale de l'Ouzbékistan ?",
-   "voice_r": "Tachkent !",
+   "voice_r": "C'est Tachkent !",
    "level": "EXTREME",
    "source": ""
   }

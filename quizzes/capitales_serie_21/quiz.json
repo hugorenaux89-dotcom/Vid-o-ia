@@ -24,7 +24,7 @@
    "short": "Moscou",
    "big": "MOSCOU",
    "voice_q": "Quelle est la capitale de la Russie ?",
-   "voice_r": "Moscou !",
+   "voice_r": "C'est Moscou !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Mexico",
    "big": "MEXICO",
    "voice_q": "Capitale du Mexique ?",
-   "voice_r": "Mexico !",
+   "voice_r": "C'est Mexico !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Oslo",
    "big": "OSLO",
    "voice_q": "Capitale de la Norvège ?",
-   "voice_r": "Oslo !",
+   "voice_r": "C'est Oslo !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Pretoria",
    "big": "PRETORIA",
    "voice_q": "Capitale de l'Afrique du Sud ?",
-   "voice_r": "Pretoria !",
+   "voice_r": "C'est Pretoria !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Séoul",
    "big": "SÉOUL",
    "voice_q": "Capitale de la Corée du Sud ?",
-   "voice_r": "Séoul !",
+   "voice_r": "C'est Séoul !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Panama",
    "big": "PANAMA",
    "voice_q": "Capitale du Panama ?",
-   "voice_r": "Panama !",
+   "voice_r": "C'est Panama !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Riyad",
    "big": "RIYAD",
    "voice_q": "Capitale de l'Arabie saoudite ?",
-   "voice_r": "Riyad !",
+   "voice_r": "C'est Riyad !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "San José",
    "big": "SAN JOSÉ",
    "voice_q": "Capitale du Costa Rica ?",
-   "voice_r": "San José !",
+   "voice_r": "C'est San José !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Kampala",
    "big": "KAMPALA",
    "voice_q": "Capitale de l'Ouganda ?",
-   "voice_r": "Kampala !",
+   "voice_r": "C'est Kampala !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Montevideo",
    "big": "MONTEVIDEO",
    "voice_q": "Capitale de l'Uruguay ?",
-   "voice_r": "Montevideo !",
+   "voice_r": "C'est Montevideo !",
    "level": "EXTREME",
    "source": ""
   }

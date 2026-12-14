@@ -31,7 +31,7 @@
    "short": "Rabat",
    "big": "D. RABAT",
    "voice_q": "Quelle est la capitale du Maroc ?",
-   "voice_r": "Rabat !",
+   "voice_r": "C'est Rabat !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Berlin",
    "big": "A. BERLIN",
    "voice_q": "Quelle est la capitale de l'Allemagne ?",
-   "voice_r": "Berlin !",
+   "voice_r": "C'est Berlin !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Yamoussoukro",
    "big": "B. YAMOUSSOUKRO",
    "voice_q": "Quelle est la capitale de la Côte d'Ivoire ?",
-   "voice_r": "Yamoussoukro !",
+   "voice_r": "C'est Yamoussoukro !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Dublin",
    "big": "B. DUBLIN",
    "voice_q": "Quelle est la capitale de l'Irlande ?",
-   "voice_r": "Dublin !",
+   "voice_r": "C'est Dublin !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Berne",
    "big": "D. BERNE",
    "voice_q": "Quelle est la capitale de la Suisse ?",
-   "voice_r": "Berne !",
+   "voice_r": "C'est Berne !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Port-au-Prince",
    "big": "C. PORT-AU-PRINCE",
    "voice_q": "Quelle est la capitale d'Haïti ?",
-   "voice_r": "Port-au-Prince !",
+   "voice_r": "C'est Port-au-Prince !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Sofia",
    "big": "A. SOFIA",
    "voice_q": "Quelle est la capitale de la Bulgarie ?",
-   "voice_r": "Sofia !",
+   "voice_r": "C'est Sofia !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Thimphou",
    "big": "D. THIMPHOU",
    "voice_q": "Quelle est la capitale du Bhoutan ?",
-   "voice_r": "Thimphou !",
+   "voice_r": "C'est Thimphou !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Guatemala",
    "big": "B. GUATEMALA",
    "voice_q": "Quelle est la capitale du Guatemala ?",
-   "voice_r": "Guatemala !",
+   "voice_r": "C'est Guatemala !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Montevideo",
    "big": "D. MONTEVIDEO",
    "voice_q": "Quelle est la capitale de l'Uruguay ?",
-   "voice_r": "Montevideo !",
+   "voice_r": "C'est Montevideo !",
    "level": "EXTREME",
    "source": ""
   }

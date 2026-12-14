@@ -31,7 +31,7 @@
    "short": "Mexico",
    "big": "C. MEXICO",
    "voice_q": "Quelle est la capitale du Mexique ?",
-   "voice_r": "Mexico !",
+   "voice_r": "C'est Mexico !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Le Caire",
    "big": "D. LE CAIRE",
    "voice_q": "Quelle est la capitale de l'Égypte ?",
-   "voice_r": "Le Caire !",
+   "voice_r": "C'est Le Caire !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Ankara",
    "big": "A. ANKARA",
    "voice_q": "Quelle est la capitale de la Turquie ?",
-   "voice_r": "Ankara !",
+   "voice_r": "C'est Ankara !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Oslo",
    "big": "A. OSLO",
    "voice_q": "Quelle est la capitale de la Norvège ?",
-   "voice_r": "Oslo !",
+   "voice_r": "C'est Oslo !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Zagreb",
    "big": "B. ZAGREB",
    "voice_q": "Quelle est la capitale de la Croatie ?",
-   "voice_r": "Zagreb !",
+   "voice_r": "C'est Zagreb !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Bamako",
    "big": "C. BAMAKO",
    "voice_q": "Quelle est la capitale du Mali ?",
-   "voice_r": "Bamako !",
+   "voice_r": "C'est Bamako !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Kinshasa",
    "big": "C. KINSHASA",
    "voice_q": "Quelle est la capitale de la RD Congo ?",
-   "voice_r": "Kinshasa !",
+   "voice_r": "C'est Kinshasa !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "San José",
    "big": "D. SAN JOSÉ",
    "voice_q": "Quelle est la capitale du Costa Rica ?",
-   "voice_r": "San José !",
+   "voice_r": "C'est San José !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Tallinn",
    "big": "B. TALLINN",
    "voice_q": "Quelle est la capitale de l'Estonie ?",
-   "voice_r": "Tallinn !",
+   "voice_r": "C'est Tallinn !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Bratislava",
    "big": "C. BRATISLAVA",
    "voice_q": "Quelle est la capitale de la Slovaquie ?",
-   "voice_r": "Bratislava !",
+   "voice_r": "C'est Bratislava !",
    "level": "EXTREME",
    "source": ""
   }

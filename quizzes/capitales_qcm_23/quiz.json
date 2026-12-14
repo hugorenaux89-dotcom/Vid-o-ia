@@ -31,7 +31,7 @@
    "short": "Rome",
    "big": "C. ROME",
    "voice_q": "Quelle est la capitale de l'Italie ?",
-   "voice_r": "Rome !",
+   "voice_r": "C'est Rome !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Moscou",
    "big": "D. MOSCOU",
    "voice_q": "Quelle est la capitale de la Russie ?",
-   "voice_r": "Moscou !",
+   "voice_r": "C'est Moscou !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Stockholm",
    "big": "C. STOCKHOLM",
    "voice_q": "Quelle est la capitale de la Suède ?",
-   "voice_r": "Stockholm !",
+   "voice_r": "C'est Stockholm !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Ankara",
    "big": "A. ANKARA",
    "voice_q": "Quelle est la capitale de la Turquie ?",
-   "voice_r": "Ankara !",
+   "voice_r": "C'est Ankara !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Buenos Aires",
    "big": "A. BUENOS AIRES",
    "voice_q": "Quelle est la capitale de l'Argentine ?",
-   "voice_r": "Buenos Aires !",
+   "voice_r": "C'est Buenos Aires !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Prague",
    "big": "A. PRAGUE",
    "voice_q": "Quelle est la capitale de la Tchéquie ?",
-   "voice_r": "Prague !",
+   "voice_r": "C'est Prague !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Bagdad",
    "big": "B. BAGDAD",
    "voice_q": "Quelle est la capitale de l'Irak ?",
-   "voice_r": "Bagdad !",
+   "voice_r": "C'est Bagdad !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Amman",
    "big": "D. AMMAN",
    "voice_q": "Quelle est la capitale de la Jordanie ?",
-   "voice_r": "Amman !",
+   "voice_r": "C'est Amman !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Lomé",
    "big": "C. LOMÉ",
    "voice_q": "Quelle est la capitale du Togo ?",
-   "voice_r": "Lomé !",
+   "voice_r": "C'est Lomé !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Dacca",
    "big": "D. DACCA",
    "voice_q": "Quelle est la capitale du Bangladesh ?",
-   "voice_r": "Dacca !",
+   "voice_r": "C'est Dacca !",
    "level": "EXTREME",
    "source": ""
   }

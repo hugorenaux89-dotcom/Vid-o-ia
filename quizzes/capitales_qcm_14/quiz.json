@@ -31,7 +31,7 @@
    "short": "Londres",
    "big": "D. LONDRES",
    "voice_q": "Quelle est la capitale du Royaume-Uni ?",
-   "voice_r": "Londres !",
+   "voice_r": "C'est Londres !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Alger",
    "big": "C. ALGER",
    "voice_q": "Quelle est la capitale de l'Algérie ?",
-   "voice_r": "Alger !",
+   "voice_r": "C'est Alger !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Helsinki",
    "big": "B. HELSINKI",
    "voice_q": "Quelle est la capitale de la Finlande ?",
-   "voice_r": "Helsinki !",
+   "voice_r": "C'est Helsinki !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Kiev",
    "big": "D. KIEV",
    "voice_q": "Quelle est la capitale de l'Ukraine ?",
-   "voice_r": "Kiev !",
+   "voice_r": "C'est Kiev !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Wellington",
    "big": "D. WELLINGTON",
    "voice_q": "Quelle est la capitale de la Nouvelle-Zélande ?",
-   "voice_r": "Wellington !",
+   "voice_r": "C'est Wellington !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Téhéran",
    "big": "D. TÉHÉRAN",
    "voice_q": "Quelle est la capitale de l'Iran ?",
-   "voice_r": "Téhéran !",
+   "voice_r": "C'est Téhéran !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Doha",
    "big": "C. DOHA",
    "voice_q": "Quelle est la capitale du Qatar ?",
-   "voice_r": "Doha !",
+   "voice_r": "C'est Doha !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Minsk",
    "big": "A. MINSK",
    "voice_q": "Quelle est la capitale de la Biélorussie ?",
-   "voice_r": "Minsk !",
+   "voice_r": "C'est Minsk !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Damas",
    "big": "B. DAMAS",
    "voice_q": "Quelle est la capitale de la Syrie ?",
-   "voice_r": "Damas !",
+   "voice_r": "C'est Damas !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Podgorica",
    "big": "D. PODGORICA",
    "voice_q": "Quelle est la capitale du Monténégro ?",
-   "voice_r": "Podgorica !",
+   "voice_r": "C'est Podgorica !",
    "level": "EXTREME",
    "source": ""
   }

@@ -24,7 +24,7 @@
    "short": "Rabat",
    "big": "RABAT",
    "voice_q": "Quelle est la capitale du Maroc ?",
-   "voice_r": "Rabat !",
+   "voice_r": "C'est Rabat !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Rome",
    "big": "ROME",
    "voice_q": "Capitale de l'Italie ?",
-   "voice_r": "Rome !",
+   "voice_r": "C'est Rome !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Kiev",
    "big": "KIEV",
    "voice_q": "Capitale de l'Ukraine ?",
-   "voice_r": "Kiev !",
+   "voice_r": "C'est Kiev !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Helsinki",
    "big": "HELSINKI",
    "voice_q": "Capitale de la Finlande ?",
-   "voice_r": "Helsinki !",
+   "voice_r": "C'est Helsinki !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Zagreb",
    "big": "ZAGREB",
    "voice_q": "Capitale de la Croatie ?",
-   "voice_r": "Zagreb !",
+   "voice_r": "C'est Zagreb !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Kinshasa",
    "big": "KINSHASA",
    "voice_q": "Capitale de la RD Congo ?",
-   "voice_r": "Kinshasa !",
+   "voice_r": "C'est Kinshasa !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Singapour",
    "big": "SINGAPOUR",
    "voice_q": "Capitale de Singapour ?",
-   "voice_r": "Singapour !",
+   "voice_r": "C'est Singapour !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Kaboul",
    "big": "KABOUL",
    "voice_q": "Capitale de l'Afghanistan ?",
-   "voice_r": "Kaboul !",
+   "voice_r": "C'est Kaboul !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Guatemala",
    "big": "GUATEMALA",
    "voice_q": "Capitale du Guatemala ?",
-   "voice_r": "Guatemala !",
+   "voice_r": "C'est Guatemala !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Phnom Penh",
    "big": "PHNOM PENH",
    "voice_q": "Capitale du Cambodge ?",
-   "voice_r": "Phnom Penh !",
+   "voice_r": "C'est Phnom Penh !",
    "level": "EXTREME",
    "source": ""
   }

@@ -31,7 +31,7 @@
    "short": "Washington",
    "big": "C. WASHINGTON",
    "voice_q": "Quelle est la capitale des États-Unis ?",
-   "voice_r": "Washington !",
+   "voice_r": "C'est Washington !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Mexico",
    "big": "C. MEXICO",
    "voice_q": "Quelle est la capitale du Mexique ?",
-   "voice_r": "Mexico !",
+   "voice_r": "C'est Mexico !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Yamoussoukro",
    "big": "D. YAMOUSSOUKRO",
    "voice_q": "Quelle est la capitale de la Côte d'Ivoire ?",
-   "voice_r": "Yamoussoukro !",
+   "voice_r": "C'est Yamoussoukro !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Vienne",
    "big": "D. VIENNE",
    "voice_q": "Quelle est la capitale de l'Autriche ?",
-   "voice_r": "Vienne !",
+   "voice_r": "C'est Vienne !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Bangkok",
    "big": "B. BANGKOK",
    "voice_q": "Quelle est la capitale de la Thaïlande ?",
-   "voice_r": "Bangkok !",
+   "voice_r": "C'est Bangkok !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Manille",
    "big": "D. MANILLE",
    "voice_q": "Quelle est la capitale des Philippines ?",
-   "voice_r": "Manille !",
+   "voice_r": "C'est Manille !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Abou Dabi",
    "big": "B. ABOU DABI",
    "voice_q": "Quelle est la capitale des Émirats arabes unis ?",
-   "voice_r": "Abou Dabi !",
+   "voice_r": "C'est Abou Dabi !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Porto-Novo",
    "big": "D. PORTO-NOVO",
    "voice_q": "Quelle est la capitale du Bénin ?",
-   "voice_r": "Porto-Novo !",
+   "voice_r": "C'est Porto-Novo !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Asuncion",
    "big": "C. ASUNCION",
    "voice_q": "Quelle est la capitale du Paraguay ?",
-   "voice_r": "Asuncion !",
+   "voice_r": "C'est Asuncion !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Thimphou",
    "big": "C. THIMPHOU",
    "voice_q": "Quelle est la capitale du Bhoutan ?",
-   "voice_r": "Thimphou !",
+   "voice_r": "C'est Thimphou !",
    "level": "EXTREME",
    "source": ""
   }

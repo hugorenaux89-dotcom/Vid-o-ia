@@ -31,7 +31,7 @@
    "short": "Athènes",
    "big": "A. ATHÈNES",
    "voice_q": "Quelle est la capitale de la Grèce ?",
-   "voice_r": "Athènes !",
+   "voice_r": "C'est Athènes !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Londres",
    "big": "B. LONDRES",
    "voice_q": "Quelle est la capitale du Royaume-Uni ?",
-   "voice_r": "Londres !",
+   "voice_r": "C'est Londres !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Kiev",
    "big": "A. KIEV",
    "voice_q": "Quelle est la capitale de l'Ukraine ?",
-   "voice_r": "Kiev !",
+   "voice_r": "C'est Kiev !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Varsovie",
    "big": "C. VARSOVIE",
    "voice_q": "Quelle est la capitale de la Pologne ?",
-   "voice_r": "Varsovie !",
+   "voice_r": "C'est Varsovie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "La Havane",
    "big": "A. LA HAVANE",
    "voice_q": "Quelle est la capitale de Cuba ?",
-   "voice_r": "La Havane !",
+   "voice_r": "C'est La Havane !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Addis-Abeba",
    "big": "D. ADDIS-ABEBA",
    "voice_q": "Quelle est la capitale de l'Éthiopie ?",
-   "voice_r": "Addis-Abeba !",
+   "voice_r": "C'est Addis-Abeba !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Suva",
    "big": "C. SUVA",
    "voice_q": "Quelle est la capitale des Fidji ?",
-   "voice_r": "Suva !",
+   "voice_r": "C'est Suva !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Luanda",
    "big": "B. LUANDA",
    "voice_q": "Quelle est la capitale de l'Angola ?",
-   "voice_r": "Luanda !",
+   "voice_r": "C'est Luanda !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Minsk",
    "big": "A. MINSK",
    "voice_q": "Quelle est la capitale de la Biélorussie ?",
-   "voice_r": "Minsk !",
+   "voice_r": "C'est Minsk !",
    "level": "EXTREME",
    "source": ""
   }

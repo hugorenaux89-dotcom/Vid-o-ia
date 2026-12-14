@@ -24,7 +24,7 @@
    "short": "Madrid",
    "big": "MADRID",
    "voice_q": "Quelle est la capitale de l'Espagne ?",
-   "voice_r": "Madrid !",
+   "voice_r": "C'est Madrid !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Lisbonne",
    "big": "LISBONNE",
    "voice_q": "Capitale du Portugal ?",
-   "voice_r": "Lisbonne !",
+   "voice_r": "C'est Lisbonne !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Berne",
    "big": "BERNE",
    "voice_q": "Capitale de la Suisse ?",
-   "voice_r": "Berne !",
+   "voice_r": "C'est Berne !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Amsterdam",
    "big": "AMSTERDAM",
    "voice_q": "Capitale des Pays-Bas ?",
-   "voice_r": "Amsterdam !",
+   "voice_r": "C'est Amsterdam !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Budapest",
    "big": "BUDAPEST",
    "voice_q": "Capitale de la Hongrie ?",
-   "voice_r": "Budapest !",
+   "voice_r": "C'est Budapest !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Prague",
    "big": "PRAGUE",
    "voice_q": "Capitale de la Tchéquie ?",
-   "voice_r": "Prague !",
+   "voice_r": "C'est Prague !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Astana",
    "big": "ASTANA",
    "voice_q": "Capitale du Kazakhstan ?",
-   "voice_r": "Astana !",
+   "voice_r": "C'est Astana !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Riga",
    "big": "RIGA",
    "voice_q": "Capitale de la Lettonie ?",
-   "voice_r": "Riga !",
+   "voice_r": "C'est Riga !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Kampala",
    "big": "KAMPALA",
    "voice_q": "Capitale de l'Ouganda ?",
-   "voice_r": "Kampala !",
+   "voice_r": "C'est Kampala !",
    "level": "EXTREME",
    "source": ""
   }

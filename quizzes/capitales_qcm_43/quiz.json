@@ -31,7 +31,7 @@
    "short": "Washington",
    "big": "A. WASHINGTON",
    "voice_q": "Quelle est la capitale des États-Unis ?",
-   "voice_r": "Washington !",
+   "voice_r": "C'est Washington !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Berlin",
    "big": "A. BERLIN",
    "voice_q": "Quelle est la capitale de l'Allemagne ?",
-   "voice_r": "Berlin !",
+   "voice_r": "C'est Berlin !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Bangkok",
    "big": "D. BANGKOK",
    "voice_q": "Quelle est la capitale de la Thaïlande ?",
-   "voice_r": "Bangkok !",
+   "voice_r": "C'est Bangkok !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Buenos Aires",
    "big": "A. BUENOS AIRES",
    "voice_q": "Quelle est la capitale de l'Argentine ?",
-   "voice_r": "Buenos Aires !",
+   "voice_r": "C'est Buenos Aires !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Varsovie",
    "big": "D. VARSOVIE",
    "voice_q": "Quelle est la capitale de la Pologne ?",
-   "voice_r": "Varsovie !",
+   "voice_r": "C'est Varsovie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Beyrouth",
    "big": "C. BEYROUTH",
    "voice_q": "Quelle est la capitale du Liban ?",
-   "voice_r": "Beyrouth !",
+   "voice_r": "C'est Beyrouth !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Lima",
    "big": "C. LIMA",
    "voice_q": "Quelle est la capitale du Pérou ?",
-   "voice_r": "Lima !",
+   "voice_r": "C'est Lima !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Astana",
    "big": "A. ASTANA",
    "voice_q": "Quelle est la capitale du Kazakhstan ?",
-   "voice_r": "Astana !",
+   "voice_r": "C'est Astana !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Port-Louis",
    "big": "B. PORT-LOUIS",
    "voice_q": "Quelle est la capitale de Maurice ?",
-   "voice_r": "Port-Louis !",
+   "voice_r": "C'est Port-Louis !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Conakry",
    "big": "B. CONAKRY",
    "voice_q": "Quelle est la capitale de la Guinée ?",
-   "voice_r": "Conakry !",
+   "voice_r": "C'est Conakry !",
    "level": "EXTREME",
    "source": ""
   }

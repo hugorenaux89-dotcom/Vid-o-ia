@@ -31,7 +31,7 @@
    "short": "Athènes",
    "big": "B. ATHÈNES",
    "voice_q": "Quelle est la capitale de la Grèce ?",
-   "voice_r": "Athènes !",
+   "voice_r": "C'est Athènes !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Londres",
    "big": "A. LONDRES",
    "voice_q": "Quelle est la capitale du Royaume-Uni ?",
-   "voice_r": "Londres !",
+   "voice_r": "C'est Londres !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Berne",
    "big": "C. BERNE",
    "voice_q": "Quelle est la capitale de la Suisse ?",
-   "voice_r": "Berne !",
+   "voice_r": "C'est Berne !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Stockholm",
    "big": "B. STOCKHOLM",
    "voice_q": "Quelle est la capitale de la Suède ?",
-   "voice_r": "Stockholm !",
+   "voice_r": "C'est Stockholm !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Copenhague",
    "big": "C. COPENHAGUE",
    "voice_q": "Quelle est la capitale du Danemark ?",
-   "voice_r": "Copenhague !",
+   "voice_r": "C'est Copenhague !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Abou Dabi",
    "big": "C. ABOU DABI",
    "voice_q": "Quelle est la capitale des Émirats arabes unis ?",
-   "voice_r": "Abou Dabi !",
+   "voice_r": "C'est Abou Dabi !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Prague",
    "big": "C. PRAGUE",
    "voice_q": "Quelle est la capitale de la Tchéquie ?",
-   "voice_r": "Prague !",
+   "voice_r": "C'est Prague !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Ljubljana",
    "big": "D. LJUBLJANA",
    "voice_q": "Quelle est la capitale de la Slovénie ?",
-   "voice_r": "Ljubljana !",
+   "voice_r": "C'est Ljubljana !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Skopje",
    "big": "A. SKOPJE",
    "voice_q": "Quelle est la capitale de la Macédoine du Nord ?",
-   "voice_r": "Skopje !",
+   "voice_r": "C'est Skopje !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Port Moresby",
    "big": "B. PORT MORESBY",
    "voice_q": "Quelle est la capitale de la Papouasie-Nouvelle-Guinée ?",
-   "voice_r": "Port Moresby !",
+   "voice_r": "C'est Port Moresby !",
    "level": "EXTREME",
    "source": ""
   }

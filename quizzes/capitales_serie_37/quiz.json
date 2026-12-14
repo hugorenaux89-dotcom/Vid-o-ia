@@ -24,7 +24,7 @@
    "short": "Rabat",
    "big": "RABAT",
    "voice_q": "Quelle est la capitale du Maroc ?",
-   "voice_r": "Rabat !",
+   "voice_r": "C'est Rabat !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Lisbonne",
    "big": "LISBONNE",
    "voice_q": "Capitale du Portugal ?",
-   "voice_r": "Lisbonne !",
+   "voice_r": "C'est Lisbonne !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Varsovie",
    "big": "VARSOVIE",
    "voice_q": "Capitale de la Pologne ?",
-   "voice_r": "Varsovie !",
+   "voice_r": "C'est Varsovie !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Berne",
    "big": "BERNE",
    "voice_q": "Capitale de la Suisse ?",
-   "voice_r": "Berne !",
+   "voice_r": "C'est Berne !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Ankara",
    "big": "ANKARA",
    "voice_q": "Capitale de la Turquie ?",
-   "voice_r": "Ankara !",
+   "voice_r": "C'est Ankara !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Bagdad",
    "big": "BAGDAD",
    "voice_q": "Capitale de l'Irak ?",
-   "voice_r": "Bagdad !",
+   "voice_r": "C'est Bagdad !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Riyad",
    "big": "RIYAD",
    "voice_q": "Capitale de l'Arabie saoudite ?",
-   "voice_r": "Riyad !",
+   "voice_r": "C'est Riyad !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Ljubljana",
    "big": "LJUBLJANA",
    "voice_q": "Capitale de la Slovénie ?",
-   "voice_r": "Ljubljana !",
+   "voice_r": "C'est Ljubljana !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Quito",
    "big": "QUITO",
    "voice_q": "Capitale de l'Équateur ?",
-   "voice_r": "Quito !",
+   "voice_r": "C'est Quito !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "La Valette",
    "big": "LA VALETTE",
    "voice_q": "Capitale de Malte ?",
-   "voice_r": "La Valette !",
+   "voice_r": "C'est La Valette !",
    "level": "EXTREME",
    "source": ""
   }

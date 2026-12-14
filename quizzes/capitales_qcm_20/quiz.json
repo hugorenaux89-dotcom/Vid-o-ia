@@ -31,7 +31,7 @@
    "short": "Rabat",
    "big": "D. RABAT",
    "voice_q": "Quelle est la capitale du Maroc ?",
-   "voice_r": "Rabat !",
+   "voice_r": "C'est Rabat !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Berlin",
    "big": "D. BERLIN",
    "voice_q": "Quelle est la capitale de l'Allemagne ?",
-   "voice_r": "Berlin !",
+   "voice_r": "C'est Berlin !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Tunis",
    "big": "B. TUNIS",
    "voice_q": "Quelle est la capitale de la Tunisie ?",
-   "voice_r": "Tunis !",
+   "voice_r": "C'est Tunis !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Oslo",
    "big": "B. OSLO",
    "voice_q": "Quelle est la capitale de la Norvège ?",
-   "voice_r": "Oslo !",
+   "voice_r": "C'est Oslo !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Hanoï",
    "big": "C. HANOÏ",
    "voice_q": "Quelle est la capitale du Vietnam ?",
-   "voice_r": "Hanoï !",
+   "voice_r": "C'est Hanoï !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Nairobi",
    "big": "C. NAIROBI",
    "voice_q": "Quelle est la capitale du Kenya ?",
-   "voice_r": "Nairobi !",
+   "voice_r": "C'est Nairobi !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Riyad",
    "big": "B. RIYAD",
    "voice_q": "Quelle est la capitale de l'Arabie saoudite ?",
-   "voice_r": "Riyad !",
+   "voice_r": "C'est Riyad !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Vientiane",
    "big": "C. VIENTIANE",
    "voice_q": "Quelle est la capitale du Laos ?",
-   "voice_r": "Vientiane !",
+   "voice_r": "C'est Vientiane !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Montevideo",
    "big": "B. MONTEVIDEO",
    "voice_q": "Quelle est la capitale de l'Uruguay ?",
-   "voice_r": "Montevideo !",
+   "voice_r": "C'est Montevideo !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Riga",
    "big": "C. RIGA",
    "voice_q": "Quelle est la capitale de la Lettonie ?",
-   "voice_r": "Riga !",
+   "voice_r": "C'est Riga !",
    "level": "EXTREME",
    "source": ""
   }

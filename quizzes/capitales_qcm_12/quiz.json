@@ -31,7 +31,7 @@
    "short": "Paris",
    "big": "B. PARIS",
    "voice_q": "Quelle est la capitale de la France ?",
-   "voice_r": "Paris !",
+   "voice_r": "C'est Paris !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Berlin",
    "big": "B. BERLIN",
    "voice_q": "Quelle est la capitale de l'Allemagne ?",
-   "voice_r": "Berlin !",
+   "voice_r": "C'est Berlin !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Pretoria",
    "big": "D. PRETORIA",
    "voice_q": "Quelle est la capitale de l'Afrique du Sud ?",
-   "voice_r": "Pretoria !",
+   "voice_r": "C'est Pretoria !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Buenos Aires",
    "big": "A. BUENOS AIRES",
    "voice_q": "Quelle est la capitale de l'Argentine ?",
-   "voice_r": "Buenos Aires !",
+   "voice_r": "C'est Buenos Aires !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Zagreb",
    "big": "A. ZAGREB",
    "voice_q": "Quelle est la capitale de la Croatie ?",
-   "voice_r": "Zagreb !",
+   "voice_r": "C'est Zagreb !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Kuala Lumpur",
    "big": "C. KUALA LUMPUR",
    "voice_q": "Quelle est la capitale de la Malaisie ?",
-   "voice_r": "Kuala Lumpur !",
+   "voice_r": "C'est Kuala Lumpur !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Bogota",
    "big": "C. BOGOTA",
    "voice_q": "Quelle est la capitale de la Colombie ?",
-   "voice_r": "Bogota !",
+   "voice_r": "C'est Bogota !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Ljubljana",
    "big": "D. LJUBLJANA",
    "voice_q": "Quelle est la capitale de la Slovénie ?",
-   "voice_r": "Ljubljana !",
+   "voice_r": "C'est Ljubljana !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Quito",
    "big": "D. QUITO",
    "voice_q": "Quelle est la capitale de l'Équateur ?",
-   "voice_r": "Quito !",
+   "voice_r": "C'est Quito !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Tallinn",
    "big": "D. TALLINN",
    "voice_q": "Quelle est la capitale de l'Estonie ?",
-   "voice_r": "Tallinn !",
+   "voice_r": "C'est Tallinn !",
    "level": "EXTREME",
    "source": ""
   }

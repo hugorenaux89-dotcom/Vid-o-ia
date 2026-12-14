@@ -24,7 +24,7 @@
    "short": "Washington",
    "big": "WASHINGTON",
    "voice_q": "Quelle est la capitale des États-Unis ?",
-   "voice_r": "Washington !",
+   "voice_r": "C'est Washington !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Paris",
    "big": "PARIS",
    "voice_q": "Capitale de la France ?",
-   "voice_r": "Paris !",
+   "voice_r": "C'est Paris !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Zagreb",
    "big": "ZAGREB",
    "voice_q": "Capitale de la Croatie ?",
-   "voice_r": "Zagreb !",
+   "voice_r": "C'est Zagreb !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Helsinki",
    "big": "HELSINKI",
    "voice_q": "Capitale de la Finlande ?",
-   "voice_r": "Helsinki !",
+   "voice_r": "C'est Helsinki !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Varsovie",
    "big": "VARSOVIE",
    "voice_q": "Capitale de la Pologne ?",
-   "voice_r": "Varsovie !",
+   "voice_r": "C'est Varsovie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "La Havane",
    "big": "LA HAVANE",
    "voice_q": "Capitale de Cuba ?",
-   "voice_r": "La Havane !",
+   "voice_r": "C'est La Havane !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Prague",
    "big": "PRAGUE",
    "voice_q": "Capitale de la Tchéquie ?",
-   "voice_r": "Prague !",
+   "voice_r": "C'est Prague !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Oulan-Bator",
    "big": "OULAN-BATOR",
    "voice_q": "Capitale de la Mongolie ?",
-   "voice_r": "Oulan-Bator !",
+   "voice_r": "C'est Oulan-Bator !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Minsk",
    "big": "MINSK",
    "voice_q": "Capitale de la Biélorussie ?",
-   "voice_r": "Minsk !",
+   "voice_r": "C'est Minsk !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Tallinn",
    "big": "TALLINN",
    "voice_q": "Capitale de l'Estonie ?",
-   "voice_r": "Tallinn !",
+   "voice_r": "C'est Tallinn !",
    "level": "EXTREME",
    "source": ""
   }

@@ -24,7 +24,7 @@
    "short": "Ottawa",
    "big": "OTTAWA",
    "voice_q": "Quelle est la capitale du Canada ?",
-   "voice_r": "Ottawa !",
+   "voice_r": "C'est Ottawa !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Tokyo",
    "big": "TOKYO",
    "voice_q": "Capitale du Japon ?",
-   "voice_r": "Tokyo !",
+   "voice_r": "C'est Tokyo !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Yamoussoukro",
    "big": "YAMOUSSOUKRO",
    "voice_q": "Capitale de la Côte d'Ivoire ?",
-   "voice_r": "Yamoussoukro !",
+   "voice_r": "C'est Yamoussoukro !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Kingston",
    "big": "KINGSTON",
    "voice_q": "Capitale de la Jamaïque ?",
-   "voice_r": "Kingston !",
+   "voice_r": "C'est Kingston !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Amsterdam",
    "big": "AMSTERDAM",
    "voice_q": "Capitale des Pays-Bas ?",
-   "voice_r": "Amsterdam !",
+   "voice_r": "C'est Amsterdam !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Port-au-Prince",
    "big": "PORT-AU-PRINCE",
    "voice_q": "Capitale d'Haïti ?",
-   "voice_r": "Port-au-Prince !",
+   "voice_r": "C'est Port-au-Prince !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Bogota",
    "big": "BOGOTA",
    "voice_q": "Capitale de la Colombie ?",
-   "voice_r": "Bogota !",
+   "voice_r": "C'est Bogota !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Damas",
    "big": "DAMAS",
    "voice_q": "Capitale de la Syrie ?",
-   "voice_r": "Damas !",
+   "voice_r": "C'est Damas !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Khartoum",
    "big": "KHARTOUM",
    "voice_q": "Capitale du Soudan ?",
-   "voice_r": "Khartoum !",
+   "voice_r": "C'est Khartoum !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Riga",
    "big": "RIGA",
    "voice_q": "Capitale de la Lettonie ?",
-   "voice_r": "Riga !",
+   "voice_r": "C'est Riga !",
    "level": "EXTREME",
    "source": ""
   }

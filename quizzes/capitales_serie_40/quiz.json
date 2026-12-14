@@ -24,7 +24,7 @@
    "short": "New Delhi",
    "big": "NEW DELHI",
    "voice_q": "Quelle est la capitale de l'Inde ?",
-   "voice_r": "New Delhi !",
+   "voice_r": "C'est New Delhi !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Athènes",
    "big": "ATHÈNES",
    "voice_q": "Capitale de la Grèce ?",
-   "voice_r": "Athènes !",
+   "voice_r": "C'est Athènes !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Bangkok",
    "big": "BANGKOK",
    "voice_q": "Capitale de la Thaïlande ?",
-   "voice_r": "Bangkok !",
+   "voice_r": "C'est Bangkok !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Ankara",
    "big": "ANKARA",
    "voice_q": "Capitale de la Turquie ?",
-   "voice_r": "Ankara !",
+   "voice_r": "C'est Ankara !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Yaoundé",
    "big": "YAOUNDÉ",
    "voice_q": "Capitale du Cameroun ?",
-   "voice_r": "Yaoundé !",
+   "voice_r": "C'est Yaoundé !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Abuja",
    "big": "ABUJA",
    "voice_q": "Capitale du Nigeria ?",
-   "voice_r": "Abuja !",
+   "voice_r": "C'est Abuja !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Lima",
    "big": "LIMA",
    "voice_q": "Capitale du Pérou ?",
-   "voice_r": "Lima !",
+   "voice_r": "C'est Lima !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Port-Louis",
    "big": "PORT-LOUIS",
    "voice_q": "Capitale de Maurice ?",
-   "voice_r": "Port-Louis !",
+   "voice_r": "C'est Port-Louis !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Sarajevo",
    "big": "SARAJEVO",
    "voice_q": "Capitale de la Bosnie-Herzégovine ?",
-   "voice_r": "Sarajevo !",
+   "voice_r": "C'est Sarajevo !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Montevideo",
    "big": "MONTEVIDEO",
    "voice_q": "Capitale de l'Uruguay ?",
-   "voice_r": "Montevideo !",
+   "voice_r": "C'est Montevideo !",
    "level": "EXTREME",
    "source": ""
   }

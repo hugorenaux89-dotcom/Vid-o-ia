@@ -24,7 +24,7 @@
    "short": "Mexico",
    "big": "MEXICO",
    "voice_q": "Quelle est la capitale du Mexique ?",
-   "voice_r": "Mexico !",
+   "voice_r": "C'est Mexico !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Madrid",
    "big": "MADRID",
    "voice_q": "Capitale de l'Espagne ?",
-   "voice_r": "Madrid !",
+   "voice_r": "C'est Madrid !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Buenos Aires",
    "big": "BUENOS AIRES",
    "voice_q": "Capitale de l'Argentine ?",
-   "voice_r": "Buenos Aires !",
+   "voice_r": "C'est Buenos Aires !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Yamoussoukro",
    "big": "YAMOUSSOUKRO",
    "voice_q": "Capitale de la Côte d'Ivoire ?",
-   "voice_r": "Yamoussoukro !",
+   "voice_r": "C'est Yamoussoukro !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Zagreb",
    "big": "ZAGREB",
    "voice_q": "Capitale de la Croatie ?",
-   "voice_r": "Zagreb !",
+   "voice_r": "C'est Zagreb !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Lima",
    "big": "LIMA",
    "voice_q": "Capitale du Pérou ?",
-   "voice_r": "Lima !",
+   "voice_r": "C'est Lima !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Belgrade",
    "big": "BELGRADE",
    "voice_q": "Capitale de la Serbie ?",
-   "voice_r": "Belgrade !",
+   "voice_r": "C'est Belgrade !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Dodoma",
    "big": "DODOMA",
    "voice_q": "Capitale de la Tanzanie ?",
-   "voice_r": "Dodoma !",
+   "voice_r": "C'est Dodoma !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Chisinau",
    "big": "CHISINAU",
    "voice_q": "Capitale de la Moldavie ?",
-   "voice_r": "Chisinau !",
+   "voice_r": "C'est Chisinau !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Libreville",
    "big": "LIBREVILLE",
    "voice_q": "Capitale du Gabon ?",
-   "voice_r": "Libreville !",
+   "voice_r": "C'est Libreville !",
    "level": "EXTREME",
    "source": ""
   }

@@ -24,7 +24,7 @@
    "short": "Athènes",
    "big": "ATHÈNES",
    "voice_q": "Quelle est la capitale de la Grèce ?",
-   "voice_r": "Athènes !",
+   "voice_r": "C'est Athènes !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Berlin",
    "big": "BERLIN",
    "voice_q": "Capitale de l'Allemagne ?",
-   "voice_r": "Berlin !",
+   "voice_r": "C'est Berlin !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Helsinki",
    "big": "HELSINKI",
    "voice_q": "Capitale de la Finlande ?",
-   "voice_r": "Helsinki !",
+   "voice_r": "C'est Helsinki !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Varsovie",
    "big": "VARSOVIE",
    "voice_q": "Capitale de la Pologne ?",
-   "voice_r": "Varsovie !",
+   "voice_r": "C'est Varsovie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Singapour",
    "big": "SINGAPOUR",
    "voice_q": "Capitale de Singapour ?",
-   "voice_r": "Singapour !",
+   "voice_r": "C'est Singapour !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Kinshasa",
    "big": "KINSHASA",
    "voice_q": "Capitale de la RD Congo ?",
-   "voice_r": "Kinshasa !",
+   "voice_r": "C'est Kinshasa !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Quito",
    "big": "QUITO",
    "voice_q": "Capitale de l'Équateur ?",
-   "voice_r": "Quito !",
+   "voice_r": "C'est Quito !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Asuncion",
    "big": "ASUNCION",
    "voice_q": "Capitale du Paraguay ?",
-   "voice_r": "Asuncion !",
+   "voice_r": "C'est Asuncion !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Nouakchott",
    "big": "NOUAKCHOTT",
    "voice_q": "Capitale de la Mauritanie ?",
-   "voice_r": "Nouakchott !",
+   "voice_r": "C'est Nouakchott !",
    "level": "EXTREME",
    "source": ""
   }

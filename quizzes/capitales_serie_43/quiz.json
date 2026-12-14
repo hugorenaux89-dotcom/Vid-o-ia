@@ -24,7 +24,7 @@
    "short": "Canberra",
    "big": "CANBERRA",
    "voice_q": "Quelle est la capitale de l'Australie ?",
-   "voice_r": "Canberra !",
+   "voice_r": "C'est Canberra !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Tokyo",
    "big": "TOKYO",
    "voice_q": "Capitale du Japon ?",
-   "voice_r": "Tokyo !",
+   "voice_r": "C'est Tokyo !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Wellington",
    "big": "WELLINGTON",
    "voice_q": "Capitale de la Nouvelle-Zélande ?",
-   "voice_r": "Wellington !",
+   "voice_r": "C'est Wellington !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Dublin",
    "big": "DUBLIN",
    "voice_q": "Capitale de l'Irlande ?",
-   "voice_r": "Dublin !",
+   "voice_r": "C'est Dublin !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Buenos Aires",
    "big": "BUENOS AIRES",
    "voice_q": "Capitale de l'Argentine ?",
-   "voice_r": "Buenos Aires !",
+   "voice_r": "C'est Buenos Aires !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Katmandou",
    "big": "KATMANDOU",
    "voice_q": "Capitale du Népal ?",
-   "voice_r": "Katmandou !",
+   "voice_r": "C'est Katmandou !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Abou Dabi",
    "big": "ABOU DABI",
    "voice_q": "Capitale des Émirats arabes unis ?",
-   "voice_r": "Abou Dabi !",
+   "voice_r": "C'est Abou Dabi !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Asuncion",
    "big": "ASUNCION",
    "voice_q": "Capitale du Paraguay ?",
-   "voice_r": "Asuncion !",
+   "voice_r": "C'est Asuncion !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Amman",
    "big": "AMMAN",
    "voice_q": "Capitale de la Jordanie ?",
-   "voice_r": "Amman !",
+   "voice_r": "C'est Amman !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Conakry",
    "big": "CONAKRY",
    "voice_q": "Capitale de la Guinée ?",
-   "voice_r": "Conakry !",
+   "voice_r": "C'est Conakry !",
    "level": "EXTREME",
    "source": ""
   }

@@ -31,7 +31,7 @@
    "short": "Alger",
    "big": "C. ALGER",
    "voice_q": "Quelle est la capitale de l'Algérie ?",
-   "voice_r": "Alger !",
+   "voice_r": "C'est Alger !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Paris",
    "big": "B. PARIS",
    "voice_q": "Quelle est la capitale de la France ?",
-   "voice_r": "Paris !",
+   "voice_r": "C'est Paris !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Séoul",
    "big": "A. SÉOUL",
    "voice_q": "Quelle est la capitale de la Corée du Sud ?",
-   "voice_r": "Séoul !",
+   "voice_r": "C'est Séoul !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Dublin",
    "big": "D. DUBLIN",
    "voice_q": "Quelle est la capitale de l'Irlande ?",
-   "voice_r": "Dublin !",
+   "voice_r": "C'est Dublin !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Berne",
    "big": "B. BERNE",
    "voice_q": "Quelle est la capitale de la Suisse ?",
-   "voice_r": "Berne !",
+   "voice_r": "C'est Berne !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Santiago",
    "big": "C. SANTIAGO",
    "voice_q": "Quelle est la capitale du Chili ?",
-   "voice_r": "Santiago !",
+   "voice_r": "C'est Santiago !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Caracas",
    "big": "C. CARACAS",
    "voice_q": "Quelle est la capitale du Venezuela ?",
-   "voice_r": "Caracas !",
+   "voice_r": "C'est Caracas !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Luanda",
    "big": "B. LUANDA",
    "voice_q": "Quelle est la capitale de l'Angola ?",
-   "voice_r": "Luanda !",
+   "voice_r": "C'est Luanda !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Chisinau",
    "big": "A. CHISINAU",
    "voice_q": "Quelle est la capitale de la Moldavie ?",
-   "voice_r": "Chisinau !",
+   "voice_r": "C'est Chisinau !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "San José",
    "big": "D. SAN JOSÉ",
    "voice_q": "Quelle est la capitale du Costa Rica ?",
-   "voice_r": "San José !",
+   "voice_r": "C'est San José !",
    "level": "EXTREME",
    "source": ""
   }

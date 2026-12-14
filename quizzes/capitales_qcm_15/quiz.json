@@ -31,7 +31,7 @@
    "short": "Le Caire",
    "big": "C. LE CAIRE",
    "voice_q": "Quelle est la capitale de l'Égypte ?",
-   "voice_r": "Le Caire !",
+   "voice_r": "C'est Le Caire !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Moscou",
    "big": "D. MOSCOU",
    "voice_q": "Quelle est la capitale de la Russie ?",
-   "voice_r": "Moscou !",
+   "voice_r": "C'est Moscou !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Bangkok",
    "big": "A. BANGKOK",
    "voice_q": "Quelle est la capitale de la Thaïlande ?",
-   "voice_r": "Bangkok !",
+   "voice_r": "C'est Bangkok !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Dublin",
    "big": "C. DUBLIN",
    "voice_q": "Quelle est la capitale de l'Irlande ?",
-   "voice_r": "Dublin !",
+   "voice_r": "C'est Dublin !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Varsovie",
    "big": "A. VARSOVIE",
    "voice_q": "Quelle est la capitale de la Pologne ?",
-   "voice_r": "Varsovie !",
+   "voice_r": "C'est Varsovie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Kinshasa",
    "big": "D. KINSHASA",
    "voice_q": "Quelle est la capitale de la RD Congo ?",
-   "voice_r": "Kinshasa !",
+   "voice_r": "C'est Kinshasa !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Bamako",
    "big": "D. BAMAKO",
    "voice_q": "Quelle est la capitale du Mali ?",
-   "voice_r": "Bamako !",
+   "voice_r": "C'est Bamako !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Niamey",
    "big": "A. NIAMEY",
    "voice_q": "Quelle est la capitale du Niger ?",
-   "voice_r": "Niamey !",
+   "voice_r": "C'est Niamey !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Libreville",
    "big": "D. LIBREVILLE",
    "voice_q": "Quelle est la capitale du Gabon ?",
-   "voice_r": "Libreville !",
+   "voice_r": "C'est Libreville !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Tirana",
    "big": "B. TIRANA",
    "voice_q": "Quelle est la capitale de l'Albanie ?",
-   "voice_r": "Tirana !",
+   "voice_r": "C'est Tirana !",
    "level": "EXTREME",
    "source": ""
   }

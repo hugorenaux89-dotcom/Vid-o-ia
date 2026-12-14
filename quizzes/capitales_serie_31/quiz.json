@@ -24,7 +24,7 @@
    "short": "Ottawa",
    "big": "OTTAWA",
    "voice_q": "Quelle est la capitale du Canada ?",
-   "voice_r": "Ottawa !",
+   "voice_r": "C'est Ottawa !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Moscou",
    "big": "MOSCOU",
    "voice_q": "Capitale de la Russie ?",
-   "voice_r": "Moscou !",
+   "voice_r": "C'est Moscou !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Vienne",
    "big": "VIENNE",
    "voice_q": "Capitale de l'Autriche ?",
-   "voice_r": "Vienne !",
+   "voice_r": "C'est Vienne !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Tunis",
    "big": "TUNIS",
    "voice_q": "Capitale de la Tunisie ?",
-   "voice_r": "Tunis !",
+   "voice_r": "C'est Tunis !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Amsterdam",
    "big": "AMSTERDAM",
    "voice_q": "Capitale des Pays-Bas ?",
-   "voice_r": "Amsterdam !",
+   "voice_r": "C'est Amsterdam !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Téhéran",
    "big": "TÉHÉRAN",
    "voice_q": "Capitale de l'Iran ?",
-   "voice_r": "Téhéran !",
+   "voice_r": "C'est Téhéran !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Bamako",
    "big": "BAMAKO",
    "voice_q": "Capitale du Mali ?",
-   "voice_r": "Bamako !",
+   "voice_r": "C'est Bamako !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Nicosie",
    "big": "NICOSIE",
    "voice_q": "Capitale de Chypre ?",
-   "voice_r": "Nicosie !",
+   "voice_r": "C'est Nicosie !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Khartoum",
    "big": "KHARTOUM",
    "voice_q": "Capitale du Soudan ?",
-   "voice_r": "Khartoum !",
+   "voice_r": "C'est Khartoum !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Port Moresby",
    "big": "PORT MORESBY",
    "voice_q": "Capitale de la Papouasie-Nouvelle-Guinée ?",
-   "voice_r": "Port Moresby !",
+   "voice_r": "C'est Port Moresby !",
    "level": "EXTREME",
    "source": ""
   }

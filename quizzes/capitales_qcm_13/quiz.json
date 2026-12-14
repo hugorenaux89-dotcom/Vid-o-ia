@@ -31,7 +31,7 @@
    "short": "Rome",
    "big": "A. ROME",
    "voice_q": "Quelle est la capitale de l'Italie ?",
-   "voice_r": "Rome !",
+   "voice_r": "C'est Rome !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Lisbonne",
    "big": "C. LISBONNE",
    "voice_q": "Quelle est la capitale du Portugal ?",
-   "voice_r": "Lisbonne !",
+   "voice_r": "C'est Lisbonne !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Yamoussoukro",
    "big": "D. YAMOUSSOUKRO",
    "voice_q": "Quelle est la capitale de la Côte d'Ivoire ?",
-   "voice_r": "Yamoussoukro !",
+   "voice_r": "C'est Yamoussoukro !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Stockholm",
    "big": "B. STOCKHOLM",
    "voice_q": "Quelle est la capitale de la Suède ?",
-   "voice_r": "Stockholm !",
+   "voice_r": "C'est Stockholm !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Copenhague",
    "big": "B. COPENHAGUE",
    "voice_q": "Quelle est la capitale du Danemark ?",
-   "voice_r": "Copenhague !",
+   "voice_r": "C'est Copenhague !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Panama",
    "big": "C. PANAMA",
    "voice_q": "Quelle est la capitale du Panama ?",
-   "voice_r": "Panama !",
+   "voice_r": "C'est Panama !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Lima",
    "big": "A. LIMA",
    "voice_q": "Quelle est la capitale du Pérou ?",
-   "voice_r": "Lima !",
+   "voice_r": "C'est Lima !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Oulan-Bator",
    "big": "A. OULAN-BATOR",
    "voice_q": "Quelle est la capitale de la Mongolie ?",
-   "voice_r": "Oulan-Bator !",
+   "voice_r": "C'est Oulan-Bator !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Skopje",
    "big": "A. SKOPJE",
    "voice_q": "Quelle est la capitale de la Macédoine du Nord ?",
-   "voice_r": "Skopje !",
+   "voice_r": "C'est Skopje !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Port-Louis",
    "big": "B. PORT-LOUIS",
    "voice_q": "Quelle est la capitale de Maurice ?",
-   "voice_r": "Port-Louis !",
+   "voice_r": "C'est Port-Louis !",
    "level": "EXTREME",
    "source": ""
   }

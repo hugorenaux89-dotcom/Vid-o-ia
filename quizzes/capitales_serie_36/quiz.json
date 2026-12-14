@@ -24,7 +24,7 @@
    "short": "Washington",
    "big": "WASHINGTON",
    "voice_q": "Quelle est la capitale des États-Unis ?",
-   "voice_r": "Washington !",
+   "voice_r": "C'est Washington !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Berlin",
    "big": "BERLIN",
    "voice_q": "Capitale de l'Allemagne ?",
-   "voice_r": "Berlin !",
+   "voice_r": "C'est Berlin !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Oslo",
    "big": "OSLO",
    "voice_q": "Capitale de la Norvège ?",
-   "voice_r": "Oslo !",
+   "voice_r": "C'est Oslo !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Zagreb",
    "big": "ZAGREB",
    "voice_q": "Capitale de la Croatie ?",
-   "voice_r": "Zagreb !",
+   "voice_r": "C'est Zagreb !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Copenhague",
    "big": "COPENHAGUE",
    "voice_q": "Capitale du Danemark ?",
-   "voice_r": "Copenhague !",
+   "voice_r": "C'est Copenhague !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Monaco",
    "big": "MONACO",
    "voice_q": "Capitale de Monaco ?",
-   "voice_r": "Monaco !",
+   "voice_r": "C'est Monaco !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Santiago",
    "big": "SANTIAGO",
    "voice_q": "Capitale du Chili ?",
-   "voice_r": "Santiago !",
+   "voice_r": "C'est Santiago !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Dodoma",
    "big": "DODOMA",
    "voice_q": "Capitale de la Tanzanie ?",
-   "voice_r": "Dodoma !",
+   "voice_r": "C'est Dodoma !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Damas",
    "big": "DAMAS",
    "voice_q": "Capitale de la Syrie ?",
-   "voice_r": "Damas !",
+   "voice_r": "C'est Damas !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Phnom Penh",
    "big": "PHNOM PENH",
    "voice_q": "Capitale du Cambodge ?",
-   "voice_r": "Phnom Penh !",
+   "voice_r": "C'est Phnom Penh !",
    "level": "EXTREME",
    "source": ""
   }

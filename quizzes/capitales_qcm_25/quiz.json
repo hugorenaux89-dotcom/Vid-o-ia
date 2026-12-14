@@ -31,7 +31,7 @@
    "short": "Londres",
    "big": "C. LONDRES",
    "voice_q": "Quelle est la capitale du Royaume-Uni ?",
-   "voice_r": "Londres !",
+   "voice_r": "C'est Londres !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Tokyo",
    "big": "A. TOKYO",
    "voice_q": "Quelle est la capitale du Japon ?",
-   "voice_r": "Tokyo !",
+   "voice_r": "C'est Tokyo !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Dublin",
    "big": "D. DUBLIN",
    "voice_q": "Quelle est la capitale de l'Irlande ?",
-   "voice_r": "Dublin !",
+   "voice_r": "C'est Dublin !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Vienne",
    "big": "A. VIENNE",
    "voice_q": "Quelle est la capitale de l'Autriche ?",
-   "voice_r": "Vienne !",
+   "voice_r": "C'est Vienne !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Oslo",
    "big": "B. OSLO",
    "voice_q": "Quelle est la capitale de la Norvège ?",
-   "voice_r": "Oslo !",
+   "voice_r": "C'est Oslo !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Islamabad",
    "big": "A. ISLAMABAD",
    "voice_q": "Quelle est la capitale du Pakistan ?",
-   "voice_r": "Islamabad !",
+   "voice_r": "C'est Islamabad !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Ouagadougou",
    "big": "C. OUAGADOUGOU",
    "voice_q": "Quelle est la capitale du Burkina Faso ?",
-   "voice_r": "Ouagadougou !",
+   "voice_r": "C'est Ouagadougou !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Kaboul",
    "big": "A. KABOUL",
    "voice_q": "Quelle est la capitale de l'Afghanistan ?",
-   "voice_r": "Kaboul !",
+   "voice_r": "C'est Kaboul !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Tachkent",
    "big": "A. TACHKENT",
    "voice_q": "Quelle est la capitale de l'Ouzbékistan ?",
-   "voice_r": "Tachkent !",
+   "voice_r": "C'est Tachkent !",
    "level": "EXTREME",
    "source": ""
   },

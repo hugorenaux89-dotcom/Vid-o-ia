@@ -24,7 +24,7 @@
    "short": "Brasilia",
    "big": "BRASILIA",
    "voice_q": "Quelle est la capitale du Brésil ?",
-   "voice_r": "Brasilia !",
+   "voice_r": "C'est Brasilia !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Berlin",
    "big": "BERLIN",
    "voice_q": "Capitale de l'Allemagne ?",
-   "voice_r": "Berlin !",
+   "voice_r": "C'est Berlin !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Hanoï",
    "big": "HANOÏ",
    "voice_q": "Capitale du Vietnam ?",
-   "voice_r": "Hanoï !",
+   "voice_r": "C'est Hanoï !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Varsovie",
    "big": "VARSOVIE",
    "voice_q": "Capitale de la Pologne ?",
-   "voice_r": "Varsovie !",
+   "voice_r": "C'est Varsovie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Tunis",
    "big": "TUNIS",
    "voice_q": "Capitale de la Tunisie ?",
-   "voice_r": "Tunis !",
+   "voice_r": "C'est Tunis !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Jakarta",
    "big": "JAKARTA",
    "voice_q": "Capitale de l'Indonésie ?",
-   "voice_r": "Jakarta !",
+   "voice_r": "C'est Jakarta !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Islamabad",
    "big": "ISLAMABAD",
    "voice_q": "Capitale du Pakistan ?",
-   "voice_r": "Islamabad !",
+   "voice_r": "C'est Islamabad !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Tirana",
    "big": "TIRANA",
    "voice_q": "Capitale de l'Albanie ?",
-   "voice_r": "Tirana !",
+   "voice_r": "C'est Tirana !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Thimphou",
    "big": "THIMPHOU",
    "voice_q": "Capitale du Bhoutan ?",
-   "voice_r": "Thimphou !",
+   "voice_r": "C'est Thimphou !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Porto-Novo",
    "big": "PORTO-NOVO",
    "voice_q": "Capitale du Bénin ?",
-   "voice_r": "Porto-Novo !",
+   "voice_r": "C'est Porto-Novo !",
    "level": "EXTREME",
    "source": ""
   }

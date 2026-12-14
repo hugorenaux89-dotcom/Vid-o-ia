@@ -24,7 +24,7 @@
    "short": "Tokyo",
    "big": "TOKYO",
    "voice_q": "Quelle est la capitale du Japon ?",
-   "voice_r": "Tokyo !",
+   "voice_r": "C'est Tokyo !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Canberra",
    "big": "CANBERRA",
    "voice_q": "Capitale de l'Australie ?",
-   "voice_r": "Canberra !",
+   "voice_r": "C'est Canberra !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Ankara",
    "big": "ANKARA",
    "voice_q": "Capitale de la Turquie ?",
-   "voice_r": "Ankara !",
+   "voice_r": "C'est Ankara !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Vienne",
    "big": "VIENNE",
    "voice_q": "Capitale de l'Autriche ?",
-   "voice_r": "Vienne !",
+   "voice_r": "C'est Vienne !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Varsovie",
    "big": "VARSOVIE",
    "voice_q": "Capitale de la Pologne ?",
-   "voice_r": "Varsovie !",
+   "voice_r": "C'est Varsovie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Accra",
    "big": "ACCRA",
    "voice_q": "Capitale du Ghana ?",
-   "voice_r": "Accra !",
+   "voice_r": "C'est Accra !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Bucarest",
    "big": "BUCAREST",
    "voice_q": "Capitale de la Roumanie ?",
-   "voice_r": "Bucarest !",
+   "voice_r": "C'est Bucarest !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Phnom Penh",
    "big": "PHNOM PENH",
    "voice_q": "Capitale du Cambodge ?",
-   "voice_r": "Phnom Penh !",
+   "voice_r": "C'est Phnom Penh !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Vientiane",
    "big": "VIENTIANE",
    "voice_q": "Capitale du Laos ?",
-   "voice_r": "Vientiane !",
+   "voice_r": "C'est Vientiane !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Bratislava",
    "big": "BRATISLAVA",
    "voice_q": "Capitale de la Slovaquie ?",
-   "voice_r": "Bratislava !",
+   "voice_r": "C'est Bratislava !",
    "level": "EXTREME",
    "source": ""
   }

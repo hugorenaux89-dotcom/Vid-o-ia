@@ -24,7 +24,7 @@
    "short": "Londres",
    "big": "LONDRES",
    "voice_q": "Quelle est la capitale du Royaume-Uni ?",
-   "voice_r": "Londres !",
+   "voice_r": "C'est Londres !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Mexico",
    "big": "MEXICO",
    "voice_q": "Capitale du Mexique ?",
-   "voice_r": "Mexico !",
+   "voice_r": "C'est Mexico !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Séoul",
    "big": "SÉOUL",
    "voice_q": "Capitale de la Corée du Sud ?",
-   "voice_r": "Séoul !",
+   "voice_r": "C'est Séoul !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Yaoundé",
    "big": "YAOUNDÉ",
    "voice_q": "Capitale du Cameroun ?",
-   "voice_r": "Yaoundé !",
+   "voice_r": "C'est Yaoundé !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Pretoria",
    "big": "PRETORIA",
    "voice_q": "Capitale de l'Afrique du Sud ?",
-   "voice_r": "Pretoria !",
+   "voice_r": "C'est Pretoria !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Addis-Abeba",
    "big": "ADDIS-ABEBA",
    "voice_q": "Capitale de l'Éthiopie ?",
-   "voice_r": "Addis-Abeba !",
+   "voice_r": "C'est Addis-Abeba !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Bogota",
    "big": "BOGOTA",
    "voice_q": "Capitale de la Colombie ?",
-   "voice_r": "Bogota !",
+   "voice_r": "C'est Bogota !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Libreville",
    "big": "LIBREVILLE",
    "voice_q": "Capitale du Gabon ?",
-   "voice_r": "Libreville !",
+   "voice_r": "C'est Libreville !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Suva",
    "big": "SUVA",
    "voice_q": "Capitale des Fidji ?",
-   "voice_r": "Suva !",
+   "voice_r": "C'est Suva !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Thimphou",
    "big": "THIMPHOU",
    "voice_q": "Capitale du Bhoutan ?",
-   "voice_r": "Thimphou !",
+   "voice_r": "C'est Thimphou !",
    "level": "EXTREME",
    "source": ""
   }

@@ -31,7 +31,7 @@
    "short": "Rome",
    "big": "A. ROME",
    "voice_q": "Quelle est la capitale de l'Italie ?",
-   "voice_r": "Rome !",
+   "voice_r": "C'est Rome !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "New Delhi",
    "big": "A. NEW DELHI",
    "voice_q": "Quelle est la capitale de l'Inde ?",
-   "voice_r": "New Delhi !",
+   "voice_r": "C'est New Delhi !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Stockholm",
    "big": "C. STOCKHOLM",
    "voice_q": "Quelle est la capitale de la Suède ?",
-   "voice_r": "Stockholm !",
+   "voice_r": "C'est Stockholm !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Wellington",
    "big": "B. WELLINGTON",
    "voice_q": "Quelle est la capitale de la Nouvelle-Zélande ?",
-   "voice_r": "Wellington !",
+   "voice_r": "C'est Wellington !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Hanoï",
    "big": "B. HANOÏ",
    "voice_q": "Quelle est la capitale du Vietnam ?",
-   "voice_r": "Hanoï !",
+   "voice_r": "C'est Hanoï !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Jakarta",
    "big": "D. JAKARTA",
    "voice_q": "Quelle est la capitale de l'Indonésie ?",
-   "voice_r": "Jakarta !",
+   "voice_r": "C'est Jakarta !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Monaco",
    "big": "A. MONACO",
    "voice_q": "Quelle est la capitale de Monaco ?",
-   "voice_r": "Monaco !",
+   "voice_r": "C'est Monaco !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Porto-Novo",
    "big": "B. PORTO-NOVO",
    "voice_q": "Quelle est la capitale du Bénin ?",
-   "voice_r": "Porto-Novo !",
+   "voice_r": "C'est Porto-Novo !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Dacca",
    "big": "C. DACCA",
    "voice_q": "Quelle est la capitale du Bangladesh ?",
-   "voice_r": "Dacca !",
+   "voice_r": "C'est Dacca !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Dodoma",
    "big": "B. DODOMA",
    "voice_q": "Quelle est la capitale de la Tanzanie ?",
-   "voice_r": "Dodoma !",
+   "voice_r": "C'est Dodoma !",
    "level": "EXTREME",
    "source": ""
   }

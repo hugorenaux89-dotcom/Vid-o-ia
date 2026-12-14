@@ -24,7 +24,7 @@
    "short": "Bruxelles",
    "big": "BRUXELLES",
    "voice_q": "Quelle est la capitale de la Belgique ?",
-   "voice_r": "Bruxelles !",
+   "voice_r": "C'est Bruxelles !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Paris",
    "big": "PARIS",
    "voice_q": "Capitale de la France ?",
-   "voice_r": "Paris !",
+   "voice_r": "C'est Paris !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Wellington",
    "big": "WELLINGTON",
    "voice_q": "Capitale de la Nouvelle-Zélande ?",
-   "voice_r": "Wellington !",
+   "voice_r": "C'est Wellington !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Kiev",
    "big": "KIEV",
    "voice_q": "Capitale de l'Ukraine ?",
-   "voice_r": "Kiev !",
+   "voice_r": "C'est Kiev !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Caracas",
    "big": "CARACAS",
    "voice_q": "Capitale du Venezuela ?",
-   "voice_r": "Caracas !",
+   "voice_r": "C'est Caracas !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Doha",
    "big": "DOHA",
    "voice_q": "Capitale du Qatar ?",
-   "voice_r": "Doha !",
+   "voice_r": "C'est Doha !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Dacca",
    "big": "DACCA",
    "voice_q": "Capitale du Bangladesh ?",
-   "voice_r": "Dacca !",
+   "voice_r": "C'est Dacca !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Port Moresby",
    "big": "PORT MORESBY",
    "voice_q": "Capitale de la Papouasie-Nouvelle-Guinée ?",
-   "voice_r": "Port Moresby !",
+   "voice_r": "C'est Port Moresby !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "La Valette",
    "big": "LA VALETTE",
    "voice_q": "Capitale de Malte ?",
-   "voice_r": "La Valette !",
+   "voice_r": "C'est La Valette !",
    "level": "EXTREME",
    "source": ""
   }

@@ -31,7 +31,7 @@
    "short": "Bruxelles",
    "big": "C. BRUXELLES",
    "voice_q": "Quelle est la capitale de la Belgique ?",
-   "voice_r": "Bruxelles !",
+   "voice_r": "C'est Bruxelles !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Le Caire",
    "big": "C. LE CAIRE",
    "voice_q": "Quelle est la capitale de l'Égypte ?",
-   "voice_r": "Le Caire !",
+   "voice_r": "C'est Le Caire !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Varsovie",
    "big": "A. VARSOVIE",
    "voice_q": "Quelle est la capitale de la Pologne ?",
-   "voice_r": "Varsovie !",
+   "voice_r": "C'est Varsovie !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Yaoundé",
    "big": "D. YAOUNDÉ",
    "voice_q": "Quelle est la capitale du Cameroun ?",
-   "voice_r": "Yaoundé !",
+   "voice_r": "C'est Yaoundé !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Helsinki",
    "big": "A. HELSINKI",
    "voice_q": "Quelle est la capitale de la Finlande ?",
-   "voice_r": "Helsinki !",
+   "voice_r": "C'est Helsinki !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Bucarest",
    "big": "C. BUCAREST",
    "voice_q": "Quelle est la capitale de la Roumanie ?",
-   "voice_r": "Bucarest !",
+   "voice_r": "C'est Bucarest !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Jakarta",
    "big": "D. JAKARTA",
    "voice_q": "Quelle est la capitale de l'Indonésie ?",
-   "voice_r": "Jakarta !",
+   "voice_r": "C'est Jakarta !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Dodoma",
    "big": "B. DODOMA",
    "voice_q": "Quelle est la capitale de la Tanzanie ?",
-   "voice_r": "Dodoma !",
+   "voice_r": "C'est Dodoma !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Tachkent",
    "big": "A. TACHKENT",
    "voice_q": "Quelle est la capitale de l'Ouzbékistan ?",
-   "voice_r": "Tachkent !",
+   "voice_r": "C'est Tachkent !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Tripoli",
    "big": "B. TRIPOLI",
    "voice_q": "Quelle est la capitale de la Libye ?",
-   "voice_r": "Tripoli !",
+   "voice_r": "C'est Tripoli !",
    "level": "EXTREME",
    "source": ""
   }

@@ -24,7 +24,7 @@
    "short": "Londres",
    "big": "LONDRES",
    "voice_q": "Quelle est la capitale du Royaume-Uni ?",
-   "voice_r": "Londres !",
+   "voice_r": "C'est Londres !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Pékin",
    "big": "PÉKIN",
    "voice_q": "Capitale de la Chine ?",
-   "voice_r": "Pékin !",
+   "voice_r": "C'est Pékin !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Hanoï",
    "big": "HANOÏ",
    "voice_q": "Capitale du Vietnam ?",
-   "voice_r": "Hanoï !",
+   "voice_r": "C'est Hanoï !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Kiev",
    "big": "KIEV",
    "voice_q": "Capitale de l'Ukraine ?",
-   "voice_r": "Kiev !",
+   "voice_r": "C'est Kiev !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Kingston",
    "big": "KINGSTON",
    "voice_q": "Capitale de la Jamaïque ?",
-   "voice_r": "Kingston !",
+   "voice_r": "C'est Kingston !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Luxembourg",
    "big": "LUXEMBOURG",
    "voice_q": "Capitale du Luxembourg ?",
-   "voice_r": "Luxembourg !",
+   "voice_r": "C'est Luxembourg !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Beyrouth",
    "big": "BEYROUTH",
    "voice_q": "Capitale du Liban ?",
-   "voice_r": "Beyrouth !",
+   "voice_r": "C'est Beyrouth !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Tallinn",
    "big": "TALLINN",
    "voice_q": "Capitale de l'Estonie ?",
-   "voice_r": "Tallinn !",
+   "voice_r": "C'est Tallinn !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Amman",
    "big": "AMMAN",
    "voice_q": "Capitale de la Jordanie ?",
-   "voice_r": "Amman !",
+   "voice_r": "C'est Amman !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Kaboul",
    "big": "KABOUL",
    "voice_q": "Capitale de l'Afghanistan ?",
-   "voice_r": "Kaboul !",
+   "voice_r": "C'est Kaboul !",
    "level": "EXTREME",
    "source": ""
   }

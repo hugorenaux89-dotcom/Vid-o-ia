@@ -24,7 +24,7 @@
    "short": "Brasilia",
    "big": "BRASILIA",
    "voice_q": "Quelle est la capitale du Brésil ?",
-   "voice_r": "Brasilia !",
+   "voice_r": "C'est Brasilia !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Lisbonne",
    "big": "LISBONNE",
    "voice_q": "Capitale du Portugal ?",
-   "voice_r": "Lisbonne !",
+   "voice_r": "C'est Lisbonne !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Copenhague",
    "big": "COPENHAGUE",
    "voice_q": "Capitale du Danemark ?",
-   "voice_r": "Copenhague !",
+   "voice_r": "C'est Copenhague !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Berne",
    "big": "BERNE",
    "voice_q": "Capitale de la Suisse ?",
-   "voice_r": "Berne !",
+   "voice_r": "C'est Berne !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Amsterdam",
    "big": "AMSTERDAM",
    "voice_q": "Capitale des Pays-Bas ?",
-   "voice_r": "Amsterdam !",
+   "voice_r": "C'est Amsterdam !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Bamako",
    "big": "BAMAKO",
    "voice_q": "Capitale du Mali ?",
-   "voice_r": "Bamako !",
+   "voice_r": "C'est Bamako !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Bagdad",
    "big": "BAGDAD",
    "voice_q": "Capitale de l'Irak ?",
-   "voice_r": "Bagdad !",
+   "voice_r": "C'est Bagdad !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Luanda",
    "big": "LUANDA",
    "voice_q": "Capitale de l'Angola ?",
-   "voice_r": "Luanda !",
+   "voice_r": "C'est Luanda !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Sarajevo",
    "big": "SARAJEVO",
    "voice_q": "Capitale de la Bosnie-Herzégovine ?",
-   "voice_r": "Sarajevo !",
+   "voice_r": "C'est Sarajevo !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Thimphou",
    "big": "THIMPHOU",
    "voice_q": "Capitale du Bhoutan ?",
-   "voice_r": "Thimphou !",
+   "voice_r": "C'est Thimphou !",
    "level": "EXTREME",
    "source": ""
   }

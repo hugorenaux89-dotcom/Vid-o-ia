@@ -24,7 +24,7 @@
    "short": "Pékin",
    "big": "PÉKIN",
    "voice_q": "Quelle est la capitale de la Chine ?",
-   "voice_r": "Pékin !",
+   "voice_r": "C'est Pékin !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Canberra",
    "big": "CANBERRA",
    "voice_q": "Capitale de l'Australie ?",
-   "voice_r": "Canberra !",
+   "voice_r": "C'est Canberra !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Ankara",
    "big": "ANKARA",
    "voice_q": "Capitale de la Turquie ?",
-   "voice_r": "Ankara !",
+   "voice_r": "C'est Ankara !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Yamoussoukro",
    "big": "YAMOUSSOUKRO",
    "voice_q": "Capitale de la Côte d'Ivoire ?",
-   "voice_r": "Yamoussoukro !",
+   "voice_r": "C'est Yamoussoukro !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Stockholm",
    "big": "STOCKHOLM",
    "voice_q": "Capitale de la Suède ?",
-   "voice_r": "Stockholm !",
+   "voice_r": "C'est Stockholm !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Téhéran",
    "big": "TÉHÉRAN",
    "voice_q": "Capitale de l'Iran ?",
-   "voice_r": "Téhéran !",
+   "voice_r": "C'est Téhéran !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Kuala Lumpur",
    "big": "KUALA LUMPUR",
    "voice_q": "Capitale de la Malaisie ?",
-   "voice_r": "Kuala Lumpur !",
+   "voice_r": "C'est Kuala Lumpur !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Vientiane",
    "big": "VIENTIANE",
    "voice_q": "Capitale du Laos ?",
-   "voice_r": "Vientiane !",
+   "voice_r": "C'est Vientiane !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Kigali",
    "big": "KIGALI",
    "voice_q": "Capitale du Rwanda ?",
-   "voice_r": "Kigali !",
+   "voice_r": "C'est Kigali !",
    "level": "EXTREME",
    "source": ""
   }

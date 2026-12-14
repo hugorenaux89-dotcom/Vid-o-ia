@@ -31,7 +31,7 @@
    "short": "Alger",
    "big": "D. ALGER",
    "voice_q": "Quelle est la capitale de l'Algérie ?",
-   "voice_r": "Alger !",
+   "voice_r": "C'est Alger !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Washington",
    "big": "C. WASHINGTON",
    "voice_q": "Quelle est la capitale des États-Unis ?",
-   "voice_r": "Washington !",
+   "voice_r": "C'est Washington !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Amsterdam",
    "big": "B. AMSTERDAM",
    "voice_q": "Quelle est la capitale des Pays-Bas ?",
-   "voice_r": "Amsterdam !",
+   "voice_r": "C'est Amsterdam !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Vienne",
    "big": "C. VIENNE",
    "voice_q": "Quelle est la capitale de l'Autriche ?",
-   "voice_r": "Vienne !",
+   "voice_r": "C'est Vienne !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Helsinki",
    "big": "A. HELSINKI",
    "voice_q": "Quelle est la capitale de la Finlande ?",
-   "voice_r": "Helsinki !",
+   "voice_r": "C'est Helsinki !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Riyad",
    "big": "B. RIYAD",
    "voice_q": "Quelle est la capitale de l'Arabie saoudite ?",
-   "voice_r": "Riyad !",
+   "voice_r": "C'est Riyad !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Panama",
    "big": "A. PANAMA",
    "voice_q": "Quelle est la capitale du Panama ?",
-   "voice_r": "Panama !",
+   "voice_r": "C'est Panama !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Damas",
    "big": "D. DAMAS",
    "voice_q": "Quelle est la capitale de la Syrie ?",
-   "voice_r": "Damas !",
+   "voice_r": "C'est Damas !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Tripoli",
    "big": "D. TRIPOLI",
    "voice_q": "Quelle est la capitale de la Libye ?",
-   "voice_r": "Tripoli !",
+   "voice_r": "C'est Tripoli !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Sarajevo",
    "big": "B. SARAJEVO",
    "voice_q": "Quelle est la capitale de la Bosnie-Herzégovine ?",
-   "voice_r": "Sarajevo !",
+   "voice_r": "C'est Sarajevo !",
    "level": "EXTREME",
    "source": ""
   }

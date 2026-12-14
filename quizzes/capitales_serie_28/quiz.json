@@ -24,7 +24,7 @@
    "short": "Alger",
    "big": "ALGER",
    "voice_q": "Quelle est la capitale de l'Algérie ?",
-   "voice_r": "Alger !",
+   "voice_r": "C'est Alger !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Washington",
    "big": "WASHINGTON",
    "voice_q": "Capitale des États-Unis ?",
-   "voice_r": "Washington !",
+   "voice_r": "C'est Washington !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Hanoï",
    "big": "HANOÏ",
    "voice_q": "Capitale du Vietnam ?",
-   "voice_r": "Hanoï !",
+   "voice_r": "C'est Hanoï !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Dublin",
    "big": "DUBLIN",
    "voice_q": "Capitale de l'Irlande ?",
-   "voice_r": "Dublin !",
+   "voice_r": "C'est Dublin !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Copenhague",
    "big": "COPENHAGUE",
    "voice_q": "Capitale du Danemark ?",
-   "voice_r": "Copenhague !",
+   "voice_r": "C'est Copenhague !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Katmandou",
    "big": "KATMANDOU",
    "voice_q": "Capitale du Népal ?",
-   "voice_r": "Katmandou !",
+   "voice_r": "C'est Katmandou !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Abuja",
    "big": "ABUJA",
    "voice_q": "Capitale du Nigeria ?",
-   "voice_r": "Abuja !",
+   "voice_r": "C'est Abuja !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Asuncion",
    "big": "ASUNCION",
    "voice_q": "Capitale du Paraguay ?",
-   "voice_r": "Asuncion !",
+   "voice_r": "C'est Asuncion !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Suva",
    "big": "SUVA",
    "voice_q": "Capitale des Fidji ?",
-   "voice_r": "Suva !",
+   "voice_r": "C'est Suva !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Port-Louis",
    "big": "PORT-LOUIS",
    "voice_q": "Capitale de Maurice ?",
-   "voice_r": "Port-Louis !",
+   "voice_r": "C'est Port-Louis !",
    "level": "EXTREME",
    "source": ""
   }

@@ -24,7 +24,7 @@
    "short": "New Delhi",
    "big": "NEW DELHI",
    "voice_q": "Quelle est la capitale de l'Inde ?",
-   "voice_r": "New Delhi !",
+   "voice_r": "C'est New Delhi !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Athènes",
    "big": "ATHÈNES",
    "voice_q": "Capitale de la Grèce ?",
-   "voice_r": "Athènes !",
+   "voice_r": "C'est Athènes !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Tunis",
    "big": "TUNIS",
    "voice_q": "Capitale de la Tunisie ?",
-   "voice_r": "Tunis !",
+   "voice_r": "C'est Tunis !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Berne",
    "big": "BERNE",
    "voice_q": "Capitale de la Suisse ?",
-   "voice_r": "Berne !",
+   "voice_r": "C'est Berne !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Helsinki",
    "big": "HELSINKI",
    "voice_q": "Capitale de la Finlande ?",
-   "voice_r": "Helsinki !",
+   "voice_r": "C'est Helsinki !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Antananarivo",
    "big": "ANTANANARIVO",
    "voice_q": "Capitale de Madagascar ?",
-   "voice_r": "Antananarivo !",
+   "voice_r": "C'est Antananarivo !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Monaco",
    "big": "MONACO",
    "voice_q": "Capitale de Monaco ?",
-   "voice_r": "Monaco !",
+   "voice_r": "C'est Monaco !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Astana",
    "big": "ASTANA",
    "voice_q": "Capitale du Kazakhstan ?",
-   "voice_r": "Astana !",
+   "voice_r": "C'est Astana !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Nicosie",
    "big": "NICOSIE",
    "voice_q": "Capitale de Chypre ?",
-   "voice_r": "Nicosie !",
+   "voice_r": "C'est Nicosie !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Skopje",
    "big": "SKOPJE",
    "voice_q": "Capitale de la Macédoine du Nord ?",
-   "voice_r": "Skopje !",
+   "voice_r": "C'est Skopje !",
    "level": "EXTREME",
    "source": ""
   }

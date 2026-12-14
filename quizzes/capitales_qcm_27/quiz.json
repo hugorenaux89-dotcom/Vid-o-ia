@@ -31,7 +31,7 @@
    "short": "Mexico",
    "big": "D. MEXICO",
    "voice_q": "Quelle est la capitale du Mexique ?",
-   "voice_r": "Mexico !",
+   "voice_r": "C'est Mexico !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "New Delhi",
    "big": "D. NEW DELHI",
    "voice_q": "Quelle est la capitale de l'Inde ?",
-   "voice_r": "New Delhi !",
+   "voice_r": "C'est New Delhi !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Copenhague",
    "big": "B. COPENHAGUE",
    "voice_q": "Quelle est la capitale du Danemark ?",
-   "voice_r": "Copenhague !",
+   "voice_r": "C'est Copenhague !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Berne",
    "big": "A. BERNE",
    "voice_q": "Quelle est la capitale de la Suisse ?",
-   "voice_r": "Berne !",
+   "voice_r": "C'est Berne !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Helsinki",
    "big": "C. HELSINKI",
    "voice_q": "Quelle est la capitale de la Finlande ?",
-   "voice_r": "Helsinki !",
+   "voice_r": "C'est Helsinki !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Doha",
    "big": "C. DOHA",
    "voice_q": "Quelle est la capitale du Qatar ?",
-   "voice_r": "Doha !",
+   "voice_r": "C'est Doha !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Budapest",
    "big": "D. BUDAPEST",
    "voice_q": "Quelle est la capitale de la Hongrie ?",
-   "voice_r": "Budapest !",
+   "voice_r": "C'est Budapest !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Quito",
    "big": "D. QUITO",
    "voice_q": "Quelle est la capitale de l'Équateur ?",
-   "voice_r": "Quito !",
+   "voice_r": "C'est Quito !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Oulan-Bator",
    "big": "A. OULAN-BATOR",
    "voice_q": "Quelle est la capitale de la Mongolie ?",
-   "voice_r": "Oulan-Bator !",
+   "voice_r": "C'est Oulan-Bator !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Guatemala",
    "big": "D. GUATEMALA",
    "voice_q": "Quelle est la capitale du Guatemala ?",
-   "voice_r": "Guatemala !",
+   "voice_r": "C'est Guatemala !",
    "level": "EXTREME",
    "source": ""
   }

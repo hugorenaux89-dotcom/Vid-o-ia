@@ -31,7 +31,7 @@
    "short": "Athènes",
    "big": "C. ATHÈNES",
    "voice_q": "Quelle est la capitale de la Grèce ?",
-   "voice_r": "Athènes !",
+   "voice_r": "C'est Athènes !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Pékin",
    "big": "A. PÉKIN",
    "voice_q": "Quelle est la capitale de la Chine ?",
-   "voice_r": "Pékin !",
+   "voice_r": "C'est Pékin !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Varsovie",
    "big": "C. VARSOVIE",
    "voice_q": "Quelle est la capitale de la Pologne ?",
-   "voice_r": "Varsovie !",
+   "voice_r": "C'est Varsovie !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Kiev",
    "big": "C. KIEV",
    "voice_q": "Quelle est la capitale de l'Ukraine ?",
-   "voice_r": "Kiev !",
+   "voice_r": "C'est Kiev !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Yamoussoukro",
    "big": "A. YAMOUSSOUKRO",
    "voice_q": "Quelle est la capitale de la Côte d'Ivoire ?",
-   "voice_r": "Yamoussoukro !",
+   "voice_r": "C'est Yamoussoukro !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Abuja",
    "big": "C. ABUJA",
    "voice_q": "Quelle est la capitale du Nigeria ?",
-   "voice_r": "Abuja !",
+   "voice_r": "C'est Abuja !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Abou Dabi",
    "big": "C. ABOU DABI",
    "voice_q": "Quelle est la capitale des Émirats arabes unis ?",
-   "voice_r": "Abou Dabi !",
+   "voice_r": "C'est Abou Dabi !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Nouakchott",
    "big": "C. NOUAKCHOTT",
    "voice_q": "Quelle est la capitale de la Mauritanie ?",
-   "voice_r": "Nouakchott !",
+   "voice_r": "C'est Nouakchott !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Astana",
    "big": "A. ASTANA",
    "voice_q": "Quelle est la capitale du Kazakhstan ?",
-   "voice_r": "Astana !",
+   "voice_r": "C'est Astana !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Port Moresby",
    "big": "D. PORT MORESBY",
    "voice_q": "Quelle est la capitale de la Papouasie-Nouvelle-Guinée ?",
-   "voice_r": "Port Moresby !",
+   "voice_r": "C'est Port Moresby !",
    "level": "EXTREME",
    "source": ""
   }

@@ -24,7 +24,7 @@
    "short": "Bruxelles",
    "big": "BRUXELLES",
    "voice_q": "Quelle est la capitale de la Belgique ?",
-   "voice_r": "Bruxelles !",
+   "voice_r": "C'est Bruxelles !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Canberra",
    "big": "CANBERRA",
    "voice_q": "Capitale de l'Australie ?",
-   "voice_r": "Canberra !",
+   "voice_r": "C'est Canberra !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Amsterdam",
    "big": "AMSTERDAM",
    "voice_q": "Capitale des Pays-Bas ?",
-   "voice_r": "Amsterdam !",
+   "voice_r": "C'est Amsterdam !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Copenhague",
    "big": "COPENHAGUE",
    "voice_q": "Capitale du Danemark ?",
-   "voice_r": "Copenhague !",
+   "voice_r": "C'est Copenhague !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Oslo",
    "big": "OSLO",
    "voice_q": "Capitale de la Norvège ?",
-   "voice_r": "Oslo !",
+   "voice_r": "C'est Oslo !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Antananarivo",
    "big": "ANTANANARIVO",
    "voice_q": "Capitale de Madagascar ?",
-   "voice_r": "Antananarivo !",
+   "voice_r": "C'est Antananarivo !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Caracas",
    "big": "CARACAS",
    "voice_q": "Capitale du Venezuela ?",
-   "voice_r": "Caracas !",
+   "voice_r": "C'est Caracas !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Riga",
    "big": "RIGA",
    "voice_q": "Capitale de la Lettonie ?",
-   "voice_r": "Riga !",
+   "voice_r": "C'est Riga !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Kigali",
    "big": "KIGALI",
    "voice_q": "Capitale du Rwanda ?",
-   "voice_r": "Kigali !",
+   "voice_r": "C'est Kigali !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Sucre",
    "big": "SUCRE",
    "voice_q": "Capitale de la Bolivie ?",
-   "voice_r": "Sucre !",
+   "voice_r": "C'est Sucre !",
    "level": "EXTREME",
    "source": ""
   }

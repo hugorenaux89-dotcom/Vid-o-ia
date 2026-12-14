@@ -31,7 +31,7 @@
    "short": "Lisbonne",
    "big": "D. LISBONNE",
    "voice_q": "Quelle est la capitale du Portugal ?",
-   "voice_r": "Lisbonne !",
+   "voice_r": "C'est Lisbonne !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Madrid",
    "big": "B. MADRID",
    "voice_q": "Quelle est la capitale de l'Espagne ?",
-   "voice_r": "Madrid !",
+   "voice_r": "C'est Madrid !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Hanoï",
    "big": "A. HANOÏ",
    "voice_q": "Quelle est la capitale du Vietnam ?",
-   "voice_r": "Hanoï !",
+   "voice_r": "C'est Hanoï !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Zagreb",
    "big": "B. ZAGREB",
    "voice_q": "Quelle est la capitale de la Croatie ?",
-   "voice_r": "Zagreb !",
+   "voice_r": "C'est Zagreb !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Dublin",
    "big": "A. DUBLIN",
    "voice_q": "Quelle est la capitale de l'Irlande ?",
-   "voice_r": "Dublin !",
+   "voice_r": "C'est Dublin !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Luxembourg",
    "big": "B. LUXEMBOURG",
    "voice_q": "Quelle est la capitale du Luxembourg ?",
-   "voice_r": "Luxembourg !",
+   "voice_r": "C'est Luxembourg !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Téhéran",
    "big": "A. TÉHÉRAN",
    "voice_q": "Quelle est la capitale de l'Iran ?",
-   "voice_r": "Téhéran !",
+   "voice_r": "C'est Téhéran !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Amman",
    "big": "C. AMMAN",
    "voice_q": "Quelle est la capitale de la Jordanie ?",
-   "voice_r": "Amman !",
+   "voice_r": "C'est Amman !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Nouakchott",
    "big": "D. NOUAKCHOTT",
    "voice_q": "Quelle est la capitale de la Mauritanie ?",
-   "voice_r": "Nouakchott !",
+   "voice_r": "C'est Nouakchott !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Oulan-Bator",
    "big": "C. OULAN-BATOR",
    "voice_q": "Quelle est la capitale de la Mongolie ?",
-   "voice_r": "Oulan-Bator !",
+   "voice_r": "C'est Oulan-Bator !",
    "level": "EXTREME",
    "source": ""
   }

@@ -31,7 +31,7 @@
    "short": "Bruxelles",
    "big": "B. BRUXELLES",
    "voice_q": "Quelle est la capitale de la Belgique ?",
-   "voice_r": "Bruxelles !",
+   "voice_r": "C'est Bruxelles !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Moscou",
    "big": "C. MOSCOU",
    "voice_q": "Quelle est la capitale de la Russie ?",
-   "voice_r": "Moscou !",
+   "voice_r": "C'est Moscou !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Ankara",
    "big": "C. ANKARA",
    "voice_q": "Quelle est la capitale de la Turquie ?",
-   "voice_r": "Ankara !",
+   "voice_r": "C'est Ankara !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Pretoria",
    "big": "C. PRETORIA",
    "voice_q": "Quelle est la capitale de l'Afrique du Sud ?",
-   "voice_r": "Pretoria !",
+   "voice_r": "C'est Pretoria !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Kingston",
    "big": "A. KINGSTON",
    "voice_q": "Quelle est la capitale de la Jamaïque ?",
-   "voice_r": "Kingston !",
+   "voice_r": "C'est Kingston !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Katmandou",
    "big": "B. KATMANDOU",
    "voice_q": "Quelle est la capitale du Népal ?",
-   "voice_r": "Katmandou !",
+   "voice_r": "C'est Katmandou !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Abuja",
    "big": "C. ABUJA",
    "voice_q": "Quelle est la capitale du Nigeria ?",
-   "voice_r": "Abuja !",
+   "voice_r": "C'est Abuja !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Lomé",
    "big": "B. LOMÉ",
    "voice_q": "Quelle est la capitale du Togo ?",
-   "voice_r": "Lomé !",
+   "voice_r": "C'est Lomé !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Kigali",
    "big": "C. KIGALI",
    "voice_q": "Quelle est la capitale du Rwanda ?",
-   "voice_r": "Kigali !",
+   "voice_r": "C'est Kigali !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Tachkent",
    "big": "A. TACHKENT",
    "voice_q": "Quelle est la capitale de l'Ouzbékistan ?",
-   "voice_r": "Tachkent !",
+   "voice_r": "C'est Tachkent !",
    "level": "EXTREME",
    "source": ""
   }

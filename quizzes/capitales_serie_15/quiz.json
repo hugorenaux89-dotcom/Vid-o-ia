@@ -24,7 +24,7 @@
    "short": "Rabat",
    "big": "RABAT",
    "voice_q": "Quelle est la capitale du Maroc ?",
-   "voice_r": "Rabat !",
+   "voice_r": "C'est Rabat !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "New Delhi",
    "big": "NEW DELHI",
    "voice_q": "Capitale de l'Inde ?",
-   "voice_r": "New Delhi !",
+   "voice_r": "C'est New Delhi !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Vienne",
    "big": "VIENNE",
    "voice_q": "Capitale de l'Autriche ?",
-   "voice_r": "Vienne !",
+   "voice_r": "C'est Vienne !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Zagreb",
    "big": "ZAGREB",
    "voice_q": "Capitale de la Croatie ?",
-   "voice_r": "Zagreb !",
+   "voice_r": "C'est Zagreb !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Stockholm",
    "big": "STOCKHOLM",
    "voice_q": "Capitale de la Suède ?",
-   "voice_r": "Stockholm !",
+   "voice_r": "C'est Stockholm !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Santiago",
    "big": "SANTIAGO",
    "voice_q": "Capitale du Chili ?",
-   "voice_r": "Santiago !",
+   "voice_r": "C'est Santiago !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Abuja",
    "big": "ABUJA",
    "voice_q": "Capitale du Nigeria ?",
-   "voice_r": "Abuja !",
+   "voice_r": "C'est Abuja !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Minsk",
    "big": "MINSK",
    "voice_q": "Capitale de la Biélorussie ?",
-   "voice_r": "Minsk !",
+   "voice_r": "C'est Minsk !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Tripoli",
    "big": "TRIPOLI",
    "voice_q": "Capitale de la Libye ?",
-   "voice_r": "Tripoli !",
+   "voice_r": "C'est Tripoli !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Niamey",
    "big": "NIAMEY",
    "voice_q": "Capitale du Niger ?",
-   "voice_r": "Niamey !",
+   "voice_r": "C'est Niamey !",
    "level": "EXTREME",
    "source": ""
   }

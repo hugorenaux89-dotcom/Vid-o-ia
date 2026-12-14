@@ -24,7 +24,7 @@
    "short": "Moscou",
    "big": "MOSCOU",
    "voice_q": "Quelle est la capitale de la Russie ?",
-   "voice_r": "Moscou !",
+   "voice_r": "C'est Moscou !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Rome",
    "big": "ROME",
    "voice_q": "Capitale de l'Italie ?",
-   "voice_r": "Rome !",
+   "voice_r": "C'est Rome !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Wellington",
    "big": "WELLINGTON",
    "voice_q": "Capitale de la Nouvelle-Zélande ?",
-   "voice_r": "Wellington !",
+   "voice_r": "C'est Wellington !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Yaoundé",
    "big": "YAOUNDÉ",
    "voice_q": "Capitale du Cameroun ?",
-   "voice_r": "Yaoundé !",
+   "voice_r": "C'est Yaoundé !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Séoul",
    "big": "SÉOUL",
    "voice_q": "Capitale de la Corée du Sud ?",
-   "voice_r": "Séoul !",
+   "voice_r": "C'est Séoul !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Addis-Abeba",
    "big": "ADDIS-ABEBA",
    "voice_q": "Capitale de l'Éthiopie ?",
-   "voice_r": "Addis-Abeba !",
+   "voice_r": "C'est Addis-Abeba !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Ouagadougou",
    "big": "OUAGADOUGOU",
    "voice_q": "Capitale du Burkina Faso ?",
-   "voice_r": "Ouagadougou !",
+   "voice_r": "C'est Ouagadougou !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "N'Djaména",
    "big": "N'DJAMÉNA",
    "voice_q": "Capitale du Tchad ?",
-   "voice_r": "N'Djaména !",
+   "voice_r": "C'est N'Djaména !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Oulan-Bator",
    "big": "OULAN-BATOR",
    "voice_q": "Capitale de la Mongolie ?",
-   "voice_r": "Oulan-Bator !",
+   "voice_r": "C'est Oulan-Bator !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Sucre",
    "big": "SUCRE",
    "voice_q": "Capitale de la Bolivie ?",
-   "voice_r": "Sucre !",
+   "voice_r": "C'est Sucre !",
    "level": "EXTREME",
    "source": ""
   }

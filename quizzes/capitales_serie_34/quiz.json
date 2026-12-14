@@ -24,7 +24,7 @@
    "short": "Rome",
    "big": "ROME",
    "voice_q": "Quelle est la capitale de l'Italie ?",
-   "voice_r": "Rome !",
+   "voice_r": "C'est Rome !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Alger",
    "big": "ALGER",
    "voice_q": "Capitale de l'Algérie ?",
-   "voice_r": "Alger !",
+   "voice_r": "C'est Alger !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Wellington",
    "big": "WELLINGTON",
    "voice_q": "Capitale de la Nouvelle-Zélande ?",
-   "voice_r": "Wellington !",
+   "voice_r": "C'est Wellington !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Pretoria",
    "big": "PRETORIA",
    "voice_q": "Capitale de l'Afrique du Sud ?",
-   "voice_r": "Pretoria !",
+   "voice_r": "C'est Pretoria !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Stockholm",
    "big": "STOCKHOLM",
    "voice_q": "Capitale de la Suède ?",
-   "voice_r": "Stockholm !",
+   "voice_r": "C'est Stockholm !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Belgrade",
    "big": "BELGRADE",
    "voice_q": "Capitale de la Serbie ?",
-   "voice_r": "Belgrade !",
+   "voice_r": "C'est Belgrade !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Reykjavik",
    "big": "REYKJAVIK",
    "voice_q": "Capitale de l'Islande ?",
-   "voice_r": "Reykjavik !",
+   "voice_r": "C'est Reykjavik !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Kampala",
    "big": "KAMPALA",
    "voice_q": "Capitale de l'Ouganda ?",
-   "voice_r": "Kampala !",
+   "voice_r": "C'est Kampala !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Saint-Domingue",
    "big": "SAINT-DOMINGUE",
    "voice_q": "Capitale de la République dominicaine ?",
-   "voice_r": "Saint-Domingue !",
+   "voice_r": "C'est Saint-Domingue !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Nouakchott",
    "big": "NOUAKCHOTT",
    "voice_q": "Capitale de la Mauritanie ?",
-   "voice_r": "Nouakchott !",
+   "voice_r": "C'est Nouakchott !",
    "level": "EXTREME",
    "source": ""
   }

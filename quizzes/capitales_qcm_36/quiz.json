@@ -31,7 +31,7 @@
    "short": "Brasilia",
    "big": "B. BRASILIA",
    "voice_q": "Quelle est la capitale du Brésil ?",
-   "voice_r": "Brasilia !",
+   "voice_r": "C'est Brasilia !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Madrid",
    "big": "A. MADRID",
    "voice_q": "Quelle est la capitale de l'Espagne ?",
-   "voice_r": "Madrid !",
+   "voice_r": "C'est Madrid !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Pretoria",
    "big": "B. PRETORIA",
    "voice_q": "Quelle est la capitale de l'Afrique du Sud ?",
-   "voice_r": "Pretoria !",
+   "voice_r": "C'est Pretoria !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Bangkok",
    "big": "B. BANGKOK",
    "voice_q": "Quelle est la capitale de la Thaïlande ?",
-   "voice_r": "Bangkok !",
+   "voice_r": "C'est Bangkok !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Amsterdam",
    "big": "B. AMSTERDAM",
    "voice_q": "Quelle est la capitale des Pays-Bas ?",
-   "voice_r": "Amsterdam !",
+   "voice_r": "C'est Amsterdam !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Ouagadougou",
    "big": "B. OUAGADOUGOU",
    "voice_q": "Quelle est la capitale du Burkina Faso ?",
-   "voice_r": "Ouagadougou !",
+   "voice_r": "C'est Ouagadougou !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Manille",
    "big": "A. MANILLE",
    "voice_q": "Quelle est la capitale des Philippines ?",
-   "voice_r": "Manille !",
+   "voice_r": "C'est Manille !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Kampala",
    "big": "A. KAMPALA",
    "voice_q": "Quelle est la capitale de l'Ouganda ?",
-   "voice_r": "Kampala !",
+   "voice_r": "C'est Kampala !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Phnom Penh",
    "big": "A. PHNOM PENH",
    "voice_q": "Quelle est la capitale du Cambodge ?",
-   "voice_r": "Phnom Penh !",
+   "voice_r": "C'est Phnom Penh !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Libreville",
    "big": "C. LIBREVILLE",
    "voice_q": "Quelle est la capitale du Gabon ?",
-   "voice_r": "Libreville !",
+   "voice_r": "C'est Libreville !",
    "level": "EXTREME",
    "source": ""
   }

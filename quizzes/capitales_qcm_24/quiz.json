@@ -31,7 +31,7 @@
    "short": "Ottawa",
    "big": "C. OTTAWA",
    "voice_q": "Quelle est la capitale du Canada ?",
-   "voice_r": "Ottawa !",
+   "voice_r": "C'est Ottawa !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Canberra",
    "big": "C. CANBERRA",
    "voice_q": "Quelle est la capitale de l'Australie ?",
-   "voice_r": "Canberra !",
+   "voice_r": "C'est Canberra !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Wellington",
    "big": "D. WELLINGTON",
    "voice_q": "Quelle est la capitale de la Nouvelle-Zélande ?",
-   "voice_r": "Wellington !",
+   "voice_r": "C'est Wellington !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Ankara",
    "big": "A. ANKARA",
    "voice_q": "Quelle est la capitale de la Turquie ?",
-   "voice_r": "Ankara !",
+   "voice_r": "C'est Ankara !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Buenos Aires",
    "big": "D. BUENOS AIRES",
    "voice_q": "Quelle est la capitale de l'Argentine ?",
-   "voice_r": "Buenos Aires !",
+   "voice_r": "C'est Buenos Aires !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Monaco",
    "big": "A. MONACO",
    "voice_q": "Quelle est la capitale de Monaco ?",
-   "voice_r": "Monaco !",
+   "voice_r": "C'est Monaco !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Port-au-Prince",
    "big": "D. PORT-AU-PRINCE",
    "voice_q": "Quelle est la capitale d'Haïti ?",
-   "voice_r": "Port-au-Prince !",
+   "voice_r": "C'est Port-au-Prince !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Guatemala",
    "big": "C. GUATEMALA",
    "voice_q": "Quelle est la capitale du Guatemala ?",
-   "voice_r": "Guatemala !",
+   "voice_r": "C'est Guatemala !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Khartoum",
    "big": "A. KHARTOUM",
    "voice_q": "Quelle est la capitale du Soudan ?",
-   "voice_r": "Khartoum !",
+   "voice_r": "C'est Khartoum !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Niamey",
    "big": "A. NIAMEY",
    "voice_q": "Quelle est la capitale du Niger ?",
-   "voice_r": "Niamey !",
+   "voice_r": "C'est Niamey !",
    "level": "EXTREME",
    "source": ""
   }

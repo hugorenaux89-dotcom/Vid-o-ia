@@ -31,7 +31,7 @@
    "short": "Canberra",
    "big": "B. CANBERRA",
    "voice_q": "Quelle est la capitale de l'Australie ?",
-   "voice_r": "Canberra !",
+   "voice_r": "C'est Canberra !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Pékin",
    "big": "B. PÉKIN",
    "voice_q": "Quelle est la capitale de la Chine ?",
-   "voice_r": "Pékin !",
+   "voice_r": "C'est Pékin !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Zagreb",
    "big": "C. ZAGREB",
    "voice_q": "Quelle est la capitale de la Croatie ?",
-   "voice_r": "Zagreb !",
+   "voice_r": "C'est Zagreb !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Kingston",
    "big": "A. KINGSTON",
    "voice_q": "Quelle est la capitale de la Jamaïque ?",
-   "voice_r": "Kingston !",
+   "voice_r": "C'est Kingston !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Kiev",
    "big": "C. KIEV",
    "voice_q": "Quelle est la capitale de l'Ukraine ?",
-   "voice_r": "Kiev !",
+   "voice_r": "C'est Kiev !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Accra",
    "big": "B. ACCRA",
    "voice_q": "Quelle est la capitale du Ghana ?",
-   "voice_r": "Accra !",
+   "voice_r": "C'est Accra !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Sofia",
    "big": "A. SOFIA",
    "voice_q": "Quelle est la capitale de la Bulgarie ?",
-   "voice_r": "Sofia !",
+   "voice_r": "C'est Sofia !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Kigali",
    "big": "A. KIGALI",
    "voice_q": "Quelle est la capitale du Rwanda ?",
-   "voice_r": "Kigali !",
+   "voice_r": "C'est Kigali !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Nicosie",
    "big": "D. NICOSIE",
    "voice_q": "Quelle est la capitale de Chypre ?",
-   "voice_r": "Nicosie !",
+   "voice_r": "C'est Nicosie !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Saint-Domingue",
    "big": "D. SAINT-DOMINGUE",
    "voice_q": "Quelle est la capitale de la République dominicaine ?",
-   "voice_r": "Saint-Domingue !",
+   "voice_r": "C'est Saint-Domingue !",
    "level": "EXTREME",
    "source": ""
   }

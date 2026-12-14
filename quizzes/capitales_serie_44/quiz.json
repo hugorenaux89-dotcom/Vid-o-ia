@@ -24,7 +24,7 @@
    "short": "Lisbonne",
    "big": "LISBONNE",
    "voice_q": "Quelle est la capitale du Portugal ?",
-   "voice_r": "Lisbonne !",
+   "voice_r": "C'est Lisbonne !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Moscou",
    "big": "MOSCOU",
    "voice_q": "Capitale de la Russie ?",
-   "voice_r": "Moscou !",
+   "voice_r": "C'est Moscou !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Vienne",
    "big": "VIENNE",
    "voice_q": "Capitale de l'Autriche ?",
-   "voice_r": "Vienne !",
+   "voice_r": "C'est Vienne !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Yamoussoukro",
    "big": "YAMOUSSOUKRO",
    "voice_q": "Capitale de la Côte d'Ivoire ?",
-   "voice_r": "Yamoussoukro !",
+   "voice_r": "C'est Yamoussoukro !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Séoul",
    "big": "SÉOUL",
    "voice_q": "Capitale de la Corée du Sud ?",
-   "voice_r": "Séoul !",
+   "voice_r": "C'est Séoul !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Panama",
    "big": "PANAMA",
    "voice_q": "Capitale du Panama ?",
-   "voice_r": "Panama !",
+   "voice_r": "C'est Panama !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Accra",
    "big": "ACCRA",
    "voice_q": "Capitale du Ghana ?",
-   "voice_r": "Accra !",
+   "voice_r": "C'est Accra !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Chisinau",
    "big": "CHISINAU",
    "voice_q": "Capitale de la Moldavie ?",
-   "voice_r": "Chisinau !",
+   "voice_r": "C'est Chisinau !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Niamey",
    "big": "NIAMEY",
    "voice_q": "Capitale du Niger ?",
-   "voice_r": "Niamey !",
+   "voice_r": "C'est Niamey !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Lomé",
    "big": "LOMÉ",
    "voice_q": "Capitale du Togo ?",
-   "voice_r": "Lomé !",
+   "voice_r": "C'est Lomé !",
    "level": "EXTREME",
    "source": ""
   }

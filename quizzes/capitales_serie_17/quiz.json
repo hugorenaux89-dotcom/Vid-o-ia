@@ -24,7 +24,7 @@
    "short": "Bruxelles",
    "big": "BRUXELLES",
    "voice_q": "Quelle est la capitale de la Belgique ?",
-   "voice_r": "Bruxelles !",
+   "voice_r": "C'est Bruxelles !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Alger",
    "big": "ALGER",
    "voice_q": "Capitale de l'Algérie ?",
-   "voice_r": "Alger !",
+   "voice_r": "C'est Alger !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Dublin",
    "big": "DUBLIN",
    "voice_q": "Capitale de l'Irlande ?",
-   "voice_r": "Dublin !",
+   "voice_r": "C'est Dublin !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Tunis",
    "big": "TUNIS",
    "voice_q": "Capitale de la Tunisie ?",
-   "voice_r": "Tunis !",
+   "voice_r": "C'est Tunis !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Oslo",
    "big": "OSLO",
    "voice_q": "Capitale de la Norvège ?",
-   "voice_r": "Oslo !",
+   "voice_r": "C'est Oslo !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Manille",
    "big": "MANILLE",
    "voice_q": "Capitale des Philippines ?",
-   "voice_r": "Manille !",
+   "voice_r": "C'est Manille !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Sofia",
    "big": "SOFIA",
    "voice_q": "Capitale de la Bulgarie ?",
-   "voice_r": "Sofia !",
+   "voice_r": "C'est Sofia !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Saint-Domingue",
    "big": "SAINT-DOMINGUE",
    "voice_q": "Capitale de la République dominicaine ?",
-   "voice_r": "Saint-Domingue !",
+   "voice_r": "C'est Saint-Domingue !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Port-Louis",
    "big": "PORT-LOUIS",
    "voice_q": "Capitale de Maurice ?",
-   "voice_r": "Port-Louis !",
+   "voice_r": "C'est Port-Louis !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Conakry",
    "big": "CONAKRY",
    "voice_q": "Capitale de la Guinée ?",
-   "voice_r": "Conakry !",
+   "voice_r": "C'est Conakry !",
    "level": "EXTREME",
    "source": ""
   }

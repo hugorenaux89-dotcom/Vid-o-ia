@@ -24,7 +24,7 @@
    "short": "Londres",
    "big": "LONDRES",
    "voice_q": "Quelle est la capitale du Royaume-Uni ?",
-   "voice_r": "Londres !",
+   "voice_r": "C'est Londres !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Le Caire",
    "big": "LE CAIRE",
    "voice_q": "Capitale de l'Égypte ?",
-   "voice_r": "Le Caire !",
+   "voice_r": "C'est Le Caire !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Dublin",
    "big": "DUBLIN",
    "voice_q": "Capitale de l'Irlande ?",
-   "voice_r": "Dublin !",
+   "voice_r": "C'est Dublin !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Yaoundé",
    "big": "YAOUNDÉ",
    "voice_q": "Capitale du Cameroun ?",
-   "voice_r": "Yaoundé !",
+   "voice_r": "C'est Yaoundé !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Bangkok",
    "big": "BANGKOK",
    "voice_q": "Capitale de la Thaïlande ?",
-   "voice_r": "Bangkok !",
+   "voice_r": "C'est Bangkok !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Abou Dabi",
    "big": "ABOU DABI",
    "voice_q": "Capitale des Émirats arabes unis ?",
-   "voice_r": "Abou Dabi !",
+   "voice_r": "C'est Abou Dabi !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "La Havane",
    "big": "LA HAVANE",
    "voice_q": "Capitale de Cuba ?",
-   "voice_r": "La Havane !",
+   "voice_r": "C'est La Havane !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Porto-Novo",
    "big": "PORTO-NOVO",
    "voice_q": "Capitale du Bénin ?",
-   "voice_r": "Porto-Novo !",
+   "voice_r": "C'est Porto-Novo !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Guatemala",
    "big": "GUATEMALA",
    "voice_q": "Capitale du Guatemala ?",
-   "voice_r": "Guatemala !",
+   "voice_r": "C'est Guatemala !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Ljubljana",
    "big": "LJUBLJANA",
    "voice_q": "Capitale de la Slovénie ?",
-   "voice_r": "Ljubljana !",
+   "voice_r": "C'est Ljubljana !",
    "level": "EXTREME",
    "source": ""
   }

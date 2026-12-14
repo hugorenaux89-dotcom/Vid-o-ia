@@ -24,7 +24,7 @@
    "short": "Ottawa",
    "big": "OTTAWA",
    "voice_q": "Quelle est la capitale du Canada ?",
-   "voice_r": "Ottawa !",
+   "voice_r": "C'est Ottawa !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Washington",
    "big": "WASHINGTON",
    "voice_q": "Capitale des États-Unis ?",
-   "voice_r": "Washington !",
+   "voice_r": "C'est Washington !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Stockholm",
    "big": "STOCKHOLM",
    "voice_q": "Capitale de la Suède ?",
-   "voice_r": "Stockholm !",
+   "voice_r": "C'est Stockholm !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Copenhague",
    "big": "COPENHAGUE",
    "voice_q": "Capitale du Danemark ?",
-   "voice_r": "Copenhague !",
+   "voice_r": "C'est Copenhague !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Buenos Aires",
    "big": "BUENOS AIRES",
    "voice_q": "Capitale de l'Argentine ?",
-   "voice_r": "Buenos Aires !",
+   "voice_r": "C'est Buenos Aires !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Kuala Lumpur",
    "big": "KUALA LUMPUR",
    "voice_q": "Capitale de la Malaisie ?",
-   "voice_r": "Kuala Lumpur !",
+   "voice_r": "C'est Kuala Lumpur !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Nairobi",
    "big": "NAIROBI",
    "voice_q": "Capitale du Kenya ?",
-   "voice_r": "Nairobi !",
+   "voice_r": "C'est Nairobi !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Kigali",
    "big": "KIGALI",
    "voice_q": "Capitale du Rwanda ?",
-   "voice_r": "Kigali !",
+   "voice_r": "C'est Kigali !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Lomé",
    "big": "LOMÉ",
    "voice_q": "Capitale du Togo ?",
-   "voice_r": "Lomé !",
+   "voice_r": "C'est Lomé !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Suva",
    "big": "SUVA",
    "voice_q": "Capitale des Fidji ?",
-   "voice_r": "Suva !",
+   "voice_r": "C'est Suva !",
    "level": "EXTREME",
    "source": ""
   }

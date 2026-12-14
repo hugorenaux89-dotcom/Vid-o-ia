@@ -31,7 +31,7 @@
    "short": "Paris",
    "big": "B. PARIS",
    "voice_q": "Quelle est la capitale de la France ?",
-   "voice_r": "Paris !",
+   "voice_r": "C'est Paris !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Moscou",
    "big": "B. MOSCOU",
    "voice_q": "Quelle est la capitale de la Russie ?",
-   "voice_r": "Moscou !",
+   "voice_r": "C'est Moscou !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Yaoundé",
    "big": "C. YAOUNDÉ",
    "voice_q": "Quelle est la capitale du Cameroun ?",
-   "voice_r": "Yaoundé !",
+   "voice_r": "C'est Yaoundé !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Séoul",
    "big": "A. SÉOUL",
    "voice_q": "Quelle est la capitale de la Corée du Sud ?",
-   "voice_r": "Séoul !",
+   "voice_r": "C'est Séoul !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Tunis",
    "big": "A. TUNIS",
    "voice_q": "Quelle est la capitale de la Tunisie ?",
-   "voice_r": "Tunis !",
+   "voice_r": "C'est Tunis !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Bucarest",
    "big": "C. BUCAREST",
    "voice_q": "Quelle est la capitale de la Roumanie ?",
-   "voice_r": "Bucarest !",
+   "voice_r": "C'est Bucarest !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Budapest",
    "big": "C. BUDAPEST",
    "voice_q": "Quelle est la capitale de la Hongrie ?",
-   "voice_r": "Budapest !",
+   "voice_r": "C'est Budapest !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Kaboul",
    "big": "A. KABOUL",
    "voice_q": "Quelle est la capitale de l'Afghanistan ?",
-   "voice_r": "Kaboul !",
+   "voice_r": "C'est Kaboul !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Quito",
    "big": "C. QUITO",
    "voice_q": "Quelle est la capitale de l'Équateur ?",
-   "voice_r": "Quito !",
+   "voice_r": "C'est Quito !",
    "level": "EXTREME",
    "source": ""
   }

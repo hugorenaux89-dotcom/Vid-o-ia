@@ -24,7 +24,7 @@
    "short": "Le Caire",
    "big": "LE CAIRE",
    "voice_q": "Quelle est la capitale de l'Égypte ?",
-   "voice_r": "Le Caire !",
+   "voice_r": "C'est Le Caire !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Paris",
    "big": "PARIS",
    "voice_q": "Capitale de la France ?",
-   "voice_r": "Paris !",
+   "voice_r": "C'est Paris !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Kiev",
    "big": "KIEV",
    "voice_q": "Capitale de l'Ukraine ?",
-   "voice_r": "Kiev !",
+   "voice_r": "C'est Kiev !",
    "level": "FACILE",
    "source": ""
   },
@@ -63,7 +63,7 @@
    "short": "Kingston",
    "big": "KINGSTON",
    "voice_q": "Capitale de la Jamaïque ?",
-   "voice_r": "Kingston !",
+   "voice_r": "C'est Kingston !",
    "level": "MOYEN",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Yamoussoukro",
    "big": "YAMOUSSOUKRO",
    "voice_q": "Capitale de la Côte d'Ivoire ?",
-   "voice_r": "Yamoussoukro !",
+   "voice_r": "C'est Yamoussoukro !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Kinshasa",
    "big": "KINSHASA",
    "voice_q": "Capitale de la RD Congo ?",
-   "voice_r": "Kinshasa !",
+   "voice_r": "C'est Kinshasa !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Beyrouth",
    "big": "BEYROUTH",
    "voice_q": "Capitale du Liban ?",
-   "voice_r": "Beyrouth !",
+   "voice_r": "C'est Beyrouth !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -115,7 +115,7 @@
    "short": "Tirana",
    "big": "TIRANA",
    "voice_q": "Capitale de l'Albanie ?",
-   "voice_r": "Tirana !",
+   "voice_r": "C'est Tirana !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Skopje",
    "big": "SKOPJE",
    "voice_q": "Capitale de la Macédoine du Nord ?",
-   "voice_r": "Skopje !",
+   "voice_r": "C'est Skopje !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Bratislava",
    "big": "BRATISLAVA",
    "voice_q": "Capitale de la Slovaquie ?",
-   "voice_r": "Bratislava !",
+   "voice_r": "C'est Bratislava !",
    "level": "EXTREME",
    "source": ""
   }

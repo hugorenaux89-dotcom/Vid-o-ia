@@ -31,7 +31,7 @@
    "short": "Brasilia",
    "big": "C. BRASILIA",
    "voice_q": "Quelle est la capitale du Brésil ?",
-   "voice_r": "Brasilia !",
+   "voice_r": "C'est Brasilia !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Lisbonne",
    "big": "B. LISBONNE",
    "voice_q": "Quelle est la capitale du Portugal ?",
-   "voice_r": "Lisbonne !",
+   "voice_r": "C'est Lisbonne !",
    "level": "FACILE",
    "source": ""
   },
@@ -71,7 +71,7 @@
    "short": "Zagreb",
    "big": "D. ZAGREB",
    "voice_q": "Quelle est la capitale de la Croatie ?",
-   "voice_r": "Zagreb !",
+   "voice_r": "C'est Zagreb !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Kingston",
    "big": "C. KINGSTON",
    "voice_q": "Quelle est la capitale de la Jamaïque ?",
-   "voice_r": "Kingston !",
+   "voice_r": "C'est Kingston !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Pretoria",
    "big": "A. PRETORIA",
    "voice_q": "Quelle est la capitale de l'Afrique du Sud ?",
-   "voice_r": "Pretoria !",
+   "voice_r": "C'est Pretoria !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Belgrade",
    "big": "A. BELGRADE",
    "voice_q": "Quelle est la capitale de la Serbie ?",
-   "voice_r": "Belgrade !",
+   "voice_r": "C'est Belgrade !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "La Havane",
    "big": "D. LA HAVANE",
    "voice_q": "Quelle est la capitale de Cuba ?",
-   "voice_r": "La Havane !",
+   "voice_r": "C'est La Havane !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Skopje",
    "big": "C. SKOPJE",
    "voice_q": "Quelle est la capitale de la Macédoine du Nord ?",
-   "voice_r": "Skopje !",
+   "voice_r": "C'est Skopje !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Tallinn",
    "big": "B. TALLINN",
    "voice_q": "Quelle est la capitale de l'Estonie ?",
-   "voice_r": "Tallinn !",
+   "voice_r": "C'est Tallinn !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Montevideo",
    "big": "B. MONTEVIDEO",
    "voice_q": "Quelle est la capitale de l'Uruguay ?",
-   "voice_r": "Montevideo !",
+   "voice_r": "C'est Montevideo !",
    "level": "EXTREME",
    "source": ""
   }

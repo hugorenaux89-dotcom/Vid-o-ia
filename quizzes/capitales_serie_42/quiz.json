@@ -24,7 +24,7 @@
    "short": "Mexico",
    "big": "MEXICO",
    "voice_q": "Quelle est la capitale du Mexique ?",
-   "voice_r": "Mexico !",
+   "voice_r": "C'est Mexico !",
    "level": "FACILE",
    "source": ""
   },
@@ -37,7 +37,7 @@
    "short": "Bruxelles",
    "big": "BRUXELLES",
    "voice_q": "Capitale de la Belgique ?",
-   "voice_r": "Bruxelles !",
+   "voice_r": "C'est Bruxelles !",
    "level": "FACILE",
    "source": ""
   },
@@ -50,7 +50,7 @@
    "short": "Hanoï",
    "big": "HANOÏ",
    "voice_q": "Capitale du Vietnam ?",
-   "voice_r": "Hanoï !",
+   "voice_r": "C'est Hanoï !",
    "level": "FACILE",
    "source": ""
   },
@@ -76,7 +76,7 @@
    "short": "Tunis",
    "big": "TUNIS",
    "voice_q": "Capitale de la Tunisie ?",
-   "voice_r": "Tunis !",
+   "voice_r": "C'est Tunis !",
    "level": "MOYEN",
    "source": ""
   },
@@ -89,7 +89,7 @@
    "short": "Ouagadougou",
    "big": "OUAGADOUGOU",
    "voice_q": "Capitale du Burkina Faso ?",
-   "voice_r": "Ouagadougou !",
+   "voice_r": "C'est Ouagadougou !",
    "level": "MOYEN",
    "source": ""
   },
@@ -102,7 +102,7 @@
    "short": "Doha",
    "big": "DOHA",
    "voice_q": "Capitale du Qatar ?",
-   "voice_r": "Doha !",
+   "voice_r": "C'est Doha !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -128,7 +128,7 @@
    "short": "Porto-Novo",
    "big": "PORTO-NOVO",
    "voice_q": "Capitale du Bénin ?",
-   "voice_r": "Porto-Novo !",
+   "voice_r": "C'est Porto-Novo !",
    "level": "EXTREME",
    "source": ""
   },
@@ -141,7 +141,7 @@
    "short": "Vientiane",
    "big": "VIENTIANE",
    "voice_q": "Capitale du Laos ?",
-   "voice_r": "Vientiane !",
+   "voice_r": "C'est Vientiane !",
    "level": "EXTREME",
    "source": ""
   }

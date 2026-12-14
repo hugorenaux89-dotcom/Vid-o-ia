@@ -31,7 +31,7 @@
    "short": "Washington",
    "big": "C. WASHINGTON",
    "voice_q": "Quelle est la capitale des États-Unis ?",
-   "voice_r": "Washington !",
+   "voice_r": "C'est Washington !",
    "level": "FACILE",
    "source": ""
   },
@@ -51,7 +51,7 @@
    "short": "Madrid",
    "big": "A. MADRID",
    "voice_q": "Quelle est la capitale de l'Espagne ?",
-   "voice_r": "Madrid !",
+   "voice_r": "C'est Madrid !",
    "level": "FACILE",
    "source": ""
   },
@@ -91,7 +91,7 @@
    "short": "Pretoria",
    "big": "C. PRETORIA",
    "voice_q": "Quelle est la capitale de l'Afrique du Sud ?",
-   "voice_r": "Pretoria !",
+   "voice_r": "C'est Pretoria !",
    "level": "MOYEN",
    "source": ""
   },
@@ -111,7 +111,7 @@
    "short": "Copenhague",
    "big": "C. COPENHAGUE",
    "voice_q": "Quelle est la capitale du Danemark ?",
-   "voice_r": "Copenhague !",
+   "voice_r": "C'est Copenhague !",
    "level": "MOYEN",
    "source": ""
   },
@@ -131,7 +131,7 @@
    "short": "Beyrouth",
    "big": "D. BEYROUTH",
    "voice_q": "Quelle est la capitale du Liban ?",
-   "voice_r": "Beyrouth !",
+   "voice_r": "C'est Beyrouth !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Luxembourg",
    "big": "D. LUXEMBOURG",
    "voice_q": "Quelle est la capitale du Luxembourg ?",
-   "voice_r": "Luxembourg !",
+   "voice_r": "C'est Luxembourg !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -171,7 +171,7 @@
    "short": "Kaboul",
    "big": "C. KABOUL",
    "voice_q": "Quelle est la capitale de l'Afghanistan ?",
-   "voice_r": "Kaboul !",
+   "voice_r": "C'est Kaboul !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -191,7 +191,7 @@
    "short": "Conakry",
    "big": "B. CONAKRY",
    "voice_q": "Quelle est la capitale de la Guinée ?",
-   "voice_r": "Conakry !",
+   "voice_r": "C'est Conakry !",
    "level": "EXTREME",
    "source": ""
   },
@@ -211,7 +211,7 @@
    "short": "Astana",
    "big": "A. ASTANA",
    "voice_q": "Quelle est la capitale du Kazakhstan ?",
-   "voice_r": "Astana !",
+   "voice_r": "C'est Astana !",
    "level": "EXTREME",
    "source": ""
   }
