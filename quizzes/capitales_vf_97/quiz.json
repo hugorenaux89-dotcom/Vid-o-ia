@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Paris est la capitale de la Pologne.",
-   "voice_r": "Faux ! C'est Varsovie !",
+   "voice_r": "Eh non, c'est faux ! C'est Varsovie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Kiev est la capitale de l'Irlande.",
-   "voice_r": "Faux ! C'est Dublin !",
+   "voice_r": "Eh non, c'est faux ! C'est Dublin !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Hanoï est la capitale de Singapour.",
-   "voice_r": "Faux ! C'est Singapour !",
+   "voice_r": "Eh non, c'est faux ! C'est Singapour !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Lima est la capitale du Guatemala.",
-   "voice_r": "Faux ! C'est Guatemala !",
+   "voice_r": "Eh non, c'est faux ! C'est Guatemala !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Berlin est la capitale de la Lituanie.",
-   "voice_r": "Faux ! C'est Vilnius !",
+   "voice_r": "Eh non, c'est faux ! C'est Vilnius !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Pretoria est la capitale du Togo.",
-   "voice_r": "Faux ! C'est Lomé !",
+   "voice_r": "Eh non, c'est faux ! C'est Lomé !",
    "level": "EXTREME",
    "source": ""
   }

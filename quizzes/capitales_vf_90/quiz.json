@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Luanda est la capitale de l'Algérie.",
-   "voice_r": "Faux ! C'est Alger !",
+   "voice_r": "Eh non, c'est faux ! C'est Alger !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Yaoundé est la capitale de l'Afrique du Sud.",
-   "voice_r": "Faux ! C'est Pretoria !",
+   "voice_r": "Eh non, c'est faux ! C'est Pretoria !",
    "level": "FACILE",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Hanoï est la capitale de la Corée du Sud.",
-   "voice_r": "Faux ! C'est Séoul !",
+   "voice_r": "Eh non, c'est faux ! C'est Séoul !",
    "level": "MOYEN",
    "source": ""
   },

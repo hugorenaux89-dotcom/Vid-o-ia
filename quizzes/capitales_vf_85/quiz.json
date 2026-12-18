@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Madrid est la capitale du Portugal.",
-   "voice_r": "Faux ! C'est Lisbonne !",
+   "voice_r": "Eh non, c'est faux ! C'est Lisbonne !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Stockholm est la capitale de la Pologne.",
-   "voice_r": "Faux ! C'est Varsovie !",
+   "voice_r": "Eh non, c'est faux ! C'est Varsovie !",
    "level": "FACILE",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Stockholm est la capitale de Monaco.",
-   "voice_r": "Faux ! C'est Monaco !",
+   "voice_r": "Eh non, c'est faux ! C'est Monaco !",
    "level": "MOYEN",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Kuala Lumpur est la capitale du Laos.",
-   "voice_r": "Faux ! C'est Vientiane !",
+   "voice_r": "Eh non, c'est faux ! C'est Vientiane !",
    "level": "EXTREME",
    "source": ""
   }

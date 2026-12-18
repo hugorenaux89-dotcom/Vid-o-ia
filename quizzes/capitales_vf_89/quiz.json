@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Amsterdam est la capitale du Royaume-Uni.",
-   "voice_r": "Faux ! C'est Londres !",
+   "voice_r": "Eh non, c'est faux ! C'est Londres !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Lisbonne est la capitale de l'Italie.",
-   "voice_r": "Faux ! C'est Rome !",
+   "voice_r": "Eh non, c'est faux ! C'est Rome !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Madrid est la capitale de la Finlande.",
-   "voice_r": "Faux ! C'est Helsinki !",
+   "voice_r": "Eh non, c'est faux ! C'est Helsinki !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Bruxelles est la capitale de la Suède.",
-   "voice_r": "Faux ! C'est Stockholm !",
+   "voice_r": "Eh non, c'est faux ! C'est Stockholm !",
    "level": "MOYEN",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Wellington est la capitale des Fidji.",
-   "voice_r": "Faux ! C'est Suva !",
+   "voice_r": "Eh non, c'est faux ! C'est Suva !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Bogota est la capitale de l'Équateur.",
-   "voice_r": "Faux ! C'est Quito !",
+   "voice_r": "Eh non, c'est faux ! C'est Quito !",
    "level": "EXTREME",
    "source": ""
   }

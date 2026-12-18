@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Sarajevo est la capitale de l'Espagne.",
-   "voice_r": "Faux ! C'est Madrid !",
+   "voice_r": "Eh non, c'est faux ! C'est Madrid !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Brasilia est la capitale du Mexique.",
-   "voice_r": "Faux ! C'est Mexico !",
+   "voice_r": "Eh non, c'est faux ! C'est Mexico !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Skopje est la capitale de la Pologne.",
-   "voice_r": "Faux ! C'est Varsovie !",
+   "voice_r": "Eh non, c'est faux ! C'est Varsovie !",
    "level": "MOYEN",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Londres est la capitale de l'Autriche.",
-   "voice_r": "Faux ! C'est Vienne !",
+   "voice_r": "Eh non, c'est faux ! C'est Vienne !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Rabat est la capitale du Burkina Faso.",
-   "voice_r": "Faux ! C'est Ouagadougou !",
+   "voice_r": "Eh non, c'est faux ! C'est Ouagadougou !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Le Caire est la capitale du Mali.",
-   "voice_r": "Faux ! C'est Bamako !",
+   "voice_r": "Eh non, c'est faux ! C'est Bamako !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Kiev est la capitale de Chypre.",
-   "voice_r": "Faux ! C'est Nicosie !",
+   "voice_r": "Eh non, c'est faux ! C'est Nicosie !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Bagdad est la capitale du Cambodge.",
-   "voice_r": "Faux ! C'est Phnom Penh !",
+   "voice_r": "Eh non, c'est faux ! C'est Phnom Penh !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Bogota est la capitale du Guatemala.",
-   "voice_r": "Faux ! C'est Guatemala !",
+   "voice_r": "Eh non, c'est faux ! C'est Guatemala !",
    "level": "EXTREME",
    "source": ""
   }

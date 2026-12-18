@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Kingston est la capitale du Mexique.",
-   "voice_r": "Faux ! C'est Mexico !",
+   "voice_r": "Eh non, c'est faux ! C'est Mexico !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Vienne est la capitale de la Grèce.",
-   "voice_r": "Faux ! C'est Athènes !",
+   "voice_r": "Eh non, c'est faux ! C'est Athènes !",
    "level": "FACILE",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Hanoï est la capitale de l'Indonésie.",
-   "voice_r": "Faux ! C'est Jakarta !",
+   "voice_r": "Eh non, c'est faux ! C'est Jakarta !",
    "level": "MOYEN",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Thimphou est la capitale de l'Afghanistan.",
-   "voice_r": "Faux ! C'est Kaboul !",
+   "voice_r": "Eh non, c'est faux ! C'est Kaboul !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Thimphou est la capitale de la Mongolie.",
-   "voice_r": "Faux ! C'est Oulan-Bator !",
+   "voice_r": "Eh non, c'est faux ! C'est Oulan-Bator !",
    "level": "EXTREME",
    "source": ""
   }

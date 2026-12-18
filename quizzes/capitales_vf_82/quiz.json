@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "La Havane est la capitale des États-Unis.",
-   "voice_r": "Faux ! C'est Washington !",
+   "voice_r": "Eh non, c'est faux ! C'est Washington !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Addis-Abeba est la capitale du Cameroun.",
-   "voice_r": "Faux ! C'est Yaoundé !",
+   "voice_r": "Eh non, c'est faux ! C'est Yaoundé !",
    "level": "FACILE",
    "source": ""
   },
@@ -81,7 +81,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Tripoli est la capitale de la Côte d'Ivoire.",
-   "voice_r": "Faux ! C'est Yamoussoukro !",
+   "voice_r": "Eh non, c'est faux ! C'est Yamoussoukro !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "La Havane est la capitale du Venezuela.",
-   "voice_r": "Faux ! C'est Caracas !",
+   "voice_r": "Eh non, c'est faux ! C'est Caracas !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Rabat est la capitale du Niger.",
-   "voice_r": "Faux ! C'est Niamey !",
+   "voice_r": "Eh non, c'est faux ! C'est Niamey !",
    "level": "EXTREME",
    "source": ""
   },

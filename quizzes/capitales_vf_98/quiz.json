@@ -53,7 +53,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Riga est la capitale de la Suisse.",
-   "voice_r": "Faux ! C'est Berne !",
+   "voice_r": "Eh non, c'est faux ! C'est Berne !",
    "level": "FACILE",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "San José est la capitale de la Colombie.",
-   "voice_r": "Faux ! C'est Bogota !",
+   "voice_r": "Eh non, c'est faux ! C'est Bogota !",
    "level": "MOYEN",
    "source": ""
   },
@@ -123,7 +123,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Lomé est la capitale de Maurice.",
-   "voice_r": "Faux ! C'est Port-Louis !",
+   "voice_r": "Eh non, c'est faux ! C'est Port-Louis !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Bagdad est la capitale de la Syrie.",
-   "voice_r": "Faux ! C'est Damas !",
+   "voice_r": "Eh non, c'est faux ! C'est Damas !",
    "level": "EXTREME",
    "source": ""
   }

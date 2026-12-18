@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Caracas est la capitale du Mexique.",
-   "voice_r": "Faux ! C'est Mexico !",
+   "voice_r": "Eh non, c'est faux ! C'est Mexico !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Dacca est la capitale du Vietnam.",
-   "voice_r": "Faux ! C'est Hanoï !",
+   "voice_r": "Eh non, c'est faux ! C'est Hanoï !",
    "level": "FACILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Tirana est la capitale de Malte.",
-   "voice_r": "Faux ! C'est La Valette !",
+   "voice_r": "Eh non, c'est faux ! C'est La Valette !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Kuala Lumpur est la capitale du Cambodge.",
-   "voice_r": "Faux ! C'est Phnom Penh !",
+   "voice_r": "Eh non, c'est faux ! C'est Phnom Penh !",
    "level": "EXTREME",
    "source": ""
   }

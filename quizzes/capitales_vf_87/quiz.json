@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Copenhague est la capitale du Royaume-Uni.",
-   "voice_r": "Faux ! C'est Londres !",
+   "voice_r": "Eh non, c'est faux ! C'est Londres !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Wellington est la capitale de l'Australie.",
-   "voice_r": "Faux ! C'est Canberra !",
+   "voice_r": "Eh non, c'est faux ! C'est Canberra !",
    "level": "FACILE",
    "source": ""
   },
@@ -53,7 +53,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Alger est la capitale de la Côte d'Ivoire.",
-   "voice_r": "Faux ! C'est Yamoussoukro !",
+   "voice_r": "Eh non, c'est faux ! C'est Yamoussoukro !",
    "level": "FACILE",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Yamoussoukro est la capitale de l'Éthiopie.",
-   "voice_r": "Faux ! C'est Addis-Abeba !",
+   "voice_r": "Eh non, c'est faux ! C'est Addis-Abeba !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Alger est la capitale du Niger.",
-   "voice_r": "Faux ! C'est Niamey !",
+   "voice_r": "Eh non, c'est faux ! C'est Niamey !",
    "level": "EXTREME",
    "source": ""
   },

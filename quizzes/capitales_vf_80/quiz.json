@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Stockholm est la capitale de la Russie.",
-   "voice_r": "Faux ! C'est Moscou !",
+   "voice_r": "Eh non, c'est faux ! C'est Moscou !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Quito est la capitale du Canada.",
-   "voice_r": "Faux ! C'est Ottawa !",
+   "voice_r": "Eh non, c'est faux ! C'est Ottawa !",
    "level": "FACILE",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Astana est la capitale de l'Iran.",
-   "voice_r": "Faux ! C'est Téhéran !",
+   "voice_r": "Eh non, c'est faux ! C'est Téhéran !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Bagdad est la capitale du Liban.",
-   "voice_r": "Faux ! C'est Beyrouth !",
+   "voice_r": "Eh non, c'est faux ! C'est Beyrouth !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Kiev est la capitale de la Slovaquie.",
-   "voice_r": "Faux ! C'est Bratislava !",
+   "voice_r": "Eh non, c'est faux ! C'est Bratislava !",
    "level": "EXTREME",
    "source": ""
   }

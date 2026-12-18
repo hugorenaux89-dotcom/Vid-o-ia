@@ -25,7 +25,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Bratislava est la capitale de l'Allemagne.",
-   "voice_r": "Faux ! C'est Berlin !",
+   "voice_r": "Eh non, c'est faux ! C'est Berlin !",
    "level": "FACILE",
    "source": ""
   },
@@ -39,7 +39,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Prague est la capitale de la Belgique.",
-   "voice_r": "Faux ! C'est Bruxelles !",
+   "voice_r": "Eh non, c'est faux ! C'est Bruxelles !",
    "level": "FACILE",
    "source": ""
   },
@@ -67,7 +67,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Lisbonne est la capitale de l'Ukraine.",
-   "voice_r": "Faux ! C'est Kiev !",
+   "voice_r": "Eh non, c'est faux ! C'est Kiev !",
    "level": "MOYEN",
    "source": ""
   },
@@ -95,7 +95,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Dodoma est la capitale de Madagascar.",
-   "voice_r": "Faux ! C'est Antananarivo !",
+   "voice_r": "Eh non, c'est faux ! C'est Antananarivo !",
    "level": "MOYEN",
    "source": ""
   },
@@ -109,7 +109,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Islamabad est la capitale du Népal.",
-   "voice_r": "Faux ! C'est Katmandou !",
+   "voice_r": "Eh non, c'est faux ! C'est Katmandou !",
    "level": "DIFFICILE",
    "source": ""
   },
@@ -137,7 +137,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Moscou est la capitale de la Biélorussie.",
-   "voice_r": "Faux ! C'est Minsk !",
+   "voice_r": "Eh non, c'est faux ! C'est Minsk !",
    "level": "EXTREME",
    "source": ""
   },
@@ -151,7 +151,7 @@
    "short": "Faux",
    "big": "FAUX !",
    "voice_q": "Port-Louis est la capitale du Togo.",
-   "voice_r": "Faux ! C'est Lomé !",
+   "voice_r": "Eh non, c'est faux ! C'est Lomé !",
    "level": "EXTREME",
    "source": ""
   }
