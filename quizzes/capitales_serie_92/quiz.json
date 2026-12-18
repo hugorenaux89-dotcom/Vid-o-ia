@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "TROUVE LA CAPITALE\nDE CES 10 PAYS !",
+ "accroche_voice": "Trouve la capitale de ces dix pays !",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇦"
+   },
+   "qtext": "CAPITALE\nDU MAROC ?",
+   "short": "Rabat",
+   "big": "RABAT",
+   "voice_q": "Quelle est la capitale du Maroc ?",
+   "voice_r": "Rabat !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇺"
+   },
+   "qtext": "CAPITALE\nDE LA RUSSIE ?",
+   "short": "Moscou",
+   "big": "MOSCOU",
+   "voice_q": "Capitale de la Russie ?",
+   "voice_r": "Moscou !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇮"
+   },
+   "qtext": "CAPITALE\nDE LA CÔTE D'IVOIRE ?",
+   "short": "Yamoussoukro",
+   "big": "YAMOUSSOUKRO",
+   "voice_q": "Capitale de la Côte d'Ivoire ?",
+   "voice_r": "Yamoussoukro !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇭"
+   },
+   "qtext": "CAPITALE\nDE LA SUISSE ?",
+   "short": "Berne",
+   "big": "BERNE",
+   "voice_q": "Capitale de la Suisse ?",
+   "voice_r": "Berne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇱"
+   },
+   "qtext": "CAPITALE\nDES PAYS-BAS ?",
+   "short": "Amsterdam",
+   "big": "AMSTERDAM",
+   "voice_q": "Capitale des Pays-Bas ?",
+   "voice_r": "Amsterdam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇪"
+   },
+   "qtext": "CAPITALE\nDU PÉROU ?",
+   "short": "Lima",
+   "big": "LIMA",
+   "voice_q": "Capitale du Pérou ?",
+   "voice_r": "Lima !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇦"
+   },
+   "qtext": "CAPITALE\nDU PANAMA ?",
+   "short": "Panama",
+   "big": "PANAMA",
+   "voice_q": "Capitale du Panama ?",
+   "voice_r": "Panama !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇴"
+   },
+   "qtext": "CAPITALE\nDE LA JORDANIE ?",
+   "short": "Amman",
+   "big": "AMMAN",
+   "voice_q": "Capitale de la Jordanie ?",
+   "voice_r": "Amman !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇪"
+   },
+   "qtext": "CAPITALE\nDU MONTÉNÉGRO ?",
+   "short": "Podgorica",
+   "big": "PODGORICA",
+   "voice_q": "Capitale du Monténégro ?",
+   "voice_r": "Podgorica !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇿"
+   },
+   "qtext": "CAPITALE\nDU KAZAKHSTAN ?",
+   "short": "Astana",
+   "big": "ASTANA",
+   "voice_q": "Capitale du Kazakhstan ?",
+   "voice_r": "Astana !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

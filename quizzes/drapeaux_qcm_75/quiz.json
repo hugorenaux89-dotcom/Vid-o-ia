@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇹🇬",
+   "🇮🇶",
+   "🇦🇷",
+   "🇬🇧",
+   "🇳🇵"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Roumanie",
+     "Portugal",
+     "Tchéquie",
+     "Finlande"
+    ],
+    "answer": 1
+   },
+   "short": "Portugal",
+   "big": "B. PORTUGAL",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Portugal !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Slovaquie",
+     "Royaume-Uni",
+     "Hongrie",
+     "Pologne"
+    ],
+    "answer": 1
+   },
+   "short": "Royaume-Uni",
+   "big": "B. ROYAUME-UNI",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Royaume-Uni !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Ghana",
+     "Afrique du Sud",
+     "Algérie",
+     "Rwanda"
+    ],
+    "answer": 1
+   },
+   "short": "Afrique du Sud",
+   "big": "B. AFRIQUE DU SUD",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Afrique du Sud !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Maurice",
+     "Burkina Faso",
+     "Égypte",
+     "Sénégal"
+    ],
+    "answer": 3
+   },
+   "short": "Sénégal",
+   "big": "D. SÉNÉGAL",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Sénégal !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Côte d'Ivoire",
+     "Gabon",
+     "Tunisie",
+     "Sénégal"
+    ],
+    "answer": 0
+   },
+   "short": "Côte d'Ivoire",
+   "big": "A. CÔTE D'IVOIRE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Côte d'Ivoire !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Canada",
+     "République dominicaine",
+     "Paraguay",
+     "Pérou"
+    ],
+    "answer": 3
+   },
+   "short": "Pérou",
+   "big": "D. PÉROU",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Pérou !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇧",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bhoutan",
+     "Liban",
+     "Vietnam",
+     "Bangladesh"
+    ],
+    "answer": 1
+   },
+   "short": "Liban",
+   "big": "B. LIBAN",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Liban !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Soudan",
+     "Niger",
+     "Kenya",
+     "Mali"
+    ],
+    "answer": 1
+   },
+   "short": "Niger",
+   "big": "B. NIGER",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Niger !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Thaïlande",
+     "Laos",
+     "Vietnam",
+     "Malaisie"
+    ],
+    "answer": 1
+   },
+   "short": "Laos",
+   "big": "B. LAOS",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Laos !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Haïti",
+     "Mexique",
+     "Bolivie",
+     "Costa Rica"
+    ],
+    "answer": 3
+   },
+   "short": "Costa Rica",
+   "big": "D. COSTA RICA",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Costa Rica !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

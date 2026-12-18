@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇺",
+    "prompt": "Quelle est la capitale de la Russie ?",
+    "options": [
+     "Reykjavik",
+     "Moscou",
+     "Ljubljana",
+     "Amsterdam"
+    ],
+    "answer": 1
+   },
+   "short": "Moscou",
+   "big": "B. MOSCOU",
+   "voice_q": "Quelle est la capitale de la Russie ?",
+   "voice_r": "Moscou !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇽",
+    "prompt": "Quelle est la capitale du Mexique ?",
+    "options": [
+     "Sucre",
+     "Mexico",
+     "Kingston",
+     "Port-au-Prince"
+    ],
+    "answer": 1
+   },
+   "short": "Mexico",
+   "big": "B. MEXICO",
+   "voice_q": "Quelle est la capitale du Mexique ?",
+   "voice_r": "Mexico !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇳",
+    "prompt": "Quelle est la capitale du Sénégal ?",
+    "options": [
+     "Dakar",
+     "Libreville",
+     "Lomé",
+     "Nouakchott"
+    ],
+    "answer": 0
+   },
+   "short": "Dakar",
+   "big": "A. DAKAR",
+   "voice_q": "Quelle est la capitale du Sénégal ?",
+   "voice_r": "Dakar !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "Quelle est la capitale de l'Argentine ?",
+    "options": [
+     "Santiago",
+     "Buenos Aires",
+     "Mexico",
+     "Kingston"
+    ],
+    "answer": 1
+   },
+   "short": "Buenos Aires",
+   "big": "B. BUENOS AIRES",
+   "voice_q": "Quelle est la capitale de l'Argentine ?",
+   "voice_r": "Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "Quelle est la capitale des Pays-Bas ?",
+    "options": [
+     "Podgorica",
+     "Amsterdam",
+     "Dublin",
+     "Minsk"
+    ],
+    "answer": 1
+   },
+   "short": "Amsterdam",
+   "big": "B. AMSTERDAM",
+   "voice_q": "Quelle est la capitale des Pays-Bas ?",
+   "voice_r": "Amsterdam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇾",
+    "prompt": "Quelle est la capitale de la Malaisie ?",
+    "options": [
+     "Tokyo",
+     "Abou Dabi",
+     "Ankara",
+     "Kuala Lumpur"
+    ],
+    "answer": 3
+   },
+   "short": "Kuala Lumpur",
+   "big": "D. KUALA LUMPUR",
+   "voice_q": "Quelle est la capitale de la Malaisie ?",
+   "voice_r": "Kuala Lumpur !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇪",
+    "prompt": "Quelle est la capitale du Venezuela ?",
+    "options": [
+     "Buenos Aires",
+     "Caracas",
+     "Mexico",
+     "Sucre"
+    ],
+    "answer": 1
+   },
+   "short": "Caracas",
+   "big": "B. CARACAS",
+   "voice_q": "Quelle est la capitale du Venezuela ?",
+   "voice_r": "Caracas !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇾",
+    "prompt": "Quelle est la capitale de la Biélorussie ?",
+    "options": [
+     "Bucarest",
+     "Minsk",
+     "Tirana",
+     "Helsinki"
+    ],
+    "answer": 1
+   },
+   "short": "Minsk",
+   "big": "B. MINSK",
+   "voice_q": "Quelle est la capitale de la Biélorussie ?",
+   "voice_r": "Minsk !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇴",
+    "prompt": "Quelle est la capitale de la Bolivie ?",
+    "options": [
+     "Sucre",
+     "Quito",
+     "Kingston",
+     "Asuncion"
+    ],
+    "answer": 0
+   },
+   "short": "Sucre",
+   "big": "A. SUCRE",
+   "voice_q": "Quelle est la capitale de la Bolivie ?",
+   "voice_r": "Sucre !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇴",
+    "prompt": "Quelle est la capitale de la Jordanie ?",
+    "options": [
+     "Amman",
+     "Thimphou",
+     "Dacca",
+     "Katmandou"
+    ],
+    "answer": 0
+   },
+   "short": "Amman",
+   "big": "A. AMMAN",
+   "voice_q": "Quelle est la capitale de la Jordanie ?",
+   "voice_r": "Amman !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nQUI FAIT 10/10 ?",
+ "accroche_voice": "Capitales ! Qui fait dix sur dix ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇵"
+   },
+   "qtext": "CAPITALE\nDU JAPON ?",
+   "short": "Tokyo",
+   "big": "TOKYO",
+   "voice_q": "Quelle est la capitale du Japon ?",
+   "voice_r": "Tokyo !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇧"
+   },
+   "qtext": "CAPITALE\nDU ROYAUME-UNI ?",
+   "short": "Londres",
+   "big": "LONDRES",
+   "voice_q": "Capitale du Royaume-Uni ?",
+   "voice_r": "Londres !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇲"
+   },
+   "qtext": "CAPITALE\nDU CAMEROUN ?",
+   "short": "Yaoundé",
+   "big": "YAOUNDÉ",
+   "voice_q": "Capitale du Cameroun ?",
+   "voice_r": "Yaoundé !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇰"
+   },
+   "qtext": "CAPITALE\nDU DANEMARK ?",
+   "short": "Copenhague",
+   "big": "COPENHAGUE",
+   "voice_q": "Capitale du Danemark ?",
+   "voice_r": "Copenhague !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇷"
+   },
+   "qtext": "CAPITALE\nDE L'ARGENTINE ?",
+   "short": "Buenos Aires",
+   "big": "BUENOS AIRES",
+   "voice_q": "Capitale de l'Argentine ?",
+   "voice_r": "Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇱"
+   },
+   "qtext": "CAPITALE\nDU CHILI ?",
+   "short": "Santiago",
+   "big": "SANTIAGO",
+   "voice_q": "Capitale du Chili ?",
+   "voice_r": "Santiago !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇶"
+   },
+   "qtext": "CAPITALE\nDE L'IRAK ?",
+   "short": "Bagdad",
+   "big": "BAGDAD",
+   "voice_q": "Capitale de l'Irak ?",
+   "voice_r": "Bagdad !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇰"
+   },
+   "qtext": "CAPITALE\nDE LA SLOVAQUIE ?",
+   "short": "Bratislava",
+   "big": "BRATISLAVA",
+   "voice_q": "Capitale de la Slovaquie ?",
+   "voice_r": "Bratislava !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇾"
+   },
+   "qtext": "CAPITALE\nDE LA LIBYE ?",
+   "short": "Tripoli",
+   "big": "TRIPOLI",
+   "voice_q": "Capitale de la Libye ?",
+   "voice_r": "Tripoli !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇬"
+   },
+   "qtext": "CAPITALE\nDE L'OUGANDA ?",
+   "short": "Kampala",
+   "big": "KAMPALA",
+   "voice_q": "Capitale de l'Ouganda ?",
+   "voice_r": "Kampala !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

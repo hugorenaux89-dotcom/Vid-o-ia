@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇦",
+    "prompt": "Quelle est la capitale du Maroc ?",
+    "options": [
+     "Libreville",
+     "Rabat",
+     "Ouagadougou",
+     "Abuja"
+    ],
+    "answer": 1
+   },
+   "short": "Rabat",
+   "big": "B. RABAT",
+   "voice_q": "Quelle est la capitale du Maroc ?",
+   "voice_r": "Rabat !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇺",
+    "prompt": "Quelle est la capitale de l'Australie ?",
+    "options": [
+     "Suva",
+     "Port Moresby",
+     "Wellington",
+     "Canberra"
+    ],
+    "answer": 3
+   },
+   "short": "Canberra",
+   "big": "D. CANBERRA",
+   "voice_q": "Quelle est la capitale de l'Australie ?",
+   "voice_r": "Canberra !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "Quelle est la capitale du Vietnam ?",
+    "options": [
+     "Ankara",
+     "Kaboul",
+     "Hanoï",
+     "Bagdad"
+    ],
+    "answer": 2
+   },
+   "short": "Hanoï",
+   "big": "C. HANOÏ",
+   "voice_q": "Quelle est la capitale du Vietnam ?",
+   "voice_r": "Hanoï !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "Quelle est la capitale de la Jamaïque ?",
+    "options": [
+     "Bogota",
+     "Ottawa",
+     "Kingston",
+     "Sucre"
+    ],
+    "answer": 2
+   },
+   "short": "Kingston",
+   "big": "C. KINGSTON",
+   "voice_q": "Quelle est la capitale de la Jamaïque ?",
+   "voice_r": "Kingston !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "Quelle est la capitale des Pays-Bas ?",
+    "options": [
+     "Dublin",
+     "Berlin",
+     "Bucarest",
+     "Amsterdam"
+    ],
+    "answer": 3
+   },
+   "short": "Amsterdam",
+   "big": "D. AMSTERDAM",
+   "voice_q": "Quelle est la capitale des Pays-Bas ?",
+   "voice_r": "Amsterdam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇪",
+    "prompt": "Quelle est la capitale du Pérou ?",
+    "options": [
+     "Santiago",
+     "Lima",
+     "Mexico",
+     "Quito"
+    ],
+    "answer": 1
+   },
+   "short": "Lima",
+   "big": "B. LIMA",
+   "voice_q": "Quelle est la capitale du Pérou ?",
+   "voice_r": "Lima !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇬",
+    "prompt": "Quelle est la capitale du Nigeria ?",
+    "options": [
+     "Luanda",
+     "Abuja",
+     "Yamoussoukro",
+     "Ouagadougou"
+    ],
+    "answer": 1
+   },
+   "short": "Abuja",
+   "big": "B. ABUJA",
+   "voice_q": "Quelle est la capitale du Nigeria ?",
+   "voice_r": "Abuja !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇾",
+    "prompt": "Quelle est la capitale de Chypre ?",
+    "options": [
+     "Nicosie",
+     "Rome",
+     "Amsterdam",
+     "Paris"
+    ],
+    "answer": 0
+   },
+   "short": "Nicosie",
+   "big": "A. NICOSIE",
+   "voice_q": "Quelle est la capitale de Chypre ?",
+   "voice_r": "Nicosie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇭",
+    "prompt": "Quelle est la capitale du Cambodge ?",
+    "options": [
+     "Hanoï",
+     "Astana",
+     "Oulan-Bator",
+     "Phnom Penh"
+    ],
+    "answer": 3
+   },
+   "short": "Phnom Penh",
+   "big": "D. PHNOM PENH",
+   "voice_q": "Quelle est la capitale du Cambodge ?",
+   "voice_r": "Phnom Penh !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇿",
+    "prompt": "Quelle est la capitale de la Tanzanie ?",
+    "options": [
+     "Kigali",
+     "Khartoum",
+     "Dodoma",
+     "Lomé"
+    ],
+    "answer": 2
+   },
+   "short": "Dodoma",
+   "big": "C. DODOMA",
+   "voice_q": "Quelle est la capitale de la Tanzanie ?",
+   "voice_r": "Dodoma !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

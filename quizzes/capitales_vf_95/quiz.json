@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇪🇸",
+    "text": "Madrid est la capitale de l'Espagne.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Madrid est la capitale de l'Espagne.",
+   "voice_r": "Vrai ! C'est bien Madrid !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇽",
+    "text": "Caracas est la capitale du Mexique.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Caracas est la capitale du Mexique.",
+   "voice_r": "Faux ! C'est Mexico !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇻🇳",
+    "text": "Dacca est la capitale du Vietnam.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Dacca est la capitale du Vietnam.",
+   "voice_r": "Faux ! C'est Hanoï !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇮",
+    "text": "Helsinki est la capitale de la Finlande.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Helsinki est la capitale de la Finlande.",
+   "voice_r": "Vrai ! C'est bien Helsinki !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇯🇲",
+    "text": "Kingston est la capitale de la Jamaïque.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Kingston est la capitale de la Jamaïque.",
+   "voice_r": "Vrai ! C'est bien Kingston !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇱🇺",
+    "text": "Luxembourg est la capitale du Luxembourg.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Luxembourg est la capitale du Luxembourg.",
+   "voice_r": "Vrai ! C'est bien Luxembourg !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇭🇹",
+    "text": "Port-au-Prince est la capitale d'Haïti.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Port-au-Prince est la capitale d'Haïti.",
+   "voice_r": "Vrai ! C'est bien Port-au-Prince !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇸🇰",
+    "text": "Bratislava est la capitale de la Slovaquie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Bratislava est la capitale de la Slovaquie.",
+   "voice_r": "Vrai ! C'est bien Bratislava !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇹",
+    "text": "Tirana est la capitale de Malte.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Tirana est la capitale de Malte.",
+   "voice_r": "Faux ! C'est La Valette !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇰🇭",
+    "text": "Kuala Lumpur est la capitale du Cambodge.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Kuala Lumpur est la capitale du Cambodge.",
+   "voice_r": "Faux ! C'est Phnom Penh !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

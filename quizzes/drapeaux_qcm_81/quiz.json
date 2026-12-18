@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇮🇷",
+   "🇳🇿",
+   "🇭🇹",
+   "🇹🇳",
+   "🇱🇺"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Ukraine",
+     "Italie",
+     "Suède",
+     "Allemagne"
+    ],
+    "answer": 3
+   },
+   "short": "Allemagne",
+   "big": "D. ALLEMAGNE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "L'Allemagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇵",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Malaisie",
+     "Philippines",
+     "Bhoutan",
+     "Japon"
+    ],
+    "answer": 3
+   },
+   "short": "Japon",
+   "big": "D. JAPON",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Japon !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Finlande",
+     "Pologne",
+     "Portugal",
+     "Albanie"
+    ],
+    "answer": 0
+   },
+   "short": "Finlande",
+   "big": "A. FINLANDE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Finlande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Gabon",
+     "Rwanda",
+     "Tunisie",
+     "Nigeria"
+    ],
+    "answer": 2
+   },
+   "short": "Tunisie",
+   "big": "C. TUNISIE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Tunisie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Finlande",
+     "Pologne",
+     "Suède",
+     "Macédoine du Nord"
+    ],
+    "answer": 2
+   },
+   "short": "Suède",
+   "big": "C. SUÈDE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Suède !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇫",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Égypte",
+     "Madagascar",
+     "Burkina Faso",
+     "Tanzanie"
+    ],
+    "answer": 2
+   },
+   "short": "Burkina Faso",
+   "big": "C. BURKINA FASO",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Burkina Faso !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇨",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Monaco",
+     "Espagne",
+     "Lettonie",
+     "Serbie"
+    ],
+    "answer": 0
+   },
+   "short": "Monaco",
+   "big": "A. MONACO",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Monaco !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Costa Rica",
+     "Paraguay",
+     "République dominicaine",
+     "Chili"
+    ],
+    "answer": 1
+   },
+   "short": "Paraguay",
+   "big": "B. PARAGUAY",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Paraguay !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Italie",
+     "Hongrie",
+     "Russie",
+     "Biélorussie"
+    ],
+    "answer": 3
+   },
+   "short": "Biélorussie",
+   "big": "D. BIÉLORUSSIE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Biélorussie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Slovénie",
+     "Grèce",
+     "Albanie",
+     "Macédoine du Nord"
+    ],
+    "answer": 2
+   },
+   "short": "Albanie",
+   "big": "C. ALBANIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Albanie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

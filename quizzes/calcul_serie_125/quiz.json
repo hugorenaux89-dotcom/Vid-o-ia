@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "TON CERVEAU\nEST-IL RAPIDE ?",
+ "accroche_voice": "Ton cerveau est-il rapide ? Dix calculs !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "7 × 2 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "7 × 2 = 14"
+   },
+   "short": "14",
+   "big": "14",
+   "voice_q": "Sept fois deux ?",
+   "voice_r": "Quatorze !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "46 − 7 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "46 − 7 = 39"
+   },
+   "short": "39",
+   "big": "39",
+   "voice_q": "Quarante-six moins sept ?",
+   "voice_r": "Trente-neuf !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "17 + 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "17 + 5 = 22"
+   },
+   "short": "22",
+   "big": "22",
+   "voice_q": "Dix-sept plus cinq ?",
+   "voice_r": "Vingt-deux !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "72 ÷ 9 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "72 ÷ 9 = 8"
+   },
+   "short": "8",
+   "big": "8",
+   "voice_q": "Soixante-douze divisé par neuf ?",
+   "voice_r": "Huit !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "16 × 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "16 × 6 = 96"
+   },
+   "short": "96",
+   "big": "96",
+   "voice_q": "Seize fois six ?",
+   "voice_r": "Quatre-vingt-seize !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "12 ÷ 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "12 ÷ 3 = 4"
+   },
+   "short": "4",
+   "big": "4",
+   "voice_q": "Douze divisé par trois ?",
+   "voice_r": "Quatre !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "50 % de 40 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "50 % de 40 = 20"
+   },
+   "short": "20",
+   "big": "20",
+   "voice_q": "Cinquante pour cent de quarante ?",
+   "voice_r": "Vingt !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "22 × 16 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "22 × 16 = 352"
+   },
+   "short": "352",
+   "big": "352",
+   "voice_q": "Vingt-deux fois seize ?",
+   "voice_r": "Trois cent cinquante-deux !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(7 + 13) × 7 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(7 + 13) × 7 = 140"
+   },
+   "short": "140",
+   "big": "140",
+   "voice_q": "Sept plus treize, le tout fois sept ?",
+   "voice_r": "Cent quarante !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 10 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 10 = 55"
+   },
+   "short": "55",
+   "big": "55",
+   "voice_q": "Le dernier ! La somme des nombres de un à dix ?",
+   "voice_r": "Cinquante-cinq !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

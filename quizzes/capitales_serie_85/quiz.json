@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nQUI FAIT 10/10 ?",
+ "accroche_voice": "Capitales ! Qui fait dix sur dix ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇳"
+   },
+   "qtext": "CAPITALE\nDE LA CHINE ?",
+   "short": "Pékin",
+   "big": "PÉKIN",
+   "voice_q": "Quelle est la capitale de la Chine ?",
+   "voice_r": "Pékin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇦"
+   },
+   "qtext": "CAPITALE\nDU CANADA ?",
+   "short": "Ottawa",
+   "big": "OTTAWA",
+   "voice_q": "Capitale du Canada ?",
+   "voice_r": "Ottawa !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇴"
+   },
+   "qtext": "CAPITALE\nDE LA NORVÈGE ?",
+   "short": "Oslo",
+   "big": "OSLO",
+   "voice_q": "Capitale de la Norvège ?",
+   "voice_r": "Oslo !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇷"
+   },
+   "qtext": "CAPITALE\nDE L'ARGENTINE ?",
+   "short": "Buenos Aires",
+   "big": "BUENOS AIRES",
+   "voice_q": "Capitale de l'Argentine ?",
+   "voice_r": "Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇹"
+   },
+   "qtext": "CAPITALE\nDE L'AUTRICHE ?",
+   "short": "Vienne",
+   "big": "VIENNE",
+   "voice_q": "Capitale de l'Autriche ?",
+   "voice_r": "Vienne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇸"
+   },
+   "qtext": "CAPITALE\nDE L'ISLANDE ?",
+   "short": "Reykjavik",
+   "big": "REYKJAVIK",
+   "voice_q": "Capitale de l'Islande ?",
+   "voice_r": "Reykjavik !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇬"
+   },
+   "qtext": "CAPITALE\nDE SINGAPOUR ?",
+   "short": "Singapour",
+   "big": "SINGAPOUR",
+   "voice_q": "Capitale de Singapour ?",
+   "voice_r": "Singapour !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇾"
+   },
+   "qtext": "CAPITALE\nDE LA SYRIE ?",
+   "short": "Damas",
+   "big": "DAMAS",
+   "voice_q": "Capitale de la Syrie ?",
+   "voice_r": "Damas !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇮"
+   },
+   "qtext": "CAPITALE\nDE LA SLOVÉNIE ?",
+   "short": "Ljubljana",
+   "big": "LJUBLJANA",
+   "voice_q": "Capitale de la Slovénie ?",
+   "voice_r": "Ljubljana !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇻"
+   },
+   "qtext": "CAPITALE\nDE LA LETTONIE ?",
+   "short": "Riga",
+   "big": "RIGA",
+   "voice_q": "Capitale de la Lettonie ?",
+   "voice_r": "Riga !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

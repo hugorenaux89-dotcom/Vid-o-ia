@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇳",
+    "text": "New Delhi est la capitale de l'Inde.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "New Delhi est la capitale de l'Inde.",
+   "voice_r": "Vrai ! C'est bien New Delhi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇷",
+    "text": "Paris est la capitale de la France.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Paris est la capitale de la France.",
+   "voice_r": "Vrai ! C'est bien Paris !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇺🇦",
+    "text": "Kiev est la capitale de l'Ukraine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Kiev est la capitale de l'Ukraine.",
+   "voice_r": "Vrai ! C'est bien Kiev !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇸🇪",
+    "text": "Amsterdam est la capitale de la Suède.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Amsterdam est la capitale de la Suède.",
+   "voice_r": "Faux ! C'est Stockholm !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇹🇭",
+    "text": "Abou Dabi est la capitale de la Thaïlande.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Abou Dabi est la capitale de la Thaïlande.",
+   "voice_r": "Faux ! C'est Bangkok !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇷🇴",
+    "text": "Paris est la capitale de la Roumanie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Paris est la capitale de la Roumanie.",
+   "voice_r": "Faux ! C'est Bucarest !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇶🇦",
+    "text": "Vientiane est la capitale du Qatar.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Vientiane est la capitale du Qatar.",
+   "voice_r": "Faux ! C'est Doha !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇸🇩",
+    "text": "Port-Louis est la capitale du Soudan.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Port-Louis est la capitale du Soudan.",
+   "voice_r": "Faux ! C'est Khartoum !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇹🇿",
+    "text": "Dodoma est la capitale de la Tanzanie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Dodoma est la capitale de la Tanzanie.",
+   "voice_r": "Vrai ! C'est bien Dodoma !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇺🇬",
+    "text": "Niamey est la capitale de l'Ouganda.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Niamey est la capitale de l'Ouganda.",
+   "voice_r": "Faux ! C'est Kampala !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

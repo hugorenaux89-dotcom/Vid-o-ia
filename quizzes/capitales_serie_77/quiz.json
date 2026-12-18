@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "TROUVE LA CAPITALE\nDE CES 10 PAYS !",
+ "accroche_voice": "Trouve la capitale de ces dix pays !",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇳"
+   },
+   "qtext": "CAPITALE\nDE L'INDE ?",
+   "short": "New Delhi",
+   "big": "NEW DELHI",
+   "voice_q": "Quelle est la capitale de l'Inde ?",
+   "voice_r": "New Delhi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇹"
+   },
+   "qtext": "CAPITALE\nDE L'ITALIE ?",
+   "short": "Rome",
+   "big": "ROME",
+   "voice_q": "Capitale de l'Italie ?",
+   "voice_r": "Rome !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇪"
+   },
+   "qtext": "CAPITALE\nDE L'IRLANDE ?",
+   "short": "Dublin",
+   "big": "DUBLIN",
+   "voice_q": "Capitale de l'Irlande ?",
+   "voice_r": "Dublin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇴"
+   },
+   "qtext": "CAPITALE\nDE LA NORVÈGE ?",
+   "short": "Oslo",
+   "big": "OSLO",
+   "voice_q": "Capitale de la Norvège ?",
+   "voice_r": "Oslo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇿"
+   },
+   "qtext": "CAPITALE\nDE LA NOUVELLE-ZÉLANDE ?",
+   "short": "Wellington",
+   "big": "WELLINGTON",
+   "voice_q": "Capitale de la Nouvelle-Zélande ?",
+   "voice_r": "Wellington !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇪"
+   },
+   "qtext": "CAPITALE\nDES ÉMIRATS ARABES UNIS ?",
+   "short": "Abou Dabi",
+   "big": "ABOU DABI",
+   "voice_q": "Capitale des Émirats arabes unis ?",
+   "voice_r": "Abou Dabi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇿"
+   },
+   "qtext": "CAPITALE\nDE LA TCHÉQUIE ?",
+   "short": "Prague",
+   "big": "PRAGUE",
+   "voice_q": "Capitale de la Tchéquie ?",
+   "voice_r": "Prague !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇩"
+   },
+   "qtext": "CAPITALE\nDU BANGLADESH ?",
+   "short": "Dacca",
+   "big": "DACCA",
+   "voice_q": "Capitale du Bangladesh ?",
+   "voice_r": "Dacca !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇯"
+   },
+   "qtext": "CAPITALE\nDU BÉNIN ?",
+   "short": "Porto-Novo",
+   "big": "PORTO-NOVO",
+   "voice_q": "Capitale du Bénin ?",
+   "voice_r": "Porto-Novo !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇹"
+   },
+   "qtext": "CAPITALE\nDE MALTE ?",
+   "short": "La Valette",
+   "big": "LA VALETTE",
+   "voice_q": "Capitale de Malte ?",
+   "voice_r": "La Valette !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "TROUVE LA CAPITALE\nDE CES 10 PAYS !",
+ "accroche_voice": "Trouve la capitale de ces dix pays !",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇪"
+   },
+   "qtext": "CAPITALE\nDE LA BELGIQUE ?",
+   "short": "Bruxelles",
+   "big": "BRUXELLES",
+   "voice_q": "Quelle est la capitale de la Belgique ?",
+   "voice_r": "Bruxelles !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇸"
+   },
+   "qtext": "CAPITALE\nDE L'ESPAGNE ?",
+   "short": "Madrid",
+   "big": "MADRID",
+   "voice_q": "Capitale de l'Espagne ?",
+   "voice_r": "Madrid !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇹"
+   },
+   "qtext": "CAPITALE\nDE L'AUTRICHE ?",
+   "short": "Vienne",
+   "big": "VIENNE",
+   "voice_q": "Capitale de l'Autriche ?",
+   "voice_r": "Vienne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇷"
+   },
+   "qtext": "CAPITALE\nDE L'ARGENTINE ?",
+   "short": "Buenos Aires",
+   "big": "BUENOS AIRES",
+   "voice_q": "Capitale de l'Argentine ?",
+   "voice_r": "Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇳"
+   },
+   "qtext": "CAPITALE\nDE LA TUNISIE ?",
+   "short": "Tunis",
+   "big": "TUNIS",
+   "voice_q": "Capitale de la Tunisie ?",
+   "voice_r": "Tunis !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇧"
+   },
+   "qtext": "CAPITALE\nDU LIBAN ?",
+   "short": "Beyrouth",
+   "big": "BEYROUTH",
+   "voice_q": "Capitale du Liban ?",
+   "voice_r": "Beyrouth !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇩"
+   },
+   "qtext": "CAPITALE\nDE LA RD CONGO ?",
+   "short": "Kinshasa",
+   "big": "KINSHASA",
+   "voice_q": "Capitale de la RD Congo ?",
+   "voice_r": "Kinshasa !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇹"
+   },
+   "qtext": "CAPITALE\nDU BHOUTAN ?",
+   "short": "Thimphou",
+   "big": "THIMPHOU",
+   "voice_q": "Capitale du Bhoutan ?",
+   "voice_r": "Thimphou !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇩"
+   },
+   "qtext": "CAPITALE\nDU SOUDAN ?",
+   "short": "Khartoum",
+   "big": "KHARTOUM",
+   "voice_q": "Capitale du Soudan ?",
+   "voice_r": "Khartoum !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇹"
+   },
+   "qtext": "CAPITALE\nDU GUATEMALA ?",
+   "short": "Guatemala",
+   "big": "GUATEMALA",
+   "voice_q": "Capitale du Guatemala ?",
+   "voice_r": "Guatemala !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

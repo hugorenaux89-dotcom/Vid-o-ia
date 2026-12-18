@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇳",
+    "text": "New Delhi est la capitale de l'Inde.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "New Delhi est la capitale de l'Inde.",
+   "voice_r": "Vrai ! C'est bien New Delhi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇷",
+    "text": "Brasilia est la capitale du Brésil.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Brasilia est la capitale du Brésil.",
+   "voice_r": "Vrai ! C'est bien Brasilia !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇪",
+    "text": "Dublin est la capitale de l'Irlande.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Dublin est la capitale de l'Irlande.",
+   "voice_r": "Vrai ! C'est bien Dublin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇱",
+    "text": "Sarajevo est la capitale des Pays-Bas.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Sarajevo est la capitale des Pays-Bas.",
+   "voice_r": "Faux ! C'est Amsterdam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇭",
+    "text": "La Valette est la capitale de la Suisse.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La Valette est la capitale de la Suisse.",
+   "voice_r": "Faux ! C'est Berne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇺",
+    "text": "La Havane est la capitale de Cuba.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "La Havane est la capitale de Cuba.",
+   "voice_r": "Vrai ! C'est bien La Havane !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇬",
+    "text": "Yamoussoukro est la capitale du Nigeria.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Yamoussoukro est la capitale du Nigeria.",
+   "voice_r": "Faux ! C'est Abuja !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇯🇴",
+    "text": "Amman est la capitale de la Jordanie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Amman est la capitale de la Jordanie.",
+   "voice_r": "Vrai ! C'est bien Amman !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇱🇹",
+    "text": "La Valette est la capitale de la Lituanie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "La Valette est la capitale de la Lituanie.",
+   "voice_r": "Faux ! C'est Vilnius !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇪🇪",
+    "text": "Tallinn est la capitale de l'Estonie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Tallinn est la capitale de l'Estonie.",
+   "voice_r": "Vrai ! C'est bien Tallinn !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

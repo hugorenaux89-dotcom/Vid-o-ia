@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "TON CERVEAU\nEST-IL RAPIDE ?",
+ "accroche_voice": "Ton cerveau est-il rapide ? Dix calculs !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "5 + 15 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "5 + 15 = 20"
+   },
+   "short": "20",
+   "big": "20",
+   "voice_q": "Cinq plus quinze ?",
+   "voice_r": "Vingt !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "10 + 14 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "10 + 14 = 24"
+   },
+   "short": "24",
+   "big": "24",
+   "voice_q": "Dix plus quatorze ?",
+   "voice_r": "Vingt-quatre !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "26 − 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "26 − 6 = 20"
+   },
+   "short": "20",
+   "big": "20",
+   "voice_q": "Vingt-six moins six ?",
+   "voice_r": "Vingt !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "36 + 68 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "36 + 68 = 104"
+   },
+   "short": "104",
+   "big": "104",
+   "voice_q": "Trente-six plus soixante-huit ?",
+   "voice_r": "Cent quatre !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "7 + 4 × 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "7 + 4 × 3 = 19"
+   },
+   "short": "19",
+   "big": "19",
+   "voice_q": "Attention ! sept plus quatre fois trois ?",
+   "voice_r": "Dix-neuf !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "36 ÷ 6 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "36 ÷ 6 = 6"
+   },
+   "short": "6",
+   "big": "6",
+   "voice_q": "Trente-six divisé par six ?",
+   "voice_r": "Six !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "13² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "13² = 169"
+   },
+   "short": "169",
+   "big": "169",
+   "voice_q": "Treize au carré ?",
+   "voice_r": "Cent soixante-neuf !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "50 % de 40 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "50 % de 40 = 20"
+   },
+   "short": "20",
+   "big": "20",
+   "voice_q": "Cinquante pour cent de quarante ?",
+   "voice_r": "Vingt !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 15 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 15 = 120"
+   },
+   "short": "120",
+   "big": "120",
+   "voice_q": "La somme des nombres de un à quinze ?",
+   "voice_r": "Cent vingt !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(3 + 12) × 5 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(3 + 12) × 5 = 75"
+   },
+   "short": "75",
+   "big": "75",
+   "voice_q": "Le dernier ! Trois plus douze, le tout fois cinq ?",
+   "voice_r": "Soixante-quinze !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

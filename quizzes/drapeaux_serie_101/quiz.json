@@ -1,0 +1,137 @@
+{
+ "title": "QUIZ DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇮🇷",
+   "🇧🇷",
+   "🇳🇴",
+   "🇱🇰",
+   "🇲🇩"
+  ]
+ },
+ "accroche_screen": "SEULS LES EXPERTS\nFONT 10/10 !",
+ "accroche_voice": "Seuls les experts font dix sur dix !",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇪"
+   },
+   "short": "Belgique",
+   "big": "BELGIQUE",
+   "voice_r": "La Belgique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇺"
+   },
+   "short": "Australie",
+   "big": "AUSTRALIE",
+   "voice_r": "L'Australie !",
+   "voice_q": "On enchaîne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇭"
+   },
+   "short": "Suisse",
+   "big": "SUISSE",
+   "voice_r": "La Suisse !",
+   "voice_q": "Le suivant !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇮"
+   },
+   "short": "Côte d'Ivoire",
+   "big": "CÔTE D'IVOIRE",
+   "voice_r": "La Côte d'Ivoire !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇴"
+   },
+   "short": "Norvège",
+   "big": "NORVÈGE",
+   "voice_r": "La Norvège !",
+   "voice_q": "Le suivant !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇷"
+   },
+   "short": "Iran",
+   "big": "IRAN",
+   "voice_r": "L'Iran !",
+   "voice_q": "Et celui-là ?",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇾"
+   },
+   "short": "Malaisie",
+   "big": "MALAISIE",
+   "voice_r": "La Malaisie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇩"
+   },
+   "short": "Tchad",
+   "big": "TCHAD",
+   "voice_r": "Le Tchad !",
+   "voice_q": "Attention !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇪"
+   },
+   "short": "Estonie",
+   "big": "ESTONIE",
+   "voice_r": "L'Estonie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇾"
+   },
+   "short": "Biélorussie",
+   "big": "BIÉLORUSSIE",
+   "voice_r": "La Biélorussie !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

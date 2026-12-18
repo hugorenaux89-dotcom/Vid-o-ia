@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "Quelle est la capitale de l'Allemagne ?",
+    "options": [
+     "Berlin",
+     "Lisbonne",
+     "Kiev",
+     "Budapest"
+    ],
+    "answer": 0
+   },
+   "short": "Berlin",
+   "big": "A. BERLIN",
+   "voice_q": "Quelle est la capitale de l'Allemagne ?",
+   "voice_r": "Berlin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇬",
+    "prompt": "Quelle est la capitale de l'Égypte ?",
+    "options": [
+     "Rabat",
+     "Niamey",
+     "Le Caire",
+     "N'Djaména"
+    ],
+    "answer": 2
+   },
+   "short": "Le Caire",
+   "big": "C. LE CAIRE",
+   "voice_q": "Quelle est la capitale de l'Égypte ?",
+   "voice_r": "Le Caire !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "Quelle est la capitale de la Finlande ?",
+    "options": [
+     "Minsk",
+     "Helsinki",
+     "Londres",
+     "Lisbonne"
+    ],
+    "answer": 1
+   },
+   "short": "Helsinki",
+   "big": "B. HELSINKI",
+   "voice_q": "Quelle est la capitale de la Finlande ?",
+   "voice_r": "Helsinki !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "Quelle est la capitale des Pays-Bas ?",
+    "options": [
+     "Amsterdam",
+     "Paris",
+     "Tirana",
+     "Sarajevo"
+    ],
+    "answer": 0
+   },
+   "short": "Amsterdam",
+   "big": "A. AMSTERDAM",
+   "voice_q": "Quelle est la capitale des Pays-Bas ?",
+   "voice_r": "Amsterdam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇳",
+    "prompt": "Quelle est la capitale du Sénégal ?",
+    "options": [
+     "Dakar",
+     "Tunis",
+     "Lomé",
+     "Dodoma"
+    ],
+    "answer": 0
+   },
+   "short": "Dakar",
+   "big": "A. DAKAR",
+   "voice_q": "Quelle est la capitale du Sénégal ?",
+   "voice_r": "Dakar !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇿",
+    "prompt": "Quelle est la capitale de la Tchéquie ?",
+    "options": [
+     "Vienne",
+     "Amsterdam",
+     "Prague",
+     "Berlin"
+    ],
+    "answer": 2
+   },
+   "short": "Prague",
+   "big": "C. PRAGUE",
+   "voice_q": "Quelle est la capitale de la Tchéquie ?",
+   "voice_r": "Prague !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇹",
+    "prompt": "Quelle est la capitale d'Haïti ?",
+    "options": [
+     "Asuncion",
+     "Port-au-Prince",
+     "San José",
+     "Brasilia"
+    ],
+    "answer": 1
+   },
+   "short": "Port-au-Prince",
+   "big": "B. PORT-AU-PRINCE",
+   "voice_q": "Quelle est la capitale d'Haïti ?",
+   "voice_r": "Port-au-Prince !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇴",
+    "prompt": "Quelle est la capitale de l'Angola ?",
+    "options": [
+     "Luanda",
+     "N'Djaména",
+     "Port-Louis",
+     "Kampala"
+    ],
+    "answer": 0
+   },
+   "short": "Luanda",
+   "big": "A. LUANDA",
+   "voice_q": "Quelle est la capitale de l'Angola ?",
+   "voice_r": "Luanda !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇾",
+    "prompt": "Quelle est la capitale de l'Uruguay ?",
+    "options": [
+     "Mexico",
+     "Saint-Domingue",
+     "Washington",
+     "Montevideo"
+    ],
+    "answer": 3
+   },
+   "short": "Montevideo",
+   "big": "D. MONTEVIDEO",
+   "voice_q": "Quelle est la capitale de l'Uruguay ?",
+   "voice_r": "Montevideo !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇩",
+    "prompt": "Quelle est la capitale du Soudan ?",
+    "options": [
+     "Lomé",
+     "Dakar",
+     "Le Caire",
+     "Khartoum"
+    ],
+    "answer": 3
+   },
+   "short": "Khartoum",
+   "big": "D. KHARTOUM",
+   "voice_q": "Quelle est la capitale du Soudan ?",
+   "voice_r": "Khartoum !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇬🇧",
+    "text": "Amsterdam est la capitale du Royaume-Uni.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Amsterdam est la capitale du Royaume-Uni.",
+   "voice_r": "Faux ! C'est Londres !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇹",
+    "text": "Lisbonne est la capitale de l'Italie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Lisbonne est la capitale de l'Italie.",
+   "voice_r": "Faux ! C'est Rome !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇲",
+    "text": "Yaoundé est la capitale du Cameroun.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Yaoundé est la capitale du Cameroun.",
+   "voice_r": "Vrai ! C'est bien Yaoundé !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇮",
+    "text": "Madrid est la capitale de la Finlande.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Madrid est la capitale de la Finlande.",
+   "voice_r": "Faux ! C'est Helsinki !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇸🇪",
+    "text": "Bruxelles est la capitale de la Suède.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Bruxelles est la capitale de la Suède.",
+   "voice_r": "Faux ! C'est Stockholm !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇱",
+    "text": "Santiago est la capitale du Chili.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Santiago est la capitale du Chili.",
+   "voice_r": "Vrai ! C'est bien Santiago !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇷",
+    "text": "Téhéran est la capitale de l'Iran.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Téhéran est la capitale de l'Iran.",
+   "voice_r": "Vrai ! C'est bien Téhéran !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇯",
+    "text": "Porto-Novo est la capitale du Bénin.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Porto-Novo est la capitale du Bénin.",
+   "voice_r": "Vrai ! C'est bien Porto-Novo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇫🇯",
+    "text": "Wellington est la capitale des Fidji.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Wellington est la capitale des Fidji.",
+   "voice_r": "Faux ! C'est Suva !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇪🇨",
+    "text": "Bogota est la capitale de l'Équateur.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Bogota est la capitale de l'Équateur.",
+   "voice_r": "Faux ! C'est Quito !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

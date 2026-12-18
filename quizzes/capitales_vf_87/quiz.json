@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇬🇧",
+    "text": "Copenhague est la capitale du Royaume-Uni.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Copenhague est la capitale du Royaume-Uni.",
+   "voice_r": "Faux ! C'est Londres !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇺",
+    "text": "Wellington est la capitale de l'Australie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Wellington est la capitale de l'Australie.",
+   "voice_r": "Faux ! C'est Canberra !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇮",
+    "text": "Alger est la capitale de la Côte d'Ivoire.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Alger est la capitale de la Côte d'Ivoire.",
+   "voice_r": "Faux ! C'est Yamoussoukro !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇹🇳",
+    "text": "Tunis est la capitale de la Tunisie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Tunis est la capitale de la Tunisie.",
+   "voice_r": "Vrai ! C'est bien Tunis !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇭",
+    "text": "Berne est la capitale de la Suisse.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Berne est la capitale de la Suisse.",
+   "voice_r": "Vrai ! C'est bien Berne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇪",
+    "text": "Abou Dabi est la capitale des Émirats arabes unis.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Abou Dabi est la capitale des Émirats arabes unis.",
+   "voice_r": "Vrai ! C'est bien Abou Dabi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇪🇹",
+    "text": "Yamoussoukro est la capitale de l'Éthiopie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Yamoussoukro est la capitale de l'Éthiopie.",
+   "voice_r": "Faux ! C'est Addis-Abeba !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇱🇻",
+    "text": "Riga est la capitale de la Lettonie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Riga est la capitale de la Lettonie.",
+   "voice_r": "Vrai ! C'est bien Riga !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇪",
+    "text": "Alger est la capitale du Niger.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Alger est la capitale du Niger.",
+   "voice_r": "Faux ! C'est Niamey !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇧🇴",
+    "text": "Sucre est la capitale de la Bolivie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Sucre est la capitale de la Bolivie.",
+   "voice_r": "Vrai ! C'est bien Sucre !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

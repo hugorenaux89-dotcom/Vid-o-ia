@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇺",
+    "text": "Suva est la capitale de l'Australie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Suva est la capitale de l'Australie.",
+   "voice_r": "Faux ! C'est Canberra !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇩🇿",
+    "text": "Libreville est la capitale de l'Algérie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Libreville est la capitale de l'Algérie.",
+   "voice_r": "Faux ! C'est Alger !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇨🇲",
+    "text": "Yaoundé est la capitale du Cameroun.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Yaoundé est la capitale du Cameroun.",
+   "voice_r": "Vrai ! C'est bien Yaoundé !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇴",
+    "text": "Tirana est la capitale de la Norvège.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Tirana est la capitale de la Norvège.",
+   "voice_r": "Faux ! C'est Oslo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇯🇲",
+    "text": "Montevideo est la capitale de la Jamaïque.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Montevideo est la capitale de la Jamaïque.",
+   "voice_r": "Faux ! C'est Kingston !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇭🇹",
+    "text": "Port-au-Prince est la capitale d'Haïti.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Port-au-Prince est la capitale d'Haïti.",
+   "voice_r": "Vrai ! C'est bien Port-au-Prince !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇱🇺",
+    "text": "Oslo est la capitale du Luxembourg.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Oslo est la capitale du Luxembourg.",
+   "voice_r": "Faux ! C'est Luxembourg !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇪🇨",
+    "text": "Quito est la capitale de l'Équateur.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Quito est la capitale de l'Équateur.",
+   "voice_r": "Vrai ! C'est bien Quito !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇩🇴",
+    "text": "Saint-Domingue est la capitale de la République dominicaine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Saint-Domingue est la capitale de la République dominicaine.",
+   "voice_r": "Vrai ! C'est bien Saint-Domingue !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇴",
+    "text": "Luanda est la capitale de l'Angola.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Luanda est la capitale de l'Angola.",
+   "voice_r": "Vrai ! C'est bien Luanda !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

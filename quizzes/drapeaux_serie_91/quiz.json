@@ -1,0 +1,137 @@
+{
+ "title": "100 % DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇨🇩",
+   "🇱🇻",
+   "🇨🇿",
+   "🇯🇵",
+   "🇳🇴"
+  ]
+ },
+ "accroche_screen": "TU RECONNAIS\nCES 10 DRAPEAUX ?",
+ "accroche_voice": "Tu reconnais ces dix drapeaux ?",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇷"
+   },
+   "short": "Brésil",
+   "big": "BRÉSIL",
+   "voice_r": "Le Brésil !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇺"
+   },
+   "short": "Australie",
+   "big": "AUSTRALIE",
+   "voice_r": "L'Australie !",
+   "voice_q": "Et maintenant ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇳"
+   },
+   "short": "Sénégal",
+   "big": "SÉNÉGAL",
+   "voice_r": "Le Sénégal !",
+   "voice_q": "Et celle-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇻🇳"
+   },
+   "short": "Vietnam",
+   "big": "VIETNAM",
+   "voice_r": "Le Vietnam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇦"
+   },
+   "short": "Ukraine",
+   "big": "UKRAINE",
+   "voice_r": "L'Ukraine !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇹"
+   },
+   "short": "Haïti",
+   "big": "HAÏTI",
+   "voice_r": "Haïti !",
+   "voice_q": "On enchaîne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇭"
+   },
+   "short": "Ghana",
+   "big": "GHANA",
+   "voice_r": "Le Ghana !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇦"
+   },
+   "short": "Bosnie-Herzégo",
+   "big": "BOSNIE-\nHERZÉGOVINE",
+   "voice_r": "La Bosnie-Herzégovine !",
+   "voice_q": "Et celle-là ?",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇩"
+   },
+   "short": "Soudan",
+   "big": "SOUDAN",
+   "voice_r": "Le Soudan !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇮"
+   },
+   "short": "Slovénie",
+   "big": "SLOVÉNIE",
+   "voice_r": "La Slovénie !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

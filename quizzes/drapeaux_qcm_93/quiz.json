@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇺🇾",
+   "🇮🇶",
+   "🇻🇳",
+   "🇯🇵",
+   "🇧🇾"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇸",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Finlande",
+     "Ukraine",
+     "Irlande",
+     "Espagne"
+    ],
+    "answer": 3
+   },
+   "short": "Espagne",
+   "big": "D. ESPAGNE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "L'Espagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Allemagne",
+     "Portugal",
+     "Luxembourg",
+     "Moldavie"
+    ],
+    "answer": 0
+   },
+   "short": "Allemagne",
+   "big": "A. ALLEMAGNE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Allemagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tchad",
+     "Gabon",
+     "Bénin",
+     "Côte d'Ivoire"
+    ],
+    "answer": 3
+   },
+   "short": "Côte d'Ivoire",
+   "big": "D. CÔTE D'IVOIRE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Côte d'Ivoire !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Argentine",
+     "Pérou",
+     "Canada",
+     "Guatemala"
+    ],
+    "answer": 0
+   },
+   "short": "Argentine",
+   "big": "A. ARGENTINE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "L'Argentine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Éthiopie",
+     "Afrique du Sud",
+     "Mali",
+     "Libye"
+    ],
+    "answer": 1
+   },
+   "short": "Afrique du Sud",
+   "big": "B. AFRIQUE DU SUD",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Afrique du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇶🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Qatar",
+     "Chine",
+     "Turquie",
+     "Laos"
+    ],
+    "answer": 0
+   },
+   "short": "Qatar",
+   "big": "A. QATAR",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Qatar !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇩",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Thaïlande",
+     "Afghanistan",
+     "Indonésie",
+     "Cambodge"
+    ],
+    "answer": 2
+   },
+   "short": "Indonésie",
+   "big": "C. INDONÉSIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Indonésie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Maurice",
+     "Nigeria",
+     "Côte d'Ivoire",
+     "Gabon"
+    ],
+    "answer": 0
+   },
+   "short": "Maurice",
+   "big": "A. MAURICE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Maurice !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇻",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Danemark",
+     "Irlande",
+     "Russie",
+     "Lettonie"
+    ],
+    "answer": 3
+   },
+   "short": "Lettonie",
+   "big": "D. LETTONIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Lettonie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Thaïlande",
+     "Corée du Sud",
+     "Ouzbékistan",
+     "Cambodge"
+    ],
+    "answer": 3
+   },
+   "short": "Cambodge",
+   "big": "D. CAMBODGE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Le Cambodge !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

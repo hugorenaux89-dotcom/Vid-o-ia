@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "10 CAPITALES :\nZÉRO FAUTE ?",
+ "accroche_voice": "Dix capitales. Zéro faute ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇦"
+   },
+   "qtext": "CAPITALE\nDU MAROC ?",
+   "short": "Rabat",
+   "big": "RABAT",
+   "voice_q": "Quelle est la capitale du Maroc ?",
+   "voice_r": "Rabat !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇷"
+   },
+   "qtext": "CAPITALE\nDE LA GRÈCE ?",
+   "short": "Athènes",
+   "big": "ATHÈNES",
+   "voice_q": "Capitale de la Grèce ?",
+   "voice_r": "Athènes !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇦"
+   },
+   "qtext": "CAPITALE\nDE L'UKRAINE ?",
+   "short": "Kiev",
+   "big": "KIEV",
+   "voice_q": "Capitale de l'Ukraine ?",
+   "voice_r": "Kiev !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇿🇦"
+   },
+   "qtext": "CAPITALE\nDE L'AFRIQUE DU SUD ?",
+   "short": "Pretoria",
+   "big": "PRETORIA",
+   "voice_q": "Capitale de l'Afrique du Sud ?",
+   "voice_r": "Pretoria !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇱"
+   },
+   "qtext": "CAPITALE\nDES PAYS-BAS ?",
+   "short": "Amsterdam",
+   "big": "AMSTERDAM",
+   "voice_q": "Capitale des Pays-Bas ?",
+   "voice_r": "Amsterdam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇬"
+   },
+   "qtext": "CAPITALE\nDU NIGERIA ?",
+   "short": "Abuja",
+   "big": "ABUJA",
+   "voice_q": "Capitale du Nigeria ?",
+   "voice_r": "Abuja !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇶🇦"
+   },
+   "qtext": "CAPITALE\nDU QATAR ?",
+   "short": "Doha",
+   "big": "DOHA",
+   "voice_q": "Capitale du Qatar ?",
+   "voice_r": "Doha !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇳"
+   },
+   "qtext": "CAPITALE\nDE LA GUINÉE ?",
+   "short": "Conakry",
+   "big": "CONAKRY",
+   "voice_q": "Capitale de la Guinée ?",
+   "voice_r": "Conakry !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇦"
+   },
+   "qtext": "CAPITALE\nDU GABON ?",
+   "short": "Libreville",
+   "big": "LIBREVILLE",
+   "voice_q": "Capitale du Gabon ?",
+   "voice_r": "Libreville !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇿"
+   },
+   "qtext": "CAPITALE\nDE LA TANZANIE ?",
+   "short": "Dodoma",
+   "big": "DODOMA",
+   "voice_q": "Capitale de la Tanzanie ?",
+   "voice_r": "Dodoma !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

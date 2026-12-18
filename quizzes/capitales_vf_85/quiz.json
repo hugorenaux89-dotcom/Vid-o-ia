@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇹",
+    "text": "Madrid est la capitale du Portugal.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Madrid est la capitale du Portugal.",
+   "voice_r": "Faux ! C'est Lisbonne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇮🇳",
+    "text": "New Delhi est la capitale de l'Inde.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "New Delhi est la capitale de l'Inde.",
+   "voice_r": "Vrai ! C'est bien New Delhi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇵🇱",
+    "text": "Stockholm est la capitale de la Pologne.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Stockholm est la capitale de la Pologne.",
+   "voice_r": "Faux ! C'est Varsovie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇴",
+    "text": "Oslo est la capitale de la Norvège.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Oslo est la capitale de la Norvège.",
+   "voice_r": "Vrai ! C'est bien Oslo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇳🇱",
+    "text": "Amsterdam est la capitale des Pays-Bas.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Amsterdam est la capitale des Pays-Bas.",
+   "voice_r": "Vrai ! C'est bien Amsterdam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇨",
+    "text": "Stockholm est la capitale de Monaco.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Stockholm est la capitale de Monaco.",
+   "voice_r": "Faux ! C'est Monaco !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇸🇦",
+    "text": "Riyad est la capitale de l'Arabie saoudite.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Riyad est la capitale de l'Arabie saoudite.",
+   "voice_r": "Vrai ! C'est bien Riyad !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇷🇼",
+    "text": "Kigali est la capitale du Rwanda.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Kigali est la capitale du Rwanda.",
+   "voice_r": "Vrai ! C'est bien Kigali !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇩🇴",
+    "text": "Saint-Domingue est la capitale de la République dominicaine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Saint-Domingue est la capitale de la République dominicaine.",
+   "voice_r": "Vrai ! C'est bien Saint-Domingue !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇱🇦",
+    "text": "Kuala Lumpur est la capitale du Laos.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Kuala Lumpur est la capitale du Laos.",
+   "voice_r": "Faux ! C'est Vientiane !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

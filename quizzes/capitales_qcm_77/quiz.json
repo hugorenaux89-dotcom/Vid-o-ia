@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇷",
+    "prompt": "Quelle est la capitale de la Grèce ?",
+    "options": [
+     "Budapest",
+     "Athènes",
+     "Oslo",
+     "Paris"
+    ],
+    "answer": 1
+   },
+   "short": "Athènes",
+   "big": "B. ATHÈNES",
+   "voice_q": "Quelle est la capitale de la Grèce ?",
+   "voice_r": "Athènes !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "Quelle est la capitale de l'Inde ?",
+    "options": [
+     "Dacca",
+     "Thimphou",
+     "New Delhi",
+     "Tokyo"
+    ],
+    "answer": 2
+   },
+   "short": "New Delhi",
+   "big": "C. NEW DELHI",
+   "voice_q": "Quelle est la capitale de l'Inde ?",
+   "voice_r": "New Delhi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "Quelle est la capitale de la Côte d'Ivoire ?",
+    "options": [
+     "Ouagadougou",
+     "Dodoma",
+     "Yamoussoukro",
+     "Alger"
+    ],
+    "answer": 2
+   },
+   "short": "Yamoussoukro",
+   "big": "C. YAMOUSSOUKRO",
+   "voice_q": "Quelle est la capitale de la Côte d'Ivoire ?",
+   "voice_r": "Yamoussoukro !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "Quelle est la capitale de la Croatie ?",
+    "options": [
+     "Paris",
+     "Reykjavik",
+     "Zagreb",
+     "Bratislava"
+    ],
+    "answer": 2
+   },
+   "short": "Zagreb",
+   "big": "C. ZAGREB",
+   "voice_q": "Quelle est la capitale de la Croatie ?",
+   "voice_r": "Zagreb !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "Quelle est la capitale de l'Argentine ?",
+    "options": [
+     "Ottawa",
+     "Guatemala",
+     "Washington",
+     "Buenos Aires"
+    ],
+    "answer": 3
+   },
+   "short": "Buenos Aires",
+   "big": "D. BUENOS AIRES",
+   "voice_q": "Quelle est la capitale de l'Argentine ?",
+   "voice_r": "Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇩",
+    "prompt": "Quelle est la capitale de l'Indonésie ?",
+    "options": [
+     "Hanoï",
+     "Jakarta",
+     "Doha",
+     "Damas"
+    ],
+    "answer": 1
+   },
+   "short": "Jakarta",
+   "big": "B. JAKARTA",
+   "voice_q": "Quelle est la capitale de l'Indonésie ?",
+   "voice_r": "Jakarta !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇹",
+    "prompt": "Quelle est la capitale d'Haïti ?",
+    "options": [
+     "Panama",
+     "La Havane",
+     "Guatemala",
+     "Port-au-Prince"
+    ],
+    "answer": 3
+   },
+   "short": "Port-au-Prince",
+   "big": "D. PORT-AU-PRINCE",
+   "voice_q": "Quelle est la capitale d'Haïti ?",
+   "voice_r": "Port-au-Prince !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇫",
+    "prompt": "Quelle est la capitale de l'Afghanistan ?",
+    "options": [
+     "Ankara",
+     "Kaboul",
+     "Beyrouth",
+     "Bagdad"
+    ],
+    "answer": 1
+   },
+   "short": "Kaboul",
+   "big": "B. KABOUL",
+   "voice_q": "Quelle est la capitale de l'Afghanistan ?",
+   "voice_r": "Kaboul !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇳",
+    "prompt": "Quelle est la capitale de la Mongolie ?",
+    "options": [
+     "Tachkent",
+     "Amman",
+     "Oulan-Bator",
+     "Singapour"
+    ],
+    "answer": 2
+   },
+   "short": "Oulan-Bator",
+   "big": "C. OULAN-BATOR",
+   "voice_q": "Quelle est la capitale de la Mongolie ?",
+   "voice_r": "Oulan-Bator !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇩",
+    "prompt": "Quelle est la capitale du Bangladesh ?",
+    "options": [
+     "Dacca",
+     "Abou Dabi",
+     "Kaboul",
+     "Tokyo"
+    ],
+    "answer": 0
+   },
+   "short": "Dacca",
+   "big": "A. DACCA",
+   "voice_q": "Quelle est la capitale du Bangladesh ?",
+   "voice_r": "Dacca !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

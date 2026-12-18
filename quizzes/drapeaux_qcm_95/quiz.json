@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇦🇺",
+   "🇭🇹",
+   "🇬🇳",
+   "🇹🇭",
+   "🇱🇾"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Grèce",
+     "Bulgarie",
+     "Italie",
+     "Portugal"
+    ],
+    "answer": 3
+   },
+   "short": "Portugal",
+   "big": "D. PORTUGAL",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Portugal !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Lituanie",
+     "Danemark",
+     "Royaume-Uni",
+     "Italie"
+    ],
+    "answer": 3
+   },
+   "short": "Italie",
+   "big": "D. ITALIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Italie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Guatemala",
+     "Jamaïque",
+     "Uruguay",
+     "Chili"
+    ],
+    "answer": 1
+   },
+   "short": "Jamaïque",
+   "big": "B. JAMAÏQUE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Jamaïque !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Espagne",
+     "Albanie",
+     "Finlande",
+     "Pologne"
+    ],
+    "answer": 2
+   },
+   "short": "Finlande",
+   "big": "C. FINLANDE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Finlande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Norvège",
+     "Royaume-Uni",
+     "Portugal",
+     "Russie"
+    ],
+    "answer": 0
+   },
+   "short": "Norvège",
+   "big": "A. NORVÈGE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Norvège !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Malte",
+     "Norvège",
+     "Hongrie",
+     "Irlande"
+    ],
+    "answer": 2
+   },
+   "short": "Hongrie",
+   "big": "C. HONGRIE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Hongrie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Indonésie",
+     "Israël",
+     "Iran",
+     "Vietnam"
+    ],
+    "answer": 2
+   },
+   "short": "Iran",
+   "big": "C. IRAN",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Iran !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇰",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Mongolie",
+     "Vietnam",
+     "Bhoutan",
+     "Sri Lanka"
+    ],
+    "answer": 3
+   },
+   "short": "Sri Lanka",
+   "big": "D. SRI LANKA",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Sri Lanka !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇩",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Arabie saoudite",
+     "Bangladesh",
+     "Liban",
+     "Laos"
+    ],
+    "answer": 1
+   },
+   "short": "Bangladesh",
+   "big": "B. BANGLADESH",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Bangladesh !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇯",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Fidji",
+     "Australie",
+     "Nouvelle-Zélande",
+     "Papouasie-Nouvelle-Guinée"
+    ],
+    "answer": 0
+   },
+   "short": "Fidji",
+   "big": "A. FIDJI",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Les Fidji !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "TROUVE LA CAPITALE\nDE CES 10 PAYS !",
+ "accroche_voice": "Trouve la capitale de ces dix pays !",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇬"
+   },
+   "qtext": "CAPITALE\nDE L'ÉGYPTE ?",
+   "short": "Le Caire",
+   "big": "LE CAIRE",
+   "voice_q": "Quelle est la capitale de l'Égypte ?",
+   "voice_r": "Le Caire !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇽"
+   },
+   "qtext": "CAPITALE\nDU MEXIQUE ?",
+   "short": "Mexico",
+   "big": "MEXICO",
+   "voice_q": "Capitale du Mexique ?",
+   "voice_r": "Mexico !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇰"
+   },
+   "qtext": "CAPITALE\nDU DANEMARK ?",
+   "short": "Copenhague",
+   "big": "COPENHAGUE",
+   "voice_q": "Capitale du Danemark ?",
+   "voice_r": "Copenhague !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇮"
+   },
+   "qtext": "CAPITALE\nDE LA CÔTE D'IVOIRE ?",
+   "short": "Yamoussoukro",
+   "big": "YAMOUSSOUKRO",
+   "voice_q": "Capitale de la Côte d'Ivoire ?",
+   "voice_r": "Yamoussoukro !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇪"
+   },
+   "qtext": "CAPITALE\nDE L'IRLANDE ?",
+   "short": "Dublin",
+   "big": "DUBLIN",
+   "voice_q": "Capitale de l'Irlande ?",
+   "voice_r": "Dublin !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇩"
+   },
+   "qtext": "CAPITALE\nDE L'INDONÉSIE ?",
+   "short": "Jakarta",
+   "big": "JAKARTA",
+   "voice_q": "Capitale de l'Indonésie ?",
+   "voice_r": "Jakarta !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇫"
+   },
+   "qtext": "CAPITALE\nDU BURKINA FASO ?",
+   "short": "Ouagadougou",
+   "big": "OUAGADOUGOU",
+   "voice_q": "Capitale du Burkina Faso ?",
+   "voice_r": "Ouagadougou !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇴"
+   },
+   "qtext": "CAPITALE\nDE L'ANGOLA ?",
+   "short": "Luanda",
+   "big": "LUANDA",
+   "voice_q": "Capitale de l'Angola ?",
+   "voice_r": "Luanda !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇬"
+   },
+   "qtext": "CAPITALE\nDE LA PAPOUASIE-NOUVELLE-GUINÉE ?",
+   "short": "Port Moresby",
+   "big": "PORT MORESBY",
+   "voice_q": "Capitale de la Papouasie-Nouvelle-Guinée ?",
+   "voice_r": "Port Moresby !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇦"
+   },
+   "qtext": "CAPITALE\nDU LAOS ?",
+   "short": "Vientiane",
+   "big": "VIENTIANE",
+   "voice_q": "Capitale du Laos ?",
+   "voice_r": "Vientiane !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

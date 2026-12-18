@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "10 CAPITALES :\nZÉRO FAUTE ?",
+ "accroche_voice": "Dix capitales. Zéro faute ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇷"
+   },
+   "qtext": "CAPITALE\nDE LA FRANCE ?",
+   "short": "Paris",
+   "big": "PARIS",
+   "voice_q": "Quelle est la capitale de la France ?",
+   "voice_r": "Paris !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇳"
+   },
+   "qtext": "CAPITALE\nDE LA CHINE ?",
+   "short": "Pékin",
+   "big": "PÉKIN",
+   "voice_q": "Capitale de la Chine ?",
+   "voice_r": "Pékin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇿🇦"
+   },
+   "qtext": "CAPITALE\nDE L'AFRIQUE DU SUD ?",
+   "short": "Pretoria",
+   "big": "PRETORIA",
+   "voice_q": "Capitale de l'Afrique du Sud ?",
+   "voice_r": "Pretoria !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇷"
+   },
+   "qtext": "CAPITALE\nDE LA CROATIE ?",
+   "short": "Zagreb",
+   "big": "ZAGREB",
+   "voice_q": "Capitale de la Croatie ?",
+   "voice_r": "Zagreb !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇱"
+   },
+   "qtext": "CAPITALE\nDES PAYS-BAS ?",
+   "short": "Amsterdam",
+   "big": "AMSTERDAM",
+   "voice_q": "Capitale des Pays-Bas ?",
+   "voice_r": "Amsterdam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇴"
+   },
+   "qtext": "CAPITALE\nDE LA COLOMBIE ?",
+   "short": "Bogota",
+   "big": "BOGOTA",
+   "voice_q": "Capitale de la Colombie ?",
+   "voice_r": "Bogota !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇭"
+   },
+   "qtext": "CAPITALE\nDU GHANA ?",
+   "short": "Accra",
+   "big": "ACCRA",
+   "voice_q": "Capitale du Ghana ?",
+   "voice_r": "Accra !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇾"
+   },
+   "qtext": "CAPITALE\nDE CHYPRE ?",
+   "short": "Nicosie",
+   "big": "NICOSIE",
+   "voice_q": "Capitale de Chypre ?",
+   "voice_r": "Nicosie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇩"
+   },
+   "qtext": "CAPITALE\nDU TCHAD ?",
+   "short": "N'Djaména",
+   "big": "N'DJAMÉNA",
+   "voice_q": "Capitale du Tchad ?",
+   "voice_r": "N'Djaména !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇷"
+   },
+   "qtext": "CAPITALE\nDE LA MAURITANIE ?",
+   "short": "Nouakchott",
+   "big": "NOUAKCHOTT",
+   "voice_q": "Capitale de la Mauritanie ?",
+   "voice_r": "Nouakchott !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

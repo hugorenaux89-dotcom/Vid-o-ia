@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇬",
+    "prompt": "Quelle est la capitale de l'Égypte ?",
+    "options": [
+     "Lomé",
+     "Yamoussoukro",
+     "Pretoria",
+     "Le Caire"
+    ],
+    "answer": 3
+   },
+   "short": "Le Caire",
+   "big": "D. LE CAIRE",
+   "voice_q": "Quelle est la capitale de l'Égypte ?",
+   "voice_r": "Le Caire !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇺",
+    "prompt": "Quelle est la capitale de l'Australie ?",
+    "options": [
+     "Canberra",
+     "Port Moresby",
+     "Suva",
+     "Wellington"
+    ],
+    "answer": 0
+   },
+   "short": "Canberra",
+   "big": "A. CANBERRA",
+   "voice_q": "Quelle est la capitale de l'Australie ?",
+   "voice_r": "Canberra !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "Quelle est la capitale de la Turquie ?",
+    "options": [
+     "Téhéran",
+     "Ankara",
+     "Astana",
+     "Vientiane"
+    ],
+    "answer": 1
+   },
+   "short": "Ankara",
+   "big": "B. ANKARA",
+   "voice_q": "Quelle est la capitale de la Turquie ?",
+   "voice_r": "Ankara !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "Quelle est la capitale de l'Ukraine ?",
+    "options": [
+     "Bratislava",
+     "Sarajevo",
+     "Kiev",
+     "Belgrade"
+    ],
+    "answer": 2
+   },
+   "short": "Kiev",
+   "big": "C. KIEV",
+   "voice_q": "Quelle est la capitale de l'Ukraine ?",
+   "voice_r": "Kiev !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "Quelle est la capitale de la Finlande ?",
+    "options": [
+     "Dublin",
+     "Tallinn",
+     "Helsinki",
+     "Madrid"
+    ],
+    "answer": 2
+   },
+   "short": "Helsinki",
+   "big": "C. HELSINKI",
+   "voice_q": "Quelle est la capitale de la Finlande ?",
+   "voice_r": "Helsinki !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇨",
+    "prompt": "Quelle est la capitale de Monaco ?",
+    "options": [
+     "Riga",
+     "Lisbonne",
+     "Athènes",
+     "Monaco"
+    ],
+    "answer": 3
+   },
+   "short": "Monaco",
+   "big": "D. MONACO",
+   "voice_q": "Quelle est la capitale de Monaco ?",
+   "voice_r": "Monaco !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇬",
+    "prompt": "Quelle est la capitale de la Bulgarie ?",
+    "options": [
+     "Bruxelles",
+     "Sofia",
+     "Moscou",
+     "Dublin"
+    ],
+    "answer": 1
+   },
+   "short": "Sofia",
+   "big": "B. SOFIA",
+   "voice_q": "Quelle est la capitale de la Bulgarie ?",
+   "voice_r": "Sofia !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇳",
+    "prompt": "Quelle est la capitale de la Guinée ?",
+    "options": [
+     "Alger",
+     "Ouagadougou",
+     "Conakry",
+     "Khartoum"
+    ],
+    "answer": 2
+   },
+   "short": "Conakry",
+   "big": "C. CONAKRY",
+   "voice_q": "Quelle est la capitale de la Guinée ?",
+   "voice_r": "Conakry !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇼",
+    "prompt": "Quelle est la capitale du Rwanda ?",
+    "options": [
+     "Kigali",
+     "Dodoma",
+     "Addis-Abeba",
+     "Tunis"
+    ],
+    "answer": 0
+   },
+   "short": "Kigali",
+   "big": "A. KIGALI",
+   "voice_q": "Quelle est la capitale du Rwanda ?",
+   "voice_r": "Kigali !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇰",
+    "prompt": "Quelle est la capitale de la Macédoine du Nord ?",
+    "options": [
+     "Prague",
+     "Moscou",
+     "Skopje",
+     "Bratislava"
+    ],
+    "answer": 2
+   },
+   "short": "Skopje",
+   "big": "C. SKOPJE",
+   "voice_q": "Quelle est la capitale de la Macédoine du Nord ?",
+   "voice_r": "Skopje !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

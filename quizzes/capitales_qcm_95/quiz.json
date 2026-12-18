@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "Quelle est la capitale du Portugal ?",
+    "options": [
+     "Zagreb",
+     "Lisbonne",
+     "Tirana",
+     "Athènes"
+    ],
+    "answer": 1
+   },
+   "short": "Lisbonne",
+   "big": "B. LISBONNE",
+   "voice_q": "Quelle est la capitale du Portugal ?",
+   "voice_r": "Lisbonne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "Quelle est la capitale de la Belgique ?",
+    "options": [
+     "Varsovie",
+     "Sarajevo",
+     "Bruxelles",
+     "Riga"
+    ],
+    "answer": 2
+   },
+   "short": "Bruxelles",
+   "big": "C. BRUXELLES",
+   "voice_q": "Quelle est la capitale de la Belgique ?",
+   "voice_r": "Bruxelles !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇰",
+    "prompt": "Quelle est la capitale du Danemark ?",
+    "options": [
+     "Stockholm",
+     "Monaco",
+     "Vilnius",
+     "Copenhague"
+    ],
+    "answer": 3
+   },
+   "short": "Copenhague",
+   "big": "D. COPENHAGUE",
+   "voice_q": "Quelle est la capitale du Danemark ?",
+   "voice_r": "Copenhague !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "Quelle est la capitale de la Croatie ?",
+    "options": [
+     "Berlin",
+     "Bruxelles",
+     "Moscou",
+     "Zagreb"
+    ],
+    "answer": 3
+   },
+   "short": "Zagreb",
+   "big": "D. ZAGREB",
+   "voice_q": "Quelle est la capitale de la Croatie ?",
+   "voice_r": "Zagreb !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "Quelle est la capitale de la Suisse ?",
+    "options": [
+     "Podgorica",
+     "Berne",
+     "Kiev",
+     "Belgrade"
+    ],
+    "answer": 1
+   },
+   "short": "Berne",
+   "big": "B. BERNE",
+   "voice_q": "Quelle est la capitale de la Suisse ?",
+   "voice_r": "Berne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇴",
+    "prompt": "Quelle est la capitale de la Roumanie ?",
+    "options": [
+     "Luxembourg",
+     "Chisinau",
+     "Kiev",
+     "Bucarest"
+    ],
+    "answer": 3
+   },
+   "short": "Bucarest",
+   "big": "D. BUCAREST",
+   "voice_q": "Quelle est la capitale de la Roumanie ?",
+   "voice_r": "Bucarest !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇶🇦",
+    "prompt": "Quelle est la capitale du Qatar ?",
+    "options": [
+     "Jakarta",
+     "Damas",
+     "Doha",
+     "Kaboul"
+    ],
+    "answer": 2
+   },
+   "short": "Doha",
+   "big": "C. DOHA",
+   "voice_q": "Quelle est la capitale du Qatar ?",
+   "voice_r": "Doha !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇦",
+    "prompt": "Quelle est la capitale du Laos ?",
+    "options": [
+     "Vientiane",
+     "Kuala Lumpur",
+     "Doha",
+     "Islamabad"
+    ],
+    "answer": 0
+   },
+   "short": "Vientiane",
+   "big": "A. VIENTIANE",
+   "voice_q": "Quelle est la capitale du Laos ?",
+   "voice_r": "Vientiane !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇹",
+    "prompt": "Quelle est la capitale de la Lituanie ?",
+    "options": [
+     "Kiev",
+     "Ljubljana",
+     "Vilnius",
+     "Paris"
+    ],
+    "answer": 2
+   },
+   "short": "Vilnius",
+   "big": "C. VILNIUS",
+   "voice_q": "Quelle est la capitale de la Lituanie ?",
+   "voice_r": "Vilnius !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇴",
+    "prompt": "Quelle est la capitale de la Bolivie ?",
+    "options": [
+     "Guatemala",
+     "Brasilia",
+     "San José",
+     "Sucre"
+    ],
+    "answer": 3
+   },
+   "short": "Sucre",
+   "big": "D. SUCRE",
+   "voice_q": "Quelle est la capitale de la Bolivie ?",
+   "voice_r": "Sucre !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

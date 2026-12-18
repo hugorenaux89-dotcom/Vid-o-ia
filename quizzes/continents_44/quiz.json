@@ -1,0 +1,221 @@
+{
+ "title": "QUEL CONTINENT ?",
+ "logo": "🧭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧭",
+   "🌍",
+   "🌎",
+   "🌏",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "SUR QUEL CONTINENT ?\n10 PAYS !",
+ "accroche_voice": "Sur quel continent se trouvent ces dix pays ?",
+ "default_qtext": "QUEL\nCONTINENT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "Sur quel continent se trouve le Canada ?",
+    "options": [
+     "Océanie",
+     "Amérique",
+     "Europe",
+     "Asie"
+    ],
+    "answer": 1
+   },
+   "short": "Amérique",
+   "big": "B. AMÉRIQUE",
+   "voice_q": "Où se trouve le Canada ?",
+   "voice_r": "En Amérique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇽",
+    "prompt": "Sur quel continent se trouve le Mexique ?",
+    "options": [
+     "Amérique",
+     "Afrique",
+     "Océanie",
+     "Europe"
+    ],
+    "answer": 0
+   },
+   "short": "Amérique",
+   "big": "A. AMÉRIQUE",
+   "voice_q": "Où se trouve le Mexique ?",
+   "voice_r": "En Amérique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇲",
+    "prompt": "Sur quel continent se trouve le Cameroun ?",
+    "options": [
+     "Europe",
+     "Asie",
+     "Amérique",
+     "Afrique"
+    ],
+    "answer": 3
+   },
+   "short": "Afrique",
+   "big": "D. AFRIQUE",
+   "voice_q": "Où se trouve le Cameroun ?",
+   "voice_r": "En Afrique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "Sur quel continent se trouve la Suède ?",
+    "options": [
+     "Amérique",
+     "Europe",
+     "Océanie",
+     "Afrique"
+    ],
+    "answer": 1
+   },
+   "short": "Europe",
+   "big": "B. EUROPE",
+   "voice_q": "Où se trouve la Suède ?",
+   "voice_r": "En Europe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "Sur quel continent se trouve la Croatie ?",
+    "options": [
+     "Amérique",
+     "Afrique",
+     "Europe",
+     "Asie"
+    ],
+    "answer": 2
+   },
+   "short": "Europe",
+   "big": "C. EUROPE",
+   "voice_q": "Où se trouve la Croatie ?",
+   "voice_r": "En Europe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇧",
+    "prompt": "Sur quel continent se trouve le Liban ?",
+    "options": [
+     "Asie",
+     "Afrique",
+     "Océanie",
+     "Amérique"
+    ],
+    "answer": 0
+   },
+   "short": "Asie",
+   "big": "A. ASIE",
+   "voice_q": "Où se trouve le Liban ?",
+   "voice_r": "En Asie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇱",
+    "prompt": "Sur quel continent se trouve le Mali ?",
+    "options": [
+     "Europe",
+     "Afrique",
+     "Océanie",
+     "Amérique"
+    ],
+    "answer": 1
+   },
+   "short": "Afrique",
+   "big": "B. AFRIQUE",
+   "voice_q": "Où se trouve le Mali ?",
+   "voice_r": "En Afrique !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇩",
+    "prompt": "Sur quel continent se trouve le Bangladesh ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Amérique",
+     "Océanie"
+    ],
+    "answer": 1
+   },
+   "short": "Asie",
+   "big": "B. ASIE",
+   "voice_q": "Où se trouve le Bangladesh ?",
+   "voice_r": "En Asie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇩",
+    "prompt": "Sur quel continent se trouve le Soudan ?",
+    "options": [
+     "Afrique",
+     "Amérique",
+     "Europe",
+     "Océanie"
+    ],
+    "answer": 0
+   },
+   "short": "Afrique",
+   "big": "A. AFRIQUE",
+   "voice_q": "Où se trouve le Soudan ?",
+   "voice_r": "En Afrique !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇪",
+    "prompt": "Sur quel continent se trouve l'Estonie ?",
+    "options": [
+     "Amérique",
+     "Afrique",
+     "Europe",
+     "Océanie"
+    ],
+    "answer": 2
+   },
+   "short": "Europe",
+   "big": "C. EUROPE",
+   "voice_q": "Où se trouve l'Estonie ?",
+   "voice_r": "En Europe !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇸",
+    "prompt": "Quelle est la capitale de l'Espagne ?",
+    "options": [
+     "Tallinn",
+     "Sofia",
+     "Sarajevo",
+     "Madrid"
+    ],
+    "answer": 3
+   },
+   "short": "Madrid",
+   "big": "D. MADRID",
+   "voice_q": "Quelle est la capitale de l'Espagne ?",
+   "voice_r": "Madrid !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "Quelle est la capitale des États-Unis ?",
+    "options": [
+     "Asuncion",
+     "San José",
+     "Washington",
+     "Ottawa"
+    ],
+    "answer": 2
+   },
+   "short": "Washington",
+   "big": "C. WASHINGTON",
+   "voice_q": "Quelle est la capitale des États-Unis ?",
+   "voice_r": "Washington !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "Quelle est la capitale du Vietnam ?",
+    "options": [
+     "Islamabad",
+     "Hanoï",
+     "Ankara",
+     "Kuala Lumpur"
+    ],
+    "answer": 1
+   },
+   "short": "Hanoï",
+   "big": "B. HANOÏ",
+   "voice_q": "Quelle est la capitale du Vietnam ?",
+   "voice_r": "Hanoï !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "Quelle est la capitale des Pays-Bas ?",
+    "options": [
+     "Dublin",
+     "Amsterdam",
+     "Chisinau",
+     "Copenhague"
+    ],
+    "answer": 1
+   },
+   "short": "Amsterdam",
+   "big": "B. AMSTERDAM",
+   "voice_q": "Quelle est la capitale des Pays-Bas ?",
+   "voice_r": "Amsterdam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "Quelle est la capitale de la Suède ?",
+    "options": [
+     "Amsterdam",
+     "Skopje",
+     "Bruxelles",
+     "Stockholm"
+    ],
+    "answer": 3
+   },
+   "short": "Stockholm",
+   "big": "D. STOCKHOLM",
+   "voice_q": "Quelle est la capitale de la Suède ?",
+   "voice_r": "Stockholm !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇩",
+    "prompt": "Quelle est la capitale de l'Indonésie ?",
+    "options": [
+     "Abou Dabi",
+     "Hanoï",
+     "Jakarta",
+     "Thimphou"
+    ],
+    "answer": 2
+   },
+   "short": "Jakarta",
+   "big": "C. JAKARTA",
+   "voice_q": "Quelle est la capitale de l'Indonésie ?",
+   "voice_r": "Jakarta !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇹",
+    "prompt": "Quelle est la capitale de l'Éthiopie ?",
+    "options": [
+     "Addis-Abeba",
+     "Lomé",
+     "Le Caire",
+     "Khartoum"
+    ],
+    "answer": 0
+   },
+   "short": "Addis-Abeba",
+   "big": "A. ADDIS-ABEBA",
+   "voice_q": "Quelle est la capitale de l'Éthiopie ?",
+   "voice_r": "Addis-Abeba !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇿",
+    "prompt": "Quelle est la capitale de l'Ouzbékistan ?",
+    "options": [
+     "Abou Dabi",
+     "Tachkent",
+     "Jakarta",
+     "Dacca"
+    ],
+    "answer": 1
+   },
+   "short": "Tachkent",
+   "big": "B. TACHKENT",
+   "voice_q": "Quelle est la capitale de l'Ouzbékistan ?",
+   "voice_r": "Tachkent !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇾",
+    "prompt": "Quelle est la capitale du Paraguay ?",
+    "options": [
+     "Santiago",
+     "Asuncion",
+     "Quito",
+     "Montevideo"
+    ],
+    "answer": 1
+   },
+   "short": "Asuncion",
+   "big": "B. ASUNCION",
+   "voice_q": "Quelle est la capitale du Paraguay ?",
+   "voice_r": "Asuncion !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇹",
+    "prompt": "Quelle est la capitale du Guatemala ?",
+    "options": [
+     "Brasilia",
+     "Saint-Domingue",
+     "Guatemala",
+     "Buenos Aires"
+    ],
+    "answer": 2
+   },
+   "short": "Guatemala",
+   "big": "C. GUATEMALA",
+   "voice_q": "Quelle est la capitale du Guatemala ?",
+   "voice_r": "Guatemala !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

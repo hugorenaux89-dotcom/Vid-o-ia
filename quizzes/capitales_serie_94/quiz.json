@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nQUI FAIT 10/10 ?",
+ "accroche_voice": "Capitales ! Qui fait dix sur dix ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇽"
+   },
+   "qtext": "CAPITALE\nDU MEXIQUE ?",
+   "short": "Mexico",
+   "big": "MEXICO",
+   "voice_q": "Quelle est la capitale du Mexique ?",
+   "voice_r": "Mexico !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇷"
+   },
+   "qtext": "CAPITALE\nDU BRÉSIL ?",
+   "short": "Brasilia",
+   "big": "BRASILIA",
+   "voice_q": "Capitale du Brésil ?",
+   "voice_r": "Brasilia !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇲"
+   },
+   "qtext": "CAPITALE\nDE LA JAMAÏQUE ?",
+   "short": "Kingston",
+   "big": "KINGSTON",
+   "voice_q": "Capitale de la Jamaïque ?",
+   "voice_r": "Kingston !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇿"
+   },
+   "qtext": "CAPITALE\nDE LA NOUVELLE-ZÉLANDE ?",
+   "short": "Wellington",
+   "big": "WELLINGTON",
+   "voice_q": "Capitale de la Nouvelle-Zélande ?",
+   "voice_r": "Wellington !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇷"
+   },
+   "qtext": "CAPITALE\nDE LA CROATIE ?",
+   "short": "Zagreb",
+   "big": "ZAGREB",
+   "voice_q": "Capitale de la Croatie ?",
+   "voice_r": "Zagreb !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇦"
+   },
+   "qtext": "CAPITALE\nDE L'ARABIE SAOUDITE ?",
+   "short": "Riyad",
+   "big": "RIYAD",
+   "voice_q": "Capitale de l'Arabie saoudite ?",
+   "voice_r": "Riyad !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇺"
+   },
+   "qtext": "CAPITALE\nDU LUXEMBOURG ?",
+   "short": "Luxembourg",
+   "big": "LUXEMBOURG",
+   "voice_q": "Capitale du Luxembourg ?",
+   "voice_r": "Luxembourg !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇭"
+   },
+   "qtext": "CAPITALE\nDU CAMBODGE ?",
+   "short": "Phnom Penh",
+   "big": "PHNOM PENH",
+   "voice_q": "Capitale du Cambodge ?",
+   "voice_r": "Phnom Penh !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇩"
+   },
+   "qtext": "CAPITALE\nDU BANGLADESH ?",
+   "short": "Dacca",
+   "big": "DACCA",
+   "voice_q": "Capitale du Bangladesh ?",
+   "voice_r": "Dacca !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇹"
+   },
+   "qtext": "CAPITALE\nDE MALTE ?",
+   "short": "La Valette",
+   "big": "LA VALETTE",
+   "voice_q": "Capitale de Malte ?",
+   "voice_r": "La Valette !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

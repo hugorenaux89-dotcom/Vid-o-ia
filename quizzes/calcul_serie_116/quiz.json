@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "TON CERVEAU\nEST-IL RAPIDE ?",
+ "accroche_voice": "Ton cerveau est-il rapide ? Dix calculs !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "5 + 15 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "5 + 15 = 20"
+   },
+   "short": "20",
+   "big": "20",
+   "voice_q": "Cinq plus quinze ?",
+   "voice_r": "Vingt !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "3 × 2 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "3 × 2 = 6"
+   },
+   "short": "6",
+   "big": "6",
+   "voice_q": "Trois fois deux ?",
+   "voice_r": "Six !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "7 × 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "7 × 3 = 21"
+   },
+   "short": "21",
+   "big": "21",
+   "voice_q": "Sept fois trois ?",
+   "voice_r": "Vingt et un !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "108 ÷ 9 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "108 ÷ 9 = 12"
+   },
+   "short": "12",
+   "big": "12",
+   "voice_q": "Cent huit divisé par neuf ?",
+   "voice_r": "Douze !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "66 + 52 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "66 + 52 = 118"
+   },
+   "short": "118",
+   "big": "118",
+   "voice_q": "Soixante-six plus cinquante-deux ?",
+   "voice_r": "Cent dix-huit !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "4 + 2 × 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "4 + 2 × 4 = 12"
+   },
+   "short": "12",
+   "big": "12",
+   "voice_q": "Attention ! quatre plus deux fois quatre ?",
+   "voice_r": "Douze !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "10 % de 200 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "10 % de 200 = 20"
+   },
+   "short": "20",
+   "big": "20",
+   "voice_q": "Dix pour cent de deux cents ?",
+   "voice_r": "Vingt !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "20 % de 200 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "20 % de 200 = 40"
+   },
+   "short": "40",
+   "big": "40",
+   "voice_q": "Vingt pour cent de deux cents ?",
+   "voice_r": "Quarante !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(7 + 12) × 4 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(7 + 12) × 4 = 76"
+   },
+   "short": "76",
+   "big": "76",
+   "voice_q": "Sept plus douze, le tout fois quatre ?",
+   "voice_r": "Soixante-seize !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(7 + 13) × 3 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(7 + 13) × 3 = 60"
+   },
+   "short": "60",
+   "big": "60",
+   "voice_q": "Le dernier ! Sept plus treize, le tout fois trois ?",
+   "voice_r": "Soixante !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

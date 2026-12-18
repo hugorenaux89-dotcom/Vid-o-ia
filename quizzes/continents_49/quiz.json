@@ -1,0 +1,221 @@
+{
+ "title": "QUEL CONTINENT ?",
+ "logo": "🧭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧭",
+   "🌍",
+   "🌎",
+   "🌏",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "SUR QUEL CONTINENT ?\n10 PAYS !",
+ "accroche_voice": "Sur quel continent se trouvent ces dix pays ?",
+ "default_qtext": "QUEL\nCONTINENT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇸",
+    "prompt": "Sur quel continent se trouve l'Espagne ?",
+    "options": [
+     "Océanie",
+     "Amérique",
+     "Asie",
+     "Europe"
+    ],
+    "answer": 3
+   },
+   "short": "Europe",
+   "big": "D. EUROPE",
+   "voice_q": "Où se trouve l'Espagne ?",
+   "voice_r": "En Europe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "Sur quel continent se trouvent les États-Unis ?",
+    "options": [
+     "Amérique",
+     "Afrique",
+     "Europe",
+     "Océanie"
+    ],
+    "answer": 0
+   },
+   "short": "Amérique",
+   "big": "A. AMÉRIQUE",
+   "voice_q": "Où se trouvent les États-Unis ?",
+   "voice_r": "En Amérique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "Sur quel continent se trouve la Nouvelle-Zélande ?",
+    "options": [
+     "Europe",
+     "Amérique",
+     "Océanie",
+     "Afrique"
+    ],
+    "answer": 2
+   },
+   "short": "Océanie",
+   "big": "C. OCÉANIE",
+   "voice_q": "Où se trouve la Nouvelle-Zélande ?",
+   "voice_r": "En Océanie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇳",
+    "prompt": "Sur quel continent se trouve la Tunisie ?",
+    "options": [
+     "Europe",
+     "Asie",
+     "Amérique",
+     "Afrique"
+    ],
+    "answer": 3
+   },
+   "short": "Afrique",
+   "big": "D. AFRIQUE",
+   "voice_q": "Où se trouve la Tunisie ?",
+   "voice_r": "En Afrique !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "Sur quel continent se trouve la Finlande ?",
+    "options": [
+     "Océanie",
+     "Asie",
+     "Afrique",
+     "Europe"
+    ],
+    "answer": 3
+   },
+   "short": "Europe",
+   "big": "D. EUROPE",
+   "voice_q": "Où se trouve la Finlande ?",
+   "voice_r": "En Europe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇪",
+    "prompt": "Sur quel continent se trouve le Venezuela ?",
+    "options": [
+     "Amérique",
+     "Océanie",
+     "Europe",
+     "Afrique"
+    ],
+    "answer": 0
+   },
+   "short": "Amérique",
+   "big": "A. AMÉRIQUE",
+   "voice_q": "Où se trouve le Venezuela ?",
+   "voice_r": "En Amérique !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇫",
+    "prompt": "Sur quel continent se trouve le Burkina Faso ?",
+    "options": [
+     "Asie",
+     "Amérique",
+     "Europe",
+     "Afrique"
+    ],
+    "answer": 3
+   },
+   "short": "Afrique",
+   "big": "D. AFRIQUE",
+   "voice_q": "Où se trouve le Burkina Faso ?",
+   "voice_r": "En Afrique !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇬",
+    "prompt": "Sur quel continent se trouve le Togo ?",
+    "options": [
+     "Océanie",
+     "Amérique",
+     "Europe",
+     "Afrique"
+    ],
+    "answer": 3
+   },
+   "short": "Afrique",
+   "big": "D. AFRIQUE",
+   "voice_q": "Où se trouve le Togo ?",
+   "voice_r": "En Afrique !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇾",
+    "prompt": "Sur quel continent se trouve le Paraguay ?",
+    "options": [
+     "Océanie",
+     "Afrique",
+     "Amérique",
+     "Asie"
+    ],
+    "answer": 2
+   },
+   "short": "Amérique",
+   "big": "C. AMÉRIQUE",
+   "voice_q": "Où se trouve le Paraguay ?",
+   "voice_r": "En Amérique !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇳",
+    "prompt": "Sur quel continent se trouve la Guinée ?",
+    "options": [
+     "Amérique",
+     "Afrique",
+     "Asie",
+     "Europe"
+    ],
+    "answer": 1
+   },
+   "short": "Afrique",
+   "big": "B. AFRIQUE",
+   "voice_q": "Où se trouve la Guinée ?",
+   "voice_r": "En Afrique !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

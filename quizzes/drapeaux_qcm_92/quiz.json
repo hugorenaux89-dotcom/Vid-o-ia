@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇦🇫",
+   "🇳🇵",
+   "🇲🇽",
+   "🇨🇳",
+   "🇸🇦"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇵",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Japon",
+     "Kazakhstan",
+     "Mongolie",
+     "Vietnam"
+    ],
+    "answer": 0
+   },
+   "short": "Japon",
+   "big": "A. JAPON",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Japon !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇸",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bolivie",
+     "États-Unis",
+     "Guatemala",
+     "Équateur"
+    ],
+    "answer": 1
+   },
+   "short": "États-Unis",
+   "big": "B. ÉTATS-UNIS",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Les États-Unis !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Pays-Bas",
+     "Espagne",
+     "Ukraine",
+     "Estonie"
+    ],
+    "answer": 2
+   },
+   "short": "Ukraine",
+   "big": "C. UKRAINE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Ukraine !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Luxembourg",
+     "Suisse",
+     "Finlande",
+     "Lituanie"
+    ],
+    "answer": 1
+   },
+   "short": "Suisse",
+   "big": "B. SUISSE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Suisse !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tunisie",
+     "Ouganda",
+     "Soudan",
+     "Égypte"
+    ],
+    "answer": 0
+   },
+   "short": "Tunisie",
+   "big": "A. TUNISIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Tunisie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Inde",
+     "Jordanie",
+     "Israël",
+     "Kazakhstan"
+    ],
+    "answer": 2
+   },
+   "short": "Israël",
+   "big": "C. ISRAËL",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Israël !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇩",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Burkina Faso",
+     "Angola",
+     "Égypte",
+     "RD Congo"
+    ],
+    "answer": 3
+   },
+   "short": "RD Congo",
+   "big": "D. RD CONGO",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La RD Congo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Pologne",
+     "Italie",
+     "Roumanie",
+     "Albanie"
+    ],
+    "answer": 3
+   },
+   "short": "Albanie",
+   "big": "D. ALBANIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Albanie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇯",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bénin",
+     "Égypte",
+     "Kenya",
+     "Maurice"
+    ],
+    "answer": 0
+   },
+   "short": "Bénin",
+   "big": "A. BÉNIN",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Bénin !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Algérie",
+     "Gabon",
+     "Égypte",
+     "Ghana"
+    ],
+    "answer": 1
+   },
+   "short": "Gabon",
+   "big": "B. GABON",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Gabon !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

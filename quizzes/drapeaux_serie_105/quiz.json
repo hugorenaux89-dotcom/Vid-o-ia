@@ -1,0 +1,137 @@
+{
+ "title": "QUIZ DRAPEAUX",
+ "logo": "🏳️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇸🇰",
+   "🇮🇷",
+   "🇵🇬",
+   "🇧🇾",
+   "🇲🇽"
+  ]
+ },
+ "accroche_screen": "SEULS LES EXPERTS\nFONT 10/10 !",
+ "accroche_voice": "Seuls les experts font dix sur dix !",
+ "default_qtext": "QUEL EST\nCE PAYS ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇳"
+   },
+   "short": "Chine",
+   "big": "CHINE",
+   "voice_r": "La Chine !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇦"
+   },
+   "short": "Maroc",
+   "big": "MAROC",
+   "voice_r": "Le Maroc !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇮"
+   },
+   "short": "Finlande",
+   "big": "FINLANDE",
+   "voice_r": "La Finlande !",
+   "voice_q": "Et celui-là ?",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇿"
+   },
+   "short": "Nouvelle-Zélan",
+   "big": "NOUVELLE-\nZÉLANDE",
+   "voice_r": "La Nouvelle-Zélande !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇳"
+   },
+   "short": "Sénégal",
+   "big": "SÉNÉGAL",
+   "voice_r": "Le Sénégal !",
+   "voice_q": "Allez !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇩"
+   },
+   "short": "Indonésie",
+   "big": "INDONÉSIE",
+   "voice_r": "L'Indonésie !",
+   "voice_q": "Attention !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇬"
+   },
+   "short": "Madagascar",
+   "big": "MADAGASCAR",
+   "voice_r": "Madagascar !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇦"
+   },
+   "short": "Laos",
+   "big": "LAOS",
+   "voice_r": "Le Laos !",
+   "voice_q": "Au suivant !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇫"
+   },
+   "short": "Afghanistan",
+   "big": "AFGHANISTAN",
+   "voice_r": "L'Afghanistan !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇿"
+   },
+   "short": "Kazakhstan",
+   "big": "KAZAKHSTAN",
+   "voice_r": "Le Kazakhstan !",
+   "level": "EXTREME",
+   "source": "",
+   "voice_q": "Le dernier !"
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

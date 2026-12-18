@@ -1,0 +1,221 @@
+{
+ "title": "QUEL CONTINENT ?",
+ "logo": "🧭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧭",
+   "🌍",
+   "🌎",
+   "🌏",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "SUR QUEL CONTINENT ?\n10 PAYS !",
+ "accroche_voice": "Sur quel continent se trouvent ces dix pays ?",
+ "default_qtext": "QUEL\nCONTINENT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "Sur quel continent se trouve l'Allemagne ?",
+    "options": [
+     "Asie",
+     "Europe",
+     "Afrique",
+     "Océanie"
+    ],
+    "answer": 1
+   },
+   "short": "Europe",
+   "big": "B. EUROPE",
+   "voice_q": "Où se trouve l'Allemagne ?",
+   "voice_r": "En Europe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇵",
+    "prompt": "Sur quel continent se trouve le Japon ?",
+    "options": [
+     "Océanie",
+     "Europe",
+     "Amérique",
+     "Asie"
+    ],
+    "answer": 3
+   },
+   "short": "Asie",
+   "big": "D. ASIE",
+   "voice_q": "Où se trouve le Japon ?",
+   "voice_r": "En Asie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "Sur quel continent se trouve la Jamaïque ?",
+    "options": [
+     "Océanie",
+     "Afrique",
+     "Europe",
+     "Amérique"
+    ],
+    "answer": 3
+   },
+   "short": "Amérique",
+   "big": "D. AMÉRIQUE",
+   "voice_q": "Où se trouve la Jamaïque ?",
+   "voice_r": "En Amérique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "Sur quel continent se trouve la Norvège ?",
+    "options": [
+     "Asie",
+     "Océanie",
+     "Europe",
+     "Amérique"
+    ],
+    "answer": 2
+   },
+   "short": "Europe",
+   "big": "C. EUROPE",
+   "voice_q": "Où se trouve la Norvège ?",
+   "voice_r": "En Europe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇷",
+    "prompt": "Sur quel continent se trouve la Corée du Sud ?",
+    "options": [
+     "Europe",
+     "Afrique",
+     "Océanie",
+     "Asie"
+    ],
+    "answer": 3
+   },
+   "short": "Asie",
+   "big": "D. ASIE",
+   "voice_q": "Où se trouve la Corée du Sud ?",
+   "voice_r": "En Asie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇪",
+    "prompt": "Sur quel continent se trouvent les Émirats arabes unis ?",
+    "options": [
+     "Europe",
+     "Océanie",
+     "Amérique",
+     "Asie"
+    ],
+    "answer": 3
+   },
+   "short": "Asie",
+   "big": "D. ASIE",
+   "voice_q": "Où se trouvent les Émirats arabes unis ?",
+   "voice_r": "En Asie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇶🇦",
+    "prompt": "Sur quel continent se trouve le Qatar ?",
+    "options": [
+     "Asie",
+     "Europe",
+     "Afrique",
+     "Amérique"
+    ],
+    "answer": 0
+   },
+   "short": "Asie",
+   "big": "A. ASIE",
+   "voice_q": "Où se trouve le Qatar ?",
+   "voice_r": "En Asie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇯",
+    "prompt": "Sur quel continent se trouve le Bénin ?",
+    "options": [
+     "Océanie",
+     "Europe",
+     "Afrique",
+     "Asie"
+    ],
+    "answer": 2
+   },
+   "short": "Afrique",
+   "big": "C. AFRIQUE",
+   "voice_q": "Où se trouve le Bénin ?",
+   "voice_r": "En Afrique !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇪",
+    "prompt": "Sur quel continent se trouve le Monténégro ?",
+    "options": [
+     "Océanie",
+     "Asie",
+     "Europe",
+     "Amérique"
+    ],
+    "answer": 2
+   },
+   "short": "Europe",
+   "big": "C. EUROPE",
+   "voice_q": "Où se trouve le Monténégro ?",
+   "voice_r": "En Europe !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇿",
+    "prompt": "Sur quel continent se trouve le Kazakhstan ?",
+    "options": [
+     "Océanie",
+     "Europe",
+     "Afrique",
+     "Asie"
+    ],
+    "answer": 3
+   },
+   "short": "Asie",
+   "big": "D. ASIE",
+   "voice_q": "Où se trouve le Kazakhstan ?",
+   "voice_r": "En Asie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

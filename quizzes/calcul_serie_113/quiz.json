@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "TON CERVEAU\nEST-IL RAPIDE ?",
+ "accroche_voice": "Ton cerveau est-il rapide ? Dix calculs !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "3 + 8 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "3 + 8 = 11"
+   },
+   "short": "11",
+   "big": "11",
+   "voice_q": "Trois plus huit ?",
+   "voice_r": "Onze !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "3 × 7 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "3 × 7 = 21"
+   },
+   "short": "21",
+   "big": "21",
+   "voice_q": "Trois fois sept ?",
+   "voice_r": "Vingt et un !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "7 × 2 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "7 × 2 = 14"
+   },
+   "short": "14",
+   "big": "14",
+   "voice_q": "Sept fois deux ?",
+   "voice_r": "Quatorze !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "7 + 3 × 2 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "7 + 3 × 2 = 13"
+   },
+   "short": "13",
+   "big": "13",
+   "voice_q": "Attention ! sept plus trois fois deux ?",
+   "voice_r": "Treize !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "81 + 81 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "81 + 81 = 162"
+   },
+   "short": "162",
+   "big": "162",
+   "voice_q": "Quatre-vingt-un plus quatre-vingt-un ?",
+   "voice_r": "Cent soixante-deux !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "80 ÷ 8 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "80 ÷ 8 = 10"
+   },
+   "short": "10",
+   "big": "10",
+   "voice_q": "Quatre-vingts divisé par huit ?",
+   "voice_r": "Dix !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "22 × 19 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "22 × 19 = 418"
+   },
+   "short": "418",
+   "big": "418",
+   "voice_q": "Vingt-deux fois dix-neuf ?",
+   "voice_r": "Quatre cent dix-huit !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "22 × 18 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "22 × 18 = 396"
+   },
+   "short": "396",
+   "big": "396",
+   "voice_q": "Vingt-deux fois dix-huit ?",
+   "voice_r": "Trois cent quatre-vingt-seize !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(6 + 18) × 9 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(6 + 18) × 9 = 216"
+   },
+   "short": "216",
+   "big": "216",
+   "voice_q": "Six plus dix-huit, le tout fois neuf ?",
+   "voice_r": "Deux cent seize !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 15 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 15 = 120"
+   },
+   "short": "120",
+   "big": "120",
+   "voice_q": "Le dernier ! La somme des nombres de un à quinze ?",
+   "voice_r": "Cent vingt !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "10 CAPITALES :\nZÉRO FAUTE ?",
+ "accroche_voice": "Dix capitales. Zéro faute ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇩🇪"
+   },
+   "qtext": "CAPITALE\nDE L'ALLEMAGNE ?",
+   "short": "Berlin",
+   "big": "BERLIN",
+   "voice_q": "Quelle est la capitale de l'Allemagne ?",
+   "voice_r": "Berlin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇸"
+   },
+   "qtext": "CAPITALE\nDES ÉTATS-UNIS ?",
+   "short": "Washington",
+   "big": "WASHINGTON",
+   "voice_q": "Capitale des États-Unis ?",
+   "voice_r": "Washington !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇷"
+   },
+   "qtext": "CAPITALE\nDE LA CORÉE DU SUD ?",
+   "short": "Séoul",
+   "big": "SÉOUL",
+   "voice_q": "Capitale de la Corée du Sud ?",
+   "voice_r": "Séoul !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇫🇮"
+   },
+   "qtext": "CAPITALE\nDE LA FINLANDE ?",
+   "short": "Helsinki",
+   "big": "HELSINKI",
+   "voice_q": "Capitale de la Finlande ?",
+   "voice_r": "Helsinki !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇱"
+   },
+   "qtext": "CAPITALE\nDE LA POLOGNE ?",
+   "short": "Varsovie",
+   "big": "VARSOVIE",
+   "voice_q": "Capitale de la Pologne ?",
+   "voice_r": "Varsovie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇳🇵"
+   },
+   "qtext": "CAPITALE\nDU NÉPAL ?",
+   "short": "Katmandou",
+   "big": "KATMANDOU",
+   "voice_q": "Capitale du Népal ?",
+   "voice_r": "Katmandou !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇪"
+   },
+   "qtext": "CAPITALE\nDU KENYA ?",
+   "short": "Nairobi",
+   "big": "NAIROBI",
+   "voice_q": "Capitale du Kenya ?",
+   "voice_r": "Nairobi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇦"
+   },
+   "qtext": "CAPITALE\nDE LA BOSNIE-HERZÉGOVINE ?",
+   "short": "Sarajevo",
+   "big": "SARAJEVO",
+   "voice_q": "Capitale de la Bosnie-Herzégovine ?",
+   "voice_r": "Sarajevo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇰"
+   },
+   "qtext": "CAPITALE\nDE LA MACÉDOINE DU NORD ?",
+   "short": "Skopje",
+   "big": "SKOPJE",
+   "voice_q": "Capitale de la Macédoine du Nord ?",
+   "voice_r": "Skopje !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇬"
+   },
+   "qtext": "CAPITALE\nDU TOGO ?",
+   "short": "Lomé",
+   "big": "LOMÉ",
+   "voice_q": "Capitale du Togo ?",
+   "voice_r": "Lomé !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇫🇷",
+   "🇭🇹",
+   "🇫🇯",
+   "🇳🇱",
+   "🇰🇿"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Chine",
+     "Jordanie",
+     "Malaisie",
+     "Népal"
+    ],
+    "answer": 0
+   },
+   "short": "Chine",
+   "big": "A. CHINE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "La Chine !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇬",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Rwanda",
+     "Éthiopie",
+     "Cameroun",
+     "Égypte"
+    ],
+    "answer": 3
+   },
+   "short": "Égypte",
+   "big": "D. ÉGYPTE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Égypte !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Sénégal",
+     "Togo",
+     "Mali",
+     "Rwanda"
+    ],
+    "answer": 0
+   },
+   "short": "Sénégal",
+   "big": "A. SÉNÉGAL",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Sénégal !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇰",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Danemark",
+     "Bosnie-Herzégovine",
+     "Slovaquie",
+     "Luxembourg"
+    ],
+    "answer": 0
+   },
+   "short": "Danemark",
+   "big": "A. DANEMARK",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Danemark !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Ouzbékistan",
+     "Corée du Sud",
+     "Kazakhstan",
+     "Irak"
+    ],
+    "answer": 1
+   },
+   "short": "Corée du Sud",
+   "big": "B. CORÉE DU SUD",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Corée du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Malaisie",
+     "Afghanistan",
+     "Qatar",
+     "Philippines"
+    ],
+    "answer": 3
+   },
+   "short": "Philippines",
+   "big": "D. PHILIPPINES",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "Les Philippines !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Guatemala",
+     "Cuba",
+     "Bolivie",
+     "Mexique"
+    ],
+    "answer": 1
+   },
+   "short": "Cuba",
+   "big": "B. CUBA",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Cuba !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Biélorussie",
+     "Suède",
+     "Allemagne",
+     "Russie"
+    ],
+    "answer": 0
+   },
+   "short": "Biélorussie",
+   "big": "A. BIÉLORUSSIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "La Biélorussie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇬",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Australie",
+     "Papouasie-Nouvelle-Guinée",
+     "Nouvelle-Zélande",
+     "Fidji"
+    ],
+    "answer": 1
+   },
+   "short": "Papouasie-Nouv",
+   "big": "B. PAPOUASIE-NOUVELLE-GUINÉE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Papouasie-Nouvelle-Guinée !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇩",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Rwanda",
+     "Tchad",
+     "Angola",
+     "Tanzanie"
+    ],
+    "answer": 1
+   },
+   "short": "Tchad",
+   "big": "B. TCHAD",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Tchad !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

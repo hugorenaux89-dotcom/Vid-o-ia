@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "TROUVE LA CAPITALE\nDE CES 10 PAYS !",
+ "accroche_voice": "Trouve la capitale de ces dix pays !",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇧"
+   },
+   "qtext": "CAPITALE\nDU ROYAUME-UNI ?",
+   "short": "Londres",
+   "big": "LONDRES",
+   "voice_q": "Quelle est la capitale du Royaume-Uni ?",
+   "voice_r": "Londres !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇸"
+   },
+   "qtext": "CAPITALE\nDE L'ESPAGNE ?",
+   "short": "Madrid",
+   "big": "MADRID",
+   "voice_q": "Capitale de l'Espagne ?",
+   "voice_r": "Madrid !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇻🇳"
+   },
+   "qtext": "CAPITALE\nDU VIETNAM ?",
+   "short": "Hanoï",
+   "big": "HANOÏ",
+   "voice_q": "Capitale du Vietnam ?",
+   "voice_r": "Hanoï !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇲"
+   },
+   "qtext": "CAPITALE\nDE LA JAMAÏQUE ?",
+   "short": "Kingston",
+   "big": "KINGSTON",
+   "voice_q": "Capitale de la Jamaïque ?",
+   "voice_r": "Kingston !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇦"
+   },
+   "qtext": "CAPITALE\nDE L'UKRAINE ?",
+   "short": "Kiev",
+   "big": "KIEV",
+   "voice_q": "Capitale de l'Ukraine ?",
+   "voice_r": "Kiev !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇹"
+   },
+   "qtext": "CAPITALE\nD'HAÏTI ?",
+   "short": "Port-au-Prince",
+   "big": "PORT-AU-PRINCE",
+   "voice_q": "Capitale d'Haïti ?",
+   "voice_r": "Port-au-Prince !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇶"
+   },
+   "qtext": "CAPITALE\nDE L'IRAK ?",
+   "short": "Bagdad",
+   "big": "BAGDAD",
+   "voice_q": "Capitale de l'Irak ?",
+   "voice_r": "Bagdad !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇱🇹"
+   },
+   "qtext": "CAPITALE\nDE LA LITUANIE ?",
+   "short": "Vilnius",
+   "big": "VILNIUS",
+   "voice_q": "Capitale de la Lituanie ?",
+   "voice_r": "Vilnius !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇩"
+   },
+   "qtext": "CAPITALE\nDU SOUDAN ?",
+   "short": "Khartoum",
+   "big": "KHARTOUM",
+   "voice_q": "Capitale du Soudan ?",
+   "voice_r": "Khartoum !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇦"
+   },
+   "qtext": "CAPITALE\nDU GABON ?",
+   "short": "Libreville",
+   "big": "LIBREVILLE",
+   "voice_q": "Capitale du Gabon ?",
+   "voice_r": "Libreville !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

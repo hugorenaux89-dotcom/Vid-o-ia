@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇷",
+    "prompt": "Quelle est la capitale de la Grèce ?",
+    "options": [
+     "Sarajevo",
+     "Tirana",
+     "Athènes",
+     "Chisinau"
+    ],
+    "answer": 2
+   },
+   "short": "Athènes",
+   "big": "C. ATHÈNES",
+   "voice_q": "Quelle est la capitale de la Grèce ?",
+   "voice_r": "Athènes !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇸",
+    "prompt": "Quelle est la capitale de l'Espagne ?",
+    "options": [
+     "Sarajevo",
+     "Rome",
+     "Kiev",
+     "Madrid"
+    ],
+    "answer": 3
+   },
+   "short": "Madrid",
+   "big": "D. MADRID",
+   "voice_q": "Quelle est la capitale de l'Espagne ?",
+   "voice_r": "Madrid !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇳",
+    "prompt": "Quelle est la capitale de la Tunisie ?",
+    "options": [
+     "Addis-Abeba",
+     "Kinshasa",
+     "Tunis",
+     "Bamako"
+    ],
+    "answer": 2
+   },
+   "short": "Tunis",
+   "big": "C. TUNIS",
+   "voice_q": "Quelle est la capitale de la Tunisie ?",
+   "voice_r": "Tunis !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "Quelle est la capitale de l'Afrique du Sud ?",
+    "options": [
+     "Pretoria",
+     "Yaoundé",
+     "Nairobi",
+     "Nouakchott"
+    ],
+    "answer": 0
+   },
+   "short": "Pretoria",
+   "big": "A. PRETORIA",
+   "voice_q": "Quelle est la capitale de l'Afrique du Sud ?",
+   "voice_r": "Pretoria !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "Quelle est la capitale de la Nouvelle-Zélande ?",
+    "options": [
+     "Canberra",
+     "Suva",
+     "Wellington",
+     "Port Moresby"
+    ],
+    "answer": 2
+   },
+   "short": "Wellington",
+   "big": "C. WELLINGTON",
+   "voice_q": "Quelle est la capitale de la Nouvelle-Zélande ?",
+   "voice_r": "Wellington !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇦",
+    "prompt": "Quelle est la capitale de l'Arabie saoudite ?",
+    "options": [
+     "Tokyo",
+     "Pékin",
+     "Séoul",
+     "Riyad"
+    ],
+    "answer": 3
+   },
+   "short": "Riyad",
+   "big": "D. RIYAD",
+   "voice_q": "Quelle est la capitale de l'Arabie saoudite ?",
+   "voice_r": "Riyad !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇪",
+    "prompt": "Quelle est la capitale du Pérou ?",
+    "options": [
+     "Buenos Aires",
+     "Caracas",
+     "Mexico",
+     "Lima"
+    ],
+    "answer": 3
+   },
+   "short": "Lima",
+   "big": "D. LIMA",
+   "voice_q": "Quelle est la capitale du Pérou ?",
+   "voice_r": "Lima !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇦",
+    "prompt": "Quelle est la capitale de la Bosnie-Herzégovine ?",
+    "options": [
+     "Dublin",
+     "Athènes",
+     "Sarajevo",
+     "Varsovie"
+    ],
+    "answer": 2
+   },
+   "short": "Sarajevo",
+   "big": "C. SARAJEVO",
+   "voice_q": "Quelle est la capitale de la Bosnie-Herzégovine ?",
+   "voice_r": "Sarajevo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇨",
+    "prompt": "Quelle est la capitale de l'Équateur ?",
+    "options": [
+     "Panama",
+     "Bogota",
+     "Quito",
+     "Buenos Aires"
+    ],
+    "answer": 2
+   },
+   "short": "Quito",
+   "big": "C. QUITO",
+   "voice_q": "Quelle est la capitale de l'Équateur ?",
+   "voice_r": "Quito !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇾",
+    "prompt": "Quelle est la capitale de la Syrie ?",
+    "options": [
+     "Beyrouth",
+     "Phnom Penh",
+     "Damas",
+     "Oulan-Bator"
+    ],
+    "answer": 2
+   },
+   "short": "Damas",
+   "big": "C. DAMAS",
+   "voice_q": "Quelle est la capitale de la Syrie ?",
+   "voice_r": "Damas !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

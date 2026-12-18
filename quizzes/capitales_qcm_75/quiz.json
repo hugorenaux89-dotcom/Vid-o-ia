@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "Quelle est la capitale de la Belgique ?",
+    "options": [
+     "Kiev",
+     "Bratislava",
+     "Berlin",
+     "Bruxelles"
+    ],
+    "answer": 3
+   },
+   "short": "Bruxelles",
+   "big": "D. BRUXELLES",
+   "voice_q": "Quelle est la capitale de la Belgique ?",
+   "voice_r": "Bruxelles !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇷",
+    "prompt": "Quelle est la capitale du Brésil ?",
+    "options": [
+     "Kingston",
+     "Ottawa",
+     "Bogota",
+     "Brasilia"
+    ],
+    "answer": 3
+   },
+   "short": "Brasilia",
+   "big": "D. BRASILIA",
+   "voice_q": "Quelle est la capitale du Brésil ?",
+   "voice_r": "Brasilia !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇳",
+    "prompt": "Quelle est la capitale du Sénégal ?",
+    "options": [
+     "Yamoussoukro",
+     "Dodoma",
+     "Nairobi",
+     "Dakar"
+    ],
+    "answer": 3
+   },
+   "short": "Dakar",
+   "big": "D. DAKAR",
+   "voice_q": "Quelle est la capitale du Sénégal ?",
+   "voice_r": "Dakar !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "Quelle est la capitale de la Nouvelle-Zélande ?",
+    "options": [
+     "Canberra",
+     "Port Moresby",
+     "Wellington",
+     "Suva"
+    ],
+    "answer": 2
+   },
+   "short": "Wellington",
+   "big": "C. WELLINGTON",
+   "voice_q": "Quelle est la capitale de la Nouvelle-Zélande ?",
+   "voice_r": "Wellington !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇷",
+    "prompt": "Quelle est la capitale de la Corée du Sud ?",
+    "options": [
+     "Séoul",
+     "Téhéran",
+     "New Delhi",
+     "Doha"
+    ],
+    "answer": 0
+   },
+   "short": "Séoul",
+   "big": "A. SÉOUL",
+   "voice_q": "Quelle est la capitale de la Corée du Sud ?",
+   "voice_r": "Séoul !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇩",
+    "prompt": "Quelle est la capitale de la RD Congo ?",
+    "options": [
+     "Pretoria",
+     "Rabat",
+     "Kinshasa",
+     "Addis-Abeba"
+    ],
+    "answer": 2
+   },
+   "short": "Kinshasa",
+   "big": "C. KINSHASA",
+   "voice_q": "Quelle est la capitale de la RD Congo ?",
+   "voice_r": "Kinshasa !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇺",
+    "prompt": "Quelle est la capitale de la Hongrie ?",
+    "options": [
+     "Paris",
+     "Amsterdam",
+     "Budapest",
+     "Skopje"
+    ],
+    "answer": 2
+   },
+   "short": "Budapest",
+   "big": "C. BUDAPEST",
+   "voice_q": "Quelle est la capitale de la Hongrie ?",
+   "voice_r": "Budapest !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇯",
+    "prompt": "Quelle est la capitale des Fidji ?",
+    "options": [
+     "Suva",
+     "Wellington",
+     "Port Moresby",
+     "Canberra"
+    ],
+    "answer": 0
+   },
+   "short": "Suva",
+   "big": "A. SUVA",
+   "voice_q": "Quelle est la capitale des Fidji ?",
+   "voice_r": "Suva !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇷",
+    "prompt": "Quelle est la capitale de la Mauritanie ?",
+    "options": [
+     "Nouakchott",
+     "Lomé",
+     "Dodoma",
+     "Accra"
+    ],
+    "answer": 0
+   },
+   "short": "Nouakchott",
+   "big": "A. NOUAKCHOTT",
+   "voice_q": "Quelle est la capitale de la Mauritanie ?",
+   "voice_r": "Nouakchott !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇪",
+    "prompt": "Quelle est la capitale du Monténégro ?",
+    "options": [
+     "Moscou",
+     "Luxembourg",
+     "Podgorica",
+     "Belgrade"
+    ],
+    "answer": 2
+   },
+   "short": "Podgorica",
+   "big": "C. PODGORICA",
+   "voice_q": "Quelle est la capitale du Monténégro ?",
+   "voice_r": "Podgorica !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

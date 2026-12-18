@@ -1,0 +1,161 @@
+{
+ "title": "VRAI OU FAUX",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "✅",
+   "❌",
+   "🗺️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nVRAI OU FAUX ?",
+ "accroche_voice": "Capitales, vrai ou faux ? Attention aux pièges !",
+ "default_qtext": "VRAI OU FAUX ?",
+ "questions": [
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇩🇿",
+    "text": "Luanda est la capitale de l'Algérie.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Luanda est la capitale de l'Algérie.",
+   "voice_r": "Faux ! C'est Alger !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇦",
+    "text": "Rabat est la capitale du Maroc.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Rabat est la capitale du Maroc.",
+   "voice_r": "Vrai ! C'est bien Rabat !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇿🇦",
+    "text": "Yaoundé est la capitale de l'Afrique du Sud.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Yaoundé est la capitale de l'Afrique du Sud.",
+   "voice_r": "Faux ! C'est Pretoria !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇷",
+    "text": "Buenos Aires est la capitale de l'Argentine.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Buenos Aires est la capitale de l'Argentine.",
+   "voice_r": "Vrai ! C'est bien Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇰🇷",
+    "text": "Hanoï est la capitale de la Corée du Sud.",
+    "answer": false
+   },
+   "short": "Faux",
+   "big": "FAUX !",
+   "voice_q": "Hanoï est la capitale de la Corée du Sud.",
+   "voice_r": "Faux ! C'est Séoul !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇭🇺",
+    "text": "Budapest est la capitale de la Hongrie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Budapest est la capitale de la Hongrie.",
+   "voice_r": "Vrai ! C'est bien Budapest !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇻🇪",
+    "text": "Caracas est la capitale du Venezuela.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Caracas est la capitale du Venezuela.",
+   "voice_r": "Vrai ! C'est bien Caracas !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇱🇾",
+    "text": "Tripoli est la capitale de la Libye.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Tripoli est la capitale de la Libye.",
+   "voice_r": "Vrai ! C'est bien Tripoli !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇲🇰",
+    "text": "Skopje est la capitale de la Macédoine du Nord.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Skopje est la capitale de la Macédoine du Nord.",
+   "voice_r": "Vrai ! C'est bien Skopje !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "truefalse",
+    "emoji": "🇦🇱",
+    "text": "Tirana est la capitale de l'Albanie.",
+    "answer": true
+   },
+   "short": "Vrai",
+   "big": "VRAI !",
+   "voice_q": "Tirana est la capitale de l'Albanie.",
+   "voice_r": "Vrai ! C'est bien Tirana !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

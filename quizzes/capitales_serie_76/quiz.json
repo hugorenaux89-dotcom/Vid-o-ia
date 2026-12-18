@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nQUI FAIT 10/10 ?",
+ "accroche_voice": "Capitales ! Qui fait dix sur dix ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇯🇵"
+   },
+   "qtext": "CAPITALE\nDU JAPON ?",
+   "short": "Tokyo",
+   "big": "TOKYO",
+   "voice_q": "Quelle est la capitale du Japon ?",
+   "voice_r": "Tokyo !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇷"
+   },
+   "qtext": "CAPITALE\nDU BRÉSIL ?",
+   "short": "Brasilia",
+   "big": "BRASILIA",
+   "voice_q": "Capitale du Brésil ?",
+   "voice_r": "Brasilia !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇷"
+   },
+   "qtext": "CAPITALE\nDE LA CROATIE ?",
+   "short": "Zagreb",
+   "big": "ZAGREB",
+   "voice_q": "Capitale de la Croatie ?",
+   "voice_r": "Zagreb !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇻🇳"
+   },
+   "qtext": "CAPITALE\nDU VIETNAM ?",
+   "short": "Hanoï",
+   "big": "HANOÏ",
+   "voice_q": "Capitale du Vietnam ?",
+   "voice_r": "Hanoï !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇷"
+   },
+   "qtext": "CAPITALE\nDE LA CORÉE DU SUD ?",
+   "short": "Séoul",
+   "big": "SÉOUL",
+   "voice_q": "Capitale de la Corée du Sud ?",
+   "voice_r": "Séoul !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇰"
+   },
+   "qtext": "CAPITALE\nDU PAKISTAN ?",
+   "short": "Islamabad",
+   "big": "ISLAMABAD",
+   "voice_q": "Capitale du Pakistan ?",
+   "voice_r": "Islamabad !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇸"
+   },
+   "qtext": "CAPITALE\nDE LA SERBIE ?",
+   "short": "Belgrade",
+   "big": "BELGRADE",
+   "voice_q": "Capitale de la Serbie ?",
+   "voice_r": "Belgrade !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇬"
+   },
+   "qtext": "CAPITALE\nDE L'OUGANDA ?",
+   "short": "Kampala",
+   "big": "KAMPALA",
+   "voice_q": "Capitale de l'Ouganda ?",
+   "voice_r": "Kampala !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇾"
+   },
+   "qtext": "CAPITALE\nDU PARAGUAY ?",
+   "short": "Asuncion",
+   "big": "ASUNCION",
+   "voice_q": "Capitale du Paraguay ?",
+   "voice_r": "Asuncion !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇰🇿"
+   },
+   "qtext": "CAPITALE\nDU KAZAKHSTAN ?",
+   "short": "Astana",
+   "big": "ASTANA",
+   "voice_q": "Capitale du Kazakhstan ?",
+   "voice_r": "Astana !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

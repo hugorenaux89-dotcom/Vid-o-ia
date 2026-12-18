@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "CALCUL MENTAL :\nTU TIENS JUSQU'AU BOUT ?",
+ "accroche_voice": "Calcul mental. Tu tiens jusqu'au bout ?",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "3 × 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "3 × 4 = 12"
+   },
+   "short": "12",
+   "big": "12",
+   "voice_q": "Trois fois quatre ?",
+   "voice_r": "Douze !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "46 − 9 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "46 − 9 = 37"
+   },
+   "short": "37",
+   "big": "37",
+   "voice_q": "Quarante-six moins neuf ?",
+   "voice_r": "Trente-sept !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "31 − 13 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "31 − 13 = 18"
+   },
+   "short": "18",
+   "big": "18",
+   "voice_q": "Trente et un moins treize ?",
+   "voice_r": "Dix-huit !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "8 + 5 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "8 + 5 × 5 = 33"
+   },
+   "short": "33",
+   "big": "33",
+   "voice_q": "Attention ! huit plus cinq fois cinq ?",
+   "voice_r": "Trente-trois !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "63 + 71 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "63 + 71 = 134"
+   },
+   "short": "134",
+   "big": "134",
+   "voice_q": "Soixante-trois plus soixante et onze ?",
+   "voice_r": "Cent trente-quatre !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "83 + 59 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "83 + 59 = 142"
+   },
+   "short": "142",
+   "big": "142",
+   "voice_q": "Quatre-vingt-trois plus cinquante-neuf ?",
+   "voice_r": "Cent quarante-deux !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "15² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "15² = 225"
+   },
+   "short": "225",
+   "big": "225",
+   "voice_q": "Quinze au carré ?",
+   "voice_r": "Deux cent vingt-cinq !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "11² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "11² = 121"
+   },
+   "short": "121",
+   "big": "121",
+   "voice_q": "Onze au carré ?",
+   "voice_r": "Cent vingt et un !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 12 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 12 = 78"
+   },
+   "short": "78",
+   "big": "78",
+   "voice_q": "La somme des nombres de un à douze ?",
+   "voice_r": "Soixante-dix-huit !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 20 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 20 = 210"
+   },
+   "short": "210",
+   "big": "210",
+   "voice_q": "Le dernier ! La somme des nombres de un à vingt ?",
+   "voice_r": "Deux cent dix !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

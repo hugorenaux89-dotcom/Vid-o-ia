@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "Quelle est la capitale de l'Allemagne ?",
+    "options": [
+     "Bucarest",
+     "Chisinau",
+     "Athènes",
+     "Berlin"
+    ],
+    "answer": 3
+   },
+   "short": "Berlin",
+   "big": "D. BERLIN",
+   "voice_q": "Quelle est la capitale de l'Allemagne ?",
+   "voice_r": "Berlin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Quelle est la capitale de la France ?",
+    "options": [
+     "Paris",
+     "Bruxelles",
+     "Bucarest",
+     "Monaco"
+    ],
+    "answer": 0
+   },
+   "short": "Paris",
+   "big": "A. PARIS",
+   "voice_q": "Quelle est la capitale de la France ?",
+   "voice_r": "Paris !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "Quelle est la capitale de l'Ukraine ?",
+    "options": [
+     "Monaco",
+     "Podgorica",
+     "Kiev",
+     "Tallinn"
+    ],
+    "answer": 2
+   },
+   "short": "Kiev",
+   "big": "C. KIEV",
+   "voice_q": "Quelle est la capitale de l'Ukraine ?",
+   "voice_r": "Kiev !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "Quelle est la capitale de la Norvège ?",
+    "options": [
+     "Oslo",
+     "Vienne",
+     "Moscou",
+     "Dublin"
+    ],
+    "answer": 0
+   },
+   "short": "Oslo",
+   "big": "A. OSLO",
+   "voice_q": "Quelle est la capitale de la Norvège ?",
+   "voice_r": "Oslo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇹",
+    "prompt": "Quelle est la capitale de l'Autriche ?",
+    "options": [
+     "Vienne",
+     "Reykjavik",
+     "La Valette",
+     "Belgrade"
+    ],
+    "answer": 0
+   },
+   "short": "Vienne",
+   "big": "A. VIENNE",
+   "voice_q": "Quelle est la capitale de l'Autriche ?",
+   "voice_r": "Vienne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇭",
+    "prompt": "Quelle est la capitale des Philippines ?",
+    "options": [
+     "Manille",
+     "Thimphou",
+     "Séoul",
+     "Phnom Penh"
+    ],
+    "answer": 0
+   },
+   "short": "Manille",
+   "big": "A. MANILLE",
+   "voice_q": "Quelle est la capitale des Philippines ?",
+   "voice_r": "Manille !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇰",
+    "prompt": "Quelle est la capitale du Pakistan ?",
+    "options": [
+     "Singapour",
+     "Islamabad",
+     "Oulan-Bator",
+     "Dacca"
+    ],
+    "answer": 1
+   },
+   "short": "Islamabad",
+   "big": "B. ISLAMABAD",
+   "voice_q": "Quelle est la capitale du Pakistan ?",
+   "voice_r": "Islamabad !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇾",
+    "prompt": "Quelle est la capitale de la Syrie ?",
+    "options": [
+     "Islamabad",
+     "Bagdad",
+     "Damas",
+     "Bangkok"
+    ],
+    "answer": 2
+   },
+   "short": "Damas",
+   "big": "C. DAMAS",
+   "voice_q": "Quelle est la capitale de la Syrie ?",
+   "voice_r": "Damas !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇬",
+    "prompt": "Quelle est la capitale de la Papouasie-Nouvelle-Guinée ?",
+    "options": [
+     "Suva",
+     "Canberra",
+     "Port Moresby",
+     "Wellington"
+    ],
+    "answer": 2
+   },
+   "short": "Port Moresby",
+   "big": "C. PORT MORESBY",
+   "voice_q": "Quelle est la capitale de la Papouasie-Nouvelle-Guinée ?",
+   "voice_r": "Port Moresby !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇬",
+    "prompt": "Quelle est la capitale de l'Ouganda ?",
+    "options": [
+     "Ouagadougou",
+     "Tripoli",
+     "Kampala",
+     "Yamoussoukro"
+    ],
+    "answer": 2
+   },
+   "short": "Kampala",
+   "big": "C. KAMPALA",
+   "voice_q": "Quelle est la capitale de l'Ouganda ?",
+   "voice_r": "Kampala !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

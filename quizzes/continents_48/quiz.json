@@ -1,0 +1,221 @@
+{
+ "title": "QUEL CONTINENT ?",
+ "logo": "🧭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧭",
+   "🌍",
+   "🌎",
+   "🌏",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "SUR QUEL CONTINENT ?\n10 PAYS !",
+ "accroche_voice": "Sur quel continent se trouvent ces dix pays ?",
+ "default_qtext": "QUEL\nCONTINENT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇹",
+    "prompt": "Sur quel continent se trouve le Portugal ?",
+    "options": [
+     "Asie",
+     "Afrique",
+     "Europe",
+     "Amérique"
+    ],
+    "answer": 2
+   },
+   "short": "Europe",
+   "big": "C. EUROPE",
+   "voice_q": "Où se trouve le Portugal ?",
+   "voice_r": "En Europe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "Sur quel continent se trouve l'Inde ?",
+    "options": [
+     "Europe",
+     "Asie",
+     "Afrique",
+     "Amérique"
+    ],
+    "answer": 1
+   },
+   "short": "Asie",
+   "big": "B. ASIE",
+   "voice_q": "Où se trouve l'Inde ?",
+   "voice_r": "En Asie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "Sur quel continent se trouve la Côte d'Ivoire ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Europe",
+     "Amérique"
+    ],
+    "answer": 0
+   },
+   "short": "Afrique",
+   "big": "A. AFRIQUE",
+   "voice_q": "Où se trouve la Côte d'Ivoire ?",
+   "voice_r": "En Afrique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇭",
+    "prompt": "Sur quel continent se trouve la Thaïlande ?",
+    "options": [
+     "Asie",
+     "Amérique",
+     "Océanie",
+     "Europe"
+    ],
+    "answer": 0
+   },
+   "short": "Asie",
+   "big": "A. ASIE",
+   "voice_q": "Où se trouve la Thaïlande ?",
+   "voice_r": "En Asie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "Sur quel continent se trouve la Jamaïque ?",
+    "options": [
+     "Afrique",
+     "Europe",
+     "Océanie",
+     "Amérique"
+    ],
+    "answer": 3
+   },
+   "short": "Amérique",
+   "big": "D. AMÉRIQUE",
+   "voice_q": "Où se trouve la Jamaïque ?",
+   "voice_r": "En Amérique !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇷",
+    "prompt": "Sur quel continent se trouve l'Iran ?",
+    "options": [
+     "Océanie",
+     "Afrique",
+     "Europe",
+     "Asie"
+    ],
+    "answer": 3
+   },
+   "short": "Asie",
+   "big": "D. ASIE",
+   "voice_q": "Où se trouve l'Iran ?",
+   "voice_r": "En Asie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇱",
+    "prompt": "Sur quel continent se trouve Israël ?",
+    "options": [
+     "Europe",
+     "Amérique",
+     "Océanie",
+     "Asie"
+    ],
+    "answer": 3
+   },
+   "short": "Asie",
+   "big": "D. ASIE",
+   "voice_q": "Où se trouve Israël ?",
+   "voice_r": "En Asie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇩",
+    "prompt": "Sur quel continent se trouve la Moldavie ?",
+    "options": [
+     "Europe",
+     "Afrique",
+     "Océanie",
+     "Amérique"
+    ],
+    "answer": 0
+   },
+   "short": "Europe",
+   "big": "A. EUROPE",
+   "voice_q": "Où se trouve la Moldavie ?",
+   "voice_r": "En Europe !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇫",
+    "prompt": "Sur quel continent se trouve l'Afghanistan ?",
+    "options": [
+     "Océanie",
+     "Asie",
+     "Amérique",
+     "Europe"
+    ],
+    "answer": 1
+   },
+   "short": "Asie",
+   "big": "B. ASIE",
+   "voice_q": "Où se trouve l'Afghanistan ?",
+   "voice_r": "En Asie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇳",
+    "prompt": "Sur quel continent se trouve la Mongolie ?",
+    "options": [
+     "Océanie",
+     "Asie",
+     "Amérique",
+     "Afrique"
+    ],
+    "answer": 1
+   },
+   "short": "Asie",
+   "big": "B. ASIE",
+   "voice_q": "Où se trouve la Mongolie ?",
+   "voice_r": "En Asie !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

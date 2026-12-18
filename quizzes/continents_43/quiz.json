@@ -1,0 +1,221 @@
+{
+ "title": "QUEL CONTINENT ?",
+ "logo": "🧭",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧭",
+   "🌍",
+   "🌎",
+   "🌏",
+   "🗺️"
+  ]
+ },
+ "accroche_screen": "SUR QUEL CONTINENT ?\n10 PAYS !",
+ "accroche_voice": "Sur quel continent se trouvent ces dix pays ?",
+ "default_qtext": "QUEL\nCONTINENT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "Sur quel continent se trouve la Belgique ?",
+    "options": [
+     "Europe",
+     "Asie",
+     "Océanie",
+     "Amérique"
+    ],
+    "answer": 0
+   },
+   "short": "Europe",
+   "big": "A. EUROPE",
+   "voice_q": "Où se trouve la Belgique ?",
+   "voice_r": "En Europe !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇺",
+    "prompt": "Sur quel continent se trouve l'Australie ?",
+    "options": [
+     "Océanie",
+     "Europe",
+     "Amérique",
+     "Afrique"
+    ],
+    "answer": 0
+   },
+   "short": "Océanie",
+   "big": "A. OCÉANIE",
+   "voice_q": "Où se trouve l'Australie ?",
+   "voice_r": "En Océanie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "Sur quel continent se trouve l'Argentine ?",
+    "options": [
+     "Europe",
+     "Asie",
+     "Amérique",
+     "Afrique"
+    ],
+    "answer": 2
+   },
+   "short": "Amérique",
+   "big": "C. AMÉRIQUE",
+   "voice_q": "Où se trouve l'Argentine ?",
+   "voice_r": "En Amérique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "Sur quel continent se trouve la Pologne ?",
+    "options": [
+     "Amérique",
+     "Europe",
+     "Océanie",
+     "Afrique"
+    ],
+    "answer": 1
+   },
+   "short": "Europe",
+   "big": "B. EUROPE",
+   "voice_q": "Où se trouve la Pologne ?",
+   "voice_r": "En Europe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇳",
+    "prompt": "Sur quel continent se trouve la Tunisie ?",
+    "options": [
+     "Océanie",
+     "Amérique",
+     "Europe",
+     "Afrique"
+    ],
+    "answer": 3
+   },
+   "short": "Afrique",
+   "big": "D. AFRIQUE",
+   "voice_q": "Où se trouve la Tunisie ?",
+   "voice_r": "En Afrique !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇺",
+    "prompt": "Sur quel continent se trouve le Luxembourg ?",
+    "options": [
+     "Asie",
+     "Afrique",
+     "Europe",
+     "Océanie"
+    ],
+    "answer": 2
+   },
+   "short": "Europe",
+   "big": "C. EUROPE",
+   "voice_q": "Où se trouve le Luxembourg ?",
+   "voice_r": "En Europe !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇵",
+    "prompt": "Sur quel continent se trouve le Népal ?",
+    "options": [
+     "Océanie",
+     "Afrique",
+     "Asie",
+     "Amérique"
+    ],
+    "answer": 2
+   },
+   "short": "Asie",
+   "big": "C. ASIE",
+   "voice_q": "Où se trouve le Népal ?",
+   "voice_r": "En Asie !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇹",
+    "prompt": "Sur quel continent se trouve la Lituanie ?",
+    "options": [
+     "Afrique",
+     "Europe",
+     "Océanie",
+     "Asie"
+    ],
+    "answer": 1
+   },
+   "short": "Europe",
+   "big": "B. EUROPE",
+   "voice_q": "Où se trouve la Lituanie ?",
+   "voice_r": "En Europe !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇰",
+    "prompt": "Sur quel continent se trouve la Slovaquie ?",
+    "options": [
+     "Océanie",
+     "Amérique",
+     "Asie",
+     "Europe"
+    ],
+    "answer": 3
+   },
+   "short": "Europe",
+   "big": "D. EUROPE",
+   "voice_q": "Où se trouve la Slovaquie ?",
+   "voice_r": "En Europe !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇾",
+    "prompt": "Sur quel continent se trouve la Libye ?",
+    "options": [
+     "Asie",
+     "Afrique",
+     "Amérique",
+     "Europe"
+    ],
+    "answer": 1
+   },
+   "short": "Afrique",
+   "big": "B. AFRIQUE",
+   "voice_q": "Où se trouve la Libye ?",
+   "voice_r": "En Afrique !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

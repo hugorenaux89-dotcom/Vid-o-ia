@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "10 CAPITALES :\nZÉRO FAUTE ?",
+ "accroche_voice": "Dix capitales. Zéro faute ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇳"
+   },
+   "qtext": "CAPITALE\nDE L'INDE ?",
+   "short": "New Delhi",
+   "big": "NEW DELHI",
+   "voice_q": "Quelle est la capitale de l'Inde ?",
+   "voice_r": "New Delhi !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇬"
+   },
+   "qtext": "CAPITALE\nDE L'ÉGYPTE ?",
+   "short": "Le Caire",
+   "big": "LE CAIRE",
+   "voice_q": "Capitale de l'Égypte ?",
+   "voice_r": "Le Caire !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇷"
+   },
+   "qtext": "CAPITALE\nDE LA TURQUIE ?",
+   "short": "Ankara",
+   "big": "ANKARA",
+   "voice_q": "Capitale de la Turquie ?",
+   "voice_r": "Ankara !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇮"
+   },
+   "qtext": "CAPITALE\nDE LA CÔTE D'IVOIRE ?",
+   "short": "Yamoussoukro",
+   "big": "YAMOUSSOUKRO",
+   "voice_q": "Capitale de la Côte d'Ivoire ?",
+   "voice_r": "Yamoussoukro !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇭"
+   },
+   "qtext": "CAPITALE\nDE LA SUISSE ?",
+   "short": "Berne",
+   "big": "BERNE",
+   "voice_q": "Capitale de la Suisse ?",
+   "voice_r": "Berne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇻🇪"
+   },
+   "qtext": "CAPITALE\nDU VENEZUELA ?",
+   "short": "Caracas",
+   "big": "CARACAS",
+   "voice_q": "Capitale du Venezuela ?",
+   "voice_r": "Caracas !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇪🇹"
+   },
+   "qtext": "CAPITALE\nDE L'ÉTHIOPIE ?",
+   "short": "Addis-Abeba",
+   "big": "ADDIS-ABEBA",
+   "voice_q": "Capitale de l'Éthiopie ?",
+   "voice_r": "Addis-Abeba !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇷"
+   },
+   "qtext": "CAPITALE\nDU COSTA RICA ?",
+   "short": "San José",
+   "big": "SAN JOSÉ",
+   "voice_q": "Capitale du Costa Rica ?",
+   "voice_r": "San José !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇳"
+   },
+   "qtext": "CAPITALE\nDE LA MONGOLIE ?",
+   "short": "Oulan-Bator",
+   "big": "OULAN-BATOR",
+   "voice_q": "Capitale de la Mongolie ?",
+   "voice_r": "Oulan-Bator !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇺"
+   },
+   "qtext": "CAPITALE\nDE MAURICE ?",
+   "short": "Port-Louis",
+   "big": "PORT-LOUIS",
+   "voice_q": "Capitale de Maurice ?",
+   "voice_r": "Port-Louis !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇮🇪",
+   "🇵🇬",
+   "🇪🇹",
+   "🇫🇷",
+   "🇮🇷"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Malte",
+     "Italie",
+     "Russie",
+     "Monaco"
+    ],
+    "answer": 1
+   },
+   "short": "Italie",
+   "big": "B. ITALIE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "L'Italie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Bangladesh",
+     "Syrie",
+     "Inde",
+     "Cambodge"
+    ],
+    "answer": 2
+   },
+   "short": "Inde",
+   "big": "C. INDE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Inde !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Fidji",
+     "Papouasie-Nouvelle-Guinée",
+     "Australie",
+     "Nouvelle-Zélande"
+    ],
+    "answer": 3
+   },
+   "short": "Nouvelle-Zélan",
+   "big": "D. NOUVELLE-ZÉLANDE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Nouvelle-Zélande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Croatie",
+     "Macédoine du Nord",
+     "Ukraine",
+     "Estonie"
+    ],
+    "answer": 2
+   },
+   "short": "Ukraine",
+   "big": "C. UKRAINE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "L'Ukraine !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Finlande",
+     "Islande",
+     "Pologne",
+     "Grèce"
+    ],
+    "answer": 2
+   },
+   "short": "Pologne",
+   "big": "C. POLOGNE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Pologne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Mauritanie",
+     "Mali",
+     "Soudan",
+     "Ghana"
+    ],
+    "answer": 1
+   },
+   "short": "Mali",
+   "big": "B. MALI",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Mali !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇩",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Togo",
+     "Égypte",
+     "RD Congo",
+     "Libye"
+    ],
+    "answer": 2
+   },
+   "short": "RD Congo",
+   "big": "C. RD CONGO",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La RD Congo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Équateur",
+     "Paraguay",
+     "République dominicaine",
+     "Cuba"
+    ],
+    "answer": 2
+   },
+   "short": "République",
+   "big": "C. RÉPUBLIQUE DOMINICAINE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La République dominicaine !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Malte",
+     "Russie",
+     "Estonie",
+     "France"
+    ],
+    "answer": 2
+   },
+   "short": "Estonie",
+   "big": "C. ESTONIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Estonie !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇯",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Sénégal",
+     "Côte d'Ivoire",
+     "Tunisie",
+     "Bénin"
+    ],
+    "answer": 3
+   },
+   "short": "Bénin",
+   "big": "D. BÉNIN",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Bénin !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

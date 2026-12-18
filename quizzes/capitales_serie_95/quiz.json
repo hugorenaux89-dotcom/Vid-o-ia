@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "TROUVE LA CAPITALE\nDE CES 10 PAYS !",
+ "accroche_voice": "Trouve la capitale de ces dix pays !",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇷"
+   },
+   "qtext": "CAPITALE\nDE LA GRÈCE ?",
+   "short": "Athènes",
+   "big": "ATHÈNES",
+   "voice_q": "Quelle est la capitale de la Grèce ?",
+   "voice_r": "Athènes !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇺"
+   },
+   "qtext": "CAPITALE\nDE L'AUSTRALIE ?",
+   "short": "Canberra",
+   "big": "CANBERRA",
+   "voice_q": "Capitale de l'Australie ?",
+   "voice_r": "Canberra !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇱"
+   },
+   "qtext": "CAPITALE\nDE LA POLOGNE ?",
+   "short": "Varsovie",
+   "big": "VARSOVIE",
+   "voice_q": "Capitale de la Pologne ?",
+   "voice_r": "Varsovie !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇳"
+   },
+   "qtext": "CAPITALE\nDU SÉNÉGAL ?",
+   "short": "Dakar",
+   "big": "DAKAR",
+   "voice_q": "Capitale du Sénégal ?",
+   "voice_r": "Dakar !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇳"
+   },
+   "qtext": "CAPITALE\nDE LA TUNISIE ?",
+   "short": "Tunis",
+   "big": "TUNIS",
+   "voice_q": "Capitale de la Tunisie ?",
+   "voice_r": "Tunis !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇶🇦"
+   },
+   "qtext": "CAPITALE\nDU QATAR ?",
+   "short": "Doha",
+   "big": "DOHA",
+   "voice_q": "Capitale du Qatar ?",
+   "voice_r": "Doha !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇵🇰"
+   },
+   "qtext": "CAPITALE\nDU PAKISTAN ?",
+   "short": "Islamabad",
+   "big": "ISLAMABAD",
+   "voice_q": "Capitale du Pakistan ?",
+   "voice_r": "Islamabad !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇿"
+   },
+   "qtext": "CAPITALE\nDE L'OUZBÉKISTAN ?",
+   "short": "Tachkent",
+   "big": "TACHKENT",
+   "voice_q": "Capitale de l'Ouzbékistan ?",
+   "voice_r": "Tachkent !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇲🇳"
+   },
+   "qtext": "CAPITALE\nDE LA MONGOLIE ?",
+   "short": "Oulan-Bator",
+   "big": "OULAN-BATOR",
+   "voice_q": "Capitale de la Mongolie ?",
+   "voice_r": "Oulan-Bator !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇴"
+   },
+   "qtext": "CAPITALE\nDE L'ANGOLA ?",
+   "short": "Luanda",
+   "big": "LUANDA",
+   "voice_q": "Capitale de l'Angola ?",
+   "voice_r": "Luanda !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

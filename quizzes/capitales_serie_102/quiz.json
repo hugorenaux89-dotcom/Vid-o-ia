@@ -1,0 +1,151 @@
+{
+ "title": "CAPITALES",
+ "logo": "🏛️",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🏛️",
+   "🗺️",
+   "📍",
+   "🌍",
+   "✈️"
+  ]
+ },
+ "accroche_screen": "10 CAPITALES :\nZÉRO FAUTE ?",
+ "accroche_voice": "Dix capitales. Zéro faute ?",
+ "default_qtext": "QUELLE EST\nSA CAPITALE ?",
+ "questions": [
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇨🇳"
+   },
+   "qtext": "CAPITALE\nDE LA CHINE ?",
+   "short": "Pékin",
+   "big": "PÉKIN",
+   "voice_q": "Quelle est la capitale de la Chine ?",
+   "voice_r": "Pékin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇷🇺"
+   },
+   "qtext": "CAPITALE\nDE LA RUSSIE ?",
+   "short": "Moscou",
+   "big": "MOSCOU",
+   "voice_q": "Capitale de la Russie ?",
+   "voice_r": "Moscou !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇸🇳"
+   },
+   "qtext": "CAPITALE\nDU SÉNÉGAL ?",
+   "short": "Dakar",
+   "big": "DAKAR",
+   "voice_q": "Capitale du Sénégal ?",
+   "voice_r": "Dakar !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇦🇷"
+   },
+   "qtext": "CAPITALE\nDE L'ARGENTINE ?",
+   "short": "Buenos Aires",
+   "big": "BUENOS AIRES",
+   "voice_q": "Capitale de l'Argentine ?",
+   "voice_r": "Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇹🇭"
+   },
+   "qtext": "CAPITALE\nDE LA THAÏLANDE ?",
+   "short": "Bangkok",
+   "big": "BANGKOK",
+   "voice_q": "Capitale de la Thaïlande ?",
+   "voice_r": "Bangkok !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇭🇺"
+   },
+   "qtext": "CAPITALE\nDE LA HONGRIE ?",
+   "short": "Budapest",
+   "big": "BUDAPEST",
+   "voice_q": "Capitale de la Hongrie ?",
+   "voice_r": "Budapest !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇮🇷"
+   },
+   "qtext": "CAPITALE\nDE L'IRAN ?",
+   "short": "Téhéran",
+   "big": "TÉHÉRAN",
+   "voice_q": "Capitale de l'Iran ?",
+   "voice_r": "Téhéran !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇺🇾"
+   },
+   "qtext": "CAPITALE\nDE L'URUGUAY ?",
+   "short": "Montevideo",
+   "big": "MONTEVIDEO",
+   "voice_q": "Capitale de l'Uruguay ?",
+   "voice_r": "Montevideo !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇧🇦"
+   },
+   "qtext": "CAPITALE\nDE LA BOSNIE-HERZÉGOVINE ?",
+   "short": "Sarajevo",
+   "big": "SARAJEVO",
+   "voice_q": "Capitale de la Bosnie-Herzégovine ?",
+   "voice_r": "Sarajevo !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "emoji",
+    "text": "🇬🇹"
+   },
+   "qtext": "CAPITALE\nDU GUATEMALA ?",
+   "short": "Guatemala",
+   "big": "GUATEMALA",
+   "voice_q": "Capitale du Guatemala ?",
+   "voice_r": "Guatemala !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "Quelle est la capitale de l'Allemagne ?",
+    "options": [
+     "Moscou",
+     "Berlin",
+     "Vilnius",
+     "Dublin"
+    ],
+    "answer": 1
+   },
+   "short": "Berlin",
+   "big": "B. BERLIN",
+   "voice_q": "Quelle est la capitale de l'Allemagne ?",
+   "voice_r": "Berlin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇵",
+    "prompt": "Quelle est la capitale du Japon ?",
+    "options": [
+     "Jakarta",
+     "Beyrouth",
+     "Tokyo",
+     "Astana"
+    ],
+    "answer": 2
+   },
+   "short": "Tokyo",
+   "big": "C. TOKYO",
+   "voice_q": "Quelle est la capitale du Japon ?",
+   "voice_r": "Tokyo !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "Quelle est la capitale de l'Ukraine ?",
+    "options": [
+     "Ljubljana",
+     "Copenhague",
+     "Kiev",
+     "Minsk"
+    ],
+    "answer": 2
+   },
+   "short": "Kiev",
+   "big": "C. KIEV",
+   "voice_q": "Quelle est la capitale de l'Ukraine ?",
+   "voice_r": "Kiev !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "Quelle est la capitale de l'Argentine ?",
+    "options": [
+     "Saint-Domingue",
+     "Mexico",
+     "Ottawa",
+     "Buenos Aires"
+    ],
+    "answer": 3
+   },
+   "short": "Buenos Aires",
+   "big": "D. BUENOS AIRES",
+   "voice_q": "Quelle est la capitale de l'Argentine ?",
+   "voice_r": "Buenos Aires !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "Quelle est la capitale de la Pologne ?",
+    "options": [
+     "Chisinau",
+     "Varsovie",
+     "La Valette",
+     "Nicosie"
+    ],
+    "answer": 1
+   },
+   "short": "Varsovie",
+   "big": "B. VARSOVIE",
+   "voice_q": "Quelle est la capitale de la Pologne ?",
+   "voice_r": "Varsovie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇶🇦",
+    "prompt": "Quelle est la capitale du Qatar ?",
+    "options": [
+     "Beyrouth",
+     "Riyad",
+     "Islamabad",
+     "Doha"
+    ],
+    "answer": 3
+   },
+   "short": "Doha",
+   "big": "D. DOHA",
+   "voice_q": "Quelle est la capitale du Qatar ?",
+   "voice_r": "Doha !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇿",
+    "prompt": "Quelle est la capitale de la Tchéquie ?",
+    "options": [
+     "Londres",
+     "Monaco",
+     "Bucarest",
+     "Prague"
+    ],
+    "answer": 3
+   },
+   "short": "Prague",
+   "big": "D. PRAGUE",
+   "voice_q": "Quelle est la capitale de la Tchéquie ?",
+   "voice_r": "Prague !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇿",
+    "prompt": "Quelle est la capitale de l'Ouzbékistan ?",
+    "options": [
+     "Vientiane",
+     "Tachkent",
+     "Riyad",
+     "Astana"
+    ],
+    "answer": 1
+   },
+   "short": "Tachkent",
+   "big": "B. TACHKENT",
+   "voice_q": "Quelle est la capitale de l'Ouzbékistan ?",
+   "voice_r": "Tachkent !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇺",
+    "prompt": "Quelle est la capitale de Maurice ?",
+    "options": [
+     "Port-Louis",
+     "Rabat",
+     "Accra",
+     "Kigali"
+    ],
+    "answer": 0
+   },
+   "short": "Port-Louis",
+   "big": "A. PORT-LOUIS",
+   "voice_q": "Quelle est la capitale de Maurice ?",
+   "voice_r": "Port-Louis !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇯",
+    "prompt": "Quelle est la capitale des Fidji ?",
+    "options": [
+     "Suva",
+     "Wellington",
+     "Port Moresby",
+     "Canberra"
+    ],
+    "answer": 0
+   },
+   "short": "Suva",
+   "big": "A. SUVA",
+   "voice_q": "Quelle est la capitale des Fidji ?",
+   "voice_r": "Suva !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "Quelle est la capitale de la Chine ?",
+    "options": [
+     "Pékin",
+     "Riyad",
+     "Katmandou",
+     "Amman"
+    ],
+    "answer": 0
+   },
+   "short": "Pékin",
+   "big": "A. PÉKIN",
+   "voice_q": "Quelle est la capitale de la Chine ?",
+   "voice_r": "Pékin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇷",
+    "prompt": "Quelle est la capitale de la France ?",
+    "options": [
+     "Madrid",
+     "Sofia",
+     "Paris",
+     "Vilnius"
+    ],
+    "answer": 2
+   },
+   "short": "Paris",
+   "big": "C. PARIS",
+   "voice_q": "Quelle est la capitale de la France ?",
+   "voice_r": "Paris !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇳",
+    "prompt": "Quelle est la capitale de la Tunisie ?",
+    "options": [
+     "Kigali",
+     "Niamey",
+     "Bamako",
+     "Tunis"
+    ],
+    "answer": 3
+   },
+   "short": "Tunis",
+   "big": "D. TUNIS",
+   "voice_q": "Quelle est la capitale de la Tunisie ?",
+   "voice_r": "Tunis !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇰",
+    "prompt": "Quelle est la capitale du Danemark ?",
+    "options": [
+     "Copenhague",
+     "Paris",
+     "Madrid",
+     "Kiev"
+    ],
+    "answer": 0
+   },
+   "short": "Copenhague",
+   "big": "A. COPENHAGUE",
+   "voice_q": "Quelle est la capitale du Danemark ?",
+   "voice_r": "Copenhague !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇫🇮",
+    "prompt": "Quelle est la capitale de la Finlande ?",
+    "options": [
+     "Paris",
+     "Helsinki",
+     "Berlin",
+     "Prague"
+    ],
+    "answer": 1
+   },
+   "short": "Helsinki",
+   "big": "B. HELSINKI",
+   "voice_q": "Quelle est la capitale de la Finlande ?",
+   "voice_r": "Helsinki !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇵",
+    "prompt": "Quelle est la capitale du Népal ?",
+    "options": [
+     "Katmandou",
+     "Islamabad",
+     "Pékin",
+     "Astana"
+    ],
+    "answer": 0
+   },
+   "short": "Katmandou",
+   "big": "A. KATMANDOU",
+   "voice_q": "Quelle est la capitale du Népal ?",
+   "voice_r": "Katmandou !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇹",
+    "prompt": "Quelle est la capitale de l'Éthiopie ?",
+    "options": [
+     "Nairobi",
+     "Yamoussoukro",
+     "Addis-Abeba",
+     "Alger"
+    ],
+    "answer": 2
+   },
+   "short": "Addis-Abeba",
+   "big": "C. ADDIS-ABEBA",
+   "voice_q": "Quelle est la capitale de l'Éthiopie ?",
+   "voice_r": "Addis-Abeba !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇹",
+    "prompt": "Quelle est la capitale de Malte ?",
+    "options": [
+     "Bucarest",
+     "Podgorica",
+     "La Valette",
+     "Madrid"
+    ],
+    "answer": 2
+   },
+   "short": "La Valette",
+   "big": "C. LA VALETTE",
+   "voice_q": "Quelle est la capitale de Malte ?",
+   "voice_r": "La Valette !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇪",
+    "prompt": "Quelle est la capitale du Niger ?",
+    "options": [
+     "Lomé",
+     "Dodoma",
+     "Libreville",
+     "Niamey"
+    ],
+    "answer": 3
+   },
+   "short": "Niamey",
+   "big": "D. NIAMEY",
+   "voice_q": "Quelle est la capitale du Niger ?",
+   "voice_r": "Niamey !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇮",
+    "prompt": "Quelle est la capitale de la Slovénie ?",
+    "options": [
+     "Budapest",
+     "Berne",
+     "Kiev",
+     "Ljubljana"
+    ],
+    "answer": 3
+   },
+   "short": "Ljubljana",
+   "big": "D. LJUBLJANA",
+   "voice_q": "Quelle est la capitale de la Slovénie ?",
+   "voice_r": "Ljubljana !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

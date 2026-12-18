@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇺",
+    "prompt": "Quelle est la capitale de l'Australie ?",
+    "options": [
+     "Port Moresby",
+     "Suva",
+     "Wellington",
+     "Canberra"
+    ],
+    "answer": 3
+   },
+   "short": "Canberra",
+   "big": "D. CANBERRA",
+   "voice_q": "Quelle est la capitale de l'Australie ?",
+   "voice_r": "Canberra !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇹",
+    "prompt": "Quelle est la capitale de l'Italie ?",
+    "options": [
+     "Luxembourg",
+     "Berlin",
+     "Stockholm",
+     "Rome"
+    ],
+    "answer": 3
+   },
+   "short": "Rome",
+   "big": "D. ROME",
+   "voice_q": "Quelle est la capitale de l'Italie ?",
+   "voice_r": "Rome !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇮",
+    "prompt": "Quelle est la capitale de la Côte d'Ivoire ?",
+    "options": [
+     "Bamako",
+     "Yaoundé",
+     "Tunis",
+     "Yamoussoukro"
+    ],
+    "answer": 3
+   },
+   "short": "Yamoussoukro",
+   "big": "D. YAMOUSSOUKRO",
+   "voice_q": "Quelle est la capitale de la Côte d'Ivoire ?",
+   "voice_r": "Yamoussoukro !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇹",
+    "prompt": "Quelle est la capitale de l'Autriche ?",
+    "options": [
+     "Skopje",
+     "Stockholm",
+     "Minsk",
+     "Vienne"
+    ],
+    "answer": 3
+   },
+   "short": "Vienne",
+   "big": "D. VIENNE",
+   "voice_q": "Quelle est la capitale de l'Autriche ?",
+   "voice_r": "Vienne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇷",
+    "prompt": "Quelle est la capitale de la Corée du Sud ?",
+    "options": [
+     "Jakarta",
+     "Hanoï",
+     "Amman",
+     "Séoul"
+    ],
+    "answer": 3
+   },
+   "short": "Séoul",
+   "big": "D. SÉOUL",
+   "voice_q": "Quelle est la capitale de la Corée du Sud ?",
+   "voice_r": "Séoul !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇬",
+    "prompt": "Quelle est la capitale de Madagascar ?",
+    "options": [
+     "Abuja",
+     "Antananarivo",
+     "Niamey",
+     "Port-Louis"
+    ],
+    "answer": 1
+   },
+   "short": "Antananarivo",
+   "big": "B. ANTANANARIVO",
+   "voice_q": "Quelle est la capitale de Madagascar ?",
+   "voice_r": "Antananarivo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇩",
+    "prompt": "Quelle est la capitale de la RD Congo ?",
+    "options": [
+     "Nouakchott",
+     "N'Djaména",
+     "Yamoussoukro",
+     "Kinshasa"
+    ],
+    "answer": 3
+   },
+   "short": "Kinshasa",
+   "big": "D. KINSHASA",
+   "voice_q": "Quelle est la capitale de la RD Congo ?",
+   "voice_r": "Kinshasa !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇿",
+    "prompt": "Quelle est la capitale du Kazakhstan ?",
+    "options": [
+     "Damas",
+     "Astana",
+     "Singapour",
+     "Dacca"
+    ],
+    "answer": 1
+   },
+   "short": "Astana",
+   "big": "B. ASTANA",
+   "voice_q": "Quelle est la capitale du Kazakhstan ?",
+   "voice_r": "Astana !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇰",
+    "prompt": "Quelle est la capitale de la Slovaquie ?",
+    "options": [
+     "Belgrade",
+     "Skopje",
+     "Bratislava",
+     "Dublin"
+    ],
+    "answer": 2
+   },
+   "short": "Bratislava",
+   "big": "C. BRATISLAVA",
+   "voice_q": "Quelle est la capitale de la Slovaquie ?",
+   "voice_r": "Bratislava !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇭",
+    "prompt": "Quelle est la capitale du Cambodge ?",
+    "options": [
+     "Phnom Penh",
+     "Beyrouth",
+     "Islamabad",
+     "Bagdad"
+    ],
+    "answer": 0
+   },
+   "short": "Phnom Penh",
+   "big": "A. PHNOM PENH",
+   "voice_q": "Quelle est la capitale du Cambodge ?",
+   "voice_r": "Phnom Penh !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

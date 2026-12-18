@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇳",
+    "prompt": "Quelle est la capitale de la Chine ?",
+    "options": [
+     "Astana",
+     "Tokyo",
+     "Pékin",
+     "Ankara"
+    ],
+    "answer": 2
+   },
+   "short": "Pékin",
+   "big": "C. PÉKIN",
+   "voice_q": "Quelle est la capitale de la Chine ?",
+   "voice_r": "Pékin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "Quelle est la capitale du Canada ?",
+    "options": [
+     "Guatemala",
+     "Ottawa",
+     "Port-au-Prince",
+     "Sucre"
+    ],
+    "answer": 1
+   },
+   "short": "Ottawa",
+   "big": "B. OTTAWA",
+   "voice_q": "Quelle est la capitale du Canada ?",
+   "voice_r": "Ottawa !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇪",
+    "prompt": "Quelle est la capitale de l'Irlande ?",
+    "options": [
+     "Luxembourg",
+     "Skopje",
+     "Tallinn",
+     "Dublin"
+    ],
+    "answer": 3
+   },
+   "short": "Dublin",
+   "big": "D. DUBLIN",
+   "voice_q": "Quelle est la capitale de l'Irlande ?",
+   "voice_r": "Dublin !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "Quelle est la capitale de la Norvège ?",
+    "options": [
+     "Tirana",
+     "Oslo",
+     "Luxembourg",
+     "Stockholm"
+    ],
+    "answer": 1
+   },
+   "short": "Oslo",
+   "big": "B. OSLO",
+   "voice_q": "Quelle est la capitale de la Norvège ?",
+   "voice_r": "Oslo !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇦",
+    "prompt": "Quelle est la capitale de l'Ukraine ?",
+    "options": [
+     "Nicosie",
+     "Kiev",
+     "Copenhague",
+     "Londres"
+    ],
+    "answer": 1
+   },
+   "short": "Kiev",
+   "big": "B. KIEV",
+   "voice_q": "Quelle est la capitale de l'Ukraine ?",
+   "voice_r": "Kiev !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇭",
+    "prompt": "Quelle est la capitale des Philippines ?",
+    "options": [
+     "Manille",
+     "Ankara",
+     "Téhéran",
+     "Pékin"
+    ],
+    "answer": 0
+   },
+   "short": "Manille",
+   "big": "A. MANILLE",
+   "voice_q": "Quelle est la capitale des Philippines ?",
+   "voice_r": "Manille !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇪",
+    "prompt": "Quelle est la capitale du Kenya ?",
+    "options": [
+     "Tripoli",
+     "Niamey",
+     "Nairobi",
+     "Tunis"
+    ],
+    "answer": 2
+   },
+   "short": "Nairobi",
+   "big": "C. NAIROBI",
+   "voice_q": "Quelle est la capitale du Kenya ?",
+   "voice_r": "Nairobi !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇪",
+    "prompt": "Quelle est la capitale du Niger ?",
+    "options": [
+     "Niamey",
+     "Dakar",
+     "Le Caire",
+     "Yamoussoukro"
+    ],
+    "answer": 0
+   },
+   "short": "Niamey",
+   "big": "A. NIAMEY",
+   "voice_q": "Quelle est la capitale du Niger ?",
+   "voice_r": "Niamey !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇩",
+    "prompt": "Quelle est la capitale du Bangladesh ?",
+    "options": [
+     "Vientiane",
+     "Dacca",
+     "Séoul",
+     "Damas"
+    ],
+    "answer": 1
+   },
+   "short": "Dacca",
+   "big": "B. DACCA",
+   "voice_q": "Quelle est la capitale du Bangladesh ?",
+   "voice_r": "Dacca !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇷",
+    "prompt": "Quelle est la capitale de la Mauritanie ?",
+    "options": [
+     "Luanda",
+     "Le Caire",
+     "Abuja",
+     "Nouakchott"
+    ],
+    "answer": 3
+   },
+   "short": "Nouakchott",
+   "big": "D. NOUAKCHOTT",
+   "voice_q": "Quelle est la capitale de la Mauritanie ?",
+   "voice_r": "Nouakchott !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

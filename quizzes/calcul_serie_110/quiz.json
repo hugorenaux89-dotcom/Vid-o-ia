@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "TON CERVEAU\nEST-IL RAPIDE ?",
+ "accroche_voice": "Ton cerveau est-il rapide ? Dix calculs !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "17 + 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "17 + 4 = 21"
+   },
+   "short": "21",
+   "big": "21",
+   "voice_q": "Dix-sept plus quatre ?",
+   "voice_r": "Vingt et un !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "31 − 16 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "31 − 16 = 15"
+   },
+   "short": "15",
+   "big": "15",
+   "voice_q": "Trente et un moins seize ?",
+   "voice_r": "Quinze !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "3 × 3 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "3 × 3 = 9"
+   },
+   "short": "9",
+   "big": "9",
+   "voice_q": "Trois fois trois ?",
+   "voice_r": "Neuf !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "28 + 70 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "28 + 70 = 98"
+   },
+   "short": "98",
+   "big": "98",
+   "voice_q": "Vingt-huit plus soixante-dix ?",
+   "voice_r": "Quatre-vingt-dix-huit !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "12 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "12 × 5 = 60"
+   },
+   "short": "60",
+   "big": "60",
+   "voice_q": "Douze fois cinq ?",
+   "voice_r": "Soixante !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "7 + 5 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "7 + 5 × 5 = 32"
+   },
+   "short": "32",
+   "big": "32",
+   "voice_q": "Attention ! sept plus cinq fois cinq ?",
+   "voice_r": "Trente-deux !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "13² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "13² = 169"
+   },
+   "short": "169",
+   "big": "169",
+   "voice_q": "Treize au carré ?",
+   "voice_r": "Cent soixante-neuf !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "25 % de 400 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "25 % de 400 = 100"
+   },
+   "short": "100",
+   "big": "100",
+   "voice_q": "Vingt-cinq pour cent de quatre cents ?",
+   "voice_r": "Cent !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "32 × 13 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "32 × 13 = 416"
+   },
+   "short": "416",
+   "big": "416",
+   "voice_q": "Trente-deux fois treize ?",
+   "voice_r": "Quatre cent seize !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "1 + 2 + … + 15 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "1 + 2 + … + 15 = 120"
+   },
+   "short": "120",
+   "big": "120",
+   "voice_q": "Le dernier ! La somme des nombres de un à quinze ?",
+   "voice_r": "Cent vingt !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

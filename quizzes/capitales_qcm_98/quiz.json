@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇵",
+    "prompt": "Quelle est la capitale du Japon ?",
+    "options": [
+     "Tokyo",
+     "New Delhi",
+     "Jakarta",
+     "Oulan-Bator"
+    ],
+    "answer": 0
+   },
+   "short": "Tokyo",
+   "big": "A. TOKYO",
+   "voice_q": "Quelle est la capitale du Japon ?",
+   "voice_r": "Tokyo !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇦",
+    "prompt": "Quelle est la capitale du Maroc ?",
+    "options": [
+     "Rabat",
+     "Kampala",
+     "Lomé",
+     "Yaoundé"
+    ],
+    "answer": 0
+   },
+   "short": "Rabat",
+   "big": "A. RABAT",
+   "voice_q": "Quelle est la capitale du Maroc ?",
+   "voice_r": "Rabat !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇲",
+    "prompt": "Quelle est la capitale du Cameroun ?",
+    "options": [
+     "Yaoundé",
+     "Port-Louis",
+     "Khartoum",
+     "Yamoussoukro"
+    ],
+    "answer": 0
+   },
+   "short": "Yaoundé",
+   "big": "A. YAOUNDÉ",
+   "voice_q": "Quelle est la capitale du Cameroun ?",
+   "voice_r": "Yaoundé !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "Quelle est la capitale de la Turquie ?",
+    "options": [
+     "Kuala Lumpur",
+     "Ankara",
+     "Téhéran",
+     "Amman"
+    ],
+    "answer": 1
+   },
+   "short": "Ankara",
+   "big": "B. ANKARA",
+   "voice_q": "Quelle est la capitale de la Turquie ?",
+   "voice_r": "Ankara !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇿",
+    "prompt": "Quelle est la capitale de la Nouvelle-Zélande ?",
+    "options": [
+     "Suva",
+     "Canberra",
+     "Wellington",
+     "Port Moresby"
+    ],
+    "answer": 2
+   },
+   "short": "Wellington",
+   "big": "C. WELLINGTON",
+   "voice_q": "Quelle est la capitale de la Nouvelle-Zélande ?",
+   "voice_r": "Wellington !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇸",
+    "prompt": "Quelle est la capitale de l'Islande ?",
+    "options": [
+     "Kiev",
+     "Nicosie",
+     "Reykjavik",
+     "Bucarest"
+    ],
+    "answer": 2
+   },
+   "short": "Reykjavik",
+   "big": "C. REYKJAVIK",
+   "voice_q": "Quelle est la capitale de l'Islande ?",
+   "voice_r": "Reykjavik !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇪",
+    "prompt": "Quelle est la capitale du Venezuela ?",
+    "options": [
+     "Caracas",
+     "Mexico",
+     "Port-au-Prince",
+     "Buenos Aires"
+    ],
+    "answer": 0
+   },
+   "short": "Caracas",
+   "big": "A. CARACAS",
+   "voice_q": "Quelle est la capitale du Venezuela ?",
+   "voice_r": "Caracas !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇿",
+    "prompt": "Quelle est la capitale de la Tanzanie ?",
+    "options": [
+     "Khartoum",
+     "Dodoma",
+     "Luanda",
+     "Rabat"
+    ],
+    "answer": 1
+   },
+   "short": "Dodoma",
+   "big": "B. DODOMA",
+   "voice_q": "Quelle est la capitale de la Tanzanie ?",
+   "voice_r": "Dodoma !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇮",
+    "prompt": "Quelle est la capitale de la Slovénie ?",
+    "options": [
+     "Kiev",
+     "Londres",
+     "Ljubljana",
+     "Chisinau"
+    ],
+    "answer": 2
+   },
+   "short": "Ljubljana",
+   "big": "C. LJUBLJANA",
+   "voice_q": "Quelle est la capitale de la Slovénie ?",
+   "voice_r": "Ljubljana !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇬",
+    "prompt": "Quelle est la capitale du Togo ?",
+    "options": [
+     "Tripoli",
+     "Lomé",
+     "Ouagadougou",
+     "Le Caire"
+    ],
+    "answer": 1
+   },
+   "short": "Lomé",
+   "big": "B. LOMÉ",
+   "voice_q": "Quelle est la capitale du Togo ?",
+   "voice_r": "Lomé !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

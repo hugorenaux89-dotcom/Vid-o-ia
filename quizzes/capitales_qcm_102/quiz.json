@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇽",
+    "prompt": "Quelle est la capitale du Mexique ?",
+    "options": [
+     "Sucre",
+     "Saint-Domingue",
+     "Mexico",
+     "Kingston"
+    ],
+    "answer": 2
+   },
+   "short": "Mexico",
+   "big": "C. MEXICO",
+   "voice_q": "Quelle est la capitale du Mexique ?",
+   "voice_r": "Mexico !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇿",
+    "prompt": "Quelle est la capitale de l'Algérie ?",
+    "options": [
+     "N'Djaména",
+     "Antananarivo",
+     "Niamey",
+     "Alger"
+    ],
+    "answer": 3
+   },
+   "short": "Alger",
+   "big": "D. ALGER",
+   "voice_q": "Quelle est la capitale de l'Algérie ?",
+   "voice_r": "Alger !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "Quelle est la capitale de la Jamaïque ?",
+    "options": [
+     "Washington",
+     "Saint-Domingue",
+     "San José",
+     "Kingston"
+    ],
+    "answer": 3
+   },
+   "short": "Kingston",
+   "big": "D. KINGSTON",
+   "voice_q": "Quelle est la capitale de la Jamaïque ?",
+   "voice_r": "Kingston !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "Quelle est la capitale de la Suisse ?",
+    "options": [
+     "Sarajevo",
+     "Luxembourg",
+     "Paris",
+     "Berne"
+    ],
+    "answer": 3
+   },
+   "short": "Berne",
+   "big": "D. BERNE",
+   "voice_q": "Quelle est la capitale de la Suisse ?",
+   "voice_r": "Berne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇿🇦",
+    "prompt": "Quelle est la capitale de l'Afrique du Sud ?",
+    "options": [
+     "Kigali",
+     "Dodoma",
+     "Pretoria",
+     "Antananarivo"
+    ],
+    "answer": 2
+   },
+   "short": "Pretoria",
+   "big": "C. PRETORIA",
+   "voice_q": "Quelle est la capitale de l'Afrique du Sud ?",
+   "voice_r": "Pretoria !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇫",
+    "prompt": "Quelle est la capitale du Burkina Faso ?",
+    "options": [
+     "Ouagadougou",
+     "Kampala",
+     "Dodoma",
+     "Libreville"
+    ],
+    "answer": 0
+   },
+   "short": "Ouagadougou",
+   "big": "A. OUAGADOUGOU",
+   "voice_q": "Quelle est la capitale du Burkina Faso ?",
+   "voice_r": "Ouagadougou !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇬",
+    "prompt": "Quelle est la capitale du Nigeria ?",
+    "options": [
+     "Kinshasa",
+     "Abuja",
+     "Nouakchott",
+     "Kampala"
+    ],
+    "answer": 1
+   },
+   "short": "Abuja",
+   "big": "B. ABUJA",
+   "voice_q": "Quelle est la capitale du Nigeria ?",
+   "voice_r": "Abuja !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇻",
+    "prompt": "Quelle est la capitale de la Lettonie ?",
+    "options": [
+     "Chisinau",
+     "Skopje",
+     "Paris",
+     "Riga"
+    ],
+    "answer": 3
+   },
+   "short": "Riga",
+   "big": "D. RIGA",
+   "voice_q": "Quelle est la capitale de la Lettonie ?",
+   "voice_r": "Riga !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇦",
+    "prompt": "Quelle est la capitale du Gabon ?",
+    "options": [
+     "Libreville",
+     "Antananarivo",
+     "Nouakchott",
+     "Yaoundé"
+    ],
+    "answer": 0
+   },
+   "short": "Libreville",
+   "big": "A. LIBREVILLE",
+   "voice_q": "Quelle est la capitale du Gabon ?",
+   "voice_r": "Libreville !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇬",
+    "prompt": "Quelle est la capitale de l'Ouganda ?",
+    "options": [
+     "N'Djaména",
+     "Khartoum",
+     "Kampala",
+     "Yaoundé"
+    ],
+    "answer": 2
+   },
+   "short": "Kampala",
+   "big": "C. KAMPALA",
+   "voice_q": "Quelle est la capitale de l'Ouganda ?",
+   "voice_r": "Kampala !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

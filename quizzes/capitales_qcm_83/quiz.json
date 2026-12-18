@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇦",
+    "prompt": "Quelle est la capitale du Canada ?",
+    "options": [
+     "Brasilia",
+     "Ottawa",
+     "Panama",
+     "Santiago"
+    ],
+    "answer": 1
+   },
+   "short": "Ottawa",
+   "big": "B. OTTAWA",
+   "voice_q": "Quelle est la capitale du Canada ?",
+   "voice_r": "Ottawa !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇬",
+    "prompt": "Quelle est la capitale de l'Égypte ?",
+    "options": [
+     "Pretoria",
+     "Addis-Abeba",
+     "Le Caire",
+     "Abuja"
+    ],
+    "answer": 2
+   },
+   "short": "Le Caire",
+   "big": "C. LE CAIRE",
+   "voice_q": "Quelle est la capitale de l'Égypte ?",
+   "voice_r": "Le Caire !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇴",
+    "prompt": "Quelle est la capitale de la Norvège ?",
+    "options": [
+     "Oslo",
+     "Luxembourg",
+     "Tallinn",
+     "Bruxelles"
+    ],
+    "answer": 0
+   },
+   "short": "Oslo",
+   "big": "A. OSLO",
+   "voice_q": "Quelle est la capitale de la Norvège ?",
+   "voice_r": "Oslo !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇭",
+    "prompt": "Quelle est la capitale de la Suisse ?",
+    "options": [
+     "Copenhague",
+     "Berlin",
+     "Lisbonne",
+     "Berne"
+    ],
+    "answer": 3
+   },
+   "short": "Berne",
+   "big": "D. BERNE",
+   "voice_q": "Quelle est la capitale de la Suisse ?",
+   "voice_r": "Berne !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇪",
+    "prompt": "Quelle est la capitale de la Suède ?",
+    "options": [
+     "Prague",
+     "Sarajevo",
+     "Stockholm",
+     "La Valette"
+    ],
+    "answer": 2
+   },
+   "short": "Stockholm",
+   "big": "C. STOCKHOLM",
+   "voice_q": "Quelle est la capitale de la Suède ?",
+   "voice_r": "Stockholm !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇪",
+    "prompt": "Quelle est la capitale des Émirats arabes unis ?",
+    "options": [
+     "Riyad",
+     "Phnom Penh",
+     "Katmandou",
+     "Abou Dabi"
+    ],
+    "answer": 3
+   },
+   "short": "Abou Dabi",
+   "big": "D. ABOU DABI",
+   "voice_q": "Quelle est la capitale des Émirats arabes unis ?",
+   "voice_r": "Abou Dabi !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇴",
+    "prompt": "Quelle est la capitale de la Roumanie ?",
+    "options": [
+     "Riga",
+     "Helsinki",
+     "Bucarest",
+     "Amsterdam"
+    ],
+    "answer": 2
+   },
+   "short": "Bucarest",
+   "big": "C. BUCAREST",
+   "voice_q": "Quelle est la capitale de la Roumanie ?",
+   "voice_r": "Bucarest !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇻",
+    "prompt": "Quelle est la capitale de la Lettonie ?",
+    "options": [
+     "Vienne",
+     "Riga",
+     "Tirana",
+     "Oslo"
+    ],
+    "answer": 1
+   },
+   "short": "Riga",
+   "big": "B. RIGA",
+   "voice_q": "Quelle est la capitale de la Lettonie ?",
+   "voice_r": "Riga !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇰",
+    "prompt": "Quelle est la capitale de la Slovaquie ?",
+    "options": [
+     "Belgrade",
+     "La Valette",
+     "Bratislava",
+     "Moscou"
+    ],
+    "answer": 2
+   },
+   "short": "Bratislava",
+   "big": "C. BRATISLAVA",
+   "voice_q": "Quelle est la capitale de la Slovaquie ?",
+   "voice_r": "Bratislava !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇹",
+    "prompt": "Quelle est la capitale du Bhoutan ?",
+    "options": [
+     "Bangkok",
+     "Thimphou",
+     "Kuala Lumpur",
+     "Damas"
+    ],
+    "answer": 1
+   },
+   "short": "Thimphou",
+   "big": "B. THIMPHOU",
+   "voice_q": "Quelle est la capitale du Bhoutan ?",
+   "voice_r": "Thimphou !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Like et abonne-toi ! Allez, on continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

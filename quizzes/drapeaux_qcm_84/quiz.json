@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇺🇿",
+   "🇸🇩",
+   "🇲🇺",
+   "🇲🇬",
+   "🇦🇹"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Slovaquie",
+     "Islande",
+     "Royaume-Uni",
+     "Danemark"
+    ],
+    "answer": 2
+   },
+   "short": "Royaume-Uni",
+   "big": "C. ROYAUME-UNI",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "Le Royaume-Uni !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Belgique",
+     "Pologne",
+     "Autriche",
+     "Bulgarie"
+    ],
+    "answer": 0
+   },
+   "short": "Belgique",
+   "big": "A. BELGIQUE",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "La Belgique !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇳🇱",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Monténégro",
+     "Norvège",
+     "Pays-Bas",
+     "Danemark"
+    ],
+    "answer": 2
+   },
+   "short": "Pays-Bas",
+   "big": "C. PAYS-BAS",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Les Pays-Bas !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Chine",
+     "Qatar",
+     "Syrie",
+     "Vietnam"
+    ],
+    "answer": 3
+   },
+   "short": "Vietnam",
+   "big": "D. VIETNAM",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Vietnam !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇳",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tunisie",
+     "Égypte",
+     "Éthiopie",
+     "Gabon"
+    ],
+    "answer": 0
+   },
+   "short": "Tunisie",
+   "big": "A. TUNISIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Tunisie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇭",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tunisie",
+     "Ghana",
+     "Égypte",
+     "Niger"
+    ],
+    "answer": 1
+   },
+   "short": "Ghana",
+   "big": "B. GHANA",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Ghana !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇿",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Royaume-Uni",
+     "Roumanie",
+     "Tchéquie",
+     "Islande"
+    ],
+    "answer": 2
+   },
+   "short": "Tchéquie",
+   "big": "C. TCHÉQUIE",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "C'est la République tchèque !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Paraguay",
+     "Uruguay",
+     "Costa Rica",
+     "Mexique"
+    ],
+    "answer": 1
+   },
+   "short": "Uruguay",
+   "big": "B. URUGUAY",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "L'Uruguay !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇩",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Tchad",
+     "Ghana",
+     "Libye",
+     "Rwanda"
+    ],
+    "answer": 0
+   },
+   "short": "Tchad",
+   "big": "A. TCHAD",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Le Tchad !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇴",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Mexique",
+     "République dominicaine",
+     "Jamaïque",
+     "Guatemala"
+    ],
+    "answer": 1
+   },
+   "short": "République",
+   "big": "B. RÉPUBLIQUE DOMINICAINE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La République dominicaine !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}

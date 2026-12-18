@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇷",
+    "prompt": "Quelle est la capitale du Brésil ?",
+    "options": [
+     "Saint-Domingue",
+     "Kingston",
+     "Brasilia",
+     "San José"
+    ],
+    "answer": 2
+   },
+   "short": "Brasilia",
+   "big": "C. BRASILIA",
+   "voice_q": "Quelle est la capitale du Brésil ?",
+   "voice_r": "Brasilia !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇷🇺",
+    "prompt": "Quelle est la capitale de la Russie ?",
+    "options": [
+     "Moscou",
+     "Dublin",
+     "Bratislava",
+     "Zagreb"
+    ],
+    "answer": 0
+   },
+   "short": "Moscou",
+   "big": "A. MOSCOU",
+   "voice_q": "Quelle est la capitale de la Russie ?",
+   "voice_r": "Moscou !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇷",
+    "prompt": "Quelle est la capitale de l'Argentine ?",
+    "options": [
+     "Buenos Aires",
+     "Guatemala",
+     "Asuncion",
+     "Sucre"
+    ],
+    "answer": 0
+   },
+   "short": "Buenos Aires",
+   "big": "A. BUENOS AIRES",
+   "voice_q": "Quelle est la capitale de l'Argentine ?",
+   "voice_r": "Buenos Aires !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇭",
+    "prompt": "Quelle est la capitale de la Thaïlande ?",
+    "options": [
+     "Bangkok",
+     "Manille",
+     "Tokyo",
+     "Riyad"
+    ],
+    "answer": 0
+   },
+   "short": "Bangkok",
+   "big": "A. BANGKOK",
+   "voice_q": "Quelle est la capitale de la Thaïlande ?",
+   "voice_r": "Bangkok !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇵🇱",
+    "prompt": "Quelle est la capitale de la Pologne ?",
+    "options": [
+     "Podgorica",
+     "Bruxelles",
+     "Minsk",
+     "Varsovie"
+    ],
+    "answer": 3
+   },
+   "short": "Varsovie",
+   "big": "D. VARSOVIE",
+   "voice_q": "Quelle est la capitale de la Pologne ?",
+   "voice_r": "Varsovie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇾",
+    "prompt": "Quelle est la capitale de la Malaisie ?",
+    "options": [
+     "Abou Dabi",
+     "Kuala Lumpur",
+     "Doha",
+     "Tokyo"
+    ],
+    "answer": 1
+   },
+   "short": "Kuala Lumpur",
+   "big": "B. KUALA LUMPUR",
+   "voice_q": "Quelle est la capitale de la Malaisie ?",
+   "voice_r": "Kuala Lumpur !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇺",
+    "prompt": "Quelle est la capitale de la Hongrie ?",
+    "options": [
+     "Rome",
+     "Budapest",
+     "Copenhague",
+     "Prague"
+    ],
+    "answer": 1
+   },
+   "short": "Budapest",
+   "big": "B. BUDAPEST",
+   "voice_q": "Quelle est la capitale de la Hongrie ?",
+   "voice_r": "Budapest !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇹",
+    "prompt": "Quelle est la capitale de Malte ?",
+    "options": [
+     "Skopje",
+     "La Valette",
+     "Vilnius",
+     "Zagreb"
+    ],
+    "answer": 1
+   },
+   "short": "La Valette",
+   "big": "B. LA VALETTE",
+   "voice_q": "Quelle est la capitale de Malte ?",
+   "voice_r": "La Valette !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇱",
+    "prompt": "Quelle est la capitale de l'Albanie ?",
+    "options": [
+     "Stockholm",
+     "Tirana",
+     "Zagreb",
+     "Paris"
+    ],
+    "answer": 1
+   },
+   "short": "Tirana",
+   "big": "B. TIRANA",
+   "voice_q": "Quelle est la capitale de l'Albanie ?",
+   "voice_r": "Tirana !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇩",
+    "prompt": "Quelle est la capitale du Tchad ?",
+    "options": [
+     "Conakry",
+     "N'Djaména",
+     "Kigali",
+     "Nairobi"
+    ],
+    "answer": 1
+   },
+   "short": "N'Djaména",
+   "big": "B. N'DJAMÉNA",
+   "voice_q": "Quelle est la capitale du Tchad ?",
+   "voice_r": "N'Djaména !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi pour la suite ! Et like !",
+ "conclusion_voice": "T'as eu combien ? Écris-le en commentaire !"
+}

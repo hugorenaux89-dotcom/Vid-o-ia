@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇧",
+    "prompt": "Quelle est la capitale du Royaume-Uni ?",
+    "options": [
+     "Paris",
+     "Rome",
+     "Helsinki",
+     "Londres"
+    ],
+    "answer": 3
+   },
+   "short": "Londres",
+   "big": "D. LONDRES",
+   "voice_q": "Quelle est la capitale du Royaume-Uni ?",
+   "voice_r": "Londres !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇷",
+    "prompt": "Quelle est la capitale du Brésil ?",
+    "options": [
+     "Sucre",
+     "Brasilia",
+     "Mexico",
+     "Kingston"
+    ],
+    "answer": 1
+   },
+   "short": "Brasilia",
+   "big": "B. BRASILIA",
+   "voice_q": "Quelle est la capitale du Brésil ?",
+   "voice_r": "Brasilia !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇳",
+    "prompt": "Quelle est la capitale du Sénégal ?",
+    "options": [
+     "Rabat",
+     "Kinshasa",
+     "Libreville",
+     "Dakar"
+    ],
+    "answer": 3
+   },
+   "short": "Dakar",
+   "big": "D. DAKAR",
+   "voice_q": "Quelle est la capitale du Sénégal ?",
+   "voice_r": "Dakar !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇷",
+    "prompt": "Quelle est la capitale de la Corée du Sud ?",
+    "options": [
+     "Tokyo",
+     "Dacca",
+     "Bangkok",
+     "Séoul"
+    ],
+    "answer": 3
+   },
+   "short": "Séoul",
+   "big": "D. SÉOUL",
+   "voice_q": "Quelle est la capitale de la Corée du Sud ?",
+   "voice_r": "Séoul !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇲",
+    "prompt": "Quelle est la capitale de la Jamaïque ?",
+    "options": [
+     "Quito",
+     "Kingston",
+     "Port-au-Prince",
+     "Lima"
+    ],
+    "answer": 1
+   },
+   "short": "Kingston",
+   "big": "B. KINGSTON",
+   "voice_q": "Quelle est la capitale de la Jamaïque ?",
+   "voice_r": "Kingston !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇱",
+    "prompt": "Quelle est la capitale du Mali ?",
+    "options": [
+     "Lomé",
+     "Addis-Abeba",
+     "Yamoussoukro",
+     "Bamako"
+    ],
+    "answer": 3
+   },
+   "short": "Bamako",
+   "big": "D. BAMAKO",
+   "voice_q": "Quelle est la capitale du Mali ?",
+   "voice_r": "Bamako !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇺",
+    "prompt": "Quelle est la capitale du Luxembourg ?",
+    "options": [
+     "Bucarest",
+     "Luxembourg",
+     "Copenhague",
+     "Athènes"
+    ],
+    "answer": 1
+   },
+   "short": "Luxembourg",
+   "big": "B. LUXEMBOURG",
+   "voice_q": "Quelle est la capitale du Luxembourg ?",
+   "voice_r": "Luxembourg !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇦🇫",
+    "prompt": "Quelle est la capitale de l'Afghanistan ?",
+    "options": [
+     "Phnom Penh",
+     "Damas",
+     "Thimphou",
+     "Kaboul"
+    ],
+    "answer": 3
+   },
+   "short": "Kaboul",
+   "big": "D. KABOUL",
+   "voice_q": "Quelle est la capitale de l'Afghanistan ?",
+   "voice_r": "Kaboul !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇯",
+    "prompt": "Quelle est la capitale du Bénin ?",
+    "options": [
+     "Porto-Novo",
+     "N'Djaména",
+     "Kigali",
+     "Abuja"
+    ],
+    "answer": 0
+   },
+   "short": "Porto-Novo",
+   "big": "A. PORTO-NOVO",
+   "voice_q": "Quelle est la capitale du Bénin ?",
+   "voice_r": "Porto-Novo !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇳",
+    "prompt": "Quelle est la capitale de la Mongolie ?",
+    "options": [
+     "Dacca",
+     "Tokyo",
+     "Riyad",
+     "Oulan-Bator"
+    ],
+    "answer": 3
+   },
+   "short": "Oulan-Bator",
+   "big": "D. OULAN-BATOR",
+   "voice_q": "Quelle est la capitale de la Mongolie ?",
+   "voice_r": "Oulan-Bator !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Ton score en commentaire !"
+}

@@ -1,0 +1,171 @@
+{
+ "title": "CALCUL MENTAL",
+ "logo": "🧮",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🧮",
+   "➕",
+   "✖️",
+   "🧠",
+   "🔢"
+  ]
+ },
+ "accroche_screen": "10 CALCULS :\nSANS CALCULATRICE !",
+ "accroche_voice": "Dix calculs, sans calculatrice !",
+ "default_qtext": "COMBIEN\nÇA FAIT ?",
+ "questions": [
+  {
+   "media": {
+    "type": "text",
+    "text": "4 × 5 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "4 × 5 = 20"
+   },
+   "short": "20",
+   "big": "20",
+   "voice_q": "Quatre fois cinq ?",
+   "voice_r": "Vingt !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "8 + 16 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "8 + 16 = 24"
+   },
+   "short": "24",
+   "big": "24",
+   "voice_q": "Huit plus seize ?",
+   "voice_r": "Vingt-quatre !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "32 − 11 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "32 − 11 = 21"
+   },
+   "short": "21",
+   "big": "21",
+   "voice_q": "Trente-deux moins onze ?",
+   "voice_r": "Vingt et un !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "41 + 77 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "41 + 77 = 118"
+   },
+   "short": "118",
+   "big": "118",
+   "voice_q": "Quarante et un plus soixante-dix-sept ?",
+   "voice_r": "Cent dix-huit !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "89 + 56 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "89 + 56 = 145"
+   },
+   "short": "145",
+   "big": "145",
+   "voice_q": "Quatre-vingt-neuf plus cinquante-six ?",
+   "voice_r": "Cent quarante-cinq !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "14 × 4 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "14 × 4 = 56"
+   },
+   "short": "56",
+   "big": "56",
+   "voice_q": "Quatorze fois quatre ?",
+   "voice_r": "Cinquante-six !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "13² = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "13² = 169"
+   },
+   "short": "169",
+   "big": "169",
+   "voice_q": "Treize au carré ?",
+   "voice_r": "Cent soixante-neuf !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "14 × 18 = ?",
+    "reveal_emoji": "✅",
+    "size": 95,
+    "reveal_text": "14 × 18 = 252"
+   },
+   "short": "252",
+   "big": "252",
+   "voice_q": "Quatorze fois dix-huit ?",
+   "voice_r": "Deux cent cinquante-deux !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(3 + 19) × 6 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(3 + 19) × 6 = 132"
+   },
+   "short": "132",
+   "big": "132",
+   "voice_q": "Trois plus dix-neuf, le tout fois six ?",
+   "voice_r": "Cent trente-deux !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "text",
+    "text": "(4 + 12) × 8 = ?",
+    "reveal_emoji": "🔥",
+    "size": 95,
+    "reveal_text": "(4 + 12) × 8 = 128"
+   },
+   "short": "128",
+   "big": "128",
+   "voice_q": "Le dernier ! Quatre plus douze, le tout fois huit ?",
+   "voice_r": "Cent vingt-huit !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

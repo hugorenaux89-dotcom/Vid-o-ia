@@ -1,0 +1,221 @@
+{
+ "title": "CAPITALES",
+ "logo": "🌐",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🌐",
+   "🏙️",
+   "🗺️",
+   "✈️",
+   "📍"
+  ]
+ },
+ "accroche_screen": "CAPITALES :\nA, B, C OU D ?",
+ "accroche_voice": "Capitales du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇬🇷",
+    "prompt": "Quelle est la capitale de la Grèce ?",
+    "options": [
+     "Minsk",
+     "Athènes",
+     "Prague",
+     "Sarajevo"
+    ],
+    "answer": 1
+   },
+   "short": "Athènes",
+   "big": "B. ATHÈNES",
+   "voice_q": "Quelle est la capitale de la Grèce ?",
+   "voice_r": "Athènes !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇦",
+    "prompt": "Quelle est la capitale du Maroc ?",
+    "options": [
+     "Rabat",
+     "Ouagadougou",
+     "Dodoma",
+     "Tripoli"
+    ],
+    "answer": 0
+   },
+   "short": "Rabat",
+   "big": "A. RABAT",
+   "voice_q": "Quelle est la capitale du Maroc ?",
+   "voice_r": "Rabat !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇭",
+    "prompt": "Quelle est la capitale de la Thaïlande ?",
+    "options": [
+     "Dacca",
+     "Bangkok",
+     "Beyrouth",
+     "Tokyo"
+    ],
+    "answer": 1
+   },
+   "short": "Bangkok",
+   "big": "B. BANGKOK",
+   "voice_q": "Quelle est la capitale de la Thaïlande ?",
+   "voice_r": "Bangkok !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇭🇷",
+    "prompt": "Quelle est la capitale de la Croatie ?",
+    "options": [
+     "Kiev",
+     "Nicosie",
+     "La Valette",
+     "Zagreb"
+    ],
+    "answer": 3
+   },
+   "short": "Zagreb",
+   "big": "D. ZAGREB",
+   "voice_q": "Quelle est la capitale de la Croatie ?",
+   "voice_r": "Zagreb !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇳",
+    "prompt": "Quelle est la capitale du Vietnam ?",
+    "options": [
+     "Oulan-Bator",
+     "Hanoï",
+     "Dacca",
+     "Vientiane"
+    ],
+    "answer": 1
+   },
+   "short": "Hanoï",
+   "big": "B. HANOÏ",
+   "voice_q": "Quelle est la capitale du Vietnam ?",
+   "voice_r": "Hanoï !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇸🇦",
+    "prompt": "Quelle est la capitale de l'Arabie saoudite ?",
+    "options": [
+     "Dacca",
+     "Hanoï",
+     "Kaboul",
+     "Riyad"
+    ],
+    "answer": 3
+   },
+   "short": "Riyad",
+   "big": "D. RIYAD",
+   "voice_q": "Quelle est la capitale de l'Arabie saoudite ?",
+   "voice_r": "Riyad !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇸",
+    "prompt": "Quelle est la capitale de l'Islande ?",
+    "options": [
+     "Reykjavik",
+     "Berne",
+     "Sofia",
+     "Amsterdam"
+    ],
+    "answer": 0
+   },
+   "short": "Reykjavik",
+   "big": "A. REYKJAVIK",
+   "voice_q": "Quelle est la capitale de l'Islande ?",
+   "voice_r": "Reykjavik !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇱🇹",
+    "prompt": "Quelle est la capitale de la Lituanie ?",
+    "options": [
+     "Vilnius",
+     "Bruxelles",
+     "Berne",
+     "Amsterdam"
+    ],
+    "answer": 0
+   },
+   "short": "Vilnius",
+   "big": "A. VILNIUS",
+   "voice_q": "Quelle est la capitale de la Lituanie ?",
+   "voice_r": "Vilnius !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇺",
+    "prompt": "Quelle est la capitale de Maurice ?",
+    "options": [
+     "Port-Louis",
+     "Kigali",
+     "Alger",
+     "Libreville"
+    ],
+    "answer": 0
+   },
+   "short": "Port-Louis",
+   "big": "A. PORT-LOUIS",
+   "voice_q": "Quelle est la capitale de Maurice ?",
+   "voice_r": "Port-Louis !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇺🇾",
+    "prompt": "Quelle est la capitale de l'Uruguay ?",
+    "options": [
+     "Mexico",
+     "Montevideo",
+     "La Havane",
+     "Buenos Aires"
+    ],
+    "answer": 1
+   },
+   "short": "Montevideo",
+   "big": "B. MONTEVIDEO",
+   "voice_q": "Quelle est la capitale de l'Uruguay ?",
+   "voice_r": "Montevideo !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Abonne-toi et like ! On continue !",
+ "conclusion_voice": "Alors, ton score ? Dis-le en commentaire !"
+}

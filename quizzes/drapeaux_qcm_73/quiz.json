@@ -1,0 +1,221 @@
+{
+ "title": "DRAPEAUX",
+ "logo": "🚩",
+ "bg": {
+  "type": "emoji",
+  "items": [
+   "🇵🇭",
+   "🇲🇪",
+   "🇶🇦",
+   "🇸🇪",
+   "🇨🇺"
+  ]
+ },
+ "accroche_screen": "DRAPEAUX :\nA, B, C OU D ?",
+ "accroche_voice": "Drapeaux du monde. A, B, C ou D ?",
+ "default_qtext": "A, B, C\nOU D ?",
+ "questions": [
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇩🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Allemagne",
+     "Irlande",
+     "Croatie",
+     "Espagne"
+    ],
+    "answer": 0
+   },
+   "short": "Allemagne",
+   "big": "A. ALLEMAGNE",
+   "voice_q": "À quel pays est ce drapeau ?",
+   "voice_r": "L'Allemagne !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇯🇵",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Laos",
+     "Népal",
+     "Liban",
+     "Japon"
+    ],
+    "answer": 3
+   },
+   "short": "Japon",
+   "big": "D. JAPON",
+   "voice_q": "Ce drapeau ?",
+   "voice_r": "Le Japon !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇮🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Danemark",
+     "Irlande",
+     "Portugal",
+     "Tchéquie"
+    ],
+    "answer": 1
+   },
+   "short": "Irlande",
+   "big": "B. IRLANDE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "L'Irlande !",
+   "level": "FACILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇰🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Irak",
+     "Ouzbékistan",
+     "Arabie saoudite",
+     "Corée du Sud"
+    ],
+    "answer": 3
+   },
+   "short": "Corée du Sud",
+   "big": "D. CORÉE DU SUD",
+   "voice_q": "Et celui-là ?",
+   "voice_r": "La Corée du Sud !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇹🇷",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Turquie",
+     "Pakistan",
+     "Japon",
+     "Kazakhstan"
+    ],
+    "answer": 0
+   },
+   "short": "Turquie",
+   "big": "A. TURQUIE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "La Turquie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇪🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Sénégal",
+     "Guinée",
+     "RD Congo",
+     "Éthiopie"
+    ],
+    "answer": 3
+   },
+   "short": "Éthiopie",
+   "big": "D. ÉTHIOPIE",
+   "voice_q": "Quel pays ?",
+   "voice_r": "L'Éthiopie !",
+   "level": "MOYEN",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇻🇪",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Paraguay",
+     "République dominicaine",
+     "Haïti",
+     "Venezuela"
+    ],
+    "answer": 3
+   },
+   "short": "Venezuela",
+   "big": "D. VENEZUELA",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Venezuela !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇲🇺",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Libye",
+     "Maurice",
+     "Niger",
+     "Algérie"
+    ],
+    "answer": 1
+   },
+   "short": "Maurice",
+   "big": "B. MAURICE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Maurice !",
+   "level": "DIFFICILE",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇨🇾",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "France",
+     "Serbie",
+     "Tchéquie",
+     "Chypre"
+    ],
+    "answer": 3
+   },
+   "short": "Chypre",
+   "big": "D. CHYPRE",
+   "voice_q": "À qui est ce drapeau ?",
+   "voice_r": "Chypre !",
+   "level": "EXTREME",
+   "source": ""
+  },
+  {
+   "media": {
+    "type": "choices",
+    "emoji": "🇧🇹",
+    "prompt": "À quel pays est ce drapeau ?",
+    "options": [
+     "Liban",
+     "Syrie",
+     "Turquie",
+     "Bhoutan"
+    ],
+    "answer": 3
+   },
+   "short": "Bhoutan",
+   "big": "D. BHOUTAN",
+   "voice_q": "Quel pays ?",
+   "voice_r": "Le Bhoutan !",
+   "level": "EXTREME",
+   "source": ""
+  }
+ ],
+ "cta_voice": "Un petit like, et abonne-toi ! On continue !",
+ "conclusion_voice": "Alors, t'as combien ? Dis-le en commentaire !"
+}
