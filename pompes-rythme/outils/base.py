@@ -18,9 +18,9 @@ def load():
     T('macrodetails/caucasian-male-young',.5);T('macrodetails/african-male-young',.5)
     T('macrodetails/universal-male-young-maxmuscle-averageweight')
     T('macrodetails/proportions/male-young-maxmuscle-averageweight-idealproportions',.9)
-    T('torso/torso-vshape-incr',.7);T('torso/torso-muscle-pectoral-incr',1.3);T('torso/torso-muscle-dorsi-incr',1.2)
+    T('torso/torso-vshape-incr',.7);T('torso/torso-muscle-pectoral-incr',.8);T('torso/torso-muscle-dorsi-incr',.8)
     for s in 'lr':
-        T(f'armslegs/{s}-upperarm-shoulder-muscle-incr',1.4);T(f'armslegs/{s}-upperarm-muscle-incr',1.1);T(f'armslegs/{s}-lowerarm-muscle-incr',1.0)
+        T(f'armslegs/{s}-upperarm-shoulder-muscle-incr',.9);T(f'armslegs/{s}-upperarm-muscle-incr',.8);T(f'armslegs/{s}-lowerarm-muscle-incr',.45)
     T('neck/neck-scale-horiz-incr',.6);T('neck/neck-scale-depth-incr',.3)
     d=json.load(open(D+'rigs/default.mhskel')); J={k:v[ix].mean(0) for k,ix in d['joints'].items()}
     return v,f,J,d['bones'],json.load(open(D+'rigs/default_weights.mhw'))['weights']

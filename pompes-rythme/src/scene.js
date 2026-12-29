@@ -18,7 +18,7 @@ export async function creerScene(c) {
   // --- 3D ---
   const gl = new THREE.WebGLRenderer({ antialias: false, alpha: true, premultipliedAlpha: true, preserveDrawingBuffer: true });
   gl.outputColorSpace = THREE.LinearSRGBColorSpace; gl.setPixelRatio(2); gl.setSize(W, MH);
-  const sc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(30.5, W / MH, .1, 100); cam.position.set(0, 3, 20); cam.lookAt(0, 3, 0);
+  const sc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(32, W / MH, .1, 100); cam.position.set(0, 7.0, 20.2); cam.lookAt(0, 3.3, 0);
   const man = await chargerMannequin(); sc.add(man.groupe);
   if (c.couleur === 'rouge') man.u.muscle.value.set(1, .36, .03);
   const hc = new THREE.Color(HALO); man.u.teinte.value.set(hc.r, hc.g, hc.b);
