@@ -30,6 +30,10 @@ export function fabriquer(c) {
   { let a = 0, z = 0; S.eclat = b(.5, x => { const w = rnd(); a += .7 * (w - a); z += .25 * (a - z); return (a - z) * Math.exp(-x * 11) * 1.4; }); }
   { let a = 0; S.souffle = b(1.6, (x, k) => { a += .06 * (rnd() - a); return a * 2.2 * Math.sin(Math.PI * k) ** 2; }); }
   S.metal = b(.09, x => (Math.sin(TAU * 1900 * x) + .6 * Math.sin(TAU * 2870 * x) + .4 * Math.sin(TAU * 4310 * x)) * Math.exp(-x * 75) * .5);
+  { let p = 0, a = 0; S.pierre = b(.32, x => { p += TAU * (62 + 90 * Math.exp(-x * 40)) / SR; a += .22 * (rnd() - a); return Math.sin(p) * Math.exp(-x * 20) * .9 + a * 1.7 * Math.exp(-x * 26) + a * .7 * Math.exp(-Math.abs(x - .09) * 60); }); }   // pierre posée
+  { let a = 0, z = 0, e = 0; S.feu = b(1.5, (x, k) => { const w = rnd(); a += .10 * (w - a); if (rnd() > .9985) e = 1; e *= .992; z += .5 * (w * e - z); return (a * 1.7 + z * .8) * Math.sin(Math.PI * Math.min(1, k * 1.15)) ** .7; }); }   // flamme qui prend
+  { let e = 0, q = 2600; const C = [0, .05, .09, .17, .22, .31, .42, .47, .60]; let i = 0; S.glace = b(.95, x => { while (i < C.length && x >= C[i]) { e = 1 - i * .05; q = 1900 + 2600 * Math.abs(rnd()); i++; } e *= 1 - 32 / SR; return (Math.sin(TAU * q * x) * .5 + Math.sin(TAU * q * 1.51 * x) * .3 + rnd() * .35) * e * e; }); }   // glace qui craque
+  { let a = 0, z = 0; S.dechire = b(.5, (x, k) => { const w = rnd(); a += .55 * (w - a); z += .12 * (a - z); return (a - z) * (.45 + .55 * Math.abs(Math.sin(x * 190))) * Math.sin(Math.PI * k) * 1.3; }); }   // papier métal déchiré
   const ir = c.createBuffer(2, SR * .9, SR); for (let k = 0; k < 2; k++) { const o = ir.getChannelData(k); let y = 0; for (let i = 0; i < o.length; i++) { y += .4 * (rnd() - y); o[i] = y * Math.exp(-i / SR * 6); } } S.ir = ir;
   return S;
 }

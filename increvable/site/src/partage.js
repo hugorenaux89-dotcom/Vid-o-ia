@@ -2,11 +2,11 @@
 import { NIVEAUX, DISCIPLINES } from './niveaux.js';
 import { athlete3D } from './scene.js';
 import * as Son from './son.js';
-const img = u => new Promise((ok, non) => { const i = new Image(); i.onload = () => ok(i); i.onerror = non; i.src = u; });
-const lettres = () => Promise.all([document.fonts.load('italic 900 90px Inter'), document.fonts.load('800 50px Inter'), document.fonts.load('600 40px Inter')]).catch(() => {});
-function pinceau(x) { x.textAlign = 'center'; return (s, y, f, col, m = 900) => { x.font = f; const w = x.measureText(s).width; x.save(); x.translate(540, y); if (w > m) x.scale(m / w, m / w); if (col === 'or') { const q = x.createLinearGradient(0, -90, 0, 8); q.addColorStop(0, '#ffe9ab'); q.addColorStop(.5, '#f8b53d'); q.addColorStop(.6, '#c97716'); q.addColorStop(1, '#ffc75c'); col = q; } x.fillStyle = col; x.fillText(s, 0, 0); x.restore(); }; }
-function fond(x, c, y = 760) { x.fillStyle = '#050506'; x.fillRect(0, 0, 1080, 1920); const g = x.createRadialGradient(540, y, 40, 540, y, 1000); g.addColorStop(0, c + '66'); g.addColorStop(1, c + '00'); x.fillStyle = g; x.fillRect(0, 0, 1080, 1920); }
-const rond = (x, i, a, b, s, r = .2) => { x.save(); x.beginPath(); x.roundRect(a, b, s, s, s * r); x.clip(); x.drawImage(i, a, b, s, s); x.restore(); };
+export const img = u => new Promise((ok, non) => { const i = new Image(); i.onload = () => ok(i); i.onerror = non; i.src = u; });
+export const lettres = () => Promise.all([document.fonts.load('italic 900 90px Inter'), document.fonts.load('800 50px Inter'), document.fonts.load('600 40px Inter')]).catch(() => {});
+export function pinceau(x) { x.textAlign = 'center'; return (s, y, f, col, m = 900) => { x.font = f; const w = x.measureText(s).width; x.save(); x.translate(540, y); if (w > m) x.scale(m / w, m / w); if (col === 'or') { const q = x.createLinearGradient(0, -90, 0, 8); q.addColorStop(0, '#ffe9ab'); q.addColorStop(.5, '#f8b53d'); q.addColorStop(.6, '#c97716'); q.addColorStop(1, '#ffc75c'); col = q; } x.fillStyle = col; x.fillText(s, 0, 0); x.restore(); }; }
+export function fond(x, c, y = 760) { x.fillStyle = '#050506'; x.fillRect(0, 0, 1080, 1920); const g = x.createRadialGradient(540, y, 40, 540, y, 1000); g.addColorStop(0, c + '66'); g.addColorStop(1, c + '00'); x.fillStyle = g; x.fillRect(0, 0, 1080, 1920); }
+export const rond = (x, i, a, b, s, r = .2) => { x.save(); x.beginPath(); x.roundRect(a, b, s, s, s * r); x.clip(); x.drawImage(i, a, b, s, s); x.restore(); };
 // o : { d, n, but, unite, diplome: { titre, prenom, lignes: [[valeur, mot]], debut, fin, logos: [[url, gagné]] } }
 export async function carte({ d = 'pompes', n = 10, but = '', unite = '', diplome = null }) {
   const c = document.createElement('canvas'); c.width = 1080; c.height = 1920; const x = c.getContext('2d'), N = NIVEAUX[n - 1]; await lettres(); fond(x, N.couleur, diplome ? 700 : 820); const T = pinceau(x), L = await img(`logos/${d}-${n}.webp`);
@@ -28,4 +28,9 @@ export async function film({ d, n, but, unite }, avance = () => {}) {
       if (k > 0) { x.save(); x.globalAlpha = k; const s = 720 * (1.25 - .25 * k); rond(x, L, 540 - s / 2, 640 - s / 2, s); x.restore(); } T(k > .5 ? N.nom : `Niveau ${n}`, 210, 'italic 900 120px Inter', '#fff'); T(DISCIPLINES[d].nom, 1180, '800 60px Inter', '#d9cdbf'); T(String(but), 1440, 'italic 900 270px Inter', N.couleur); T(unite === 's' ? 'secondes' : unite, 1510, '800 50px Inter', '#fff'); T('INCREVABLE', 1680, 'italic 900 92px Inter', 'or'); const f = t > 2.1 ? Math.max(0, .8 - (t - 2.1) * 2.4) : 0; if (f) { x.fillStyle = `rgba(255,255,255,${f})`; x.fillRect(0, 0, 1080, 1920); }
     } catch (e) { return non(e); } t < D ? requestAnimationFrame(pas) : ok(); })(); });
   R.stop(); await fini; so?.fin(); A.q = q0; A.taille(w0 || 300, h0 || 300); return new Blob(B, { type: type.split(';')[0] });
+}
+// enregistre une animation dessinée par image(x, t) dans un cadre de 1080 x 1920
+export async function filmer({ duree, image, avance = () => {}, avant = () => {}, A }) {
+  const c = document.createElement('canvas'); c.width = 720; c.height = 1280; const x = c.getContext('2d', { alpha: false }), type = ['video/mp4;codecs=avc1.42E01E,mp4a.40.2', 'video/mp4', 'video/webm;codecs=vp9,opus', 'video/webm'].find(t => MediaRecorder.isTypeSupported(t)); if (!type) throw Error('format'); const st = c.captureStream(30), so = Son.flux(); if (so) st.addTrack(so.piste); const R = new MediaRecorder(st, { mimeType: type, videoBitsPerSecond: 6e6 }), B = []; R.ondataavailable = e => e.data.size && B.push(e.data); const fini = new Promise(r => { R.onstop = r; }), w0 = A?.w, h0 = A?.h; avant(A); R.start(); const t0 = performance.now();
+  await new Promise((ok, non) => { (function pas() { const t = (performance.now() - t0) / 1000; avance(Math.min(1, t / duree)); try { x.setTransform(2 / 3, 0, 0, 2 / 3, 0, 0); image(x, Math.min(t, duree)); } catch (e) { return non(e); } t < duree ? requestAnimationFrame(pas) : ok(); })(); }); R.stop(); await fini; so?.fin(); A?.taille(w0 || 300, h0 || 300); return new Blob(B, { type: type.split(';')[0] });
 }

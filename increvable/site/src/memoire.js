@@ -1,11 +1,12 @@
 // Progression gardée dans le téléphone. Rien n'est envoyé.
 import { NIVEAUX, CLES, DISCIPLINES } from './niveaux.js';
+import { grandPropre, cartesPropre } from './donnees90.js';
 const CLE = 'increvable-1', NB = NIVEAUX.length;
 export const jour = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 export const ajout = (s, n) => { const [a, m, d] = s.split('-').map(Number); return jour(new Date(a, m - 1, d + n)); }, semaine = s => { const [a, m, d] = s.split('-').map(Number); return new Date(a, m - 1, d).getDay(); };
 const discVide = () => ({ niveau: 0, etapes: {}, gagnes: {}, avec: {}, total: 0, record: 0, recordLe: null, fini: null });
 const REG = { son: true, volume: 80, voix: true, musique: 0, vibration: true, effets: true, sansSaut: false, chaise: false };
-const vide = () => ({ v: 2, disc: Object.fromEntries(CLES.map(d => [d, discVide()])), courante: 'pompes', jours: [], parJour: {}, debut: null, fini: null, prenom: '', consignes: {}, vus: {}, materiel: { barre: null, dips: null }, repos: [3, 0], badges: {}, defis: [], rate: {}, enCours: null, reglages: { ...REG } });
+const vide = () => ({ v: 2, disc: Object.fromEntries(CLES.map(d => [d, discVide()])), courante: 'pompes', jours: [], parJour: {}, debut: null, fini: null, prenom: '', consignes: {}, vus: {}, materiel: { barre: null, dips: null }, repos: [3, 0], badges: {}, defis: [], rate: {}, enCours: null, plans: [], grands: [], actif: '', cartes: cartesPropre(), reglages: { ...REG } });
 const ent = (x, a, b) => Math.min(b, Math.max(a, Math.round(Number(x)) || 0)), dat = s => typeof s === 'string' && /^\d{4}-\d\d-\d\d$/.test(s) ? s : null;
 function discPropre(o = {}) { const e = discVide(); e.niveau = ent(o.niveau, 0, NB); e.total = ent(o.total, 0, 1e7); e.record = ent(o.record, 0, 1e5); e.recordLe = dat(o.recordLe); e.fini = dat(o.fini); for (let n = 1; n <= NB; n++) { const g = dat(o.gagnes?.[n]); if (g) e.gagnes[n] = g; if (g && o.avec?.[n]) e.avec[n] = 1; const k = ent(o.etapes?.[n], 0, 3); if (k) e.etapes[n] = k; } return e; }
 function propre(o) {   // ne garde que ce qui est valable ; reprend aussi l'ancienne version (pompes seulement)
@@ -13,6 +14,8 @@ function propre(o) {   // ne garde que ce qui est valable ; reprend aussi l'anci
   if (o.v === 1) { e.disc.pompes = discPropre(o); if (o.consigne) e.consignes.pompes = 1; e.ancien = 1; } else for (const d of CLES) e.disc[d] = discPropre(o.disc?.[d]);
   e.jours = L; e.debut = dat(o.debut); e.prenom = typeof o.prenom === 'string' ? o.prenom.slice(0, 24) : ''; if (o.v === 2) e.fini = dat(o.fini); if (CLES.includes(o.courante)) e.courante = o.courante;
   if (o.v === 2) { for (const k of Object.keys(o.parJour || {}).filter(dat)) { const q = {}; for (const d of CLES) { const n = ent(o.parJour[k]?.[d], 0, 1e5); if (n) q[d] = n; } e.parJour[k] = q; } for (const d of CLES) { if (o.consignes?.[d]) e.consignes[d] = 1; if (dat(o.rate?.[d])) e.rate[d] = o.rate[d]; } for (const k of ['barre', 'dips']) e.materiel[k] = [true, false].includes(o.materiel?.[k]) ? o.materiel[k] : null; if (Array.isArray(o.repos)) e.repos = o.repos.filter(x => Number.isInteger(x) && x >= 0 && x < 7).slice(0, 5); for (const k in o.vus || {}) if (/^[a-z]{4,9}-[A-Za-z]$/.test(k)) e.vus[k] = 1; for (const k in o.badges || {}) if (/^[a-z0-9]{1,16}$/.test(k) && dat(o.badges[k])) e.badges[k] = o.badges[k]; if (Array.isArray(o.defis)) e.defis = o.defis.filter(dat).slice(-400); }
+  if (Array.isArray(o.plans)) e.plans = o.plans.filter(p => Array.isArray(p) && dat(p[0]) && Array.isArray(p[1])).map(p => [p[0], p[1].filter(x => Number.isInteger(x) && x >= 0 && x < 7).slice(0, 5)]).sort((a, b) => a[0] < b[0] ? -1 : 1).slice(-400);
+  if (Array.isArray(o.grands)) e.grands = o.grands.map(grandPropre).filter(Boolean).slice(-40); e.actif = typeof o.actif === 'string' ? o.actif.slice(0, 20) : ''; e.cartes = cartesPropre(o.cartes);
   const c = o.enCours; if (c && typeof c === 'object' && (c.d === undefined || CLES.includes(c.d))) e.enCours = { d: c.d || 'pompes', n: ent(c.n, 1, NB), etape: ent(c.etape, 0, 5), faites: ent(c.faites, 0, 1e4) };
   const r = o.reglages || {}; for (const k of ['son', 'voix', 'vibration', 'effets']) e.reglages[k] = r[k] !== false; e.reglages.volume = r.volume === undefined ? 80 : ent(r.volume, 0, 100); e.reglages.musique = ent(r.musique, 0, 4); e.reglages.sansSaut = !!(r.sansSaut || r.sansClaquee); e.reglages.chaise = !!r.chaise; return e;
 }
@@ -27,7 +30,11 @@ export const D = d => etat.disc[d], commence = () => CLES.some(d => D(d).niveau 
 export const possible = d => { const m = DISCIPLINES[d].materiel; return !m || etat.materiel[m] !== false; };
 export const finies = () => CLES.filter(d => D(d).fini), finaleOuverte = () => finies().length >= 3;
 export const etapeDe = (d, n) => D(d).gagnes[n] ? 4 : n < D(d).niveau ? 3 : D(d).etapes[n] || 0;   // 0-2 entraînement à faire, 3 épreuve, 4 gagné
-export const estRepos = s => etat.repos.includes(semaine(s));
+// plans : [date, repos] = les jours de repos qui valaient avant cette date. Changer son plan ne change jamais le passé.
+export const reposDe = s => etat.plans.find(p => s < p[0])?.[1] || etat.repos;
+const malade = s => etat.grands.some(g => g.pauses.some(p => s >= p[0] && (p[1] === null || s <= p[1])));
+export const estRepos = s => reposDe(s).includes(semaine(s)) || malade(s);
+export function changerRepos(L, auj = jour()) { if (etat.plans.at(-1)?.[0] !== auj) etat.plans.push([auj, [...etat.repos]]); etat.repos = [...L]; garder(); }
 export function serie(auj = jour()) {   // un jour de repos prévu ne casse pas la série
   const J = new Set(etat.jours); let d = auj, n = 0; if (!J.has(d)) d = ajout(d, -1); for (let k = 0; k < 4000; k++) { if (J.has(d)) n++; else if (!estRepos(d)) break; d = ajout(d, -1); } return n; }
 export const joursEntre = (a, b) => Math.round((new Date(b + 'T12:00') - new Date(a + 'T12:00')) / 864e5) + 1;
