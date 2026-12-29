@@ -14,12 +14,13 @@ Pompes, tractions, squats, abdos, dips : 10 niveaux par discipline, 50 logos, un
 - `src/poses.js` : les positions du corps. `src/scene.js` : caméras et piste. `src/decor.js` : barre, sol, effets.
 - `src/seance.js` : l'écran de séance. `src/app.js` et `src/annexes.js` : les autres écrans.
 - `src/donnees90.js` : règles, programmes, phrases, cartes et chances. `src/defi90.js` : le calcul des jours, de la flamme et des paquets.
+- `src/repas.js` : aliments, idées de repas et verres d’eau.
 - `src/jour.js`, `src/cartes.js`, `src/fin90.js`, `src/photos.js`, `src/flamme.js` : les écrans du défi.
 - `node outils/logos/images90.mjs` : refabrique les images des cases et des cartes.
 - `src/son.js` : musiques et bruitages, fabriqués par le code. `public/voix.json` : la voix.
 
 ## Vérifier
-- `npm run essai` : joue les 50 niveaux et le grand final, puis teste pause, fermeture, hors ligne, rythme et mise en page. Une partie seule : `npm run essai -- pompes tractions squats abdos dips debut cas plus ligne rythme pages depart paquets photo fin pages90`.
+- `npm run essai` : joue les 50 niveaux et le grand final, puis teste pause, fermeture, hors ligne, rythme et mise en page. Une partie seule : `npm run essai -- pompes tractions squats abdos dips debut cas plus ligne rythme pages depart paquets photo fin repas pages90`.
 - `npm run logique` : vérifie les 90 jours, la glace, la pause et les chances, sans navigateur.
 - `node outils/film.mjs sortie.mp4 "X.programme(X.P.pretes()[3])"` : filme une séance avec son vrai son.
 

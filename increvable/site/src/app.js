@@ -12,6 +12,7 @@ import * as Q from './defi90.js';
 import { aujourdhui, defi, moi, depart } from './jour.js';
 import { cartes, surAccueil } from './cartes.js';
 import { CARTES } from './donnees90.js';
+import * as Repas from './repas.js';
 import { toutEffacer } from './photos.js';
 import { bibliotheque, trophees, reglages, autres, semaine, ouvrirDefi } from './annexes.js';
 const E = () => M.etat, duree = sq => Math.round(sq.effort), options = () => ({ sansSaut: E().reglages.sansSaut, chaise: E().reglages.chaise });
@@ -159,6 +160,6 @@ export function remise() { const d = boite('<div class="pile"><h2>Tout effacer ?
 surAccueil(() => accueil()); poserMenu({ jour: () => accueil(), defi: () => defi(), seance: () => seances(), cartes: () => cartes(), moi: () => moi(), reglages });
 const lien = !CADRE && P.decoder(decodeURIComponent(location.hash)); if (lien) { history.replaceState(null, '', location.pathname + location.search); ouvrirDefi(lien); }
 else if (M.commence() && E().ancien) { delete E().ancien; M.garder(); materiel(() => { accueil(); info('Tes logos de pompes sont tous là. Et il y a 4 nouvelles disciplines.'); }); } else accueil();
-if (ESSAI) window.__essai = { CARTES, NIVEAUX, DISCIPLINES, CLES, athlete3D, posture, sequence, echauffement, assembler, demo, M, P, Son, accueil, niveau, parcours, gagne, finDiscipline, finTotale, programme, seances, duJour, defi, moi, depart, cartes, Q, bibliotheque, trophees, reglages, semaine, autres, resultat, jouer, test, chauffer };
+if (ESSAI) window.__essai = { Repas, CARTES, NIVEAUX, DISCIPLINES, CLES, athlete3D, posture, sequence, echauffement, assembler, demo, M, P, Son, accueil, niveau, parcours, gagne, finDiscipline, finTotale, programme, seances, duJour, defi, moi, depart, cartes, Q, bibliotheque, trophees, reglages, semaine, autres, resultat, jouer, test, chauffer };
 if (!CADRE && 'serviceWorker' in navigator && !ESSAI) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 setTimeout(() => athlete3D().catch(() => {}), 1200);   // prépare l'athlète en avance
