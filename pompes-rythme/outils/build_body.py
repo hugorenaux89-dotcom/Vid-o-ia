@@ -1,8 +1,9 @@
 """Construit assets/corps.bin : corps CC0 officiel de MakeHuman + muscles sculptés.
    MH=/chemin/makehuman python3 build_body.py ../assets"""
 from base import *
-import json, sys
+import json, sys, os
 from scipy.sparse import coo_matrix, vstack, diags
+NIV=int(os.environ.get('NIVEAU','3'))   # finesse du buste : 3 pour la vidéo, 2 pour le site
 OUT=sys.argv[1] if len(sys.argv)>1 else '.'
 v,f,J,B,poids=load()
 n0=13380; v=v[:n0]; f=f.astype(np.int64)
@@ -36,7 +37,7 @@ for S_ in 'LR':
         a0=J[f'{A}.{S_}____head'];b0=J[f'{Bb}.{S_}____head'];ab=b0-a0
         t=np.clip(((v-a0)@ab)/(ab@ab),0,1); q=v-(a0+t[:,None]*ab)
         forme=np.sin(np.pi*np.clip(.16+t*.80,0,1))**.7 if A=='upperarm01' else np.interp(t,[0,.12,.35,.65,.85,1],[.4,.7,1.1,1.9,2.2,1.6])
-        v=v+q*(k*forme*sum(W[:,idx[f'{o}.{S_}']] for o in os_))[:,None]
+        v=v+q*(k*float(os.environ.get('MUSCLE','1'))*forme*sum(W[:,idx[f'{o}.{S_}']] for o in os_))[:,None]
 # trapèzes
 hx=np.abs(v[:,0]); v[:,1]+=.20*np.exp(-((hx-1.15)/.50)**2)*np.clip((v[:,1]-6.3)/.5,0,1)*np.clip((7.9-v[:,1])/.5,0,1)*np.clip((.7-v[:,2])/.7,0,1)
 # ---------- régions ----------
@@ -142,7 +143,7 @@ def muscles(p,W):
         m=(w0+w1)/2
         arm([(-.12,m-12),(.06,w0),(.42,w0+4),(e,m-9),(1.02,m-6),(1.02,m+6),(e,m+9),(.42,w1-4),(.06,w1),(-.12,m+12)],lon(.10),0,.055,t2,th2,ok2)
     pec=front&(lig<.04)&(ax<2.6)&(y>4.5)&(y<6.62); ph[pec]=tilt[pec]
-    g=np.clip(best,0,None); h=.85*bg*(1-np.exp(-g/.09)); h[best<=0]=0
+    g=np.clip(best,0,None); h=.85*(.45+.55*float(os.environ.get('MUSCLE','1')))*bg*(1-np.exp(-g/.09)); h[best<=0]=0
     sm=np.clip(best/.07,0,1); sm=sm*sm*(3-2*sm)
     return h,rd*sm,ph,sm
 out=[];
@@ -158,8 +159,8 @@ def emit(name,p,W,F,det):
         for _ in range(140): p=p+k[:,None]*(A@p-p)
         n=normals(p,F)
         h,r,ph,sm=muscles(p,W)
-        for _ in range(7): h=.4*h+.6*(A@h)
-        for _ in range(22): r=.4*r+.6*(A@r)
+        for _ in range(7 if NIV>2 else 2): h=.4*h+.6*(A@h)
+        for _ in range(22 if NIV>2 else 6): r=.4*r+.6*(A@r)
         fade=np.clip((7.75-p[:,1])/.4,0,1)
         edge=np.clip((sum(W[:,idx[f'wrist.{s}']] for s in 'LR')),0,1); fade*=1-np.clip(edge*1.6,0,1)
         fade*=np.clip((p[:,1]-1.6)/.6,0,1)*(abs(p[:,0])<3)+(abs(p[:,0])>=3)
@@ -180,7 +181,7 @@ def emit(name,p,W,F,det):
     o=np.argsort(-W,1)[:,:4]; w=np.take_along_axis(W,o,1); w=w-np.sort(W,1)[:,-5][:,None]*.999; w/=w.sum(1,keepdims=True)
     tri=np.concatenate([F[:,[0,1,2]],F[:,[0,2,3]]])
     out.append(dict(name=name,p=p,n=n,a=np.stack([r,ph,sm,cav],1),si=o,sw=w,tri=tri)); print(name,len(p),len(tri))
-emit('buste',*part(3,fine),True); emit('mains',*part(1,fh),False); emit('jambes',*part(1,legf),False)
+emit('buste',*part(NIV,fine),True); emit('mains',*part(1,fh),False); emit('jambes',*part(1 if NIV>2 else 0,legf),False)
 # ---------- tête lisse ovoïde ----------
 nu,nv=96,72; u,w=np.meshgrid(np.linspace(0,2*np.pi,nu,endpoint=False),np.linspace(0,np.pi,nv)); 
 Y=np.cos(w); R=np.sin(w); k=1+.16*Y-.05*Y**2      # crâne plus large, menton plus fin

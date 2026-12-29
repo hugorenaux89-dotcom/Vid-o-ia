@@ -1,0 +1,6 @@
+// npm run build : assemble le site dans dist/
+import { build } from 'esbuild'; import fs from 'fs'; import path from 'path'; import { createHash } from 'crypto';
+const R = path.join(import.meta.dirname, '..'), D = path.join(R, 'dist'); fs.rmSync(D, { recursive: true, force: true }); fs.cpSync(path.join(R, 'public'), D, { recursive: true });
+await build({ entryPoints: [path.join(R, 'src/app.js')], bundle: true, minify: true, format: 'esm', target: ['es2022', 'safari16'], outfile: path.join(D, 'app.js'), legalComments: 'none' });
+const liste = fs.readdirSync(D, { recursive: true, withFileTypes: true }).filter(f => f.isFile()).map(f => path.relative(D, path.join(f.parentPath, f.name))).sort(), h = createHash('sha256'); let t = 0; for (const f of liste) { const b = fs.readFileSync(path.join(D, f)); h.update(f).update(b); t += b.length; }
+fs.writeFileSync(path.join(D, 'sw.js'), fs.readFileSync(path.join(R, 'src/sw.js'), 'utf8').replace('__VERSION__', 'increvable-' + h.digest('hex').slice(0, 10)).replace('__FICHIERS__', JSON.stringify(['./', ...liste]))); console.log(liste.length, 'fichiers', (t / 1e6).toFixed(2), 'Mo ; app.js', (fs.statSync(path.join(D, 'app.js')).size / 1e3).toFixed(0), 'Ko');
