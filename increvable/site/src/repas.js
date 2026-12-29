@@ -1,5 +1,6 @@
 // L'onglet Nutrition : eau, repas, photo du repas. Noté dans ce téléphone ; seule la photo d'un repas part chez Claude, à la demande, et n'est pas gardée. Calories cachées, à activer dans les réglages (18 ans et plus). Jamais d'objectif ni de jugement.
 import * as M from './memoire.js';
+import * as Pas from './pas.js';
 import { ALIMENTS, CATS, IDEES, NUTRI, RECETTES, FILTRES, quantite } from './aliments.js';
 import { $, $$, esc, I, pl, montrer, retour, vib, bruit, boite, info, dateFr, enQuittant, boutonReglages } from './ui.js';
 const E = () => M.etat; export const MOMENTS = ['Matin', 'Midi', 'Soir', 'Collation'];
@@ -58,15 +59,16 @@ const QUESTIONS = [
   { k: 'tai', t: 'Combien mesures-tu ?', u: 'cm', min: 120, max: 230, er: 'Vérifie ta taille, en centimètres. Par exemple 175.' },
   { k: 'poi', t: 'Combien pèses-tu ?', u: 'kg', min: 25, max: 300, er: 'Vérifie ton poids, en kilos.' },
   { k: 'act', t: 'Combien de sport par semaine ?', L: [[-1, 'Jamais', 'Je ne bouge pas du tout'], [0, '1 fois par semaine'], [1, '2 ou 3 fois par semaine'], [2, '4 ou 5 fois par semaine'], [3, 'Tous les jours', 'Ou un métier physique']] },
+  { k: 'pas', t: Pas.TITRE, L: Pas.CHOIX },
   { k: 'but', t: 'Tu veux…', L: [['garder', 'Rester comme je suis'], ['muscle', 'Prendre du muscle', 'Un peu plus de calories'], ['moins', 'Perdre un peu de poids', 'Un peu moins de calories, sans régime dur']] }];
 const liste = R => { const lo = R.tai ? poidsConseil(R.tai)[0] : 0; return QUESTIONS.filter(q => !(R.age < 18) || q.k !== 'but').concat(!(R.age < 18) && R.but === 'moins' && R.poi - 1 >= lo ? { k: 'cib', t: 'Ton poids cible ?', u: 'kg', min: lo, max: R.poi - .5, d: `Pour ta taille, un poids sain va de ${poidsConseil(R.tai).join(' à ')} kg.`, er: `Choisis entre ${kg(lo)} et ${kg(R.poi - .5)}. En dessous de ${lo} kg, ce ne serait pas bon pour ta santé.` } : []); };
 // `fin` : la suite. Au premier lancement, c'est la question sur le matériel ; sinon, le journal
 export function profil(i = 0, R = { ...E().profil }, fin = () => nutrition()) {
   const Q = liste(R), q = Q[i], sortir = () => { E().reglages.profilVu = true; M.garder(); fin(); };
   montrer('profil', `<div class="page plein">${retour(i ? 'Retour' : E().profil ? 'Nutrition' : 'Plus tard')}<div class="pas-p" role="img" aria-label="Question ${i + 1} sur ${Q.length}">${Q.map((_, n) => `<i class="${n <= i ? 'ok' : ''}"></i>`).join('')}</div>${i ? '' : '<p class="doux" style="margin-bottom:10px">Quelques questions pour savoir de combien de calories tu as besoin.</p>'}<h1>${q.t}</h1>${q.d ? `<p class="doux" style="margin-top:12px">${q.d}</p>` : ''}
-  ${q.L ? `<div class="choix-p">${q.L.map(([v, n, d]) => `<button data-v="${v}" aria-pressed="${R[q.k] === v}"><b>${n}</b>${d ? `<small>${d}</small>` : ''}</button>`).join('')}</div>` : `<label class="nombre-p"><input id="val" type="text" inputmode="decimal" maxlength="5" autocomplete="off" aria-label="${q.t}" value="${R[q.k] ? String(R[q.k]).replace('.', ',') : ''}"><span>${q.u}</span></label><p class="er-n" role="alert"></p><button class="btn" id="ok">Continuer</button>`}
+  ${q.L ? `<div class="choix-p">${q.L.map(([v, n, d]) => `<button data-v="${v}" aria-pressed="${(q.k === 'pas' ? E().reglages.pasBut : R[q.k]) === v}"><b>${n}</b>${d ? `<small>${d}</small>` : ''}</button>`).join('')}</div>` : `<label class="nombre-p"><input id="val" type="text" inputmode="decimal" maxlength="5" autocomplete="off" aria-label="${q.t}" value="${R[q.k] ? String(R[q.k]).replace('.', ',') : ''}"><span>${q.u}</span></label><p class="er-n" role="alert"></p><button class="btn" id="ok">Continuer</button>`}
   <p class="doux pousse" style="padding-top:24px">Tes réponses restent dans ce téléphone.${E().profil && !i ? '</p><button class="btn lien" id="sans">Enlever mon repère</button>' : '</p>'}</div>`);
-  const suite = v => { R[q.k] = v; if (R.but !== 'moins') delete R.cib; if (i + 1 >= liste(R).length) return R.age < 18 ? resultatJeune(R, fin) : resultat(R, fin); profil(i + 1, R, fin); };
+  const suite = v => { if (q.k === 'pas') Pas.choisir(v); else R[q.k] = v; if (R.but !== 'moins') delete R.cib; if (i + 1 >= liste(R).length) return R.age < 18 ? resultatJeune(R, fin) : resultat(R, fin); profil(i + 1, R, fin); };
   $('#r').onclick = () => i ? profil(i - 1, R, fin) : sortir(); $$('[data-v]').forEach((b, n) => b.onclick = () => suite(q.L[n][0])); if ($('#sans')) $('#sans').onclick = () => { E().reglages.calBut = null; E().profil = null; E().poids = {}; sortir(); };
   if ($('#val')) { const e = $('#val'); e.focus({ preventScroll: true }); $('#ok').onclick = () => { let v = Number(e.value.trim().replace(',', '.')); if (q.k === 'tai' && v >= 1.2 && v <= 2.3) v *= 100; v = 'poi cib'.includes(q.k) ? Math.round(v * 10) / 10 : Math.round(v); if (!(v >= q.min && v <= q.max)) { $('.er-n').textContent = q.er; return e.focus(); } suite(v); }; e.onkeydown = x => { if (x.key === 'Enter') $('#ok').click(); }; }
 }

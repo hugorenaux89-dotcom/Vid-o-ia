@@ -12,6 +12,7 @@ import { duJour, seances } from './app.js';
 import { trophees, reglages, surMoi } from './annexes.js';
 import { cartes } from './cartes.js';
 import * as Prog from './programme.js';
+import * as Pas from './pas.js';
 import { finDefi, bilanDefi, partagerDefi } from './fin90.js';
 const E = () => M.etat, SEM = [[1, 'lundi'], [2, 'mardi'], [3, 'mercredi'], [4, 'jeudi'], [5, 'vendredi'], [6, 'samedi'], [0, 'dimanche']], maj = s => s[0].toUpperCase() + s.slice(1), attendre = ms => new Promise(r => setTimeout(r, ms));
 const MEDECIN = 'Si tu as une maladie, une blessure ou un doute, demande à un médecin.';
@@ -36,10 +37,12 @@ export function aujourdhui(forcee) {
   $('#go').onclick = () => st === 'bout' ? finDefi(g) : st === 'pause' ? (Q.reprendre(), aujourdhui(), info('Content de te revoir. Va doucement.')) : S.go(); $$('[data-g]').forEach(b => b.onclick = () => { E().actif = b.dataset.g; hierVu = false; M.garder(); aujourdhui(); }); if ($('#pq')) $('#pq').onclick = () => cartes(); if (st !== 'pause') lister(g, j, auj, peutHier); lienNutri(); if (R.plein || R.paquets || R.etapes.length) feter(R.plein === g || !R.plein ? R : { ...R });
 }
 // le repère d'eau atteint coche « L'eau d'abord » dans tous les défis du jour ; redescendre la décoche si c'est l'eau notée qui l'avait cochée
-const parEau = new Set(), lienNutri = () => { const b = $('#nut'); if (b) b.onclick = () => nutrition(); };
+const tout = new Set(), lienNutri = () => { const b = $('#nut'); if (b) b.onclick = () => nutrition(); };
 const rangNutri = () => `<section class="rangs"><button class="rang" id="nut"><span><b>Eau et repas</b><small>${resumeNutri()}</small></span>${I.plus}</button></section>`;
-surEau(async atteint => { const auj = M.jour(); let R = null, pq = 0; const et = []; for (const x of Q.actifs()) { if (Q.statut(x, auj) !== 'cours' || !Q.reglesDuJour(x, auj).includes('eau')) continue; const cle = x.id + auj, ok = Q.faite(x, auj, 'eau'); if (atteint ? ok : !ok || !parEau.has(cle)) continue; const r = Q.toucher(x, auj, 'eau', auj); if (!r) continue; atteint ? parEau.add(cle) : parEau.delete(cle); pq += r.paquets; et.push(...r.etapes); R = { ...r, plein: r.plein || R?.plein }; }
-  if (R?.fait) { bruit('metal', .4); info('Ta règle « L’eau d’abord » est cochée.'); } if (R && (R.plein || pq || et.length)) await feter({ ...R, paquets: pq, etapes: et }); });
+// `ok(défi)` : la règle est-elle remplie ? Ne décoche que ce qui avait été coché tout seul.
+async function cocher(k, ok, texte) { const auj = M.jour(); let R = null, pq = 0; const et = []; for (const x of Q.actifs()) { if (Q.statut(x, auj) !== 'cours' || !Q.reglesDuJour(x, auj).includes(k)) continue; const cle = x.id + auj + k, atteint = ok(x), deja = Q.faite(x, auj, k); if (atteint ? deja : !deja || !tout.has(cle)) continue; const r = Q.toucher(x, auj, k, auj); if (!r) continue; atteint ? tout.add(cle) : tout.delete(cle); pq += r.paquets; et.push(...r.etapes); R = { ...r, plein: r.plein || R?.plein }; }
+  if (R?.fait) { bruit('metal', .4); info(texte); } if (R && (R.plein || pq || et.length)) await feter({ ...R, paquets: pq, etapes: et }); }
+surEau(atteint => cocher('eau', () => atteint, 'Ta règle « L’eau d’abord » est cochée.')); Pas.surPas(n => cocher('pas', g => n >= g.pas, 'Ta règle de pas est cochée.'));
 // liste des règles : appui long de 0,6 s pour cocher ou annuler
 function lister(g, j, auj, peutHier) {
   const z = $('#rg'), L = Q.reglesDuJour(g, j), dejaHier = j !== auj, faits = L.filter(k => Q.faite(g, j, k)).length, manque = peutHier ? Q.restantes(g, M.ajout(auj, -1)).length : 0;
@@ -77,8 +80,8 @@ export function depart() {
 const ligneRegle = r => `<span class="mini-r" style="--r:${r.coul || '#ffbe4d'}">${IR[r.ic]}</span>`;
 function choisirDefi() {
   montrer('choix90', `<div class="page">${retour('Retour')}<h1>Quel défi ?</h1><div class="pile" style="margin-top:20px"><button class="grande90 vif" id="full"><b class="titre">Défi complet</b><small>90 jours, 9 règles par jour</small><span class="ics">${NEUF.map(k => ligneRegle(REGLES[k])).join('')}</span></button><button class="grande90" id="mien"><b class="titre">Mon défi</b><small>Choisis de 3 à 12 habitudes</small></button></div><section><h2>Programmes prêts</h2><div class="rangs">${PROGRAMMES.slice(1).map(p => `<button class="rang" data-p="${p.id}"><span><b>${p.nom}</b><small>${p.dit}</small></span><em>${p.duree} j</em></button>`).join('')}</div></section></div>`);
-  const prend = p => { if (p.materiel && !M.possible('tractions')) return info('Il te faut une barre de traction. Dis-le dans les réglages si tu en as une.'); B = { prog: p.id, nom: p.nom, duree: p.duree, regles: [...p.regles], perso: [], pas: 10000, sport: p.sport }; quand(); };
-  $('#r').onclick = depart; $('#full').onclick = () => prend(PROGRAMMES[0]); $('#mien').onclick = () => { B = { prog: 'perso', nom: 'Mon défi', duree: 90, regles: ['seance', 'eau', 'sommeil'], perso: [], pas: 10000, sport: PROGRAMMES[0].sport, libre: true }; reglesPage(B, { titre: 'Mes habitudes', min: 3, max: 12, suite: quand, avant: choisirDefi }); }; $$('[data-p]').forEach(b => b.onclick = () => prend(PROGRAMMES.find(p => p.id === b.dataset.p)));
+  const prend = p => { if (p.materiel && !M.possible('tractions')) return info('Il te faut une barre de traction. Dis-le dans les réglages si tu en as une.'); B = { prog: p.id, nom: p.nom, duree: p.duree, regles: [...p.regles], perso: [], pas: Pas.objectif() || 10000, sport: p.sport }; quand(); };
+  $('#r').onclick = depart; $('#full').onclick = () => prend(PROGRAMMES[0]); $('#mien').onclick = () => { B = { prog: 'perso', nom: 'Mon défi', duree: 90, regles: ['seance', 'eau', 'sommeil'], perso: [], pas: Pas.objectif() || 10000, sport: PROGRAMMES[0].sport, libre: true }; reglesPage(B, { titre: 'Mes habitudes', min: 3, max: 12, suite: quand, avant: choisirDefi }); }; $$('[data-p]').forEach(b => b.onclick = () => prend(PROGRAMMES.find(p => p.id === b.dataset.p)));
 }
 // choix des règles : au départ, et plus tard pour les modifier
 function reglesPage(o, { titre, min, max, suite, avant, bouton = 'Continuer' }) {

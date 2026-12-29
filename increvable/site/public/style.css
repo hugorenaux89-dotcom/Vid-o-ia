@@ -162,3 +162,4 @@ html:has(#app:is([data-ecran=nutri],[data-ecran=repas],[data-ecran=photorepas],[
 .vie.demo{height:42dvh}
 .chiffres.deux-c{grid-template-columns:1fr 1fr}
 .prog .compte{font-size:min(8.6dvh,64px);line-height:1}[data-ecran=seances] .btn+#pro{margin-top:12px}
+.jauge{display:block;height:8px;margin-top:9px;border-radius:4px;background:#2b2725;overflow:hidden}.jauge i{display:block;height:100%;border-radius:4px;background:var(--or)}.pas-j.ok .coche{width:26px;height:26px;color:var(--or)}.petit-c output#pv{font-variant-numeric:tabular-nums}

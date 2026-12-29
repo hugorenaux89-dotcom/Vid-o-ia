@@ -18,10 +18,11 @@ Pompes, tractions, squats, abdos, dips : 10 niveaux par discipline, 50 logos, un
 - `src/jour.js`, `src/cartes.js`, `src/fin90.js`, `src/photos.js`, `src/flamme.js` : les écrans du défi.
 - `node outils/logos/images90.mjs` : refabrique les images des cases et des cartes.
 - `src/son.js` : musiques et bruitages, fabriqués par le code. `public/voix.json` : la voix (`outils/voix-eleven.py`, mots dans `outils/voix/mots.json`).
+- `src/pas.js` : objectif de pas et pas notés à la main.
 - `src/programme.js` : écrans du programme de 8 semaines. `src/plan.js` : ses règles. `src/mouvements.js` : ses exercices. Images : `node outils/logos/programme.mjs`.
 
 ## Vérifier
-- `npm run essai` : joue les 50 niveaux et le grand final, puis teste pause, fermeture, hors ligne, rythme et mise en page. Une partie seule : `npm run essai -- pompes tractions squats abdos dips prog debut cas plus ligne rythme pages depart paquets photo fin repas pages90`.
+- `npm run essai` : joue les 50 niveaux et le grand final, puis teste pause, fermeture, hors ligne, rythme et mise en page. Une partie seule : `npm run essai -- pompes tractions squats abdos dips prog pas debut cas plus ligne rythme pages depart paquets photo fin repas pages90`.
 - `npm run logique` : vérifie les 90 jours, la glace, la pause et les chances, sans navigateur.
 - `node outils/film.mjs sortie.mp4 "X.programme(X.P.pretes()[3])"` : filme une séance avec son vrai son.
 

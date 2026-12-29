@@ -3,6 +3,7 @@ import * as M from './memoire.js';
 import * as Son from './son.js';
 import * as G from './plan.js';
 import * as Q from './defi90.js';
+import * as Pas from './pas.js';
 import { DOUX, plusDoux } from './mouvements.js';
 import { enchainer, demoDouce, posture } from './sequence.js';
 import { lancerSeance, calme } from './seance.js';
@@ -41,9 +42,9 @@ function bravo(n, complet = true) {
 }
 
 // ---------- A7 et A2 : les questions ----------
-export function commencer(R) { const suite = () => sante(R || E().prog?.rep); E().profil || E().reglages.profilVu ? suite() : profil(0, {}, suite); }
+export function commencer(R) { NQ = 9; const suite = () => sante(R || E().prog?.rep); E().profil || E().reglages.profilVu ? suite() : profil(0, {}, () => { if (!Pas.jamaisDemande()) NQ = 8; suite(); }); }
 const entete = (i, n) => `${retour('Retour')}<div class="pas-p" role="img" aria-label="Question ${i} sur ${n}">${Array.from({ length: n }, (_, k) => `<i class="${k < i ? 'ok' : ''}"></i>`).join('')}</div>`;
-const NQ = 8;
+let NQ = 9;   // 8 quand l'objectif de pas vient d'être demandé avec l'âge et le poids
 function sante(av) {
   const R = { but: null, sait: null, gene: [], mat: [], jours: [1, 3, 5], temps: 10, calme: true, sante: false, ...(av ? structuredClone(av) : {}) };
   if (!av && E().materiel.barre) R.mat.push('barre'); if (!R.sait) { const f = (d, n) => M.D(d).niveau >= n ? 2 : M.D(d).niveau > 1 ? 1 : 0; R.sait = { pompes: f('pompes', 4), squats: f('squats', 4), tractions: f('tractions', 5), gainage: f('abdos', 4) }; }
@@ -77,11 +78,13 @@ function jours(R) {
 }
 const unChoix = (i, titre, L, val, avant, f) => { montrer('question', `<div class="page plein">${entete(i, NQ)}<h1>${titre}</h1><div class="choix-p">${L.map(([v, n, d], k) => `<button data-i="${k}" aria-pressed="${v === val}"><b>${n}</b>${d ? `<small>${d}</small>` : ''}</button>`).join('')}</div></div>`); $('#r').onclick = avant; $$('[data-i]').forEach(b => b.onclick = () => f(L[b.dataset.i][0])); };
 const temps = R => unChoix(7, 'Ton temps par séance ?', [[5, '5 minutes'], [10, '10 minutes'], [15, '15 minutes']], R.temps, () => jours(R), v => { R.temps = v; bruitChez(R); });
-const bruitChez = R => unChoix(8, 'Il faut éviter le bruit chez toi ?', [[true, 'Oui, pas de sauts'], [false, 'Je peux sauter']], R.calme, () => temps(R), v => { R.calme = v; resume(R); });
+const bruitChez = R => unChoix(8, 'Il faut éviter le bruit chez toi ?', [[true, 'Oui, pas de sauts'], [false, 'Je peux sauter']], R.calme, () => temps(R), v => { R.calme = v; sansPas(R) ? resume(R) : pasJour(R); });
+// pas de question sur les pas pour qui reste assis ou doit voir un médecin
+const sansPas = R => NQ === 8 || R.sante || R.gene.includes('a'), pasJour = R => Pas.demander(() => resume(R), { avant: () => bruitChez(R), entete: entete(9, NQ) });
 function resume(R) {
   const rep = G.repPropre(R), av = actuel(), L = G.resume(rep); L[1] = nomBut(rep.but);
   montrer('question', `<div class="page plein">${retour('Retour')}<h1>${av ? 'Ton programme change.' : 'Ton programme est prêt.'}</h1><ul class="liste-s grosse">${L.map(x => `<li>${x}</li>`).join('')}</ul><p style="margin-top:20px">8 semaines, en 4 étapes. Il s’adapte à toi après chaque séance.</p><p class="doux" style="margin-top:14px">${rep.but === 'perte' ? 'Le sport aide, mais personne ne peut promettre un nombre de kilos. ' : ''}${rep.sante ? 'Demande l’avis de ton médecin avant de commencer. ' : ''}${MEDECIN}</p><div class="pile pousse"><button class="btn" id="ok">Voir mon programme</button></div></div>`);
-  $('#r').onclick = () => bruitChez(R); $('#ok').onclick = () => { const auj = M.jour(); if (av) { av.rep = rep; av.num = Math.min(av.num, rep.jours.length); av.rempl = {}; av.bouge = []; av.facile = 0; av.msg = 'Tes réponses ont changé, ton programme aussi.'; } else { ranger(); E().prog = G.nouveau(rep, auj); }
+  $('#r').onclick = () => sansPas(R) ? bruitChez(R) : pasJour(R); $('#ok').onclick = () => { const auj = M.jour(); if (av) { av.rep = rep; av.num = Math.min(av.num, rep.jours.length); av.rempl = {}; av.bouge = []; av.facile = 0; av.msg = 'Tes réponses ont changé, ton programme aussi.'; } else { ranger(); E().prog = G.nouveau(rep, auj); }
     // les jours sans séance deviennent les jours de repos, aussi pour le défi 90 jours
     M.changerRepos([0, 1, 2, 3, 4, 5, 6].filter(j => !rep.jours.includes(j))); M.garder(); monProgramme(); };
 }
@@ -92,15 +95,15 @@ const faitAuj = P => G.faitLe(P, M.jour());
 function etat(P) { const auj = M.jour(), av = P.msg; if (G.reprendre(P, auj) !== '' || P.msg !== av) M.garder(); return { auj, fait: G.faitLe(P, auj), prevu: G.prevu(P, auj), S: G.duJourProg(P, auj), suite: G.prochaine(P, auj) }; }
 // pour la page du défi 90 jours : la séance du programme remplace celle du jour, tant qu'elle n'est pas faite
 export function duJour() { const P = actuel(); if (!P || faitAuj(P)) return null; const e = etat(P); return { d: 'pompes', n: nivDe(P), prevu: e.prevu, dure: minutes(e.S.minutes), pose: enBoucle(e.S.exos[0]), go: () => lancer(P, e.S) }; }
-const ligneMarche = P => { if (!marcheUtile(P)) return ''; const ok = P.marche.includes(M.jour()); return `<button class="rang marche ${ok ? 'ok' : ''}" id="mar" aria-pressed="${ok}"><span><b>Marcher 20 minutes</b><small>${ok ? 'Fait aujourd’hui' : 'À ton rythme. Touche quand c’est fait'}</small></span><i class="coche-r">${ok ? I.coche : ''}</i></button>`; };
-export const bloc = () => { const P = actuel(); return `<section class="rangs">${rang()}${P ? ligneMarche(P) : ''}</section>`; };
+const ligneMarche = P => { if (!marcheUtile(P) || Pas.objectif()) return ''; const ok = P.marche.includes(M.jour()); return `<button class="rang marche ${ok ? 'ok' : ''}" id="mar" aria-pressed="${ok}"><span><b>Marcher 20 minutes</b><small>${ok ? 'Fait aujourd’hui' : 'À ton rythme. Touche quand c’est fait'}</small></span><i class="coche-r">${ok ? I.coche : ''}</i></button>`; };
+export const bloc = () => { const P = actuel(); return `<section class="rangs">${rang()}${P ? ligneMarche(P) : ''}${Pas.rang()}</section>`; };
 export const rang = (cl = null) => { const P = actuel(), f = E().prog; return `<button class="rang ${cl ?? (P ? '' : 'vif')}" id="pro"><span><b>Mon programme</b><small>${P ? `Semaine ${P.sem} sur 8, séance ${P.num} sur ${P.rep.jours.length}` : f?.fini ? '8 semaines finies. Voir mon bilan' : '8 semaines faites pour toi, même en partant de zéro'}</small></span>${I.plus}</button>`; };
 export const lienRang = () => { if ($('#pro')) $('#pro').onclick = () => ouvrir(); };
-export function brancher(refaire) { lienRang(); if ($('#mar')) $('#mar').onclick = () => { const P = actuel(), j = M.jour(), ok = P.marche.includes(j), y = scrollY; P.marche = ok ? P.marche.filter(x => x !== j) : [...P.marche, j]; M.garder(); vib(25); refaire(); scrollTo(0, y); $('#mar')?.focus({ preventScroll: true }); }; }
+export function brancher(refaire) { lienRang(); Pas.brancher(refaire); if ($('#mar')) $('#mar').onclick = () => { const P = actuel(), j = M.jour(), ok = P.marche.includes(j), y = scrollY; P.marche = ok ? P.marche.filter(x => x !== j) : [...P.marche, j]; M.garder(); vib(25); refaire(); scrollTo(0, y); $('#mar')?.focus({ preventScroll: true }); }; }
 export const ouvrir = () => actuel() ? monProgramme() : E().prog?.fini ? bilan() : commencer();
 export function accueil() {
   const P = actuel(), scene = (h, p, b, reste, n, f, c) => { montrer('jour', `<div class="page maison" style="--c:${c}"><div class="scene0"><div class="vie" id="z"></div><div class="barre0"><b class="titre">INCREVABLE</b>${boutonReglages}</div><div class="bas0"><h1>${h}</h1><p>${p}</p>${b}</div></div>${reste}<section class="rangs" style="margin-top:16px"><button class="rang" id="dis"><span><b>Les 5 disciplines</b><small>Pompes, squats, abdos, dips, tractions</small></span>${I.plus}</button><button class="rang" id="d90"><span><b>Le défi 90 jours</b><small>Une case par jour</small></span>${I.plus}</button><button class="rang" id="nut"><span><b>Eau et repas</b><small>${resumeNutri()}</small></span>${I.plus}</button></section></div>`, { onglet: 'jour' }); vivre($('#z'), n, f, '', { fps: 40, douce: true }); $('#dis').onclick = () => seances(); $('#d90').onclick = () => departDefi(); $('#nut').onclick = () => nutrition(); brancher(() => accueil()); return true; };
-  if (!P) { if (!E().essai || E().prog?.fini || Object.values(E().disc).some(d => d.niveau)) return false; scene('Ton programme', '8 semaines faites pour toi, même en partant de zéro', '<button class="btn" id="go">Faire mon programme</button>', '', 2, enBoucle('marche'), '#ffb052'); $('#go').onclick = () => commencer(); return true; }
+  if (!P) { if (!E().essai || E().prog?.fini || Object.values(E().disc).some(d => d.niveau)) return false; scene('Ton programme', '8 semaines faites pour toi, même en partant de zéro', '<button class="btn" id="go">Faire mon programme</button>', `<section class="rangs">${Pas.rang()}</section>`, 2, enBoucle('marche'), '#ffb052'); $('#go').onclick = () => commencer(); return true; }
   const e = etat(P), S = e.S, n = nivDe(P), titre = `Semaine\u00a0${P.sem}, séance\u00a0${P.num}`, msg = P.msg && !e.fait ? `<p class="carte mess">${P.msg}</p>` : '';
   if (e.fait) scene('C’est fait.', `Prochaine séance : ${jourDit(e.suite)}`, '<button class="btn second" id="go">Voir mon programme</button>', bloc(), n, victoire, '#ffbe4d');
   else if (e.prevu) scene(`${titre} : ${S.minutes}\u00a0minutes`, nomF(P, S.foyer), '<button class="btn" id="go">Commencer</button>', msg + (S.adouci ? `<p class="carte mess">${S.adouci}</p>` : '') + bloc(), n, enBoucle(S.exos[0]), '#ffb052');
@@ -118,7 +121,7 @@ export function monProgramme() {
   ${P.rep.but === 'muscle' ? '<p class="doux" style="margin-top:18px">Pour tes muscles, mange des protéines à chaque repas : œufs, poisson, viande, lentilles, yaourt.</p>' : ''}
   <div class="pile" style="margin-top:28px"><button class="btn second" id="rep">Changer mes réponses</button><button class="btn lien" id="fin">Arrêter ce programme</button></div><p class="doux centre" style="margin-top:14px">${MEDECIN}</p></div>`, { onglet: 'jour' });
   function ligne2(s, n) { const f = P.faits.some(x => x.s === s && x.n === n), passe = s < P.sem || s === P.sem && n < P.num; return passe && !f ? '' : ligne(s, n); }
-  $('#r').onclick = () => chezMoi(); $$('[data-s]').forEach(b => b.onclick = () => detail(+b.dataset.s, +b.dataset.n)); if ($('#plan')) $('#plan').onclick = () => monPlan(); $('#rep').onclick = () => sante(P.rep);
+  $('#r').onclick = () => chezMoi(); $$('[data-s]').forEach(b => b.onclick = () => detail(+b.dataset.s, +b.dataset.n)); if ($('#plan')) $('#plan').onclick = () => monPlan(); $('#rep').onclick = () => commencer(P.rep);
   $('#fin').onclick = () => { const d = boite('<div class="pile"><h2>Arrêter ce programme ?</h2><p>Tes séances faites, tes logos et le reste de l’appli sont gardés. Tu pourras refaire un programme quand tu veux.</p><button class="btn" data-non>Je continue</button><button class="btn second" id="oui">Arrêter le programme</button></div>'); d.querySelector('#oui').onclick = () => { d.close(); ranger(); M.garder(); chezMoi(); }; };
 }
 function detail(s, n) {
@@ -162,10 +165,10 @@ export function logos() { const T = [...E().progs, E().prog].filter(Boolean), ha
 // ---------- A5 : « Mon plan », adultes qui veulent perdre du poids ----------
 export function monPlan() {
   const P = actuel(); if (!P || P.rep.but !== 'perte' || !adulte()) return monProgramme(); const auj = M.jour(), R = E().profil, lundi = M.ajout(auj, -((new Date(auj + 'T12:00').getDay() + 6) % 7)), J = Array.from({ length: 7 }, (_, i) => M.ajout(lundi, i)), cal = E().reglages.calBut, pts = f => `<div class="sem7">${J.map((j, i) => `<span class="${f(j)}"><i></i>${'LMMJVSD'[i]}</span>`).join('')}</div>`, sf = J.filter(j => G.faitLe(P, j)).length, mf = J.filter(j => P.marche.includes(j)).length;
-  montrer('plan', `<div class="page">${retour('Mon programme')}<h1>Mon plan</h1><section class="bloc"><h2>Mes séances</h2><p class="doux">${pl(sf, 'faite')} sur ${P.rep.jours.length} cette semaine</p>${pts(j => G.faitLe(P, j) ? 'ok' : j >= auj && G.prevu(P, j) ? 'prevu' : '')}</section>${marcheUtile(P) ? `<section class="bloc"><h2>Ma marche</h2><p class="doux">${pl(mf, 'jour')} cette semaine. Vise presque tous les jours.</p>${pts(j => P.marche.includes(j) ? 'ok' : '')}${ligneMarche(P)}</section>` : ''}
+  montrer('plan', `<div class="page">${retour('Mon programme')}<h1>Mon plan</h1><section class="bloc"><h2>Mes séances</h2><p class="doux">${pl(sf, 'faite')} sur ${P.rep.jours.length} cette semaine</p>${pts(j => G.faitLe(P, j) ? 'ok' : j >= auj && G.prevu(P, j) ? 'prevu' : '')}</section>${marcheUtile(P) ? `<section class="bloc"><h2>Ma marche</h2><p class="doux">${pl(mf, 'jour')} cette semaine. Vise presque tous les jours.</p>${pts(j => P.marche.includes(j) ? 'ok' : '')}${ligneMarche(P) || Pas.rang()}</section>` : Pas.objectif() ? `<section class="bloc">${Pas.rang()}</section>` : ''}
   <section class="bloc"><h2>Mes calories du jour</h2>${cal ? `<p class="eau-n"><b>${cal.k.toLocaleString('fr-FR')}</b> kcal</p><p class="doux">Elles ne baissent jamais si tu rates une séance. Si tu as faim, mange.</p>` : '<p class="doux">Pas encore calculées.</p>'}<button class="btn second" id="nu" style="margin-top:14px">${cal ? 'Ouvrir Nutrition' : 'Les calculer'}</button></section>
   ${R.but === 'moins' && R.cib ? objectif(R, false) : `<section class="bloc"><h2>Mon poids cible</h2><p class="doux">Choisis « Perdre un peu de poids » et ton poids cible : tu verras la durée et la courbe.</p><button class="btn second" id="ci" style="margin-top:14px">Choisir mon poids cible</button></section>`}<p class="doux" style="margin-top:18px">Le sport aide, mais personne ne peut promettre un nombre de kilos. ${MEDECIN}</p></div>`);
-  $('#r').onclick = () => monProgramme(); brancher(() => monPlan()); $('#nu').onclick = () => cal ? nutrition() : profil(0, { ...R }, () => monPlan()); if ($('#ci')) $('#ci').onclick = () => profil(5, { ...R, but: 'moins' }, () => monPlan()); if ($('#pes')) $('#pes').onclick = () => peser(() => monPlan());
+  $('#r').onclick = () => monProgramme(); brancher(() => monPlan()); $('#nu').onclick = () => cal ? nutrition() : profil(0, { ...R }, () => monPlan()); if ($('#ci')) $('#ci').onclick = () => profil(6, { ...R, but: 'moins' }, () => monPlan()); if ($('#pes')) $('#pes').onclick = () => peser(() => monPlan());
 }
 
 // ---------- A8 : « Ma vidéo », 10 secondes en vertical, ou l'image ----------

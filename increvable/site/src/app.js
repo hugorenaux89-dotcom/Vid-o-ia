@@ -14,6 +14,7 @@ import { cartes, surAccueil } from './cartes.js';
 import { CARTES } from './donnees90.js';
 import * as Repas from './repas.js';
 import * as Prog from './programme.js';
+import * as Pas from './pas.js';
 import { toutEffacer } from './photos.js';
 import { bibliotheque, trophees, reglages, autres, semaine, ouvrirDefi } from './annexes.js';
 const E = () => M.etat, duree = sq => Math.round(sq.effort), options = () => ({ sansSaut: E().reglages.sansSaut, chaise: E().reglages.chaise });
@@ -161,7 +162,7 @@ export function remise() { const d = boite('<div class="pile"><h2>Tout effacer ?
 // ---------- démarrage ----------
 surAccueil(() => accueil()); poserMenu({ jour: () => accueil(), defi: () => defi(), seance: () => seances(), cartes: () => cartes(), moi: () => moi(), nutri: () => Repas.nutrition(), reglages });
 const lien = !CADRE && P.decoder(decodeURIComponent(location.hash)); if (lien) { history.replaceState(null, '', location.pathname + location.search); ouvrirDefi(lien); }
-else if (M.commence() && E().ancien) { delete E().ancien; M.garder(); materiel(() => { accueil(); info('Tes logos de pompes sont tous là. Et il y a 4 nouvelles disciplines.'); }); } else if (M.commence() && !E().profil && !E().reglages.profilVu) Repas.profil(0, {}, () => accueil()); else accueil();
-if (ESSAI) window.__essai = { Prog, Repas, CARTES, NIVEAUX, DISCIPLINES, CLES, athlete3D, posture, sequence, echauffement, assembler, demo, M, P, Son, accueil, niveau, parcours, gagne, finDiscipline, finTotale, programme, seances, duJour, defi, moi, depart, cartes, Q, bibliotheque, trophees, reglages, semaine, autres, resultat, jouer, test, chauffer };
+else if (M.commence() && E().ancien) { delete E().ancien; M.garder(); materiel(() => { accueil(); info('Tes logos de pompes sont tous là. Et il y a 4 nouvelles disciplines.'); }); } else if (M.commence() && !E().profil && !E().reglages.profilVu) Repas.profil(0, {}, () => accueil()); else if (M.commence() && Pas.jamaisDemande()) Pas.demander(() => accueil()); else accueil();
+if (ESSAI) window.__essai = { Pas, Prog, Repas, CARTES, NIVEAUX, DISCIPLINES, CLES, athlete3D, posture, sequence, echauffement, assembler, demo, M, P, Son, accueil, niveau, parcours, gagne, finDiscipline, finTotale, programme, seances, duJour, defi, moi, depart, cartes, Q, bibliotheque, trophees, reglages, semaine, autres, resultat, jouer, test, chauffer };
 if (!CADRE && 'serviceWorker' in navigator && !ESSAI) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 setTimeout(() => athlete3D().catch(() => {}), 1200);   // prépare l'athlète en avance
