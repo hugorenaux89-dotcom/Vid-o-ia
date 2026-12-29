@@ -1,7 +1,7 @@
 """Fabrique public/voix.json : la voix de l'appli, une voix libre et naturelle, générée hors ligne.
    Modèle : Chatterbox Multilingual (licence MIT). Timbre : outils/voix/reference.wav, dite par la voix Piper « gilles » (enregistrements CC0).
    python3 voix-coach.py dire <dossier> <part/total> [mots séparés par |]   puis   python3 voix-coach.py unir <dossier> <sortie.json>
-   Un mot seul est mal dit : on en dit plusieurs à la suite, on découpe aux silences, Whisper relit, et la meilleure prise est gardée."""
+   Un mot seul est mal dit : on en dit plusieurs dans une même phrase, Whisper dit où est chaque mot, on découpe, il relit chaque morceau, et la meilleure prise est gardée."""
 import sys, json, os, re, base64, subprocess, tempfile, hashlib, difflib, unicodedata, random, glob, time
 import numpy as np, soundfile as sf
 ICI = os.path.dirname(os.path.abspath(__file__)); L = json.load(open(ICI + '/voix/mots.json')); D = sys.argv[2]; os.makedirs(D, exist_ok=True)
@@ -15,29 +15,54 @@ def prises(k): return [json.load(open(f)) | {'f': f[:-5] + '.wav'} for f in glob
 LONG = lambda t: '.' in t or ',' in t or len(t) > 24
 vise = lambda t: .28 + .058 * len(NB[int(t)] if t.isdigit() else t)
 def bonne(p): return p['note'] >= .9 and .5 < p['d'] / vise(p['t']) < 1.7
+def ranger(mots, T):   # quel morceau de la phrase entendue correspond à chaque mot voulu (dans l'ordre)
+    n, m = len(mots), len(T); S = [[-9] * (n + 1) for _ in range(m + 1)]; V = {}; S[0] = [0] * (n + 1)
+    for i in range(1, m + 1):
+        for j in range(1, n + 1):
+            S[i][j] = S[i][j - 1]; V[i, j] = V.get((i, j - 1))
+            for g in range(max(0, j - len(T[i - 1].split()) - 3), j):
+                s = difflib.SequenceMatcher(None, net(T[i - 1]), net(' '.join(x[0] for x in mots[g:j]))).ratio() + S[i - 1][g]
+                if s > S[i][j]: S[i][j] = s; V[i, j] = (g, j)
+    R = []; j = n
+    for i in range(m, 0, -1):
+        v = V.get((i, j)); R.append(v); j = v[0] if v else j
+    return R[::-1]
 def dire():
-    import torch; torch.set_num_threads(2); _l = torch.load; torch.load = lambda *a, **k: _l(*a, **{**k, 'map_location': 'cpu'})
+    import torch; torch.set_num_threads(4); _l = torch.load; torch.load = lambda *a, **k: _l(*a, **{**k, 'map_location': 'cpu'})
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS as C
     from faster_whisper import WhisperModel
-    w = WhisperModel('small', device='cpu', compute_type='int8', cpu_threads=2); c = C.from_pretrained(device=torch.device('cpu')); c.prepare_conditionals(ICI + '/voix/reference.wav', exaggeration=.5); SR = c.sr
-    a, n = map(int, sys.argv[3].split('/')); K = (sys.argv[4].split('|') if len(sys.argv) > 4 else list(L)); K = [k for i, k in enumerate(K) if (i // 4) % n == a]
-    def lire(y): x = np.interp(np.arange(0, len(y), SR / 16000), np.arange(len(y)), y).astype(np.float32); x = np.concatenate([np.zeros(6400, np.float32), x / (abs(x).max() + 1e-6) * .8, np.zeros(8000, np.float32)]); return ''.join(z.text for z in w.transcribe(x, language='fr', beam_size=1, temperature=0, without_timestamps=True)[0]).strip()
-    for tour in range(9):
-        reste = [k for k in K if sum(map(bonne, prises(k))) < (2 if tour < 4 else 1)]
-        if not reste: break
-        if tour: random.seed(tour); random.shuffle(reste)
-        courts = [k for k in reste if not LONG(L[k])]; G = [[k] for k in reste if LONG(L[k])] + [courts[i:i + 4] for i in range(0, len(courts), 4)]
-        for g in G:
-            T = [L[k].rstrip(' .!') for k in g]; T = [NB[int(t)] if t.isdigit() else t for t in T]; phrase = 'Allez, on y va. ' + ' '.join(t[0].upper() + t[1:] + ('.' if tour % 2 == 0 else ' !') for t in T)
-            graine = int(clef(phrase)[:6], 16) + tour; torch.manual_seed(graine); x = c.generate(phrase, language_id='fr', exaggeration=.5, cfg_weight=.3 + .1 * (tour % 3), temperature=.7).numpy().squeeze()
-            p = SR // 100; e = np.sqrt([np.mean(x[k:k + p] ** 2) for k in range(0, len(x) - p, p)]); m = np.r_[0, (e < max(.004, e.max() * .035)).astype(int), 0]; q = np.diff(m); R = [(A, B) for A, B in zip(np.where(q > 0)[0], np.where(q < 0)[0]) if B - A >= 8 and A > 15 and B < len(e) - 6]
-            fin = [A for A, B in zip(np.where(q > 0)[0], np.where(q < 0)[0]) if B >= len(e) - 1]; fin = fin[0] if fin else len(e)
-            if len(R) < len(g): print('--', phrase, len(R), flush=True); continue
-            R = sorted(sorted(R, key=lambda r: r[0] - r[1])[:len(g)]) if len(g) > 1 else [R[0]] if len(R) == 1 else [max(R[:2], key=lambda r: r[1] - r[0])]
-            for i, k in enumerate(g):
-                A = R[i][1] * p - 700; B = R[i + 1][0] * p + 1400 if i + 1 < len(g) else min(len(x), fin * p + 1400); y = x[max(0, A):B].copy()
-                if len(y) < 3000: continue
-                y[:240] *= np.linspace(0, 1, 240); y[-1000:] *= np.linspace(1, 0, 1000); lu = lire(y); note = difflib.SequenceMatcher(None, net(T[i]), net(lu)).ratio(); d = (len(y) - 2100) / SR
+    w = WhisperModel('small', device='cpu', compute_type='int8', cpu_threads=4); c = C.from_pretrained(device=torch.device('cpu')); c.prepare_conditionals(ICI + '/voix/reference.wav', exaggeration=.5); SR = c.sr; p = SR // 200
+    a, n = map(int, sys.argv[3].split('/')); K = sys.argv[4].split('|') if len(sys.argv) > 4 else list(L)
+    seize = lambda x: np.interp(np.arange(0, len(x), SR / 16000), np.arange(len(x)), x).astype(np.float32)
+    TOUS = 'Les nombres : ' + ', '.join(NB[1:]) + '.'   # un mot tout seul est dur à reconnaître : on dit à Whisper qu'il s'agit d'un nombre, à lui de trouver lequel
+    def lire(y, nb): x = seize(y); x = np.concatenate([np.zeros(6400, np.float32), x / (abs(x).max() + 1e-6) * .8, np.zeros(8000, np.float32)]); return ''.join(z.text for z in w.transcribe(x, language='fr', beam_size=5, temperature=0, without_timestamps=True, initial_prompt=TOUS if nb else 'Exercices : pompes, squats, dips, abdos, tractions, fentes, planche.')[0]).strip()
+    for tour in range(8):
+        reste = [k for k in K if sum(map(bonne, prises(k))) < (2 if tour < 3 else 1)]; G = []
+        for z in range(0, 30, 10):   # les nombres se disent en comptant
+            if any(str(i) in reste for i in range(z + 1, z + 11)): G.append([str(i) for i in range(z + 1, z + 11)])
+        autres = [k for k in reste if not k.isdigit()]; random.seed(100 + tour); random.shuffle(autres); G += [autres[i:i + 5] for i in range(0, len(autres), 5)]
+        if not G: break
+        for ig, g in enumerate(G):
+            if ig % n != a: continue
+            T = [L[k].rstrip(' .!') for k in g]; T = [NB[int(t)] if t.isdigit() else t for t in T]; nb = g[0].isdigit()
+            phrase = 'Allez, on compte ensemble. ' + ', '.join(T) + '.' if nb else 'Allez, on y va ensemble. ' + ' '.join(t[0].upper() + t[1:] + ('.' if tour % 2 == 0 else ' !') for t in T)
+            graine = int(clef(phrase)[:6], 16) + tour; brut = f'{D}/phrase-{graine}.npy'
+            if os.path.exists(brut): x = np.load(brut)
+            else: torch.manual_seed(graine); x = c.generate(phrase, language_id='fr', exaggeration=.5, cfg_weight=.3 + .1 * (tour % 3), temperature=.6).numpy().squeeze(); np.save(brut, x)
+            mots = [(re.sub(r'[^\w\s\'’-]', '', m.word).strip(), m.start, m.end) for z in w.transcribe(seize(x), language='fr', word_timestamps=True, temperature=0)[0] for m in z.words]; mots = [m for m in mots if m[0]]
+            e = np.sqrt([np.mean(x[i:i + p] ** 2) for i in range(0, len(x) - p, p)]); e = np.convolve(e, np.ones(3) / 3, 'same')
+            sourd = max(.0025, e.max() * .03)
+            def debut(j):   # dernier silence juste avant le mot j
+                if j >= len(mots): return len(e)
+                u = int(max(0, (mots[j - 1][1] + mots[j - 1][2]) / 2 if j else 0, mots[j][1] - .35) * 200); v = max(u + 2, min(len(e), int((mots[j][1] + .08) * 200))); q = np.where(e[u:v] < sourd)[0]; return u + int(q[-1] if len(q) else np.argmin(e[u:v]))
+            for i, v in enumerate(ranger(mots, T)):
+                if not v: continue
+                k = g[i]; A = debut(v[0]); B = debut(v[1])
+                while A < B - 20 and e[A] < e.max() * .012: A += 1
+                while B > A + 20 and e[B - 1] < e.max() * .015: B -= 1
+                y = x[max(0, A * p - 500):B * p + 900].copy()
+                if len(y) < 3500: continue
+                y[:200] *= np.linspace(0, 1, 200); y[-700:] *= np.linspace(1, 0, 700); lu = lire(y, nb); note = difflib.SequenceMatcher(None, net(T[i]), net(lu)).ratio(); d = (len(y) - 1400) / SR
                 f = f'{D}/{clef(k)}-{graine}'; sf.write(f + '.wav', y, SR); json.dump({'k': k, 't': L[k].rstrip(' .!'), 'note': note, 'd': d, 'lu': lu}, open(f + '.json', 'w')); print(tour, f'{note:.2f} {d:.2f}s {T[i]} -> {lu}', flush=True)
     print('FINI', flush=True)
 def unir():
