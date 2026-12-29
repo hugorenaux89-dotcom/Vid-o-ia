@@ -20,7 +20,7 @@ export let elastique = false; const secoursLogo = (d, n) => `<img class="sec" sr
 // ---------- premier jour ----------
 export function bienvenue() {
   montrer('accueil', `<div class="page plein accueil"><div class="vie heros" id="z"></div><div class="devant"><h1 class="or">INCREVABLE</h1><p class="accroche">Tiens le tempo.<br>Deviens increvable.</p><p class="doux">Des séances dures, moins d’une minute.<br>10 niveaux, puis une vraie fin.</p></div><div class="pile pousse"><button class="btn" id="go">Commencer</button></div></div>`);
-  vivre($('#z'), 10, souffle('pompes'), secoursLogo('pompes', 10), { douce: true }); $('#go').onclick = () => { Son.reveiller(); materiel(() => choisir()); };
+  vivre($('#z'), 10, souffle('pompes'), secoursLogo('pompes', 10), { douce: true }); $('#go').onclick = () => { Son.reveiller(); const suite = () => materiel(() => choisir()); E().profil || E().reglages.profilVu ? suite() : Repas.profil(0, {}, suite); };
 }
 export function materiel(suite) {
   const q = (t, L, f, d) => { montrer('materiel', `<div class="page plein"><h1>${t}</h1><p class="doux" style="margin-top:12px">Tu pourras changer dans les réglages.</p><div class="illu"><img src="disciplines/${d}.webp" width="480" height="480" alt=""></div><div class="pile pousse">${L.map(([a], i) => `<button class="btn second" data-i="${i}">${a}</button>`).join('')}</div></div>`); $$('[data-i]').forEach(b => b.onclick = () => { f(L[b.dataset.i][1]); }); };
@@ -159,7 +159,7 @@ export function remise() { const d = boite('<div class="pile"><h2>Tout effacer ?
 // ---------- démarrage ----------
 surAccueil(() => accueil()); poserMenu({ jour: () => accueil(), defi: () => defi(), seance: () => seances(), cartes: () => cartes(), moi: () => moi(), nutri: () => Repas.nutrition(), reglages });
 const lien = !CADRE && P.decoder(decodeURIComponent(location.hash)); if (lien) { history.replaceState(null, '', location.pathname + location.search); ouvrirDefi(lien); }
-else if (M.commence() && E().ancien) { delete E().ancien; M.garder(); materiel(() => { accueil(); info('Tes logos de pompes sont tous là. Et il y a 4 nouvelles disciplines.'); }); } else accueil();
+else if (M.commence() && E().ancien) { delete E().ancien; M.garder(); materiel(() => { accueil(); info('Tes logos de pompes sont tous là. Et il y a 4 nouvelles disciplines.'); }); } else if (M.commence() && !E().profil && !E().reglages.profilVu) Repas.profil(0, {}, () => accueil()); else accueil();
 if (ESSAI) window.__essai = { Repas, CARTES, NIVEAUX, DISCIPLINES, CLES, athlete3D, posture, sequence, echauffement, assembler, demo, M, P, Son, accueil, niveau, parcours, gagne, finDiscipline, finTotale, programme, seances, duJour, defi, moi, depart, cartes, Q, bibliotheque, trophees, reglages, semaine, autres, resultat, jouer, test, chauffer };
 if (!CADRE && 'serviceWorker' in navigator && !ESSAI) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 setTimeout(() => athlete3D().catch(() => {}), 1200);   // prépare l'athlète en avance
