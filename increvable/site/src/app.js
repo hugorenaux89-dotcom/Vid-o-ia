@@ -13,14 +13,15 @@ import { aujourdhui, defi, moi, depart } from './jour.js';
 import { cartes, surAccueil } from './cartes.js';
 import { CARTES } from './donnees90.js';
 import * as Repas from './repas.js';
+import * as Prog from './programme.js';
 import { toutEffacer } from './photos.js';
 import { bibliotheque, trophees, reglages, autres, semaine, ouvrirDefi } from './annexes.js';
 const E = () => M.etat, duree = sq => Math.round(sq.effort), options = () => ({ sansSaut: E().reglages.sansSaut, chaise: E().reglages.chaise });
 export let elastique = false; const secoursLogo = (d, n) => `<img class="sec" src="${logo(d, n)}" alt="">`;
 // ---------- premier jour ----------
 export function bienvenue() {
-  montrer('accueil', `<div class="page plein accueil"><div class="vie heros" id="z"></div><div class="devant"><h1 class="or">INCREVABLE</h1><p class="accroche">Tiens le tempo.<br>Deviens increvable.</p><p class="doux">Des séances dures, moins d’une minute.<br>10 niveaux, puis une vraie fin.</p></div><div class="pile pousse"><button class="btn" id="go">Commencer</button></div></div>`);
-  vivre($('#z'), 10, souffle('pompes'), secoursLogo('pompes', 10), { douce: true }); $('#go').onclick = () => { Son.reveiller(); const suite = () => materiel(() => choisir()); E().profil || E().reglages.profilVu ? suite() : Repas.profil(0, {}, suite); };
+  montrer('accueil', `<div class="page plein accueil"><div class="vie heros" id="z"></div><div class="devant"><h1 class="or">INCREVABLE</h1><p class="accroche">Tu veux essayer ?<br>30 secondes.</p></div><div class="pile pousse"><button class="btn" id="go">C’est parti</button><button class="btn lien" id="sans">Passer l’essai</button></div></div>`);
+  vivre($('#z'), 10, souffle('pompes'), secoursLogo('pompes', 10), { douce: true }); $('#go').onclick = () => { Son.reveiller(); Prog.essayer(); }; $('#sans').onclick = () => { Son.reveiller(); const suite = () => materiel(() => choisir()); E().profil || E().reglages.profilVu ? suite() : Repas.profil(0, {}, suite); };
 }
 export function materiel(suite) {
   const q = (t, L, f, d) => { montrer('materiel', `<div class="page plein"><h1>${t}</h1><p class="doux" style="margin-top:12px">Tu pourras changer dans les réglages.</p><div class="illu"><img src="disciplines/${d}.webp" width="480" height="480" alt=""></div><div class="pile pousse">${L.map(([a], i) => `<button class="btn second" data-i="${i}">${a}</button>`).join('')}</div></div>`); $$('[data-i]').forEach(b => b.onclick = () => { f(L[b.dataset.i][1]); }); };
@@ -45,15 +46,16 @@ function conseil(d, max) {
 const etapeAJouer = (d, n) => Math.min(3, M.etapeDe(d, n));
 export const accueil = forcee => M.commence() ? aujourdhui(forcee) : bienvenue();
 // quelle séance aujourd'hui : discipline, niveau, étape et durée
-export function duJour(forcee) { const g = Q.courant(), d = typeof forcee === 'string' && M.D(forcee).niveau ? forcee : g ? Q.seanceDuJour(g) : P.disciplineDuJour(), n = Math.max(1, M.D(d).niveau), e = etapeAJouer(d, n); return { d, n, e, s: duree(sequence(d, n, e, options())), go: () => { if (!M.D(d).niveau) { M.D(d).niveau = 1; M.garder(); } jouer(d, n, e); } }; }
+export function duJour(forcee, libre) { const p = !libre && typeof forcee !== 'string' && Prog.duJour(); if (p) return p; const g = Q.courant(), d = typeof forcee === 'string' && M.D(forcee).niveau ? forcee : g ? Q.seanceDuJour(g) : P.disciplineDuJour(), n = Math.max(1, M.D(d).niveau), e = etapeAJouer(d, n); return { d, n, e, s: duree(sequence(d, n, e, options())), get dure() { return this.s + ' s'; }, go: () => { if (!M.D(d).niveau) { M.D(d).niveau = 1; M.garder(); } jouer(d, n, e); } }; }
 export function seances() {
-  if (!M.commence()) return bienvenue(); const def = P.defiDuJour(), fait = E().defis.includes(M.jour()), h = 23 - new Date().getHours(), ouvert = M.finaleOuverte(), S = duJour();
+  if (!M.commence()) return bienvenue(); const def = P.defiDuJour(), fait = E().defis.includes(M.jour()), h = 23 - new Date().getHours(), ouvert = M.finaleOuverte(), S = duJour(null, true);
   montrer('seances', `<div class="page"><div class="haut"><h1 class="titre">Séances</h1>${boutonReglages}</div><button class="btn" id="go">${DISCIPLINES[S.d].nom}, niveau ${S.n}, ${S.s} s</button>
+  ${Prog.rang()}
   ${ouvert ? `<button class="final" id="final"><b class="titre ${E().fini ? '' : 'or'}">Le grand final</b><span>${E().fini ? 'Revoir ma fin' : '60 secondes. Une seule épreuve. Tu es prêt.'}</span></button>` : ''}
   <h2 style="margin-top:32px">La montagne</h2><div class="glisse" style="margin-top:12px">${CLES.map(k => { const g = Object.keys(M.D(k).gagnes).length, ok = M.possible(k); return `<button class="dcarte ${ok ? '' : 'non'}" data-d="${k}"><span class="dimg">${anneauSvg(g / 10, coulNiv(k))}<img src="disciplines/${k}.webp" width="480" height="480" alt=""></span><b>${DISCIPLINES[k].nom}</b><small>${!ok ? 'Sans matériel, de côté' : M.D(k).fini ? 'Terminé' : M.D(k).niveau ? `${pl(g, 'logo')} sur 10` : 'À découvrir'}</small></button>`; }).join('')}</div>
   <button class="rang vif" id="defi"><span><b>Défi du jour</b><small>${def.dit}, ${Math.round(assembler(def.blocs).effort)} s</small></span><em>${fait ? 'Fait' : h ? `encore ${h} h` : 'dernière heure'}</em></button>
   <section class="rangs"><button class="rang" id="mel"><span><b>Le mélange</b><small>2 ou 3 disciplines en 50 s</small></span>${I.plus}</button><button class="rang" id="bib"><span><b>Bibliothèque</b><small>Les 42 mouvements en 3D</small></span>${I.plus}</button><button class="rang" id="aut"><span><b>Autres séances</b><small>Échauffement, mon défi, duel</small></span>${I.plus}</button><button class="rang" id="sem"><span><b>Ma semaine</b><small>${M.serie() ? pl(M.serie(), 'jour') + ' d’affilée' : 'Ton plan et tes jours de repos'}</small></span>${I.plus}</button></section></div>`, { onglet: 'seance' });
-  $('#go').onclick = S.go; $$('.dcarte').forEach(b => b.onclick = () => parcours(b.dataset.d)); $('#defi').onclick = () => programme({ ...def, defi: true }); $('#mel').onclick = () => programme(P.melange()); $('#aut').onclick = autres; $('#sem').onclick = semaine; $('#bib').onclick = () => bibliotheque();
+  Prog.lienRang(); $('#go').onclick = S.go; $$('.dcarte').forEach(b => b.onclick = () => parcours(b.dataset.d)); $('#defi').onclick = () => programme({ ...def, defi: true }); $('#mel').onclick = () => programme(P.melange()); $('#aut').onclick = autres; $('#sem').onclick = semaine; $('#bib').onclick = () => bibliotheque();
   if (ouvert) $('#final').onclick = () => E().fini ? finTotale(false) : programme(P.finale());
 }
 // ---------- parcours : la montagne ----------
@@ -94,7 +96,7 @@ export function preparer(sq, ds, suite) {
 function consigne(d, suite) {
   montrer('consigne', `<div class="page plein"><h1>${DISCIPLINES[d].nom} : avant de commencer</h1><ul class="regles">${[...DISCIPLINES[d].securite, 'Arrête-toi si tu as une douleur, un vertige ou du mal à respirer.', 'En cas de problème de santé, demande l’avis d’un médecin.'].map(t => `<li>${t}</li>`).join('')}</ul><div class="pile pousse" style="padding-top:20px"><button class="btn" id="ok">J’ai compris</button></div></div>`); $('#ok').onclick = () => { Son.reveiller(); E().consignes[d] = 1; M.garder(); suite(); };
 }
-const ctxSeance = { app, montrer, poserQuitter: enQuittant };
+export const ctxSeance = { app, montrer, poserQuitter: enQuittant };
 export function chauffer(d, suite) { Son.reveiller(); const sq = echauffement(d); lancerSeance(ctxSeance, { sq, n: 2, titre: 'Échauffement', sous: DISCIPLINES[d].nom, image: logo(d, 2), fini: () => { info('Tu es chaud. C’est le moment.'); suite(); } }); }
 export function jouer(d, n, etape) {
   const sq = sequence(d, n, etape, options()), prevues = sq.nombre, avec = elastique && DISCIPLINES[d].elastique >= n; if (d === 'dips' && n > DISCIPLINES.dips.chaise && E().reglages.chaise) return pasDeBarres(d, n);
@@ -155,11 +157,11 @@ export async function partager(o, texte) {
   const f = new File([b], 'increvable.png', { type: 'image/png' }), u = url(b), d = boite(`<div class="pile"><img src="${u}" alt="Image à partager : ${esc(texte)}">${bloc(f, u)}${(o.film || !o.diplome && !o.image) && peutFilmer() ? '<button class="btn second" id="film">Faire une courte vidéo</button>' : ''}<button class="btn lien" data-non>Fermer</button></div>`); const env = f => { const x = d.querySelector('#env'); if (x) x.onclick = () => navigator.share({ files: [f], text: texte }).catch(() => {}); const y = d.querySelector('[data-tel]'); if (y) y.onclick = () => enregistrer(f.name, f); }; env(f); d.addEventListener('close', () => U.forEach(x => URL.revokeObjectURL(x)), { once: true });
   const v = d.querySelector('#film'); if (v) v.onclick = async () => { v.disabled = true; try { const m = await (o.film || (k => film(o, k)))(k => { v.textContent = `Vidéo : ${Math.round(k * 100)} %`; }), g = new File([m], /mp4/.test(m.type) ? 'increvable.mp4' : 'increvable.webm', { type: m.type }), w = url(m); if (!d.open) return; d.querySelector('.pile').innerHTML = `<video src="${w}" controls playsinline loop autoplay></video>${bloc(g, w)}<button class="btn lien" data-non>Fermer</button>`; d.querySelector('[data-non]').onclick = () => d.close(); env(g); } catch { v.textContent = 'La vidéo ne marche pas sur ce téléphone'; } };
 }
-export function remise() { const d = boite('<div class="pile"><h2>Tout effacer ?</h2><p>Tes niveaux, tes logos, ton défi, tes cartes et tes photos seront perdus. Impossible de revenir en arrière.</p><button class="btn" data-non>Garder ma progression</button><button class="btn second" id="oui">Tout effacer</button></div>'); d.querySelector('#oui').onclick = () => { M.effacer(); toutEffacer(); d.close(); bienvenue(); }; }
+export function remise() { const d = boite('<div class="pile"><h2>Tout effacer ?</h2><p>Tes niveaux, tes logos, ton programme, ton défi, tes cartes et tes photos seront perdus. Impossible de revenir en arrière.</p><button class="btn" data-non>Garder ma progression</button><button class="btn second" id="oui">Tout effacer</button></div>'); d.querySelector('#oui').onclick = () => { M.effacer(); toutEffacer(); d.close(); bienvenue(); }; }
 // ---------- démarrage ----------
 surAccueil(() => accueil()); poserMenu({ jour: () => accueil(), defi: () => defi(), seance: () => seances(), cartes: () => cartes(), moi: () => moi(), nutri: () => Repas.nutrition(), reglages });
 const lien = !CADRE && P.decoder(decodeURIComponent(location.hash)); if (lien) { history.replaceState(null, '', location.pathname + location.search); ouvrirDefi(lien); }
 else if (M.commence() && E().ancien) { delete E().ancien; M.garder(); materiel(() => { accueil(); info('Tes logos de pompes sont tous là. Et il y a 4 nouvelles disciplines.'); }); } else if (M.commence() && !E().profil && !E().reglages.profilVu) Repas.profil(0, {}, () => accueil()); else accueil();
-if (ESSAI) window.__essai = { Repas, CARTES, NIVEAUX, DISCIPLINES, CLES, athlete3D, posture, sequence, echauffement, assembler, demo, M, P, Son, accueil, niveau, parcours, gagne, finDiscipline, finTotale, programme, seances, duJour, defi, moi, depart, cartes, Q, bibliotheque, trophees, reglages, semaine, autres, resultat, jouer, test, chauffer };
+if (ESSAI) window.__essai = { Prog, Repas, CARTES, NIVEAUX, DISCIPLINES, CLES, athlete3D, posture, sequence, echauffement, assembler, demo, M, P, Son, accueil, niveau, parcours, gagne, finDiscipline, finTotale, programme, seances, duJour, defi, moi, depart, cartes, Q, bibliotheque, trophees, reglages, semaine, autres, resultat, jouer, test, chauffer };
 if (!CADRE && 'serviceWorker' in navigator && !ESSAI) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 setTimeout(() => athlete3D().catch(() => {}), 1200);   // prépare l'athlète en avance

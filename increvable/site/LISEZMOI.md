@@ -17,10 +17,11 @@ Pompes, tractions, squats, abdos, dips : 10 niveaux par discipline, 50 logos, un
 - `src/repas.js` : onglet Nutrition (repère de calories, repas, photo lue par Claude via `sample`, recettes, courses, eau). `src/aliments.js` : ses données. Photo `nutri.webp` : Unsplash.
 - `src/jour.js`, `src/cartes.js`, `src/fin90.js`, `src/photos.js`, `src/flamme.js` : les écrans du défi.
 - `node outils/logos/images90.mjs` : refabrique les images des cases et des cartes.
-- `src/son.js` : musiques et bruitages, fabriqués par le code. `public/voix.json` : la voix.
+- `src/son.js` : musiques et bruitages, fabriqués par le code. `public/voix.json` : la voix (`outils/voix-eleven.py`, mots dans `outils/voix/mots.json`).
+- `src/programme.js` : écrans du programme de 8 semaines. `src/plan.js` : ses règles. `src/mouvements.js` : ses exercices. Images : `node outils/logos/programme.mjs`.
 
 ## Vérifier
-- `npm run essai` : joue les 50 niveaux et le grand final, puis teste pause, fermeture, hors ligne, rythme et mise en page. Une partie seule : `npm run essai -- pompes tractions squats abdos dips debut cas plus ligne rythme pages depart paquets photo fin repas pages90`.
+- `npm run essai` : joue les 50 niveaux et le grand final, puis teste pause, fermeture, hors ligne, rythme et mise en page. Une partie seule : `npm run essai -- pompes tractions squats abdos dips prog debut cas plus ligne rythme pages depart paquets photo fin repas pages90`.
 - `npm run logique` : vérifie les 90 jours, la glace, la pause et les chances, sans navigateur.
 - `node outils/film.mjs sortie.mp4 "X.programme(X.P.pretes()[3])"` : filme une séance avec son vrai son.
 
@@ -29,4 +30,4 @@ Pompes, tractions, squats, abdos, dips : 10 niveaux par discipline, 50 logos, un
 - Les nombres et conseils doivent être relus par un coach diplômé avant une sortie publique.
 
 ## Crédits
-Corps 3D : MakeHuman (CC0). Voix : Piper, voix « gilles » (CC0). Police : Inter (OFL). Moteur 3D : three.js (MIT).
+Corps 3D : MakeHuman (CC0). Voix : ElevenLabs, voix « Brian », offre gratuite (usage non commercial, mention d'ElevenLabs obligatoire). Police : Inter (OFL). Moteur 3D : three.js (MIT).
