@@ -10,7 +10,7 @@ Elle doit accrocher dès la première image et ne jamais ralentir.
 ## Le format
 
 - Vertical, 1080 × 1920, 30 images par seconde.
-- 28 secondes, pas plus.
+- 54 secondes.
 - MP4 avec le son, prêt à poster.
 
 ## L'idée
@@ -30,7 +30,7 @@ La phrase qui accroche : **« Zéro pompe ? Parfait. »**
 
 - Musique à 120 battements par minute, faite pour la vidéo, sans droits d'auteur.
 - Chaque changement d'image tombe **pile** sur un battement.
-- Aucun plan ne dure plus de 2 secondes sans que quelque chose bouge ou change.
+- Il se passe toujours quelque chose : aucun moment vide.
 - Un impact, une secousse et des étincelles sur les moments forts.
 
 ## Le texte et la voix
@@ -40,30 +40,54 @@ La phrase qui accroche : **« Zéro pompe ? Parfait. »**
 - On doit tout comprendre **sans le son**.
 - Texte en haut, gros, jamais sous les boutons de TikTok (à droite et en bas).
 
+## Les parties
+
+La vidéo est coupée en 4 parties bien séparées.
+Avant chaque partie, une carte de couleur remplit tout l'écran : un numéro géant, un titre, le personnage. La musique s'arrête un court instant, puis repart.
+Pendant la partie, une petite étiquette en haut rappelle où on est.
+
 ## Les scènes
 
-| Temps | On entend | On voit |
-|---|---|---|
-| 0 à 1,5 s | « Zéro pompe ? » | Le personnage de pierre tremble, puis s'écrase au sol. Un « 0 » géant derrière lui. Le texte est là dès la première image. |
-| 1,5 à 2,5 s | « Parfait ! » | Tout l'écran devient orange. Le même personnage lève les bras. |
-| 2,5 à 4 s | « Ici, tu pars de zéro. » | Il boxe devant le « 0 ». |
-| 4 à 6 s | « Tu réponds à quelques questions. » | 4 vraies questions en 2 secondes, avec un doigt qui appuie. |
-| 6 à 8 s | « Et tu as ton programme. » | L'écran « Mon programme ». |
-| 8 à 11 s | « Contre un mur. Sur une table. À genoux. » | Un exercice par seconde, une matière plus belle à chaque fois, une barre qui se remplit. |
-| 11 à 13 s | « Et là, une vraie ! » | Une vraie pompe en chrome rouge, sous deux angles. |
-| 13 à 16,5 s | « Trop dur ? Tu appuies, et ça devient plus facile. » | Zoom sur le bouton « Trop dur ». L'exercice change pour de vrai. |
-| 16,5 à 19 s | « Cinq disciplines. » | Pompes, tractions, squats, abdos, dips : une demi-seconde chacun. |
-| 19 à 21 s | « Cinquante logos à gagner. » | Les 50 logos arrivent en cascade. |
-| 21 à 23 s | « Et un défi de quatre-vingt-dix jours. » | 90 cases de pierre deviennent de l'or. |
-| 23 à 25 s | « Tes pas, ton eau, tes repas. » | Trois écrans très rapides. |
-| 25 à 28 s | « Increvable. Et toi, tu commences quand ? » | Le logo, le nom, et la question pour faire commenter. |
+**L'accroche (0 à 4 s)**
+
+- « Zéro pompe ? » Le personnage de pierre tremble et s'écrase au sol, un « 0 » géant derrière lui. Le texte est là dès la première image.
+- « Parfait ! » L'écran devient orange, il lève les bras.
+- « Ici, tu pars de zéro. » Il boxe.
+
+**1. Ton programme, en orange (4 à 18,5 s)**
+
+- 4 vraies questions en 2 secondes, avec un doigt qui appuie.
+- L'écran « Mon programme » : « Il est fait pour toi, sur huit semaines. »
+- « Contre un mur. Sur une table. À genoux. Et là, une vraie ! » Une matière plus belle à chaque fois.
+- « Trop dur ? Tu appuies, et ça devient plus facile. » L'exercice change pour de vrai.
+
+**2. Le défi 90 jours, en rouge (18,5 à 38,5 s) : la partie la plus longue**
+
+- L'écran « Jour 49 sur 90 ». Un doigt appuie sur « Séance du jour ».
+- **Le piano, en très grand, pendant 9,5 secondes.** Les barres tombent, le personnage fait ses pompes : Bas, Gauche, Droite, Claque !, puis Tiens en bas.
+- Chaque pompe tombe pile sur la musique, avec sa propre note.
+- « Jour 49 sur 90 » reste écrit en haut tout le long.
+- « Séance faite. » L'écran prend feu. « Ta case devient en or. » Une grosse pièce d'or tombe sur la case 49.
+- « Quatre-vingt-dix jours. Quatre-vingt-dix cases. » Tout le mur devient de l'or.
+
+**3. Les niveaux, en jaune (38,5 à 45 s)**
+
+- Pompes, tractions, squats, abdos, dips : une demi-seconde chacun.
+- Les 50 logos arrivent en cascade.
+
+**4. Ta journée, en violet (45 à 48,5 s)**
+
+- « Tes pas, ton eau, tes repas. » Trois écrans rapides.
+
+**La fin (48,5 à 54 s)**
+
+- Le logo, puis **« Installe INCREVABLE »** et un bouton **« Disponible dès maintenant »**.
 
 ## Interdit
 
 - Pas de faux avis, de faux chiffres ni de faux joueurs.
 - Pas de promesse de résultat (« perds 10 kilos », « une pompe en 7 jours »).
 - Pas de remarque sur le corps ou le poids.
-- Pas de « télécharge maintenant » tant que l'application n'est pas en ligne.
 - Pas de musique connue, pas de logo d'une autre marque.
 
 ## Avant de me la donner
@@ -71,4 +95,5 @@ La phrase qui accroche : **« Zéro pompe ? Parfait. »**
 1. Regarde une image de chaque scène : rien de coupé, rien qui se chevauche, bras normaux.
 2. Réécoute la voix : chaque phrase doit être comprise.
 3. Vérifie la taille, la durée et le volume du son.
-4. Donne-moi aussi le texte à mettre sous la vidéo.
+4. Rappelle-moi de mettre l'application en ligne avant de poster : la fin dit « disponible dès maintenant ».
+5. Donne-moi aussi le texte à mettre sous la vidéo.
