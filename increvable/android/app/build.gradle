@@ -6,9 +6,10 @@ def cle = System.getenv('CLE')   // la clé de signature reste hors du dépôt :
 android {
     namespace 'fr.increvable.app'
     compileSdk 36
+    buildToolsVersion "36.0.0"
     defaultConfig {
         applicationId paquet
-        minSdk 23
+        minSdk 24
         targetSdk 36
         versionCode((System.getenv('NUMERO') ?: '1') as int)   // +1 à chaque envoi sur le Play Store
         versionName System.getenv('VERSION') ?: '1.0'
