@@ -43,7 +43,7 @@ function repere(fin) {
   const mettre = x => { const av = bu(M.jour()) >= but(); E().reglages.eauBut = x; M.garder(); d.close(); fin(); const ap = bu(M.jour()) >= x; if (av !== ap) quandEau(ap); }; d.querySelectorAll('[data-v]').forEach(b => b.onclick = () => mettre(+b.dataset.v)); d.querySelectorAll('[data-p]').forEach(b => b.onclick = () => { v = Math.min(350, Math.max(100, v + +b.dataset.p)); d.querySelector('#bv').textContent = litres(v); }); d.querySelector('#ok').onclick = () => mettre(v);
 }
 // ---------- mes informations : une question par écran, puis le besoin du jour (Mifflin-St Jeor). Tout reste dans le téléphone ----------
-export const besoin = ({ h, age, tai, poi, act, but }) => { const base = 10 * poi + 6.25 * tai - 5 * age + (h ? 5 : -161), imc = poi / (tai / 100) ** 2, garder = base * [1.4, 1.6, 1.8][act], perdre = but === 'moins' && imc >= 20; return { k: Math.round(Math.min(5000, Math.max(base, h ? 1500 : 1200, garder + (perdre ? -400 : but === 'muscle' ? 250 : 0))) / 10) * 10, refus: but === 'moins' && !perdre }; };
+export const besoin = ({ h, age, tai, poi, act, but }) => { const base = 10 * poi + 6.25 * tai - 5 * age + (h ? 5 : -161), imc = poi / (tai / 100) ** 2, garder = base * [1.3, 1.4, 1.6, 1.8][act + 1], perdre = but === 'moins' && imc >= 20; return { k: Math.round(Math.min(5000, Math.max(base, h ? 1500 : 1200, garder + (perdre ? -400 : but === 'muscle' ? 250 : 0))) / 10) * 10, refus: but === 'moins' && !perdre }; };
 // poids conseillé selon la taille (IMC 18,5 à 25, OMS). Adultes seulement : ce calcul ne vaut pas avant 18 ans
 export const poidsConseil = tai => [Math.ceil(18.5 * (tai / 100) ** 2), Math.floor(25 * (tai / 100) ** 2)];
 export const repereDe = (k, poi) => { const p = Math.round(Math.min(poi * 1.6, k * .25 / 4)), l = Math.round(k * .3 / 9); return { k, p, l, c: Math.round((k - p * 4 - l * 9) / 4) }; };
@@ -52,10 +52,10 @@ const QUESTIONS = [
   { k: 'age', t: 'Quel âge as-tu ?', u: 'ans', min: 10, max: 100, er: 'Vérifie ton âge.' },
   { k: 'tai', t: 'Combien mesures-tu ?', u: 'cm', min: 120, max: 230, er: 'Vérifie ta taille, en centimètres. Par exemple 175.' },
   { k: 'poi', t: 'Combien pèses-tu ?', u: 'kg', min: 30, max: 300, er: 'Vérifie ton poids, en kilos.' },
-  { k: 'act', t: 'Tu bouges beaucoup ?', L: [[0, 'Peu', 'Assis la journée, 0 ou 1 séance par semaine'], [1, 'Normal', '2 à 4 séances par semaine'], [2, 'Beaucoup', '5 séances ou plus, ou un métier physique']] },
+  { k: 'act', t: 'Tu bouges beaucoup ?', L: [[-1, 'Pas du tout', 'Assis toute la journée, aucun sport'], [0, 'Peu', 'Un peu de marche, ou 1 séance par semaine'], [1, 'Normal', '2 à 4 séances par semaine'], [2, 'Beaucoup', '5 séances ou plus, ou un métier physique']] },
   { k: 'but', t: 'Tu veux…', L: [['garder', 'Rester comme je suis'], ['muscle', 'Prendre du muscle', 'Un peu plus de calories'], ['moins', 'Perdre un peu de poids', 'Un peu moins de calories, sans régime dur']] }];
 export function profil(i = 0, R = { ...E().profil }) {
-  const Q = R.age < 18 ? QUESTIONS.filter(x => 'h age act'.includes(x.k)).map(x => x.k === 'act' ? { ...x, L: x.L.slice(1) } : x) : QUESTIONS, q = Q[i], sortir = () => { E().reglages.profilVu = true; M.garder(); nutrition(); };
+  const Q = R.age < 18 ? QUESTIONS.filter(x => 'h age act'.includes(x.k)).map(x => x.k === 'act' ? { ...x, L: x.L.filter(o => o[0]) } : x) : QUESTIONS, q = Q[i], sortir = () => { E().reglages.profilVu = true; M.garder(); nutrition(); };
   montrer('profil', `<div class="page plein">${retour(i ? 'Retour' : E().profil ? 'Nutrition' : 'Plus tard')}<div class="pas-p" role="img" aria-label="Question ${i + 1} sur ${Q.length}">${Q.map((_, n) => `<i class="${n <= i ? 'ok' : ''}"></i>`).join('')}</div>${i ? '' : '<p class="doux" style="margin-bottom:10px">Quelques questions pour savoir de combien de calories tu as besoin.</p>'}<h1>${q.t}</h1>
   ${q.L ? `<div class="choix-p">${q.L.map(([v, n, d]) => `<button data-v="${v}" aria-pressed="${R[q.k] === v}"><b>${n}</b>${d ? `<small>${d}</small>` : ''}</button>`).join('')}</div>` : `<label class="nombre-p"><input id="val" type="text" inputmode="decimal" maxlength="5" autocomplete="off" aria-label="${q.t}" value="${R[q.k] ? String(R[q.k]).replace('.', ',') : ''}"><span>${q.u}</span></label><p class="er-n" role="alert"></p><button class="btn" id="ok">Continuer</button>`}
   <p class="doux pousse" style="padding-top:24px">Tes réponses restent dans ce téléphone.${E().profil && !i ? '</p><button class="btn lien" id="sans">Enlever mon repère</button>' : '</p>'}</div>`);
@@ -63,9 +63,9 @@ export function profil(i = 0, R = { ...E().profil }) {
   $('#r').onclick = () => i ? profil(i - 1, R) : sortir(); $$('[data-v]').forEach((b, n) => b.onclick = () => suite(q.L[n][0])); if ($('#sans')) $('#sans').onclick = () => { E().reglages.calBut = null; E().profil = null; sortir(); };
   if ($('#val')) { const e = $('#val'); e.focus({ preventScroll: true }); $('#ok').onclick = () => { let v = Number(e.value.trim().replace(',', '.')); if (q.k === 'tai' && v >= 1.2 && v <= 2.3) v *= 100; v = q.k === 'poi' ? Math.round(v * 10) / 10 : Math.round(v); if (!(v >= q.min && v <= q.max)) { $('.er-n').textContent = q.er; return e.focus(); } suite(v); }; e.onkeydown = x => { if (x.key === 'Enter') $('#ok').click(); }; }
 }
-// 10 à 17 ans : table officielle par âge (Dietary Guidelines for Americans 2015-2020, annexe 7), colonnes « modéré » et « actif ». Ni taille ni poids, jamais de régime, pas de décompte des repas
-const JEUNES = [[[1800, 2000], [1800, 2000], [2000, 2200], [2000, 2200], [2000, 2400], [2000, 2400], [2000, 2400], [2000, 2400]], [[1800, 2200], [2000, 2200], [2200, 2400], [2200, 2600], [2400, 2800], [2600, 3000], [2800, 3200], [2800, 3200]]];
-export const besoinJeune = ({ h, age, act }) => JEUNES[h][age - 10][act === 2 ? 1 : 0];
+// 10 à 17 ans : table officielle par âge (Dietary Guidelines for Americans 2015-2020, annexe 7), colonnes « sédentaire », « modéré » et « actif ». Ni taille ni poids, jamais de régime, pas de décompte des repas
+const JEUNES = [[[1400, 1800, 2000], [1600, 1800, 2000], [1600, 2000, 2200], [1600, 2000, 2200], [1800, 2000, 2400], [1800, 2000, 2400], [1800, 2000, 2400], [1800, 2000, 2400]], [[1600, 1800, 2200], [1800, 2000, 2200], [1800, 2200, 2400], [2000, 2200, 2600], [2000, 2400, 2800], [2200, 2600, 3000], [2400, 2800, 3200], [2400, 2800, 3200]]];
+export const besoinJeune = ({ h, age, act }) => JEUNES[h][age - 10][act < 0 ? 0 : act];
 const jeune = () => E().profil?.age < 18;
 function resultatJeune({ h, age, act }) {
   const j = M.jour(), av = bu(j) >= but(), grand = age >= 14, eau = h ? 200 : 160; E().profil = { h, age, act }; Object.assign(E().reglages, { calBut: null, calories: false, profilVu: true }, grand ? { eauBut: eau } : {}); M.garder();
