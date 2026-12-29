@@ -89,9 +89,10 @@ export async function chargerMannequin(base = 'assets/') {
   // état : d = profondeur (0 haut, 1 bas), lat = décalage (-1 gauche écran, +1 droite), souffle
   const REG = { main: 4.5, poignet: .46 };
   let HAUT = 5.45;
-  function poser({ d, lat, souffle = 0, tete = null, ecart = REG.main }) {
+  function poser({ d, lat, souffle = 0, ecart = 1, saut = 0, claque = 0 }) {   // ecart : 1 normal, <1 serrée, >1 large ; saut : hauteur du décollage ; claque : 1 = mains jointes
     const pitch = mix(60, 72, d);            // inclinaison du buste vers l'avant
-    const hy = mix(HAUT, 1.75, d) + souffle * .05, x = lat * 1.45 * d;
+    const ec = REG.main * ecart, hautE = HAUT - Math.max(0, ecart - 1) * 2.6 + Math.max(0, 1 - ecart) * .35;
+    const hy = mix(hautE, 1.75, d) + souffle * .05 + saut, x = lat * 1.45 * d;
     const c = V(0, 6.1, .22);                            // centre des épaules
     const R = ax(0, 0, 1, -lat * d * 5).multiply(ax(0, 1, 0, lat * d * 3)).multiply(ax(1, 0, 0, pitch));
     const C = V(x, hy, .1);
@@ -99,14 +100,14 @@ export async function chargerMannequin(base = 'assets/') {
     const lx = V(1, 0, 0).applyQuaternion(R);
     for (const n of ['spine05', 'spine04', 'spine03', 'spine02', 'spine01']) suit(n);
     // tête : regard vers l'avant et le sol
-    const Rt = ax(0, 0, 1, -lat * d * 2).multiply(ax(1, 0, 0, tete ?? mix(28, 40, d)));
+    const Rt = ax(0, 0, 1, -lat * d * 2).multiply(ax(1, 0, 0, mix(28, 40, d)));
     ['neck01', 'neck02', 'neck03', 'head'].forEach((n, i) => { const k = [.3, .6, .85, 1][i]; const pa = meta.os[meta.os[id[n]].parent].nom; pose(n, rot[id.spine01].clone().slerp(Rt, k), pt(pa, T(n))); });
     for (const [s, sg] of [['L', 1], ['R', -1]]) {
       // ceinture scapulaire
       const av = mix(16, -6, d), Rc = new Q().setFromAxisAngle(V(0, 1, 0).applyQuaternion(R), -sg * av * Math.PI / 180);
       suit('clavicle.' + s, Rc); suit('shoulder01.' + s);
       const S = T('upperarm01.' + s), E = T('lowerarm01.' + s), H = T('wrist.' + s);
-      const Sw = pt('shoulder01.' + s, S), Hw = V(sg * ecart, REG.poignet, .55);
+      const Sw = pt('shoulder01.' + s, S), Hw = V(mix(sg * ec, sg * .22 + x, claque), mix(REG.poignet + saut * .9, hy - 2.35, claque), mix(.55, 1.5, claque));
       const l1 = S.distanceTo(E), l2 = E.distanceTo(H), D = Hw.clone().sub(Sw); let L = D.length(); const Lm = (l1 + l2) * .9985;
       (poser.ext ??= {})[s] = L / (l1 + l2);
       const Lc = Math.min(L, Lm), u0 = D.clone().normalize(), a = (l1 * l1 - l2 * l2 + Lc * Lc) / (2 * Lc), hh = Math.sqrt(Math.max(0, l1 * l1 - a * a));
@@ -115,23 +116,21 @@ export async function chargerMannequin(base = 'assets/') {
       const A1 = Ew.clone().sub(Sw).normalize(), A2 = Hw.clone().sub(Ew).normalize(), fl = pole.clone().negate();
       const a1 = E.clone().sub(S), a2 = H.clone().sub(E), rf = a2.clone();
       const R1 = aligne(a1, rf, A1, fl), R2 = aligne(a2, a1.clone().negate(), A2, fl);
-      const angle = (p, q) => 2 * Math.acos(Math.min(1, Math.abs(p.dot(q)))) * 180 / Math.PI;
       const Rs = rot[id['shoulder01.' + s]], sw1 = min(a1.clone().applyQuaternion(Rs), A1).multiply(Rs);
       pose('upperarm01.' + s, sw1.clone().slerp(R1, .5), Sw);
       pose('upperarm02.' + s, R1, pt('upperarm01.' + s, T('upperarm02.' + s)));
       // main à plat, doigts vers la caméra
       const f0 = T('finger3-1.' + s).clone().sub(H), sd = T('finger2-1.' + s).clone().sub(T('finger5-1.' + s));
-      const Rh = aligne(f0, sd, V(sg * .10, -.16, 1), V(-sg, .0, .12));
+      const Rp = aligne(f0, sd, V(sg * .10, -.16, 1), V(-sg, .0, .12)), Rh = claque > .001 ? aligne(f0, sd, V(mix(sg * .10, 0, claque), mix(-.16, .25, claque), 1), V(-sg * (1 - claque), claque, .12)) : Rp, dR = Rh.clone().multiply(Rp.clone().invert());
       const tw = min(a2.clone().applyQuaternion(Rh), A2).multiply(Rh);
       pose('lowerarm01.' + s, R2.clone().slerp(tw, .15), Ew);
       pose('lowerarm02.' + s, R2.clone().slerp(tw, .6), pt('lowerarm01.' + s, T('lowerarm02.' + s)));
-      poser.torsion = [angle(sw1, R1), angle(R2, tw)].map(Math.round);
       pose('wrist.' + s, Rh, Hw);
       for (let i = 1; i < 5; i++) suit(`metacarpal${i}.${s}`);
       [[1, -62, -.14], [2, -15, -.06], [3, -2, -.05], [4, 11, -.06], [5, 30, -.10]].forEach(([i, deg, py]) => {
-        const g = (deg * sg + sg * 5) * Math.PI / 180;
+        const g = (deg * mix(1, .35, claque) * sg + sg * 5) * Math.PI / 180;
         for (let j = 1; j < 4; j++) { const n = `finger${i}-${j}.${s}`, o = meta.os[id[n]], pa = meta.os[o.parent].nom;
-          const want = V(Math.sin(g), [py, py - .16, -.10][j - 1], Math.cos(g)), cur = o.q.clone().sub(o.t).applyQuaternion(Rh);
+          const want = V(Math.sin(g), [py, py - .16, -.10][j - 1], Math.cos(g)).applyQuaternion(dR), cur = o.q.clone().sub(o.t).applyQuaternion(Rh);
           pose(n, min(cur, want).multiply(Rh), pt(pa, o.t)); }
       });
       for (const n of ['pelvis', 'upperleg01', 'upperleg02', 'lowerleg01', 'lowerleg02', 'foot']) suit(n + '.' + s);

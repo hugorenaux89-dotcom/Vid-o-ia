@@ -12,6 +12,14 @@ npm run video              # sortie/video.mp4 et sortie/couverture.png
 npm run apercu -- 0.5 5    # images fixes aux secondes voulues, dans tmp/
 ```
 
+Les trois versions difficiles sont dans `variantes/` :
+
+```
+CONF=variantes/2-tres-dur.json npm run video   # sortie/2-tres-dur.mp4
+```
+
+Mouvements possibles dans `ordre` : bas, gauche, droite, large, serree, claquee, tenir, lente.
+
 Il faut Node, ffmpeg et Playwright avec Chromium.
 
 ## Fichiers

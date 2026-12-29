@@ -7,7 +7,7 @@
 <script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
 <script type="module">
 import { creerScene } from './src/scene.js';
-const s = await creerScene(await (await fetch('config.json')).json()); document.body.append(s.cv);
+const s = await creerScene(await (await fetch(new URLSearchParams(location.search).get('c') || 'config.json')).json()); document.body.append(s.cv);
 window.image = (t, type = 'image/jpeg', q = .96) => { s.dessiner(t); return s.cv.toDataURL(type, q).split(',')[1]; };
 window.pret = true;
 </script>

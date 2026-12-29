@@ -1,4 +1,4 @@
-import { NIVEAUX, MOUVEMENTS, pompesDe, mouvementsDe, nouveauxDe, niveauConseille } from './niveaux.js';
+import { NIVEAUX, MOUVEMENTS, lentDe, pompesDe, mouvementsDe, nouveauxDe, niveauConseille } from './niveaux.js';
 import * as M from './memoire.js';
 import * as Son from './son.js';
 import { sequence, posture } from './sequence.js';
@@ -23,7 +23,7 @@ function boite(html) { const d = document.getElementById('boite'); d.innerHTML =
 
 // ---------- accueil, consigne, test ----------
 function accueil() {
-  montrer('accueil', `<div class="page plein accueil"><img class="heros" src="${logo(10)}" width="720" height="720" alt=""><h1 class="or">INCREVABLE</h1><p class="accroche">Tiens le tempo.<br>Deviens increvable.</p><p class="doux">10 niveaux de pompes en rythme. 10 logos à gagner. Une seule fin.</p><div class="pile pousse"><button class="btn" id="go">Commencer</button></div></div>`);
+  montrer('accueil', `<div class="page plein accueil"><img class="heros" src="${logo(10)}" width="720" height="720" alt=""><h1 class="or">INCREVABLE</h1><p class="accroche">Tiens le tempo.<br>Deviens increvable.</p><p class="doux">Des séances courtes et dures, moins d’une minute. 10 niveaux, 10 logos, une seule fin.</p><div class="pile pousse"><button class="btn" id="go">Commencer</button></div></div>`);
   $('#go').onclick = () => { Son.reveiller(); test(); };
 }
 function compteur(val, max = 999) { return { html: `<div class="combien"><button type="button" data-d="-1" aria-label="Une de moins">−</button><input id="nb" type="number" inputmode="numeric" min="0" max="${max}" value="${val}" aria-label="Nombre de pompes"><button type="button" data-d="1" aria-label="Une de plus">+</button></div>`,
@@ -54,11 +54,12 @@ function parcours() {
   if (E.enCours) { info(`Ta dernière séance s’est arrêtée à ${pl(E.enCours.faites, 'pompe')}. Reprends quand tu veux.`); E.enCours = null; M.garder(); }
 }
 function niveau(n) {
+  const essai = sequence(n, pompesDe(n, 3)), duree = Math.round(essai.fin - essai.ev[0].descente);
   const N = NIVEAUX[n - 1], E = M.etat, ferme = n > E.niveau, e = M.etapeDe(n), neuf = nouveauxDe(n), repos = !ferme && Object.values(E.gagnes).includes(M.jour()) && !E.gagnes[n];
   montrer('niveau', `<div class="page fiche" style="--c:${N.couleur}"><button class="retour" id="r">${I.t('<path d="m15 5-7 7 7 7"/>').replace('<svg', '<svg width="22" height="22"')}Parcours</button><img class="grand ${ferme ? 'ferme' : ''}" src="${logo(n)}" width="720" height="720" alt="Logo ${N.nom}"><div class="centre"><p class="doux">Niveau ${n} sur 10</p><h1>${N.nom}</h1><p style="margin-top:8px">${N.phrase}</p></div>
-  <div class="chiffres"><div><b>${N.pompes}</b><span>pompes</span></div><div><b>${N.tempo.toLocaleString('fr-FR')} s</b><span>entre chaque</span></div><div><b>${mouvementsDe(n).length}</b><span>mouvement${mouvementsDe(n).length > 1 ? 's' : ''}</span></div></div>
+  <div class="chiffres"><div><b>${N.pompes}</b><span>pompes</span></div><div><b>${duree} s</b><span>chrono</span></div><div><b>${mouvementsDe(n).length}</b><span>mouvement${mouvementsDe(n).length > 1 ? 's' : ''}</span></div></div>
   ${ferme ? `<p class="carte centre">Réussis l’épreuve ${NIVEAUX[n - 2].nom} pour ouvrir ce niveau.</p>` : `<div class="pile">${repos ? '<p class="carte">Tu as réussi une épreuve aujourd’hui. Un jour de repos te rendra plus fort.</p>' : ''}${ETAPES.map((t, k) => { const ok = e > k && !(n < E.niveau && !E.gagnes[n]), now = k === e, ouvert = k <= e; return `<button class="etape ${ok ? 'ok' : ''} ${now ? 'now' : ''}" data-k="${k}" ${ouvert ? '' : 'disabled'}><span class="rond">${ok ? I.coche('') : ''}</span><b>${t}</b><span>${pl(pompesDe(n, k), 'pompe')}</span></button>`; }).join('')}<button class="btn" id="go">${e === 4 ? 'Refaire l’épreuve' : e === 3 ? 'Passer l’épreuve' : 'Démarrer'}</button></div>`}
-  <section><h2>Mouvements</h2><div class="puces">${mouvementsDe(n).map(m => `<button class="puce ${neuf.includes(m) && n > 1 ? 'neuf' : ''}" data-m="${m}">${MOUVEMENTS[m].nom}${neuf.includes(m) && n > 1 ? ' (nouveau)' : ''}</button>`).join('')}</div>${N.genoux ? '<p class="doux" style="margin-top:12px">Tu peux poser les genoux au sol à ce niveau.</p>' : ''}${N.accelere ? `<p class="doux" style="margin-top:12px">Le rythme accélère ${N.accelere.apres === .5 ? 'à la moitié' : 'sur la fin'}.</p>` : N.varie ? '<p class="doux" style="margin-top:12px">Le rythme change toutes les 5 pompes.</p>' : ''}</section></div>`, { onglet: 'parcours' });
+  <section><h2>Mouvements</h2><div class="puces">${mouvementsDe(n).map(m => `<button class="puce ${neuf.includes(m) && n > 1 ? 'neuf' : ''}" data-m="${m}">${MOUVEMENTS[m].nom}${neuf.includes(m) && n > 1 ? ' (nouveau)' : ''}</button>`).join('')}</div>${N.genoux ? '<p class="doux" style="margin-top:12px">Tu peux poser les genoux au sol à ce niveau.</p>' : ''}<p class="doux" style="margin-top:12px">Court, mais de plus en plus vite.</p></section></div>`, { onglet: 'parcours' });
   $('#r').onclick = parcours; app.querySelectorAll('.puce').forEach(b => b.onclick = () => mouvements(b.dataset.m, n)); const go = k => { Son.reveiller(); const f = () => seance(n, k); M.etat.consigne ? f() : consigne(f); };
   if (!ferme) { app.querySelectorAll('.etape').forEach(b => b.onclick = () => go(+b.dataset.k)); $('#go').onclick = () => go(Math.min(3, e)); }
 }
@@ -74,7 +75,7 @@ function mouvements(choix = 'bas', venant = 0) {
 }
 // ---------- séance ----------
 function seance(n, etape) {
-  const N = NIVEAUX[n - 1], total = pompesDe(n, etape), sq = sequence(n, total, { sansClaquee: M.etat.reglages.sansClaquee }), R = M.etat.reglages;
+  const N = NIVEAUX[n - 1], total = pompesDe(n, etape), sq = sequence(n, total, { sansClaquee: M.etat.reglages.sansClaquee, lent: lentDe(etape) }), R = M.etat.reglages;
   montrer('seance', `<div class="seance" style="--c:${N.couleur}"><div class="colonne"><div class="tete"><div><b>${N.nom}</b><small>${ETAPES[etape]}<br>sur ${total}</small></div><div class="compte" id="cpt" aria-live="off">0</div></div><div class="mot" id="mot">Prépare-toi</div><div class="msg" id="msg"></div><canvas class="piste" id="piste" aria-hidden="true"></canvas><div class="decompte" id="dec"></div><div class="zone" id="zone"></div><div class="cmd"><button class="btn second" id="pause">Pause</button><button class="btn second" id="stop">Arrêter</button></div></div><div class="voile" id="voile"><h2>Chargement…</h2></div></div>`);
   const L = new Son.Lecteur(sq), piste = creerPiste($('#piste'), MOUVEMENTS), zone = $('#zone'), el = { cpt: $('#cpt'), mot: $('#mot'), msg: $('#msg'), dec: $('#dec'), voile: $('#voile') };
   let vivant = true, A = null, faites = 0, premier = 0, enPause = true, relance = 0, avantT = 0, coupes = 0, verrou = null, dernierVib = -1, fini = false; const vus = {};
@@ -98,7 +99,7 @@ function seance(n, etape) {
     const nomMouv = r ? MOUVEMENTS[r.mouv].nom : '', debut = ev[premier].t, compteA = t < debut - .6; mettre('mot', compteA ? (premier ? 'On reprend' : 'Prépare-toi') : r ? nomMouv : vus.mot && !/^(Prépare|On rep)/.test(vus.mot) && suivant && t > suivant.t - 9 && t < (ev[ev.indexOf(suivant) - 1]?.haut || 0) + .12 ? vus.mot : suivant ? MOUVEMENTS[suivant.mouv].nom : 'Bravo');
     el.mot.className = 'mot' + (vus.mot.length > 8 ? ' long' : '') + (!compteA && (r || suivant)?.special ? ' sp' : ''); const c = r ? Math.exp(-Math.abs(t - r.t) * 9) : 0; el.mot.style.transform = `scale(${(1 + .10 * c).toFixed(3)})`;
     const j = debut - 3.6, d = t - j; mettre('dec', t >= j && d < 3 ? String(3 - Math.floor(d)) : ''); if (vus.dec) { const f = d % 1; el.dec.style.opacity = f < .8 ? 1 : (1 - f) / .2; el.dec.style.transform = `scale(${1 + .25 * Math.exp(-f * 9)})`; }
-    const reste = total - faites, tient = r?.maintien && t >= r.t && t < r.tenue; mettre('msg', compteA ? 'Descends avec les barres' : tient ? `Tiens ${Math.ceil(r.tenue - t)}` : N.accelere && faites / total >= N.accelere.apres && faites / total < N.accelere.apres + .08 ? 'Ça accélère' : reste <= 5 && reste > 1 && total > 7 ? `Encore ${reste}` : reste === 1 ? 'Dernière' : '');
+    const reste = total - faites, tient = r?.maintien && t >= r.t && t < r.tenue; mettre('msg', compteA ? 'Descends avec les barres' : tient ? `Tiens ${Math.ceil(r.tenue - t)}` : total > 7 && faites === Math.ceil(total / 2) ? 'Ça accélère' : reste <= 5 && reste > 1 && total > 7 ? `Encore ${reste}` : reste === 1 ? 'Dernière' : '');
     piste.dessiner(sq, t, premier); p.souffle = Math.sin(t * 2.1) * (1 - p.d); if (A) A.rendre(p, .85 + .3 * faites / total, dt); if (ESSAI) window.__etat = { t, p, faites, suivant };
     if (t >= sq.duree - .6) terminer();
   }

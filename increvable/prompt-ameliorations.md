@@ -6,7 +6,7 @@ Améliore le site INCREVABLE qui existe déjà dans `increvable/site/`. Ne repar
 
 - Le nom INCREVABLE et la phrase « Tiens le tempo. Deviens increvable. »
 - Les 10 niveaux, dans cet ordre : Débutant, Motivé, Régulier, Solide, Costaud, Athlète, Guerrier, Machine, Titan, Increvable.
-- Le nombre de pompes de chaque épreuve : 5, 8, 12, 16, 20, 30, 40, 50, 70, 100.
+- Des séances **courtes et dures** : moins d'une minute, jamais plus de 25 pompes. Épreuves : 8, 10, 12, 14, 16, 18, 20, 21, 23, 25 pompes, de plus en plus vite.
 - Les 9 mouvements : Bas, Tiens en haut, Tiens en bas, Gauche, Droite, Large, Serrée, Lente, Claque.
 - Une vraie fin après le niveau 10. Pas de niveau 11.
 - Les logos des niveaux : même athlète, même pose, mêmes matières.
@@ -21,34 +21,17 @@ Améliore le site INCREVABLE qui existe déjà dans `increvable/site/`. Ne repar
 ### Le bouton « Démarrer »
 - Sur la page d'un niveau, il est visible tout de suite, sans descendre, même sur un petit téléphone (320 x 568).
 - Le logo devient plus petit si besoin. Le bouton reste collé en bas de l'écran, au-dessus du menu.
-- Le bouton dit ce qui va se passer, par exemple : « Démarrer : 3 séries de 6 ».
+- Le bouton dit ce qui va se passer, par exemple : « Démarrer : 12 pompes, 26 s ».
 
-### Des séries avec du repos
-Aujourd'hui, un entraînement est une seule petite série. Remplace-le par plusieurs séries :
-
-| Niveau | Entraînements (séries x pompes) | Épreuve |
-|---|---|---|
-| 1 Débutant | 3x2, 3x3, 3x4 | 5 |
-| 2 Motivé | 3x4, 3x5, 3x6 | 8 |
-| 3 Régulier | 3x6, 3x7, 3x9 | 12 |
-| 4 Solide | 3x8, 3x10, 3x12 | 16 |
-| 5 Costaud | 3x10, 3x12, 3x15 | 20 |
-| 6 Athlète | 3x12, 3x16, 3x20 | 30 |
-| 7 Guerrier | 3x16, 3x20, 3x24, 2x32 | 40 |
-| 8 Machine | 4x16, 3x22, 3x27, 2x34, 2x40 | 50 |
-| 9 Titan | 4x20, 4x24, 3x32, 3x38, 2x48, 2x56 | 70 |
-| 10 Increvable | 4x25, 4x30, 3x38, 3x45, 3x50, 2x60, 2x70, 2x80 | 100 |
-
-- Ces nombres sont un point de départ. Range-les dans `src/niveaux.js` pour qu'on puisse les changer facilement.
-- Repos entre les séries : 45 secondes aux niveaux 1 à 3, 60 secondes aux niveaux 4 à 6, 90 secondes aux niveaux 7 et 8, 120 secondes aux niveaux 9 et 10.
-- Écran de repos : gros décompte, « Respire », ce qui arrive ensuite, un bouton « + 15 s » et un bouton « Je suis prêt ».
-- L'épreuve reste une seule série, sans repos.
-- Le compteur montre la série et les pompes : « Série 2 sur 3 ».
-- À la fin, on demande une seule fois combien de pompes ont été faites en tout. Le record compte la meilleure série, pas le total de la séance.
-- Si quelqu'un avait déjà fini les 3 entraînements d'un niveau 7 à 10, son épreuve reste ouverte.
+### Des séances courtes et dures
+- Une séance = une seule série de moins d'une minute, comme maintenant. Pas de longues séries.
+- La difficulté vient de la vitesse, des pompes claquées, des changements de côté et des maintiens en bas. Jamais d'un grand nombre de pompes.
+- Le rythme accélère du début à la fin.
+- Aux niveaux 7 à 10, ajoute des entraînements très courts (15 à 25 secondes) sur un seul point difficile : la vitesse, les claquées, les maintiens. Range tout dans `src/niveaux.js`.
+- Après une séance, un bouton « Encore une » avec 60 secondes de repos, pour ceux qui en veulent plus.
 
 ### L'échauffement guidé
-- 2 minutes avant la séance : poignets, épaules, coudes, planche, puis 3 pompes lentes ou sur les genoux.
+- 1 minute avant la séance : poignets, épaules, coudes, planche, puis 3 pompes lentes ou sur les genoux.
 - Un dessin animé simple et un décompte pour chaque mouvement. Bouton « Passer » toujours visible.
 - Proposé une seule fois par jour.
 
@@ -65,7 +48,7 @@ Aujourd'hui, un entraînement est une seule petite série. Remplace-le par plusi
 ### L'aide quand on rate
 - Garde la phrase « Pas encore. Reviens plus fort. »
 - Ajoute en dessous ce qu'il manquait, par exemple « Il t'a manqué 6 pompes », et un gros bouton « Séance pour y arriver ».
-- Cette séance est calculée avec le nombre réussi : 4 séries à 60 % de ce nombre, avec du repos.
+- Cette séance est calculée avec le nombre réussi : une série courte avec 80 % de ce nombre, un peu plus lente.
 - Après deux échecs de suite sur la même épreuve, conseille un jour de repos.
 - On ne perd jamais de niveau ni de logo.
 
@@ -169,10 +152,10 @@ Ne fais pas ces choses. Prépare seulement une courte note qui dit comment on po
 ## 9. Les vérifications
 
 Fais-les toi-même après chaque étape et corrige jusqu'à ce que tout soit bon :
-- jouer tout le parcours, du niveau 1 à la fin, avec les nouvelles séries ;
+- jouer tout le parcours, du niveau 1 à la fin, avec les nouvelles séances ;
 - reprendre une ancienne progression à plusieurs endroits : au début, au niveau 7 avec 3 entraînements faits, et parcours terminé ;
 - rater une épreuve, suivre la séance d'aide, puis réussir ;
-- mettre en pause pendant une série, pendant le repos et pendant l'échauffement ;
+- mettre en pause pendant une séance, pendant le repos et pendant l'échauffement ;
 - fermer l'appli en pleine séance et revenir le lendemain ;
 - tester sans internet, sans son, sans 3D et avec moins d'animations ;
 - mesurer le rythme dans les 10 niveaux et aux 3 vitesses ;

@@ -1,13 +1,12 @@
 // La partition d'une séance : image, son et compteur lisent tous cette même liste.
 import { NIVEAUX, CODES, MOUVEMENTS } from './niveaux.js';
 export const DEPART = 5;   // secondes avant la première pompe (3, 2, 1 compris)
-export function sequence(niveau, nombre, { sansClaquee = false } = {}) {
+export function sequence(niveau, nombre, { sansClaquee = false, lent = 1 } = {}) {
   const N = NIVEAUX[niveau - 1], ev = []; let k = 0, n = 0, prec = null;
   while (n < nombre) {
     let mouv = CODES[N.ordre[k++ % N.ordre.length]]; if (mouv === 'claquee' && sansClaquee) mouv = 'bas';
     const M = MOUVEMENTS[mouv], part = n / nombre;
-    let e = N.accelere && part >= N.accelere.apres ? N.accelere.tempo : N.tempo;
-    if (N.varie) e *= [1, 1, .88, 1.12][Math.floor(n / 5) % 4];
+    const e = (N.tempo + (N.tempoFin - N.tempo) * Math.min(1, n / Math.max(1, nombre - 1))) * lent;   // de plus en plus vite
     const pre = M.sansPompe ? .35 : M.descente || Math.min(1.1, .42 * e), tenue = M.tenir ? (N.tenir || M.tenir) : Math.min(.28, .10 * e), post = M.sansPompe ? 0 : mouv === 'claquee' ? 1.0 : Math.min(.95, .34 * e);
     const t = prec ? Math.max(prec.sansPompe ? 0 : prec.t + e, prec.haut + Math.min(.3, .10 * e) + pre) : DEPART;
     if (!M.sansPompe) n++;
