@@ -14,7 +14,7 @@ def net(s):   # à peu près ce qu'on entend, sans l'orthographe
 def prises(k): return [json.load(open(f)) | {'f': f[:-5] + '.wav'} for f in glob.glob(f'{D}/{clef(k)}-*.json')]
 LONG = lambda t: '.' in t or ',' in t or len(t) > 24
 vise = lambda t: .28 + .058 * len(NB[int(t)] if t.isdigit() else t)
-def bonne(p): return p['note'] >= .9 and .5 < p['d'] / vise(p['t']) < 1.7
+def bonne(p): return (p['note'] >= .9 or p.get('ctx', 0) >= .93 and p['note'] >= .6) and .5 < p['d'] / vise(p['t']) < 1.7
 def ranger(mots, T):   # quel morceau de la phrase entendue correspond à chaque mot voulu (dans l'ordre)
     n, m = len(mots), len(T); S = [[-9] * (n + 1) for _ in range(m + 1)]; V = {}; S[0] = [0] * (n + 1)
     for i in range(1, m + 1):
@@ -31,11 +31,11 @@ def dire():
     import torch; torch.set_num_threads(4); _l = torch.load; torch.load = lambda *a, **k: _l(*a, **{**k, 'map_location': 'cpu'})
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS as C
     from faster_whisper import WhisperModel
-    w = WhisperModel('small', device='cpu', compute_type='int8', cpu_threads=4); c = C.from_pretrained(device=torch.device('cpu')); c.prepare_conditionals(ICI + '/voix/reference.wav', exaggeration=.5); SR = c.sr; p = SR // 200
+    w = WhisperModel('large-v3-turbo', device='cpu', compute_type='int8', cpu_threads=4); c = C.from_pretrained(device=torch.device('cpu')); c.prepare_conditionals(ICI + '/voix/reference.wav', exaggeration=.5); SR = c.sr; p = SR // 200
     a, n = map(int, sys.argv[3].split('/')); K = sys.argv[4].split('|') if len(sys.argv) > 4 else list(L)
     seize = lambda x: np.interp(np.arange(0, len(x), SR / 16000), np.arange(len(x)), x).astype(np.float32)
     TOUS = 'Les nombres : ' + ', '.join(NB[1:]) + '.'   # un mot tout seul est dur à reconnaître : on dit à Whisper qu'il s'agit d'un nombre, à lui de trouver lequel
-    def lire(y, nb): x = seize(y); x = np.concatenate([np.zeros(6400, np.float32), x / (abs(x).max() + 1e-6) * .8, np.zeros(8000, np.float32)]); return ''.join(z.text for z in w.transcribe(x, language='fr', beam_size=5, temperature=0, without_timestamps=True, initial_prompt=TOUS if nb else 'Exercices : pompes, squats, dips, abdos, tractions, fentes, planche.')[0]).strip()
+    def lire(y, nb): x = seize(y); x = np.concatenate([np.zeros(6400, np.float32), x / (abs(x).max() + 1e-6) * .8, np.zeros(8000, np.float32)]); return ''.join(z.text for z in w.transcribe(x, language='fr', beam_size=5, temperature=0, initial_prompt=TOUS if nb else 'Exercices : pompes, squats, dips, abdos, tractions, fentes, planche.')[0]).strip()
     for tour in range(8):
         reste = [k for k in K if sum(map(bonne, prises(k))) < (2 if tour < 3 else 1)]; G = []
         for z in range(0, 30, 10):   # les nombres se disent en comptant
@@ -63,8 +63,16 @@ def dire():
                 y = x[max(0, A * p - 500):B * p + 900].copy()
                 if len(y) < 3500: continue
                 y[:200] *= np.linspace(0, 1, 200); y[-700:] *= np.linspace(1, 0, 700); lu = lire(y, nb); note = difflib.SequenceMatcher(None, net(T[i]), net(lu)).ratio(); d = (len(y) - 1400) / SR
-                f = f'{D}/{clef(k)}-{graine}'; sf.write(f + '.wav', y, SR); json.dump({'k': k, 't': L[k].rstrip(' .!'), 'note': note, 'd': d, 'lu': lu}, open(f + '.json', 'w')); print(tour, f'{note:.2f} {d:.2f}s {T[i]} -> {lu}', flush=True)
+                f = f'{D}/{clef(k)}-{graine}'; sf.write(f + '.wav', y, SR); ctx = difflib.SequenceMatcher(None, net(T[i]), net(' '.join(m[0] for m in mots[v[0]:v[1]]))).ratio(); json.dump({'k': k, 't': L[k].rstrip(' .!'), 'note': note, 'ctx': ctx, 'd': d, 'lu': lu}, open(f + '.json', 'w')); print(tour, f'{note:.2f} {d:.2f}s {T[i]} -> {lu}', flush=True)
     print('FINI', flush=True)
+def relire():   # rejuge les prises déjà faites, avec un modèle plus fort
+    from faster_whisper import WhisperModel
+    w = WhisperModel('large-v3-turbo', device='cpu', compute_type='int8', cpu_threads=4); lu = {}
+    for f in sorted(glob.glob(D + '/phrase-*.npy')): lu[f.split('-')[-1][:-4]] = re.sub(r"[^\w\s'’-]", '', ''.join(z.text for z in w.transcribe(np.interp(np.arange(0, len(np.load(f)), 1.5), np.arange(len(np.load(f))), np.load(f)).astype(np.float32), language='fr', temperature=0)[0])).split(); print(lu[f.split('-')[-1][:-4]], flush=True)
+    for f in glob.glob(D + '/*-*.json'):
+        j = json.load(open(f)); M = lu[f[:-5].split('-')[-1]]; t = NB[int(j['t'])] if j['t'].isdigit() else j['t']; n = len(t.split()); x, sr = sf.read(f[:-5] + '.wav'); x = np.interp(np.arange(0, len(x), sr / 16000), np.arange(len(x)), x).astype(np.float32); x = np.concatenate([np.zeros(6400, np.float32), x / (abs(x).max() + 1e-6) * .8, np.zeros(8000, np.float32)])
+        r = lambda s: difflib.SequenceMatcher(None, net(t), net(s)).ratio(); j['ctx'] = max(r(' '.join(M[i:i + q])) for i in range(len(M)) for q in range(1, n + 3))
+        j['lu'] = ''.join(z.text for z in w.transcribe(x, language='fr', temperature=0, initial_prompt='Les nombres : ' + ', '.join(NB[1:]) + '.' if j['k'].isdigit() else 'Exercices : pompes, squats, dips, abdos, tractions, fentes, planche.')[0]).strip(); j['note'] = r(j['lu']); json.dump(j, open(f, 'w')); print(f"{j['note']:.2f} {j['ctx']:.2f} {j['d']:.2f}s {t} -> {j['lu']}", flush=True)
 def unir():
     import librosa
     out = {}; mal = []
@@ -72,11 +80,11 @@ def unir():
         P = prises(k)
         if not P: mal.append((k, 'aucune prise')); continue
         for p in P:
-            x, sr = librosa.load(p['f'], sr=16000); h = librosa.yin(x, fmin=60, fmax=300, sr=sr); r = librosa.feature.rms(y=x)[0][:len(h)]; p['hz'] = float(np.median(h[r > r.max() * .3])); p['total'] = p['note'] * 3 - abs(np.log2(p['hz'] / 98)) * .6 - abs(np.log(p['d'] / vise(p['t']))) * .5
+            x, sr = librosa.load(p['f'], sr=16000); h = librosa.yin(x, fmin=60, fmax=300, sr=sr); r = librosa.feature.rms(y=x)[0][:len(h)]; p['hz'] = float(np.median(h[r > r.max() * .3])); p['total'] = p['note'] * 3 + p.get('ctx', 0) - abs(np.log2(p['hz'] / 98)) * .6 - abs(np.log(p['d'] / vise(p['t']))) * .5
         p = max(P, key=lambda p: p['total']); 
         if not bonne(p): mal.append((k, p['lu'], round(p['note'], 2), round(p['d'], 2)))
         court = .62 if k.isdigit() and int(k) < 21 else .74 if k.isdigit() else 9; v = min(1.22, max(1, p['d'] / court)); s = tempfile.mktemp('.mp3')
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', p['f'], '-af', f'silenceremove=start_periods=1:start_threshold=-42dB,areverse,silenceremove=start_periods=1:start_threshold=-42dB,areverse,atempo={v:.3f},highpass=f=75,equalizer=f=3200:t=q:w=1:g=2.5,acompressor=threshold=-20dB:ratio=3:attack=5:release=90:makeup=4dB,apad=pad_dur=3,loudnorm=I=-15:TP=-1.5:LRA=4,aresample=24000,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse', '-ac', '1', '-b:a', '48k', s], check=True)
         d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', s], capture_output=True, text=True).stdout); out[k] = [round(d, 3), base64.b64encode(open(s, 'rb').read()).decode()]; os.remove(s)
     json.dump(out, open(sys.argv[3], 'w')); print(len(out), 'sons sur', len(L), os.path.getsize(sys.argv[3]) // 1000, 'Ko'); print('à refaire :', *mal, sep='\n')
-if __name__ == '__main__': {'dire': dire, 'unir': unir}[sys.argv[1]]()
+if __name__ == '__main__': {'dire': dire, 'relire': relire, 'unir': unir}[sys.argv[1]]()
