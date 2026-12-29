@@ -2,7 +2,7 @@ import sys,os; os.chdir(os.path.dirname(os.path.abspath(__file__))); sys.path.in
 from comp import icone
 from PIL import Image,ImageDraw,ImageFont
 import numpy as np
-q=icone('athlete.png',anneau=(.475,.315)); ic=q.resize((1024,1024),Image.LANCZOS); ic.save('../icone.png')
+q=icone('athlete.png',anneau=(.475,.315)); ic=q.resize((1024,1024),Image.LANCZOS); ic.save('../icone.png'); q.save('../icone-2048.png')
 def rond(s):
     k=Image.new('L',(s*4,s*4)); ImageDraw.Draw(k).rounded_rectangle((0,0,s*4,s*4),s*.9,fill=255); r=q.resize((s,s),Image.LANCZOS).convert('RGBA'); r.putalpha(k.resize((s,s),Image.LANCZOS)); return r
 f=ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-BlackItalic.otf',300)
