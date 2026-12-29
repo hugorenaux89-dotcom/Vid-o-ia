@@ -1,7 +1,7 @@
 # python3 outils/controle.py 1-dur : vérifie que barre, corps et son tombent ensemble à chaque pompe.
 import json,subprocess,sys,numpy as np,os
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')); v=sys.argv[1]; V=f'sortie/{v}.mp4'
-reps=json.loads(subprocess.run(['node','--input-type=module','-e',f"import fs from 'fs';import{{chronologie}}from'./src/temps.js';console.log(JSON.stringify(chronologie(JSON.parse(fs.readFileSync('variantes/{v}.json')))))"],capture_output=True,text=True).stdout)
+reps=json.loads(subprocess.run(['node','--input-type=module','-e',f"import fs from 'fs';import{{chronologie}}from'./src/temps.js';console.log(JSON.stringify(chronologie(JSON.parse(fs.readFileSync('niveaux/{v}.json')))))"],capture_output=True,text=True).stdout)
 R=reps['reps']
 print(subprocess.run(['ffprobe','-v','error','-show_entries','stream=codec_name,width,height,r_frame_rate,nb_frames:format=duration,size','-of','compact',V],capture_output=True,text=True).stdout.strip())
 raw=subprocess.run(['ffmpeg','-v','error','-i',V,'-vf','crop=1080:1120:0:560,scale=270:280','-f','rawvideo','-pix_fmt','rgb24','-'],capture_output=True).stdout
@@ -9,7 +9,7 @@ F=np.frombuffer(raw,np.uint8).reshape(-1,280,270,3)
 cells=np.stack([F[:,56:66,a:b].min(3).mean((1,2)) for a,b in((62,102),(116,154),(168,208))],1)
 cy=[];cx=[]
 for f in F:
-    red=(f[...,0]>150)&(f[...,1]<90); y,x=np.nonzero(red); cy.append(y.mean() if len(y) else 0); cx.append(x.mean() if len(x) else 0)
+    red=(f[...,0]>150)&(f[...,1]<60)&(f[...,2]<75); y,x=np.nonzero(red); cy.append(y.mean() if len(y) else 0); cx.append(x.mean() if len(x) else 0)
 cy=np.array(cy);cx=np.array(cx)
 a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',V,'-ac','1','-ar','48000','-af','lowpass=140','-f','f32le','-'],capture_output=True).stdout,np.float32)
 bad=0

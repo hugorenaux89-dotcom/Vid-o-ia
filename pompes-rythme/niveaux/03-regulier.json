@@ -1,36 +1,27 @@
 {
   "marque": "",
-  "phraseFin": "Abonne-toi pour la version extrême",
-  "couleur": "bleu",
-  "nombre": 21,
-  "titre": "Tiens jusqu’au bout",
+  "phraseFin": "Prochain niveau : Solide",
+  "couleur": [
+    "#2F9A50",
+    "#14451F",
+    "#050D07"
+  ],
+  "nombre": 12,
+  "titre": "Gauche, droite",
   "round": 1,
   "ordre": [
     "bas",
     "gauche",
     "droite",
     "tenir",
-    "serree",
+    "bas",
     "gauche",
     "droite",
-    "claquee",
-    "large",
-    "gauche",
-    "droite",
-    "tenir",
-    "gauche",
-    "droite",
-    "lente",
-    "claquee",
-    "gauche",
-    "droite",
-    "serree",
-    "claquee",
-    "bas"
+    "haut"
   ],
-  "premierImpact": 5.0,
-  "ecartDebut": 1.8,
-  "ecartFin": 0.95,
+  "premierImpact": 5,
+  "ecartDebut": 2.6,
+  "ecartFin": 1.9,
   "textes": {
     "round": "Round",
     "sur": "sur",
@@ -46,7 +37,10 @@
     "claquee": "Claque !",
     "tenir": "Tiens en bas",
     "lente": "Lente",
-    "nebouge": "Ne remonte pas"
+    "nebouge": "Ne remonte pas",
+    "haut": "Tiens en haut",
+    "gele": "Bras tendus"
   },
-  "niveau": "Très dur"
+  "niveau": "3. Régulier",
+  "logo": "niveaux/03-regulier.webp"
 }

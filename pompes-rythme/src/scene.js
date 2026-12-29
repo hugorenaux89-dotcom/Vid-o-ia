@@ -12,12 +12,13 @@ const rgba = (h, a) => `rgba(${parseInt(h.slice(1, 3), 16)},${parseInt(h.slice(3
 function alea(s) { return () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296; }
 
 export async function creerScene(c) {
-  const ch = chronologie(c), T = c.textes, [HALO, MOY, BORD] = COUL[c.couleur] || COUL.bleu;
+  const ch = chronologie(c), T = c.textes, [HALO, MOY, BORD] = Array.isArray(c.couleur) ? c.couleur : COUL[c.couleur] || COUL.bleu;
+  const logo = c.logo ? await new Promise((ok, non) => { const i = new Image(); i.onload = () => ok(i); i.onerror = non; i.src = c.logo; }) : null;
   await Promise.all([600, 700, 800, 900].map(w => document.fonts.load(`${w} 100px Inter`, 'Çàéù20')));
   const cv = document.createElement('canvas'); cv.width = W; cv.height = H; const x = cv.getContext('2d', { willReadFrequently: true });
   // --- 3D ---
   const gl = new THREE.WebGLRenderer({ antialias: false, alpha: true, premultipliedAlpha: true, preserveDrawingBuffer: true });
-  gl.outputColorSpace = THREE.LinearSRGBColorSpace; gl.setPixelRatio(2); gl.setSize(W, MH);
+  gl.outputColorSpace = THREE.LinearSRGBColorSpace; gl.setPixelRatio(1.5); gl.setSize(W, MH);
   const sc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(32, W / 800, .1, 100); cam.position.set(0, 7.0, 20.2); cam.lookAt(0, 3.3, 0); cam.setViewOffset(W, 800, 0, -MP, W, MH);
   const man = await chargerMannequin(); sc.add(man.groupe);
   if (c.couleur === 'rouge') man.u.muscle.value.set(1, .36, .03);
@@ -57,7 +58,8 @@ export async function creerScene(c) {
       if (k >= 0 && k < .42) { const z = mix(.23, ZF, 1 - Math.pow(1 - k / .42, 1.6)), a = (1 - k / .42) * .9; quad(-1.03, 1.03, z, z + .05 + z * .05); x.fillStyle = `rgba(255,255,255,${a * .55})`; x.fill(); } }
     for (const m in COL) { const [a, b] = COL[m]; quad(a + .025, b - .025, .015, .225); x.fillStyle = `rgba(255,255,255,${.05 + allume[m] * .85})`; if (allume[m] > 0) { x.shadowColor = 'rgba(255,255,255,.9)'; x.shadowBlur = 50 * allume[m]; } x.fill(); x.shadowBlur = 0; x.strokeStyle = 'rgba(255,255,255,.95)'; x.lineWidth = 3.5; x.stroke(); }
     // barres
-    for (let i = ch.reps.length - 1; i >= 0; i--) { const r = ch.reps[i], k = r.t - t, M = r.maintien; if (k > VOYAGE || k < -.16 - M) continue;
+    const barres = ch.reps.flatMap(r => r.gele ? [r, { mouv: 'haut', t: r.gele.t, maintien: r.gele.fin - r.gele.t, col: 0, special: true }] : [r]);
+    for (let i = barres.length - 1; i >= 0; i--) { const r = barres[i], k = r.t - t, M = r.maintien; if (k > VOYAGE || k < -.16 - M) continue;
       const [a0, b0] = COL[r.col], m = (a0 + b0) / 2, l = (r.mouv === 'large' ? .86 : r.mouv === 'serree' ? .15 : (b0 - a0) / 2 - .07), a = m - l, b = m + l, coul = r.special ? OR : '#fff', e = .040;
       if (k >= 0 || k > -M) { const z = ZC + Math.max(0, k) * VIT, zf = Math.min(ZF, ZC + (k + M) * VIT), ap = sm(VOYAGE, VOYAGE - .45, k), flou = 5 * (1 - sm(VOYAGE, VOYAGE - 1.0, k));
         x.save(); x.globalAlpha = alpha * ap; if (flou > .4) x.filter = `blur(${flou.toFixed(1)}px)`;
@@ -104,11 +106,12 @@ export async function creerScene(c) {
     x.save(); x.translate(1012, 392); x.scale(im, im); texte(String(fait), 0, 0, 205, { al: 'right', gr: 800, a: hd }); x.restore();
     // titre, puis mouvement
     const r1 = ch.reps[0], ta = t < r1.descente ? 1 - sm(r1.descente - .18, r1.descente, t) : entre; texte(c.titre, 540, 522, 122, { a: ta });
-    for (const r of ch.reps) { const fi = Math.max(r.t + Math.min(.62 * r.e, .95), r.maintien ? r.tenue + .1 : r.mouv === 'claquee' ? r.t + .85 : 0); if (t < r.descente || t > fi) continue; const a = sm(r.descente, r.descente + .1, t) * (1 - sm(fi - .16, fi, t)), k = t - r.t;
+    for (const r of ch.reps) { const fi = Math.max(r.t + Math.min(.62 * r.e, .95), r.maintien ? r.tenue + .1 : r.mouv === 'claquee' ? r.t + .85 : 0); if (t < r.descente || t > fi || r.gele && t > r.gele.t - .3) continue; const a = sm(r.descente, r.descente + .1, t) * (1 - sm(fi - .16, fi, t)), k = t - r.t;
       texte(T[r.mouv], 540, 516, 122, { a: a * mix(.72, 1, sm(-.12, 0, k)), sc: mix(.92, 1, sm(-.5, 0, k)) + (k >= 0 ? .13 * Math.exp(-k * 9) : 0) }); }
+    for (const r of ch.reps) if (r.gele) { const a = sm(r.gele.t - .3, r.gele.t - .1, t) * (1 - sm(r.gele.fin, r.gele.fin + .15, t)); texte(T.haut, 540, 516, 122, { a }); texte(T.gele, 540, 578, 46, { gr: 700, a, sp: -.03 }); }
     // messages
     const msg = (s, a0, a1) => texte(s, 540, 578, 46, { gr: 700, a: sm(a0, a0 + .15, t) * (1 - sm(a1 - .15, a1, t)), sp: -.03 });
-    const rm = ch.reps[ch.mi - 1]; if (n >= 10) msg(T.accelere, rm.descente, ch.reps[ch.mi].haut);
+    const rm = ch.reps[ch.mi - 1]; if (n >= 10) { const d0 = rm.maintien ? rm.tenue + .05 : rm.descente, f0 = Math.min(ch.reps[ch.mi].haut, rm.gele ? rm.gele.t - .3 : 99, ch.reps[ch.mi].maintien ? ch.reps[ch.mi].t : 99); msg(T.accelere, d0, Math.min(f0, d0 + 1.6)); }
     if (n >= 10) for (const r of ch.reps.slice(-5)) { if (r.maintien && t >= r.t) continue; const re = n - r.n + 1; msg(re > 1 ? `${T.encore} ${re}` : T.derniere, r.descente, r.haut + .12); }
     for (const r of ch.reps) if (r.maintien && t >= r.t && t < r.tenue) texte(T.nebouge, 540, 578, 46, { gr: 700, sp: -.03 });
     // décompte
@@ -117,6 +120,7 @@ export async function creerScene(c) {
     const ap = (d, f) => sm(FIN + d, FIN + d + .22, t) * sort;
     if (outro > 0) { const k = cl((t - FIN) / .35); x.save(); x.globalAlpha = 1; texte(`${n}/${n}`, 540, 505, 280, { gr: 900, a: ap(0), sc: rebond(k), sp: -.05 });
       texte(T.question, 540, 645, 90, { a: ap(.95) });
+      if (logo) { const a = ap(.25), s = 210 * mix(.8, 1, a); x.save(); x.globalAlpha = a; x.beginPath(); x.roundRect(540 - s / 2, 185 - s / 2, s, s, s * .22); x.clip(); x.drawImage(logo, 540 - s / 2, 185 - s / 2, s, s); x.restore(); }
       const a = ap(1.85); if (a > 0) { x.globalAlpha = a; x.font = '700 50px Inter'; x.letterSpacing = '-1px'; const w = Math.min(920, x.measureText(c.phraseFin).width + 90), y0 = 712 + (1 - a) * 16; x.fillStyle = '#fff'; x.beginPath(); x.roundRect(540 - w / 2, y0, w, 96, 48); x.fill(); x.fillStyle = BORD; x.textAlign = 'center'; x.fillText(c.phraseFin, 540, y0 + 66); }
       x.restore(); if (c.marque) texte(c.marque, 540, 290, 58, { gr: 800, a: ap(1.85) }); }
     // grain

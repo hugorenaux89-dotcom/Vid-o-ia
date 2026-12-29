@@ -1,40 +1,30 @@
 {
   "marque": "",
-  "phraseFin": "Abonne-toi pour le prochain défi",
-  "couleur": "violet",
-  "nombre": 25,
-  "titre": "Tu finis celle-là ?",
+  "phraseFin": "Prochain niveau : Athlète",
+  "couleur": [
+    "#1E9A98",
+    "#0E4548",
+    "#040C0D"
+  ],
+  "nombre": 16,
+  "titre": "Ça se complique",
   "round": 1,
   "ordre": [
-    "claquee",
+    "bas",
     "gauche",
     "droite",
     "serree",
-    "claquee",
-    "tenir",
-    "gauche",
-    "droite",
     "large",
-    "claquee",
+    "tenir",
     "gauche",
     "droite",
     "lente",
-    "claquee",
-    "gauche",
-    "droite",
-    "tenir",
     "serree",
-    "claquee",
-    "gauche",
-    "droite",
-    "gauche",
-    "droite",
-    "claquee",
-    "claquee"
+    "haut"
   ],
-  "premierImpact": 5.0,
-  "ecartDebut": 1.65,
-  "ecartFin": 0.9,
+  "premierImpact": 5,
+  "ecartDebut": 2.2,
+  "ecartFin": 1.5,
   "textes": {
     "round": "Round",
     "sur": "sur",
@@ -50,7 +40,10 @@
     "claquee": "Claque !",
     "tenir": "Tiens en bas",
     "lente": "Lente",
-    "nebouge": "Ne remonte pas"
+    "nebouge": "Ne remonte pas",
+    "haut": "Tiens en haut",
+    "gele": "Bras tendus"
   },
-  "niveau": "Extrême"
+  "niveau": "5. Costaud",
+  "logo": "niveaux/05-costaud.webp"
 }

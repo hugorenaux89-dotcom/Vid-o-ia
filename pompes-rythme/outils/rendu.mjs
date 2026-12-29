@@ -4,7 +4,7 @@
 import http from 'http'; import fs from 'fs'; import path from 'path'; import { createRequire } from 'module'; import { spawnSync } from 'child_process'; import { fileURLToPath } from 'url';
 import { chronologie, FPS } from '../src/temps.js'; import { creerSon, wav } from '../src/son.js';
 const racine = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), CONF = process.env.CONF || 'config.json', nom = CONF === 'config.json' ? '' : path.basename(CONF, '.json'), tmp = path.join(racine, 'tmp', nom), sortie = path.join(racine, 'sortie'), video = nom ? nom + '.mp4' : 'video.mp4', couv = nom ? nom + '.png' : 'couverture.png';
-// CONF=variantes/1-dur.json node outils/rendu.mjs   -> sortie/1-dur.mp4
+// CONF=niveaux/07-guerrier.json node outils/rendu.mjs   -> sortie/07-guerrier.mp4
 let pw; try { pw = await import('playwright'); } catch { pw = createRequire('/opt/node22/lib/node_modules/')('playwright'); }
 const chromium = pw.chromium || pw.default.chromium;
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.woff2': 'font/woff2' };

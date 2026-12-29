@@ -1,35 +1,25 @@
 {
   "marque": "",
-  "phraseFin": "Abonne-toi pour la version très dure",
-  "couleur": "vert",
-  "nombre": 20,
-  "titre": "20 pompes, ça accélère",
+  "phraseFin": "Prochain niveau : Régulier",
+  "couleur": [
+    "#B8622A",
+    "#4A2310",
+    "#0C0604"
+  ],
+  "nombre": 10,
+  "titre": "Garde le dos droit",
   "round": 1,
   "ordre": [
     "bas",
-    "gauche",
-    "droite",
     "bas",
-    "serree",
     "bas",
-    "gauche",
-    "droite",
-    "large",
+    "tenir",
     "bas",
-    "gauche",
-    "droite",
-    "bas",
-    "droite",
-    "gauche",
-    "serree",
-    "gauche",
-    "droite",
-    "gauche",
-    "droite"
+    "haut"
   ],
-  "premierImpact": 5.0,
-  "ecartDebut": 2.0,
-  "ecartFin": 1.0,
+  "premierImpact": 5,
+  "ecartDebut": 2.8,
+  "ecartFin": 2.1,
   "textes": {
     "round": "Round",
     "sur": "sur",
@@ -45,7 +35,10 @@
     "claquee": "Claque !",
     "tenir": "Tiens en bas",
     "lente": "Lente",
-    "nebouge": "Ne remonte pas"
+    "nebouge": "Ne remonte pas",
+    "haut": "Tiens en haut",
+    "gele": "Bras tendus"
   },
-  "niveau": "Dur"
+  "niveau": "2. Motivé",
+  "logo": "niveaux/02-motive.webp"
 }

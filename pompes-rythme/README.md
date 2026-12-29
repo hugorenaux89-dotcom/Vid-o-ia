@@ -12,13 +12,15 @@ npm run video              # sortie/video.mp4 et sortie/couverture.png
 npm run apercu -- 0.5 5    # images fixes aux secondes voulues, dans tmp/
 ```
 
-Les trois versions difficiles sont dans `variantes/` :
+Une vidéo par niveau de l'appli INCREVABLE :
 
 ```
-CONF=variantes/2-tres-dur.json npm run video   # sortie/2-tres-dur.mp4
+node outils/niveaux.mjs                              # recrée niveaux/*.json depuis l'appli
+CONF=niveaux/07-guerrier.json npm run video          # sortie/07-guerrier.mp4
+python3 outils/controle.py 07-guerrier               # vérifie image, corps et son ensemble
 ```
 
-Mouvements possibles dans `ordre` : bas, gauche, droite, large, serree, claquee, tenir, lente.
+Mouvements possibles dans `ordre` : bas, gauche, droite, large, serree, claquee, tenir, lente, haut.
 
 Il faut Node, ffmpeg et Playwright avec Chromium.
 
