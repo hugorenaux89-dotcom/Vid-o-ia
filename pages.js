@@ -260,7 +260,7 @@ Object.assign(act, {
   star: n => { P.n = +n; refresh(); }, heat: id => { P.heat.has(id) ? P.heat.delete(id) : P.heat.add(id); refresh(); },
   theme: id => { S.theme = id; save(); look(); refresh(); },
   export: () => shareDialog('Exporter ma progression', pack('S', { ...S, markers: S.markers.map(m => ({ ...m, photo: '' })) }), 'Garde ce code dans tes notes, puis colle-le sur l’autre appareil.'),
-  reset: () => confirmBox('Tout effacer ?', 'Défis, marqueurs, notes et réglages seront supprimés de cet appareil.', 'Tout effacer', () => { const o = S; S = blank(); const f = () => { seen = { lvl: level(), badges: new Set(BADGES.filter(b => b[2]()).map(b => b[0])) }; save(); look(); drawTimer(); refresh(); }; f(); toast('Progression effacée', () => { S = o; f(); }); }),
+  reset: () => confirmBox('Tout effacer ?', 'Défis, marqueurs, notes et réglages seront supprimés de cet appareil. Ton image de carte se retire depuis la page Carte.', 'Tout effacer', () => { const o = S; S = blank(); const f = () => { seen = { lvl: level(), badges: new Set(BADGES.filter(b => b[2]()).map(b => b[0])) }; save(); look(); drawTimer(); refresh(); }; f(); toast('Progression effacée', () => { S = o; f(); }); }),
 });
 
 // ---------- Démarrage ----------

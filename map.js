@@ -31,7 +31,8 @@ renderers.carte = () => { M.ready ? (sizeMap(), drawMap(), drawSide()) : mountMa
 function mountMap() {
   M.ready = true;
   $('#carte').innerHTML = `
-  <div class="stack"><h1>La carte de Leonida</h1><p class="mute">Une carte schématique à compléter en jouant. Les positions des zones sont approximatives.</p></div>
+  <div class="stack"><h1>La carte de Leonida</h1><p class="mute">Une carte schématique à compléter en jouant. Les positions des zones sont approximatives.</p>
+    <p>Pour la carte détaillée du jeu, consulte <a href="https://www.gamerguides.com/grand-theft-auto-vi/maps/state-of-leonida" rel="noopener">Gamer Guides</a> ou <a href="https://www.gtaboss.gg/gta-6/map" rel="noopener">GTABoss</a> (en anglais). Tu peux aussi mettre ta propre capture en fond avec « Utiliser ma carte ».</p></div>
   <div class="stack">
     <div class="row"><label class="grow" style="min-width:200px"><span hidden>Chercher un marqueur</span><input id="m-q" type="search" placeholder="Chercher un marqueur ou une zone" aria-label="Chercher un marqueur ou une zone" autocomplete="off"></label>
       <div class="scroll" id="m-state"></div></div>
@@ -41,7 +42,7 @@ function mountMap() {
     <div class="stack">
       <div class="map-box" id="map-box">
         <svg id="map" tabindex="0" role="application" aria-label="Carte : flèches pour bouger, plus et moins pour zoomer">
-          <g id="world">${ZONES.map(z => `<path class="zone" data-zone="${z.id}" d="${SHAPES[z.id]}" fill="${z.color}" style="--zc:${z.color}"/>`).join('')}
+          <g id="world"><image id="m-img" width="1000" height="1000" preserveAspectRatio="xMidYMid meet" style="display:none"/>${ZONES.map(z => `<path class="zone" data-zone="${z.id}" d="${SHAPES[z.id]}" fill="${z.color}" style="--zc:${z.color}"/>`).join('')}
             <g class="deco" id="deco">${DECO}</g>${ZONES.map(z => `<text class="zname" x="${z.x}" y="${z.id === 'keys' ? z.y + 100 : z.y}">${z.name}</text>`).join('')}<g id="lines"></g></g>
           <g id="marks"></g>
         </svg>
@@ -53,7 +54,7 @@ function mountMap() {
         <div class="mhint" id="m-hint"></div><span class="mnote">Positions approximatives</span>
         <svg id="mini" viewBox="0 0 1000 1000" aria-hidden="true">${ZONES.map(z => `<path class="zone" d="${SHAPES[z.id]}" fill="${z.color}" style="--zc:${z.color}"/>`).join('')}<rect id="mini-r" fill="none" stroke="#e2483f" stroke-width="24"/></svg>
       </div>
-      <div class="row between"><div class="scroll" id="m-styles"></div><div class="row"><button class="btn" data-act="m-share">Partager mes marqueurs</button><button class="btn" data-act="import">Importer un code</button></div></div>
+      <div class="row between"><div class="scroll" id="m-styles"></div><div class="row"><button class="btn" data-act="m-bg">Utiliser ma carte</button><button class="btn" data-act="m-share">Partager mes marqueurs</button><button class="btn" data-act="import">Importer un code</button></div></div>
     </div>
     <aside class="stack" id="m-side"></aside>
   </div>`;
@@ -68,6 +69,7 @@ function mountMap() {
   });
   new ResizeObserver(() => { if (current === 'carte') sizeMap(); }).observe($('#map-box'));
   sizeMap(); drawMap(); drawSide();
+  bgStore('get').then(b => b && setBg(b)).catch(() => {});
 }
 function sizeMap() {
   const r = $('#map').getBoundingClientRect(); if (!r.width) return;
@@ -92,7 +94,7 @@ const toWorld = (sx, sy) => ({ x: clampN((sx - M.x) / M.k, 0, 1000), y: clampN((
 function center(x, y, k = M.min * 2.4) { M.k = Math.max(M.k, k); M.x = M.w / 2 - x * M.k; M.y = M.h / 2 - y * M.k; view(); }
 
 function drawMap() {
-  $('#map-box').className = `map-box s-${S.mapStyle}${M.full ? ' full' : ''}`;
+  $('#map-box').className = `map-box s-${S.mapStyle}${M.bg ? ' photo-bg' : ''}${M.full ? ' full' : ''}`;
   $('#map').classList.toggle('tool', M.tool !== 'move');
   $$('#m-tools [data-act=tool]').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === M.tool));
   $('#m-full').setAttribute('aria-pressed', M.full);
@@ -258,4 +260,34 @@ Object.assign(act, {
   'r-load': i => { S.route = S.routes[i].pts.map(p => ({ ...p })); save(); drawLines(); drawSide(); },
   'r-drop': i => { const [r] = S.routes.splice(+i, 1); save(); drawSide(); toast('Itinéraire supprimé', () => { S.routes.push(r); save(); if (current === 'carte') drawSide(); }); },
 });
+// ---------- Image de fond personnelle (reste sur l'appareil, dans IndexedDB) ----------
+function bgStore(op, val) {
+  return new Promise((ok, no) => {
+    const q = indexedDB.open('leonida-fond', 1);
+    q.onupgradeneeded = () => q.result.createObjectStore('f'); q.onerror = () => no(q.error);
+    q.onsuccess = () => {
+      const db = q.result, t = db.transaction('f', op === 'get' ? 'readonly' : 'readwrite'), s = t.objectStore('f');
+      const x = op === 'get' ? s.get('bg') : op === 'put' ? s.put(val, 'bg') : s.delete('bg');
+      t.oncomplete = () => { db.close(); ok(x.result); }; t.onerror = t.onabort = () => { db.close(); no(t.error); };
+    };
+  });
+}
+function setBg(blob) {
+  if (M.bg) URL.revokeObjectURL(M.bg);
+  M.bg = blob ? URL.createObjectURL(blob) : ''; M.sel = '';
+  const i = $('#m-img'); i.style.display = blob ? '' : 'none'; blob ? i.setAttribute('href', M.bg) : i.removeAttribute('href');
+  drawMap(); drawSide();
+}
+act['m-bg'] = () => {
+  dialog('Utiliser ma carte', `<p>Choisis une capture que tu as faite dans ton jeu. Elle devient le fond, et tu places tes marqueurs aux vrais endroits.</p><p class="mute">L’image reste sur cet appareil : elle n’est ni envoyée, ni partagée, ni exportée. Les marqueurs déjà posés sur la carte schématique ne seront pas au bon endroit.</p>
+    <label for="bg-f">Image<input type="file" id="bg-f" accept="image/*"></label>${M.bg ? '<button class="btn" id="bg-x">Revenir à la carte schématique</button>' : ''}`);
+  $('#bg-f').onchange = async e => {
+    const f = e.target.files[0]; if (!f) return; let blob;
+    try { const b = await createImageBitmap(f), s = Math.min(1, 4096 / Math.max(b.width, b.height)), c = document.createElement('canvas'); c.width = b.width * s; c.height = b.height * s; c.getContext('2d').drawImage(b, 0, 0, c.width, c.height); blob = await new Promise(r => c.toBlob(r, 'image/jpeg', .88)); if (!blob) throw 0; }
+    catch { return toast('Cette image ne peut pas être lue. Essaie en JPEG ou PNG.'); }
+    closeDialog(); setBg(blob);
+    try { await bgStore('put', blob); toast('Ta carte est en place'); } catch { toast('Carte affichée, mais elle ne pourra pas être gardée.'); }
+  };
+  if (M.bg) $('#bg-x').onclick = async () => { closeDialog(); setBg(null); try { await bgStore('del'); toast('Carte schématique rétablie'); } catch { toast('L’image n’a pas pu être supprimée.'); } };
+};
 addEventListener('keydown', e => { if (e.key === 'Escape' && M.full && !dlg.open) { M.full = false; drawMap(); } });

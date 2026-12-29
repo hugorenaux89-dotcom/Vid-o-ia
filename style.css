@@ -108,6 +108,8 @@ ul.tips{margin:0;padding-left:1.1em;display:grid;gap:5px}
 .scroll{display:flex;gap:8px;overflow-x:auto;padding:4px;margin:-4px;scrollbar-width:thin}.scroll>*{flex:none}
 .list{display:grid;gap:8px;max-height:420px;overflow:auto;padding:3px}.item{display:flex;gap:10px;align-items:center;border:0;background:var(--soft);border-radius:12px;padding:8px 12px;min-height:48px;text-align:left;cursor:pointer;font-weight:600}
 .dot{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;flex:none}.dot .i{width:17px;height:17px}
+/* image de fond personnelle */
+.photo-bg #world>.zone,.photo-bg .zname,.photo-bg .deco,.photo-bg #mini,.photo-bg .mnote{display:none!important}
 /* fenêtres, chrono, messages */
 dialog{border:0;border-radius:24px;padding:24px;width:min(560px,calc(100vw - 24px));max-height:88vh;background:var(--card);color:var(--ink);box-shadow:0 20px 60px #0006}dialog[open]{display:grid;gap:18px;grid-template-columns:minmax(0,1fr);overflow:auto}dialog::backdrop{background:#170b2ab3}
 .photo{max-width:100%;max-height:220px;border-radius:12px}
