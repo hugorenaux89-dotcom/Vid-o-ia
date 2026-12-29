@@ -157,7 +157,7 @@ export async function partager(o, texte) {
 }
 export function remise() { const d = boite('<div class="pile"><h2>Tout effacer ?</h2><p>Tes niveaux, tes logos, ton défi, tes cartes et tes photos seront perdus. Impossible de revenir en arrière.</p><button class="btn" data-non>Garder ma progression</button><button class="btn second" id="oui">Tout effacer</button></div>'); d.querySelector('#oui').onclick = () => { M.effacer(); toutEffacer(); d.close(); bienvenue(); }; }
 // ---------- démarrage ----------
-surAccueil(() => accueil()); poserMenu({ jour: () => accueil(), defi: () => defi(), seance: () => seances(), cartes: () => cartes(), moi: () => moi(), reglages });
+surAccueil(() => accueil()); poserMenu({ jour: () => accueil(), defi: () => defi(), seance: () => seances(), cartes: () => cartes(), moi: () => moi(), nutri: () => Repas.nutrition(), reglages });
 const lien = !CADRE && P.decoder(decodeURIComponent(location.hash)); if (lien) { history.replaceState(null, '', location.pathname + location.search); ouvrirDefi(lien); }
 else if (M.commence() && E().ancien) { delete E().ancien; M.garder(); materiel(() => { accueil(); info('Tes logos de pompes sont tous là. Et il y a 4 nouvelles disciplines.'); }); } else accueil();
 if (ESSAI) window.__essai = { Repas, CARTES, NIVEAUX, DISCIPLINES, CLES, athlete3D, posture, sequence, echauffement, assembler, demo, M, P, Son, accueil, niveau, parcours, gagne, finDiscipline, finTotale, programme, seances, duJour, defi, moi, depart, cartes, Q, bibliotheque, trophees, reglages, semaine, autres, resultat, jouer, test, chauffer };

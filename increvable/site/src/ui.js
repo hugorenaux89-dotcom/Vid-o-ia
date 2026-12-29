@@ -15,6 +15,7 @@ export const I = {
   jour: svg('<path class="p" d="M12 2.800c.6 3.400 5.700 5.600 5.700 11a5.700 5.700 0 0 1-11.400 0c0-2.300 1-3.700 2.200-4.900.3 1.500 1 2.200 1.700 2.500C10 8.500 10.500 5.200 12 2.800Z"/>'),
   defi: svg('<rect class="p" x="3.500" y="3.500" width="7" height="7" rx="1.600"/><rect class="p" x="13.500" y="3.500" width="7" height="7" rx="1.600"/><rect class="p" x="3.500" y="13.500" width="7" height="7" rx="1.600"/><rect x="13.500" y="13.500" width="7" height="7" rx="1.600"/>'),
   cartes: svg('<rect x="3" y="6.500" width="11" height="14.500" rx="2" transform="rotate(-9 8 14)"/><rect class="p" x="9.500" y="4" width="11" height="14.500" rx="2" transform="rotate(7 15 11)"/>'),
+  nutri: svg('<path class="p" d="M12 8.200C10.300 6.700 4.500 6.500 4.500 12.600c0 4.400 2.900 8.400 5.300 8.400.9 0 1.400-.5 2.200-.5s1.300.5 2.200.5c2.400 0 5.300-4 5.300-8.400 0-6.100-5.800-5.900-7.500-4.400Z"/><path d="M12 8c0-2.600 1.300-4.500 3.800-5"/>'),
   moi: svg('<circle class="p" cx="12" cy="8" r="4.200"/><path class="p" d="M3.800 21c.8-4.700 4-7 8.200-7s7.400 2.300 8.200 7Z"/>'),
   biblio: svg('<circle class="p" cx="19" cy="8.200" r="2.200"/><path d="M16.200 11 3 17.500M16.200 11l-.4 7M9.800 14.200 3 17.600V19M13.800 18.500h4"/>'), trophees: svg('<path class="p" d="M7 4h10v6a5 5 0 0 1-10 0V4Z"/><path d="M7 6H3.500c0 3 1.300 4.700 3.800 5M17 6h3.500c0 3-1.300 4.700-3.800 5M12 15v3.500M8 20.500h8"/>'),
 };
@@ -22,10 +23,10 @@ export const pl = (n, s) => `${n.toLocaleString('fr-FR')} ${s}${n > 1 && !/s$/.t
 export const logo = (d, n, petit = false) => `logos/${d}-${n}${petit ? '-p' : ''}.webp`, minus = d => DISCIPLINES[d].nom.toLowerCase(), vignette = (d, c) => `<i class="vig" style="background-image:url(vignettes/${d}-${c.charCodeAt(0)}.webp)"></i>`;
 let menage = [], minuteurInfo; export const enQuittant = f => menage.push(f);
 export function info(t) { const e = document.getElementById('info'); e.textContent = t; e.classList.add('vu'); clearTimeout(minuteurInfo); minuteurInfo = setTimeout(() => e.classList.remove('vu'), 4600); }
-const typo = h => h.replace(/ ([:;!?»])/g, '\u00a0$1').replace(/« /g, '«\u00a0').replace(/(\d) (s|kg|h|min)\b/g, '$1\u00a0$2');
+const typo = h => h.replace(/ ([:;!?»])/g, '\u00a0$1').replace(/« /g, '«\u00a0').replace(/(\d) (s|kg|h|min|cl|g|kcal)\b/g, '$1\u00a0$2');
 let menu = {}; export const poserMenu = m => { menu = m; };
 export function montrer(nom, html, { onglet } = {}) {
-  for (const f of menage) try { f(); } catch {} menage = []; app.innerHTML = typo(html + (onglet ? `<nav class="onglets" aria-label="Menu">${[['jour', 'Aujourd’hui'], ['defi', 'Défi'], ['seance', 'Séances'], ['cartes', 'Cartes'], ['moi', 'Moi']].map(([k, n]) => `<button data-o="${k}" ${k === onglet ? 'aria-current="page"' : ''}>${I[k]}${n}</button>`).join('')}</nav>` : '')); app.dataset.ecran = nom; scrollTo(0, 0);
+  for (const f of menage) try { f(); } catch {} menage = []; app.innerHTML = typo(html + (onglet ? `<nav class="onglets" aria-label="Menu">${[['jour', 'Aujourd’hui'], ['defi', 'Défi'], ['seance', 'Séances'], ['nutri', 'Nutrition'], ['cartes', 'Cartes'], ['moi', 'Moi']].map(([k, n]) => `<button data-o="${k}" ${k === onglet ? 'aria-current="page"' : ''}>${I[k]}${n}</button>`).join('')}</nav>` : '')); app.dataset.ecran = nom; scrollTo(0, 0);
   const p = app.firstElementChild; if (p?.classList.contains('page') && !calme()) p.classList.add('entre');
   $$('.onglets button').forEach(b => b.onclick = () => menu[b.dataset.o]()); $$('[data-regl]').forEach(b => b.onclick = () => menu.reglages()); $$('.puces.long').forEach(z => { const a = $('[aria-pressed=true]', z); if (a) z.scrollLeft = a.offsetLeft - z.clientWidth / 2 + a.clientWidth / 2; });
   const h = $('h1'); if (h) { h.tabIndex = -1; h.style.outline = 'none'; h.focus({ preventScroll: true }); }

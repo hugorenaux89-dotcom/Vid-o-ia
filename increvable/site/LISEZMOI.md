@@ -14,7 +14,7 @@ Pompes, tractions, squats, abdos, dips : 10 niveaux par discipline, 50 logos, un
 - `src/poses.js` : les positions du corps. `src/scene.js` : caméras et piste. `src/decor.js` : barre, sol, effets.
 - `src/seance.js` : l'écran de séance. `src/app.js` et `src/annexes.js` : les autres écrans.
 - `src/donnees90.js` : règles, programmes, phrases, cartes et chances. `src/defi90.js` : le calcul des jours, de la flamme et des paquets.
-- `src/repas.js` : aliments, idées de repas et verres d’eau.
+- `src/repas.js` : onglet Nutrition (eau en litres, repas, photo lue par Claude via la fonction `sample`, seulement dans claude.ai).
 - `src/jour.js`, `src/cartes.js`, `src/fin90.js`, `src/photos.js`, `src/flamme.js` : les écrans du défi.
 - `node outils/logos/images90.mjs` : refabrique les images des cases et des cartes.
 - `src/son.js` : musiques et bruitages, fabriqués par le code. `public/voix.json` : la voix.
