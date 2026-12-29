@@ -1,1 +1,15 @@
-# Vid-o-ia
+# Leonida Compagnon
+
+Site de fan non officiel, en français, pour accompagner les joueurs de GTA 6. Sans lien avec Rockstar Games.
+
+Pages : accueil, guide du débutant, carte schématique à compléter, 60 défis, 61 codes, braquages, police, profil.
+
+Ouvrir `index.html` dans un navigateur suffit : aucune installation.
+
+- `data.js` : tous les textes et données de jeu
+- `core.js` : sauvegarde, navigation, chrono, progression
+- `map.js` : carte interactive
+- `pages.js` : les autres pages
+- `style.css` : apparence
+
+Les informations viennent de guides de fans (liste en bas du site). Les points incertains portent la mention « À vérifier ».
