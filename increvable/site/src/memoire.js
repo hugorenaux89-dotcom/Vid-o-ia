@@ -1,30 +1,45 @@
 // Progression gardée dans le téléphone. Rien n'est envoyé.
-import { NIVEAUX } from './niveaux.js';
-const CLE = 'increvable-1';
+import { NIVEAUX, CLES, DISCIPLINES } from './niveaux.js';
+const CLE = 'increvable-1', NB = NIVEAUX.length;
 export const jour = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-const vide = () => ({ v: 1, niveau: 0, etapes: {}, gagnes: {}, total: 0, record: 0, jours: [], debut: null, fini: null, prenom: '', consigne: false, enCours: null, reglages: { son: true, volume: 80, vibration: true, sansClaquee: false } });
+export const ajout = (s, n) => { const [a, m, d] = s.split('-').map(Number); return jour(new Date(a, m - 1, d + n)); }, semaine = s => { const [a, m, d] = s.split('-').map(Number); return new Date(a, m - 1, d).getDay(); };
+const discVide = () => ({ niveau: 0, etapes: {}, gagnes: {}, avec: {}, total: 0, record: 0, recordLe: null, fini: null });
+const REG = { son: true, volume: 80, voix: true, musique: 0, vibration: true, effets: true, sansSaut: false, chaise: false };
+const vide = () => ({ v: 2, disc: Object.fromEntries(CLES.map(d => [d, discVide()])), courante: 'pompes', jours: [], parJour: {}, debut: null, fini: null, prenom: '', consignes: {}, vus: {}, materiel: { barre: null, dips: null }, repos: [3, 0], badges: {}, defis: [], rate: {}, enCours: null, reglages: { ...REG } });
 const ent = (x, a, b) => Math.min(b, Math.max(a, Math.round(Number(x)) || 0)), dat = s => typeof s === 'string' && /^\d{4}-\d\d-\d\d$/.test(s) ? s : null;
-function propre(o) {   // ne garde que ce qui est valable
-  const e = vide(); if (!o || typeof o !== 'object' || o.v !== 1) return null; e.niveau = ent(o.niveau, 0, 10); e.total = ent(o.total, 0, 1e7); e.record = ent(o.record, 0, 1e5); e.debut = dat(o.debut); e.fini = dat(o.fini); e.consigne = !!o.consigne;
-  e.prenom = typeof o.prenom === 'string' ? o.prenom.slice(0, 24) : ''; e.jours = Array.isArray(o.jours) ? [...new Set(o.jours.filter(dat))].sort() : [];
-  for (let n = 1; n <= NIVEAUX.length; n++) { const g = dat(o.gagnes?.[n]); if (g) e.gagnes[n] = g; const k = ent(o.etapes?.[n], 0, 3); if (k) e.etapes[n] = k; }
-  if (o.enCours && ent(o.enCours.n, 0, 10)) e.enCours = { n: ent(o.enCours.n, 1, 10), etape: ent(o.enCours.etape, 0, 3), faites: ent(o.enCours.faites, 0, 1e4) };
-  const r = o.reglages || {}; e.reglages = { son: r.son !== false, volume: r.volume === undefined ? 80 : ent(r.volume, 0, 100), vibration: r.vibration !== false, sansClaquee: !!r.sansClaquee }; return e; }
+function discPropre(o = {}) { const e = discVide(); e.niveau = ent(o.niveau, 0, NB); e.total = ent(o.total, 0, 1e7); e.record = ent(o.record, 0, 1e5); e.recordLe = dat(o.recordLe); e.fini = dat(o.fini); for (let n = 1; n <= NB; n++) { const g = dat(o.gagnes?.[n]); if (g) e.gagnes[n] = g; if (g && o.avec?.[n]) e.avec[n] = 1; const k = ent(o.etapes?.[n], 0, 3); if (k) e.etapes[n] = k; } return e; }
+function propre(o) {   // ne garde que ce qui est valable ; reprend aussi l'ancienne version (pompes seulement)
+  if (!o || typeof o !== 'object' || ![1, 2].includes(o.v)) return null; const e = vide(), L = Array.isArray(o.jours) ? [...new Set(o.jours.filter(dat))].sort() : [];
+  if (o.v === 1) { e.disc.pompes = discPropre(o); if (o.consigne) e.consignes.pompes = 1; e.ancien = 1; } else for (const d of CLES) e.disc[d] = discPropre(o.disc?.[d]);
+  e.jours = L; e.debut = dat(o.debut); e.prenom = typeof o.prenom === 'string' ? o.prenom.slice(0, 24) : ''; if (o.v === 2) e.fini = dat(o.fini); if (CLES.includes(o.courante)) e.courante = o.courante;
+  if (o.v === 2) { for (const k of Object.keys(o.parJour || {}).filter(dat)) { const q = {}; for (const d of CLES) { const n = ent(o.parJour[k]?.[d], 0, 1e5); if (n) q[d] = n; } e.parJour[k] = q; } for (const d of CLES) { if (o.consignes?.[d]) e.consignes[d] = 1; if (dat(o.rate?.[d])) e.rate[d] = o.rate[d]; } for (const k of ['barre', 'dips']) e.materiel[k] = [true, false].includes(o.materiel?.[k]) ? o.materiel[k] : null; if (Array.isArray(o.repos)) e.repos = o.repos.filter(x => Number.isInteger(x) && x >= 0 && x < 7).slice(0, 5); for (const k in o.vus || {}) if (/^[a-z]{4,9}-[A-Za-z]$/.test(k)) e.vus[k] = 1; for (const k in o.badges || {}) if (/^[a-z0-9]{1,16}$/.test(k) && dat(o.badges[k])) e.badges[k] = o.badges[k]; if (Array.isArray(o.defis)) e.defis = o.defis.filter(dat).slice(-400); }
+  const c = o.enCours; if (c && typeof c === 'object' && (c.d === undefined || CLES.includes(c.d))) e.enCours = { d: c.d || 'pompes', n: ent(c.n, 1, NB), etape: ent(c.etape, 0, 5), faites: ent(c.faites, 0, 1e4) };
+  const r = o.reglages || {}; for (const k of ['son', 'voix', 'vibration', 'effets']) e.reglages[k] = r[k] !== false; e.reglages.volume = r.volume === undefined ? 80 : ent(r.volume, 0, 100); e.reglages.musique = ent(r.musique, 0, 4); e.reglages.sansSaut = !!(r.sansSaut || r.sansClaquee); e.reglages.chaise = !!r.chaise; return e;
+}
 export let etat = vide(), durable = true;
 try { etat = propre(JSON.parse(localStorage.getItem(CLE))) || vide(); localStorage.setItem(CLE + '-t', '1'); localStorage.removeItem(CLE + '-t'); } catch { durable = false; }
 export const garder = () => { try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch { durable = false; } };
-export const effacer = () => { const r = etat.reglages, c = etat.consigne; etat = vide(); etat.reglages = r; etat.consigne = c; garder(); };
+export const effacer = () => { const r = etat.reglages, m = etat.materiel; etat = vide(); etat.reglages = r; etat.materiel = m; garder(); };
 export const exporter = () => JSON.stringify(etat, null, 1);
 export const importer = t => { let o; try { o = propre(JSON.parse(t)); } catch { return false; } if (!o) return false; etat = o; garder(); return true; };
-const ajout = (s, n) => { const [a, m, d] = s.split('-').map(Number); return jour(new Date(a, m - 1, d + n)); };
-export function serie(auj = jour()) { const J = new Set(etat.jours); let d = J.has(auj) ? auj : ajout(auj, -1), n = 0; while (J.has(d)) { n++; d = ajout(d, -1); } return n; }
+// ---------- lecture ----------
+export const D = d => etat.disc[d], commence = () => CLES.some(d => D(d).niveau > 0);
+export const possible = d => { const m = DISCIPLINES[d].materiel; return !m || etat.materiel[m] !== false; };
+export const finies = () => CLES.filter(d => D(d).fini), finaleOuverte = () => finies().length >= 3;
+export const etapeDe = (d, n) => D(d).gagnes[n] ? 4 : n < D(d).niveau ? 3 : D(d).etapes[n] || 0;   // 0-2 entraînement à faire, 3 épreuve, 4 gagné
+export const estRepos = s => etat.repos.includes(semaine(s));
+export function serie(auj = jour()) {   // un jour de repos prévu ne casse pas la série
+  const J = new Set(etat.jours); let d = auj, n = 0; if (!J.has(d)) d = ajout(d, -1); for (let k = 0; k < 4000; k++) { if (J.has(d)) n++; else if (!estRepos(d)) break; d = ajout(d, -1); } return n; }
 export const joursEntre = (a, b) => Math.round((new Date(b + 'T12:00') - new Date(a + 'T12:00')) / 864e5) + 1;
-// Enregistre une séance. Renvoie ce qui a changé.
-export function valider(n, etape, faites, prevues, auj = jour()) {
-  const ok = faites >= prevues, R = { ok, faites, prevues, n, etape, record: faites > etat.record, gagne: false, fin: false, dejaGagne: !!etat.gagnes[n] };
-  etat.enCours = null; etat.total += faites; etat.record = Math.max(etat.record, faites); if (faites > 0) { if (!etat.jours.includes(auj)) { etat.jours.push(auj); etat.jours.sort(); } etat.debut ??= auj; }
-  if (ok && etape < 3) etat.etapes[n] = Math.max(etat.etapes[n] || 0, etape + 1);
-  if (ok && etape === 3 && !etat.gagnes[n]) { etat.gagnes[n] = auj; R.gagne = true; if (n === etat.niveau && n < 10) etat.niveau = n + 1; if (n === 10 && !etat.fini) { etat.fini = auj; R.fin = true; } }
+export const total = () => CLES.reduce((s, d) => s + D(d).total, 0), nbLogos = () => CLES.reduce((s, d) => s + Object.keys(D(d).gagnes).length, 0);
+// ---------- enregistrement ----------
+export function ajouter(d, nb, auj = jour()) { const q = D(d); q.total += nb; if (nb > 0) { (etat.parJour[auj] ??= {})[d] = (etat.parJour[auj][d] || 0) + nb; if (!etat.jours.includes(auj)) { etat.jours.push(auj); etat.jours.sort(); } etat.debut ??= auj; } }
+const recordable = (d, n) => !(d === 'tractions' && n === 1);
+export function valider(d, n, etape, faites, prevues, { elastique = false, auj = jour() } = {}) {
+  const q = D(d), ok = faites >= prevues, R = { d, ok, faites, prevues, n, etape, record: recordable(d, n) && faites > q.record, gagne: false, fin: false, dejaGagne: !!q.gagnes[n], revanche: false };
+  etat.enCours = null; ajouter(d, recordable(d, n) ? faites : 0, auj); if (!recordable(d, n) && faites) { if (!etat.jours.includes(auj)) { etat.jours.push(auj); etat.jours.sort(); } etat.debut ??= auj; } if (R.record) { q.record = faites; q.recordLe = auj; } etat.courante = d;
+  if (ok && etape < 3) q.etapes[n] = Math.max(q.etapes[n] || 0, etape + 1);
+  if (etape === 3) { if (!ok) etat.rate[d] = auj; else { R.revanche = !!etat.rate[d]; delete etat.rate[d]; if (!q.gagnes[n]) { q.gagnes[n] = auj; if (elastique) q.avec[n] = 1; R.gagne = true; if (n === q.niveau && n < NB) q.niveau = n + 1; if (n === NB && !q.fini) { q.fini = auj; R.fin = true; } } else if (!elastique && q.avec[n]) { delete q.avec[n]; R.sansElastique = true; } } }
   garder(); return R;
 }
-export const etapeDe = n => etat.gagnes[n] ? 4 : n < etat.niveau ? 3 : etat.etapes[n] || 0;   // 0-2 entraînement à faire, 3 épreuve, 4 gagné
+export function test(d, max, auj = jour()) { const q = D(d); if (max > q.record) { q.record = max; q.recordLe = auj; } ajouter(d, max, auj); garder(); }

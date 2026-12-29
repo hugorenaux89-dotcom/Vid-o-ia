@@ -1,7 +1,27 @@
 # INCREVABLE, le site
 
-- `npm install` puis `npm run build` : fabrique le site complet dans `dist/` (à mettre tel quel chez n'importe quel hébergeur HTTPS).
-- `npm run essai` : joue les 10 niveaux et teste les cas difficiles. On peut lancer une partie seule : `node outils/essai.mjs parcours|cas|ligne|rythme|captures`.
-- `src/niveaux.js` : nombre de pompes, rythme et mouvements de chaque niveau.
-- Rien n'est envoyé : la progression reste dans le téléphone.
-- Corps 3D : MakeHuman (CC0). Police : Inter (OFL). Moteur 3D : three.js (MIT).
+Pompes, tractions, squats, abdos, dips : 10 niveaux par discipline, 50 logos, un grand final.
+
+## Le mettre en ligne chez toi
+1. `npm install`, puis `npm run build` : le site complet arrive dans `dist/`.
+2. Ouvre un compte chez un hébergeur de sites simples (Netlify, Cloudflare Pages…).
+3. Dépose le dossier `dist/` tel quel. L'adresse doit commencer par `https://`.
+4. Ouvre l'adresse sur ton téléphone, puis « Ajouter à l'écran d'accueil ». L'appli marche ensuite sans internet.
+
+## Changer quelque chose
+- `src/niveaux.js` : nombre de mouvements, rythme et contenu de chaque niveau.
+- `src/plus.js` : échauffements, séances prêtes, défis, grand final.
+- `src/poses.js` : les positions du corps. `src/scene.js` : caméras et piste. `src/decor.js` : barre, sol, effets.
+- `src/seance.js` : l'écran de séance. `src/app.js` et `src/annexes.js` : les autres écrans.
+- `src/son.js` : musiques et bruitages, fabriqués par le code. `public/voix.json` : la voix.
+
+## Vérifier
+- `npm run essai` : joue les 50 niveaux et le grand final, puis teste pause, fermeture, hors ligne, rythme et mise en page. Une partie seule : `npm run essai -- pompes tractions squats abdos dips debut cas plus ligne rythme pages`.
+- `node outils/film.mjs sortie.mp4 "X.programme(X.P.pretes()[3])"` : filme une séance avec son vrai son.
+
+## À savoir
+- Rien n'est envoyé : la progression reste dans le téléphone. La sauvegarde se fait dans Réglages.
+- Les nombres et conseils doivent être relus par un coach diplômé avant une sortie publique.
+
+## Crédits
+Corps 3D : MakeHuman (CC0). Voix : Piper, voix « gilles » (CC0). Police : Inter (OFL). Moteur 3D : three.js (MIT).
