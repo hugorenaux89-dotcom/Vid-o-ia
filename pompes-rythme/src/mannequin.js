@@ -1,0 +1,139 @@
+// Mannequin : squelette, posture de pompe calculée (IK) et matière noire satinée.
+import * as THREE from 'three';
+const V = (x, y, z) => new THREE.Vector3(x, y, z);
+const Q = THREE.Quaternion, M4 = THREE.Matrix4;
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const mix = (a, b, t) => a + (b - a) * t;
+
+const VS = `
+attribute vec4 si; attribute vec4 sw; attribute vec4 det;
+uniform mat4 os[NB];
+varying vec3 vN, vP, vR; varying vec4 vD;
+void main(){
+  mat4 m = os[int(si.x+.5)]*sw.x + os[int(si.y+.5)]*sw.y + os[int(si.z+.5)]*sw.z + os[int(si.w+.5)]*sw.w;
+  vec4 w = m*vec4(position,1.); vP = w.xyz; vR = position; vN = mat3(m)*normal; vD = det;
+  gl_Position = projectionMatrix*viewMatrix*w;
+}`;
+const FS = `
+precision highp float;
+varying vec3 vN, vP, vR; varying vec4 vD;
+uniform float effort, vivid, avant, estTete; uniform vec3 muscle, teinte;
+float hash(vec3 p){ return fract(sin(dot(p,vec3(127.1,311.7,74.7)))*43758.5453); }
+float noise(vec3 p){ vec3 i=floor(p), f=fract(p); f=f*f*(3.-2.*f);
+  return mix(mix(mix(hash(i),hash(i+vec3(1,0,0)),f.x),mix(hash(i+vec3(0,1,0)),hash(i+vec3(1,1,0)),f.x),f.y),
+             mix(mix(hash(i+vec3(0,0,1)),hash(i+vec3(1,0,1)),f.x),mix(hash(i+vec3(0,1,1)),hash(i+vec3(1,1,1)),f.x),f.y),f.z); }
+float boite(vec3 r, vec3 d, float a, float b){ return smoothstep(a,b,dot(r,normalize(d))); }
+void main(){
+  float red=vD.x, ph=vD.y, m=vD.z, creux=vD.w;
+  float nz = noise(vR*1.7)*1.6 + noise(vR*6.)*.35;
+  float p = ph*4.2 + nz*1.3;
+  float fib = (.5+.5*sin(p))*.62 + (.5+.5*sin(p*2.37+nz*3.))*.38;
+  float h = fib*m*.030;
+  if(!gl_FrontFacing){ gl_FragColor=vec4(0.,0.,0.,smoothstep(avant-8.5,avant-3.8,vP.z)); return; }
+  vec3 N = normalize(vN), Vw = normalize(cameraPosition-vP);
+  vec3 dx=dFdx(vP), dy=dFdy(vP); vec3 r1=cross(dy,N), r2=cross(N,dx); float det_=dot(dx,r1);
+  vec3 g = sign(det_)*(dFdx(h)*r1+dFdy(h)*r2);
+  vec3 Nb = normalize(abs(det_)*N - g);
+  float nv = clamp(dot(Nb,Vw),0.,1.), nvs = clamp(dot(N,Vw),0.,1.);
+  vec3 R = reflect(-Vw,Nb);
+  float ao = mix(.30,1.,smoothstep(0.,.9,creux));
+  // studio : grande boîte au-dessus, deux latérales, remplissage face
+  float spec = boite(R,vec3(0.,1.,.35),.55,.98)*.42 + boite(R,vec3(-1.,.35,.15),.62,.97)*.55 + boite(R,vec3(1.,.35,.15),.62,.97)*.55
+             + boite(R,vec3(-.35,.25,1.),.90,.995)*.09 + boite(R,vec3(.35,.25,1.),.90,.995)*.09;
+  float dif = .5+.5*Nb.y; dif = dif*dif*.10 + max(dot(Nb,normalize(vec3(0.,.5,1.))),0.)*.055;
+  vec3 col = vec3(dif)*.8*mix(.65,1.25,fib*m+(1.-m)*.5) + spec*vec3(.80,.86,.92)*.55*mix(1.,.55+.75*fib,m);
+  col *= ao; col += teinte*.05*(1.-nvs);
+  // muscles sollicités
+  float e = red*(.62+.55*effort)*vivid;
+  float rl = .26+.84*pow(max(dot(Nb,normalize(vec3(0.,.30,1.))),0.),1.3);
+  vec3 rc = muscle*mix(.34,1.18,pow(fib,1.4))*rl*ao*1.25;
+  rc += vec3(1.,.62,.55)*pow(fib,5.)*spec*.55 + vec3(1.,.45,.35)*pow(fib,6.)*effort*.16;
+  col = mix(col, rc + spec*.12, clamp(e*1.25,0.,.96));
+  // liseré lumineux
+  float rim = pow(1.-nvs,2.6);
+  col += vec3(.90,.95,1.)*rim*mix(1.0,.75,red)*mix(.55,1.,ao);
+  col = col/(1.+col*.22);
+  float fond = smoothstep(avant-7.5, avant-1.2, vP.z);
+  float a = smoothstep(avant-8.5, avant-3.8, vP.z);
+  col *= fond*mix(.72,1.,smoothstep(-.1,1.0,vP.y));
+  gl_FragColor = vec4(pow(clamp(col,0.,1.),vec3(1./1.3))*a, a);
+}`;
+
+export async function chargerMannequin(base = 'assets/') {
+  const meta = await (await fetch(base + 'corps.json')).json();
+  const buf = await (await fetch(base + 'corps.bin')).arrayBuffer();
+  const nb = meta.os.length, id = {}; meta.os.forEach((o, i) => { id[o.nom] = i; o.t = V(...o.tete); o.q = V(...o.queue); });
+  const mats = meta.os.map(() => new M4());
+  const u = { os: { value: mats }, effort: { value: 0 }, vivid: { value: 1 }, avant: { value: 3 }, muscle: { value: V(1, .06, .04) }, teinte: { value: V(.2, .5, .8) }, estTete: { value: 0 } };
+  const mat = new THREE.ShaderMaterial({ vertexShader: VS.replace('NB', nb), fragmentShader: FS, uniforms: u, premultipliedAlpha: true, side: THREE.DoubleSide,
+    blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor });
+  const groupe = new THREE.Group();
+  for (const p of meta.parts) {
+    const g = new THREE.BufferGeometry(), f = (k, n, T = Float32Array) => new THREE.BufferAttribute(new T(buf, p[k], p.nv * n), n);
+    g.setAttribute('position', f('p', 3)); g.setAttribute('normal', f('n', 3)); g.setAttribute('det', f('a', 4));
+    g.setAttribute('si', f('si', 4, Uint8Array)); g.setAttribute('sw', f('sw', 4));
+    g.setIndex(new THREE.BufferAttribute(new Uint32Array(buf, p.tri, p.nt * 3), 1));
+    const m = new THREE.Mesh(g, mat); m.frustumCulled = false; groupe.add(m);
+  }
+  // --- outils de squelette ---
+  const T = n => meta.os[id[n]].t, rot = meta.os.map(() => new Q());
+  const pose = (n, R, tete) => { const i = id[n]; rot[i].copy(R); const h = meta.os[i].t;
+    mats[i].makeRotationFromQuaternion(R).setPosition(tete.clone().sub(h.clone().applyQuaternion(R))); };
+  const pt = (n, p) => p.clone().applyMatrix4(mats[id[n]]);
+  const suit = (n, dR = null) => { const pa = meta.os[meta.os[id[n]].parent].nom, R = rot[id[pa]].clone(); if (dR) R.premultiply(dR); pose(n, R, pt(pa, T(n))); };
+  const base3 = (a, r) => { const x = a.clone().normalize(), y = r.clone().addScaledVector(x, -r.dot(x)).normalize(), z = x.clone().cross(y); return new M4().makeBasis(x, y, z); };
+  const aligne = (a, r, A, Rr) => new Q().setFromRotationMatrix(base3(A, Rr).multiply(base3(a, r).transpose()));
+  const min = (a, b) => new Q().setFromUnitVectors(a.clone().normalize(), b.clone().normalize());
+  const ax = (x, y, z, d) => new Q().setFromAxisAngle(V(x, y, z).normalize(), d * Math.PI / 180);
+
+  // état : d = profondeur (0 haut, 1 bas), lat = décalage (-1 gauche écran, +1 droite), souffle
+  const REG = { main: 4.45, poignet: .42 };
+  function poser({ d, lat, souffle = 0 }) {
+    const pitch = mix(55, 67, d);            // inclinaison du buste vers l'avant
+    const hy = mix(5.22, 1.62, d) + souffle * .05, x = lat * 1.45 * d;
+    const c = V(0, 6.1, .22);                            // centre des épaules
+    const R = ax(0, 0, 1, -lat * d * 5).multiply(ax(0, 1, 0, lat * d * 3)).multiply(ax(1, 0, 0, pitch));
+    const C = V(x, hy, .1);
+    pose('root', R, C.clone().add(T('root').clone().sub(c).applyQuaternion(R)));
+    const lx = V(1, 0, 0).applyQuaternion(R);
+    for (const n of ['spine05', 'spine04', 'spine03', 'spine02', 'spine01']) suit(n);
+    // tête : regard vers l'avant et le sol
+    const Rt = ax(0, 0, 1, -lat * d * 2).multiply(ax(1, 0, 0, mix(54, 44, d)));
+    ['neck01', 'neck02', 'neck03', 'head'].forEach((n, i) => { const k = [.3, .6, .85, 1][i]; const pa = meta.os[meta.os[id[n]].parent].nom; pose(n, rot[id.spine01].clone().slerp(Rt, k), pt(pa, T(n))); });
+    for (const [s, sg] of [['L', 1], ['R', -1]]) {
+      // ceinture scapulaire
+      const av = mix(16, -6, d), Rc = new Q().setFromAxisAngle(V(0, 1, 0).applyQuaternion(R), -sg * av * Math.PI / 180);
+      suit('clavicle.' + s, Rc); suit('shoulder01.' + s);
+      const S = T('upperarm01.' + s), E = T('lowerarm01.' + s), H = T('wrist.' + s);
+      const Sw = pt('shoulder01.' + s, S), Hw = V(sg * REG.main, REG.poignet, .55);
+      const l1 = S.distanceTo(E), l2 = E.distanceTo(H), D = Hw.clone().sub(Sw); let L = D.length(); const Lm = (l1 + l2) * .9985;
+      poser.ext = Math.max(poser.ext || 0, L / (l1 + l2));
+      const Lc = Math.min(L, Lm), u0 = D.clone().normalize(), a = (l1 * l1 - l2 * l2 + Lc * Lc) / (2 * Lc), hh = Math.sqrt(Math.max(0, l1 * l1 - a * a));
+      const pole = V(sg * 1., .55, -.75); pole.addScaledVector(u0, -pole.dot(u0)).normalize();
+      const Ew = Sw.clone().addScaledVector(u0, a).addScaledVector(pole, hh);
+      const A1 = Ew.clone().sub(Sw).normalize(), A2 = Hw.clone().sub(Ew).normalize(), fl = pole.clone().negate();
+      const a1 = E.clone().sub(S), a2 = H.clone().sub(E), rf = a2.clone();
+      const R1 = aligne(a1, rf, A1, fl), R2 = aligne(a2, a1.clone().negate(), A2, pole.clone());
+      const Rs = rot[id['shoulder01.' + s]], sw1 = min(a1.clone().applyQuaternion(Rs), A1).multiply(Rs);
+      pose('upperarm01.' + s, sw1.clone().slerp(R1, .5), Sw);
+      pose('upperarm02.' + s, R1, pt('upperarm01.' + s, T('upperarm02.' + s)));
+      // main à plat, doigts vers la caméra
+      const f0 = T('finger3-1.' + s).clone().sub(H), sd = T('finger2-1.' + s).clone().sub(T('finger5-1.' + s));
+      const Rh = aligne(f0, sd, V(sg * .30, -.17, 1), V(-sg, .02, .3));
+      const tw = min(a2.clone().applyQuaternion(Rh), A2).multiply(Rh);
+      pose('lowerarm01.' + s, R2.clone().slerp(tw, .15), Ew);
+      pose('lowerarm02.' + s, R2.clone().slerp(tw, .6), pt('lowerarm01.' + s, T('lowerarm02.' + s)));
+      pose('wrist.' + s, Rh, Hw);
+      for (let i = 1; i < 5; i++) suit(`metacarpal${i}.${s}`);
+      [[1, -58, -.12], [2, -14, -.04], [3, 5, -.03], [4, 23, -.04], [5, 42, -.06]].forEach(([i, deg, py]) => {
+        const g = (deg * sg + sg * 14) * Math.PI / 180;
+        for (let j = 1; j < 4; j++) { const n = `finger${i}-${j}.${s}`, o = meta.os[id[n]], pa = meta.os[o.parent].nom;
+          const want = V(Math.sin(g), [py, py - .10, -.10][j - 1], Math.cos(g)), cur = o.q.clone().sub(o.t).applyQuaternion(Rh);
+          pose(n, min(cur, want).multiply(Rh), pt(pa, o.t)); }
+      });
+      for (const n of ['pelvis', 'upperleg01', 'upperleg02', 'lowerleg01', 'lowerleg02', 'foot']) suit(n + '.' + s);
+    }
+    u.avant.value = 2.2; u.effort.value = clamp(d);
+  }
+  return { groupe, poser, u };
+}

@@ -1,0 +1,16 @@
+{
+  "marque": "",
+  "phraseFin": "Abonne-toi pour le round 2",
+  "couleur": "bleu",
+  "nombre": 20,
+  "titre": "Suis le rythme",
+  "round": 1,
+  "ordre": ["bas","bas","gauche","droite","bas","gauche","droite","bas","droite","gauche","bas","gauche","bas","droite","bas","gauche","droite","gauche","droite","bas"],
+  "premierImpact": 5.0,
+  "ecartDebut": 2.4,
+  "ecartFin": 1.3,
+  "textes": {
+    "round": "Round", "sur": "sur", "bas": "Bas", "gauche": "Gauche", "droite": "Droite",
+    "accelere": "Ça accélère", "encore": "Encore", "derniere": "Dernière", "question": "T’as tenu jusqu’où ?"
+  }
+}
