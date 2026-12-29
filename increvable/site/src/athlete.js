@@ -61,7 +61,7 @@ void main(){
 }`;
 
 export async function chargerAthlete(base = 'modele/') {
-  const [meta, buf] = await Promise.all([fetch(base + 'athlete.json').then(r => { if (!r.ok) throw Error('modèle'); return r.json(); }), fetch(base + 'athlete.bin').then(r => { if (!r.ok) throw Error('modèle'); return r.arrayBuffer(); })]);
+  const [meta, buf] = await Promise.all([fetch(base + 'athlete.json').then(r => { if (!r.ok) throw Error('modèle'); return r.json(); }), fetch(base + 'athlete-texte.json').then(r => { if (!r.ok) throw Error('modèle'); return r.json(); }).then(j => Uint8Array.from(atob(j.b64), c => c.charCodeAt(0)).buffer)]);
   const nb = meta.os.length, id = {}; meta.os.forEach((o, i) => { id[o.nom] = i; o.t = V(...o.tete); o.q = V(...o.queue); });
   const mats = meta.os.map(() => new M4()), v = x => ({ value: x });
   const u = { os: v(mats), echelle: v(meta.echelle), phase: v(meta.phase), effort: v(0), vivid: v(1), avant: v(3), muscle: v(V(1.7, .70, .07)), teinte: v(V(.8, .4, .1)), lisere: v(V(1, .88, .70)), estTete: v(0) };

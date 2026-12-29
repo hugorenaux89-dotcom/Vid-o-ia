@@ -8,4 +8,4 @@ for p in m['parts']:
     for k,v,t in(('p',np.pad(np.round(G(p,'p',3)/E*32767),((0,0),(0,1))),'<i2'),('n',np.pad(np.round(G(p,'n',3)*127),((0,0),(0,1))),'i1'),('a',np.round(np.clip(a,-1,1)*32767),'<i2'),('si',G(p,'si',4,'u1'),'u1'),('sw',q,'u1'),('tri',np.frombuffer(b,'<u4',p['nt']*3,p['tri']),'<u2')):
         assert k!='tri' or p['nv']<65536; buf+=b'\0'*(-len(buf)%4); d[k]=len(buf); buf+=v.astype(t).tobytes()
     parts.append(d)
-open(O+'/athlete.bin','wb').write(buf); json.dump(dict(echelle=E,phase=F,parts=parts,os=m['os']),open(O+'/athlete.json','w'),separators=(',',':')); print(len(buf)/1e6,'Mo')
+import base64; json.dump({'b64':base64.b64encode(bytes(buf)).decode()},open(O+'/athlete-texte.json','w')); json.dump(dict(echelle=E,phase=F,parts=parts,os=m['os']),open(O+'/athlete.json','w'),separators=(',',':')); print(len(buf)/1e6,'Mo')
