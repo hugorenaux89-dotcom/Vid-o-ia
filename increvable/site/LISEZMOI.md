@@ -18,7 +18,7 @@ Pompes, tractions, squats, abdos, dips : 10 niveaux par discipline, 50 logos, un
 - `src/jour.js`, `src/cartes.js`, `src/fin90.js`, `src/photos.js`, `src/flamme.js` : les écrans du défi.
 - `node outils/logos/images90.mjs` : refabrique les images des cases et des cartes.
 - `src/son.js` : musiques et bruitages, fabriqués par le code. `public/voix.json` : la voix (`outils/voix-eleven.py`, mots dans `outils/voix/mots.json`).
-- Pub « Zéro pompe » : `node outils/pub/captures-app.mjs ecrans`, puis `seance 0 124`, `python3 outils/pub/voix-app.py tmp/pub2`, `PUB=app node outils/pub/pub.mjs film sortie.mp4`.
+- Pub « Zéro pompe » : `node outils/pub/captures-app.mjs ecrans`, puis `jour`, `seance 0 124` et `piano 0 285`, `python3 outils/pub/voix-app.py tmp/pub2`, `PUB=app node outils/pub/pub.mjs film sortie.mp4`.
 - `src/pas.js` : objectif de pas et pas notés à la main.
 - `src/programme.js` : écrans du programme de 8 semaines. `src/plan.js` : ses règles. `src/mouvements.js` : ses exercices. Images : `node outils/logos/programme.mjs`.
 
