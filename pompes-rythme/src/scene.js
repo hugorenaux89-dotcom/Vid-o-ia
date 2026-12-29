@@ -66,6 +66,7 @@ export async function creerScene(c) {
   }
 
   function dessiner(t) {
+    const sort = 1 - sm(ch.duree - .44, ch.duree - .24, t), entre = sm(ch.duree - .24, ch.duree - .03, t);
     const n = c.nombre, FIN = ch.fin, D = ch.duree, boucle = sm(D - .40, D - .02, t), outro = sm(FIN - .05, FIN + .2, t) * (1 - boucle);
     const po = posture(ch, t), prog = cl((t - ch.reps[0].t) / (FIN - ch.reps[0].t)) * (1 - boucle);
     const last = [...ch.reps].reverse().find(r => t >= r.t), choc = last ? Math.exp(-(t - last.t) * 5) : 0;
@@ -94,12 +95,12 @@ export async function creerScene(c) {
     x.drawImage(mc, 0, MY); x.restore();
 
     // en-tête
-    const fait = boucle > .5 ? 0 : ch.reps.filter(r => t >= r.haut).length, hd = Math.max(1 - outro, 0) * (boucle > 0 ? boucle : 1);
+    const fait = t > D - 1 ? 0 : ch.reps.filter(r => t >= r.haut).length, hd = t < D - 1 ? 1 - outro : entre;
     texte(`${T.round} ${c.round}`, 66, 292, 60, { al: 'left', gr: 700, a: hd }); texte(`${T.sur} ${n}`, 66, 346, 42, { al: 'left', gr: 600, a: hd * .78, sp: -.03 });
     const dh = fait ? t - ch.reps[fait - 1].haut : 9, im = 1 + .16 * Math.exp(-dh * 9) * (dh < 1 ? 1 : 0);
     x.save(); x.translate(1012, 392); x.scale(im, im); texte(String(fait), 0, 0, 205, { al: 'right', gr: 800, a: hd }); x.restore();
     // titre, puis mouvement
-    const r1 = ch.reps[0], ta = t < r1.descente ? 1 - sm(r1.descente - .18, r1.descente, t) : boucle; texte(c.titre, 540, 522, 122, { a: ta });
+    const r1 = ch.reps[0], ta = t < r1.descente ? 1 - sm(r1.descente - .18, r1.descente, t) : entre; texte(c.titre, 540, 522, 122, { a: ta });
     for (const r of ch.reps) { const fi = r.t + Math.min(.62 * r.apres, .95); if (t < r.descente || t > fi) continue; const a = sm(r.descente, r.descente + .1, t) * (1 - sm(fi - .16, fi, t)), k = t - r.t;
       texte(T[r.mouv], 540, 516, 122, { a: a * mix(.72, 1, sm(-.12, 0, k)), sc: mix(.92, 1, sm(-.5, 0, k)) + (k >= 0 ? .13 * Math.exp(-k * 9) : 0) }); }
     // messages
@@ -109,7 +110,7 @@ export async function creerScene(c) {
     // décompte
     for (let i = 0; i < 3; i++) { const k = t - (1 + i); if (k >= 0 && k < 1) texte(String(3 - i), 540, 832, 325, { gr: 900, sp: 0, a: sm(0, .06, k) * (1 - sm(.82, 1, k)), sc: rebond(cl(k / .32)) * mix(1, .93, sm(.8, 1, k)), ombre: .35 }); }
     // fin
-    const ap = (d, f) => sm(FIN + d, FIN + d + .22, t) * (1 - boucle);
+    const ap = (d, f) => sm(FIN + d, FIN + d + .22, t) * sort;
     if (outro > 0) { const k = cl((t - FIN) / .35); x.save(); x.globalAlpha = 1; texte(`${n}/${n}`, 540, 505, 280, { gr: 900, a: ap(0), sc: rebond(k), sp: -.05 });
       texte(T.question, 540, 645, 90, { a: ap(.95) });
       const a = ap(1.85); if (a > 0) { x.globalAlpha = a; x.font = '700 50px Inter'; x.letterSpacing = '-1px'; const w = Math.min(920, x.measureText(c.phraseFin).width + 90), y0 = 712 + (1 - a) * 16; x.fillStyle = '#fff'; x.beginPath(); x.roundRect(540 - w / 2, y0, w, 96, 48); x.fill(); x.fillStyle = BORD; x.textAlign = 'center'; x.fillText(c.phraseFin, 540, y0 + 66); }

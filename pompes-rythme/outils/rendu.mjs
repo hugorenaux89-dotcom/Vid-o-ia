@@ -1,4 +1,5 @@
 // node outils/rendu.mjs            -> sortie/video.mp4 + sortie/couverture.png
+// node outils/rendu.mjs --depuis 40      -> ne recalcule que la suite, à partir de 40 s
 // node outils/rendu.mjs --apercu 0.5 2 5   -> images fixes dans tmp/
 import http from 'http'; import fs from 'fs'; import path from 'path'; import { createRequire } from 'module'; import { spawnSync } from 'child_process'; import { fileURLToPath } from 'url';
 import { chronologie, FPS } from '../src/temps.js'; import { creerSon, wav } from '../src/son.js';
@@ -17,11 +18,11 @@ fs.mkdirSync(sortie, { recursive: true });
 // son : normalisation à -14 LUFS en deux passes
 fs.writeFileSync(path.join(tmp, 'brut.wav'), wav(creerSon(ch)));
 const LN = 'loudnorm=I=-14:TP=-1.2:LRA=11', m = JSON.parse(run('-i', path.join(tmp, 'brut.wav'), '-af', LN + ':print_format=json', '-f', 'null', '-').match(/\{[^{}]*\}\s*$/)[0]);
-run('-i', path.join(tmp, 'brut.wav'), '-af', `${LN}:measured_I=${m.input_i}:measured_TP=${m.input_tp}:measured_LRA=${m.input_lra}:measured_thresh=${m.input_thresh}:offset=${m.target_offset}:linear=true`, '-ar', '48000', path.join(tmp, 'son.wav'));
+run('-i', path.join(tmp, 'brut.wav'), '-af', `${LN}:measured_I=${m.input_i}:measured_TP=${m.input_tp}:measured_LRA=${m.input_lra}:measured_thresh=${m.input_thresh}:offset=${m.target_offset}:linear=true,alimiter=limit=0.76:level=false:attack=2:release=40`, '-ar', '48000', path.join(tmp, 'son.wav'));
 if (arg[0] === '--son') { srv.close(); process.exit(0); }
-const dir = path.join(tmp, 'images'); fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true });
-const total = Math.round(ch.duree * FPS); let suiv = 0, fait = 0; const t0 = Date.now();
+const dir = path.join(tmp, 'images'); const depuis = arg[0] === '--depuis' ? Math.round(+arg[1] * FPS) : 0; if (!depuis) fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true });
+const total = Math.round(ch.duree * FPS); let suiv = depuis, fait = 0; const t0 = Date.now();
 await Promise.all(Array.from({ length: +(process.env.TACHES || 3) }, async () => { const [b, p] = await page(); while (suiv < total) { const i = suiv++; fs.writeFileSync(path.join(dir, String(i).padStart(5, '0') + '.jpg'), Buffer.from(await p.evaluate(t => window.image(t), i / FPS), 'base64')); if (++fait % 150 === 0) console.log(`${fait}/${total}  ${((Date.now() - t0) / 1000).toFixed(0)} s`); } await b.close(); }));
 const [b, p] = await page(); fs.writeFileSync(path.join(sortie, 'couverture.png'), Buffer.from(await p.evaluate(() => window.image(2.45, 'image/png')), 'base64')); await b.close(); srv.close();
-run('-framerate', String(FPS), '-i', path.join(dir, '%05d.jpg'), '-i', path.join(tmp, 'son.wav'), '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-maxrate', '16M', '-bufsize', '32M', '-profile:v', 'high', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-t', String(ch.duree), '-movflags', '+faststart', path.join(sortie, 'video.mp4'));
+run('-framerate', String(FPS), '-i', path.join(dir, '%05d.jpg'), '-i', path.join(tmp, 'son.wav'), '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-preset', 'slow', '-crf', '21', '-maxrate', '12M', '-bufsize', '24M', '-g', '120', '-profile:v', 'high', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-t', String(ch.duree), '-movflags', '+faststart', path.join(sortie, 'video.mp4'));
 console.log('OK', path.join(sortie, 'video.mp4'));
