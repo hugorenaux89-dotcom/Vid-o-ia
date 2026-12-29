@@ -1,0 +1,28 @@
+# Réglages de Netlify : il lit ce fichier tout seul, il n'y a rien à remplir sur son site.
+[build]
+  base = "increvable/site"
+  # Les règles du défi sont vérifiées d'abord. S'il y a une erreur, rien ne part en ligne et l'ancienne version reste.
+  command = "npm run logique && npm run build"
+  publish = "dist"
+  # Une mise en ligne coûte 15 crédits sur 300 par mois : on saute tout ce qui ne change pas le site.
+  ignore = "bash ./outils/passer.sh"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"
+    X-Frame-Options = "DENY"
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/.well-known/assetlinks.json"
+  [headers.values]
+    Content-Type = "application/json"

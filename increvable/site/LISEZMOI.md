@@ -2,11 +2,8 @@
 
 Pompes, tractions, squats, abdos, dips : 10 niveaux par discipline, 50 logos, un grand final. Et un défi de 90 jours, avec règles, flamme et 270 cartes.
 
-## Le mettre en ligne chez toi
-1. `npm install`, puis `npm run build` : le site complet arrive dans `dist/`.
-2. Ouvre un compte chez un hébergeur de sites simples (Netlify, Cloudflare Pages…).
-3. Dépose le dossier `dist/` tel quel. L'adresse doit commencer par `https://`.
-4. Ouvre l'adresse sur ton téléphone, puis « Ajouter à l'écran d'accueil ». L'appli marche ensuite sans internet.
+## Le mettre en ligne
+Voir `../METTRE-EN-LIGNE.md` (Netlify et Android) et `../MODIFIER-MOI-MEME.md`. À la main : `npm install`, `npm run build`, puis dépose `dist/` chez un hébergeur en `https://`.
 
 ## Changer quelque chose
 - `src/niveaux.js` : nombre de mouvements, rythme et contenu de chaque niveau.
@@ -23,7 +20,7 @@ Pompes, tractions, squats, abdos, dips : 10 niveaux par discipline, 50 logos, un
 - `src/programme.js` : écrans du programme de 8 semaines. `src/plan.js` : ses règles. `src/mouvements.js` : ses exercices. Images : `node outils/logos/programme.mjs`.
 
 ## Vérifier
-- `npm run essai` : joue les 50 niveaux et le grand final, puis teste pause, fermeture, hors ligne, rythme et mise en page. Une partie seule : `npm run essai -- pompes tractions squats abdos dips prog pas debut cas plus ligne rythme pages depart paquets photo fin repas pages90`.
+- `npm run essai` : joue les 50 niveaux et le grand final, puis teste pause, fermeture, hors ligne, rythme et mise en page. Une partie seule : `npm run essai -- pompes tractions squats abdos dips prog pas debut cas plus ligne maj rythme arrivee pages depart paquets photo fin repas pages90`.
 - `npm run logique` : vérifie les 90 jours, la glace, la pause et les chances, sans navigateur.
 - `node outils/film.mjs sortie.mp4 "X.programme(X.P.pretes()[3])"` : filme une séance avec son vrai son.
 
