@@ -1,5 +1,7 @@
 # Prompt : améliorer le site INCREVABLE
 
+> Remplacé par `prompt-site-parfait.md`, plus complet.
+
 Améliore le site INCREVABLE qui existe déjà dans `increvable/site/`. Ne repars pas de zéro. Lis d'abord `LISEZMOI.md`, `src/niveaux.js` et les images de `captures/`, puis fais tout ce qui suit, dans l'ordre des étapes. Ne t'arrête pas pour me poser des questions : si un détail manque, choisis le plus simple et dis-le-moi à la fin.
 
 ## 1. Ce qui ne doit pas changer
