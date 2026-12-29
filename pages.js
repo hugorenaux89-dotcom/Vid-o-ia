@@ -12,9 +12,10 @@ renderers.accueil = () => {
     <div class="grid">${[a, b, c].map(x => cCard(x, today[x.id])).join('')}</div></div>
   <div class="two">
     <div class="band stack"><h2>Défi de la semaine</h2><h3>${w.name}</h3><p>${w.rule}</p><div class="row"><button class="btn main" data-act="c-open" data-id="${w.id}">${S.weekly[weekKey()] ? 'Réussi, revoir' : 'Voir le défi'}</button><span class="tag ok">+100 points</span></div></div>
-    <div class="band violet stack"><h2>Niveau ${level()}</h2>${levelBar()}<div class="stats"><div><div class="big">${wonCount()}/60</div>défis</div><div><div class="big">${explored()} %</div>exploré</div><div><div class="big">${BADGES.filter(b => b[2]()).length}/25</div>badges</div></div></div>
+    <div class="band violet stack"><h2>Niveau ${level()}</h2>${levelBar()}<div class="stats"><div><div class="big">${wonCount()}/60</div>défis</div><div><div class="big">${explored()} %</div>exploré</div><div><div class="big">${BADGES.filter(b => b[2]()).length}/${BADGES.length}</div>badges</div></div></div>
   </div>
-  <div class="stack"><h2>Que veux-tu faire ?</h2><div class="grid quick">${[['debuter', 'flag', 'Apprendre les bases', 'Premiers pas, conseils et vocabulaire'], ['codes', 'pad', 'Taper un code', '61 codes en grosses flèches'], ['defis', 'trophy', 'Relever un défi', '60 idées, seul ou entre amis'], ['braquages', 'bag', 'Choisir un braquage', 'De la supérette à la chambre forte'], ['police', 'star', 'Semer la police', 'Les six étoiles expliquées'], ['carte', 'map', 'Noter un endroit', 'Ta carte, tes marqueurs']]
+  ${(n => n ? `<div class="card"><div class="row between"><div class="grow"><p class="mute">Ta prochaine étape</p><h3>${n[1]}</h3><p>${n[2]}</p></div><div class="row"><button class="btn main" data-act="step-ok" data-id="${n[0]}">C’est fait</button><a class="btn" href="#debuter">Voir le guide</a></div></div></div>` : '')(STEPS.find(s => !S.steps[s[0]]))}
+  <div class="stack"><h2>Que veux-tu faire ?</h2><div class="grid quick">${[['debuter', 'flag', 'Apprendre les bases', 'Premiers pas, conseils et vocabulaire'], ['codes', 'pad', 'Taper un code', '61 codes en grosses flèches'], ['defis', 'trophy', 'Relever un défi', '60 idées, seul ou entre amis'], ['braquages', 'bag', 'Choisir un braquage', 'De la supérette à la chambre forte'], ['police', 'star', 'Semer la police', 'Les six étoiles expliquées'], ['carte', 'map', 'Noter un endroit', 'Ta carte, tes marqueurs'], ['outils', 'tool', 'Préparer ma session', 'Argent, plan de braquage, soirée'], ['jeux', 'play', 'Faire une pause', 'Mini-jeu de fuite et quiz'], ['profil', 'user', 'Voir mes progrès', 'Niveau, badges et réglages']]
       .map(([h, i, t, d]) => `<a class="card" href="#${h}"><span class="badge-i">${ic(i)}</span><span><h3>${t}</h3><span class="mute">${d}</span></span></a>`).join('')}</div></div>`;
 };
 function levelBar() {
@@ -99,7 +100,7 @@ function dMake(b) {
 document.addEventListener('input', e => { if (e.target.matches?.('[data-draft]')) { S.draft[e.target.id] = e.target.value; save(); } });
 
 // ---------- Codes ----------
-const C = { cat: 'all', q: '', run: null };
+const C = { tab: 'codes', cat: 'all', q: '', run: null };
 const dirOf = { '↑': 'u', '→': 'r', '↓': 'd', '←': 'l' }, dirName = { '↑': 'haut', '→': 'droite', '↓': 'bas', '←': 'gauche' };
 const arrow = a => ic('arrow', 'a-' + dirOf[a]);
 const seqHtml = (seq, cls = '', f = () => '') => `<div class="seq ${cls}" role="img" aria-label="${[...seq].map(a => dirName[a]).join(', ')}">${[...seq].map((a, i) => `<span class="${f(i)}">${arrow(a)}</span>`).join('')}</div>`;
@@ -109,12 +110,14 @@ renderers.codes = () => {
   $('#codes').innerHTML = `${head('Les 61 codes', 'Les mêmes flèches sur PS5 et Xbox. Touche un code pour l’afficher en grand et le suivre pas à pas.')}
   <div class="band two"><div class="stack"><h2>Comment faire</h2><ol class="tips" style="margin:0;padding-left:1.2em;display:grid;gap:6px"><li>Finis l’histoire principale.</li><li>Réussis le défi lié au code.</li><li>Ouvre le téléphone avec la flèche du haut.</li><li>Maintiens L1 + R1 sur PS5, ou LB + RB sur Xbox.</li><li>Tape les flèches sur la croix directionnelle.</li></ol></div>
     <div class="stack"><h2>Sauvegarde avant</h2><p>Un code actif bloque les sauvegardes et les trophées. Pour revenir à la normale, recharge ta dernière partie.</p><p><span class="tag ok">Concordant</span> Même code sur les cinq sites comparés.</p><p><span class="tag warn">À vérifier</span> Donné par moins de sites, ou avec des différences.</p></div></div>
+  ${chips('code-tab', [['codes', 'Taper un code'], ['suivi', `Débloquer les codes (${unlocked()}/61)`]], C.tab)}
   <div class="stack"><input type="search" id="c-q" placeholder="Chercher un code ou un défi" aria-label="Chercher un code ou un défi" value="${esc(C.q)}" autocomplete="off">${chips('code-cat', [['all', 'Tous'], ['fav', 'Favoris'], ...Object.keys(RAW).map(k => [k, k])], C.cat)}<p class="mute" id="c-n" aria-live="polite"></p></div><div class="grid" id="c-list"></div>`;
   $('#c-q').oninput = e => { C.q = e.target.value; drawCodes(); };
   drawCodes();
 };
 function drawCodes() {
   const l = codeList(); $('#c-n').textContent = `${l.length} code${l.length > 1 ? 's' : ''}`;
+  if (C.tab === 'suivi') { $('#c-list').innerHTML = unlockHtml() || '<p class="mute">Aucun code trouvé.</p>'; return; }
   $('#c-list').innerHTML = l.map(c => { const s = S.codes[c.id] || {}; return `<article class="card"><div class="row" style="flex-wrap:nowrap;align-items:start"><h3 class="grow">${c.name}</h3><button class="icon ${s.fav ? 'on' : ''}" data-act="code-fav" data-id="${c.id}" aria-pressed="false" aria-label="${s.fav ? 'Retirer des favoris' : 'Ajouter aux favoris'}">${ic('heart')}</button></div>${seqHtml(c.seq)}
     <p class="small mute">Défi : ${c.unlock}</p><div class="row between foot"><div class="row" style="gap:6px">${okTag(c)}${s.st ? `<span class="tag ${s.st === 'ok' ? 'ok' : 'warn'}">${s.st === 'ok' ? 'Marche chez moi' : 'Ne marche pas'}</span>` : ''}</div><button class="btn" data-act="code" data-id="${c.id}">Ouvrir</button></div></article>`; }).join('') || `<p class="mute">${C.cat === 'fav' ? 'Aucun favori. Touche le cœur d’un code pour l’ajouter.' : 'Aucun code trouvé.'}</p>`;
 }
@@ -188,13 +191,14 @@ renderers.police = () => {
 // ---------- Profil ----------
 renderers.profil = () => {
   $('#profil').innerHTML = `${head('Mon profil', 'Ta progression est gardée sur cet appareil, dans ce navigateur.')}
-  <div class="band violet stack"><h2>Niveau ${level()} sur 30</h2>${levelBar()}<div class="stats">${[[wonCount() + '/60', 'défis réussis'], [streak(), 'jours de suite'], [explored() + ' %', 'exploré'], [S.markers.length, 'marqueurs'], [robCount(), 'braquages notés'], [tested() + '/61', 'codes testés'], [S.games, 'parties entre amis'], [S.chaos, 'tours de roue']].map(s => `<div><div class="big">${s[0]}</div>${s[1]}</div>`).join('')}</div></div>
+  <div class="band violet stack"><h2>Niveau ${level()} sur 30</h2>${levelBar()}<div class="stats">${[[wonCount() + '/60', 'défis réussis'], [streak(), 'jours de suite'], [explored() + ' %', 'exploré'], [S.markers.length, 'marqueurs'], [robCount(), 'braquages notés'], [tested() + '/61', 'codes testés'], [unlocked() + '/61', 'codes débloqués'], [S.best, 'record au mini-jeu'], [S.quiz + '/10', 'record au quiz'], [S.games, 'parties entre amis'], [S.chaos, 'tours de roue']].map(s => `<div><div class="big">${s[0]}</div>${s[1]}</div>`).join('')}</div></div>
   <div class="stack"><h2>Badges</h2><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:10px">${BADGES.map(b => { const ok = b[2](); return `<div class="row" style="flex-wrap:nowrap;${ok ? '' : 'opacity:.62'}"><span class="badge-i" style="${ok ? 'background:#ffd166;color:#24103f' : ''}">${ic(ok ? 'trophy' : 'star')}</span><span><b>${b[0]}</b><br><span class="small mute">${b[1]}${ok ? ' · obtenu' : ''}</span></span></div>`; }).join('')}</div></div>
   <div class="two"><div class="card"><h2>Mes notes</h2><label for="p-notes"><span hidden>Notes</span><textarea id="p-notes" aria-label="Mes notes" maxlength="10000" style="min-height:230px" placeholder="Idées, plaques, rendez-vous avec les amis">${esc(S.notes)}</textarea></label></div>
-    <div class="card"><h2>Réglages</h2><b>Thème</b>${chips('theme', [['auto', 'Automatique'], ['light', 'Clair'], ['dark', 'Sombre']], S.theme)}<label for="p-size">Taille du texte<input type="range" id="p-size" min="14" max="22" step="1" value="${S.size}"></label><label class="check" style="border:0;align-items:center"><input type="checkbox" id="p-reduce" ${S.reduce ? 'checked' : ''}>Réduire les animations</label></div></div>
+    <div class="card"><h2>Réglages</h2><b>Thème</b>${chips('theme', [['auto', 'Automatique'], ['light', 'Clair'], ['dark', 'Sombre']], S.theme)}<b>Couleur</b>${chips('accent', Object.entries(ACCENTS).map(([k, v]) => [k, `<span class="sw" style="background:${v[1]}"></span>${v[0]}`]), S.accent)}<label for="p-size">Taille du texte<input type="range" id="p-size" min="14" max="22" step="1" value="${S.size}"></label><label class="check" style="border:0;align-items:center"><input type="checkbox" id="p-reduce" ${S.reduce ? 'checked' : ''}>Réduire les animations</label><label class="check" style="border:0;align-items:center"><input type="checkbox" id="p-sound" ${S.sound ? 'checked' : ''}>Alarme sonore à la fin du chrono</label></div></div>
   <div class="card"><h2>Sauvegarde</h2><p>Exporte un code pour changer d’appareil ou garder une copie. Les photos des marqueurs n’y sont pas.</p><div class="row"><button class="btn main" data-act="export">Exporter</button><button class="btn" data-act="import">Importer un code</button><button class="btn" data-act="reset">Tout effacer</button></div></div>`;
   $('#p-notes').oninput = e => { S.notes = e.target.value; save(); };
   $('#p-size').oninput = e => { S.size = +e.target.value; save(); look(); };
+  $('#p-sound').onchange = e => { S.sound = e.target.checked; save(); if (S.sound) { try { audio ??= new AudioContext(); } catch {} beep(); } };
   $('#p-reduce').onchange = e => { S.reduce = e.target.checked; save(); look(); };
 };
 function importBox() {
@@ -208,7 +212,7 @@ function importBox() {
       const c = cleanChallenge(r.data); if (findChallenge(c.id)) return toast('Tu as déjà ce défi');
       S.custom.unshift(c); closeDialog(); progress(); D.tab = 'creer'; go('defis'); toast('Défi ajouté');
     } else if (r.type === 'S' && isObj(r.data)) confirmBox('Remplacer ta progression ?', 'Ta progression actuelle sur cet appareil sera remplacée par celle du code.', 'Remplacer', () => {
-      const old = S; S = clean(r.data); const apply = () => { seen = { lvl: level(), badges: new Set(BADGES.filter(b => b[2]()).map(b => b[0])) }; save(); look(); drawTimer(); refresh(); }; apply(); toast('Progression importée', () => { S = old; apply(); });
+      const old = S; S = clean(r.data); const apply = () => { snapshotSeen(); save(); look(); drawTimer(); refresh(); }; apply(); toast('Progression importée', () => { S = old; apply(); });
     }); else toast('Code incorrect');
   };
 }
@@ -235,6 +239,7 @@ function searchBox() {
 function openChallenge(id) { const c = findChallenge(id); if (c) dialog(c.name, `<div class="row"><span class="tag">${LEVELS[c.lvl][0]}</span><span class="tag">${mins(c.min)}</span><span class="tag ok">${c.perso ? 25 : LEVELS[c.lvl][1]} points</span></div><p>${esc(c.rule)}</p><p class="mute">Perdu si : ${esc(c.fail)}</p><div class="row"><button class="btn main" data-act="c-start" data-id="${id}">Lancer le chrono</button><button class="btn" data-act="c-win" data-id="${id}">Réussi</button></div>`); }
 
 Object.assign(act, {
+  'step-ok': id => { S.steps[id] = 1; progress(); refresh(); },
   search: searchBox, import: importBox,
   menu: () => dialog('Toutes les pages', `<div class="list" style="max-height:none">${PAGES.map(p => `<a class="item" style="color:inherit;text-decoration:none" href="#${p[0]}">${ic(p[2])}${p[1]}</a>`).join('')}</div>`),
   'c-open': openChallenge, 'c-start': id => { closeDialog(); startTimer(findChallenge(id)); },
@@ -260,7 +265,7 @@ Object.assign(act, {
   star: n => { P.n = +n; refresh(); }, heat: id => { P.heat.has(id) ? P.heat.delete(id) : P.heat.add(id); refresh(); },
   theme: id => { S.theme = id; save(); look(); refresh(); },
   export: () => shareDialog('Exporter ma progression', pack('S', { ...S, markers: S.markers.map(m => ({ ...m, photo: '' })) }), 'Garde ce code dans tes notes, puis colle-le sur l’autre appareil.'),
-  reset: () => confirmBox('Tout effacer ?', 'Défis, marqueurs, notes et réglages seront supprimés de cet appareil. Ton image de carte se retire depuis la page Carte.', 'Tout effacer', () => { const o = S; S = blank(); const f = () => { seen = { lvl: level(), badges: new Set(BADGES.filter(b => b[2]()).map(b => b[0])) }; save(); look(); drawTimer(); refresh(); }; f(); toast('Progression effacée', () => { S = o; f(); }); }),
+  reset: () => confirmBox('Tout effacer ?', 'Défis, marqueurs, notes et réglages seront supprimés de cet appareil. Ton image de carte se retire depuis la page Carte.', 'Tout effacer', () => { const o = S; S = blank(); const f = () => { snapshotSeen(); save(); look(); drawTimer(); refresh(); }; f(); toast('Progression effacée', () => { S = o; f(); }); }),
 });
 
 // ---------- Démarrage ----------
@@ -268,4 +273,4 @@ $('#nav').innerHTML = PAGES.map(p => `<a href="#${p[0]}">${p[1]}</a>`).join('');
 $('#tabs').innerHTML = [PAGES[0], PAGES[2], PAGES[3], PAGES[4]].map(p => `<a href="#${p[0]}">${ic(p[2])}${p[1]}</a>`).join('') + `<button data-act="menu">${ic('menu')}Plus</button>`;
 $('#sources').innerHTML = SOURCES.map(s => `<a href="${s[1]}" rel="noopener">${s[0]}</a>`).join('');
 $('.skip').onclick = e => { e.preventDefault(); $('#main').focus(); };
-look(); drawTimer(); route();
+snapshotSeen(); look(); drawTimer(); route();

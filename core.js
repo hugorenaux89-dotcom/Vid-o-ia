@@ -10,12 +10,15 @@ const pick = a => a[Math.floor(Math.random() * a.length)];
 const mins = m => m >= 60 ? `${Math.floor(m / 60)} h${m % 60 ? ' ' + m % 60 : ''}` : `${m} min`;
 const day = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 
+const ACCENTS = { corail: ['Corail', '#ff6f61', '#b8322a', '#ff9a8f'], turquoise: ['Turquoise', '#2cc4b8', '#0b7d77', '#5fd8ce'], soleil: ['Soleil', '#ffc233', '#8a5a00', '#ffd166'], rose: ['Rose', '#ff8ac4', '#b02673', '#ff9fd0'] };
+
 // ---------- Sauvegarde ----------
 const KEY = 'leonida-compagnon';
 const blank = () => ({
   v: 1, theme: 'auto', size: 16, reduce: false, steps: {}, wins: {}, daily: {}, weekly: {}, timer: null,
   codes: {}, train: {}, trained: 0, markers: [], route: [], routes: [], strokes: [], zones: {}, mapStyle: 'classique', mapKm: '',
   custom: [], robs: {}, chaos: 0, games: 0, notes: '', draft: {},
+  money: [], goal: { name: '', amount: 0 }, plan: { rob: 'superette', how: 'discret', exit: 'route', done: {} }, unlock: {}, best: 0, quiz: 0, sound: false, accent: 'corail',
 });
 const isObj = o => o && typeof o === 'object' && !Array.isArray(o);
 const clampN = (n, a, b) => Math.min(b, Math.max(a, Number.isFinite(+n) ? +n : a));
@@ -46,6 +49,11 @@ function clean(raw) {
   for (const k of ['robs', 'wins']) for (const i in s[k]) s[k][i] = Math.round(clampN(s[k][i], 0, 99999));
   for (const k of ['daily', 'weekly', 'codes']) for (const i in s[k]) if (!isObj(s[k][i])) delete s[k][i];
   for (const i in s.train) s.train[i] = clampN(s.train[i], 0, 9999);
+  s.money = s.money.filter(isObj).slice(-2000).map(m => ({ id: /^[\w-]{1,40}$/.test(m.id) ? m.id : uid(), a: Math.round(clampN(m.a, -999999999, 999999999)), l: txt(m.l, 60), d: txt(m.d, 20) }));
+  s.goal = { name: txt(s.goal.name, 50), amount: clampN(s.goal.amount, 0, 999999999) };
+  s.plan = { rob: txt(s.plan.rob, 30), how: txt(s.plan.how, 20), exit: txt(s.plan.exit, 20), done: isObj(s.plan.done) ? s.plan.done : {} };
+  for (const i in s.unlock) s.unlock[i] = clampN(s.unlock[i], 0, 999999);
+  if (!ACCENTS[s.accent]) s.accent = 'corail';
   const t = raw.timer;
   s.timer = isObj(t) && t.id ? { id: String(t.id), name: txt(t.name, 60), kind: t.kind === 't' ? 't' : 'l', total: clampN(t.total, 1, 1e8), end: t.end ? +t.end || null : null, left: clampN(t.left, 0, 1e8), rang: !!t.rang } : null;
   return s;
@@ -79,6 +87,7 @@ function look() {
   r.dataset.theme = S.theme === 'auto' ? hostTheme || (darkMq.matches ? 'dark' : 'light') : S.theme;
   r.style.setProperty('--fs', S.size + 'px');
   document.body.classList.toggle('reduce', S.reduce);
+  const a = ACCENTS[S.accent]; r.style.setProperty('--coral', a[1]); r.style.setProperty('--coral-ink', a[r.dataset.theme === 'dark' ? 3 : 2]);
 }
 darkMq.addEventListener('change', look);
 
@@ -119,7 +128,7 @@ const explored = () => Math.round(ZONES.reduce((n, z) => n + (S.zones[z.id]?.pct
 function xp() {
   return STEPS.filter(s => S.steps[s[0]]).length * 20 + CHALLENGES.reduce((n, c) => n + (S.wins[c.id] ? LEVELS[c.lvl][1] : 0), 0)
     + S.custom.reduce((n, c) => n + (S.wins[c.id] ? 25 : 0), 0) + dailyWins() * 25 + Object.keys(S.weekly).length * 100
-    + ROBS.reduce((n, r) => n + (S.robs[r.id] ? r.lvl * 25 : 0), 0) + Math.min(S.markers.length, 100) * 5 + tested() * 5 + explored() * 5;
+    + ROBS.reduce((n, r) => n + (S.robs[r.id] ? r.lvl * 25 : 0), 0) + Math.min(S.markers.length, 100) * 5 + tested() * 5 + unlocked() * 10 + explored() * 5;
 }
 const levelXp = l => 10 * (l - 1) ** 2;
 const level = () => Math.min(30, Math.floor(Math.sqrt(xp() / 10)) + 1);
@@ -146,9 +155,13 @@ const BADGES = [
   ['Testeur', 'Teste 10 codes', () => tested() >= 10],
   ['Petit coup', 'Note un premier braquage', () => robCount() > 0], ['Gros coup', 'Note une chambre forte', () => S.robs.chambreforte > 0],
   ['Inventeur', 'Crée un défi', () => S.custom.length > 0], ['Ami du chaos', 'Tourne la roue 10 fois', () => S.chaos >= 10],
+  ['Serrurier', 'Débloque 5 codes', () => unlocked() >= 5], ['Trousseau complet', 'Débloque les 61 codes', () => unlocked() === 61],
+  ['Économe', 'Atteins ton objectif d’argent', () => S.goal.amount > 0 && balance() >= S.goal.amount],
+  ['Pilote', '1 000 points au mini-jeu', () => S.best >= 1000], ['Incollable', '10 sur 10 au quiz', () => S.quiz >= 10],
 ];
 const lvlDone = l => CHALLENGES.filter(c => c.lvl === l).every(c => S.wins[c.id]);
-let seen = { lvl: level(), badges: new Set(BADGES.filter(b => b[2]()).map(b => b[0])) };
+let seen; // initialisé au démarrage
+const snapshotSeen = () => { seen = { lvl: level(), badges: new Set(BADGES.filter(b => b[2]()).map(b => b[0])) }; };
 function progress() { // à appeler après chaque action qui rapporte
   save();
   const l = level(); if (l > seen.lvl) toast(`Niveau ${l} atteint`);
@@ -192,10 +205,16 @@ function drawTimer() {
     <div class="row">${findChallenge(t.id) ? '<button class="btn main" data-act="t-win">Réussi</button>' : ''}${over ? '' : `<button class="btn" data-act="t-pause">${t.end ? 'Pause' : 'Reprendre'}</button>`}<button class="btn" data-act="t-stop">Arrêter</button></div>`;
   tick();
 }
+let audio;
+document.addEventListener('pointerdown', () => { if (S.sound && !audio) try { audio = new AudioContext(); } catch {} });
+function beep() {
+  if (!S.sound || !audio) return; audio.resume();
+  [0, .25, .5].forEach((d, i) => { const o = audio.createOscillator(), g = audio.createGain(), t = audio.currentTime + d; o.frequency.value = [660, 660, 880][i]; g.gain.setValueAtTime(.2, t); g.gain.exponentialRampToValueAtTime(.001, t + .22); o.connect(g).connect(audio.destination); o.start(t); o.stop(t + .23); });
+}
 function tick() {
   const t = S.timer; if (!t || !$('#clock')) return;
   const l = timeLeft(); $('#clock').textContent = clock(l); $('#tbar').style.width = 100 * l / t.total + '%';
-  if (l <= 0 && !t.rang) { t.rang = true; t.end = null; t.left = 0; save(); drawTimer(); toast(t.kind === 't' ? `« ${t.name} » : tu as tenu` : `« ${t.name} » : temps écoulé`); }
+  if (l <= 0 && !t.rang) { t.rang = true; t.end = null; t.left = 0; save(); drawTimer(); beep(); toast(t.kind === 't' ? `« ${t.name} » : tu as tenu` : `« ${t.name} » : temps écoulé`); }
 }
 setInterval(tick, 500);
 

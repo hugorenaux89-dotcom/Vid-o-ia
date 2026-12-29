@@ -4,7 +4,7 @@
 const PAGES = [
   ['accueil', 'Accueil', 'home'], ['debuter', 'Je débute', 'flag'], ['carte', 'Carte', 'map'],
   ['defis', 'Défis', 'trophy'], ['codes', 'Codes', 'pad'], ['braquages', 'Braquages', 'bag'],
-  ['police', 'Police', 'star'], ['profil', 'Profil', 'user'],
+  ['police', 'Police', 'star'], ['outils', 'Outils', 'tool'], ['jeux', 'Jeux', 'play'], ['profil', 'Profil', 'user'],
 ];
 
 const SOURCES = [
