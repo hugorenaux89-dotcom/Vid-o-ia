@@ -73,18 +73,25 @@ def relire():   # rejuge les prises déjà faites, avec un modèle plus fort
         j = json.load(open(f)); M = lu[f[:-5].split('-')[-1]]; t = NB[int(j['t'])] if j['t'].isdigit() else j['t']; n = len(t.split()); x, sr = sf.read(f[:-5] + '.wav'); x = np.interp(np.arange(0, len(x), sr / 16000), np.arange(len(x)), x).astype(np.float32); x = np.concatenate([np.zeros(6400, np.float32), x / (abs(x).max() + 1e-6) * .8, np.zeros(8000, np.float32)])
         r = lambda s: difflib.SequenceMatcher(None, net(t), net(s)).ratio(); j['ctx'] = max(r(' '.join(M[i:i + q])) for i in range(len(M)) for q in range(1, n + 3))
         j['lu'] = ''.join(z.text for z in w.transcribe(x, language='fr', temperature=0, initial_prompt='Les nombres : ' + ', '.join(NB[1:]) + '.' if j['k'].isdigit() else 'Exercices : pompes, squats, dips, abdos, tractions, fentes, planche.')[0]).strip(); j['note'] = r(j['lu']); json.dump(j, open(f, 'w')); print(f"{j['note']:.2f} {j['ctx']:.2f} {j['d']:.2f}s {t} -> {j['lu']}", flush=True)
+def serrer(p):   # enlève le souffle avant, après, et les trous trop longs
+    x, sr = sf.read(p['f']); n = sr // 100; e = np.array([np.sqrt(np.mean(x[i:i + n] ** 2)) for i in range(0, len(x) - n, n)]); s = e.max() * .06; q = np.where(e > s)[0]; a, b = max(0, q[0] - 4), min(len(e), q[-1] + 9); trou = 30 if '.' in p['t'] or ',' in p['t'] else 14; G = []; v = 0
+    for i in range(a, b):
+        v = v + 1 if e[i] <= s and i < q[-1] else 0
+        if v <= trou: G.append(x[i * n:(i + 1) * n])
+        elif v == trou + 1: G[-1] = G[-1] * np.linspace(1, 0, n)
+    y = np.concatenate(G); y[:200] *= np.linspace(0, 1, 200); y[-900:] *= np.linspace(1, 0, 900); p['f'] = p['f'][:-4] + '.serre'; sf.write(p['f'], y, sr, format='WAV'); p['d'] = len(y) / sr - .1; return p
 def unir():
     import librosa
     out = {}; mal = []
     for k in L:
         P = prises(k)
         if not P: mal.append((k, 'aucune prise')); continue
-        for p in P:
-            x, sr = librosa.load(p['f'], sr=16000); h = librosa.yin(x, fmin=60, fmax=300, sr=sr); r = librosa.feature.rms(y=x)[0][:len(h)]; p['hz'] = float(np.median(h[r > r.max() * .3])); p['total'] = p['note'] * 3 + p.get('ctx', 0) - abs(np.log2(p['hz'] / 98)) * .6 - abs(np.log(p['d'] / vise(p['t']))) * .5
+        for p in map(serrer, P):
+            x, sr = sf.read(p['f']); x = librosa.resample(x, orig_sr=sr, target_sr=16000); sr = 16000; h = librosa.yin(x, fmin=60, fmax=300, sr=sr); r = librosa.feature.rms(y=x)[0][:len(h)]; p['hz'] = float(np.median(h[r > r.max() * .3])); p['total'] = p['note'] * 3 + p.get('ctx', 0) - abs(np.log2(p['hz'] / 98)) * .6 - abs(np.log(p['d'] / vise(p['t']))) * .5
         p = max(P, key=lambda p: p['total']); 
         if not bonne(p): mal.append((k, p['lu'], round(p['note'], 2), round(p['d'], 2)))
         court = .62 if k.isdigit() and int(k) < 21 else .74 if k.isdigit() else 9; v = min(1.22, max(1, p['d'] / court)); s = tempfile.mktemp('.mp3')
-        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', p['f'], '-af', f'silenceremove=start_periods=1:start_threshold=-42dB,areverse,silenceremove=start_periods=1:start_threshold=-42dB,areverse,atempo={v:.3f},highpass=f=75,equalizer=f=3200:t=q:w=1:g=2.5,acompressor=threshold=-20dB:ratio=3:attack=5:release=90:makeup=4dB,apad=pad_dur=3,loudnorm=I=-15:TP=-1.5:LRA=4,aresample=24000,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse', '-ac', '1', '-b:a', '48k', s], check=True)
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', p['f'], '-af', f'atempo={v:.3f},highpass=f=75,equalizer=f=3200:t=q:w=1:g=2.5,acompressor=threshold=-20dB:ratio=3:attack=5:release=90:makeup=4dB,apad=pad_dur=3,loudnorm=I=-15:TP=-1.5:LRA=4,aresample=24000,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse', '-ac', '1', '-b:a', '48k', s], check=True)
         d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', s], capture_output=True, text=True).stdout); out[k] = [round(d, 3), base64.b64encode(open(s, 'rb').read()).decode()]; os.remove(s)
     json.dump(out, open(sys.argv[3], 'w')); print(len(out), 'sons sur', len(L), os.path.getsize(sys.argv[3]) // 1000, 'Ko'); print('à refaire :', *mal, sep='\n')
 if __name__ == '__main__': {'dire': dire, 'relire': relire, 'unir': unir}[sys.argv[1]]()

@@ -42,7 +42,9 @@ export function fabriquer(c) {
   return S;
 }
 function chaine(c, S) {   // volume → compresseur → sortie
-  const vol = c.createGain(), comp = c.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 6; comp.attack.value = .003; comp.release.value = .12; vol.connect(comp).connect(c.destination);
+  const vol = c.createGain(), comp = c.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 6; comp.attack.value = .003; comp.release.value = .12; vol.connect(comp);
+  const av = c.createGain(), doux = c.createWaveShaper(), n = 4097; av.gain.value = .5; doux.curve = Float32Array.from({ length: n }, (_, i) => { const x = (i / (n - 1) * 2 - 1) * 2, a = Math.abs(x); return a < .72 ? x : Math.sign(x) * (.72 + .24 * Math.tanh((a - .72) / .24)); }); comp.connect(av).connect(doux).connect(c.destination);   // les coups trop forts sont arrondis, jamais coupés net
+ 
   const rev = c.createConvolver(); rev.buffer = S.ir; const g = c.createGain(); g.gain.value = .22; rev.connect(g).connect(vol); return { vol, rev };
 }
 export function preparer() { if (ctx && !sons) { sons = fabriquer(ctx); sortie = chaine(ctx, sons); } return !!sons; }
