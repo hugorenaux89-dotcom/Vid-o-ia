@@ -3,6 +3,7 @@ import { WebGLRenderer, Scene, PerspectiveCamera, LinearSRGBColorSpace, Color, M
 import { chargerAthlete } from './corps.js';
 import { POSES, preparer, donnerMatrice } from './poses.js';
 import { creerDecor } from './decor.js';
+import { vueDouce } from './poses-doux.js';
 const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), sm = (a, b, x) => { x = cl((x - a) / (b - a)); return x * x * (3 - 2 * x); };
 // Caméras : az = angle autour de l'athlète (0 = de face), y = hauteur, vis = point regardé, l et h = place à montrer
 const VUES = {
@@ -31,10 +32,10 @@ export async function athlete3D() {
       rendre(P, { vivid = 1, dt = 0, cote = false, vueNom = null, az = 0, expo = 1 } = {}) {
         /* qualité adaptée avant de dessiner : jamais d'image noire */ if (dt > 0 && dt < .5) { o.lent += ((dt > .024 ? 1 : 0) - o.lent) * .03; if (o.lent > .6 && o.q > .75) { o.q = Math.max(.75, o.q * .8); o.lent = 0; o.taille(o.w, o.h); } }
         horl += dt || .016; imp += dt || .016; const d = P.disc, p = { ...P.p }, ch = d === 'dips' && p.chaise; if (d === 'pompes') p.vrai = cote || az ? 1 : 0;
-        const base = VUES[vueNom] || (cote ? COTE[ch ? 'chaise' : d] : VUES[ch ? 'chaise' : d === 'debout' && VUES[p.pose] ? p.pose : d === 'tractions' && (p.genoux !== undefined && P.ev || p.face) ? 'tractionsFace' : d]) || VUES.debout; let v = base; if (d === 'abdos' && p.pose === 'cote') v = { ...base, vis: [0, 4.6, p.phase ? -4.4 : 4.9], h: 13.5, l: 21.5 }; if (d === 'abdos' && ['releve', 'jambes', 'velo', 'creux', 'bassin'].includes(p.pose)) v = { ...base, vis: [0, 3.6, p.pose === 'creux' ? .4 : p.pose === 'velo' || p.pose === 'jambes' ? 1 : -.5], l: p.pose === 'creux' ? 24.5 : p.pose === 'velo' || p.pose === 'jambes' ? 21 : 18 }; if (az) v = { ...v, az: v.az + az };
-        const f = {}, k = vivid * (.52 + .55 * (P.eff || 0)); for (const g in P.force) f[g] = P.force[g] * k; const L = d + (p.caisse !== undefined ? 'c' : '') + (ch ? 'h' : ''); if (L !== lieu) { lieu = L; const x = LIEUX[d] || {}; D.lieu({ ...x, objets: ch ? ['chaise'] : p.caisse !== undefined ? ['barre', 'caisse'] : x.objets }); }
+        const base = VUES[vueNom] || (cote ? COTE[ch ? 'chaise' : d] : VUES[ch ? 'chaise' : d === 'debout' && VUES[p.pose] ? p.pose : d === 'tractions' && (p.genoux !== undefined && P.ev || p.face) ? 'tractionsFace' : d]) || VUES.debout; let v = base; const DX = d === 'doux' ? vueDouce(p) : null; if (DX) v = cote ? { ...DX, az: 90 } : DX; if (d === 'abdos' && p.pose === 'cote') v = { ...base, vis: [0, 4.6, p.phase ? -4.4 : 4.9], h: 13.5, l: 21.5 }; if (d === 'abdos' && ['releve', 'jambes', 'velo', 'creux', 'bassin'].includes(p.pose)) v = { ...base, vis: [0, 3.6, p.pose === 'creux' ? .4 : p.pose === 'velo' || p.pose === 'jambes' ? 1 : -.5], l: p.pose === 'creux' ? 24.5 : p.pose === 'velo' || p.pose === 'jambes' ? 21 : 18 }; if (az) v = { ...v, az: v.az + az };
+        const f = {}, k = vivid * (.52 + .55 * (P.eff || 0)); for (const g in P.force) f[g] = P.force[g] * k; const L = d + (DX ? DX.objets || '' : '') + (p.caisse !== undefined ? 'c' : '') + (ch ? 'h' : ''); if (L !== lieu) { lieu = L; const x = LIEUX[d] || {}; D.lieu({ ...x, haut: x.haut || 18, objets: DX ? DX.objets : ch ? ['chaise'] : p.caisse !== undefined ? ['barre', 'caisse'] : x.objets }); }
         A.poser(POSES[d]({ ...p, force: f })); A.u.temps.value = D.temps.value = horl; A.u.vivid.value = 1; A.u.expo.value = expo * (P.fondu ?? 1); A.u.sol.value = d === 'pompes' ? -.1 : -.5; A.groupe.visible = (P.fondu ?? 1) > .02; o.cadrer(v);
-        const R = A.res; D.appuis([R.poignet.L, R.poignet.R, R.cheville?.L, R.cheville?.R, A.pt('spine05', new Vector3(0, 1.5, 0))]); const pieds = d === 'squats' || d === 'debout', a = pieds ? R.cheville : R.poignet; D.effets(imp, o.calme ? .3 : impF, a?.L, a?.R); gl.render(sc, cam);
+        const R = A.res; if (DX && p.pose === 'tirage') D.elastique(R.poignet.L, R.poignet.R); D.appuis([R.poignet.L, R.poignet.R, R.cheville?.L, R.cheville?.R, A.pt('spine05', new Vector3(0, 1.5, 0))]); const pieds = d === 'squats' || d === 'doux' || d === 'debout', a = pieds ? R.cheville : R.poignet; D.effets(imp, o.calme ? .3 : impF, a?.L, a?.R); gl.render(sc, cam);
          },
     };
     return o;
@@ -85,4 +86,14 @@ export function creerLigne(cv, { couleur = '#ffb052' } = {}) {
         x.save(); x.beginPath(); x.rect(Math.max(a, 0), 0, W, H); x.clip(); x.font = `800 ${f}px Inter,system-ui,sans-serif`; x.textAlign = 'left'; x.fillStyle = act ? '#fff' : 'rgba(255,255,255,.8)'; if (!act && L > 20) { x.fillText(r.M.nom, a + 2, y - f * .6); } x.restore();
         x.font = `800 ${f}px Inter,system-ui,sans-serif`; x.fillStyle = act ? '#120a02' : 'rgba(255,255,255,.75)'; x.textAlign = 'right'; if (L > f * 2.4 && b < W + 40) x.fillText(`${Math.round(r.maintien || 0)} s`, Math.min(b - 14, W - 8), y + h * .5 + f * .36); }
       const c = px(t); x.fillStyle = '#fff'; x.shadowColor = '#fff'; x.shadowBlur = 14; x.beginPath(); x.roundRect(c - 2, y - H * .08, 4, h + H * .16, 2); x.fill(); x.shadowBlur = 0; } };
+}
+
+// Programme : une barre par exercice, qui se remplit ; les repos sont les espaces
+export function creerEtapes(cv, { couleur = '#ffb052' } = {}) {
+  const x = cv.getContext('2d'); let W = 0, H = 0, q = 1;
+  return { taille(w, h) { const d = Math.min(2, window.devicePixelRatio || 1); if (w === W && h === H && d === q) return; W = w; H = h; q = d; cv.width = Math.round(w * d); cv.height = Math.round(h * d); },
+    dessiner(sq, t) { x.setTransform(q, 0, 0, q, 0, 0); x.clearRect(0, 0, W, H); const L = sq.ev.filter(e => !e.place), P = [0, 1, 2].map(p => L.filter(e => (e.partie ?? 1) === p)).filter(p => p.length), esp = 14, m = 16, tot = L.reduce((s, e) => s + e.temps, 0), larg = W - m * 2 - esp * (P.length - 1) - 3 * (L.length - P.length), noms = ['Échauffement', 'Exercices', 'Retour au calme']; let a = m; const actif = L.find(e => t < e.haut) || L.at(-1);
+      for (const p of P) { const a0 = a, ici = p.includes(actif); for (const e of p) { const l = Math.max(2, larg * e.temps / tot), f = Math.min(1, Math.max(0, (t - e.t) / e.temps)); x.fillStyle = e === actif ? 'rgba(255,255,255,.34)' : 'rgba(255,255,255,.16)'; x.beginPath(); x.roundRect(a, H * .5, l, 9, 4.5); x.fill(); if (f > 0) { x.fillStyle = couleur; x.beginPath(); x.roundRect(a, H * .5, Math.max(4, l * f), 9, 4.5); x.fill(); } a += l + 3; }
+        if (ici) { x.font = '700 14px Inter,system-ui,sans-serif'; x.fillStyle = 'rgba(255,255,255,.85)'; const n = P.length > 1 ? noms[p[0].partie] : '', w = x.measureText(n).width; x.textAlign = 'left'; x.fillText(n, Math.min(a0, W - m - w), H * .5 - 9); } a += esp - 3; }
+      const reste = Math.max(0, sq.fin - .35 - Math.max(t, L[0].t)); x.font = '600 14px Inter,system-ui,sans-serif'; x.textAlign = 'right'; x.fillStyle = 'rgba(255,255,255,.7)'; x.fillText(`reste ${Math.floor(reste / 60)}:${String(Math.floor(reste % 60)).padStart(2, '0')}`, W - m, H * .5 + 28); x.textAlign = 'left'; const i = L.indexOf(actif); x.fillText(`${i + 1} sur ${L.length}`, m, H * .5 + 28); } };
 }

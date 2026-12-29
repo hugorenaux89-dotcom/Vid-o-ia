@@ -81,10 +81,11 @@ export function partition(sq, { style = 0, parle = true } = {}) {
 const DUREE = { bravo: 1, 'Au sol': 2.1 };
 function paroles(sq, add) {
   const ev = sq.ev, P = [], d = k => (voix[k]?.d || DUREE[k] || .7) + .06, libre = (t, k) => P.every(p => t + d(k) <= p.t || t >= p.t + d(p.k)), dis = (t, k) => { if (t > .1 && libre(t, k)) { P.push({ t, k }); add(t, 'v:' + k, 1, { fx: 1, voix: 1 }); return true; } return false; };
-  const mot = r => r.place ? '>' + r.d : (r.M.dit || r.M.nom).replace(' !', ''), guide = ['tractions', 'abdos', 'dips', 'chaud'].includes(sq.disc) || sq.multi;
+  const mot = r => r.repos ? 'Repos' : r.place ? '>' + r.d : (r.M.dit || r.M.nom).replace(' !', ''), guide = ['tractions', 'abdos', 'dips', 'chaud'].includes(sq.disc) || sq.multi;
   const p1 = ev[0]; dis(.3, 'prepare'); [3, 2, 1].forEach((k, i) => dis(p1.t - 3.6 + i, String(k))); dis(Math.min(p1.descente, p1.t) - .06, mot(p1)) || dis(p1.t - .95, mot(p1));
-  ev.forEach((r, i) => { const a = ev[i - 1], change = !a || a.c !== r.c; if (i && change) { const k = mot(r), av = r.temps || r.place || r.maintien ? 1 : .95; const t0 = Math.min(r.descente, r.t) - Math.max(d(k) + .05, guide ? av : .35), min = a.t + .12; dis(Math.max(min, t0), k) || dis(Math.max(min, r.descente - d(k)), k); }
+  ev.forEach((r, i) => { const a = ev[i - 1], change = !a || a.c !== r.c; if (i && change && !r.repos) { const k = mot(r), av = r.temps || r.place || r.maintien ? 1 : .95; const t0 = Math.min(r.descente, r.t) - Math.max(d(k) + .05, guide ? av : .35), min = a.t + .12; dis(Math.max(min, t0), k) || dis(Math.max(min, r.descente - d(k)), k); }
     if (r.M.genre === 'negative') { dis(r.descente + .3, 'monte'); dis(r.t + .15, 'descends'); } });
+  ev.forEach((r, i) => { if (r.repos) dis(r.t + .1, 'Repos'); if (r.repos && r.repos > 7 && ev[i + 1]) dis(r.t + 1.5, mot(ev[i + 1])); });
   const utile = ev.filter(e => !e.libre && !e.temps), m = Math.ceil(sq.nombre / 2); if (!sq.multi && utile.length > 7) { const c = utile.find(e => sq.nombre - e.n === 5); if (c) dis(c.tenue + .1, 'cinq') || dis(c.haut - .1, 'cinq'); const l = utile.at(-2); if (l) dis(l.tenue + .1, sq.disc === 'pompes' || sq.disc === 'tractions' ? 'derniere' : 'dernier'); const v = utile.find(e => e.n === m); if (v) dis(v.tenue + .15, 'vite'); }
   if (!sq.multi) for (const r of utile) if (r.n <= 30) dis(r.tenue + .12, String(r.n));   // le compte
   for (const r of ev) if (r.temps && r.temps >= 7) { dis(r.tenue - 5, 'secondes'); [3, 2, 1].forEach(k => dis(r.tenue - k, String(k))); }
@@ -93,6 +94,8 @@ function paroles(sq, add) {
 // --- lecture synchronisée ---
 export class Lecteur {
   constructor(sq, { hors = null, ...o } = {}) { this.sq = sq; this.E = partition(sq, o); this.parle = o.parle !== false; this.i = 0; this.t0 = null; this.saute = 0; this.hors = hors; this.derive = 0; this.muet = -1; }
+  // la séance change en route : on refait la suite, sans couper le temps
+  refaire(o) { this.E = partition(this.sq, o); if (this.t0 === null) return; const la = this.brut() - this.t0 + .5; this.i = this.E.findIndex(e => e.t >= la); if (this.i < 0) this.i = this.E.length; }
   get audio() { return !!(ctx && sons && ctx.state === 'running'); }
   brut() { return this.mode === 'audio' ? ctx.currentTime : performance.now() / 1000; }
   demarrer(pos = 0, premier = 0) {   // pos : instant de départ ; premier : index de la première pompe encore à faire

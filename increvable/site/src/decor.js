@@ -1,6 +1,7 @@
 // Le décor : sol éclairé, barre, barres parallèles, tapis, plateforme, particules, étincelles, rayons.
 import { Group, Mesh, Points, BufferGeometry, BufferAttribute, CylinderGeometry, BoxGeometry, PlaneGeometry, ShaderMaterial, AdditiveBlending, Vector3, Color, NormalBlending } from 'three';
 import { BARRE, BARRES, CAISSE } from './poses.js';
+import { MEUBLES } from './poses-doux.js';
 import { NIVEAUX } from './niveaux.js';
 const u = v => ({ value: v }), V = (...a) => new Vector3(...a);
 const VS = 'varying vec3 vP,vN;void main(){vec4 w=modelMatrix*vec4(position,1.);vP=w.xyz;vN=normalize(mat3(modelMatrix)*normal);gl_Position=projectionMatrix*viewMatrix*w;}';
@@ -25,7 +26,12 @@ export function creerDecor() {
   { const g = M.barre = new Group(), b = cyl(.17, 15); b.rotation.z = Math.PI / 2; b.position.y = BARRE; g.add(b); for (const s of [-1, 1]) { const p = new Mesh(new BoxGeometry(.75, 23.5, .75), bois); p.position.set(s * 7.4, 11.75, 0); g.add(p); const q = new Mesh(new BoxGeometry(.5, .5, 7), bois); q.position.set(s * 7.4, .25, 0); g.add(q); } const t = new Mesh(new BoxGeometry(15.5, .75, .75), bois); t.position.y = 23.4; g.add(t); }
   { const g = M.barres = new Group(); for (const s of [-1, 1]) { const b = cyl(.19, 11); b.rotation.x = Math.PI / 2; b.position.set(s * BARRES.x, BARRES.y, 0); g.add(b); for (const z of [-4.9, 4.9]) { const p = cyl(.16, BARRES.y, bois); p.position.set(s * BARRES.x, BARRES.y / 2, z); g.add(p); } const q = cyl(.16, 11, bois); q.rotation.x = Math.PI / 2; q.position.set(s * BARRES.x, .16, 0); g.add(q); } }
   const caisse = (w, h, d, z) => { const g = new Group(), b = new Mesh(new BoxGeometry(w, h, d), bois); b.position.set(0, h / 2, z); g.add(b); return g; };
-  M.caisse = caisse(4.6, CAISSE.traction, 3, 2.0); M.chaise = caisse(7.4, CAISSE.dips, 3.4, -1.45); for (const k in M) { M[k].visible = false; G.add(M[k]); }
+  M.caisse = caisse(4.6, CAISSE.traction, 3, 2.0); M.chaise = caisse(7.4, CAISSE.dips, 3.4, -1.45); { const bx = (g, w, h, d, x, y, z, m = bois) => { const b = new Mesh(new BoxGeometry(w, h, d), m); b.position.set(x, y, z); g.add(b); return b; }, { mur, table: [ht, zt], siege, dossier: [hd, zd], poteau } = MEUBLES; let g = M.mur = new Group(); bx(g, 15, 18.5, .6, 0, 9.25, mur + .3); bx(g, 15, .5, .75, 0, .25, mur + .25, metal);
+    g = M.table = new Group(); bx(g, 11, .5, 5, 0, ht - .25, zt + 1.5); for (const x of [-5, 5]) for (const z of [-.5, 3.5]) bx(g, .45, ht - .5, .45, x, (ht - .5) / 2, zt + z);
+    g = M.siege = new Group(); bx(g, 5.4, .55, 4.4, 0, siege - .28, -2.1); for (const x of [-2.4, 2.4]) { for (const z of [-4.1, -.15]) bx(g, .4, siege - .5, .4, x, (siege - .5) / 2, z); bx(g, .4, 5.4, .4, x, siege + 2.5, -4.1); } bx(g, 5.2, 1.7, .35, 0, siege + 4.2, -4.1);
+    g = M.dossier = new Group(); bx(g, 5.4, .55, 4.4, 0, siege - .28, zd + 2); for (const x of [-2.4, 2.4]) { bx(g, .4, hd - .2, .4, x, (hd - .2) / 2, zd); bx(g, .4, siege - .5, .4, x, (siege - .5) / 2, zd + 3.9); } bx(g, 5.2, 1.7, .35, 0, hd - .85, zd);
+    g = M.poteau = new Group(); bx(g, .8, 17, .8, 0, 8.5, poteau + .4); g.fils = [0, 1].map(() => { const f = new Mesh(new CylinderGeometry(.11, .11, 1, 8), metal); g.add(f); return f; }); }
+  for (const k in M) { M[k].visible = false; G.add(M[k]); }
   // --- air ---
   const N = 130, al = new Float32Array(N * 4), pos = new Float32Array(N * 3); let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647; for (let i = 0; i < N * 4; i++) al[i] = rnd(); for (let i = 0; i < N; i++) pos[i * 3] = i;
   const ga = new BufferGeometry(); ga.setAttribute('position', new BufferAttribute(pos, 3)); ga.setAttribute('al', new BufferAttribute(al, 4));
@@ -42,6 +48,7 @@ export function creerDecor() {
   return { G, M, temps, px, coul,
     niveau(n, c) { nv = n; const A = AIR[n - 1]; coul.value.set(c || NIVEAUX[n - 1].couleur); const q = air.uniforms; q.t.value = A.t; q.a.value = A.a; q.vy.value = A.vy; q.doux.value = A.doux || 0; q.ligne.value = A.ligne || 0; q.bas.value = A.bas || 0; ga.setDrawRange(0, A.n); halo.uniforms.rayons.value = n === 10 ? 1 : 0; halo.uniforms.f.value = [.16, .24, .20, .30, .30, .36, .36, .30, .34, .5][n - 1]; sol.uniforms.nuit.value = [.7, .9, .7, 1, 1, 1.1, 1, 1, 1.35, 1.4][n - 1]; },
     lieu(l) { for (const k in M) M[k].visible = false; for (const k of l.objets || []) M[k].visible = true; sol.uniforms.genre.value = l.sol || 0; air.uniforms.haut.value = l.haut || 14; },
+    elastique(a, b) { [a, b].forEach((p, i) => { const f = M.poteau.fils[i], z = V((i ? -1 : 1) * .15, 12.3, MEUBLES.poteau), q = p.clone().add(V(0, 0, .8)), d = z.clone().sub(q); f.position.copy(q).addScaledVector(d, .5); f.scale.y = d.length(); f.quaternion.setFromUnitVectors(V(0, 1, 0), d.normalize()); }); },
     calme(v) { P.visible = !v; }, halo: HA, forceHalo: v => { halo.uniforms.f.value = v; },
     appuis(l) { l.forEach((p, i) => p && sol.uniforms.appuis.value[i].copy(p)); },
     effets(age, force, a, b) { sol.uniforms.onde.value = age / .45; sol.uniforms.force.value = .55 * force; et.uniforms.age.value = age; et.uniforms.force.value = force; if (a) et.uniforms.o1.value.copy(a); if (b) et.uniforms.o2.value.copy(b); } };

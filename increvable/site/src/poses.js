@@ -1,5 +1,6 @@
 // Toutes les positions de l'athlète. Unité : 1 = 10 cm. Sol à y = 0. L'athlète regarde vers +z.
 import { V, Q, ax, cl, mix } from './corps.js';
+import { doux as douces, MEUBLES } from './poses-doux.js';
 const S = [['L', 1], ['R', -1]], deux = f => Object.fromEntries(S.map(([s, g]) => [s, f(g, s)])), rad = Math.PI / 180;
 const lis = x => { x = cl(x); return x * x * (3 - 2 * x); }, dir = (a, z = 1) => V(0, -Math.cos(a * rad), Math.sin(a * rad) * z);
 export const BARRE = 21, BARRES = { y: 9.6, x: 2.75 }, CAISSE = { traction: 6.3, dips: 4.3 }, CHEV = .72;
@@ -68,9 +69,9 @@ function abdos({ pose = 'planche', k = 0, souffle = 0, phase = 0, force, d = 0 }
 let M4; const mat4 = () => M4; export const donnerMatrice = m => { M4 = m; };
 let athlete; const tempes = k => deux(g => ({ av: -10, prise: .1, eventail: .3, main: () => athlete.pt('head', V(g * 1.35, 8.05, -.25)), coude: V(g, mix(-.2, .5, k), -.35), doigts: V(-g * .55, .15, -1).applyQuaternion(athlete.rot[athlete.id.head]), index: V(0, 1, .1).applyQuaternion(athlete.rot[athlete.id.head]) }));
 // ---------- dips ----------
-function dips({ d = 0, souffle = 0, pench = 0, chaise = 0, force }) {
+function dips({ d = 0, souffle = 0, pench = 0, chaise = 0, pres = 0, force }) {
   if (chaise) { const h = CAISSE.dips, hy = mix(h + 5.72, h + 2.75, d) + souffle * .03; return { C: V(0, hy, mix(1.25, 1.65, d)), R: ax(1, 0, 0, mix(-4, -1, d)), ancre: 'epaules', flex: mix(2, 7, d), tete: ax(1, 0, 0, 2), force,
-    jambes: deux(g => ({ cheville: V(g * 1.1, .85, 9.2), genou: V(g * .04, 1, .2), pied: ax(1, 0, 0, -24) })), bras: deux(g => ({ monte: mix(-4, 8, d), av: -14, prise: .45, main: V(g * 2.55, h + .42, -.02), coude: V(g * .22, .1, -1), doigts: V(g * .12, -.42, 1), index: V(-g, 0, .1) })) }; }
+    jambes: deux(g => ({ cheville: V(g * 1.1, pres ? CHEV : .85, pres ? 5.6 : 9.2), genou: V(g * .04, 1, .2), pied: ax(1, 0, 0, pres ? 0 : -24) })), bras: deux(g => ({ monte: mix(-4, 8, d), av: -14, prise: .45, main: V(g * 2.55, h + .42, -.02), coude: V(g * .22, .1, -1), doigts: V(g * .12, -.42, 1), index: V(-g, 0, .1) })) }; }
   const b = BARRES, dn = Math.min(1.06, d), hy = mix(b.y + 6.12, b.y + 3.02, dn) + souffle * .03, P = Math.max(pench, .25 * dn);
   return { C: V(0, hy, mix(.05, .95, dn) + pench * .5), R: ax(1, 0, 0, mix(3, 17, dn) + 19 * pench), ancre: 'epaules', flex: 5 + 7 * pench, tete: ax(1, 0, 0, mix(0, 10, dn) + 8 * P), force,
     jambes: deux(g => ({ cheville: h => h.clone().add(V(-g * .55, -5.3, -5.9 - pench)), genou: V(0, 0, 1), pied: ax(1, 0, 0, 82) })),
@@ -89,7 +90,13 @@ function debout({ pose = 'repos', k = 0, souffle = 0, phase = 0, force }) {
   const h = pose === 'hanches' ? V(Math.cos(a) * .9, 0, Math.sin(a) * .7) : V(0, 0, 0), ch = pose === 'chevilles' ? Math.sin(k * Math.PI) : 0;
   return { C: C.clone().add(h).add(V(0, souffle * .03 + ch * .62, 0)), R: R.multiply(ax(0, 0, 1, h.x * 5)), force, flex: 2, tete: ax(1, 0, 0, pose === 'victoire' ? -14 : 1), jambes: deux(g => ({ cheville: V(g * 1.7, CHEV + ch * .62, -.35), genou: V(g * .12, 0, 1), pied: ax(0, 1, 0, g * 9).multiply(ax(1, 0, 0, ch * 34)) })), bras: pose === 'hanches' ? deux(g => ({ prise: .3, main: V(g * 2.15 + h.x, 10.6, .3 + h.z), coude: V(g, 0, -.5), doigts: V(-g * .6, -.5, .6), index: V(-g * .2, .5, .7) })) : bras };
 }
-export const POSES = { pompes, tractions, squats, abdos, dips, debout };
+// les positions du programme ; les squats aidés reprennent le vrai squat, avec un appui
+function doux(o) {
+  if (o.pose === 'chaise') return squats({ ...o, d: o.k * .87 });
+  if (o.pose === 'appui') { const P = squats({ ...o, d: o.k * .8 }), [h, z] = MEUBLES.dossier; P.bras = deux(g => ({ prise: .75, main: V(g * 1.55, h + .42, z - .35), coude: V(g * .5, -.6, -1), doigts: V(-g * .1, -.35, 1), index: V(-g, 0, .1) })); return P; }
+  return douces(o);
+}
+export const POSES = { pompes, tractions, squats, abdos, dips, debout, doux };
 export function preparer(A) {   // règle la hauteur de départ des pompes : bras tendus
   athlete = A; for (let i = 0; i < 30; i++) { A.poser(pompes({})); HAUT += cl(.993 - A.res.ext.L, -.05, .05) * 4; }
 }
