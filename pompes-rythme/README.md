@@ -23,6 +23,6 @@ Il faut Node, ffmpeg et Playwright avec Chromium.
 - `outils/build_body.py` : fabrication du corps (inutile pour une simple variante)
 
 ## Licences
-- Corps de base : MakeHuman, dont les éléments graphiques sont publiés en CC0 (usage commercial permis). Muscles sculptés par `build_body.py`.
+- Corps de base : fichiers officiels de MakeHuman (dépôt makehumancommunity/makehuman, commit a8bc2d5), en CC0 (usage commercial permis). Muscles sculptés par `build_body.py`.
 - Police Inter : SIL Open Font License. Three.js : MIT.
 - Musique et sons : synthétisés par le code, aucun extrait existant.

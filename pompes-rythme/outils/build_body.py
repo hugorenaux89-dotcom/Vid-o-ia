@@ -1,9 +1,10 @@
-"""Construit assets/corps.bin : corps CC0 de MakeHuman + muscles sculptés."""
+"""Construit assets/corps.bin : corps CC0 officiel de MakeHuman + muscles sculptés.
+   MH=/chemin/makehuman python3 build_body.py ../assets"""
 from base import *
 import json, sys
 from scipy.sparse import coo_matrix, vstack, diags
 OUT=sys.argv[1] if len(sys.argv)>1 else '.'
-v,f,J,B,names,si,sw=load()
+v,f,J,B,poids=load()
 n0=13380; v=v[:n0]; f=f.astype(np.int64)
 # ---------- os utiles ----------
 keep=['root','spine05','spine04','spine03','spine02','spine01','neck01','neck02','neck03','head']
@@ -14,10 +15,20 @@ idx={b:i for i,b in enumerate(keep)}
 def red(b):
     while b not in idx: b=B[b]['parent']
     return idx[b]
-mp=np.array([red(n) if n in B else 0 for n in names])
 W=np.zeros((n0,len(keep)))
-for c in range(4): np.add.at(W,(np.arange(n0),mp[si[:n0,c]]),sw[:n0,c])
+for b,L in poids.items():
+    for i,w in L:
+        if i<n0: W[i,red(b)]+=w
 W/=W.sum(1,keepdims=True)
+# ---------- volume musculaire : gonfle bras et avant-bras autour de l'os ----------
+for S_ in 'LR':
+    for os_,A,Bb,k in [(('shoulder01','upperarm01','upperarm02'),'upperarm01','lowerarm01',.23),(('lowerarm01','lowerarm02'),'lowerarm01','wrist',.19)]:
+        a0=J[f'{A}.{S_}____head'];b0=J[f'{Bb}.{S_}____head'];ab=b0-a0
+        t=np.clip(((v-a0)@ab)/(ab@ab),0,1); q=v-(a0+t[:,None]*ab)
+        forme=np.sin(np.pi*np.clip(.16+t*.80,0,1))**.7 if A=='upperarm01' else np.clip(1-t,0,1)**.55*np.clip(.45+t*3,0,1)
+        v=v+q*(k*forme*sum(W[:,idx[f'{o}.{S_}']] for o in os_))[:,None]
+# trapèzes
+hx=np.abs(v[:,0]); v[:,1]+=.20*np.exp(-((hx-1.15)/.50)**2)*np.clip((v[:,1]-6.3)/.5,0,1)*(v[:,1]<7.6)*(v[:,2]<.5)
 # ---------- régions ----------
 arm=sum(W[:,idx[f'{b}.{s}']] for s in 'LR' for b in ['shoulder01','upperarm01','upperarm02','lowerarm01','lowerarm02'])
 armo=sum(W[:,idx[f'{b}.{s}']] for s in 'LR' for b in ['upperarm01','upperarm02','lowerarm01','lowerarm02'])
@@ -120,7 +131,7 @@ def muscles(p,W):
     for i,(w0,w1,e) in enumerate([(-28,28,.8),(30,76,.72),(78,124,.75),(126,172,.68),(174,222,.72),(224,272,.75),(274,330,.7)]):
         m=(w0+w1)/2
         arm([(-.12,m-12),(.06,w0),(.42,w0+4),(e,m-9),(1.02,m-6),(1.02,m+6),(e,m+9),(.42,w1-4),(.06,w1),(-.12,m+12)],lon(.10),0,.055,t2,th2,ok2)
-    g=np.clip(best,0,None); h=bg*(1-np.exp(-g/.09)); h[best<=0]=0
+    g=np.clip(best,0,None); h=1.22*bg*(1-np.exp(-g/.09)); h[best<=0]=0
     sm=np.clip(best/.07,0,1); sm=sm*sm*(3-2*sm)
     return h,rd*sm,ph,sm
 out=[];
@@ -159,7 +170,7 @@ WH=np.zeros((len(p),len(keep)));WH[:,idx['head']]=1
 n0_=normals(p,F)
 if (n0_*(p-[0,8.34,.62])).sum()<0: F=F[:,::-1]
 emit('tete',p,WH,F,False)
-meta=dict(os=[dict(nom=b,parent=(lambda q:(idx[q] if q else -1))(next((q for q in iter_par(b)),None)) if 0 else None) for b in keep],parts=[])
+meta=dict(parts=[])
 def par(b):
     q=B[b]['parent']
     while q and q not in idx: q=B[q]['parent']
