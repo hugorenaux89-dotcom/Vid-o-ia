@@ -3,7 +3,7 @@ import { NIVEAUX, DISCIPLINES, CLES, ETAPES, unite, compter, mouvementsDe, nouve
 import * as M from './memoire.js';
 import * as Son from './son.js';
 import * as P from './plus.js';
-import { sequence, echauffement, assembler, demo, posture } from './sequence.js';
+import { sequence, echauffement, assembler, demo, posture, arrivees, enchainer } from './sequence.js'; import { DOUX } from './mouvements.js';
 import { lancerSeance, calme } from './seance.js';
 import { athlete3D } from './scene.js';
 import { carte, film, peutFilmer } from './partage.js';
@@ -163,6 +163,6 @@ export function remise() { const d = boite('<div class="pile"><h2>Tout effacer ?
 surAccueil(() => accueil()); poserMenu({ jour: () => accueil(), defi: () => defi(), seance: () => seances(), cartes: () => cartes(), moi: () => moi(), nutri: () => Repas.nutrition(), reglages });
 const lien = !CADRE && P.decoder(decodeURIComponent(location.hash)); if (lien) { history.replaceState(null, '', location.pathname + location.search); ouvrirDefi(lien); }
 else if (M.commence() && E().ancien) { delete E().ancien; M.garder(); materiel(() => { accueil(); info('Tes logos de pompes sont tous là. Et il y a 4 nouvelles disciplines.'); }); } else if (M.commence() && !E().profil && !E().reglages.profilVu) Repas.profil(0, {}, () => accueil()); else if (M.commence() && Pas.jamaisDemande()) Pas.demander(() => accueil()); else accueil();
-if (ESSAI) window.__essai = { Pas, Prog, Repas, CARTES, NIVEAUX, DISCIPLINES, CLES, athlete3D, posture, sequence, echauffement, assembler, demo, M, P, Son, accueil, niveau, parcours, gagne, finDiscipline, finTotale, programme, seances, duJour, defi, moi, depart, cartes, Q, bibliotheque, trophees, reglages, semaine, autres, resultat, jouer, test, chauffer };
+if (ESSAI) window.__essai = { Pas, Prog, Repas, CARTES, NIVEAUX, DISCIPLINES, CLES, athlete3D, posture, arrivees, enchainer, DOUX, sequence, echauffement, assembler, demo, M, P, Son, accueil, niveau, parcours, gagne, finDiscipline, finTotale, programme, seances, duJour, defi, moi, depart, cartes, Q, bibliotheque, trophees, reglages, semaine, autres, resultat, jouer, test, chauffer };
 if (!CADRE && 'serviceWorker' in navigator && !ESSAI) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 setTimeout(() => athlete3D().catch(() => {}), 1200);   // prépare l'athlète en avance

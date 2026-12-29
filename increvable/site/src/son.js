@@ -1,6 +1,6 @@
 // Musique et effets fabriqués par le téléphone lui-même : aucun fichier, aucun droit d'auteur.
 // L'horloge audio commande toute la séance.
-import { CLAC } from './sequence.js';
+import { CLAC, arrivees } from './sequence.js';
 const TAU = Math.PI * 2, f = m => 440 * 2 ** ((m - 69) / 12);
 let ctx = null, sons = null, sortie = null; export let voix = {};
 export const contexte = () => ctx;
@@ -34,6 +34,10 @@ export function fabriquer(c) {
   { let a = 0, z = 0, e = 0; S.feu = b(1.5, (x, k) => { const w = rnd(); a += .10 * (w - a); if (rnd() > .9985) e = 1; e *= .992; z += .5 * (w * e - z); return (a * 1.7 + z * .8) * Math.sin(Math.PI * Math.min(1, k * 1.15)) ** .7; }); }   // flamme qui prend
   { let e = 0, q = 2600; const C = [0, .05, .09, .17, .22, .31, .42, .47, .60]; let i = 0; S.glace = b(.95, x => { while (i < C.length && x >= C[i]) { e = 1 - i * .05; q = 1900 + 2600 * Math.abs(rnd()); i++; } e *= 1 - 32 / SR; return (Math.sin(TAU * q * x) * .5 + Math.sin(TAU * q * 1.51 * x) * .3 + rnd() * .35) * e * e; }); }   // glace qui craque
   { let a = 0, z = 0; S.dechire = b(.5, (x, k) => { const w = rnd(); a += .55 * (w - a); z += .12 * (a - z); return (a - z) * (.45 + .55 * Math.abs(Math.sin(x * 190))) * Math.sin(Math.PI * k) * 1.3; }); }   // papier métal déchiré
+  // bruits d'arrivée : une bulle ronde qui remonte, tout de suite reconnaissable à côté de la batterie
+  const bulle = (d, a, z, k, clair) => { let p = 0, y = 0; return b(d, x => { const q = a + (z - a) * Math.min(1, x / .075); p += TAU * q / SR; y += .35 * (rnd() - y); return ((Math.sin(p) + .38 * Math.sin(2 * p) + clair * Math.sin(4.01 * p) * Math.exp(-x * 14)) * Math.exp(-x * k) + y * .5 * Math.exp(-x * 260)) * Math.min(1, x * 700) * .8; }); };
+  S.hop = bulle(.2, 250, 470, 17, .05); S.hopfin = bulle(.24, 330, 660, 13, .3);
+  S.tic = b(.07, x => (Math.sin(TAU * 1250 * x) + .3 * Math.sin(TAU * 2500 * x)) * Math.exp(-x * 70) * Math.min(1, x * 900));
   const ir = c.createBuffer(2, SR * .9, SR); for (let k = 0; k < 2; k++) { const o = ir.getChannelData(k); let y = 0; for (let i = 0; i < o.length; i++) { y += .4 * (rnd() - y); o[i] = y * Math.exp(-i / SR * 6); } } S.ir = ir;
   return S;
 }
@@ -42,37 +46,41 @@ function chaine(c, S) {   // volume → compresseur → sortie
   const rev = c.createConvolver(); rev.buffer = S.ir; const g = c.createGain(); g.gain.value = .22; rev.connect(g).connect(vol); return { vol, rev };
 }
 export function preparer() { if (ctx && !sons) { sons = fabriquer(ctx); sortie = chaine(ctx, sons); } return !!sons; }
-export async function chargerVoix() {   // voix fabriquée hors ligne (Piper, voix « gilles », CC0)
+export async function chargerVoix() {   // voix fabriquée hors ligne (Chatterbox, licence MIT ; timbre « gilles », CC0)
   if (!ctx || chargerVoix.fait) return chargerVoix.fait; return chargerVoix.fait = (async () => { const j = await (await fetch('voix.json')).json(); await Promise.all(Object.entries(j).map(async ([k, [d, b]]) => { try { const o = await ctx.decodeAudioData(Uint8Array.from(atob(b), c => c.charCodeAt(0)).buffer), a = o.getChannelData(0); let i = 0; while (i < a.length && Math.abs(a[i]) < .02) i++; voix[k] = { b: o, i: Math.max(0, i / o.sampleRate - .01), d }; } catch {} })); })().catch(() => { chargerVoix.fait = null; }); }
 export function dire(k, dans = .05) { if (!ctx || ctx.state !== 'running' || !voix[k]) return; const n = ctx.createBufferSource(), g = ctx.createGain(); n.buffer = voix[k].b; g.gain.value = 1.25; n.connect(g).connect(sortie.vol); n.start(ctx.currentTime + dans, voix[k].i); }
 export function volume(v) { if (sortie) sortie.vol.gain.value = v; }
 const jouer = (c, S, bus, nom, t, g, { pan = 0, rate = 1, duree, monte } = {}) => { if (!S[nom]) return; const n = c.createBufferSource(), v = c.createGain(); n.buffer = S[nom]; n.playbackRate.value = rate; if (monte && duree) { n.playbackRate.setValueAtTime(rate, t); n.playbackRate.linearRampToValueAtTime(rate * monte, t + duree); } v.gain.setValueAtTime(g, t); if (duree) { v.gain.setValueAtTime(g, Math.max(t, t + duree - .08)); v.gain.linearRampToValueAtTime(0, t + duree); if (duree > 2.3) n.loop = true; }
   if (pan && c.createStereoPanner) { const p = c.createStereoPanner(); p.pan.value = pan; n.connect(v).connect(p).connect(bus); } else n.connect(v).connect(bus); n.start(t); if (duree) n.stop(t + duree); };
 // --- partition musicale : liste d'évènements triés ---
-// 3 musiques. AC : basse et accord de chaque mesure ; ton : hauteur ; le reste règle la batterie et les notes.
-export const MUSIQUES = [ { nom: 'Braise', dit: 'chaude et entraînante' }, { nom: 'Acier', dit: 'dure et rapide' }, { nom: 'Nuit', dit: 'grave et calme' } ];
+// 4 musiques. AC : basse et accord de chaque mesure ; ton : hauteur ; le reste règle la batterie et les notes.
+// n : valeur gardée dans les réglages. 4 veut dire « Aucune » depuis le début : Élan prend 5, personne ne perd son choix.
+export const SANS = 4, MUSIQUES = [ { n: 1, nom: 'Braise', dit: 'chaude et entraînante' }, { n: 2, nom: 'Acier', dit: 'dure et rapide' }, { n: 3, nom: 'Nuit', dit: 'grave et calme' }, { n: 5, nom: 'Élan', dit: 'monte jusqu’à la fin' } ];
 const STYLES = [
   { AC: [[45, [57, 60, 64]], [41, [57, 60, 65]], [38, [57, 62, 65]], [40, [56, 59, 64]]], ton: 0, basse: 'basse', gb: .42, kick: .5, clap: .22, hat: .16, pas: 1, note: 12, nappe: .05 },
   { AC: [[45, [57, 60, 64]], [45, [57, 60, 63]], [43, [55, 58, 62]], [48, [55, 60, 63]]], ton: -2, basse: 'scie', gb: .34, kick: .62, clap: .30, hat: .24, pas: 2, note: 0, nappe: .03 },
   { AC: [[38, [57, 62, 65]], [34, [58, 62, 65]], [41, [57, 60, 65]], [36, [55, 60, 64]]], ton: -1, basse: 'basse', gb: .34, kick: .40, clap: .13, hat: .09, pas: .5, note: 12, nappe: .085, lent: 1 },
+  { AC: [[45, [57, 60, 64]], [41, [57, 60, 65]], [48, [55, 60, 64]], [43, [55, 59, 62]]], ton: 0, basse: 'basse', gb: .44, kick: .56, clap: .27, hat: .2, pas: 1, note: 12, nappe: .06, monte: 1 },   // Élan : commence doucement, donne tout à la fin
 ];
-export const styleDe = (choix, d) => choix >= 1 && choix <= 3 ? choix - 1 : choix === 4 ? -1 : ({ pompes: 0, tractions: 1, squats: 1, abdos: 2, dips: 0 })[d] ?? 0;
+export const styleDe = (choix, d) => choix >= 1 && choix <= 3 ? choix - 1 : choix === SANS ? -1 : choix === 5 ? 3 : ({ pompes: 3, tractions: 1, squats: 1, abdos: 2, dips: 0 })[d] ?? 0;
 const h = m => 2 ** (m / 12);
-export function partition(sq, { style = 0, parle = true } = {}) {
-  const E = [], add = (t, nom, g, o = {}) => E.push({ t, nom, g, ...o }), ev = sq.ev, n = ev.length, fort = sq.niveau / 10, Z = STYLES[Math.max(0, style)], mus = (...a) => style >= 0 && add(...a), ton = Z.ton + [0, 2, -1, 1, 3, 0, 2, -2, 1, 0][sq.niveau - 1], p1 = ev[0].t;
+export function partition(sq, { style = 0, parle = true, arrivee = true } = {}) {
+  const E = [], add = (t, nom, g, o = {}) => E.push({ t, nom, g, ...o }), ev = sq.ev, n = ev.length, fort = sq.niveau / 10, Z = STYLES[Math.max(0, style)], mus = (...a) => style >= 0 && add(...a), ton = Z.ton + [0, 2, -1, 1, 3, 0, 2, -2, 1, 0][sq.niveau - 1], p1 = ev[0].t, avance = t => Math.min(1, Math.max(0, (t - p1) / Math.max(1, sq.fin - p1)));
+  if (Z.monte && sq.fin - p1 > 14) mus(p1 + .78 * (sq.fin - p1) - 2, 'montee', .34, { mus: 1 });
   for (const m of Z.AC[0][1]) mus(0, 'nappe', Z.nappe, { mus: 1, rate: h(m + ton - 57), duree: p1 });
   for (let i = 0; i < 8; i++) mus(i * .5 + .5, 'pluck', .07, { mus: 1, rate: h([69, 76, 72, 76][i % 4] + ton - 69), pan: i % 2 ? .4 : -.4 }); mus(Math.max(0, p1 - 2), 'montee', .3, { mus: 1 });
   for (let i = 0; i < 3; i++) add(p1 - 3.6 + i, 'bip', .32, { fx: 1 }); add(p1 - .6, 'bip', .4, { fx: 1, rate: 2 });
-  ev.forEach((r, i) => { const L = Math.max(.4, (i < n - 1 ? ev[i + 1].t : sq.fin) - r.t), nb = Math.max(2, Math.round(L / .5)), b = L / nb, pr = i / n, [ba, ac] = Z.AC[(i >> 1) % 4], en = .5 * fort + .5 * pr, calme = r.place || r.M.genre === 'sol';
+  ev.forEach((r, i) => { const L = Math.max(.4, (i < n - 1 ? ev[i + 1].t : sq.fin) - r.t), nb = Math.max(2, Math.round(L / .5)), b = L / nb, pr = Z.monte ? avance(r.t) : i / n, [ba, ac] = Z.AC[(i >> 1) % 4], en = Z.monte ? pr : .5 * fort + .5 * pr, calme = r.place || r.M.genre === 'sol';
     for (const m of ac) mus(r.t, 'nappe', Z.nappe + .03 * en, { mus: 1, rate: h(m + ton - 57), duree: L });
-    if (!calme) for (let k = 0; k < nb; k++) { const t = r.t + k * b, tient = r.maintien && !r.temps && t < r.tenue - .05, dt = Z.lent ? k % 2 === 0 : 1; if (k && !tient && dt) mus(t, 'kick', Z.kick, { mus: 1 }); if ((Z.lent ? k % 4 === 2 : k % 2) && !tient) mus(t, 'clap', Z.clap + .14 * en, { mus: 1 }); mus(t + b / 2, 'hat', tient ? .3 : Z.hat + .1 * en, { mus: 1, pan: .25 });
+    if (!calme) for (let k = 0; k < nb; k++) { const t = r.t + k * b, tient = r.maintien && !r.temps && t < r.tenue - .05, dt = Z.lent ? k % 2 === 0 : 1, x = Z.monte ? avance(t) : 1, fo = Z.monte ? .55 + .45 * x : 1, en = Z.monte ? x : .5 * fort + .5 * pr; if (k && !tient && dt) mus(t, 'kick', Z.kick * fo, { mus: 1 }); if ((Z.lent ? k % 4 === 2 : k % 2) && !tient && x > .12) mus(t, 'clap', Z.clap * fo + .14 * en, { mus: 1 }); mus(t + b / 2, 'hat', tient ? .3 : Z.hat + .1 * en, { mus: 1, pan: .25 });
       if ((en > .25 || Z.pas > 1) && !tient && !Z.lent) { mus(t + b / 4, 'hat', .09, { mus: 1, pan: -.3 }); mus(t + 3 * b / 4, 'hat', .1, { mus: 1, pan: -.3 }); }
-      const nbB = Z.pas > 1 ? 4 : Z.lent ? 1 : 2; for (let j = 0; j < nbB; j++) mus(t + j * b / nbB, Z.basse, (tient ? .45 : 1) * Z.gb * (Z.pas > 1 && j % 2 ? .6 : 1), { mus: 1, rate: h(ba + ton - (Z.basse === 'scie' ? 57 : (ba > 43 ? 12 : 0) + 33) + (k % 4 === 3 && j === nbB - 1 ? 12 : 0)), duree: Math.min(.4, b / nbB * .94) });
-      const pas = Math.max(1, (en > .45 ? 4 : 2) * Z.pas); for (let j = 0; j < Math.min(4, pas); j++) mus(t + j * b / Math.min(4, pas), 'pluck', .05 + .07 * en, { mus: 1, rate: h(ac[(k * pas + j) % 3] + Z.note + ton - 69 + ((k + j) % 4 === 3 ? 12 : 0)), pan: j % 2 ? .45 : -.45 }); }
-    const pan = r.lat * .6; add(r.t, 'gros', calme ? .35 : r.libre ? .6 : 1, { fx: 1, choc: 1 }); if (!calme) { add(r.t, 'choc', .6, { fx: 1, pan }); add(r.t, 'ton', .3, { fx: 1, pan, rate: h(r.special ? 12 : r.lat < 0 ? 7 : r.lat > 0 ? 10 : 0) }); }
+      const nbB = Z.pas > 1 ? 4 : Z.lent ? 1 : 2; for (let j = 0; j < nbB; j++) mus(t + j * b / nbB, Z.basse, (tient ? .45 : 1) * Z.gb * fo * (Z.pas > 1 && j % 2 ? .6 : 1), { mus: 1, rate: h(ba + ton - (Z.basse === 'scie' ? 57 : (ba > 43 ? 12 : 0) + 33) + (k % 4 === 3 && j === nbB - 1 ? 12 : 0)), duree: Math.min(.4, b / nbB * .94) });
+      const pas = Math.max(1, (en > .45 ? 4 : 2) * Z.pas); for (let j = 0; j < Math.min(4, pas); j++) mus(t + j * b / Math.min(4, pas), 'pluck', .05 + .07 * en, { mus: 1, rate: h(ac[(k * pas + j) % 3] + Z.note + (Z.monte && x > .78 && j % 2 ? 12 : 0) + ton - 69 + ((k + j) % 4 === 3 ? 12 : 0)), pan: j % 2 ? .45 : -.45 }); }
+    const pan = r.lat * .6; if (arrivee) { add(r.t, 'gros', calme ? .35 : .55, { fx: 1, choc: 1 }); if (!calme) add(r.t, 'choc', .35, { fx: 1, pan }); } else mus(r.t, 'gros', calme ? .3 : .55, { mus: 1 });
     if (r.maintien && !calme) { add(r.t, 'tenue', .055, { fx: 1, duree: r.maintien, monte: 1.26 }); if (!r.temps) for (let k = 1; k < r.maintien - .2; k++) add(r.t + k, 'bip', .16, { fx: 1, rate: .75 }); add(r.tenue, 'bip', .3, { fx: 1, rate: 1.5 }); }
     if (r.temps) for (let k = 1; k <= 3 && k < r.temps; k++) add(r.tenue - k, 'bip', .2, { fx: 1, rate: .75 });
-    const G = r.M.genre; if (G === 'claque') { add(r.t + CLAC, 'clap', 1.5, { fx: 1 }); add(r.t + CLAC, 'eclat', .35, { fx: 1 }); } if (G === 'saut') { add(r.tenue + .1, 'eclat', .3, { fx: 1 }); add(r.tenue + .66, 'gros', .7, { fx: 1 }); } if (G === 'explosif') add(r.d === 'tractions' ? r.t - .3 : r.tenue, 'eclat', .45, { fx: 1 }); if (G === 'demi') add(r.tenue, 'choc', .6, { fx: 1 }); });
+    const G = r.M.genre; if (G === 'claque') { add(r.t + CLAC, 'clap', 1.5, { fx: 1 }); add(r.t + CLAC, 'eclat', .35, { fx: 1 }); if (arrivee) add(r.t + .64, 'gros', .5, { fx: 1 }); } if (G === 'saut') { add(r.tenue + .1, 'eclat', .3, { fx: 1 }); if (arrivee) add(r.tenue + .66, 'gros', .7, { fx: 1 }); } if (G === 'explosif') add(r.d === 'tractions' ? r.t - .3 : r.tenue, 'eclat', .45, { fx: 1 }); if (G === 'demi') add(r.tenue, 'choc', .6, { fx: 1 }); });
+  if (arrivee) for (const a of arrivees(sq)) add(a.t, a.nom, (a.nom === 'tic' ? .2 : .85) * (a.g || 1), { fx: 1, arr: 1, pan: a.nom === 'tic' ? 0 : a.ev.lat * .5, creux: a.nom !== 'tic' && a.cycle });
   add(sq.fin, 'gros', .9, { fx: 1 }); [69, 73, 76, 81].forEach((m, i) => add(sq.fin + i * .09, 'cloche', .16, { fx: 1, rate: h(m - 69), pan: i % 2 ? .35 : -.35 }));
   if (parle) paroles(sq, add);
   return E.sort((a, b) => a.t - b.t);
@@ -108,9 +116,9 @@ export class Lecteur {
     if (this.mode !== 'audio' || this.t0 === null) return; const la = ctx.currentTime - this.t0;
     while (this.i < this.E.length && this.E[this.i].t < la + .45) { const e = this.E[this.i++], t = Math.max(ctx.currentTime, this.t0 + e.t); if (e.t < la - .05) continue; if (e.fx && e.t < this.muet) continue; if (e.voix) { this.parler(e.nom.slice(2), t); continue; }
       jouer(ctx, sons, e.mus ? this.mus : this.fx, e.nom, t, e.g, e);
-      if (e.choc) { this.mus.gain.setValueAtTime(.3, t); this.mus.gain.linearRampToValueAtTime(.8, t + .24); } }
+      if (e.choc) { this.mus.gain.setValueAtTime(.3, t); this.mus.gain.linearRampToValueAtTime(.8, t + .24); } else if (e.creux && t > (this.parleFin || 0)) { this.mus.gain.setValueAtTime(.5, t); this.mus.gain.linearRampToValueAtTime(.8, t + .2); } }
   }
-  parler(k, t) { const v = voix[k]; if (!v || this.mode !== 'audio') return; const n = ctx.createBufferSource(), g = ctx.createGain(); n.buffer = v.b; g.gain.value = 1.2; n.connect(g).connect(this.fx); n.start(t, v.i); this.mus.gain.cancelScheduledValues(t); this.mus.gain.setValueAtTime(.8, t); this.mus.gain.linearRampToValueAtTime(.42, t + .05); this.mus.gain.setValueAtTime(.42, t + v.d - .05); this.mus.gain.linearRampToValueAtTime(.8, t + v.d + .15); }
+  parler(k, t) { const v = voix[k]; if (!v || this.mode !== 'audio') return; this.parleFin = t + v.d + .15; const n = ctx.createBufferSource(), g = ctx.createGain(); n.buffer = v.b; g.gain.value = 1.2; n.connect(g).connect(this.fx); n.start(t, v.i); this.mus.gain.cancelScheduledValues(t); this.mus.gain.setValueAtTime(.8, t); this.mus.gain.linearRampToValueAtTime(.42, t + .05); this.mus.gain.setValueAtTime(.42, t + v.d - .05); this.mus.gain.linearRampToValueAtTime(.8, t + v.d + .15); }
   bip(t, rate = 1) { if (this.mode === 'audio') jouer(ctx, sons, this.fx, 'bip', this.t0 + t, .4, { rate }); }
   get temps() {   // position entendue, lissée pour une image fluide
     if (this.t0 === null) return this.arret || 0; if (this.mode !== 'audio') return this.brut() - this.t0;
@@ -125,8 +133,8 @@ export function accord(dans = 0, notes = [57, 64, 69, 73, 76, 81]) { notes.forEa
 // prend le son de l'appli pour l'ajouter à la vidéo à partager
 export function flux() { if (!ctx || !sortie || ctx.state !== 'running' || !ctx.createMediaStreamDestination) return null; const d = ctx.createMediaStreamDestination(); sortie.vol.connect(d); return { piste: d.stream.getAudioTracks()[0], fin: () => { try { sortie.vol.disconnect(d); } catch {} } }; }
 // fabrique la bande son complète d'une séance, plus vite que le temps réel (vidéos et contrôle à l'oreille)
-export async function bande(sq, { style = 0, parle = true } = {}) {
+export async function bande(sq, { style = 0, parle = true, arrivee = true } = {}) {
   await chargerVoix(); const SR = 44100, c = new OfflineAudioContext(2, Math.ceil((sq.duree + 1) * SR), SR), S = fabriquer(c), so = chaine(c, S), mus = c.createGain(), fx = c.createGain(), duck = [[0, .8]]; so.vol.gain.value = .8; for (const g of [mus, fx]) { g.connect(so.vol); g.connect(so.rev); }
-  for (const e of partition(sq, { style, parle })) if (e.voix) { const v = voix[e.nom.slice(2)]; if (!v) continue; const n = c.createBufferSource(), g = c.createGain(); n.buffer = v.b; g.gain.value = 1.2; n.connect(g).connect(fx); n.start(e.t, v.i); duck.push([e.t, .8], [e.t + .05, .42], [e.t + v.d - .05, .42], [e.t + v.d + .15, .8]); } else jouer(c, S, e.mus ? mus : fx, e.nom, e.t, e.g, e);
+  for (const e of partition(sq, { style, parle, arrivee })) if (e.voix) { const v = voix[e.nom.slice(2)]; if (!v) continue; const n = c.createBufferSource(), g = c.createGain(); n.buffer = v.b; g.gain.value = 1.2; n.connect(g).connect(fx); n.start(e.t, v.i); duck.push([e.t, .8], [e.t + .05, .42], [e.t + v.d - .05, .42], [e.t + v.d + .15, .8]); } else jouer(c, S, e.mus ? mus : fx, e.nom, e.t, e.g, e);
   mus.gain.setValueAtTime(.8, 0); for (const [t, g] of duck) mus.gain.linearRampToValueAtTime(g, Math.max(.001, t)); return c.startRendering();
 }

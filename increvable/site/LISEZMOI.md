@@ -17,7 +17,7 @@ Pompes, tractions, squats, abdos, dips : 10 niveaux par discipline, 50 logos, un
 - `src/repas.js` : onglet Nutrition (repère de calories, repas, photo lue par Claude via `sample`, recettes, courses, eau). `src/aliments.js` : ses données. Photo `nutri.webp` : Unsplash.
 - `src/jour.js`, `src/cartes.js`, `src/fin90.js`, `src/photos.js`, `src/flamme.js` : les écrans du défi.
 - `node outils/logos/images90.mjs` : refabrique les images des cases et des cartes.
-- `src/son.js` : musiques et bruitages, fabriqués par le code. `public/voix.json` : la voix (`outils/voix-eleven.py`, mots dans `outils/voix/mots.json`).
+- `src/son.js` : musiques et bruitages, fabriqués par le code. `public/voix.json` : la voix (`outils/voix-coach.py`, mots dans `outils/voix/mots.json`). Les bruits d'arrivée (« hop », « tic ») viennent de `arrivees()` dans `src/sequence.js` ; le son, la vibration et les essais lisent la même liste.
 - Pub « Zéro pompe » : `node outils/pub/captures-app.mjs ecrans`, puis `jour`, `seance 0 124` et `piano 0 285`, `python3 outils/pub/voix-app.py tmp/pub2`, `PUB=app node outils/pub/pub.mjs film sortie.mp4`.
 - `src/pas.js` : objectif de pas et pas notés à la main.
 - `src/programme.js` : écrans du programme de 8 semaines. `src/plan.js` : ses règles. `src/mouvements.js` : ses exercices. Images : `node outils/logos/programme.mjs`.
@@ -32,4 +32,4 @@ Pompes, tractions, squats, abdos, dips : 10 niveaux par discipline, 50 logos, un
 - Les nombres et conseils doivent être relus par un coach diplômé avant une sortie publique.
 
 ## Crédits
-Corps 3D : MakeHuman (CC0). Voix : ElevenLabs, voix « Brian », offre gratuite (usage non commercial, mention d'ElevenLabs obligatoire). Police : Inter (OFL). Moteur 3D : three.js (MIT).
+Corps 3D : MakeHuman (CC0). Voix de l'appli : Chatterbox Multilingual de Resemble AI (licence MIT, usage commercial permis) ; timbre de « gilles », voix Piper apprise sur des enregistrements LibriVox (CC0), dans `outils/voix/reference.wav`. La vidéo `pub/pub-zero-pompe.mp4` garde une voix ElevenLabs, offre gratuite : usage non commercial, mention « Voix : elevenlabs.io » obligatoire. Police : Inter (OFL). Moteur 3D : three.js (MIT).

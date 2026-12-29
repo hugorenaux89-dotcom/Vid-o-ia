@@ -58,6 +58,16 @@ export function enchainer(L, { niveau = 2 } = {}) {
 }
 // change un exercice pendant la séance : même durée, rien n'est perdu
 export function adoucir(e, c, suivants = []) { const M = DOUX[c]; for (const x of [e, ...suivants]) { Object.assign(x, { M, c, d: M.d, cycle: M.cycle || 0 }); } }
+// les bruits d'arrivée : « hop » quand le corps arrive au bon endroit, « tic » quand la répétition est finie. Le son, la vibration et les essais lisent cette liste.
+const SOMMET = M => M.neg ? (M.d === 'tractions' ? .2 : .62) : .5;
+export function arrivees(sq) {
+  const A = []; let der = null; for (const r of sq.ev) { const M = r.M, G = M.genre; if (r.place || r.repos || G === 'sol') continue;
+    if (r.temps) { const c = r.cycle; if (!c) { A.push({ t: r.t, nom: 'hop', ev: r, tient: 1 }); continue; }
+      const L = [], g = c < 1.2 ? .6 : M.leger ? .7 : 1; for (let i = 0; ; i++) { const a = r.t + i * c, t = M.tient ? a + 1.1 : a + c * SOMMET(M); if (t > r.haut - .08) break; const h = { t, nom: 'hop', ev: r, cycle: 1, g }; L.push(h); A.push(h); if (c >= 1.8 && a + c < r.haut - .08) A.push({ t: a + c, nom: 'tic', ev: r, g }); }
+      if (L.length > 2) L.at(-1).nom = 'hopfin'; continue; }
+    const h = { t: r.t, nom: 'hop', ev: r, ...(r.libre ? { tient: 1 } : { rep: 1 }) }; A.push(h); if (!r.libre) der = h;
+    if (!r.maintien && G !== 'saut' && G !== 'claque') A.push({ t: r.haut, nom: 'tic', ev: r, g: 1 }); }
+  if (der) der.nom = 'hopfin'; return A; }
 export const mouvementsFaits = L => L.reduce((n, { c, s }) => n + (DOUX[c].cycle && !DOUX[c].tient ? Math.floor(s / DOUX[c].cycle) : 0), 0);
 export function demoDouce(c) { const M = DOUX[c], sq = enchainer([{ c, s: Math.max(6, (M.cycle || 0) * 4) }]), e = sq.ev[0]; return Object.assign(sq, { de: e.t - .6, a: e.haut + .4 }); }
 
