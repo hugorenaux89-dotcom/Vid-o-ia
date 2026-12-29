@@ -88,7 +88,7 @@ export async function chargerMannequin(base = 'assets/') {
 
   // état : d = profondeur (0 haut, 1 bas), lat = décalage (-1 gauche écran, +1 droite), souffle
   const REG = { main: 4.45, poignet: .42 };
-  function poser({ d, lat, souffle = 0 }) {
+  function poser({ d, lat, souffle = 0, tete = null, ecart = REG.main }) {
     const pitch = mix(55, 67, d);            // inclinaison du buste vers l'avant
     const hy = mix(5.22, 1.62, d) + souffle * .05, x = lat * 1.45 * d;
     const c = V(0, 6.1, .22);                            // centre des épaules
@@ -98,14 +98,14 @@ export async function chargerMannequin(base = 'assets/') {
     const lx = V(1, 0, 0).applyQuaternion(R);
     for (const n of ['spine05', 'spine04', 'spine03', 'spine02', 'spine01']) suit(n);
     // tête : regard vers l'avant et le sol
-    const Rt = ax(0, 0, 1, -lat * d * 2).multiply(ax(1, 0, 0, mix(54, 44, d)));
+    const Rt = ax(0, 0, 1, -lat * d * 2).multiply(ax(1, 0, 0, tete ?? mix(54, 44, d)));
     ['neck01', 'neck02', 'neck03', 'head'].forEach((n, i) => { const k = [.3, .6, .85, 1][i]; const pa = meta.os[meta.os[id[n]].parent].nom; pose(n, rot[id.spine01].clone().slerp(Rt, k), pt(pa, T(n))); });
     for (const [s, sg] of [['L', 1], ['R', -1]]) {
       // ceinture scapulaire
       const av = mix(16, -6, d), Rc = new Q().setFromAxisAngle(V(0, 1, 0).applyQuaternion(R), -sg * av * Math.PI / 180);
       suit('clavicle.' + s, Rc); suit('shoulder01.' + s);
       const S = T('upperarm01.' + s), E = T('lowerarm01.' + s), H = T('wrist.' + s);
-      const Sw = pt('shoulder01.' + s, S), Hw = V(sg * REG.main, REG.poignet, .55);
+      const Sw = pt('shoulder01.' + s, S), Hw = V(sg * ecart, REG.poignet, .55);
       const l1 = S.distanceTo(E), l2 = E.distanceTo(H), D = Hw.clone().sub(Sw); let L = D.length(); const Lm = (l1 + l2) * .9985;
       poser.ext = Math.max(poser.ext || 0, L / (l1 + l2));
       const Lc = Math.min(L, Lm), u0 = D.clone().normalize(), a = (l1 * l1 - l2 * l2 + Lc * Lc) / (2 * Lc), hh = Math.sqrt(Math.max(0, l1 * l1 - a * a));
