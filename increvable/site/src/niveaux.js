@@ -3,7 +3,7 @@
 export const NIVEAUX = [
   { nom: 'Débutant', couleur: '#b5b0a8', phrase: 'Tout le monde commence ici.' },
   { nom: 'Motivé', couleur: '#ff7a35', phrase: 'La première braise est allumée.' },
-  { nom: 'Régulier', couleur: '#cdbba9', phrase: 'Tu reviens. C’est ça, la force.' },
+  { nom: 'Régulier', couleur: '#ffa98a', phrase: 'Tu reviens. C’est ça, la force.' },
   { nom: 'Solide', couleur: '#9accff', phrase: 'Plus rien ne te fait trembler.' },
   { nom: 'Costaud', couleur: '#ff8a5c', phrase: 'Ça commence à se voir.' },
   { nom: 'Athlète', couleur: '#ffb052', phrase: 'Ton corps suit le rythme.' },

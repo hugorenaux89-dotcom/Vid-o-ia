@@ -9,8 +9,9 @@ import { enchainer, demoDouce, posture } from './sequence.js';
 import { lancerSeance, calme } from './seance.js';
 import { athlete3D } from './scene.js';
 import { filmer, pinceau, fond, rond, img, lettres } from './partage.js';
-import { profil, objectif, peser, resumeNutri, nutrition } from './repas.js';
-import { app, $, $$, I, pl, dateFr, vib, info, montrer, boutonReglages, retour, boite, vivre } from './ui.js';
+import { profil, objectif, peser } from './repas.js';
+import { cartesAccueil, brancherCartes } from './accueil.js';
+import { app, $, $$, I, petite, pl, dateFr, vib, info, montrer, boutonReglages, retour, boite, vivre } from './ui.js';
 import { accueil as chezMoi, ctxSeance, partager, seances } from './app.js';
 import { depart as departDefi } from './jour.js';
 
@@ -42,7 +43,7 @@ function bravo(n, complet = true) {
 }
 
 // ---------- A7 et A2 : les questions ----------
-export function commencer(R) { NQ = 9; const suite = () => sante(R || E().prog?.rep); E().profil || E().reglages.profilVu ? suite() : profil(0, {}, () => { if (!Pas.jamaisDemande()) NQ = 8; suite(); }); }
+export function commencer(R) { NQ = Pas.jamaisDemande() ? 9 : 8; const suite = () => sante(R || E().prog?.rep); E().profil || E().reglages.profilVu ? suite() : profil(0, {}, Object.assign(suite, { or: 1 })); }
 const entete = (i, n) => `${retour('Retour')}<div class="pas-p" role="img" aria-label="Question ${i} sur ${n}">${Array.from({ length: n }, (_, k) => `<i class="${k < i ? 'ok' : ''}"></i>`).join('')}</div>`;
 let NQ = 9;   // 8 quand l'objectif de pas vient d'être demandé avec l'âge et le poids
 function sante(av) {
@@ -96,18 +97,20 @@ function etat(P) { const auj = M.jour(), av = P.msg; if (G.reprendre(P, auj) !==
 // pour la page du défi 90 jours : la séance du programme remplace celle du jour, tant qu'elle n'est pas faite
 export function duJour() { const P = actuel(); if (!P || faitAuj(P)) return null; const e = etat(P); return { d: 'pompes', n: nivDe(P), prevu: e.prevu, dure: minutes(e.S.minutes), pose: enBoucle(e.S.exos[0]), go: () => lancer(P, e.S) }; }
 const ligneMarche = P => { if (!marcheUtile(P) || Pas.objectif()) return ''; const ok = P.marche.includes(M.jour()); return `<button class="rang marche ${ok ? 'ok' : ''}" id="mar" aria-pressed="${ok}"><span><b>Marcher 20 minutes</b><small>${ok ? 'Fait aujourd’hui' : 'À ton rythme. Touche quand c’est fait'}</small></span><i class="coche-r">${ok ? I.coche : ''}</i></button>`; };
+const petiteMarche = P => { if (!P || !marcheUtile(P) || Pas.objectif()) return ''; const ok = P.marche.includes(M.jour()); return petite('mar', ok ? I.coche : 'pied', 'Marcher 20 min', ok ? 'Fait aujourd’hui' : 'Touche quand c’est fait', null, ok ? 'ok' : '', `aria-pressed="${ok}"`); };
+export const cartesProg = () => { const P = actuel(), f = E().prog; return petite('pro', 'chemin', 'Mon programme', P ? `${E().progs.length ? `Bloc ${E().progs.length + 1}, semaine` : 'Semaine'} ${P.sem} sur 8, séance ${P.num}` : f?.fini ? 'Bloc suivant : plus dur' : 'Par blocs de 8 semaines', P ? (P.sem - 1) / 8 : null) + petiteMarche(P); };
 export const bloc = () => { const P = actuel(); return `<section class="rangs">${rang()}${P ? ligneMarche(P) : ''}${Pas.rang()}</section>`; };
 export const rang = (cl = null) => { const P = actuel(), f = E().prog; return `<button class="rang ${cl ?? (P ? '' : 'vif')}" id="pro"><span><b>Mon programme</b><small>${P ? `Semaine ${P.sem} sur 8, séance ${P.num} sur ${P.rep.jours.length}` : f?.fini ? '8 semaines finies. Voir mon bilan' : '8 semaines faites pour toi, même en partant de zéro'}</small></span>${I.plus}</button>`; };
 export const lienRang = () => { if ($('#pro')) $('#pro').onclick = () => ouvrir(); };
 export function brancher(refaire) { lienRang(); Pas.brancher(refaire); if ($('#mar')) $('#mar').onclick = () => { const P = actuel(), j = M.jour(), ok = P.marche.includes(j), y = scrollY; P.marche = ok ? P.marche.filter(x => x !== j) : [...P.marche, j]; M.garder(); vib(25); refaire(); scrollTo(0, y); $('#mar')?.focus({ preventScroll: true }); }; }
 export const ouvrir = () => actuel() ? monProgramme() : E().prog?.fini ? bilan() : commencer();
 export function accueil() {
-  const P = actuel(), scene = (h, p, b, reste, n, f, c) => { montrer('jour', `<div class="page maison" style="--c:${c}"><div class="scene0"><div class="vie" id="z"></div><div class="barre0"><b class="titre">INCREVABLE</b>${boutonReglages}</div><div class="bas0"><h1>${h}</h1><p>${p}</p>${b}</div></div>${reste}<section class="rangs" style="margin-top:16px"><button class="rang" id="dis"><span><b>Les 5 disciplines</b><small>Pompes, squats, abdos, dips, tractions</small></span>${I.plus}</button><button class="rang" id="d90"><span><b>Le défi 90 jours</b><small>Une case par jour</small></span>${I.plus}</button><button class="rang" id="nut"><span><b>Eau et repas</b><small>${resumeNutri()}</small></span>${I.plus}</button></section></div>`, { onglet: 'jour' }); vivre($('#z'), n, f, '', { fps: 40, douce: true }); $('#dis').onclick = () => seances(); $('#d90').onclick = () => departDefi(); $('#nut').onclick = () => nutrition(); brancher(() => accueil()); return true; };
-  if (!P) { if (!E().essai || E().prog?.fini || Object.values(E().disc).some(d => d.niveau)) return false; scene('Ton programme', '8 semaines faites pour toi, même en partant de zéro', '<button class="btn" id="go">Faire mon programme</button>', `<section class="rangs">${Pas.rang()}</section>`, 2, enBoucle('marche'), '#ffb052'); $('#go').onclick = () => commencer(); return true; }
+  const P = actuel(), scene = (h, p, b, reste, n, f, c) => { montrer('jour', `<div class="page maison" style="--c:${c}"><div class="scene0"><b class="derriere" aria-hidden="true">${P ? P.sem : 8}</b><div class="vie" id="z"></div><div class="barre0"><b class="titre">INCREVABLE</b>${boutonReglages}</div><div class="bas0"><h1>${h}</h1><p>${p}</p>${b}</div></div>${reste}${cartesAccueil({ avant: petite('dis', I.seance, 'Les disciplines', 'Pompes, squats, abdos…') + petite('d90', 'mur', 'Mon défi', 'Une case par jour, sans fin') })}</div>`, { onglet: 'jour' }); vivre($('#z'), n, f, '', { fps: 40, douce: true }); $('#dis').onclick = () => seances(); $('#d90').onclick = () => departDefi(); brancherCartes(() => accueil()); return true; };
+  if (!P) { if (!E().essai || E().prog?.fini || Object.values(E().disc).some(d => d.niveau)) return false; scene('Ton programme', '8 semaines faites pour toi, même en partant de zéro', '<button class="btn" id="go">Faire mon programme</button>', '', 2, enBoucle('marche'), '#ffb052'); $('#go').onclick = () => commencer(); return true; }
   const e = etat(P), S = e.S, n = nivDe(P), titre = `Semaine\u00a0${P.sem}, séance\u00a0${P.num}`, msg = P.msg && !e.fait ? `<p class="carte mess">${P.msg}</p>` : '';
-  if (e.fait) scene('C’est fait.', `Prochaine séance : ${jourDit(e.suite)}`, '<button class="btn second" id="go">Voir mon programme</button>', bloc(), n, victoire, '#ffbe4d');
-  else if (e.prevu) scene(`${titre} : ${S.minutes}\u00a0minutes`, nomF(P, S.foyer), '<button class="btn" id="go">Commencer</button>', msg + (S.adouci ? `<p class="carte mess">${S.adouci}</p>` : '') + bloc(), n, enBoucle(S.exos[0]), '#ffb052');
-  else scene('Repos aujourd’hui', `Prochaine séance : ${jourDit(e.suite)}`, `<button class="btn second" id="go">La faire maintenant, ${minutes(S.minutes)}</button>`, msg + bloc(), n, enBoucle(P.rep.gene.includes('a') ? 'aepaules' : 'epaules'), '#ffb052');
+  if (e.fait) scene('C’est fait.', `Prochaine séance : ${jourDit(e.suite)}`, '<button class="btn second" id="go">Voir mon programme</button>', '', n, victoire, '#ffbe4d');
+  else if (e.prevu) scene(`${titre} : ${S.minutes}\u00a0minutes`, nomF(P, S.foyer), '<button class="btn" id="go">Commencer</button>', msg + (S.adouci ? `<p class="carte mess">${S.adouci}</p>` : ''), n, enBoucle(S.exos[0]), '#ffb052');
+  else scene('Repos aujourd’hui', `Prochaine séance : ${jourDit(e.suite)}`, `<button class="btn second" id="go">La faire maintenant, ${minutes(S.minutes)}</button>`, msg, n, enBoucle(P.rep.gene.includes('a') ? 'aepaules' : 'epaules'), '#ffb052');
   $('#go').onclick = () => e.fait ? monProgramme() : lancer(P, S); return true;
 }
 
@@ -156,7 +159,7 @@ function resultat(P, S, o) {
 export function bilan(premiere = false) {
   const P = E().prog, F = P.faits, t = Math.round(F.reduce((s, f) => s + f.t, 0) / 60), sem = Math.max(1, Math.ceil(M.joursEntre(P.debut, P.fini) / 7));
   if (premiere) { Son.effet('grave', 1.2); Son.accord(.2); }
-  montrer('bilanp', `<div class="page plein centre" style="--c:#ffbe4d"><img class="logo-p" src="${imgLogo('solide')}" width="720" height="720" alt="Logo Solide"><h1 class="or">Programme fini</h1><p style="margin-top:8px">Du ${dateFr(P.debut)} au ${dateFr(P.fini)}</p><div class="chiffres"><div><b>${F.length}</b><span>${F.length > 1 ? 'séances' : 'séance'}</span></div><div><b>${t}</b><span>minutes d’exercice</span></div>${P.marche.length ? `<div><b>${P.marche.length}</b><span>jours de marche</span></div>` : `<div><b>${sem}</b><span>semaines</span></div>`}</div><p style="margin-top:16px">Tu es parti de « ${G.ETAPES8[0]} ». Tu finis « ${G.ETAPES8[3]} ».</p><div class="pile pousse" style="padding-top:20px"><button class="btn" id="plus">On continue plus fort</button><button class="btn second" id="defi">${Q.courant() ? 'Je continue mon défi' : 'Je passe au défi 90 jours'}</button><button class="btn lien" id="a">Retour à l’accueil</button></div></div>`);
+  montrer('bilanp', `<div class="page plein centre" style="--c:#ffbe4d"><img class="logo-p" src="${imgLogo('solide')}" width="720" height="720" alt="Logo Solide"><h1 class="or">Programme fini</h1><p style="margin-top:8px">Du ${dateFr(P.debut)} au ${dateFr(P.fini)}</p><div class="chiffres"><div><b>${F.length}</b><span>${F.length > 1 ? 'séances' : 'séance'}</span></div><div><b>${t}</b><span>minutes d’exercice</span></div>${P.marche.length ? `<div><b>${P.marche.length}</b><span>jours de marche</span></div>` : `<div><b>${sem}</b><span>semaines</span></div>`}</div><p style="margin-top:16px">Tu es parti de « ${G.ETAPES8[0]} ». Tu finis « ${G.ETAPES8[3]} ».</p><div class="pile pousse" style="padding-top:20px"><button class="btn" id="plus">Bloc suivant, un cran plus dur</button><button class="btn second" id="defi">${Q.courant() ? 'Je continue mon défi' : 'Je commence un défi sans fin'}</button><button class="btn lien" id="a">Retour à l’accueil</button></div></div>`);
   $('#plus').onclick = () => { const N = G.nouveau(P.rep, M.jour(), P); ranger(); E().prog = N; M.garder(); monProgramme(); info('Même programme, un cran plus haut.'); }; $('#defi').onclick = () => Q.courant() ? chezMoi() : departDefi(); $('#a').onclick = () => chezMoi();
 }
 // logos gagnés avec le programme, du premier pas à « Solide »

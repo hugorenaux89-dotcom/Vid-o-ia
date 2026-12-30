@@ -1,4 +1,4 @@
-// Le défi 90 jours : cases, règles, flamme, séance du jour, récompenses. Tout se calcule avec des dates du téléphone (AAAA-MM-JJ).
+// Le défi (sans fin, ou de 30 à 90 jours) : cases, règles, flamme, séance du jour, récompenses. Tout se calcule avec des dates du téléphone (AAAA-MM-JJ).
 import { DISCIPLINES, CLES } from './niveaux.js';
 import { REGLES, PROGRAMMES, ETAPES90, PHRASES, RARETES, CARTES } from './donnees90.js';
 import * as M from './memoire.js';
@@ -33,7 +33,7 @@ export function actualiser(auj = M.jour()) { let plein = null; for (const g of a
 export function flamme(g, auj = M.jour()) {
   const C = cases(g, auj), hier = M.ajout(auj, -1), S = []; let taille = 0, max = 0, gel = null, eteinte = false, froide = false, danger = false;
   for (let w = 0; w * 7 < C.length; w++) { const L = C.slice(w * 7, w * 7 + 7), ok = L.filter(c => c.ok).length, besoin = Math.max(1, L.length - 1), peut = L.filter(c => !c.ok && c.j >= hier).length; let etat = 'cours'; if (L[0].j > auj) etat = 'avenir'; else if (ok >= besoin) etat = 'ok'; else if (ok + peut < besoin && L.at(-1).j < auj) etat = 'perdue';
-    if (etat === 'ok') { taille = Math.min(13, taille + 1); max = Math.max(max, taille); eteinte = froide = false; } else if (etat === 'perdue') { if (gel === null) { gel = w; froide = true; etat = 'gel'; } else { taille = 0; eteinte = true; froide = false; } } else if (etat === 'cours') danger = ok + peut === besoin && L.some(c => !c.ok && c.j < hier) || L.length > 1 && L.some(c => !c.ok && c.j === hier); S.push({ w, etat, ok, besoin }); }
+    if (etat === 'ok') { taille = Math.min(13, taille + 1); max = Math.max(max, taille); eteinte = froide = false; } else if (etat === 'perdue') { if (gel === null || g.sansFin && w - gel >= 13) { gel = w; froide = true; etat = 'gel'; } else { taille = 0; eteinte = true; froide = false; } } else if (etat === 'cours') danger = ok + peut === besoin && L.some(c => !c.ok && c.j < hier) || L.length > 1 && L.some(c => !c.ok && c.j === hier); S.push({ w, etat, ok, besoin }); }
   return { taille, max, gel, eteinte, froide, danger, semaines: S };
 }
 export function etatCases(g, auj = M.jour()) { const F = flamme(g, auj), C = cases(g, auj); for (const c of C) { const e = F.semaines[c.s]?.etat; if (c.etat === 'pleine' && e === 'ok') c.etat = 'or'; else if (e === 'gel' && !c.ok) c.etat = 'gelee'; } return C; }
@@ -44,15 +44,21 @@ export function stats(g, auj = M.jour()) {
 }
 export function bilan(g, auj = M.jour()) { const fin = g.sansFin ? auj : derniere(g, auj), J = Object.entries(E().parJour).filter(([j]) => j >= g.depart && j <= fin), som = f => J.reduce((s, [, o]) => s + Object.entries(o).reduce((t, [d, n]) => t + f(d, n), 0), 0); return { sport: E().jours.filter(j => j >= g.depart && j <= fin).length, mouvements: som((d, n) => d === 'abdos' ? 0 : n), abdos: som((d, n) => d === 'abdos' ? n : 0), flamme: flamme(g, auj).max, cartes: Object.keys(E().cartes.a).length, ...stats(g, auj) }; }
 // ---------- vie du défi ----------
-export function creer({ prog = 'perso', nom = 'Mon défi', duree = 90, regles, perso = [], pas = 10000, depart = M.jour(), signature = [] }) {
-  if (actifs().length >= MAX) return null; const id = 'g' + Date.now().toString(36) + Math.floor(Math.random() * 1296).toString(36), g = { id, prog, nom, duree, depart, regles: [...regles], perso, pas, faits: {}, plein: {}, notes: {}, pauses: [], signature, etapes: {}, fini: null, vuFin: false, sansFin: null, gelVu: 0, froidVu: 0, cree: M.jour() }; if (depart <= M.jour() && E().grands.some(x => enPause(x))) reprendre(); E().grands.push(g); E().actif = id; actualiser(); return g; }
+export function creer({ prog = 'perso', nom = 'Mon défi', duree = 90, regles, perso = [], pas = 10000, depart = M.jour(), signature = [], route = false }) {
+  if (actifs().length >= MAX) return null; const id = 'g' + Date.now().toString(36) + Math.floor(Math.random() * 1296).toString(36), g = { id, prog, nom, duree, depart, regles: [...regles], perso, pas, faits: {}, plein: {}, notes: {}, pauses: [], signature, etapes: {}, fini: null, vuFin: false, sansFin: route ? depart : null, ...(route ? { route: 1, duree: 90 } : {}), gelVu: 0, froidVu: 0, cree: M.jour() }; if (depart <= M.jour() && E().grands.some(x => enPause(x))) reprendre(); E().grands.push(g); E().actif = id; actualiser(); return g; }
 export function pause(auj = M.jour()) { for (const g of actifs()) if (statut(g, auj) === 'cours') g.pauses.push([g.plein[auj] ? M.ajout(auj, 1) : auj, null]); M.garder(); }
 export function reprendre(auj = M.jour()) { const hier = M.ajout(auj, -1); for (const g of E().grands) { for (const p of g.pauses) if (p[1] === null) p[1] = hier; g.pauses = g.pauses.filter(p => p[1] >= p[0]); } M.garder(); }
 export function continuer(g, auj = M.jour()) { const a = M.ajout(derniere(g, auj), 1), b = M.ajout(auj, -1); g.fini ??= derniere(g, auj); g.sansFin = auj; g.vuFin = true; if (b >= a) g.pauses.push([a, b]); E().actif = g.id; M.garder(); }
+// enlever la date de fin en cours de route : rien d'autre ne change
+export function rallonger(g, auj = M.jour()) { if (g.sansFin) return; if (statut(g, auj) === 'bout') return continuer(g, auj); g.sansFin = auj; M.garder(); }
+export const prochaine = (g, auj = M.jour()) => ETAPES90.find(e => e > numero(g, auj) && (g.sansFin || e <= g.duree)) || null;
+// le nombre de jours à fêter : la durée du défi, ou la plus grande étape passée
+export const tenus = g => g.sansFin ? Math.max(g.route ? 7 : g.vuFin ? g.duree : 7, ...Object.keys(g.etapes).map(Number)) : g.duree;
 export function clore(g, auj = M.jour()) { g.fini ??= derniere(g, auj); g.vuFin = true; M.garder(); }
 export function arreter(g) { E().grands = E().grands.filter(x => x !== g); if (E().actif === g.id) E().actif = ''; M.garder(); }
 export const phrase = (g, auj = M.jour()) => { const n = Math.max(1, numero(g, auj)); return PHRASES[(n <= 90 ? n - 1 : (n - 91) % 79)]; };
-export const matiere = (g, auj = M.jour()) => Math.min(10, 1 + Math.floor(Math.max(0, numero(g, auj) - 1) / (g.duree - 1) * 9 + 1e-9));   // pierre au jour 1, or au dernier
+export const matiere = (g, auj = M.jour()) => { const n = numero(g, auj); return g.route ? Math.max(1, SAISONS.filter(x => n >= x).length) : Math.min(10, 1 + Math.floor(Math.max(0, n - 1) / (g.duree - 1) * 9 + 1e-9)); };   // pierre au jour 1, or au dernier jour, ou après 1 an sans fin
+const SAISONS = [1, 7, 21, 45, 75, 110, 150, 210, 280, 365];
 // ---------- séance du jour : jamais les mêmes muscles deux jours de suite ----------
 export const MUSCLES = { pompes: 'pousse', dips: 'pousse', tractions: 'tire', squats: 'jambes', abdos: 'ventre' };
 export function seanceDuJour(g, date = M.jour()) {
@@ -66,7 +72,7 @@ export function recompenser(auj = M.jour()) {
   for (const d of CLES) for (const n in M.D(d).gagnes) don(`n-${d}-${n}`);
   for (const g of E().grands) { const C = cases(g, auj); for (const c of C) if (g.plein[c.j] && c.j <= auj) don('j-' + c.j);
     for (let w = 0; w * 7 + 7 <= C.length; w++) { const L = C.slice(w * 7, w * 7 + 7); if (L.at(-1).j <= auj && L.every(c => g.plein[c.j] || c.ok) && L.filter(c => g.plein[c.j]).length >= 3) don(`s-${g.id}-${w}`); }
-    for (const n of ETAPES90) if (n <= g.duree && !g.etapes[n] && C[n - 1]?.j <= auj) { const L = C.slice(0, n); if (L.filter(c => c.ok).length >= n / 2 && L.some(c => g.plein[c.j])) { g.etapes[n] = auj; don(`e-${g.id}-${n}`); etapes.push([g, n]); } } }
+    for (const n of ETAPES90) if ((g.sansFin || n <= g.duree) && !g.etapes[n] && C[n - 1]?.j <= auj) { const L = C.slice(0, n); if (L.filter(c => c.ok).length >= n / 2 && L.some(c => g.plein[c.j])) { g.etapes[n] = auj; don(`e-${g.id}-${n}`); etapes.push([g, n]); } } }
   return { paquets, etapes };
 }
 export const gain = (rnd = Math.random) => { let x = rnd() * 100, r = 0; while (r < 5 && (x -= RARETES[r].chance) >= 0) r++; const L = CARTES.filter(c => c.r === r); return L[Math.min(L.length - 1, Math.floor(rnd() * L.length))]; };

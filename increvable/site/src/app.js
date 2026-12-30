@@ -7,7 +7,7 @@ import { sequence, echauffement, assembler, demo, posture, arrivees, enchainer }
 import { lancerSeance, calme } from './seance.js';
 import { athlete3D } from './scene.js';
 import { carte, film, peutFilmer } from './partage.js';
-import { app, $, $$, esc, ESSAI, CADRE, I, pl, dateFr, vib, logo, minus, vignette, enQuittant, info, montrer, poserMenu, boutonReglages, retour, boite, compteur, vivre, souffle, anneauSvg, coulNiv, enregistrer } from './ui.js';
+import { app, $, $$, esc, ESSAI, CADRE, I, pl, dateFr, vib, logo, minus, vignette, enQuittant, info, montrer, poserMenu, boutonReglages, retour, boite, compteur, vivre, souffle, anneauSvg, caseHtml, coulNiv, enregistrer } from './ui.js';
 import * as Q from './defi90.js';
 import { aujourdhui, defi, moi, depart } from './jour.js';
 import { cartes, surAccueil } from './cartes.js';
@@ -16,21 +16,35 @@ import * as Repas from './repas.js';
 import * as Prog from './programme.js';
 import * as Pas from './pas.js';
 import { toutEffacer } from './photos.js';
+import * as S from './sante.js'; import * as Forme from './forme.js'; import * as Course from './course.js'; import * as Montre from './montre.js'; import * as Questions from './questions.js'; import * as Fichiers from './fichiers.js'; import * as Phrase from './phrase.js'; import { offre } from './offre.js';
 import { bibliotheque, trophees, reglages, autres, semaine, ouvrirDefi } from './annexes.js';
 const E = () => M.etat, duree = sq => Math.round(sq.effort), options = () => ({ sansSaut: E().reglages.sansSaut, chaise: E().reglages.chaise });
 export let elastique = false; const secoursLogo = (d, n) => `<img class="sec" src="${logo(d, n)}" alt="">`;
 // ---------- premier jour : d'abord les questions, puis l'accueil. Aucun exercice ne se lance tout seul. ----------
 export function bienvenue() {
-  montrer('accueil', `<div class="page plein accueil"><div class="vie heros" id="z"></div><div class="devant"><h1 class="or">INCREVABLE</h1><p class="accroche">Tiens le tempo.<br>Deviens increvable.</p></div><div class="pile pousse"><p class="doux centre">D’abord, quelques questions rapides.</p><button class="btn" id="go">C’est parti</button></div></div>`);
-  vivre($('#z'), 10, souffle('pompes'), secoursLogo('pompes', 10), { douce: true }); $('#go').onclick = () => { Son.reveiller(); const suite = () => materiel(() => choisir()); E().profil || E().reglages.profilVu ? suite() : Repas.profil(0, {}, suite); };
+  montrer('accueil', `<div class="page plein accueil"><div class="vie heros" id="z"></div><div class="devant"><h1 class="or">INCREVABLE</h1><p class="accroche">Tiens le tempo.<br>Deviens increvable.</p></div><div class="pile pousse"><button class="btn" id="go">C’est parti</button></div></div>`);
+  vivre($('#z'), 10, souffle('pompes'), secoursLogo('pompes', 10), { douce: true }); $('#go').onclick = () => { Son.reveiller(); E().reglages.introVu ? choisir() : intro(); };
+}
+// trois images, puis les questions. « Passer » est toujours là
+const INTRO = [['Suis le rythme.', 'Les barres tombent sur la musique. Tu bouges avec elles.', z => vivre(z, 6, t => { const x = demo('pompes', 'B'); return { P: posture(x, x.de + t % (x.a - x.de)) }; }, secoursLogo('pompes', 6), { fps: 40 }), 6], ['Gagne 50 logos.', '5 disciplines, 10 niveaux chacune.', z => { z.innerHTML = `<div class="cinq">${[['pompes', 3], ['tractions', 4], ['squats', 5], ['abdos', 7], ['dips', 9], ['pompes', 10]].map(([d, n], i) => `<img src="${logo(d, n)}" width="720" height="720" alt="" style="--i:${i}">`).join('')}</div>`; }, 10], ['Tiens dans le temps.', 'Une case par jour, sans fin. 1 mois, 1 an, et après.', z => { z.innerHTML = `<div class="mur grand intro-m">${Array.from({ length: 35 }, (_, i) => `<i class="case" style="${caseHtml(i < 14 ? 'or' : i < 20 ? 'pleine' : i === 20 ? 'commencee' : 'avenir', i)}"></i>`).join('')}</div>`; }, 2]];
+export function intro(i = 0) {
+  const [t, d, f, n] = INTRO[i], fin = () => { E().reglages.introVu = true; M.garder(); choisir(); };
+  montrer('intro', `<div class="page plein accueil" style="--c:${NIVEAUX[n - 1].couleur}"><button class="btn lien passer" id="pas">Passer</button><div class="vie heros" id="z"></div><div class="devant"><h1>${t}</h1><p class="accroche">${d}</p></div><div class="pile pousse"><div class="points" role="img" aria-label="Image ${i + 1} sur 3">${INTRO.map((_, k) => `<i class="${k === i ? 'ok' : ''}"></i>`).join('')}</div><button class="btn" id="go">${i < 2 ? 'Suivant' : 'Je commence'}</button></div></div>`);
+  f($('#z')); $('#pas').onclick = fin; $('#go').onclick = () => i < 2 ? intro(i + 1) : fin();
 }
 export function materiel(suite) {
   const q = (t, L, f, d) => { montrer('materiel', `<div class="page plein"><h1>${t}</h1><p class="doux" style="margin-top:12px">Tu pourras changer dans les réglages.</p><div class="illu"><img src="disciplines/${d}.webp" width="480" height="480" alt=""></div><div class="pile pousse">${L.map(([a], i) => `<button class="btn second" data-i="${i}">${a}</button>`).join('')}</div></div>`); $$('[data-i]').forEach(b => b.onclick = () => { f(L[b.dataset.i][1]); }); };
   q('Tu as une barre de traction ?', [['Oui', true], ['Non', false]], v => { E().materiel.barre = v; q('Tu as des barres ou une chaise solide ?', [['Des barres parallèles', 1], ['Une chaise solide', 2], ['Non', 0]], w => { E().materiel.dips = !!w; E().reglages.chaise = w === 2; M.garder(); suite(); }, 'dips'); }, 'tractions');
 }
 export function choisir() {
-  montrer('choisir', `<div class="page"><h1>Par quoi tu commences ?</h1><p class="doux" style="margin:12px 0 20px">Tu pourras faire les autres quand tu veux.</p><div class="pile">${CLES.map(d => `<button class="grande" data-d="${d}" ${M.possible(d) ? '' : 'disabled'}><img src="disciplines/${d}.webp" width="480" height="480" alt=""><span><b class="titre">${DISCIPLINES[d].nom}</b><small>${M.possible(d) ? DISCIPLINES[d].slogan : 'Il te manque le matériel'}</small></span></button>`).join('')}</div></div>`);
-  $$('[data-d]').forEach(b => b.onclick = () => test(b.dataset.d));
+  montrer('choisir', `<div class="page"><h1>Par quoi tu commences ?</h1><p class="doux" style="margin:12px 0 20px">Tu pourras faire les autres quand tu veux.</p><div class="pile">${CLES.map(d => `<button class="grande" data-d="${d}"><img src="disciplines/${d}.webp" width="480" height="480" alt=""><span><b class="titre">${DISCIPLINES[d].nom}</b><small>${DISCIPLINES[d].slogan}</small></span></button>`).join('')}</div></div>`);
+  $$('[data-d]').forEach(b => b.onclick = () => { const d = b.dataset.d, k = DISCIPLINES[d].materiel; if (k && E().materiel[k] === null) return avecQuoi(d); if (!M.possible(d)) return info('Il te manque le matériel. Tu peux le changer dans les réglages.'); test(d); });
+}
+// le matériel : demandé seulement pour les tractions et les dips
+function avecQuoi(d) {
+  const tr = d === 'tractions', L = tr ? [['Oui, j’ai une barre', 1], ['Non', 0]] : [['Des barres parallèles', 1], ['Une chaise solide', 2], ['Non', 0]];
+  montrer('materiel', `<div class="page plein">${retour('Retour')}<h1>${tr ? 'Tu as une barre de traction ?' : 'Tu as des barres ou une chaise solide ?'}</h1><p class="doux" style="margin-top:12px">Tu pourras changer dans les réglages.</p><div class="illu"><img src="disciplines/${d}.webp" width="480" height="480" alt=""></div><div class="pile pousse">${L.map(([a], i) => `<button class="btn second" data-i="${i}">${a}</button>`).join('')}</div></div>`);
+  $('#r').onclick = () => choisir(); $$('[data-i]').forEach(b => b.onclick = () => { const v = L[b.dataset.i][1]; E().materiel[tr ? 'barre' : 'dips'] = !!v; if (!tr) E().reglages.chaise = v === 2; M.garder(); if (v) return test(d); choisir(); info('D’accord. Choisis une discipline sans matériel.'); });
 }
 export function test(d) {
   const D = DISCIPLINES[d], s = d === 'abdos', c = compteur({ pompes: 5, tractions: 0, squats: 8, abdos: 15, dips: 3 }[d], 300, s ? 'secondes' : minus(d));
@@ -62,7 +76,7 @@ export function seances() {
 // ---------- parcours : la montagne ----------
 const X0 = [.50, .30, .64, .34, .66, .36, .62, .40, .58, .5], HAUTEUR = 1780;
 export function parcours(d) {
-  if (!CLES.includes(d)) d = E().courante; const q = M.D(d), D = DISCIPLINES[d]; if (q.niveau) { E().courante = d; }
+  if (!CLES.includes(d)) d = E().courante; if (DISCIPLINES[d].materiel && E().materiel[DISCIPLINES[d].materiel] === null && !M.D(d).niveau) return avecQuoi(d); const q = M.D(d), D = DISCIPLINES[d]; if (q.niveau) { E().courante = d; }
   const y = n => HAUTEUR - 120 - (n - 1) * 164, x = n => X0[n - 1] * 100, L = NIVEAUX.map((N, i) => { const n = i + 1, g = q.gagnes[n], ferme = n > q.niveau, ici = n === q.niveau && !g; return `<li style="left:${x(n)}%;top:${y(n)}px;--c:${N.couleur}"><button class="pas ${ferme ? 'ferme' : ''} ${ici ? 'ici' : ''}" data-n="${n}"><span class="cadre"><img class="logo" src="${logo(d, n, !ici)}" width="${ici ? 118 : 90}" height="${ici ? 118 : 90}" alt="">${ferme ? I.cadenas : g ? I.coche : ''}</span><span class="roche"></span><span class="nom">${N.nom}</span><small>${g ? (q.avec[n] ? 'Gagné avec élastique' : 'Logo gagné') : ferme ? `Fermé, ${compter(d, n, D.niveaux[i].but)}` : n < q.niveau ? 'Épreuve à passer' : ETAPES[etapeAJouer(d, n)]}</small></button></li>`; }).reverse().join('');
   const seg = (a, b) => { let s = ''; for (let n = a; n < b; n++) { const x1 = x(n), x2 = x(n + 1), y1 = y(n) + 12, y2 = y(n + 1) + 12; s += `M${x1} ${y1}C${x1 + (x2 - x1) * .1} ${y1 - 90},${x2 - (x2 - x1) * .1} ${y2 + 90},${x2} ${y2}`; } return s; };
   montrer('parcours', `<div class="page monte"><div class="fixe"><div class="haut"><h1 class="titre">${D.nom}</h1><button class="retour" id="rs" style="margin:0;padding:0">Séances${I.plus}</button></div><div class="puces long" role="group" aria-label="Discipline">${CLES.map(k => `<button class="puce" data-d="${k}" aria-pressed="${k === d}">${DISCIPLINES[k].nom}</button>`).join('')}</div></div>
@@ -158,12 +172,12 @@ export async function partager(o, texte) {
   const f = new File([b], 'increvable.png', { type: 'image/png' }), u = url(b), d = boite(`<div class="pile"><img src="${u}" alt="Image à partager : ${esc(texte)}">${bloc(f, u)}${(o.film || !o.diplome && !o.image) && peutFilmer() ? '<button class="btn second" id="film">Faire une courte vidéo</button>' : ''}<button class="btn lien" data-non>Fermer</button></div>`); const env = f => { const x = d.querySelector('#env'); if (x) x.onclick = () => navigator.share({ files: [f], text: texte }).catch(() => {}); const y = d.querySelector('[data-tel]'); if (y) y.onclick = () => enregistrer(f.name, f); }; env(f); d.addEventListener('close', () => U.forEach(x => URL.revokeObjectURL(x)), { once: true });
   const v = d.querySelector('#film'); if (v) v.onclick = async () => { v.disabled = true; try { const m = await (o.film || (k => film(o, k)))(k => { v.textContent = `Vidéo : ${Math.round(k * 100)} %`; }), g = new File([m], /mp4/.test(m.type) ? 'increvable.mp4' : 'increvable.webm', { type: m.type }), w = url(m); if (!d.open) return; d.querySelector('.pile').innerHTML = `<video src="${w}" controls playsinline loop autoplay></video>${bloc(g, w)}<button class="btn lien" data-non>Fermer</button>`; d.querySelector('[data-non]').onclick = () => d.close(); env(g); } catch { v.textContent = 'La vidéo ne marche pas sur ce téléphone'; } };
 }
-export function remise() { const d = boite('<div class="pile"><h2>Tout effacer ?</h2><p>Tes niveaux, tes logos, ton programme, ton défi, tes cartes et tes photos seront perdus. Impossible de revenir en arrière.</p><button class="btn" data-non>Garder ma progression</button><button class="btn second" id="oui">Tout effacer</button></div>'); d.querySelector('#oui').onclick = () => { M.effacer(); toutEffacer(); d.close(); bienvenue(); }; }
+export function remise() { const d = boite('<div class="pile"><h2>Tout effacer ?</h2><p>Tes niveaux, tes logos, ton programme, ton défi, tes cartes, tes nuits, tes courses et tes photos seront perdus. Impossible de revenir en arrière.</p><button class="btn" data-non>Garder ma progression</button><button class="btn second" id="oui">Tout effacer</button></div>'); d.querySelector('#oui').onclick = () => { M.effacer(); toutEffacer(); d.close(); bienvenue(); }; }
 // ---------- démarrage ----------
-surAccueil(() => accueil()); poserMenu({ jour: () => accueil(), defi: () => defi(), seance: () => seances(), cartes: () => cartes(), moi: () => moi(), nutri: () => Repas.nutrition(), reglages });
+surAccueil(() => accueil()); poserMenu({ jour: () => accueil(), defi: () => defi(), seance: () => seances(), cartes: () => cartes(), moi: () => moi(), nutri: () => Repas.ouvrirNutri(), reglages });
 const lien = !CADRE && P.decoder(decodeURIComponent(location.hash)); if (lien) { history.replaceState(null, '', location.pathname + location.search); ouvrirDefi(lien); }
-else if (M.commence() && E().ancien) { delete E().ancien; M.garder(); materiel(() => { accueil(); info('Tes logos de pompes sont tous là. Et il y a 4 nouvelles disciplines.'); }); } else if (M.commence() && !E().profil && !E().reglages.profilVu) Repas.profil(0, {}, () => accueil()); else if (M.commence() && Pas.jamaisDemande()) Pas.demander(() => accueil()); else accueil();
-if (ESSAI) window.__essai = { Pas, Prog, Repas, CARTES, NIVEAUX, DISCIPLINES, CLES, athlete3D, posture, arrivees, enchainer, DOUX, sequence, echauffement, assembler, demo, M, P, Son, accueil, niveau, parcours, gagne, finDiscipline, finTotale, programme, seances, duJour, defi, moi, depart, cartes, Q, bibliotheque, trophees, reglages, semaine, autres, resultat, jouer, test, chauffer };
+else if (M.commence() && E().ancien) { delete E().ancien; M.garder(); materiel(() => { accueil(); info('Tes logos de pompes sont tous là. Et il y a 4 nouvelles disciplines.'); }); } else accueil();
+if (ESSAI) window.__essai = { Pas, Prog, Repas, S, Forme, Course, Montre, Questions, offre, Fichiers, Phrase, intro, choisir, CARTES, NIVEAUX, DISCIPLINES, CLES, athlete3D, posture, arrivees, enchainer, DOUX, sequence, echauffement, assembler, demo, M, P, Son, accueil, niveau, parcours, gagne, finDiscipline, finTotale, programme, seances, duJour, defi, moi, depart, cartes, Q, bibliotheque, trophees, reglages, semaine, autres, resultat, jouer, test, chauffer };
 if (!CADRE && 'serviceWorker' in navigator && !ESSAI) addEventListener('load', () => navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => {   // nouvelle version ? on regarde à l'ouverture et au retour dans l'appli ; elle sert à l'ouverture suivante, jamais en pleine séance
   let vu = 0; const voir = () => { if (document.hidden || Date.now() - vu < 6e5) return; vu = Date.now(); r.update().catch(() => {}); }; voir(); document.addEventListener('visibilitychange', voir); }).catch(() => {}));
 setTimeout(() => athlete3D().catch(() => {}), 1200);   // prépare l'athlète en avance

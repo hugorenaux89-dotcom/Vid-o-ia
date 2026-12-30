@@ -4,7 +4,7 @@ sys.path.insert(0,os.path.join(ICI,'../../../logos-niveaux/source')); from compo
 MOI=os.path.dirname(os.path.abspath(__file__)); A2=ARG; DEST=os.path.join(MOI,'../../public/logos'); DS=['pompes','tractions','squats','abdos','dips']
 def faire2(a):
     d,n=a
-    if d=='pompes':
+    if d=='pompes' and not os.path.exists(f'{A2}/pompes-{n}.png'):
         im=Image.open(f'{DEST}/{n}.webp').convert('RGB') if os.path.exists(f'{DEST}/{n}.webp') else Image.open(f'{DEST}/pompes-{n}.webp').convert('RGB')
     else:
         f=n/10; c=np.array(AN[n-1],float); L=anneau(n)

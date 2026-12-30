@@ -3,7 +3,7 @@ import sys,os,numpy as np
 from PIL import Image,ImageFilter,ImageDraw,ImageFont,ImageChops
 A=sys.argv[1]; ICI=os.path.dirname(os.path.abspath(__file__)); OUT=os.path.join(ICI,'..'); SITE=os.path.join(ICI,'../../site/public/logos'); S=1536
 NOMS=['Débutant','Motivé','Régulier','Solide','Costaud','Athlète','Guerrier','Machine','Titan','Increvable']
-AN=[(150,146,140),(255,112,40),(200,170,150),(150,200,255),(255,120,70),(255,170,70),(255,40,30),(255,140,30),(255,60,10),(255,176,60)]
+AN=[(150,146,140),(255,112,40),(255,160,126),(150,200,255),(255,120,70),(255,170,70),(255,40,30),(255,140,30),(255,60,10),(255,176,60)]
 y,x=np.mgrid[0:S,0:S]/S; CX,CY,RA=.5,.475,.335
 def g(cx,cy,rx,ry,p): return (np.clip(1-np.sqrt(((x-cx)/rx)**2+((y-cy)/ry)**2),0,1)**p)[...,None]
 def anneau(n):

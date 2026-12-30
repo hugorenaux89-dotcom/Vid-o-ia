@@ -10,7 +10,7 @@ const NG = 15;
 export const MATIERES = [
   { ombre: [.30, .28, .26], metal: [.46, .44, .41], eclat: [.6, .58, .55], poli: .12, grain: 1, muscle: [1.5, .78, .22] },
   { ombre: [.32, .15, .09], metal: [.66, .35, .21], eclat: [.8, .5, .34], poli: .2, grain: .55, braise: .5, muscle: [1.8, .62, .08] },
-  { ombre: [.10, .105, .12], metal: [.33, .35, .39], eclat: [.68, .7, .75], poli: .72, grain: .22, muscle: [1.7, .7, .12] },
+  { ombre: [.27, .115, .085], metal: [.80, .46, .36], eclat: [1, .84, .74], poli: .9, grain: .08, muscle: [1.95, .85, .22] },   // cuivre rosé, brillant
   { ombre: [.12, .16, .22], metal: [.46, .56, .68], eclat: [.9, .96, 1], poli: .85, grain: .1, muscle: [.45, 1.0, 1.75] },
   { ombre: [.34, .10, .045], metal: [.92, .38, .20], eclat: [1, .78, .6], poli: .95, grain: .05, muscle: [2.0, 1.05, .30] },
   { ombre: [.17, .085, .03], metal: [.58, .32, .12], eclat: [1, .78, .48], poli: 1, grain: 0, muscle: [2.0, 1.15, .28] },

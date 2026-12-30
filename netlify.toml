@@ -14,7 +14,8 @@
   for = "/*"
   [headers.values]
     X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "no-referrer"
+    # OpenStreetMap (la carte des courses) demande de voir l'adresse du site : seulement le nom, jamais la page.
+    Referrer-Policy = "strict-origin"
     X-Frame-Options = "DENY"
 
 [[headers]]
