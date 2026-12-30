@@ -2,17 +2,17 @@
 import { NIVEAUX, DISCIPLINES } from './niveaux.js';
 import { athlete3D } from './scene.js';
 import * as Son from './son.js';
-import { THEMES } from './themes.js';
+import { THEMES, photoDe } from './themes.js';
 export const img = u => new Promise((ok, non) => { const i = new Image(); i.onload = () => ok(i); i.onerror = non; i.src = u; });
-let monts = null; const MONTS = ['monts', 'monts-jour', 'sapins'];
-export const lettres = () => Promise.all([...MONTS.map(n => img(`ciel/${n}.webp`)), document.fonts.load('800 90px Inter'), document.fonts.load('800 50px Inter'), document.fonts.load('600 40px Inter')]).then(L => { monts = L.slice(0, 3); }).catch(() => {});
+let photo = null; const theme = () => document.documentElement.dataset.t || 'aube';
+export const lettres = () => Promise.all([img(`ciel/${photoDe(theme())}.webp`), document.fonts.load('800 90px Inter'), document.fonts.load('800 50px Inter'), document.fonts.load('600 40px Inter')]).then(L => { photo = L[0]; }).catch(() => {});
 export function pinceau(x) { x.textAlign = 'center'; return (s, y, f, col, m = 900) => { x.font = f; const w = x.measureText(s).width; x.save(); x.translate(540, y); if (w > m) x.scale(m / w, m / w); if (col === 'or') { const q = x.createLinearGradient(0, -90, 0, 8); q.addColorStop(0, '#ffe9ab'); q.addColorStop(.5, '#ffd884'); q.addColorStop(1, '#ffc75c'); col = q; } x.fillStyle = col; x.fillText(s, 0, 0); x.restore(); }; }
-// le même ciel que dans l'appli, avec le volcan ; dessiné une fois puis gardé, car la vidéo le redemande à chaque image
-let garde = {}; const teint = (I, c, w, h) => { const k = document.createElement('canvas'); k.width = w; k.height = h; const x = k.getContext('2d'); x.drawImage(I, 0, 0, w, h); x.globalCompositeOperation = 'source-in'; x.fillStyle = c; x.fillRect(0, 0, w, h); return k; };
+// la même photo que dans l'appli, teintée pareil ; dessinée une fois puis gardée, car la vidéo la redemande à chaque image
+let garde = {};
 export function fond(x, c, y = 760) {
-  const t = document.documentElement.dataset.t || 'aube', cle = [t, c, y, !!monts].join(); if (garde.cle !== cle) { const [a, b, d, f] = THEMES[t] || THEMES.aube, k = document.createElement('canvas'); k.width = 1080; k.height = 1920; const z = k.getContext('2d'), H = (y + 420) / 1920, g = z.createLinearGradient(0, 0, 0, 1920); g.addColorStop(0, a); g.addColorStop(H * .72, b); g.addColorStop(H, d); g.addColorStop(1, d); z.fillStyle = g; z.fillRect(0, 0, 1080, 1920);
-    if (monts) { const s = y + 60; z.drawImage(teint(monts[0], a, 2100, 570), -510, s + 130); z.globalAlpha = .8; z.drawImage(teint(monts[1], d, 2100, 570), -510, s + 130); z.globalAlpha = 1; z.drawImage(teint(monts[2], f, 1700, 231), -310, s + 480); }
-    const q = z.createLinearGradient(0, y + 420, 0, y + 700); q.addColorStop(0, f + '00'); q.addColorStop(.7, f + 'f2'); q.addColorStop(1, f); z.fillStyle = q; z.fillRect(0, y + 420, 1080, 1920); garde = { cle, k }; }
+  const t = theme(), cle = [t, y, photo?.src].join(); if (garde.cle !== cle) { const [a, b, , f] = THEMES[t] || THEMES.aube, k = document.createElement('canvas'), H = y + 620; k.width = 1080; k.height = 1920; const z = k.getContext('2d'); z.fillStyle = f; z.fillRect(0, 0, 1080, 1920);
+    if (photo) { const e = Math.max(1080 / photo.width, H / photo.height), w = photo.width * e, h = photo.height * e; z.save(); z.beginPath(); z.rect(0, 0, 1080, H); z.clip(); z.drawImage(photo, (1080 - w) * .45, (H - h) / 2, w, h); if (['salle', 'halteres'].includes(photoDe(t))) { z.globalCompositeOperation = 'overlay'; z.fillStyle = b; z.fillRect(0, 0, 1080, H); } z.restore(); }
+    const g = z.createLinearGradient(0, 0, 0, H); g.addColorStop(0, a + 'e0'); g.addColorStop(.4, a + 'a0'); g.addColorStop(.6, f + 'a0'); g.addColorStop(.95, f); g.addColorStop(1, f); z.fillStyle = g; z.fillRect(0, 0, 1080, H + 2); garde = { cle, k }; }
   x.drawImage(garde.k, 0, 0); }
 export const rond = (x, i, a, b, s, r = .2) => { x.save(); x.beginPath(); x.roundRect(a, b, s, s, s * r); x.clip(); x.drawImage(i, a, b, s, s); x.restore(); };
 // o : { d, n, but, unite, diplome: { titre, prenom, lignes: [[valeur, mot]], debut, fin, logos: [[url, gagné]] } }

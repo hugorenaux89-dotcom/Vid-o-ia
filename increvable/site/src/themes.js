@@ -20,10 +20,12 @@ export const themeDe = ecran => DE[ecran] || heureCiel();
 // la couleur des petites cartes : celle de la partie qu'elles ouvrent
 const CARTES = { pq: 'cartes', nut: 'nutri', cou: 'course', som: 'sommeil', cyc: 'cycle', for: 'forme', mus: 'forme', sou: 'forme', mon: 'forme', que: 'forme', dep: 'defi', d90: 'defi', ph: 'defi', ra: 'defi', tr: 'cartes', rg: 'cartes', off: 'cartes' };
 export const themeCarte = id => CARTES[id] || 'seance';
-export const PAYS = '<div class="pays" aria-hidden="true"><i class="astre"></i><i class="loin"></i><i class="brume"></i></div>', DEVANT = '<div class="devant-p" aria-hidden="true"><i class="volcan"></i><i class="pres"></i><i class="eau-p"></i></div>';
+export const PAYS = '<div class="pays" aria-hidden="true"><i class="photo"></i></div>';
+// la photo de chaque partie (mêmes choix dans style.css) ; Unsplash, licence gratuite
+export const photoDe = t => ({ seance: 'halteres', nutri: 'legumes', sommeil: 'etoiles', course: 'route' })[t] || 'salle';
 export function poserTheme(ecran, app) {
   const t = themeDe(ecran), H = document.documentElement; H.dataset.t = t; document.querySelector('meta[name=theme-color]')?.setAttribute('content', THEMES[t][0]);
-  if (ecran === 'seance') { app.querySelector('.seance')?.insertAdjacentHTML('afterbegin', PAYS + DEVANT); return; }
-  const h = app.querySelector('.scene0,.ciel,.sommet'); if (h) { h.insertAdjacentHTML('afterbegin', PAYS); (h.querySelector('.derriere,.geant') || h.firstElementChild).insertAdjacentHTML('afterend', DEVANT); h.classList.add('avec-p'); return; }
-  const p = app.querySelector('.page'); if (p) { p.insertAdjacentHTML('afterbegin', PAYS + DEVANT); p.classList.add(p.querySelector('.heros,.res .fond,.anneau') || p.classList.contains('res') ? 'grand-p' : 'simple-p'); }
+  if (ecran === 'seance') { app.querySelector('.seance')?.insertAdjacentHTML('afterbegin', PAYS); return; }
+  const h = app.querySelector('.scene0,.ciel,.sommet'); if (h) { h.insertAdjacentHTML('afterbegin', PAYS); h.classList.add('avec-p'); return; }
+  const p = app.querySelector('.page'); if (p) { p.insertAdjacentHTML('afterbegin', PAYS); p.classList.add(p.querySelector('.heros,.res .fond,.anneau') || p.classList.contains('res') ? 'grand-p' : 'simple-p'); }
 }
