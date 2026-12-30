@@ -2,7 +2,7 @@
 import { NIVEAUX, DISCIPLINES } from './niveaux.js';
 import * as M from './memoire.js';
 import * as Son from './son.js';
-import { athlete3D } from './scene.js'; import { im, quiEst, garderImages } from './qui.js';
+import { athlete3D } from './athlete.js'; import { im, quiEst, garderImages } from './qui.js';
 import { calme } from './seance.js';
 import { poserTheme, themeCarte } from './themes.js';
 import { poserAide } from './aide.js';

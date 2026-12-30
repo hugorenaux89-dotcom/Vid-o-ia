@@ -5,7 +5,7 @@ import * as Son from './son.js';
 import { pouls, brancherPouls } from './montre.js';
 import { embraser } from './flamme.js';
 import { posture, adoucir, arrivees, CLAC } from './sequence.js';
-import { athlete3D, creerPiste, creerLigne, creerEtapes } from './scene.js';
+import { athlete3D } from './athlete.js'; import { creerPiste, creerLigne, creerEtapes } from './pistes.js';
 const ESSAI = new URLSearchParams(location.search).has('essai');
 export const calme = () => !M.etat.reglages.effets || matchMedia('(prefers-reduced-motion:reduce)').matches;
 const vib = p => { if (M.etat.reglages.vibration) try { navigator.vibrate?.(p); } catch {} };

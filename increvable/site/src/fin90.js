@@ -5,7 +5,7 @@ import * as M from './memoire.js';
 import * as Q from './defi90.js';
 import * as Photo from './photos.js';
 import * as Son from './son.js';
-import { athlete3D } from './scene.js'; import { im } from './qui.js';
+import { athlete3D } from './athlete.js'; import { im } from './qui.js';
 import { calme } from './seance.js';
 import { dessinFlamme } from './flamme.js';
 import { $, $$, esc, pl, dateFr, vib, enQuittant, montrer, boite, vivre, bruit, logo } from './ui.js';

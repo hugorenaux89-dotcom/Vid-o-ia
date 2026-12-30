@@ -1,6 +1,6 @@
 // Images à partager (1080 x 1920) et courte vidéo, dessinées dans le téléphone.
 import { NIVEAUX, DISCIPLINES } from './niveaux.js';
-import { athlete3D } from './scene.js'; import { im } from './qui.js';
+import { athlete3D } from './athlete.js'; import { im } from './qui.js';
 import * as Son from './son.js';
 import { THEMES, photoDe, ENCRE, DOUX } from './themes.js';
 export const img = u => new Promise((ok, non) => { const i = new Image(); i.onload = () => ok(i); i.onerror = non; i.src = u; });
