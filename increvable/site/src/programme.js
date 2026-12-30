@@ -11,7 +11,7 @@ import { athlete3D } from './scene.js';
 import { filmer, pinceau, fond, rond, img, lettres } from './partage.js';
 import { profil, objectif, peser } from './repas.js';
 import { cartesAccueil, brancherCartes } from './accueil.js';
-import { app, $, $$, I, petite, pl, dateFr, vib, info, montrer, boutonReglages, retour, boite, vivre } from './ui.js';
+import { app, $, $$, I, IR, petite, pl, dateFr, vib, info, montrer, boutonReglages, retour, boite, vivre } from './ui.js';
 import { accueil as chezMoi, ctxSeance, partager, seances } from './app.js';
 import { depart as departDefi } from './jour.js';
 
@@ -100,7 +100,7 @@ const ligneMarche = P => { if (!marcheUtile(P) || Pas.objectif()) return ''; con
 const petiteMarche = P => { if (!P || !marcheUtile(P) || Pas.objectif()) return ''; const ok = P.marche.includes(M.jour()); return petite('mar', ok ? I.coche : 'pied', 'Marcher 20 min', ok ? 'Fait aujourd’hui' : 'Touche quand c’est fait', null, ok ? 'ok' : '', `aria-pressed="${ok}"`); };
 export const cartesProg = () => { const P = actuel(), f = E().prog; return petite('pro', 'chemin', 'Mon programme', P ? `${E().progs.length ? `Bloc ${E().progs.length + 1}, semaine` : 'Semaine'} ${P.sem} sur 8, séance ${P.num}` : f?.fini ? 'Bloc suivant : plus dur' : 'Par blocs de 8 semaines', P ? (P.sem - 1) / 8 : null) + petiteMarche(P); };
 export const bloc = () => { const P = actuel(); return `<section class="rangs">${rang()}${P ? ligneMarche(P) : ''}${Pas.rang()}</section>`; };
-export const rang = (cl = null) => { const P = actuel(), f = E().prog; return `<button class="rang ${cl ?? (P ? '' : 'vif')}" id="pro"><span><b>Mon programme</b><small>${P ? `Semaine ${P.sem} sur 8, séance ${P.num} sur ${P.rep.jours.length}` : f?.fini ? '8 semaines finies. Voir mon bilan' : '8 semaines faites pour toi, même en partant de zéro'}</small></span>${I.plus}</button>`; };
+export const rang = (cl = null) => { const P = actuel(), f = E().prog; return `<button class="rang ${cl ?? (P ? '' : 'vif')}" id="pro"><span class="ic-c">${IR.chemin}</span><span><b>Mon programme</b><small>${P ? `Semaine ${P.sem} sur 8, séance ${P.num} sur ${P.rep.jours.length}` : f?.fini ? '8 semaines finies. Voir mon bilan' : '8 semaines faites pour toi, même en partant de zéro'}</small></span>${I.plus}</button>`; };
 export const lienRang = () => { if ($('#pro')) $('#pro').onclick = () => ouvrir(); };
 export function brancher(refaire) { lienRang(); Pas.brancher(refaire); if ($('#mar')) $('#mar').onclick = () => { const P = actuel(), j = M.jour(), ok = P.marche.includes(j), y = scrollY; P.marche = ok ? P.marche.filter(x => x !== j) : [...P.marche, j]; M.garder(); vib(25); refaire(); scrollTo(0, y); $('#mar')?.focus({ preventScroll: true }); }; }
 export const ouvrir = () => actuel() ? monProgramme() : E().prog?.fini ? bilan() : commencer();

@@ -9,7 +9,7 @@ export const themeDe = ecran => DE[ecran] || heureCiel();
 // la couleur des petites cartes : celle de la partie qu'elles ouvrent
 const CARTES = { pq: 'cartes', nut: 'nutri', cou: 'course', som: 'sommeil', cyc: 'cycle', for: 'forme', mus: 'forme', sou: 'forme', mon: 'forme', que: 'forme', dep: 'defi', d90: 'defi', ph: 'defi', ra: 'defi', tr: 'cartes', rg: 'cartes', off: 'cartes' };
 export const themeCarte = id => CARTES[id] || 'seance';
-export const PAYS = '<div class="pays" aria-hidden="true"><i class="astre"></i><i class="loin"></i></div>', DEVANT = '<div class="devant-p" aria-hidden="true"><i class="volcan"></i><i class="pres"></i></div>';
+export const PAYS = '<div class="pays" aria-hidden="true"><i class="astre"></i><i class="loin"></i><i class="brume"></i></div>', DEVANT = '<div class="devant-p" aria-hidden="true"><i class="volcan"></i><i class="pres"></i></div>';
 export function poserTheme(ecran, app) {
   const t = themeDe(ecran), H = document.documentElement; H.dataset.t = t; document.querySelector('meta[name=theme-color]')?.setAttribute('content', THEMES[t][0]);
   if (ecran === 'seance') { app.querySelector('.seance')?.insertAdjacentHTML('afterbegin', PAYS + DEVANT); return; }

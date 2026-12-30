@@ -32,7 +32,7 @@ void main(){
 const FS = `
 precision highp float;
 varying vec3 vN, vP, vR; varying vec4 vD; varying float vF;
-uniform float vivid, avant, fondu, poli, grain, braise, expo, temps, sol; uniform vec3 muscle, ombre, metal, eclat, bord, lignes, fissure, lum,ciel;
+uniform float teinte, vivid, avant, fondu, poli, grain, braise, expo, temps, sol; uniform vec3 muscle, ombre, metal, eclat, bord, lignes, fissure, lum,ciel;
 float hash(vec3 p){ return fract(sin(dot(p,vec3(127.1,311.7,74.7)))*43758.5453); }
 vec3 h3(vec3 p){ return vec3(hash(p),hash(p+17.3),hash(p+41.7)); }
 float noise(vec3 p){ vec3 i=floor(p), f=fract(p); f=f*f*(3.-2.*f);
@@ -81,6 +81,9 @@ void main(){
   col=mix(col,rc,clamp(e*1.0,0.,.90)*mix(1.,.45,sh));
   // lumière du ciel de la page : un bord clair, et un peu de couleur dans les ombres
   col+=ciel*(rim*1.15*(.55+.45*max(N.y,0.))+.10*ao*(.5+.5*N.y))+me*.07*ao;
+  // deux lumières de bord : l'or du soleil à droite, le violet du ciel à gauche
+  float cd=smoothstep(.05,.75,D.x),cg=smoothstep(.05,.75,-D.x),ri=pow(1.-nvs,2.1)*mix(.55,1.,ao)*(1.-.35*sh);
+  col+=(vec3(1.,.74,.34)*cd*1.05+vec3(.60,.36,1.)*cg*.95)*ri*teinte;
   col*=expo*avc*mix(.62,1.,smoothstep(sol-.1,sol+1.6,vP.y));
   col=col*(1.+col*.10)/(1.+col*.42);
   gl_FragColor=vec4(pow(clamp(col,0.,1.),vec3(1./1.42)),1.)*av;
@@ -91,7 +94,7 @@ export async function chargerAthlete(base = 'modele/') {
   const [meta, buf] = await Promise.all([lire('athlete.json'), lire('athlete-texte.json').then(j => Uint8Array.from(atob(j.b64), c => c.charCodeAt(0)).buffer)]);
   const nb = meta.os.length, id = {}; meta.os.forEach((o, i) => { id[o.nom] = i; o.t = V(...o.tete); o.q = V(...o.queue); });
   const mats = meta.os.map(() => new Matrix4()), v = x => ({ value: x }), z3 = () => v(V(0, 0, 0));
-  const u = { os: v(mats), echelle: v(meta.echelle), phase: v(meta.phase), force: v(new Float32Array(NG)), vivid: v(1), avant: v(2.2), fondu: v(0), expo: v(1), temps: v(0), sol: v(0), poli: v(1), grain: v(0), braise: v(0), muscle: z3(), ombre: z3(), metal: z3(), eclat: z3(), bord: z3(), lignes: z3(), fissure: z3(), lum: v(V(1, .7, .35)), ciel: v(V(1, .7, .6)) };
+  const u = { os: v(mats), echelle: v(meta.echelle), phase: v(meta.phase), force: v(new Float32Array(NG)), teinte: v(1), vivid: v(1), avant: v(2.2), fondu: v(0), expo: v(1), temps: v(0), sol: v(0), poli: v(1), grain: v(0), braise: v(0), muscle: z3(), ombre: z3(), metal: z3(), eclat: z3(), bord: z3(), lignes: z3(), fissure: z3(), lum: v(V(1, .7, .35)), ciel: v(V(1, .7, .6)) };
   const mat = new ShaderMaterial({ vertexShader: VS.replace('NB', nb), fragmentShader: FS, uniforms: u, premultipliedAlpha: true, transparent: true, side: DoubleSide, blending: CustomBlending, blendSrc: OneFactor, blendDst: OneMinusSrcAlphaFactor });
   const groupe = new Group();
   for (const p of meta.parts) {

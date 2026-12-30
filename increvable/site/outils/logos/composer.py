@@ -2,23 +2,30 @@
 import sys,os; ICI=os.path.dirname(os.path.abspath(__file__)); sys.argv,ARG=[sys.argv[0],'x'],sys.argv[1]
 sys.path.insert(0,os.path.join(ICI,'../../../logos-niveaux/source')); from composer import *
 MOI=os.path.dirname(os.path.abspath(__file__)); A2=ARG; DEST=os.path.join(MOI,'../../public/logos'); DS=['pompes','tractions','squats','abdos','dips']
+def ciel(n):   # violet clair au centre, teinté par la couleur du niveau, plus profond sur les bords
+    c=np.array(AN[n-1],float); f=n/10; v=1-y[...,None]; B=np.array([104,58,214.])*v+np.array([58,26,140.])*(1-v)
+    h=g(CX,CY,.62,.62,1.25); B=B*(1-h*.62)+(np.array([172,126,255.])*(.72-.27*f)+c*(.28+.27*f))*h*.62+B*h*.22
+    B+=g(.5,.86,.62,.13,1.3)*np.array([190,150,255.])*.30; B*=(1-.16*np.clip((np.hypot(x-.5,y-.5)-.42)/.3,0,1))[...,None]
+    if n==10:   # rayons d'or
+        a=np.arctan2(y-CY,x-CX); B+=(np.clip(np.sin(a*12),0,1)**3*np.clip(np.hypot(x-CX,y-CY)*1.7-.25,0,.6))[...,None]*np.array([150,110,40.])
+    return B
 def faire2(a):
-    d,n=a
-    if d=='pompes' and not os.path.exists(f'{A2}/pompes-{n}.png'):
-        im=Image.open(f'{DEST}/{n}.webp').convert('RGB') if os.path.exists(f'{DEST}/{n}.webp') else Image.open(f'{DEST}/pompes-{n}.webp').convert('RGB')
+    d,n=a; f=n/10; c=np.array(AN[n-1],float); et=etincelles(n); T3=f'{A2}/{d}-{n}.png'; B=ciel(n)+np.random.default_rng(1).normal(0,1.,(S,S,1)); im=Image.fromarray(np.clip(B,0,255).astype('uint8')).convert('RGBA')
+    if d=='pompes' and not os.path.exists(T3): P=Image.open(os.path.join(MOI,f'../../../logos-niveaux/{n:02d}-{slug(n)}-transparent.png')).convert('RGBA').resize((S,S),Image.LANCZOS); al=P.split()[3]; seul=False
     else:
-        f=n/10; c=np.array(AN[n-1],float); L=anneau(n)
-        B=np.zeros((S,S,3))+[7,7,8]; B+=g(.5,.45,.72,.62,1.7)*c*(.10+.40*f)+g(.5,.83,.62,.10,1.4)*c*(.08+.35*f); B+=L; B*=(1-.75*np.clip((y-.82)/.18,0,1))[...,None]; B+=np.random.default_rng(1).normal(0,1.,(S,S,1))
-        P=Image.open(f'{A2}/{d}-{n}.png').convert('RGBA').resize((S,S),Image.LANCZOS); al=np.asarray(P.split()[3],float)
+        P=Image.open(T3).convert('RGBA').resize((S,S),Image.LANCZOS); al=np.asarray(P.split()[3],float); seul=True
+        if d=='pompes': P=P.transform((S,S),Image.AFFINE,(1,0,0,0,1,0))
         if d=='tractions': al=al*np.clip((.95-y)/.20,0,1)*np.clip(1-(np.abs(x-.5)-.42)/.08,0,1)
         if d=='dips': al=al*np.clip((.97-y)/.12,0,1)*np.clip(1-(np.abs(x-.5)-.42)/.08,0,1)
         al=Image.fromarray(al.astype('uint8')); P.putalpha(al)
-        noir=Image.composite(P.convert('RGB'),Image.new('RGB',(S,S)),al); hi=noir.point(lambda v:max(0,int((v-185)*3))).filter(ImageFilter.GaussianBlur(20)).point(lambda v:int(v*.4)); et=etincelles(n)
-        im=Image.fromarray(np.clip(B,0,255).astype('uint8')).convert('RGBA'); om=Image.new('RGBA',(S,S)); om.putalpha(al.filter(ImageFilter.GaussianBlur(28)).point(lambda v:int(v*.55))); im.alpha_composite(om); im.alpha_composite(P)
-        im=ImageChops.add(ImageChops.add(im.convert('RGB'),hi),et)
-    im.resize((720,720),Image.LANCZOS).save(f'{DEST}/{d}-{n}.webp',quality=82,method=6); p=im.resize((192,192),Image.LANCZOS)
-    if n<=5: k=[1.75,1.5,1.7,1.35,1.3][n-1]; p=p.point(lambda v:int(255*(v/255)**(1/k)) if v>14 else v)
-    p.save(f'{DEST}/{d}-{n}-p.webp',quality=82,method=6); return d,n,im.resize((300,300),Image.LANCZOS),p.resize((48,48),Image.LANCZOS)
+    d0=np.abs(np.hypot(x-CX,y-CY)-RA); pi=Image.new('RGBA',(S,S),(255,255,255,0)); pi.putalpha(Image.fromarray((np.exp(-(d0/.0062)**4)*62).astype('uint8'))); im.alpha_composite(pi)   # piste de l'anneau, en verre
+    lum=np.clip(anneau(n)+np.asarray(et,float),0,255); q=lum.max(-1); rgb=np.where(q[...,None]>0,lum/np.maximum(q,1)[...,None]*255,0); im.alpha_composite(Image.fromarray(np.dstack([rgb,q]).astype('uint8'),'RGBA'))
+    if seul:
+        om=Image.new('RGBA',(S,S),(34,10,92,0)); om.putalpha(al.filter(ImageFilter.GaussianBlur(24)).point(lambda v:int(v*.5))); im.alpha_composite(om)
+        noir=Image.composite(P.convert('RGB'),Image.new('RGB',(S,S)),al); e=np.asarray(P.convert('RGB'),float)/255; k=[.80,.86,.94,.92,.94,.92,.95,.98,1.0,.97][n-1]; P=Image.merge('RGBA',(*Image.fromarray((255*e**k).astype('uint8')).split(),al))   # un peu plus clair : le fond n'est plus noir
+    else: noir=None; r_,v_,b_,a_=P.split(); e=np.asarray(P.convert('RGB'),float)/255; k=[.62,.70,.86,.84,.88,.84,.9,.74,.8,.95][n-1]; P=Image.merge('RGBA',(*Image.fromarray((255*e**k).astype('uint8')).split(),a_))
+    im.alpha_composite(P); im=im.convert('RGB')
+    im.resize((720,720),Image.LANCZOS).save(f'{DEST}/{d}-{n}.webp',quality=84,method=6); p=im.resize((192,192),Image.LANCZOS); p.save(f'{DEST}/{d}-{n}-p.webp',quality=84,method=6); return d,n,im.resize((300,300),Image.LANCZOS),p.resize((48,48),Image.LANCZOS)
 if __name__=='__main__':
     from multiprocessing import Pool
     with Pool(4) as p: R_=p.map(faire2,[(d,n) for d in DS for n in range(1,11)])

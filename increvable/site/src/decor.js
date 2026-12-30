@@ -17,7 +17,7 @@ export function creerDecor() {
   if(genre>1.5){float d=length(p)-6.4;a=mix(a,.10+l*.42*g,smoothstep(.05,-.05,d));a+=smoothstep(.10,.0,abs(d))*.75;a+=smoothstep(.05,.0,abs(d+.5))*.25;}
   float o=0.;for(int i=0;i<5;i++){float d=length(p-appuis[i].xz);o=max(o,exp(-d*d/(.7+appuis[i].y*1.1))*exp(-appuis[i].y*.16));}
   float w=0.;if(onde<1.){float R=1.5+onde*11.;w=smoothstep(1.3,0.,abs(r-R))*pow(1.-onde,1.8);}
-  float L=a*nuit*.55+w*force,S=max(o,0.)*.62;vec3 col=pow(clamp(mix(k,vec3(1.),.35),0.,1.),vec3(.8))*L/(L+S*2.5+.001);gl_FragColor=vec4(col,clamp(max(S,L),0.,1.)*smoothstep(15.,5.,r));}` });
+  float L=a*nuit*.55+w*force,S=clamp(max(o,0.)*.62+exp(-r*r/22.)*.26*step(genre,.5),0.,.8);vec3 col=vec3(.10,.03,.26)*S+pow(clamp(mix(k,vec3(1.),.35),0.,1.),vec3(.8))*L/(L+S*2.5+.001);gl_FragColor=vec4(col,clamp(max(S,L),0.,1.)*smoothstep(15.,5.,r));}` });
   const S = new Mesh(new PlaneGeometry(40, 40), sol); S.rotation.x = -Math.PI / 2; S.renderOrder = -3; G.add(S);
   // --- métal du matériel ---
   const metal = new ShaderMaterial({ uniforms: { c: coul, mat: u(0) }, vertexShader: VS, fragmentShader: `precision highp float;varying vec3 vP,vN;uniform vec3 c;uniform float mat;void main(){vec3 N=normalize(vN),W=normalize(cameraPosition-vP),cz=normalize(vec3(cameraPosition.x,0.,cameraPosition.z)),cx=vec3(cz.z,0.,-cz.x);vec3 R=reflect(-W,N);R=vec3(dot(R,cx),R.y,dot(R,cz));float s=smoothstep(.55,.98,dot(R,normalize(vec3(-.4,.9,.5)))),r=pow(1.-max(dot(N,W),0.),3.);vec3 k=vec3(.055,.055,.062)+vec3(.62,.62,.66)*s*mix(1.,.25,mat)+mix(vec3(1.),c,.7)*r*.55+vec3(.05)*max(N.y,0.);k*=smoothstep(-1.,5.,vP.y)*.75+.25;gl_FragColor=vec4(pow(k,vec3(.75)),1.);}` });
