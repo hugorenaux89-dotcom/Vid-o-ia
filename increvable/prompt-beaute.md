@@ -82,11 +82,53 @@ Plus la récompense est rare, plus le moment est grand.
 - 3 sortes de boutons seulement : doré pour l'action principale, violet clair pour le reste, texte seul pour les petites actions.
 - Les fenêtres qui s'ouvrent ont le même style que les pages.
 
-## 7. Une belle ouverture
+## 7. Un début qui donne envie
 
-- Le soleil se lève derrière le volcan, puis le logo apparaît.
-- Une seconde environ, une seule fois à l'ouverture, jamais entre deux pages.
-- Elle ne rallonge pas le chargement.
+C'est la première chose qu'on voit : en 5 secondes, on doit comprendre ce que c'est et avoir envie de continuer.
+
+**Ce qui ne va pas aujourd'hui**
+
+- Le premier écran ne dit pas ce que fait l'application, et tout le bas est vide.
+- Les deux premiers écrans se ressemblent : même athlète, même position.
+- Les logos et les cases sont encore noirs.
+- La page « Tu sais faire combien de pompes ? » est presque vide.
+
+**L'ouverture**
+
+- Le soleil se lève derrière le volcan, l'athlète apparaît, puis le logo.
+- Une seconde et demie au maximum, une seule fois à l'ouverture, jamais entre deux pages.
+- On peut passer d'un toucher, et elle ne rallonge pas le chargement.
+- Les jours suivants, elle est plus courte et mène tout de suite à la page du jour.
+
+**Le premier écran**
+
+- INCREVABLE en très grand, avec l'athlète debout devant le volcan. Le décor remplit tout l'écran.
+- Une phrase qui dit tout : « Des séances courtes, en musique, pour devenir plus fort. »
+- Trois petites lignes avec une icône : « Pompes, tractions, squats, abdos, dips », « 10 niveaux, même si tu débutes », « Ta progression reste dans ton téléphone ».
+- Le bouton doré « C'est parti », et un petit bouton « J'ai déjà une sauvegarde ».
+
+**Les images de présentation**
+
+- Garde les trois idées d'aujourd'hui : le rythme, les logos, tenir dans le temps. Ajoute une image pour le reste : eau, repas, sommeil et course.
+- Chaque image montre une vraie partie de l'application qui bouge : les barres qui tombent, un logo qui s'allume, le mur qui se remplit, l'eau qui monte.
+- Les quatre images sont bien différentes l'une de l'autre. On les change en glissant le doigt, ou avec « Suivant ».
+- Un exemple reste un exemple : écris « Exemple » quand les chiffres sont inventés.
+- « Passer » reste toujours là.
+
+**Les questions**
+
+- Une question par écran, avec une petite barre qui montre où on en est.
+- « Par quoi tu commences ? » : de belles cartes avec l'athlète qui fait le mouvement.
+- « Tu sais faire combien de pompes ? » : l'athlète fait des pompes au-dessus du chiffre, pour remplir la page. « Je ne sais pas » reste possible.
+- Aucune question en plus : seulement celles qui servent vraiment.
+
+**L'arrivée**
+
+- Un écran « Ton point de départ » avec son niveau, le premier logo à gagner et ce qui l'attend.
+- Ensuite, on arrive sur l'accueil avec la carte « Ici, … ». **Aucun exercice ne se lance tout seul** : c'est la personne qui touche le bouton.
+- Du premier écran à l'accueil : moins d'une minute.
+
+**Pour ceux qui ont déjà l'application** : ils ne refont pas les questions et gardent tout. Ils peuvent revoir la présentation depuis les réglages.
 
 ## À respecter
 
@@ -101,9 +143,10 @@ Plus la récompense est rare, plus le moment est grand.
 ## L'ordre du travail
 
 1. Les objets (point 1) et les pages (point 2).
-2. La vie (point 4) et l'athlète (point 3).
-3. Les moments « waouh » (point 5) et l'ouverture (point 7).
-4. Le même style partout (point 6), en dernier, page par page.
+2. Le début (point 7), avec les nouveaux objets.
+3. La vie (point 4) et l'athlète (point 3).
+4. Les moments « waouh » (point 5).
+5. Le même style partout (point 6), en dernier, page par page.
 
 ## Avant de dire que c'est fini
 
@@ -113,5 +156,6 @@ Plus la récompense est rare, plus le moment est grand.
 4. Vérifie que tous les textes se lisent bien.
 5. Vérifie que les séances sont aussi fluides qu'avant et que l'application ne s'ouvre pas plus lentement.
 6. Vérifie qu'une ancienne progression est bien gardée.
-7. Mets à jour le même lien privé.
-8. Montre-moi des images avant et après, et dis honnêtement ce que tu n'as pas pu tester.
+7. Refais tout le début comme une nouvelle personne, puis comme quelqu'un qui a déjà une progression.
+8. Mets à jour le même lien privé.
+9. Montre-moi des images avant et après, et dis honnêtement ce que tu n'as pas pu tester.
