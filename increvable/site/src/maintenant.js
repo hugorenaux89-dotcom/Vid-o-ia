@@ -24,7 +24,7 @@ export function bouge(S, { prog = null } = {}) {
   if (g && Q.statut(g, auj) !== 'attente') {
     const F = Q.flamme(g, auj), H = Q.numero(g, hier) ? Q.flamme(g, hier).taille : 0, sem = F.semaines.findLast(s => s.etat !== 'avenir'), C = Q.etatCases(g, auj), h = C.find(c => c.j === hier), a = C.find(c => c.j === auj), pleines = Q.stats(g, auj).pleines;
     T.push(tuile('fl', '<span class="flam" id="fl" aria-hidden="true"></span>', `Flamme ${F.taille}`, F.taille > H ? '+1' : sem?.etat === 'cours' ? `${Math.min(sem.ok, sem.besoin)} j sur ${sem.besoin}` : 'sur 13', F.taille > H ? 'plus' : ''));
-    T.push(tuile('ca', `<i class="case" style="${caseHtml(a?.etat || 'avenir', a?.i || 0)}"></i>`, pl(pleines, 'case'), a?.ok ? 'Remplie' : h && ['pleine', 'or'].includes(h.etat) ? '+1 hier' : 'pleines', a?.ok || h && ['pleine', 'or'].includes(h.etat) ? 'plus' : ''));
+    T.push(tuile('ca', `<i class="case" style="${caseHtml(['pleine', 'or', 'commencee'].includes(a?.etat) ? a.etat : h && ['pleine', 'or'].includes(h.etat) ? h.etat : 'pleine', a?.i || 0)}"></i>`, pl(pleines, 'case'), a?.ok ? 'Remplie' : h && ['pleine', 'or'].includes(h.etat) ? '+1 hier' : 'pleines', a?.ok || h && ['pleine', 'or'].includes(h.etat) ? 'plus' : ''));
   } else {
     const s = M.serie(), c = Object.keys(K.a).length; if (s) T.push(tuile('se', IR.eclair, pl(s, 'jour'), 'd’affilée', E().jours.includes(hier) || E().jours.includes(auj) ? 'plus' : '')); if (c || K.paquets) T.push(tuile('ct', `<img src="${imPaquet()}" width="700" height="1018" alt="">`, pl(c, 'carte'), K.paquets ? `${pl(K.paquets, 'paquet')}` : 'sur 270', K.paquets ? 'plus' : ''));
   }
