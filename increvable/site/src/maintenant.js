@@ -6,7 +6,7 @@ import * as Son from './son.js';
 import { $, pl, logo, minus, caseHtml, imPaquet, vib, dateFr, souffle, IR } from './ui.js';
 import { im } from './qui.js';
 import { ENCRE, DOUX } from './themes.js';
-import { img, lettres, pinceau, fond, rond, disque } from './partage.js';
+import { img, lettres, pinceau, fond, rond, disque, perso } from './partage.js';
 import { athlete3D } from './athlete.js';
 import { partager, niveau, parcours } from './app.js';
 import { defi } from './jour.js'; import { cartes, paquet } from './cartes.js'; import { sommeil } from './forme.js';
@@ -23,12 +23,12 @@ export function bouge(S, { prog = null } = {}) {
   const auj = M.jour(), hier = M.ajout(auj, -1), g = Q.courant(), K = E().cartes, d = S.d, D = M.D(d), n = Math.min(10, Math.max(1, D.niveau)), e = Math.min(4, M.etapeDe(d, n)), T = [];
   if (g && Q.statut(g, auj) !== 'attente') {
     const F = Q.flamme(g, auj), H = Q.numero(g, hier) ? Q.flamme(g, hier).taille : 0, sem = F.semaines.findLast(s => s.etat !== 'avenir'), C = Q.etatCases(g, auj), h = C.find(c => c.j === hier), a = C.find(c => c.j === auj), pleines = Q.stats(g, auj).pleines;
-    T.push(tuile('fl', '<span class="flam" id="fl" aria-hidden="true"></span>', `Flamme ${F.taille}`, F.taille > H ? '+1 depuis hier' : sem?.etat === 'cours' ? `${Math.min(sem.ok, sem.besoin)} jour${sem.ok > 1 ? 's' : ''} sur ${sem.besoin}` : 'sur 13', F.taille > H ? 'plus' : ''));
-    T.push(tuile('ca', `<i class="case" style="${caseHtml(a?.etat || 'avenir', a?.i || 0)}"></i>`, pl(pleines, 'case'), a?.ok ? '+1 aujourd’hui' : h && ['pleine', 'or'].includes(h.etat) ? '+1 depuis hier' : 'pleines', a?.ok || h && ['pleine', 'or'].includes(h.etat) ? 'plus' : ''));
+    T.push(tuile('fl', '<span class="flam" id="fl" aria-hidden="true"></span>', `Flamme ${F.taille}`, F.taille > H ? '+1' : sem?.etat === 'cours' ? `${Math.min(sem.ok, sem.besoin)} j sur ${sem.besoin}` : 'sur 13', F.taille > H ? 'plus' : ''));
+    T.push(tuile('ca', `<i class="case" style="${caseHtml(a?.etat || 'avenir', a?.i || 0)}"></i>`, pl(pleines, 'case'), a?.ok ? 'Remplie' : h && ['pleine', 'or'].includes(h.etat) ? '+1 hier' : 'pleines', a?.ok || h && ['pleine', 'or'].includes(h.etat) ? 'plus' : ''));
   } else {
-    const s = M.serie(), c = Object.keys(K.a).length; if (s) T.push(tuile('se', IR.eclair, pl(s, 'jour'), 'd’affilée', E().jours.includes(hier) || E().jours.includes(auj) ? 'plus' : '')); if (c || K.paquets) T.push(tuile('ct', `<img src="${imPaquet()}" width="700" height="1018" alt="">`, pl(c, 'carte'), K.paquets ? `${pl(K.paquets, 'paquet')} à ouvrir` : 'sur 270', K.paquets ? 'plus' : ''));
+    const s = M.serie(), c = Object.keys(K.a).length; if (s) T.push(tuile('se', IR.eclair, pl(s, 'jour'), 'd’affilée', E().jours.includes(hier) || E().jours.includes(auj) ? 'plus' : '')); if (c || K.paquets) T.push(tuile('ct', `<img src="${imPaquet()}" width="700" height="1018" alt="">`, pl(c, 'carte'), K.paquets ? `${pl(K.paquets, 'paquet')}` : 'sur 270', K.paquets ? 'plus' : ''));
   }
-  T.push(prog && !D.niveau ? tuile('lo', `<img src="${prog.src}" width="720" height="720" alt="">`, prog.nom, prog.dit) : tuile('lo', `<img src="${logo(d, n)}" width="720" height="720" alt="">`, NIVEAUX[n - 1].nom, D.gagnes[n] ? 'Logo gagné' : `Étape ${Math.min(4, e + 1)} sur 4`, e ? 'plus' : ''));
+  T.push(prog && !D.niveau ? tuile('lo', `<img src="${prog.src}" width="720" height="720" alt="">`, prog.nom, prog.dit) : tuile('lo', `<img src="${logo(d, n)}" width="720" height="720" alt="">`, NIVEAUX[n - 1].nom, D.gagnes[n] ? 'Logo gagné' : `${Math.min(4, e + 1)} sur 4`, e ? 'plus' : ''));
   const { neuf } = venue(); if (neuf) { E().ouvert.vu = 1; M.garder(); }
   return `<div class="bouge n${T.length} ${neuf ? 'neuf' : ''}" role="group" aria-label="Ce qui a bougé">${T.join('')}</div>`;
 }
@@ -51,7 +51,7 @@ export function maintenant(S, { st = '', nr = 0, sport = false, repos = false, b
   if (repos) return { ...(ensuite(nr) || { t: 'Repos aujourd’hui', p: 'Ton corps devient plus fort.', b: 'Respirer 3 minutes', go: S.respirer }), autre: [`Bouger quand même, ${S.dure}`, S.go], ...(salut ? { p: salut } : {}) };
   return { t: nom, p: salut || S.dit || NIVEAUX[S.n - 1].nom, b: `Commencer, ${S.dure}`, go: S.go };
 }
-export const blocNow = m => `<div class="bas0 now"><small class="mnt">Maintenant</small><h2 class="titre">${m.t}</h2><p>${m.p}</p><button class="btn" id="go">${m.b}</button>${m.autre ? `<button class="btn lien" id="autre">${m.autre[0]}</button>` : ''}</div>`;
+export const blocNow = (m, h = 'h1') => `<div class="bas0 now"><small class="mnt">Maintenant</small><${h} class="t-now">${m.t}</${h}><p>${m.p}</p><button class="btn" id="go">${m.b}</button>${m.autre ? `<button class="btn lien" id="autre">${m.autre[0]}</button>` : ''}</div>`;
 export const brancherNow = m => { $('#go').onclick = m.go; if (m.autre) $('#autre').onclick = m.autre[1]; };
 // ---------- fin de séance : ce que j'ai gagné ----------
 export const gains = L => `<ul class="gains">${L.filter(Boolean).map(([ic, t, s, x], i) => `<li style="--i:${i}"><span class="bg-i">${ic}</span><span><b>${t}</b><small>${s}</small>${x === undefined ? '' : `<i class="jauge" aria-hidden="true"><i style="width:${Math.round(x * 100)}%"></i></i>`}</span></li>`).join('')}</ul>`;
@@ -69,7 +69,7 @@ function chiffre() {
 async function afficheJour() {
   await lettres(); const o = chiffre(), d = o.d || E().courante, c = document.createElement('canvas'); c.width = 1080; c.height = 1920; const x = c.getContext('2d'), T = pinceau(x), auj = M.jour(), n = Math.min(10, Math.max(1, M.D(d).niveau)), L = await img(logo(d, n)).catch(() => null); fond(x, '', 1000); disque(x, 1010, 460);
   T(dateFr(auj, { weekday: 'long', day: 'numeric', month: 'long' }), 190, '800 46px Inter', DOUX); T(o.v, 460, '800 300px Inter', 'or', 960); T(o.mot, 548, '800 66px Inter', ENCRE);
-  const A = await athlete3D().catch(() => null); if (A) { const q = A.q, w = A.w, h = A.h, v = A.vu; A.q = 1; A.taille(1080, 900); A.niveau(n); A.rendre({ ...souffle(d)(.6).P, eff: 1 }, { dt: 0, expo: 1.05 }); x.drawImage(A.gl.domElement, 0, 600, 1080, 900); A.q = q; if (w) A.taille(w, h); A.vu = v && null; } else x.drawImage(await img(im('disciplines/debout.webp')), 330, 620, 480, 560);
+  const A = await athlete3D().catch(() => null); if (A) { const q = A.q, w = A.w, h = A.h, v = A.vu; A.q = 1; A.taille(1080, 900); A.niveau(n); A.rendre({ ...souffle(d)(.6).P, eff: 1 }, { dt: 0, expo: 1.05 }); perso(x, A, 0, 600, 1080, 900); A.q = q; if (w) A.taille(w, h); A.vu = v && null; } else x.drawImage(await img(im('disciplines/debout.webp')), 330, 620, 480, 560);
   const s = M.serie(), mot = [s ? `${pl(s, 'jour')} d’affilée` : '', `${pl(M.nbLogos(), 'logo')} sur 50`].filter(Boolean).join('   ·   '); if (L) rond(x, L, 455, 1500, 170, .24); T(mot, 1730, '800 46px Inter', ENCRE); T('INCREVABLE', 1840, '800 84px Inter', 'or');
   return new Promise((ok, non) => c.toBlob(b => b ? ok(b) : non(Error('image')), 'image/png'));
 }

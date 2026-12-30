@@ -5,7 +5,7 @@ import * as Son from './son.js';
 import * as P from './plus.js';
 import { sequence, echauffement, assembler, demo, posture, arrivees, enchainer } from './sequence.js'; import { DOUX } from './mouvements.js';
 import { lancerSeance, calme } from './seance.js'; import { eclats, moment } from './vie.js';
-import { athlete3D } from './athlete.js';
+import { athlete3D, pageOuverte } from './athlete.js'; import { garderImages } from './qui.js';
 import { carte, film, peutFilmer } from './partage.js';
 import { app, $, $$, esc, ESSAI, CADRE, I, pl, dateFr, vib, logo, minus, vignette, enQuittant, info, montrer, poserMenu, boutonReglages, retour, boite, compteur, vivre, souffle, anneauSvg, caseHtml, coulNiv, enregistrer, IR, rangIc, illus, duoHtml, brancherDuo } from './ui.js';
 import * as Q from './defi90.js';
@@ -176,8 +176,8 @@ surAccueil(() => accueil()); poserMenu({ jour: () => accueil(), defi: () => defi
 const lien = !CADRE && P.decoder(decodeURIComponent(location.hash)); if (lien) { history.replaceState(null, '', location.pathname + location.search); ouvrirDefi(lien); }
 else if (M.commence() && E().ancien) { delete E().ancien; M.garder(); materiel(() => { accueil(); info('Tes logos de pompes sont tous là. Et il y a 4 nouvelles disciplines.'); }); } else accueil();
 if (ESSAI) window.__essai = { Plan, Bien, Soin, moment, caseHtml, Pas, Prog, Repas, S, Forme, Course, Montre, Questions, offre, Fichiers, Phrase, vitrine, choisir, CARTES, NIVEAUX, DISCIPLINES, CLES, athlete3D, posture, arrivees, enchainer, DOUX, sequence, echauffement, assembler, demo, M, P, Son, accueil, niveau, parcours, gagne, finDiscipline, finTotale, programme, seances, duJour, defi, moi, depart, cartes, Q, bibliotheque, trophees, reglages, semaine, autres, resultat, jouer, test, chauffer };
-if (!CADRE && 'serviceWorker' in navigator && !ESSAI) addEventListener('load', () => navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => {   // nouvelle version ? on regarde à l'ouverture et au retour dans l'appli ; elle sert à l'ouverture suivante, jamais en pleine séance
+if (!CADRE && 'serviceWorker' in navigator && !ESSAI) Promise.race([athlete3D().catch(() => {}), new Promise(r => setTimeout(r, 12000))]).then(() => navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => {   // l'athlète d'abord, le reste du site ensuite. Nouvelle version ? on regarde à l'ouverture et au retour dans l'appli ; elle sert à l'ouverture suivante, jamais en pleine séance
   let vu = 0; const voir = () => { if (document.hidden || Date.now() - vu < 6e5) return; vu = Date.now(); r.update().catch(() => {}); }; voir(); document.addEventListener('visibilitychange', voir); }).catch(() => {}));
-setTimeout(() => athlete3D().catch(() => {}), 1200);   // prépare l'athlète en avance
-// l'ouverture : la salle s'allume, une seule fois. Elle part d'elle-même, ou d'un toucher
-{ const o = document.getElementById('aube'); if (o) { const fin = () => { if (!o.isConnected || o.classList.contains('part')) return; o.classList.add('part'); setTimeout(() => o.remove(), 320); }; o.onpointerdown = fin; setTimeout(fin, Math.max(0, (calme() ? 300 : o.className === 'court' ? 800 : 1500) - performance.now())); } }
+// l'ouverture : la salle s'allume, une seule fois. Elle part d'elle-même (le style s'en charge aussi, même si le téléphone est occupé), ou d'un toucher. L'athlète se prépare juste après
+{ const o = document.getElementById('aube'), suite = () => { pageOuverte(); setTimeout(() => athlete3D().catch(() => {}), 400); }; if (!o) suite(); else { const fin = () => { if (!o.isConnected || o.classList.contains('part')) return; o.classList.add('part'); setTimeout(() => { o.remove(); suite(); }, 320); }; o.onpointerdown = fin; setTimeout(fin, Math.max(0, (calme() ? 300 : o.className === 'court' ? 700 : 1300) - performance.now())); } }
+if (!CADRE && 'serviceWorker' in navigator && !ESSAI) navigator.serviceWorker.ready.then(() => setTimeout(garderImages, 3000)).catch(() => {});   // femme choisie : ses images aussi restent dans le téléphone, pour jouer sans réseau

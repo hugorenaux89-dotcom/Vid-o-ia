@@ -111,9 +111,11 @@ void main(){
   gl_FragColor=vec4(pow(clamp(col,0.,1.),vec3(1./1.42)),1.)*av;
 }`;
 
+// le fichier arrive en texte : on le relit par petits bouts, pour que l'écran ne se fige jamais
+async function octets(b64) { const PAS = 1 << 19, n = b64.length, T = new Uint8Array(n / 4 * 3 - (b64.endsWith('==') ? 2 : b64.endsWith('=') ? 1 : 0)); let k = 0; for (let i = 0; i < n; i += PAS) { const s = atob(b64.slice(i, i + PAS)); for (let j = 0; j < s.length; j++) T[k++] = s.charCodeAt(j); await new Promise(r => setTimeout(r)); } return T.buffer; }
 export async function chargerAthlete(base = 'modele/', qui = 'athlete') {
   const lire = f => fetch(base + f).then(r => { if (!r.ok) throw Error('modèle'); return r.json(); });
-  const [meta, buf] = await Promise.all([lire(qui + '.json'), lire(qui + '-texte.json').then(j => Uint8Array.from(atob(j.b64), c => c.charCodeAt(0)).buffer)]);
+  const [meta, buf] = await Promise.all([lire(qui + '.json'), lire(qui + '-texte.json').then(j => octets(j.b64))]);
   const nb = meta.os.length, id = {}; meta.os.forEach((o, i) => { id[o.nom] = i; o.t = V(...o.tete); o.q = V(...o.queue); });
   const mats = meta.os.map(() => new Matrix4()), v = x => ({ value: x }), z3 = () => v(V(0, 0, 0));
   const u = { os: v(mats), echelle: v(meta.echelle), phase: v(meta.phase), force: v(new Float32Array(NG)), teinte: v(1), femme: v(qui === 'femme' ? 1 : 0), trait: v(0), vivid: v(1), avant: v(2.2), fondu: v(0), expo: v(1), temps: v(0), sol: v(0), poli: v(1), grain: v(0), braise: v(0), muscle: z3(), tissu: z3(), lisere: z3(), ombre: z3(), metal: z3(), eclat: z3(), bord: z3(), lignes: z3(), fissure: z3(), lum: v(V(1, .7, .35)), ciel: v(V(1, .7, .6)) };

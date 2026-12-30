@@ -37,7 +37,7 @@ Presque. Alors encore.|Ton souffle, ton rythme, ta règle.|Tu ne négocies plus.
 // ---------- cartes ----------
 export const RARETES = [
   { nom: 'Pierre', coul: '#8b8d96', chance: 50, poudre: 2, prix: 4, niveau: 1 }, { nom: 'Acier', coul: '#7f96aa', chance: 26, poudre: 4, prix: 8, niveau: 4 }, { nom: 'Feu', coul: '#ff8a3d', chance: 14, poudre: 8, prix: 16, niveau: 8 },
-  { nom: 'Lave', coul: '#e8440a', chance: 6, poudre: 16, prix: 32, niveau: 9 }, { nom: 'Or', coul: '#e0a01f', chance: 3, poudre: 30, prix: 60, niveau: 10 }, { nom: 'Légende', coul: '#c56bff', chance: 1, poudre: 50, prix: 100, niveau: 10 },
+  { nom: 'Lave', coul: '#e8440a', chance: 6, poudre: 16, prix: 32, niveau: 9 }, { nom: 'Or', coul: '#e0a01f', chance: 3, poudre: 30, prix: 60, niveau: 10 }, { nom: 'Légende', coul: '#ff86b0', chance: 1, poudre: 50, prix: 100, niveau: 10 },
 ];
 // d, c : mouvement montré ; q : moment du mouvement (0 à 1) ; n : matière ; az : angle
 export const LEGENDES = [
