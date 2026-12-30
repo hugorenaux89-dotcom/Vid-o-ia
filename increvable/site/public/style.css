@@ -264,3 +264,21 @@ video{width:100%;max-height:52dvh;border-radius:14px}.txt{padding:12px;font-size
 @media(max-height:700px){.scene0 .vie{inset:34% 0 150px}.sm .vie,.sj .vie{inset:34% 0 90px}}
 #app{overflow-x:hidden;overflow-x:clip}
 .planche-l:after{background:linear-gradient(#8a63e0,#321a78)!important}
+/* ---------- le guide ---------- */
+.aide-q{width:44px;height:44px;flex:none;padding:0;border:0;background:none;color:#fff;font:italic 900 19px/1 Inter,sans-serif;display:grid;place-items:center;position:relative;z-index:4}
+.aide-q:before{content:"";position:absolute;inset:6px;border-radius:50%;border:2px solid #fff;opacity:.85}
+:is(.barre0,.haut)>.aide-q{margin-left:auto}:is(.barre0,.haut)>.aide-q+*{margin-left:0}
+.ciel>.aide-q{position:absolute;right:16px;top:calc(10px + var(--haut))}.ciel>.aide-q:has(+.rond-b){right:62px}
+.aide-q.seul{position:absolute;right:16px;top:calc(20px + var(--haut))}
+.dit-n{margin:0;text-align:center;font-weight:800;font-size:17px;line-height:1.2;color:#fff;text-shadow:0 1px 10px color-mix(in srgb,var(--s1) 80%,transparent)}
+.scene0>.dit-n{position:absolute;z-index:2;left:0;right:0;top:calc(62px + var(--haut))}.scene0.a-dit .derriere{top:calc(82px + var(--haut))}
+.ciel>.dit-n{position:relative;z-index:2;margin-bottom:6px}
+.guide{margin:18px 0;padding:16px 18px;border-radius:20px;background:#fff;color:#2b1470;position:relative;z-index:3}
+.guide p{margin:0;font-weight:800;font-size:18px;line-height:1.35;text-wrap:pretty}.guide>div{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-top:12px}
+.guide .btn{width:auto;min-height:46px;padding:0 18px;margin:0;font-size:16px}.guide .btn.lien{color:#4a22ad;padding:0}.guide .btn.second{background:#5a2cc2;color:#fff;border:0}
+.aide-b dl{margin:0;display:grid;gap:14px}.aide-b dt{font-weight:800;color:var(--acc)}.aide-b dd{margin:2px 0 0}
+.fixe .guide{margin:12px 0 0}h2+.doux{margin-top:4px}
+.guide{text-align:left}
+@media(max-width:350px){.fixe .haut{gap:4px}.fixe .haut h1{font-size:26px}.fixe .haut .retour{padding:0}}
+@media(max-height:700px){.scene0>.dit-n{top:calc(56px + var(--haut))}.scene0.a-dit .derriere{top:calc(74px + var(--haut));font-size:min(38vw,130px)}.scene0.a-dit .vie,.sm.a-dit .vie{inset:44% 0 100px}.sm.a-dit .vie{inset:44% 0 76px}}
+@media(max-width:350px){.tete90 h1 small{font-size:17px;letter-spacing:-.03em}}

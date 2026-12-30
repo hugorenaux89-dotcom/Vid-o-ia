@@ -5,6 +5,7 @@ import * as Son from './son.js';
 import { athlete3D } from './scene.js';
 import { calme } from './seance.js';
 import { poserTheme, themeCarte } from './themes.js';
+import { poserAide } from './aide.js';
 export const app = document.getElementById('app'), $ = (s, r = app) => r.querySelector(s), $$ = (s, r = app) => [...r.querySelectorAll(s)], esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 export const ESSAI = new URLSearchParams(location.search).has('essai'), CADRE = (() => { try { return window.self !== window.top; } catch { return true; } })();
 const svg = (d, c = '') => `<svg class="${c}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
@@ -27,7 +28,7 @@ export function info(t) { const e = document.getElementById('info'); e.textConte
 const typo = h => h.replace(/ ([:;!?»])/g, '\u00a0$1').replace(/« /g, '«\u00a0').replace(/(\d) (s|kg|h|min|cl|g|kcal)\b/g, '$1\u00a0$2');
 let menu = {}; export const poserMenu = m => { menu = m; };
 export function montrer(nom, html, { onglet } = {}) {
-  for (const f of menage) try { f(); } catch {} menage = []; app.innerHTML = typo(html + (onglet ? `<nav class="onglets" aria-label="Menu">${[['jour', 'Aujourd’hui'], ['defi', 'Défi'], ['seance', 'Séances'], ['nutri', 'Nutrition'], ['cartes', 'Cartes'], ['moi', 'Moi']].map(([k, n]) => `<button data-o="${k}" ${k === onglet ? 'aria-current="page"' : ''}>${I[k]}${n}</button>`).join('')}</nav>` : '')); app.dataset.ecran = nom; scrollTo(0, 0); poserTheme(nom, app);
+  for (const f of menage) try { f(); } catch {} menage = []; app.innerHTML = typo(html + (onglet ? `<nav class="onglets" aria-label="Menu">${[['jour', 'Aujourd’hui'], ['defi', 'Défi'], ['seance', 'Séances'], ['nutri', 'Nutrition'], ['cartes', 'Cartes'], ['moi', 'Moi']].map(([k, n]) => `<button data-o="${k}" ${k === onglet ? 'aria-current="page"' : ''}>${I[k]}${n}</button>`).join('')}</nav>` : '')); app.dataset.ecran = nom; scrollTo(0, 0); poserTheme(nom, app); poserAide(nom);
   const p = app.firstElementChild; if (p?.classList.contains('page') && !calme()) p.classList.add('entre');
   $$('.onglets button').forEach(b => b.onclick = () => menu[b.dataset.o]()); $$('[data-regl]').forEach(b => b.onclick = () => menu.reglages()); $$('.puces.long').forEach(z => { const a = $('[aria-pressed=true]', z); if (a) z.scrollLeft = a.offsetLeft - z.clientWidth / 2 + a.clientWidth / 2; });
   const h = $('h1'); if (h) { h.tabIndex = -1; h.style.outline = 'none'; h.focus({ preventScroll: true }); }
