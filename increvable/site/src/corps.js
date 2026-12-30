@@ -96,7 +96,7 @@ void main(){
   col+=(vec3(1.,.74,.34)*cd*1.05+vec3(.60,.36,1.)*cg*.95)*ri*teinte;
   // le mannequin : corps noir, fines lignes de lumière blanche sur les bords et entre les muscles, muscles rouges aux fibres visibles
   if(trait>.01){
-    float fw=fwidth(nvs), bo=1.-nvs, fin=smoothstep(.42,.92,bo)*mix(1.,.30,smoothstep(.10,.45,fw)), fin2=pow(bo,1.5)*.20, vide_=(1.-smoothstep(.02,.34,creux))*smoothstep(0.,.06,mu)*(1.-sh);
+    float fw=fwidth(nvs), bo=1.-nvs, fin=smoothstep(.42,.92,bo)*mix(1.,.12,smoothstep(.05,.32,fw)), fin2=pow(bo,1.5)*.20, vide_=(1.-smoothstep(.02,.34,creux))*smoothstep(0.,.06,mu)*(1.-sh);
     vec3 noir=vec3(.012,.012,.014)+vec3(.105,.106,.115)*(dif*.55+fa*.42+f2*.22)*ao+vec3(.5,.52,.56)*(pow(key,3.)*.10+pow(k2,3.)*.07)*(1.-.5*sh);
     noir=mix(noir,tissu*(.25+.9*dif+.35*fa+.2*f2)*mix(.6,1.,ao),max(sh-vC,0.)); noir=mix(noir,vec3(.012)+vec3(.09)*(dif+.6*key),vC);
     noir=mix(noir,lisere*(.4+.7*dif+.3*fa),clamp(ourlet,0.,1.));

@@ -2,7 +2,7 @@
 import { NIVEAUX, DISCIPLINES } from './niveaux.js';
 import * as M from './memoire.js';
 import * as Son from './son.js';
-import { athlete3D, quiEst } from './scene.js';
+import { athlete3D } from './scene.js'; import { im, quiEst, garderImages } from './qui.js';
 import { calme } from './seance.js';
 import { poserTheme, themeCarte } from './themes.js';
 import { poserAide } from './aide.js';
@@ -23,7 +23,10 @@ export const I = {
   biblio: svg('<circle class="p" cx="19" cy="8.200" r="2.200"/><path d="M16.200 11 3 17.500M16.200 11l-.4 7M9.800 14.200 3 17.600V19M13.800 18.500h4"/>'), trophees: svg('<path class="p" d="M7 4h10v6a5 5 0 0 1-10 0V4Z"/><path d="M7 6H3.500c0 3 1.300 4.700 3.800 5M17 6h3.500c0 3-1.300 4.700-3.800 5M12 15v3.500M8 20.500h8"/>'),
 };
 export const pl = (n, s) => `${n.toLocaleString('fr-FR')} ${s}${n > 1 && !/s$/.test(s) ? 's' : ''}`, dateFr = (s, o = { day: 'numeric', month: 'long', year: 'numeric' }) => new Date(s + 'T12:00').toLocaleDateString('fr-FR', o), vib = p => { if (M.etat.reglages.vibration) try { navigator.vibrate?.(p); } catch {} };
-export const logo = (d, n, petit = false) => `logos/${d}-${n}${petit ? '-p' : ''}.webp`, minus = d => DISCIPLINES[d].nom.toLowerCase(), vignette = (d, c) => `<i class="vig" style="background-image:url(vignettes/${d}-${c.charCodeAt(0)}.webp)"></i>`;
+export const logo = (d, n, petit = false) => im(`logos/${d}-${n}${petit ? '-p' : ''}.webp`), illus = d => im(`disciplines/${d}.webp`), imPaquet = () => im('defi/paquet.webp'), minus = d => DISCIPLINES[d].nom.toLowerCase(), vignette = (d, c) => `<i class="vig" style="background-image:url(${im(`vignettes/${d}-${c.charCodeAt(0)}.webp`)})"></i>`;
+// Femme ou Homme : deux grandes images, le personnage change tout de suite partout
+export const duoHtml = () => `<div class="duo" role="group" aria-label="Ton personnage">${[['femme', 'Femme'], ['homme', 'Homme']].map(([q, t]) => `<button type="button" data-corps="${q}" aria-pressed="${quiEst() === q}"><img src="${q === 'femme' ? 'f/' : ''}disciplines/debout.webp" width="480" height="560" alt=""><b>${t}</b></button>`).join('')}</div>`;
+export function brancherDuo(apres) { $$('[data-corps]').forEach(b => b.onclick = () => { M.etat.reglages.corps = b.dataset.corps; M.garder(); garderImages(); vib(15); $$('[data-corps]').forEach(x => x.setAttribute('aria-pressed', x === b)); athlete3D().catch(() => {}); apres?.(); }); }
 let menage = [], minuteurInfo; export const enQuittant = f => menage.push(f);
 export function info(t) { const e = document.getElementById('info'); e.textContent = t; e.classList.add('vu'); clearTimeout(minuteurInfo); minuteurInfo = setTimeout(() => e.classList.remove('vu'), 4600); }
 const typo = h => h.replace(/ ([:;!?»])/g, '\u00a0$1').replace(/« /g, '«\u00a0').replace(/(\d) (s|kg|h|min|cl|g|kcal)\b/g, '$1\u00a0$2');
@@ -40,7 +43,7 @@ export function compteur(val, max = 999, nom = 'répétitions') { return { html:
   lire: () => Math.min(max, Math.max(0, Math.round(+$('#nb').value) || 0)), brancher() { $$('[data-d]').forEach(b => { let r; const f = () => { $('#nb').value = Math.min(max, Math.max(0, (Math.round(+$('#nb').value) || 0) + +b.dataset.d)); }; b.onclick = f; b.onpointerdown = () => { r = setTimeout(() => { r = setInterval(f, 70); }, 450); }; b.onpointerup = b.onpointerleave = b.onpointercancel = () => { clearTimeout(r); clearInterval(r); }; }); } }; }
 // Met l'athlète dans une zone et le fait vivre. f(t) donne { P, ...options } ou null.
 export async function vivre(zone, n, f, secours = '', { fps = 60, douce = false } = {}) {
-  let vivant = true, prec = 0; enQuittant(() => { vivant = false; }); let A; try { A = await athlete3D(); await A.changer(quiEst()); } catch { if (vivant && secours) zone.innerHTML = secours; return null; }
+  let vivant = true, prec = 0; enQuittant(() => { vivant = false; }); let A; try { A = await athlete3D(); } catch { if (vivant && secours) zone.innerHTML = secours; return null; }
   if (!vivant || !zone.isConnected) return null; zone.append(A.gl.domElement); A.niveau(n); A.calme = calme(); A.D.calme(!M.etat.reglages.effets); const t0 = performance.now() / 1000; let fait = 0;
   (function boucle() { if (!vivant || !zone.isConnected) return; requestAnimationFrame(boucle); const t = performance.now() / 1000; if (document.hidden || t - prec < 1 / fps - .004) return; const r = zone.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; A.taille(zone.clientWidth, zone.clientHeight); if (douce && calme() && fait > 2 && A.vu === zone.clientWidth + 'x' + zone.clientHeight) return; const o = f(t - t0); if (!o) return; A.rendre(o.P, { ...o, dt: prec ? Math.min(.1, t - prec) : 0 }); A.vu = zone.clientWidth + 'x' + zone.clientHeight; prec = t; fait++; })();
   return A;

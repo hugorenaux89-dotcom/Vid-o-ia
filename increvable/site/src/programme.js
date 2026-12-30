@@ -7,15 +7,15 @@ import * as Pas from './pas.js';
 import { DOUX, plusDoux } from './mouvements.js';
 import { enchainer, demoDouce, posture } from './sequence.js';
 import { lancerSeance, calme } from './seance.js';
-import { athlete3D } from './scene.js';
-import { filmer, pinceau, fond, rond, img, lettres } from './partage.js';
+import { athlete3D } from './scene.js'; import { im } from './qui.js';
+import { filmer, pinceau, fond, rond, disque, img, lettres } from './partage.js'; import { ENCRE, DOUX as DOUXC } from './themes.js';
 import { profil, objectif, peser } from './repas.js';
 import { cartesAccueil, brancherCartes } from './accueil.js';
 import { app, $, $$, I, IR, petite, pl, dateFr, vib, info, montrer, boutonReglages, retour, boite, vivre } from './ui.js';
 import { accueil as chezMoi, ctxSeance, partager, seances } from './app.js';
 import { depart as departDefi } from './jour.js'; import { respirer } from './forme.js'; import { garde } from './soin.js'; import * as Bien from './bien.js';
 
-const E = () => M.etat, vig = c => `<i class="vigp" style="background-image:url(prog/${c}.webp)"></i>`, imgLogo = k => `prog/logo-${k}.webp`, LOGOS = ['depart', 'base', 'montee', 'solide'], NIV = [2, 3, 5, 7, 10];
+const E = () => M.etat, vig = c => `<i class="vigp" style="background-image:url(${im(`prog/${c}.webp`)})"></i>`, imgLogo = k => im(`prog/logo-${k}.webp`), LOGOS = ['depart', 'base', 'montee', 'solide'], NIV = [2, 3, 5, 7, 10];
 const mineur = () => E().profil?.age < 18, adulte = () => E().profil?.age >= 18, minutes = n => `${n} min`, maj = s => s[0].toUpperCase() + s.slice(1);
 const nomF = (P, f) => P.rep.gene.includes('a') && f === 'debout' ? G.NOMF.assis : G.NOMF[f];
 const nomBut = k => k === 'muscle' && !adulte() ? 'Prendre de la force' : G.BUTS[k][0], jourDit = (j, auj = M.jour()) => j === auj ? 'aujourd’hui' : j === M.ajout(auj, 1) ? 'demain' : dateFr(j, { weekday: 'long', day: 'numeric', month: 'long' });
@@ -43,11 +43,11 @@ function bravo(n, complet = true) {
 }
 
 // ---------- A7 et A2 : les questions ----------
-export function commencer(R) { NQ = Pas.jamaisDemande() ? 9 : 8; const suite = () => sante(R || E().prog?.rep); E().profil || E().reglages.profilVu ? suite() : profil(0, {}, Object.assign(suite, { or: 1 })); }
+export function commencer(R) { NQ = Pas.jamaisDemande() ? 10 : 9; const suite = () => sante(R || E().prog?.rep); E().profil || E().reglages.profilVu ? suite() : profil(0, {}, Object.assign(suite, { or: 1 })); }
 const entete = (i, n) => `${retour('Retour')}<div class="pas-p" role="img" aria-label="Question ${i} sur ${n}">${Array.from({ length: n }, (_, k) => `<i class="${k < i ? 'ok' : ''}"></i>`).join('')}</div>`;
-let NQ = 9;   // 8 quand l'objectif de pas vient d'être demandé avec l'âge et le poids
+let NQ = 10;   // 9 quand l'objectif de pas vient d'être demandé avec l'âge et le poids
 function sante(av) {
-  const R = { but: null, sait: null, gene: [], mat: [], jours: [1, 3, 5], temps: 10, calme: true, sante: false, ...(av ? structuredClone(av) : {}) };
+  const R = { but: null, sait: null, gene: [], mat: [], jours: [1, 3, 5], temps: 10, calme: true, sante: false, zone: 'tout', ...(av ? structuredClone(av) : {}) };
   if (!av && E().materiel.barre) R.mat.push('barre'); if (!R.sait) { const f = (d, n) => M.D(d).niveau >= n ? 2 : M.D(d).niveau > 1 ? 1 : 0; R.sait = { pompes: f('pompes', 4), squats: f('squats', 4), tractions: f('tractions', 5), gainage: f('abdos', 4) }; }
   montrer('question', `<div class="page plein">${entete(1, NQ)}<h1>As-tu un de ces problèmes ?</h1><ul class="liste-s"><li>Problème au cœur</li><li>Douleur dans la poitrine</li><li>Malaise pendant l’effort</li><li>Grossesse</li><li>Opération récente</li></ul><div class="choix-p"><button data-v="0" aria-pressed="${!!av && !R.sante}"><b>Non</b></button><button data-v="1" aria-pressed="${!!av && R.sante}"><b>Oui, au moins un</b></button></div><p class="doux pousse" style="padding-top:24px">Ta réponse reste dans ce téléphone. ${MEDECIN}</p></div>`);
   $('#r').onclick = () => chezMoi(); $$('[data-v]').forEach(b => b.onclick = () => { R.sante = b.dataset.v === '1'; R.sante ? prudence(R) : but(R); });
@@ -59,29 +59,30 @@ function prudence(R) {
 function but(R) {
   const L = Object.keys(G.BUTS).filter(k => k !== 'perte' || adulte()), age = !E().profil;
   montrer('question', `<div class="page plein">${entete(2, NQ)}<h1>Ton but ?</h1><div class="choix-p">${L.map(k => `<button data-v="${k}" aria-pressed="${R.but === k}"><b>${nomBut(k)}</b><small>${G.BUTS[k][1]}</small></button>`).join('')}</div>${age ? '<button class="btn lien" id="age">Perdre du poids : donne d’abord ton âge</button>' : ''}</div>`);
-  $('#r').onclick = () => sante(R); $$('[data-v]').forEach(b => b.onclick = () => { R.but = b.dataset.v; sait(R); }); if (age) $('#age').onclick = () => profil(0, {}, () => but(R));
+  $('#r').onclick = () => sante(R); $$('[data-v]').forEach(b => b.onclick = () => { R.but = b.dataset.v; G.aZone(R) ? zone(R) : sait(R); }); if (age) $('#age').onclick = () => profil(0, {}, () => but(R));
 }
+const zone = R => unChoix(3, 'Tu veux travailler quoi ?', Object.entries(G.ZONES).map(([k, [t, s]]) => [k, t, s]), R.zone || 'tout', () => but(R), v => { R.zone = v; sait(R); });
 function sait(R) {
-  montrer('question', `<div class="page plein">${entete(3, NQ)}<h1>Aujourd’hui, tu sais faire…</h1><div class="sait">${Object.entries(G.SAIT).map(([k, n]) => `<div role="group" aria-label="${n}"><b>${n}</b><div class="tri">${G.NIVS.map((t, i) => `<button data-k="${k}" data-v="${i}" aria-pressed="${R.sait[k] === i}">${i === 1 ? 'Un peu' : t}</button>`).join('')}</div></div>`).join('')}</div><p class="doux" style="margin-top:20px">« Pas encore » est une bonne réponse : on part de là.</p><div class="pile pousse"><button class="btn" id="ok">Continuer</button></div></div>`);
-  $('#r').onclick = () => but(R); $$('[data-k]').forEach(b => b.onclick = () => { R.sait[b.dataset.k] = +b.dataset.v; $$(`[data-k=${b.dataset.k}]`).forEach(x => x.setAttribute('aria-pressed', x === b)); }); $('#ok').onclick = () => gene(R);
+  montrer('question', `<div class="page plein">${entete(4, NQ)}<h1>Aujourd’hui, tu sais faire…</h1><div class="sait">${Object.entries(G.SAIT).map(([k, n]) => `<div role="group" aria-label="${n}"><b>${n}</b><div class="tri">${G.NIVS.map((t, i) => `<button data-k="${k}" data-v="${i}" aria-pressed="${R.sait[k] === i}">${i === 1 ? 'Un peu' : t}</button>`).join('')}</div></div>`).join('')}</div><p class="doux" style="margin-top:20px">« Pas encore » est une bonne réponse : on part de là.</p><div class="pile pousse"><button class="btn" id="ok">Continuer</button></div></div>`);
+  $('#r').onclick = () => G.aZone(R) ? zone(R) : but(R); $$('[data-k]').forEach(b => b.onclick = () => { R.sait[b.dataset.k] = +b.dataset.v; $$(`[data-k=${b.dataset.k}]`).forEach(x => x.setAttribute('aria-pressed', x === b)); }); $('#ok').onclick = () => gene(R);
 }
 function plusieurs(R, i, titre, L, cle, rien, avant, apres, note = '') {   // plusieurs réponses, ou « rien »
   montrer('question', `<div class="page plein">${entete(i, NQ)}<h1>${titre}</h1><p class="doux" style="margin-top:10px">Plusieurs réponses possibles.</p><div class="choix-p serre">${Object.entries(L).map(([k, n]) => `<button data-v="${k}" aria-pressed="${R[cle].includes(k)}"><b>${n}</b></button>`).join('')}<button id="rien" aria-pressed="${!R[cle].length}"><b>${rien}</b></button></div>${note}<div class="pile pousse"><button class="btn" id="ok">Continuer</button></div></div>`);
   const voir = () => { $$('[data-v]').forEach(b => b.setAttribute('aria-pressed', R[cle].includes(b.dataset.v))); $('#rien').setAttribute('aria-pressed', !R[cle].length); };
   $('#r').onclick = avant; $('#rien').onclick = () => { R[cle] = []; voir(); }; $$('[data-v]').forEach(b => b.onclick = () => { const k = b.dataset.v; R[cle] = R[cle].includes(k) ? R[cle].filter(x => x !== k) : [...R[cle], k]; voir(); }); $('#ok').onclick = apres;
 }
-const gene = R => plusieurs(R, 4, 'Quelque chose te gêne ?', G.GENES, 'gene', 'Rien', () => sait(R), () => materiel(R));
-const materiel = R => plusieurs(R, 5, 'Ton matériel ?', G.MATERIEL, 'mat', 'Rien', () => gene(R), () => jours(R), '<p class="doux" style="margin-top:14px">La chaise et la table ne doivent pas glisser : cale-les contre un mur.</p>');
+const gene = R => plusieurs(R, 5, 'Quelque chose te gêne ?', G.GENES, 'gene', 'Rien', () => sait(R), () => materiel(R));
+const materiel = R => plusieurs(R, 6, 'Ton matériel ?', G.MATERIEL, 'mat', 'Rien', () => gene(R), () => jours(R), '<p class="doux" style="margin-top:14px">La chaise et la table ne doivent pas glisser : cale-les contre un mur.</p>');
 function jours(R) {
-  montrer('question', `<div class="page plein">${entete(6, NQ)}<h1>Tes jours ?</h1><p class="doux" style="margin-top:10px">De 2 à 5 jours. Les autres servent au repos.</p><div class="choix-p serre">${[1, 2, 3, 4, 5, 6, 0].map(j => `<button data-v="${j}" aria-pressed="${R.jours.includes(j)}"><b>${maj(G.JOURS[j])}</b></button>`).join('')}</div><div class="pile pousse"><button class="btn" id="ok"></button></div></div>`);
+  montrer('question', `<div class="page plein">${entete(7, NQ)}<h1>Tes jours ?</h1><p class="doux" style="margin-top:10px">De 2 à 5 jours. Les autres servent au repos.</p><div class="choix-p serre">${[1, 2, 3, 4, 5, 6, 0].map(j => `<button data-v="${j}" aria-pressed="${R.jours.includes(j)}"><b>${maj(G.JOURS[j])}</b></button>`).join('')}</div><div class="pile pousse"><button class="btn" id="ok"></button></div></div>`);
   const voir = () => { $$('[data-v]').forEach(b => b.setAttribute('aria-pressed', R.jours.includes(+b.dataset.v))); const n = R.jours.length; $('#ok').textContent = n < 2 ? 'Choisis au moins 2 jours' : `${n} jours par semaine`; $('#ok').disabled = n < 2; }; voir();
   $('#r').onclick = () => materiel(R); $$('[data-v]').forEach(b => b.onclick = () => { const j = +b.dataset.v; if (R.jours.includes(j)) R.jours = R.jours.filter(x => x !== j); else if (R.jours.length >= 5) return info('5 jours au maximum : ton corps a besoin de repos.'); else R.jours = G.ordre([...R.jours, j]); voir(); }); $('#ok').onclick = () => temps(R);
 }
 const unChoix = (i, titre, L, val, avant, f) => { montrer('question', `<div class="page plein">${entete(i, NQ)}<h1>${titre}</h1><div class="choix-p">${L.map(([v, n, d], k) => `<button data-i="${k}" aria-pressed="${v === val}"><b>${n}</b>${d ? `<small>${d}</small>` : ''}</button>`).join('')}</div></div>`); $('#r').onclick = avant; $$('[data-i]').forEach(b => b.onclick = () => f(L[b.dataset.i][0])); };
-const temps = R => unChoix(7, 'Ton temps par séance ?', [[5, '5 minutes'], [10, '10 minutes'], [15, '15 minutes']], R.temps, () => jours(R), v => { R.temps = v; bruitChez(R); });
-const bruitChez = R => unChoix(8, 'Il faut éviter le bruit chez toi ?', [[true, 'Oui, pas de sauts'], [false, 'Je peux sauter']], R.calme, () => temps(R), v => { R.calme = v; sansPas(R) ? resume(R) : pasJour(R); });
+const temps = R => unChoix(8, 'Ton temps par séance ?', [[5, '5 minutes'], [10, '10 minutes'], [15, '15 minutes']], R.temps, () => jours(R), v => { R.temps = v; bruitChez(R); });
+const bruitChez = R => unChoix(9, 'Il faut éviter le bruit chez toi ?', [[true, 'Oui, pas de sauts'], [false, 'Je peux sauter']], R.calme, () => temps(R), v => { R.calme = v; sansPas(R) ? resume(R) : pasJour(R); });
 // pas de question sur les pas pour qui reste assis ou doit voir un médecin
-const sansPas = R => NQ === 8 || R.sante || R.gene.includes('a'), pasJour = R => Pas.demander(() => resume(R), { avant: () => bruitChez(R), entete: entete(9, NQ) });
+const sansPas = R => NQ === 9 || R.sante || R.gene.includes('a'), pasJour = R => Pas.demander(() => resume(R), { avant: () => bruitChez(R), entete: entete(10, NQ) });
 function resume(R) {
   const rep = G.repPropre(R), av = actuel(), L = G.resume(rep); L[1] = nomBut(rep.but);
   montrer('question', `<div class="page plein">${retour('Retour')}<h1>${av ? 'Ton programme change.' : 'Ton programme est prêt.'}</h1><ul class="liste-s grosse">${L.map(x => `<li>${x}</li>`).join('')}</ul><p style="margin-top:20px">8 semaines, en 4 étapes. Il s’adapte à toi après chaque séance.</p><p class="doux" style="margin-top:14px">${rep.but === 'perte' ? 'Le sport aide, mais personne ne peut promettre un nombre de kilos. ' : ''}${rep.sante ? 'Demande l’avis de ton médecin avant de commencer. ' : ''}${MEDECIN}</p><div class="pile pousse"><button class="btn" id="ok">Voir mon programme</button></div></div>`);
@@ -111,7 +112,7 @@ export function accueil() {
   const P = actuel(), scene = (h, p, b, reste, n, f, c) => { montrer('jour', `<div class="page maison" style="--c:${c}"><div class="scene0"><b class="derriere" aria-hidden="true">${P ? P.sem : 8}</b><div class="vie" id="z"></div><div class="barre0"><b class="titre">INCREVABLE</b>${boutonReglages}</div><div class="bas0"><h1>${h}</h1><p>${p}</p>${b}</div></div>${reste}${cartesAccueil({ avant: petite('dis', I.seance, 'Les disciplines', 'Pompes, squats, abdos…') + petite('d90', 'mur', 'Mon défi', 'Une case par jour, sans fin') })}</div>`, { onglet: 'jour' }); vivre($('#z'), n, f, '', { fps: 40, douce: true }); $('#dis').onclick = () => seances(); $('#d90').onclick = () => departDefi(); brancherCartes(() => accueil()); return true; };
   if (!P) { if (!E().essai || E().prog?.fini || Object.values(E().disc).some(d => d.niveau)) return false; scene('Ton programme', '8 semaines faites pour toi, même en partant de zéro', '<button class="btn" id="go">Faire mon programme</button>', '', 2, enBoucle('marche'), '#ffb052'); $('#go').onclick = () => commencer(); return true; }
   const e = etat(P), S = e.S, n = nivDe(P), titre = `Semaine\u00a0${P.sem}, séance\u00a0${P.num}`, msg = P.msg && !e.fait ? `<p class="carte mess">${P.msg}</p>` : '';
-  if (e.fait) scene('C’est fait.', `Prochaine séance : ${jourDit(e.suite)}`, '<button class="btn second" id="go">Voir mon programme</button>', '', n, victoire, '#ffbe4d');
+  if (e.fait) scene('C’est fait.', `Prochaine séance : ${jourDit(e.suite)}`, '<button class="btn second" id="go">Voir mon programme</button>', '', n, victoire);
   else if (e.mal) scene('Repose-toi aujourd’hui', repos().mal, '<button class="btn" id="go">Respirer 3 minutes</button>', '', n, enBoucle('epaules'), '#ffb052');
   else if (e.prevu) scene(`${titre} : ${S.minutes}\u00a0minutes`, nomF(P, S.foyer), '<button class="btn" id="go">Commencer</button>', msg + (S.adouci ? `<p class="carte mess">${S.adouci}</p>` : ''), n, enBoucle(S.exos[0]), '#ffb052');
   else scene('Repos aujourd’hui', `Prochaine séance : ${jourDit(e.suite)}`, `<button class="btn second" id="go">La faire maintenant, ${minutes(S.minutes)}</button>`, msg, n, enBoucle(P.rep.gene.includes('a') ? 'aepaules' : 'epaules'), '#ffb052');
@@ -141,7 +142,7 @@ function detail(s, n) {
 function exercice(c, fin, change) {
   const P = actuel(), X = DOUX[c], orig = Object.keys(P.rempl).find(k => P.rempl[k] === c), R = change ? G.remplacants(P, orig || c).filter(x => x !== c) : [];
   montrer('exercice', `<div class="page plein">${retour('Séance')}<div class="vie heros demo" id="z"></div><h1>${X.nom}</h1><p class="doux" style="margin-top:6px">${X.muscles}</p><p style="margin-top:14px">${X.aide[0]}</p><p class="doux" style="margin-top:10px">À éviter : ${X.erreur[0].toLowerCase() + X.erreur.slice(1)}</p><div class="pile pousse">${R.length ? '<button class="btn second" id="re">Remplacer cet exercice</button>' : ''}${orig && change ? `<button class="btn lien" id="or">Remettre : ${DOUX[orig].nom.toLowerCase()}</button>` : ''}</div></div>`);
-  vivre($('#z'), nivDe(P), enBoucle(c), `<img class="sec" src="prog/${c}.webp" alt="">`); $('#r').onclick = fin; if ($('#or')) $('#or').onclick = () => { delete P.rempl[orig]; M.garder(); fin(); };
+  vivre($('#z'), nivDe(P), enBoucle(c), `<img class="sec" src="${im(`prog/${c}.webp`)}" alt="">`); $('#r').onclick = fin; if ($('#or')) $('#or').onclick = () => { delete P.rempl[orig]; M.garder(); fin(); };
   if ($('#re')) $('#re').onclick = () => { const d = boite(`<div class="pile"><h2>Remplacer par…</h2><div class="rangs">${R.map(x => `<button class="rang exo" data-x="${x}">${vig(x)}<span><b>${DOUX[x].nom}</b><small>${DOUX[x].muscles}</small></span></button>`).join('')}</div><button class="btn lien" data-non>Annuler</button></div>`); d.querySelectorAll('[data-x]').forEach(b => b.onclick = () => { P.rempl[orig || c] = b.dataset.x; M.garder(); d.close(); fin(); info(`${DOUX[b.dataset.x].nom} : c’est noté pour les prochaines séances aussi.`); }); };
 }
 
@@ -164,7 +165,7 @@ function resultat(P, S, o) {
 export function bilan(premiere = false) {
   const P = E().prog, F = P.faits, t = Math.round(F.reduce((s, f) => s + f.t, 0) / 60), sem = Math.max(1, Math.ceil(M.joursEntre(P.debut, P.fini) / 7));
   if (premiere) { Son.effet('grave', 1.2); Son.accord(.2); }
-  montrer('bilanp', `<div class="page plein centre" style="--c:#ffbe4d"><img class="logo-p" src="${imgLogo('solide')}" width="720" height="720" alt="Logo Solide"><h1 class="or">Programme fini</h1><p style="margin-top:8px">Du ${dateFr(P.debut)} au ${dateFr(P.fini)}</p><div class="chiffres"><div><b>${F.length}</b><span>${F.length > 1 ? 'séances' : 'séance'}</span></div><div><b>${t}</b><span>minutes d’exercice</span></div>${P.marche.length ? `<div><b>${P.marche.length}</b><span>jours de marche</span></div>` : `<div><b>${sem}</b><span>semaines</span></div>`}</div><p style="margin-top:16px">Tu es parti de « ${G.ETAPES8[0]} ». Tu finis « ${G.ETAPES8[3]} ».</p><div class="pile pousse" style="padding-top:20px"><button class="btn" id="plus">Bloc suivant, un cran plus dur</button><button class="btn second" id="defi">${Q.courant() ? 'Je continue mon défi' : 'Je commence un défi sans fin'}</button><button class="btn lien" id="a">Retour à l’accueil</button></div></div>`);
+  montrer('bilanp', `<div class="page plein centre"><img class="logo-p" src="${imgLogo('solide')}" width="720" height="720" alt="Logo Solide"><h1 class="or">Programme fini</h1><p style="margin-top:8px">Du ${dateFr(P.debut)} au ${dateFr(P.fini)}</p><div class="chiffres"><div><b>${F.length}</b><span>${F.length > 1 ? 'séances' : 'séance'}</span></div><div><b>${t}</b><span>minutes d’exercice</span></div>${P.marche.length ? `<div><b>${P.marche.length}</b><span>jours de marche</span></div>` : `<div><b>${sem}</b><span>semaines</span></div>`}</div><p style="margin-top:16px">Tu es parti de « ${G.ETAPES8[0]} ». Tu finis « ${G.ETAPES8[3]} ».</p><div class="pile pousse" style="padding-top:20px"><button class="btn" id="plus">Bloc suivant, un cran plus dur</button><button class="btn second" id="defi">${Q.courant() ? 'Je continue mon défi' : 'Je commence un défi sans fin'}</button><button class="btn lien" id="a">Retour à l’accueil</button></div></div>`);
   $('#plus').onclick = () => { const N = G.nouveau(P.rep, M.jour(), P); ranger(); E().prog = N; M.garder(); monProgramme(); info('Même programme, un cran plus haut.'); }; $('#defi').onclick = () => Q.courant() ? chezMoi() : departDefi(); $('#a').onclick = () => chezMoi();
 }
 // logos gagnés avec le programme, du premier pas à « Solide »
@@ -182,11 +183,11 @@ export function monPlan() {
 // ---------- A8 : « Ma vidéo », 10 secondes en vertical, ou l'image ----------
 const DUREE = 10, li = x => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); };
 async function maVideo(P, S, o) {
-  await lettres(); const cle = o.gagne || LOGOS[G.etape8(o.sem)], L = await img(imgLogo(cle)), X = S.exos.slice(0, 3), A = await athlete3D().catch(() => null), niv = nivDe(P), D = X.map(enBoucle), or = '#ffb052';
+  await lettres(); const cle = o.gagne || LOGOS[G.etape8(o.sem)], L = await img(imgLogo(cle)), X = S.exos.slice(0, 3), A = await athlete3D().catch(() => null), niv = nivDe(P), D = X.map(enBoucle), or = '#e03c00';
   const dessin = (x, t, bouge = true) => {   // 0 à 7 s : les exercices et le chrono ; ensuite le bilan et le logo
-    const T = pinceau(x), k = li((t - 7) / .4), i = Math.min(X.length - 1, Math.floor(t / 7 * X.length)); fond(x, or, 860);
-    if (k < 1) { x.save(); x.globalAlpha = 1 - k; if (A && bouge) { A.rendre(D[i](t + .4).P, { dt: 1 / 30, expo: 1.1 }); x.drawImage(A.gl.domElement, 0, 380, 1080, 1080); } T(DOUX[X[i]].nom, 330, '800 92px Inter', '#fff'); const p = Math.min(1, t / 6.6), s = Math.round(o.sec * p); T(`${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`, 1580, '800 170px Inter', or); T(`${Math.round(o.mouv * p).toLocaleString('fr-FR')} mouvements`, 1660, '800 54px Inter', '#fff'); x.restore(); }
-    if (k > 0) { x.save(); x.globalAlpha = k; const s = 720 * (1.2 - .2 * k); rond(x, L, 540 - s / 2, 620 - s / 2, s, .5); T(o.gagne ? 'Logo gagné' : 'C’est fait.', 1150, '800 110px Inter', '#fff'); T(o.dur, 1370, '800 190px Inter', or); T(`${o.mouv.toLocaleString('fr-FR')} mouvements`, 1460, '800 58px Inter', '#fff'); T(`Semaine ${o.sem}, séance ${o.num}`, 1540, '600 44px Inter', '#ffeede'); x.restore(); }
+    const T = pinceau(x), k = li((t - 7) / .4), i = Math.min(X.length - 1, Math.floor(t / 7 * X.length)); fond(x, or, 860); disque(x, 920, 440, 1 - k);
+    if (k < 1) { x.save(); x.globalAlpha = 1 - k; if (A && bouge) { A.rendre(D[i](t + .4).P, { dt: 1 / 30, expo: 1.1 }); x.drawImage(A.gl.domElement, 0, 380, 1080, 1080); } T(DOUX[X[i]].nom, 330, '800 92px Inter', ENCRE); const p = Math.min(1, t / 6.6), s = Math.round(o.sec * p); T(`${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`, 1580, '800 170px Inter', or); T(`${Math.round(o.mouv * p).toLocaleString('fr-FR')} mouvements`, 1660, '800 54px Inter', ENCRE); x.restore(); }
+    if (k > 0) { x.save(); x.globalAlpha = k; const s = 720 * (1.2 - .2 * k); rond(x, L, 540 - s / 2, 620 - s / 2, s, .5); T(o.gagne ? 'Logo gagné' : 'C’est fait.', 1150, '800 110px Inter', ENCRE); T(o.dur, 1370, '800 190px Inter', or); T(`${o.mouv.toLocaleString('fr-FR')} mouvements`, 1460, '800 58px Inter', ENCRE); T(`Semaine ${o.sem}, séance ${o.num}`, 1540, '600 44px Inter', DOUXC); x.restore(); }
     T('INCREVABLE', 1800, '800 84px Inter', 'or');
   };
   const image = async () => { const c = document.createElement('canvas'); c.width = 1080; c.height = 1920; dessin(c.getContext('2d'), DUREE, false); return new Promise((ok, non) => c.toBlob(b => b ? ok(b) : non(Error('image')), 'image/png')); };
