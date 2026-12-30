@@ -7,7 +7,9 @@ from scipy.sparse import coo_matrix, vstack, diags
 NIV=int(os.environ.get('NIVEAU','3'))   # finesse du buste : 3 pour la vidéo, 2 pour le site
 OUT=sys.argv[1] if len(sys.argv)>1 else '.'
 v,f,J,B,poids=load()
-n0=13380; v=v[:n0]; f=f.astype(np.int64)
+n0=13380; FEMME=os.environ.get('SEXE')=='femme'
+if FEMME: vF,JF=load_femme(J,B,poids); vF=vF[:n0]
+v=v[:n0]; f=f.astype(np.int64)   # l'homme sert de patron : mêmes points, donc les muscles tombent au même endroit sur la femme
 # ---------- os utiles ----------
 keep=['root','spine05','spine04','spine03','spine02','spine01','neck01','neck02','neck03','head']
 for s in 'LR': 
@@ -74,11 +76,11 @@ def cc(f,n):
     a=n+m+inv.reshape(m,4); q=n+np.arange(m)
     nf=np.stack([np.stack([f[:,k],a[:,k],q,a[:,k-1]],1) for k in range(4)],1).reshape(-1,4)
     return S,nf
-V=[v];FF=[f];WW=[W];lab=[np.arange(len(f))]
+VF=[vF if FEMME else v];V=[v];FF=[f];WW=[W];lab=[np.arange(len(f))]
 for l in range(3):
-    S,nf=cc(FF[-1],len(V[-1])); V.append(S@V[-1]);WW.append(S@WW[-1]);FF.append(nf);lab.append(np.repeat(lab[-1],4))
+    S,nf=cc(FF[-1],len(V[-1])); V.append(S@V[-1]);VF.append(S@VF[-1]);WW.append(S@WW[-1]);FF.append(nf);lab.append(np.repeat(lab[-1],4))
 def part(l,mask):
-    F=FF[l][mask[lab[l]]]; u,i=np.unique(F,return_inverse=True); return V[l][u],WW[l][u],i.reshape(-1,4)
+    F=FF[l][mask[lab[l]]]; u,i=np.unique(F,return_inverse=True); return V[l][u],WW[l][u],i.reshape(-1,4),VF[l][u]
 def normals(p,F):
     q=p[F]; n=np.cross(q[:,2]-q[:,0],q[:,3]-q[:,1]); o=np.zeros_like(p)
     for k in range(4): np.add.at(o,F[:,k],n)
@@ -191,9 +193,10 @@ def muscles(p,W):
     g=np.clip(best,0,None); h=.85*(.45+.55*float(os.environ.get('MUSCLE','1')))*bg*(1-np.exp(-g/.09)); h[best<=0]=0
     sm=np.clip(best/.07,0,1); sm=sm*sm*(3-2*sm)
     return h,rd,ph,sm
+CT=JF['head____head']-J['head____head']+[0,-.10,.02] if FEMME else np.zeros(3)   # la tête suit le cou
 out=[];
-def emit(name,p,W,F,det):
-    n=normals(p,F)
+def emit(name,p,W,F,g,det):   # p : patron (l'homme), g : le corps que l'on garde
+    n=normals(g,F)
     if det:
         # lisse téton / nombril avant de sculpter
         m=((abs(abs(p[:,0])-1.02)<.35)&(abs(p[:,1]-4.88)<.35)|(abs(p[:,0])<.3)&(abs(p[:,1]-2.72)<.35))&(p[:,2]>.4)
@@ -202,7 +205,10 @@ def emit(name,p,W,F,det):
         k=m.astype(float)
         for _ in range(12): k=np.maximum(k*.98,0)*.5+.5*(A@k)
         for _ in range(140): p=p+k[:,None]*(A@p-p)
-        n=normals(p,F)
+        if FEMME:
+            for _ in range(60): g=g+k[:,None]*(A@g-g)
+        else: g=p
+        n=normals(g,F)
         h,r,ph,sm=muscles(p,W)
         for _ in range(7 if NIV>2 else 2): h=.4*h+.6*(A@h)
         gr=r.astype(int); r=sm.copy()
@@ -212,41 +218,62 @@ def emit(name,p,W,F,det):
         fade=np.clip((7.75-p[:,1])/.4,0,1)
         edge=np.clip((sum(W[:,idx[f'wrist.{s}']] for s in 'LR')),0,1); fade*=1-np.clip(edge*1.6,0,1)
         fade*=np.clip((p[:,1]+7.1)/.6,0,1)
-        p=p+n*((h-.045)*fade)[:,None]; n=normals(p,F); sm=sm*fade; cav=1-fade*(1-np.clip(h/.055,0,1))*np.where((sm<.02)&(np.abs(p[:,1]-6.8)<.45),.55,1)
+        if FEMME:   # relief plus fin que chez l'homme, tissu lisse sous la brassière
+            y_=p[:,1]; bra=np.clip((y_-3.95)/.25,0,1)*np.clip((6.0-y_)/.5,0,1)*(p[:,2]>-1.2)*np.clip(1-sum(W[:,idx[f'{b}.{s}']] for s in 'LR' for b in ['upperarm01','upperarm02'])*1.6,0,1)
+            h=.045+(h-.045)*float(os.environ.get('RELIEF_F','.62'))*(1-.92*bra)
+        g=g+n*((h-.045)*fade)[:,None]; n=normals(g,F); sm=sm*fade; cav=1-fade*(1-np.clip(h/.055,0,1))*np.where((sm<.02)&(np.abs(p[:,1]-6.8)<.45),.55,1)
     else: r=ph=np.zeros(len(p)); gr=np.zeros(len(p),int); sm=np.zeros(len(p)); cav=np.ones(len(p))
     if det:
         # referme le haut du cou à l'intérieur de la tête
         e=np.concatenate([F[:,[k,(k+1)%4]] for k in range(4)]); cle=set(map(tuple,e.tolist()))
         b=np.array([q for q in e.tolist() if (q[1],q[0]) not in cle and p[q[0],1]>7 and abs(p[q[0],0])<1.1])
-        u=np.unique(b); pos={int(a):i for i,a in enumerate(u)}; ctr=np.array([0,8.35,.55]); prec=u; N0=len(p); NF=len(F)
+        u=np.unique(b); pos={int(a):i for i,a in enumerate(u)}; ctr=np.array([0,8.35,.55])+CT; prec=u; N0=len(p); NF=len(F)
         for t in (.12,.28,.5,.8):
-            q=p[u]*(1-t)+ctr*t; q[:,[0,2]]+=(p[u][:,[0,2]]-ctr[[0,2]])*.35*t*(1-t); base=len(p)
+            q=g[u]*(1-t)+ctr*t; q[:,[0,2]]+=(g[u][:,[0,2]]-ctr[[0,2]])*.35*t*(1-t); base=len(p)
             i=np.array([pos[int(a)] for a in b[:,0]]); j=np.array([pos[int(a)] for a in b[:,1]]); cur=np.arange(len(u))+base
-            F=np.concatenate([F,np.stack([prec[j],prec[i],cur[i],cur[j]],1)]); p=np.concatenate([p,q]); prec=cur
+            F=np.concatenate([F,np.stack([prec[j],prec[i],cur[i],cur[j]],1)]); p=np.concatenate([p,q]); g=np.concatenate([g,q]); prec=cur
             W=np.concatenate([W,W[u]*(1-t)+t*np.eye(len(keep))[idx['head']]])
-        z0=np.zeros(len(p)-N0); r=np.concatenate([r,z0]);gr=np.concatenate([gr,z0.astype(int)]);ph=np.concatenate([ph,z0]);sm=np.concatenate([sm,z0]);cav=np.concatenate([cav,z0+1]); cav[u]=1; n=normals(p[:N0],F[:NF]); nb=n[u]+[0,0,.25]; nb/=np.linalg.norm(nb,axis=1,keepdims=True); n[u]=nb; n=np.concatenate([n]+[nb]*4)
+        z0=np.zeros(len(p)-N0); r=np.concatenate([r,z0]);gr=np.concatenate([gr,z0.astype(int)]);ph=np.concatenate([ph,z0]);sm=np.concatenate([sm,z0]);cav=np.concatenate([cav,z0+1]); cav[u]=1; n=normals(g[:N0],F[:NF]); nb=n[u]+[0,0,.25]; nb/=np.linalg.norm(nb,axis=1,keepdims=True); n[u]=nb; n=np.concatenate([n]+[nb]*4)
         print('bord du cou',len(u))
+    if name in('buste','pieds'):   # chevilles : mêmes normales des deux côtés de la jonction, donc pas de trait
+        e=np.concatenate([F[:,[k_,(k_+1)%4]] for k_ in range(4)]); cle=set(map(tuple,e.tolist())); bd=np.unique([q for q in e.tolist() if (q[1],q[0]) not in cle and p[q[0],1]<-6])
+        for sg in(-1,1):
+            c_=bd[np.sign(p[bd,0])==sg]
+            if len(c_): d_=g[c_]-g[c_].mean(0); d_[:,1]=0; n[c_]=d_/np.linalg.norm(d_,axis=1,keepdims=True)
     o=np.argsort(-W,1)[:,:4]; w=np.take_along_axis(W,o,1); w=w-np.sort(W,1)[:,-5][:,None]*.999; w/=w.sum(1,keepdims=True)
     tri=np.concatenate([F[:,[0,1,2]],F[:,[0,2,3]]])
     # coupe en morceaux de moins de 65 536 points (normales communes : pas de couture)
     cy=p[tri].mean(1); bas=(cy[:,1]<1.6)&(abs(cy[:,0])<3)
     for nom,ch in ([(name,~bas),('cuisses',bas)] if det else [(name,np.ones(len(tri),bool))]):
         uu,iv=np.unique(tri[ch],return_inverse=True)
-        out.append(dict(name=nom,p=p[uu],n=n[uu],a=np.stack([r,ph,sm,cav],1)[uu],g=gr[uu],si=o[uu],sw=w[uu],tri=iv.reshape(-1,3))); print(nom,len(uu),ch.sum())
+        out.append(dict(name=nom,p=g[uu],n=n[uu],a=np.stack([r,ph,sm,cav],1)[uu],g=gr[uu],si=o[uu],sw=w[uu],tri=iv.reshape(-1,3))); print(nom,len(uu),ch.sum())
 emit('buste',*part(NIV,fine),True); emit('mains',*part(1,fh),False); emit('pieds',*part(1,legf),False)
 # ---------- tête lisse ovoïde ----------
 nu,nv=96,72; u,w=np.meshgrid(np.linspace(0,2*np.pi,nu,endpoint=False),np.linspace(0,np.pi,nv)); 
 Y=np.cos(w); R=np.sin(w); k=1+.16*Y-.05*Y**2      # crâne plus large, menton plus fin
-p=np.stack([.70*R*k*np.sin(u),1.27*Y,.90*R*k*np.cos(u)],-1).reshape(-1,3)
+TT=(.62,1.16,.80) if FEMME else (.70,1.27,.90)
+p=np.stack([TT[0]*R*k*np.sin(u),TT[1]*Y,TT[2]*R*k*np.cos(u)],-1).reshape(-1,3)
 p[:,2]+=.12*np.clip(-p[:,1],0,None)
-p+=np.array([0,8.25,.66])
+CTR=np.array([0,8.25,.66])+CT; p+=CTR
 I=lambda a,b:a*nu+b%nu
 F=np.array([[I(a,b),I(a+1,b),I(a+1,b+1),I(a,b+1)] for a in range(nv-1) for b in range(nu)])
 WH=np.zeros((len(p),len(keep)));WH[:,idx['head']]=1
 n0_=normals(p,F)
-if (n0_*(p-[0,8.25,.66])).sum()<0: F=F[:,::-1]
-emit('tete',p,WH,F,False)
-meta=dict(parts=[])
+if (n0_*(p-CTR)).sum()<0: F=F[:,::-1]
+emit('tete',p,WH,F,p,False)
+if FEMME:   # cheveux tirés, chignon haut : une forme lisse et simple, posée sur la tête
+    q=p-CTR; dn=q/np.array(TT); a=np.arctan2(dn[:,0],dn[:,2]); hh=dn[:,1]/np.linalg.norm(dn,axis=1)
+    bord=np.interp(np.abs(a),[0,.55,1.15,1.6,2.3,np.pi],[.56,.50,.16,-.10,-.50,-.62]); m=np.clip((hh-bord)/.16,0,1); m=m*m*(3-2*m)
+    n_=normals(p,F); n_=n_ if (n_*q).sum()>0 else -n_; strie=.010*np.sin(26*np.arctan2(dn[:,0],dn[:,1]*.6-dn[:,2]*.8))
+    pc=p+n_*((m*.115-.03)+m*strie)[:,None]; garde=(m[F].max(1)>.02); emit('cheveux',pc,WH,F[garde],pc,False)
+    def boule(c,ry,tours):
+        t_=np.array([[I(a_,b_),I(a_+1,b_),I(a_+1,b_+1),I(a_,b_+1)] for a_ in range(nv-1) for b_ in range(nu)]); r_=1+.035*np.sin(tours*w+3*u); e=np.stack([ry[0]*R*r_*np.sin(u),ry[1]*Y*r_,ry[2]*R*r_*np.cos(u)],-1).reshape(-1,3)
+        ax_=np.array([0,.62,-.78]); z_=np.cross([1,0,0],ax_); M_=np.stack([[1,0,0],ax_,z_],1); e=e@M_.T+CTR+np.array(c); nn=normals(e,t_)
+        if (nn*(e-CTR-np.array(c))).sum()<0: t_=t_[:,::-1]
+        emit('chignon',e,WH,t_,e,False)
+    boule((0,1.02,-.86),(.40,.33,.40),9)
+if FEMME: J=JF
+meta=dict(parts=[],ep=((J['upperarm01.L____head']+J['upperarm01.R____head'])/2).round(4).tolist(),tete=[0,round(8.25+float(CT[1]),4),round(.66+float(CT[2]),4)],large=round(float(J['upperarm01.L____head'][0]),4),hanche=((J['upperleg01.L____head']+J['upperleg01.R____head'])/2-J['root____head']).round(4).tolist())
 def par(b):
     q=B[b]['parent']
     while q and q not in idx: q=B[q]['parent']

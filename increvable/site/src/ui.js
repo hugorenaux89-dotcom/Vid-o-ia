@@ -2,7 +2,7 @@
 import { NIVEAUX, DISCIPLINES } from './niveaux.js';
 import * as M from './memoire.js';
 import * as Son from './son.js';
-import { athlete3D } from './scene.js';
+import { athlete3D, quiEst } from './scene.js';
 import { calme } from './seance.js';
 import { poserTheme, themeCarte } from './themes.js';
 import { poserAide } from './aide.js';
@@ -40,13 +40,13 @@ export function compteur(val, max = 999, nom = 'répétitions') { return { html:
   lire: () => Math.min(max, Math.max(0, Math.round(+$('#nb').value) || 0)), brancher() { $$('[data-d]').forEach(b => { let r; const f = () => { $('#nb').value = Math.min(max, Math.max(0, (Math.round(+$('#nb').value) || 0) + +b.dataset.d)); }; b.onclick = f; b.onpointerdown = () => { r = setTimeout(() => { r = setInterval(f, 70); }, 450); }; b.onpointerup = b.onpointerleave = b.onpointercancel = () => { clearTimeout(r); clearInterval(r); }; }); } }; }
 // Met l'athlète dans une zone et le fait vivre. f(t) donne { P, ...options } ou null.
 export async function vivre(zone, n, f, secours = '', { fps = 60, douce = false } = {}) {
-  let vivant = true, prec = 0; enQuittant(() => { vivant = false; }); let A; try { A = await athlete3D(); } catch { if (vivant && secours) zone.innerHTML = secours; return null; }
+  let vivant = true, prec = 0; enQuittant(() => { vivant = false; }); let A; try { A = await athlete3D(); await A.changer(quiEst()); } catch { if (vivant && secours) zone.innerHTML = secours; return null; }
   if (!vivant || !zone.isConnected) return null; zone.append(A.gl.domElement); A.niveau(n); A.calme = calme(); A.D.calme(!M.etat.reglages.effets); const t0 = performance.now() / 1000; let fait = 0;
   (function boucle() { if (!vivant || !zone.isConnected) return; requestAnimationFrame(boucle); const t = performance.now() / 1000; if (document.hidden || t - prec < 1 / fps - .004) return; const r = zone.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; A.taille(zone.clientWidth, zone.clientHeight); if (douce && calme() && fait > 2 && A.vu === zone.clientWidth + 'x' + zone.clientHeight) return; const o = f(t - t0); if (!o) return; A.rendre(o.P, { ...o, dt: prec ? Math.min(.1, t - prec) : 0 }); A.vu = zone.clientWidth + 'x' + zone.clientHeight; prec = t; fait++; })();
   return A;
 }
 // L'athlète au repos dans le décor de sa discipline
-export const souffle = d => t => { const s = Math.sin(t * 1.5), k = .5 + .5 * s, f = Object.values(DISCIPLINES[d].mouvements)[0].f; return { P: { disc: d, p: { d: d === 'pompes' ? .02 : d === 'tractions' ? 0 : .015 + .015 * k, souffle: s, ...(d === 'abdos' ? { pose: 'planche' } : {}), ...(d === 'dips' && M.etat.reglages.chaise && M.D(d).niveau <= DISCIPLINES.dips.chaise ? { chaise: 1 } : {}) }, force: f, eff: .15 + .12 * k }, expo: .95 + .06 * k }; };
+export const souffle = d => t => { const s = Math.sin(t * 1.5), k = .5 + .5 * s, f = Object.values(DISCIPLINES[d].mouvements)[0].f; return { P: { disc: d, p: { d: d === 'pompes' ? .02 : d === 'tractions' ? 0 : .015 + .015 * k, souffle: s, ...(d === 'abdos' ? { pose: 'planche' } : {}), ...(d === 'dips' && M.etat.reglages.chaise && M.D(d).niveau <= DISCIPLINES.dips.chaise ? { chaise: 1 } : {}) }, force: f, eff: .15 + .12 * k }, expo: .95 + .06 * k, zoom: d === 'squats' ? 1.1 : 1 }; };
 export const anneauSvg = (f, c) => `<svg class="arc" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" stroke="#ffffff40"/><circle cx="50" cy="50" r="44" stroke="${c}" stroke-dasharray="${(276.5 * f).toFixed(1)} 400" transform="rotate(-90 50 50)" ${f ? '' : 'opacity="0"'}/></svg>`;
 export const coulNiv = d => NIVEAUX[Math.max(0, M.D(d).niveau - 1)].couleur;
 // ---------- défi 90 jours ----------

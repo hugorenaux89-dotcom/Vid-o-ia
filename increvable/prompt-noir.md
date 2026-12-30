@@ -1,3 +1,5 @@
+> **Mise à jour.** Pas de fond noir : fond clair, cartes blanches, un seul orange (`#ff5a1f`) sur toute l'appli. Le personnage est un corps noir aux lignes blanches, muscles rouges au travail, en version homme et femme. Le logo change aussi. Le nom INCREVABLE reste. Tout le reste de ce texte s'applique.
+
 # Prompt : INCREVABLE en noir, avec un vrai personnage homme ou femme
 
 Améliore toute l'appli INCREVABLE (dossier `increvable/site`). Fais tout, du numéro 1 au numéro 14, dans l'ordre. Puis mets à jour le **même lien**, toujours privé.
