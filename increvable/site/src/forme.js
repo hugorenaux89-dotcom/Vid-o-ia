@@ -48,7 +48,7 @@ export function muscles() {
 }
 // ---------- respirer : 5 secondes d'inspiration, 5 secondes d'expiration ----------
 export function respirer() {
-  montrer('respirer', `<div class="page plein centre" style="--a:#8fd3ff">${retour('Ma forme')}<div class="bulle-r" aria-hidden="true"><i id="bu"></i><b id="tr">3:00</b></div><h1 id="mo" aria-live="off">Installe-toi</h1><p class="doux">Inspire 5 secondes, souffle 5 secondes. Sans forcer.</p><div class="pile pousse"><button class="btn" id="go">Commencer</button></div></div>`);
+  montrer('respirer', `<div class="page plein centre">${retour('Ma forme')}<div class="bulle-r" aria-hidden="true"><i id="bu"></i><b id="tr">3:00</b></div><h1 id="mo" aria-live="off">Installe-toi</h1><p class="doux">Inspire 5 secondes, souffle 5 secondes. Sans forcer.</p><div class="pile pousse"><button class="btn" id="go">Commencer</button></div></div>`);
   let t0 = 0, vit = true, prec = ''; enQuittant(() => { vit = false; }); $('#r').onclick = () => forme(); const b = $('#bu');
   $('#go').onclick = () => { if (t0) return forme(); t0 = performance.now(); $('#go').textContent = 'Arrêter'; $('#go').classList.add('second'); (function pas() { if (!vit) return; const t = (performance.now() - t0) / 1000, k = t % 10, i = k < 5; if (t >= 180) { $('#mo').textContent = 'C’est fait. Bien joué.'; $('#tr').textContent = '0:00'; $('#go').textContent = 'Terminer'; vib(60); return; } const mot = i ? 'Inspire' : 'Souffle'; if (mot !== prec) { prec = mot; $('#mo').textContent = mot; vib(i ? 30 : 12); } $('#tr').textContent = S.chrono(Math.ceil(180 - t)); b.style.transform = `scale(${calme() ? .8 : (.55 + .45 * (.5 - .5 * Math.cos(Math.PI * (i ? k / 5 : 2 - k / 5)))).toFixed(3)})`; requestAnimationFrame(pas); })(); };
 }

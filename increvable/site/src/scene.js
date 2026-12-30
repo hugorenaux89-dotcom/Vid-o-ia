@@ -2,6 +2,7 @@
 import { WebGLRenderer, Scene, PerspectiveCamera, LinearSRGBColorSpace, Color, Matrix4, Vector3 } from 'three';
 import { chargerAthlete } from './corps.js';
 import { POSES, preparer, donnerMatrice } from './poses.js';
+import { THEMES } from './themes.js';
 import { creerDecor } from './decor.js';
 import { vueDouce } from './poses-doux.js';
 const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), sm = (a, b, x) => { x = cl((x - a) / (b - a)); return x * x * (3 - 2 * x); };
@@ -23,7 +24,7 @@ export async function athlete3D() {
     let vue = null, cle = '', lieu = '', horl = 0, imp = 9, impF = 1, sec = 0;
     const o = { gl, A, D, w: 0, h: 0, q: Math.min(2, window.devicePixelRatio || 1), lent: 0, calme: false,
       taille(w, h) { if (!w || !h || w === o.w && h === o.h && o.qv === o.q) return; o.w = w; o.h = h; o.qv = o.q; gl.setPixelRatio(o.q); gl.setSize(w, h); cle = ''; },
-      niveau(n, c) { o.n = n; A.matiere(n); D.niveau(n, c); const k = new Color().setStyle(c || D.coul.value.getStyle(), LinearSRGBColorSpace); D.coul.value.copy(k); A.u.lum.value.set(.35 + .65 * k.r, .3 + .6 * k.g, .25 + .55 * k.b); },
+      niveau(n, c) { o.n = n; A.matiere(n); D.niveau(n, c); const k = new Color().setStyle(c || D.coul.value.getStyle(), LinearSRGBColorSpace); D.coul.value.copy(k); { const c = new Color().setStyle(THEMES[document.documentElement.dataset.t]?.[2] || '#ffb884', LinearSRGBColorSpace); A.u.ciel.value.set(c.r, c.g, c.b); } A.u.lum.value.set(.35 + .65 * k.r, .3 + .6 * k.g, .25 + .55 * k.b); },
       impact(f = 1) { imp = 0; impF = f; if (f > 1.2 && !o.calme) sec = 1; },
       cadrer(v) { const t = performance.now(); if (!vue || cle === '' || o.sec !== v) { o.sec = v; vue = v; } const r = o.w / Math.max(1, o.h), ta = Math.max(v.h / 2 / v.d, v.l / 2 / v.d / r); cam.aspect = r; cam.fov = 2 * Math.atan(ta) * 180 / Math.PI; const a = v.az * Math.PI / 180; cam.position.set(v.vis[0] + Math.sin(a) * v.d, v.y, v.vis[2] + Math.cos(a) * v.d); cam.lookAt(...v.vis);
         D.halo.position.set(v.vis[0] - Math.sin(a) * 9, v.vis[1] + .6, v.vis[2] - Math.cos(a) * 9); D.halo.lookAt(cam.position); D.px.value = o.h * o.q / 800 / Math.tan(cam.fov * Math.PI / 360) * .3; cle = 'ok';
@@ -53,7 +54,7 @@ export function creerPiste(cv, { voies = 3, couleur = '#ffb052' } = {}) {
     centre: () => pr(0, ZC),
     dessiner(sq, t, debut = 0) {
       x.setTransform(q, 0, 0, q, 0, 0); x.clearRect(0, 0, W, H);
-      quad(-bord, bord, 0, ZF); let g = x.createLinearGradient(0, pr(0, 0)[1], 0, pr(0, ZF)[1]); g.addColorStop(0, `rgba(${RGB},.13)`); g.addColorStop(1, `rgba(${RGB},.02)`); x.fillStyle = g; x.fill();
+      quad(-bord, bord, 0, ZF); let g = x.createLinearGradient(0, pr(0, 0)[1], 0, pr(0, ZF)[1]); g.addColorStop(0, 'rgba(58,16,14,.62)'); g.addColorStop(1, 'rgba(58,16,14,.30)'); x.fillStyle = g; x.fill();
       const lig = (u, a, w) => { const p = pr(u, 0), r = pr(u, ZF), k = x.createLinearGradient(0, p[1], 0, r[1]); k.addColorStop(0, `rgba(${CL},${a})`); k.addColorStop(1, `rgba(${CL},${a * .2})`); x.strokeStyle = k; x.lineWidth = w; x.beginPath(); x.moveTo(p[0], p[1]); x.lineTo(r[0], r[1]); x.stroke(); };
       lig(-bord, .8, 1.5); lig(bord, .8, 1.5); if (voies === 3) { lig(-1 / 3, .35, 1); lig(1 / 3, .35, 1); }
       const pas = VIT * .6, off = (((t * VIT) % pas) + pas) % pas;
@@ -81,7 +82,7 @@ export function creerLigne(cv, { couleur = '#ffb052' } = {}) {
     dessiner(sq, t, debut = 0) {
       x.setTransform(q, 0, 0, q, 0, 0); x.clearRect(0, 0, W, H); const y = H * .40, h = H * .40, px = s => W * (X0 + (s - t) * PX), f = Math.max(13, Math.min(H * .15, W * .05));
       for (let i = debut; i < sq.ev.length; i++) { const r = sq.ev[i], a = px(r.t), b = px(r.haut); if (b < -10 || a > W) continue; const act = t >= r.t && t < r.haut, L = Math.max(4, b - a - 5);
-        x.beginPath(); x.roundRect(a, y, L, h, Math.min(14, L / 2)); x.fillStyle = act ? couleur : 'rgba(255,255,255,.13)'; if (act) { x.shadowColor = couleur; x.shadowBlur = 22; } x.fill(); x.shadowBlur = 0;
+        x.beginPath(); x.roundRect(a, y, L, h, Math.min(14, L / 2)); x.fillStyle = act ? couleur : 'rgba(58,16,14,.5)'; if (act) { x.shadowColor = couleur; x.shadowBlur = 22; } x.fill(); x.shadowBlur = 0;
         if (act) { x.save(); x.beginPath(); x.roundRect(a, y, L, h, 14); x.clip(); x.fillStyle = 'rgba(0,0,0,.42)'; x.fillRect(a, y, px(t) - a, h); x.restore(); }
         x.save(); x.beginPath(); x.rect(Math.max(a, 0), 0, W, H); x.clip(); x.font = `800 ${f}px Inter,system-ui,sans-serif`; x.textAlign = 'left'; x.fillStyle = act ? '#fff' : 'rgba(255,255,255,.8)'; if (!act && L > 20) { x.fillText(r.M.nom, a + 2, y - f * .6); } x.restore();
         x.font = `800 ${f}px Inter,system-ui,sans-serif`; x.fillStyle = act ? '#120a02' : 'rgba(255,255,255,.75)'; x.textAlign = 'right'; if (L > f * 2.4 && b < W + 40) x.fillText(`${Math.round(r.maintien || 0)} s`, Math.min(b - 14, W - 8), y + h * .5 + f * .36); }
@@ -93,7 +94,7 @@ export function creerEtapes(cv, { couleur = '#ffb052' } = {}) {
   const x = cv.getContext('2d'); let W = 0, H = 0, q = 1;
   return { taille(w, h) { const d = Math.min(2, window.devicePixelRatio || 1); if (w === W && h === H && d === q) return; W = w; H = h; q = d; cv.width = Math.round(w * d); cv.height = Math.round(h * d); },
     dessiner(sq, t) { x.setTransform(q, 0, 0, q, 0, 0); x.clearRect(0, 0, W, H); const L = sq.ev.filter(e => !e.place), P = [0, 1, 2].map(p => L.filter(e => (e.partie ?? 1) === p)).filter(p => p.length), esp = 14, m = 16, tot = L.reduce((s, e) => s + e.temps, 0), larg = W - m * 2 - esp * (P.length - 1) - 3 * (L.length - P.length), noms = ['Échauffement', 'Exercices', 'Retour au calme']; let a = m; const actif = L.find(e => t < e.haut) || L.at(-1);
-      for (const p of P) { const a0 = a, ici = p.includes(actif); for (const e of p) { const l = Math.max(2, larg * e.temps / tot), f = Math.min(1, Math.max(0, (t - e.t) / e.temps)); x.fillStyle = e === actif ? 'rgba(255,255,255,.34)' : 'rgba(255,255,255,.16)'; x.beginPath(); x.roundRect(a, H * .5, l, 9, 4.5); x.fill(); if (f > 0) { x.fillStyle = couleur; x.beginPath(); x.roundRect(a, H * .5, Math.max(4, l * f), 9, 4.5); x.fill(); } a += l + 3; }
+      for (const p of P) { const a0 = a, ici = p.includes(actif); for (const e of p) { const l = Math.max(2, larg * e.temps / tot), f = Math.min(1, Math.max(0, (t - e.t) / e.temps)); x.fillStyle = e === actif ? 'rgba(255,255,255,.5)' : 'rgba(58,16,14,.45)'; x.beginPath(); x.roundRect(a, H * .5, l, 9, 4.5); x.fill(); if (f > 0) { x.fillStyle = couleur; x.beginPath(); x.roundRect(a, H * .5, Math.max(4, l * f), 9, 4.5); x.fill(); } a += l + 3; }
         if (ici) { x.font = '700 14px Inter,system-ui,sans-serif'; x.fillStyle = 'rgba(255,255,255,.85)'; const n = P.length > 1 ? noms[p[0].partie] : '', w = x.measureText(n).width; x.textAlign = 'left'; x.fillText(n, Math.min(a0, W - m - w), H * .5 - 9); } a += esp - 3; }
       const reste = Math.max(0, sq.fin - .35 - Math.max(t, L[0].t)); x.font = '600 14px Inter,system-ui,sans-serif'; x.textAlign = 'right'; x.fillStyle = 'rgba(255,255,255,.7)'; x.fillText(`reste ${Math.floor(reste / 60)}:${String(Math.floor(reste % 60)).padStart(2, '0')}`, W - m, H * .5 + 28); x.textAlign = 'left'; const i = L.indexOf(actif); x.fillText(`${i + 1} sur ${L.length}`, m, H * .5 + 28); } };
 }
