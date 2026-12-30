@@ -13,12 +13,12 @@ export const THEMES = {
   cycle: ['#7c2c70', '#de6c9c', '#ffcad8', '#602658', '#ffabc9'],
   cartes: ['#4b2ba6', '#9166dc', '#ffd3b8', '#3d2888', '#ffd07a'],
 };
-const PAGES = { defi: 'defi defi90 depart choix90 contrat attente photos passe regles90 bilan90 fin90 semaine detail rappel', seance: 'seance seances parcours niveau conseil consigne combien resultat autres biblio duel duelfin test final finale fin gagne bravo exercice essai plan prog bilanp ressenti materiel question courseq quand nouveau bilan', course: 'course sortie enroute', nutri: 'nutri repas photorepas recette recettes profil courses', sommeil: 'sommeil', forme: 'forme muscles respirer montre questions', cycle: 'cycle', cartes: 'cartes paquet recu moi trophees offre reglages conf choisir' };
+const PAGES = { defi: 'defi defi90 depart choix90 contrat attente photos passe regles90 bilan90 fin90 semaine detail rappel', seance: 'seance seances parcours niveau conseil consigne combien resultat autres biblio duel duelfin test final finale fin gagne bravo exercice essai plan prog bilanp ressenti materiel question courseq quand nouveau bilan', course: 'course sortie enroute', nutri: 'nutri repas photorepas recette recettes profil courses', sommeil: 'sommeil', forme: 'forme muscles respirer montre questions humeur etirer etirement etirfin maux hebdo', cycle: 'cycle', cartes: 'tout cartes paquet recu moi trophees offre reglages conf choisir' };
 const DE = {}; for (const t in PAGES) for (const p of PAGES[t].split(' ')) DE[p] = t;
 export const heureCiel = (h = new Date().getHours()) => h >= 5 && h < 10 ? 'aube' : h >= 10 && h < 17 ? 'jour' : h >= 17 && h < 21 ? 'soir' : 'nuit';
 export const themeDe = ecran => DE[ecran] || heureCiel();
 // la couleur des petites cartes : celle de la partie qu'elles ouvrent
-const CARTES = { pq: 'cartes', nut: 'nutri', cou: 'course', som: 'sommeil', cyc: 'cycle', for: 'forme', mus: 'forme', sou: 'forme', mon: 'forme', que: 'forme', dep: 'defi', d90: 'defi', ph: 'defi', ra: 'defi', tr: 'cartes', rg: 'cartes', off: 'cartes' };
+const CARTES = { pq: 'cartes', nut: 'nutri', cou: 'course', som: 'sommeil', cyc: 'cycle', for: 'forme', mus: 'forme', sou: 'forme', mon: 'forme', que: 'forme', dep: 'defi', d90: 'defi', ph: 'defi', ra: 'defi', tr: 'cartes', rg: 'cartes', off: 'cartes', eti: 'forme', hum: 'forme', mal: 'forme', heb: 'forme', cal: 'forme', tou: 'cartes' };
 export const themeCarte = id => CARTES[id] || 'seance';
 export const PAYS = '<div class="pays" aria-hidden="true"><i class="photo"></i></div>';
 // la photo de chaque partie (mêmes choix dans style.css) ; Unsplash, licence gratuite

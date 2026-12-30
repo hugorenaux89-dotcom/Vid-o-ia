@@ -13,7 +13,7 @@ import { profil, objectif, peser } from './repas.js';
 import { cartesAccueil, brancherCartes } from './accueil.js';
 import { app, $, $$, I, IR, petite, pl, dateFr, vib, info, montrer, boutonReglages, retour, boite, vivre } from './ui.js';
 import { accueil as chezMoi, ctxSeance, partager, seances } from './app.js';
-import { depart as departDefi } from './jour.js';
+import { depart as departDefi } from './jour.js'; import { respirer } from './forme.js'; import { garde } from './soin.js'; import * as Bien from './bien.js';
 
 const E = () => M.etat, vig = c => `<i class="vigp" style="background-image:url(prog/${c}.webp)"></i>`, imgLogo = k => `prog/logo-${k}.webp`, LOGOS = ['depart', 'base', 'montee', 'solide'], NIV = [2, 3, 5, 7, 10];
 const mineur = () => E().profil?.age < 18, adulte = () => E().profil?.age >= 18, minutes = n => `${n} min`, maj = s => s[0].toUpperCase() + s.slice(1);
@@ -31,7 +31,7 @@ const ESSAIS = [
   ['Rien au sol, plutôt debout', [['marche', 8], ['boxe', 12], ['spetit', 10]], 'debout'], ['Plutôt assis', [['amarche', 10], ['aboxe', 10], ['aouvre', 10]], 'assis']];
 export function essayer() {
   montrer('essai', `<div class="page plein">${retour('Retour')}<h1>Aujourd’hui, tu peux faire…</h1><div class="choix-p">${ESSAIS.map(([n, L], i) => `<button data-i="${i}" class="avec-v">${vig(L[1][0])}<b>${n}</b></button>`).join('')}</div><p class="doux pousse" style="padding-top:20px">${STOP} Malade, blessé ou enceinte : demande d’abord à ton médecin.</p></div>`);
-  $('#r').onclick = () => chezMoi(); $$('[data-i]').forEach(b => b.onclick = () => { const [, L] = ESSAIS[b.dataset.i], sq = enchainer(L.map(([c, s], i) => ({ c, s, r: i ? 6 : 0 })), { niveau: 2 }); Son.reveiller(); lancerSeance(ctxSeance, { sq, n: 2, titre: 'Premier essai', sous: '30 secondes', image: imgLogo('essai'), plusDoux: c => plusDoux(c, x => !DOUX[x].mat || DOUX[x].mat === 'mur'), fini: (f, ok) => ok ? bravo(faitsDe(sq, f)) : f < 5 ? essayer() : bravo(faitsDe(sq, f), false) }); });
+  $('#r').onclick = () => chezMoi(); $$('[data-i]').forEach(b => b.onclick = () => { const [, L] = ESSAIS[b.dataset.i], sq = enchainer(L.map(([c, s], i) => ({ c, s, r: i ? 6 : 0 })), { niveau: 2 }); Son.reveiller(); garde(L.map(x => x[0]), () => lancerSeance(ctxSeance, { sq, n: 2, titre: 'Premier essai', sous: '30 secondes', image: imgLogo('essai'), plusDoux: c => plusDoux(c, x => !DOUX[x].mat || DOUX[x].mat === 'mur'), fini: (f, ok) => ok ? bravo(faitsDe(sq, f)) : f < 5 ? essayer() : bravo(faitsDe(sq, f), false) })); });
 }
 // mouvements faits par l'athlète pendant le temps joué : la personne a suivi le même rythme
 function faitsDe(sq, sec) { let n = 0; for (const e of sq.ev) { if (e.place || e.saute || !e.cycle || e.M.tient) continue; const joue = Math.max(0, Math.min(e.temps, sec - (e.n - e.temps))); n += Math.floor(joue / e.cycle); } return n; }
@@ -93,9 +93,12 @@ const ranger = () => { const P = E().prog; if (P) { if (P.faits.length) E().prog
 
 // ---------- A4 : l'accueil ----------
 const faitAuj = P => G.faitLe(P, M.jour());
-function etat(P) { const auj = M.jour(), av = P.msg; if (G.reprendre(P, auj) !== '' || P.msg !== av) M.garder(); return { auj, fait: G.faitLe(P, auj), prevu: G.prevu(P, auj), S: G.duJourProg(P, auj), suite: G.prochaine(P, auj) }; }
+// une douleur notée enlève ses exercices de la séance ; s'il n'en reste pas assez, c'est repos
+function adapte(P, auj) { const X = Bien.exclus(); if (!X.length) return { S: G.duJourProg(P, auj) }; const Pm = { ...P, exclus: [...new Set([...P.exclus, ...X])] }; return Object.keys(DOUX).filter(c => DOUX[c].g !== 'etire' && G.permis(Pm, c)).length < 3 ? { S: G.duJourProg(P, auj), mal: true } : { S: G.duJourProg(Pm, auj) }; }
+export const repos = (d, n) => ({ d, n, s: 180, mal: Bien.ditMaux() + '. Ton corps récupère', prevu: false, dure: '3 min', go: () => respirer() });
+function etat(P) { const auj = M.jour(), av = P.msg; if (G.reprendre(P, auj) !== '' || P.msg !== av) M.garder(); return { auj, fait: G.faitLe(P, auj), prevu: G.prevu(P, auj), ...adapte(P, auj), suite: G.prochaine(P, auj) }; }
 // pour la page du défi 90 jours : la séance du programme remplace celle du jour, tant qu'elle n'est pas faite
-export function duJour() { const P = actuel(); if (!P || faitAuj(P)) return null; const e = etat(P); return { d: 'pompes', n: nivDe(P), prevu: e.prevu, dure: minutes(e.S.minutes), pose: enBoucle(e.S.exos[0]), go: () => lancer(P, e.S) }; }
+export function duJour() { const P = actuel(); if (!P || faitAuj(P)) return null; const e = etat(P); if (e.mal) return repos('pompes', nivDe(P)); return { d: 'pompes', n: nivDe(P), prevu: e.prevu, dure: minutes(e.S.minutes), pose: enBoucle(e.S.exos[0]), go: () => lancer(P, e.S) }; }
 const ligneMarche = P => { if (!marcheUtile(P) || Pas.objectif()) return ''; const ok = P.marche.includes(M.jour()); return `<button class="rang marche ${ok ? 'ok' : ''}" id="mar" aria-pressed="${ok}"><span><b>Marcher 20 minutes</b><small>${ok ? 'Fait aujourd’hui' : 'À ton rythme. Touche quand c’est fait'}</small></span><i class="coche-r">${ok ? I.coche : ''}</i></button>`; };
 const petiteMarche = P => { if (!P || !marcheUtile(P) || Pas.objectif()) return ''; const ok = P.marche.includes(M.jour()); return petite('mar', ok ? I.coche : 'pied', 'Marcher 20 min', ok ? 'Fait aujourd’hui' : 'Touche quand c’est fait', null, ok ? 'ok' : '', `aria-pressed="${ok}"`); };
 export const cartesProg = () => { const P = actuel(), f = E().prog; return petite('pro', 'chemin', 'Mon programme', P ? `${E().progs.length ? `Bloc ${E().progs.length + 1}, semaine` : 'Semaine'} ${P.sem} sur 8, séance ${P.num}` : f?.fini ? 'Bloc suivant : plus dur' : 'Par blocs de 8 semaines', P ? (P.sem - 1) / 8 : null) + petiteMarche(P); };
@@ -109,9 +112,10 @@ export function accueil() {
   if (!P) { if (!E().essai || E().prog?.fini || Object.values(E().disc).some(d => d.niveau)) return false; scene('Ton programme', '8 semaines faites pour toi, même en partant de zéro', '<button class="btn" id="go">Faire mon programme</button>', '', 2, enBoucle('marche'), '#ffb052'); $('#go').onclick = () => commencer(); return true; }
   const e = etat(P), S = e.S, n = nivDe(P), titre = `Semaine\u00a0${P.sem}, séance\u00a0${P.num}`, msg = P.msg && !e.fait ? `<p class="carte mess">${P.msg}</p>` : '';
   if (e.fait) scene('C’est fait.', `Prochaine séance : ${jourDit(e.suite)}`, '<button class="btn second" id="go">Voir mon programme</button>', '', n, victoire, '#ffbe4d');
+  else if (e.mal) scene('Repose-toi aujourd’hui', repos().mal, '<button class="btn" id="go">Respirer 3 minutes</button>', '', n, enBoucle('epaules'), '#ffb052');
   else if (e.prevu) scene(`${titre} : ${S.minutes}\u00a0minutes`, nomF(P, S.foyer), '<button class="btn" id="go">Commencer</button>', msg + (S.adouci ? `<p class="carte mess">${S.adouci}</p>` : ''), n, enBoucle(S.exos[0]), '#ffb052');
   else scene('Repos aujourd’hui', `Prochaine séance : ${jourDit(e.suite)}`, `<button class="btn second" id="go">La faire maintenant, ${minutes(S.minutes)}</button>`, msg, n, enBoucle(P.rep.gene.includes('a') ? 'aepaules' : 'epaules'), '#ffb052');
-  $('#go').onclick = () => e.fait ? monProgramme() : lancer(P, S); return true;
+  $('#go').onclick = () => e.fait ? monProgramme() : e.mal ? respirer() : lancer(P, S); return true;
 }
 
 // ---------- « Mon programme » : le chemin de 8 semaines ----------
@@ -142,7 +146,8 @@ function exercice(c, fin, change) {
 }
 
 // ---------- la séance, puis A6 : « C'était… » ----------
-function lancer(P, S) {
+const lancer = (P, S) => garde([...new Set(S.items.map(x => x.c))], () => lancerSans(P, S));
+function lancerSans(P, S) {
   Son.reveiller(); const n = nivDe(P), sq = enchainer(S.items, { niveau: n }); lancerSeance(ctxSeance, { sq, n, titre: `Semaine ${P.sem}, séance ${P.num}`, sous: `${nomF(P, S.foyer)}<br>${S.minutes} minutes`, image: imgLogo(LOGOS[G.etape8(P.sem)]),
     plusDoux: c => plusDoux(c, x => G.permis(P, x)), mal: c => { if (c && !P.exclus.includes(c)) { P.exclus.push(c); P.mal = c; M.garder(); } }, fini: (f, ok) => { if (!ok && f < 30) { info('Séance arrêtée. Elle reste à faire.'); return chezMoi(); } ressenti(P, S, f, ok, faitsDe(sq, f)); } });
 }

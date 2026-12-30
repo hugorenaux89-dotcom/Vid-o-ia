@@ -2,6 +2,7 @@
 import { DISCIPLINES, CLES, PRETES } from './niveaux.js';
 import { assembler } from './sequence.js';
 import * as M from './memoire.js';
+import { bloque as enPause } from './bien.js';
 const graine = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return () => { h = Math.imul(h ^ h >>> 15, 2246822507); h = Math.imul(h ^ h >>> 13, 3266489909); h ^= h >>> 16; return (h >>> 0) / 4294967296; }; };
 // remplit un bloc jusqu'à la durée voulue, avec les mouvements d'un niveau
 export function bloc(d, n, secondes, rnd = Math.random, simple = false) {
@@ -14,8 +15,8 @@ export function defiDuJour(date = M.jour()) {   // le même pour tout le monde :
   const r = graine('increvable ' + date), L = ['pompes', 'squats', 'abdos'], n = 3 + Math.floor(r() * 4), seul = r() < .4; let ds = L.sort(() => r() - .5).slice(0, seul ? 1 : 2); const part = seul ? 45 : 20;
   const blocs = ds.map(d => bloc(d, n, part, r, true)); return { nom: 'Défi du jour', blocs, dit: ds.map(d => DISCIPLINES[d].nom).join(' et '), date, niveau: 6 };
 }
-const jouables = () => CLES.filter(d => M.possible(d) && M.D(d).niveau > 0);
-export function melange(rnd = Math.random) { let L = jouables(); if (L.length < 2) L = ['pompes', 'squats', 'abdos']; const ds = L.sort(() => rnd() - .5).slice(0, L.length > 2 && rnd() < .5 ? 3 : 2), part = (50 - 5.4 * (ds.length - 1)) / ds.length; return { nom: 'Le mélange', dit: ds.map(d => DISCIPLINES[d].nom).join(', '), blocs: ds.map(d => bloc(d, Math.max(d === 'tractions' ? 4 : 1, M.D(d).niveau || 1), part, rnd)), niveau: Math.max(1, ...ds.map(d => M.D(d).niveau)) }; }
+const jouables = () => CLES.filter(d => M.possible(d) && M.D(d).niveau > 0 && !enPause(d));
+export function melange(rnd = Math.random) { let L = jouables(); if (L.length < 2) { L = ['pompes', 'squats', 'abdos'].filter(d => !enPause(d)); if (L.length < 2) L = ['pompes', 'squats', 'abdos']; } const ds = L.sort(() => rnd() - .5).slice(0, L.length > 2 && rnd() < .5 ? 3 : 2), part = (50 - 5.4 * (ds.length - 1)) / ds.length; return { nom: 'Le mélange', dit: ds.map(d => DISCIPLINES[d].nom).join(', '), blocs: ds.map(d => bloc(d, Math.max(d === 'tractions' ? 4 : 1, M.D(d).niveau || 1), part, rnd)), niveau: Math.max(1, ...ds.map(d => M.D(d).niveau)) }; }
 export function finale(ds = M.finies(), rnd = graine('final')) { const L = ds.slice(0, 4), part = (59 - 5.6 * (L.length - 1)) / L.length; return { nom: 'Le grand final', dit: L.map(d => DISCIPLINES[d].nom).join(', '), blocs: L.map(d => bloc(d, 9, part, rnd)), niveau: 10, finale: true }; }
 export const pretes = () => PRETES.filter(p => !p.blocs || p.blocs.every(b => M.possible(b.d))).map(p => p.blocs ? { ...p, niveau: 5 } : { ...p, ...(() => { const L = jouables(), ds = (L.length ? L : ['pompes']).slice().sort((a, b) => M.D(b).niveau - M.D(a).niveau).slice(0, 3), part = (59 - 5.6 * (ds.length - 1)) / ds.length; return { dit: ds.map(d => DISCIPLINES[d].nom).join(', '), niveau: Math.max(1, ...ds.map(d => M.D(d).niveau)), blocs: ds.map(d => bloc(d, Math.max(d === 'tractions' ? 4 : 1, M.D(d).niveau || 1), part, graine('minute'))) }; })() });
 // Mon défi : code court à envoyer, par exemple « pompes-BBGDC-22 »
@@ -24,7 +25,7 @@ export function decoder(txt) { const m = /(pompes|tractions|squats|abdos|dips)-(
 export const mini = d => ({ pompes: .9, tractions: 3.2, squats: 1.2, abdos: 4, dips: 1.8 })[d];
 export const programmeDefi = o => ({ nom: 'Mon défi', dit: DISCIPLINES[o.d].nom, niveau: 7, blocs: [o.d === 'abdos' ? { d: 'abdos', temps: [...o.suite].map(c => [c, Math.round(o.tempo)]) } : { d: o.d, suite: o.suite, tempo: o.tempo, tempoFin: Math.max(mini(o.d), o.tempo * .85), tenir: 2 }] });
 // ---------- semaine ----------
-export function disciplineDuJour(date = M.jour()) { const L = jouables().filter(d => !M.D(d).fini), T = L.length ? L : jouables(); if (!T.length) return M.etat.courante; let i = 0, d = '2026-01-05'; const n = M.joursEntre(d, date) - 1, sem = Math.floor(n / 7), actifs = 7 - M.etat.repos.length; i = sem * actifs; for (let k = sem * 7; k < n; k++) if (!M.estRepos(M.ajout(d, k))) i++; return T[((i % T.length) + T.length) % T.length]; }
+export function disciplineDuJour(date = M.jour()) { const tous = CLES.filter(d => M.possible(d) && M.D(d).niveau > 0), L = tous.filter(d => !M.D(d).fini), T = L.length ? L : tous; if (!T.length) return M.etat.courante; let i = 0, d = '2026-01-05'; const n = M.joursEntre(d, date) - 1, sem = Math.floor(n / 7), actifs = 7 - M.etat.repos.length; i = sem * actifs; for (let k = sem * 7; k < n; k++) if (!M.estRepos(M.ajout(d, k))) i++; return T[((i % T.length) + T.length) % T.length]; }
 // ---------- badges ----------
 const g = (d, n) => !!M.D(d).gagnes[n], nb = d => Object.keys(M.D(d).gagnes).length;
 export const BADGES = [
