@@ -7,7 +7,7 @@ import { DOUX } from './mouvements.js';
 import { DISCIPLINES } from './niveaux.js';
 import { demoDouce, posture } from './sequence.js';
 import { calme } from './seance.js';
-import { $, $$, I, IR, pl, dateFr, vib, info, montrer, retour, boite, vivre, bruit, enQuittant, rangIc } from './ui.js'; import { im } from './qui.js';
+import { $, $$, I, IR, pl, dateFr, vib, info, montrer, retour, boite, vivre, bruit, enQuittant, rangIc } from './ui.js'; import { vigp } from './qui.js';
 import { ciel, animerCiel } from './decors.js';
 import { litres, ouvrirNutri, recettes, courses } from './repas.js';
 import { forme, sommeil, muscles, respirer, cycle } from './forme.js';
@@ -33,7 +33,7 @@ export function humeurPage(revenir = chez) {
   $$('[data-j]').forEach(b => b.onclick = () => { const j = b.dataset.j, d = boite(`<div class="pile"><h2>${maj(dateFr(j, { weekday: 'long', day: 'numeric', month: 'long' }))}</h2><div class="hum">${B.HUMEURS.map(([n], k) => `<button type="button" data-k="${k}" aria-pressed="${B.humeur(j) === k}">${visage(k)}<span>${n}</span></button>`).join('')}</div><button class="btn lien" data-non>Fermer</button></div>`); d.querySelectorAll('[data-k]').forEach(x => x.onclick = () => { B.noterHumeur(+x.dataset.k, j); vib(20); d.close(); re(); }); });
 }
 // ---------- les étirements guidés ----------
-const vig = c => `<i class="vigp" style="background-image:url(${im(`prog/${c}.webp`)})"></i>`, min = s => s < 150 ? `${Math.round(s / 30) / 2} min`.replace('.', ',') : `${Math.round(s / 60)} min`;
+const vig = c => vigp(c), min = s => s < 150 ? `${Math.round(s / 30) / 2} min`.replace('.', ',') : `${Math.round(s / 60)} min`;
 export function etirer(revenir = chez) {
   const fait = E().etires[M.jour()] || [], ordre = (h => h < 11 ? ['matin', 'dos', 'apres', 'soir'] : h < 18 ? ['dos', 'apres', 'soir', 'matin'] : ['soir', 'apres', 'dos', 'matin'])(new Date().getHours());
   montrer('etirer', `<div class="page">${retour('Retour')}<h1>Étirements</h1><p class="doux" style="margin:10px 0 20px">Choisis ton moment. L’athlète te montre, tu fais comme lui.</p><div class="pile">${ordre.map(k => { const X = B.SUITES[k], L = B.suite(k); return `<button class="grande etire-c" data-k="${k}" ${L.length ? '' : 'disabled'}>${vig(L[0] || X.L[0])}<span><b class="titre">${X.nom}</b><small>${L.length ? `${X.dit}. ${min(B.dureeSuite(k))}` : 'En pause à cause de ta douleur'}</small></span>${fait.includes(k) ? I.coche : I.plus}</button>`; }).join('')}</div>${B.maux().length ? `<p class="carte mess">${B.ditMaux()} : les étirements qui touchent cette zone sont enlevés.</p>` : ''}<p class="doux petit-t" style="margin-top:20px">Ça doit tirer un peu, jamais faire mal. Arrête-toi à la moindre douleur.</p></div>`, { onglet: 'jour' });
@@ -48,7 +48,7 @@ function guider(k, revenir) {
   document.addEventListener('visibilitychange', cache); enQuittant(() => { vit = false; clearInterval(h); document.removeEventListener('visibilitychange', cache); verrou?.release?.().catch(() => {}); }); veille(); poser(0);
   const h = setInterval(() => { const n = performance.now(), d = Math.min(1, (n - der) / 1000); der = n; if (!vit || pause) return; t += d; const r = T - t; if (r <= 0) return suivant(); const s = Math.ceil(r); if (s !== bip) { bip = s; $('#tr').textContent = t < B.PAUSE ? 'Mets-toi en place' : `${Math.min(X.s, s)} s`; } $$('.points b')[i].style.width = `${(100 * t / T).toFixed(1)}%`; }, 100);
   $('#r').onclick = () => etirer(revenir); $('#pa').onclick = () => mettre(!pause); $('#su').onclick = suivant;
-  vivre($('#z'), 5, () => { const d = dm.a - dm.de; return { P: posture(dm, dm.de + .6 + (calme() ? 0 : t) % (d - 1)), expo: 1.08 }; }, `<img class="sec" src="${im(`prog/${L[0]}.webp`)}" alt="">`, { fps: 40 });
+  vivre($('#z'), 5, () => { const d = dm.a - dm.de; return { P: posture(dm, dm.de + .6 + (calme() ? 0 : t) % (d - 1)), expo: 1.08 }; }, vigp(L[0], 'sec'), { fps: 40 });
   if (__ESSAI) window.__etir = { fin, suivant, avancer: s => { t += s; } };
 }
 const __ESSAI = new URLSearchParams(location.search).has('essai');

@@ -500,3 +500,4 @@ h1,h2,h3,.titre,.gros,.chiffres b,.geant,.derriere{font-style:normal;letter-spac
 @media(min-width:600px){.ciel{overflow:visible}[data-t=nutri] .ciel .pays .photo{background-position:50% 70%}}
 @media(max-width:350px){.onglets button{font-size:11px;letter-spacing:-.045em;min-width:0}}
 [data-t=seance] .pays .photo{opacity:.2}
+.vigp.sec{display:block;width:min(56%,220px);height:auto;aspect-ratio:1;margin:auto;border-radius:28px}

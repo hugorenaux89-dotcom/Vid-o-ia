@@ -7,7 +7,7 @@ import * as Pas from './pas.js';
 import { DOUX, plusDoux } from './mouvements.js';
 import { enchainer, demoDouce, posture } from './sequence.js';
 import { lancerSeance, calme } from './seance.js';
-import { athlete3D } from './athlete.js'; import { im } from './qui.js';
+import { athlete3D } from './athlete.js'; import { vigp, im } from './qui.js';
 import { filmer, pinceau, fond, rond, disque, perso, img, lettres } from './partage.js'; import { ENCRE, DOUX as DOUXC } from './themes.js'; import { bouge, brancherBouge, maintenant, blocNow, brancherNow, gains, gainSerie, gainDefi, partagerJour } from './maintenant.js';
 import { profil, objectif, peser } from './repas.js';
 import { cartesAccueil, brancherCartes } from './accueil.js';
@@ -15,7 +15,7 @@ import { app, $, $$, I, IR, petite, pl, dateFr, vib, info, montrer, boutonReglag
 import { accueil as chezMoi, ctxSeance, partager, seances } from './app.js';
 import { depart as departDefi } from './jour.js'; import { respirer } from './forme.js'; import { garde } from './soin.js'; import * as Bien from './bien.js';
 
-const E = () => M.etat, vig = c => `<i class="vigp" style="background-image:url(${im(`prog/${c}.webp`)})"></i>`, imgLogo = k => im(`prog/logo-${k}.webp`), LOGOS = ['depart', 'base', 'montee', 'solide'], NIV = [2, 3, 5, 7, 10];
+const E = () => M.etat, vig = c => vigp(c), imgLogo = k => im(`prog/logo-${k}.webp`), LOGOS = ['depart', 'base', 'montee', 'solide'], NIV = [2, 3, 5, 7, 10];
 const mineur = () => E().profil?.age < 18, adulte = () => E().profil?.age >= 18, minutes = n => `${n} min`, maj = s => s[0].toUpperCase() + s.slice(1);
 const nomF = (P, f) => P.rep.gene.includes('a') && f === 'debout' ? G.NOMF.assis : G.NOMF[f];
 const nomBut = k => k === 'muscle' && !adulte() ? 'Prendre de la force' : G.BUTS[k][0], jourDit = (j, auj = M.jour()) => j === auj ? 'aujourd’hui' : j === M.ajout(auj, 1) ? 'demain' : dateFr(j, { weekday: 'long', day: 'numeric', month: 'long' });
@@ -141,7 +141,7 @@ function detail(s, n) {
 function exercice(c, fin, change) {
   const P = actuel(), X = DOUX[c], orig = Object.keys(P.rempl).find(k => P.rempl[k] === c), R = change ? G.remplacants(P, orig || c).filter(x => x !== c) : [];
   montrer('exercice', `<div class="page plein">${retour('Séance')}<div class="vie heros demo" id="z"></div><h1>${X.nom}</h1><p class="doux" style="margin-top:6px">${X.muscles}</p><p style="margin-top:14px">${X.aide[0]}</p><p class="doux" style="margin-top:10px">À éviter : ${X.erreur[0].toLowerCase() + X.erreur.slice(1)}</p><div class="pile pousse">${R.length ? '<button class="btn second" id="re">Remplacer cet exercice</button>' : ''}${orig && change ? `<button class="btn lien" id="or">Remettre : ${DOUX[orig].nom.toLowerCase()}</button>` : ''}</div></div>`);
-  vivre($('#z'), nivDe(P), enBoucle(c), `<img class="sec" src="${im(`prog/${c}.webp`)}" alt="">`); $('#r').onclick = fin; if ($('#or')) $('#or').onclick = () => { delete P.rempl[orig]; M.garder(); fin(); };
+  vivre($('#z'), nivDe(P), enBoucle(c), vigp(c, 'sec')); $('#r').onclick = fin; if ($('#or')) $('#or').onclick = () => { delete P.rempl[orig]; M.garder(); fin(); };
   if ($('#re')) $('#re').onclick = () => { const d = boite(`<div class="pile"><h2>Remplacer par…</h2><div class="rangs">${R.map(x => `<button class="rang exo" data-x="${x}">${vig(x)}<span><b>${DOUX[x].nom}</b><small>${DOUX[x].muscles}</small></span></button>`).join('')}</div><button class="btn lien" data-non>Annuler</button></div>`); d.querySelectorAll('[data-x]').forEach(b => b.onclick = () => { P.rempl[orig || c] = b.dataset.x; M.garder(); d.close(); fin(); info(`${DOUX[b.dataset.x].nom} : c’est noté pour les prochaines séances aussi.`); }); };
 }
 
