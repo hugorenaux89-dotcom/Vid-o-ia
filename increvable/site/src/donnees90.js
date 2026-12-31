@@ -9,7 +9,7 @@ export const REGLES = {
   reseaux: { nom: 'Limiter les réseaux', ic: 'sablier' }, mediter: { nom: 'Méditer', ic: 'calme' }, appeler: { nom: 'Appeler un proche', ic: 'voix' }, sucre: { nom: 'Boisson sans sucre', ic: 'goutte' }, cuisine: { nom: 'Préparer mon repas', ic: 'marmite' },
 };
 export const NEUF = ['seance', 'eau', 'fast', 'table', 'dehors', 'bouger', 'pas', 'sommeil', 'merci'];
-export const COULEURS = ['#24382c', '#b23a0a', '#c0beb1', '#1c211d', '#626367', '#dddbd2'], ICONES = ['eclair', 'coeur', 'livre', 'crayon', 'route', 'plume', 'marmite', 'soleil', 'calme', 'note', 'boite', 'reveil'];
+export const COULEURS = ['#ff5a1f', '#c23a00', '#ff9a57', '#15161a', '#7a7d86', '#ffb18c'], ICONES = ['eclair', 'coeur', 'livre', 'crayon', 'route', 'plume', 'marmite', 'soleil', 'calme', 'note', 'boite', 'reveil'];
 // ---------- programmes ----------
 // sport : jours de sport par semaine conseillés (0 = dimanche) ; ordre : disciplines qui tournent
 export const PROGRAMMES = [
@@ -36,8 +36,8 @@ Reste humble, reste chaud.|Tu fais partie de ceux qui finissent.|La dernière es
 Presque. Alors encore.|Ton souffle, ton rythme, ta règle.|Tu ne négocies plus.|Le bout est là. Marche.|Rappelle-toi le premier jour.|Tu n’as plus rien à prouver. Finis.|Reste simple, reste droit.|Trois cases. Ta signature t’attend.|Demain, tu y es.|C’est aujourd’hui.`.split(/[|\n]/);
 // ---------- cartes ----------
 export const RARETES = [
-  { nom: 'Pierre', coul: '#626367', chance: 50, poudre: 2, prix: 4, niveau: 1 }, { nom: 'Acier', coul: '#5c646c', chance: 26, poudre: 4, prix: 8, niveau: 4 }, { nom: 'Feu', coul: '#c0beb1', chance: 14, poudre: 8, prix: 16, niveau: 8 },
-  { nom: 'Lave', coul: '#24382c', chance: 6, poudre: 16, prix: 32, niveau: 9 }, { nom: 'Or', coul: '#e0a01f', chance: 3, poudre: 30, prix: 60, niveau: 10 }, { nom: 'Légende', coul: '#ff86b0', chance: 1, poudre: 50, prix: 100, niveau: 10 },
+  { nom: 'Pierre', coul: '#8b8d96', chance: 50, poudre: 2, prix: 4, niveau: 1 }, { nom: 'Acier', coul: '#7f96aa', chance: 26, poudre: 4, prix: 8, niveau: 4 }, { nom: 'Feu', coul: '#ff8a3d', chance: 14, poudre: 8, prix: 16, niveau: 8 },
+  { nom: 'Lave', coul: '#e8440a', chance: 6, poudre: 16, prix: 32, niveau: 9 }, { nom: 'Or', coul: '#e0a01f', chance: 3, poudre: 30, prix: 60, niveau: 10 }, { nom: 'Légende', coul: '#ff86b0', chance: 1, poudre: 50, prix: 100, niveau: 10 },
 ];
 // d, c : mouvement montré ; q : moment du mouvement (0 à 1) ; n : matière ; az : angle
 export const LEGENDES = [

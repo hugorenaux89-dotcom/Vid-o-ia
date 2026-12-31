@@ -10,7 +10,7 @@ export const texteConditions = (I = X) => [['Ce qu’on achète', 'Ravigo + est
   ['Le prix', '2,99 € par mois, ou 19,99 € par an, taxes comprises. Le prix est affiché en entier avant de payer.'],
   ['Le paiement', 'Il se fait par carte, sur la page sûre du service de paiement. Ravigo ne voit pas le numéro de ta carte. L’abonnement continue tout seul, chaque mois ou chaque année, jusqu’à ce que tu l’arrêtes. Pour l’abonnement d’un an, un message te prévient avant le renouvellement.'],
   ['Avoir l’âge', 'Il faut avoir 18 ans pour payer. Avant 18 ans, c’est un parent qui achète.'],
-  ['Arrêter', 'Dans l’appli : « Progrès », « Ravigo + », « Arrêter mon abonnement ». C’est gratuit et immédiat. Ravigo + reste ouvert jusqu’à la fin de la période déjà payée. Tes notes restent toujours.'],
+  ['Arrêter', 'Dans l’appli : « Moi », « Ravigo + », « Arrêter mon abonnement ». C’est gratuit et immédiat. Ravigo + reste ouvert jusqu’à la fin de la période déjà payée. Tes notes restent toujours.'],
   ['Changer d’avis', `Tu as 14 jours après l’achat pour changer d’avis, sans donner de raison. Écris à ${b(I.editeur.email)} avec ton code. Tu es remboursé en entier, sur la même carte, en 14 jours au plus.`],
   ['Si ça ne marche pas', `Écris à ${b(I.editeur.email)}. Le service doit marcher comme il est décrit ici : c’est la garantie légale de conformité. Sinon, il est réparé ou remboursé.`],
   ['Si on n’est pas d’accord', `Tu peux demander gratuitement l’aide du médiateur de la consommation : ${b(I.editeur.mediateur)}.<br>La loi française s’applique.`]];

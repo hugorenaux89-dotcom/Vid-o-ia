@@ -4,7 +4,7 @@ import * as M from './memoire.js';
 import * as Plus from './abonnement.js';
 import { ageConnu, demanderNaissance } from './naissance.js';
 import { eclats } from './vie.js';
-import { $, $$, IR, boite, dateFr, esc, photo, info, montrer, rangIc, retour, vib, bruit } from './ui.js';
+import { $, $$, IR, boite, dateFr, esc, heros, info, montrer, rangIc, retour, vib, bruit } from './ui.js';
 import { bilanMois, menus, styles } from './plusfonctions.js';
 import { conditions } from './legal.js';
 const E = () => M.etat, NB = ' ';
@@ -15,7 +15,7 @@ const coche = x => x === 1 ? `<i class="oui" role="img" aria-label="Oui">${IR.ok
 const tableHtml = () => `<div class="carte lp" role="table" aria-label="Gratuit et Ravigo +"><div role="row"><span role="columnheader"><span class="cache">Fonction</span></span><b role="columnheader">Gratuit</b><b role="columnheader" class="pl">+</b></div>${TABLE.map(([t, a, b]) => `<div role="row"><span role="cell">${t}</span><span role="cell">${coche(a)}</span><span role="cell" class="pl">${coche(b)}</span></div>`).join('')}</div>`;
 const bientot = `<section><h2>Bientôt</h2><div class="carte">${BIENTOT.map(([a, b]) => `<div class="ligne"><span>${a}<small>${b}</small></span><em>Bientôt</em></div>`).join('')}</div></section>`;
 const android = () => { try { if (/^android-app:/.test(document.referrer) || /[?&]appli=android/.test(location.search)) sessionStorage.setItem('ra', '1'); return sessionStorage.getItem('ra') === '1'; } catch { return false; } };
-const teteHtml = (h, p) => `<section class="une"><img class="une-p" src="${photo('repas')}" width="1000" height="900" alt=""><div class="une-t"><h1>${h}</h1><p>${p}</p></div></section>`;
+const teteHtml = (h, p) => `<section class="hero haut-h h-squats offre-h"><img class="affiche" src="${heros('squats')}" width="1080" height="720" alt=""><i class="voile"></i><div class="txt"><h1>${h}</h1><p>${p}</p></div></section>`;
 let formule = 'an';
 export function offre(revenir) {
   if (Plus.actif()) return monPlus(revenir); const age = ageConnu();

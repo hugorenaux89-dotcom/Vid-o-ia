@@ -52,9 +52,9 @@ function chiffre() {
 }
 async function afficheJour() {
   await lettres(); const o = chiffre(), d = o.d || E().courante, c = document.createElement('canvas'); c.width = 1080; c.height = 1920; const x = c.getContext('2d'), T = pinceau(x), auj = M.jour(), n = Math.min(10, Math.max(1, M.D(d).niveau)), L = await img(logo(d, n)).catch(() => null); fond(x); disque(x, 1010, 430);
-  T(dateFr(auj, { weekday: 'long', day: 'numeric', month: 'long' }), 190, '700 46px Figtree', DOUX); T(o.v, 460, '700 300px Figtree', 'or', 960); T(o.mot, 548, '700 66px Figtree', ENCRE);
+  T(dateFr(auj, { weekday: 'long', day: 'numeric', month: 'long' }), 190, '800 46px Inter', DOUX); T(o.v, 460, '800 300px Inter', 'or', 960); T(o.mot, 548, '800 66px Inter', ENCRE);
   const A = await athlete3D().catch(() => null); if (A) { const q = A.q, w = A.w, h = A.h, v = A.vu; A.q = 1; A.taille(1080, 720); A.niveau(n); const v0 = enAction(d)(0); A.rendre(v0.P, { ...v0, dt: 0 }); perso(x, A, 0, 650, 1080, 720); A.q = q; if (w) A.taille(w, h); A.vu = v && null; } else x.drawImage(await img(heros(d)), 0, 650, 1080, 720);
-  const s = M.serie(), mot = [s ? `${pl(s, 'jour')} d’affilée` : '', `${pl(M.nbLogos(), 'logo')} sur 50`].filter(Boolean).join('   ·   '); if (L) rond(x, L, 455, 1500, 170, .24); T(mot, 1730, '700 46px Figtree', ENCRE); T('Ravigo', 1840, '700 84px Figtree', 'or');
+  const s = M.serie(), mot = [s ? `${pl(s, 'jour')} d’affilée` : '', `${pl(M.nbLogos(), 'logo')} sur 50`].filter(Boolean).join('   ·   '); if (L) rond(x, L, 455, 1500, 170, .24); T(mot, 1730, '800 46px Inter', ENCRE); T('Ravigo', 1840, '800 84px Inter', 'or');
   return new Promise((ok, non) => c.toBlob(b => b ? ok(b) : non(Error('image')), 'image/png'));
 }
 export const partagerJour = () => { Son.reveiller(); vib(20); partager({ image: afficheJour }, 'Ma journée sur Ravigo'); };

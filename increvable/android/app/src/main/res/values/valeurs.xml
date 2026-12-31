@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="nom">Ravigo</string>
-    <color name="fond">#24382c</color>
+    <color name="fond">#ff5a1f</color>
     <style name="Clair" parent="@android:style/Theme.Material.Light.NoActionBar">
         <item name="android:windowBackground">@color/fond</item>
         <item name="android:colorBackground">@color/fond</item>

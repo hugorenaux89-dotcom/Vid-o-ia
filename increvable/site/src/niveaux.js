@@ -1,16 +1,16 @@
 // ─────────── TOUS LES RÉGLAGES DU JEU SONT ICI ───────────
 // Les 10 niveaux ont le même nom et la même couleur dans toutes les disciplines.
 export const NIVEAUX = [
-  { nom: 'Débutant', couleur: '#6a6f68', phrase: 'Tout le monde commence ici.' },
-  { nom: 'Motivé', couleur: '#a25a30', phrase: 'La première braise est allumée.' },
-  { nom: 'Régulier', couleur: '#a5552a', phrase: 'Tu reviens. C’est ça, la force.' },
-  { nom: 'Solide', couleur: '#a85024', phrase: 'Plus rien ne te fait trembler.' },
-  { nom: 'Costaud', couleur: '#ab4b1e', phrase: 'Ça commence à se voir.' },
-  { nom: 'Athlète', couleur: '#ae4619', phrase: 'Ton corps suit le rythme.' },
-  { nom: 'Guerrier', couleur: '#b04214', phrase: 'Tu ne recules plus.' },
-  { nom: 'Machine', couleur: '#b23e10', phrase: 'Rien ne t’arrête.' },
-  { nom: 'Titan', couleur: '#b23a0a', phrase: 'Le sol tremble quand tu arrives.' },
-  { nom: 'Inarrêtable', couleur: '#a33207', phrase: 'Le dernier. Le plus dur.' },
+  { nom: 'Débutant', couleur: '#7a7d86', phrase: 'Tout le monde commence ici.' },
+  { nom: 'Motivé', couleur: '#d9622b', phrase: 'La première braise est allumée.' },
+  { nom: 'Régulier', couleur: '#e0591f', phrase: 'Tu reviens. C’est ça, la force.' },
+  { nom: 'Solide', couleur: '#e65216', phrase: 'Plus rien ne te fait trembler.' },
+  { nom: 'Costaud', couleur: '#ec4b0f', phrase: 'Ça commence à se voir.' },
+  { nom: 'Athlète', couleur: '#ee4409', phrase: 'Ton corps suit le rythme.' },
+  { nom: 'Guerrier', couleur: '#e63d05', phrase: 'Tu ne recules plus.' },
+  { nom: 'Machine', couleur: '#da3603', phrase: 'Rien ne t’arrête.' },
+  { nom: 'Titan', couleur: '#cb2f00', phrase: 'Le sol tremble quand tu arrives.' },
+  { nom: 'Inarrêtable', couleur: '#b82800', phrase: 'Le dernier. Le plus dur.' },
 ];
 // Un mouvement :
 //   nom : mot affiché ; dit : mot de la voix (si différent) ; muscles : texte ; f : force de chaque groupe de muscles, de 0 à 1

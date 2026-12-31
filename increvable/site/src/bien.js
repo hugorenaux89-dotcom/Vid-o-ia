@@ -5,7 +5,7 @@ import { DOUX } from './mouvements.js';
 import { CLES } from './niveaux.js';
 const E = () => M.etat;
 // ---------- humeur : un seul bouton par jour ----------
-export const HUMEURS = [['Bien', '#b7cbb5'], ['Moyen', '#e2d3a4'], ['Stressé', '#dcb09a'], ['Fatigué', '#b9c3d1']];
+export const HUMEURS = [['Bien', '#7fecb4'], ['Moyen', '#ffd36b'], ['Stressé', '#ff9d6c'], ['Fatigué', '#a9b9ff']];
 export const humeur = (j = M.jour()) => E().humeurs[j];
 export function noterHumeur(h, j = M.jour()) { if (E().humeurs[j] === h) delete E().humeurs[j]; else E().humeurs[j] = h; M.garder(); return E().humeurs[j]; }
 export const jours = (n, auj = M.jour()) => Array.from({ length: n }, (_, i) => M.ajout(auj, i - n + 1));

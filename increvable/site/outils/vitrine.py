@@ -12,8 +12,3 @@ for k, (L, fixe) in F.items():
     I = [lire(k, i).resize((380, 822), Image.LANCZOS) for i in L]; T = [100] * len(L); T[-1] = 1600 if k != 'seance' else 100
     I[0].save(f'{o}/{k}.webp', save_all=True, append_images=I[1:], duration=T, loop=0, quality=52, method=4); lire(k, fixe).resize((420, 909), Image.LANCZOS).save(f'{o}/{k}-fixe.webp', quality=80, method=6)
     print(k, os.path.getsize(f'{o}/{k}.webp') // 1000, 'Ko')
-# un écran pareil pour les deux athlètes n'est gardé qu'une fois
-if '/f/' in o:
-    for n in os.listdir(o):
-        h = os.path.join(o.replace('/f/', '/'), n)
-        if os.path.exists(h) and open(h, 'rb').read() == open(os.path.join(o, n), 'rb').read(): os.remove(os.path.join(o, n))

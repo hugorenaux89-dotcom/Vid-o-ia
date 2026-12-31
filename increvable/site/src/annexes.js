@@ -47,7 +47,7 @@ function graphe() {
 // ---------- autres séances ----------
 export function autres() {
   const L = P.pretes(), J = P.defiDuJour(), fait = E().defis.includes(M.jour()), sec = p => `${Math.round(assembler(p.blocs, { sansSaut: E().reglages.sansSaut }).effort)} s`;
-  montrer('autres', `<div class="page">${retour('Muscu')}<h1>Plus de séances</h1>
+  montrer('autres', `<div class="page">${retour('Sport')}<h1>Plus de séances</h1>
   <section><h2>Courtes</h2><div class="rangs">${rangIc('defi', 'eclair', 'Défi du jour', fait ? 'Fait aujourd’hui' : `${J.dit}, ${sec(J)}`)}${rangIc('mel', 'mur', 'Le mélange', '2 ou 3 exercices en 50 s')}${E().essai ? '' : rangIc('ess', 'pied', 'Premier essai', '30 secondes tout en douceur')}</div></section>
   <section><h2>À deux</h2><div class="rangs">${rangIc('duel', 'muscle', 'Duel', 'Deux personnes, un seul téléphone')}${rangIc('def', 'crayon', 'Créer une séance', 'Et l’envoyer à un ami')}</div></section>
   <section><h2>Pour t’aider</h2><div class="rangs">${rangIc('bib', 'livre', 'Tous les mouvements', '42 mouvements en 3D')}${rangIc('sem', 'lune', 'Ma semaine', 'Tes jours de sport et de repos')}</div></section>

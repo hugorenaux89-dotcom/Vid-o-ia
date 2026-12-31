@@ -20,7 +20,7 @@ export const MATIERES = [
   { ombre: [.50, .21, .03], metal: [.95, .58, .15], eclat: [1, .92, .7], poli: 1.15, grain: 0, muscle: [2.3, 1.75, .75] },
 ];
 // le personnage de l'appli : corps noir, lignes de lumière blanche, muscles rouges au travail. Le même à tous les niveaux.
-export const MANNEQUIN = { ombre: [.42, .41, .40], metal: [.82, .81, .79], eclat: [1, 1, 1], poli: .35, grain: 0, muscle: [1.5, .27, .08], tissu: [.07, .07, .08], lisere: [.07, .07, .08], trait: 0 };
+export const MANNEQUIN = { ombre: [.03, .03, .034], metal: [.16, .16, .175], eclat: [.7, .72, .8], poli: .5, grain: 0, muscle: [1.9, .10, .07], tissu: [.05, .05, .056], lisere: [.05, .05, .056], trait: 1 };
 const VS = `
 attribute vec4 si; attribute vec4 sw; attribute vec4 det; attribute vec4 grp; attribute vec4 chev;
 uniform mat4 os[NB]; uniform float echelle, phase; uniform float force[${NG}];

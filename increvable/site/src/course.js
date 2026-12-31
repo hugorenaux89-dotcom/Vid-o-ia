@@ -3,34 +3,34 @@ import { bloque, ditMaux, maux } from './bien.js';
 import * as M from './memoire.js';
 import * as S from './sante.js';
 import { SPORTS, FAMILLES, CLES_SPORTS, estSport } from './sports.js';
-import { $, $$, CADRE, I, IR, icSport, pl, dateFr, esc, vib, info, montrer, retour, rangIc, entete, bandeau, boite, bruit, enQuittant } from './ui.js';
+import { $, $$, CADRE, I, IR, icSport, pl, dateFr, esc, vib, info, montrer, retour, rangIc, entete, pastille, boite, bruit, enQuittant } from './ui.js';
 import { ciel, animerCiel } from './decors.js';
 import { pouls, brancherPouls, direct, importer, montre } from './montre.js';
 import { carteHtml, poserCarte, segments } from './carte.js';
-import { seances, bienvenue } from './app.js'; import { carnet } from './carnet.js'; import { rangPlan, planCourse } from './plancourse.js';
+import { seances, bienvenue } from './app.js'; import { carnet } from './carnet.js'; import { rangPlan, planCourse } from './plancourse.js'; import { laFlamme } from './accueil.js';
 const E = () => M.etat, court = j => dateFr(j, { day: 'numeric', month: 'long' }), nom = k => esc(S.nomSport(k)), lundi = () => M.ajout(M.jour(), -((M.semaine(M.jour()) + 6) % 7)), somme = (L, q) => L.reduce((a, s) => a + s[q], 0); let sport = 'course';
 export const trajet = (t, c = '') => t.length > 2 ? `<svg class="trajet ${c}" viewBox="-60 -60 1120 1120" role="img" aria-label="Dessin du trajet"><polyline class="ombre-t" points="${t.map(p => p.join()).join(' ')}"/><polyline points="${t.map(p => p.join()).join(' ')}"/><circle cx="${t[0][0]}" cy="${t[0][1]}" r="22" class="dep"/><circle cx="${t.at(-1)[0]}" cy="${t.at(-1)[1]}" r="22" class="arr"/></svg>` : '';
 const rang = (s, seul) => { const km = s.m && SPORTS[s.sp].d; return `<button class="rang" data-s="${E().sorties.indexOf(s)}">${s.t.length > 2 ? trajet(s.t, 'mini') : `<span class="ic-c">${icSport(s.sp)}</span>`}<span><b>${S.dite(S.mesure(s))}</b><small>${seul ? '' : `${nom(s.sp)}, `}${dateFr(s.j, { day: 'numeric', month: seul ? 'long' : 'short' })}${km ? `, ${S.dite(S.duree(s.s))}` : s.e ? `, ${S.EFFORTS[s.e].toLowerCase()}` : ''}</small></span>${I.plus}</button>`; };
-// ---------- Muscu : deux volets, à la maison (sans matériel) et en salle ----------
-export const volets = i => `<div class="volets" role="group" aria-label="Choisir">${[['À la maison', 0], ['En salle', 2]].map(([t, k]) => `<button type="button" data-vo="${k}" aria-pressed="${k === i}">${t}</button>`).join('')}</div>`;
-export const brancherVolets = () => $$('[data-vo]').forEach(b => b.onclick = () => b.dataset.vo === '2' ? carnet() : seances());
+// ---------- l'onglet Sport : trois volets, la musculation sans matériel, la salle et mes sports ----------
+export const volets = i => `<div class="volets" role="group" aria-label="Choisir">${[['Musculation', 0], ['En salle', 2], ['Mes sports', 1]].map(([t, k]) => `<button type="button" data-vo="${k}" aria-pressed="${k === i}">${t}</button>`).join('')}</div>`;
+export const brancherVolets = () => $$('[data-vo]').forEach(b => b.onclick = () => b.dataset.vo === '1' ? sports() : b.dataset.vo === '2' ? carnet() : seances());
 export function sports() {
   if (!M.commence() && !E().sorties.length) return bienvenue(); const L = E().sports; if (!L.length) return choisirSports();
   const l = lundi(), sem = E().sorties.filter(s => s.j >= l), J = Array.from({ length: 7 }, (_, i) => somme(sem.filter(s => s.j === M.ajout(l, i)), 's')), max = Math.max(1800, ...J), tot = somme(sem, 's'), auj = (M.semaine(M.jour()) + 6) % 7, der = [...E().sorties].reverse().slice(0, 4);
   const dit = k => { const n = sem.filter(s => s.sp === k).length, d = E().sorties.findLast(s => s.sp === k); return n ? `${n} fois cette semaine` : d ? `Le ${dateFr(d.j, { day: 'numeric', month: 'short' })}` : 'À commencer'; };
-  montrer('sports', `<div class="page">${entete('<h1>Sports</h1>')}${bandeau('sports')}
+  montrer('sports', `<div class="page">${entete('<h1>Sport</h1>', pastille())}${volets(1)}
   <section class="carte sem-s"><p><small>Cette semaine</small><b>${tot ? S.dite(S.duree(tot)) : '0 min'}</b><span>${sem.length ? pl(sem.length, 'séance') : 'Touche un sport pour noter'}</span></p><div class="sem-b" role="img" aria-label="${J.map((s, i) => `${dateFr(M.ajout(l, i), { weekday: 'long' })} : ${s ? S.dite(S.duree(s)) : 'rien'}`).join(', ')}">${J.map((s, i) => `<span class="${i === auj ? 'auj' : ''}"><i style="height:${s ? Math.max(8, 100 * s / max).toFixed(0) : 0}%"></i><em>${'LMMJVSD'[i]}</em></span>`).join('')}</div></section>
   <div class="sports-g">${L.map(k => `<button class="sp-t" data-sp="${k}"><span class="ic-c">${icSport(k)}</span><b>${nom(k)}</b><small>${dit(k)}</small></button>`).join('')}<button class="sp-t plus" id="choix"><span class="ic-c">+</span><b>Ajouter</b><small>Ou enlever un sport</small></button></div>
   <section><div class="rangs">${rangIc('mon', 'montre', 'Ma montre', 'Ajouter une séance de ma montre')}</div></section>
   ${der.length ? `<section><h2>Dernières séances</h2><div class="rangs">${der.map(s => rang(s)).join('')}</div></section>` : ''}</div>`, { onglet: 'seance' });
-  $$('[data-sp]').forEach(b => b.onclick = () => course(sports, b.dataset.sp)); $('#choix').onclick = () => choisirSports(); $('#mon').onclick = () => montre(sports); $$('[data-s]').forEach(b => b.onclick = () => sortie(E().sorties[b.dataset.s], false, sports));
+  brancherVolets(); $('#fla').onclick = laFlamme; $$('[data-sp]').forEach(b => b.onclick = () => course(sports, b.dataset.sp)); $('#choix').onclick = () => choisirSports(); $('#mon').onclick = () => montre(sports); $$('[data-s]').forEach(b => b.onclick = () => sortie(E().sorties[b.dataset.s], false, sports));
 }
 // cocher ses sports : tout sur une page, gardé à chaque toucher
 export function choisirSports() {
   const n = () => E().sports.length, mot = () => `C’est bon${n() > 1 ? `, ${n()} sports` : ''}`;
-  montrer('choixsport', `<div class="page avec-colle">${entete('<h1>Sports</h1>')}<h2 class="t-l">Quels sports tu fais ?</h2><p class="doux sous-t">Coche les tiens. Tu peux changer quand tu veux.</p>
+  montrer('choixsport', `<div class="page avec-colle">${entete('<h1>Sport</h1>')}${volets(1)}<h2 class="t-l">Quels sports tu fais ?</h2><p class="doux sous-t">Coche les tiens. Tu peux changer quand tu veux.</p>
   ${FAMILLES.map((t, f) => `<section><h2>${t}</h2><div class="coches">${CLES_SPORTS.filter(k => SPORTS[k].f === f).map(k => `<button type="button" data-sp="${k}" aria-pressed="${E().sports.includes(k)}"><span class="ic-c">${icSport(k)}</span><b>${nom(k)}</b><i class="ok-c">${I.coche}</i></button>`).join('')}</div></section>`).join('')}</div><div class="colle" ${n() ? '' : 'hidden'}><button class="btn" id="ok">${mot()}</button></div>`, { onglet: 'seance' });
-  const mettre = (b, oui) => { S.cocher(b.dataset.sp, oui); M.garder(); vib(15); b.setAttribute('aria-pressed', oui); $('b', b).textContent = S.nomSport(b.dataset.sp); $('#ok').textContent = mot(); $('.colle').hidden = !n(); };
+  brancherVolets(); $('[data-vo="1"]').onclick = () => {}; const mettre = (b, oui) => { S.cocher(b.dataset.sp, oui); M.garder(); vib(15); b.setAttribute('aria-pressed', oui); $('b', b).textContent = S.nomSport(b.dataset.sp); $('#ok').textContent = mot(); $('.colle').hidden = !n(); };
   $$('.coches [data-sp]').forEach(b => b.onclick = () => { const oui = b.getAttribute('aria-pressed') !== 'true'; b.dataset.sp === 'autre' && oui ? quelSport(() => mettre(b, true)) : mettre(b, oui); }); $('#ok').onclick = () => sports();
 }
 function quelSport(fin) { const d = boite(`<div class="pile"><h2>Quel sport ?</h2><label class="hn">Son nom<input class="champ" id="nsp" maxlength="24" value="${esc(E().sportNom)}" placeholder="Escrime, squash…" autocomplete="off"></label><button class="btn" id="ok">Garder</button><button class="btn lien" data-non>Annuler</button></div>`), q = d.querySelector('#nsp'), b = d.querySelector('#ok'), voir = () => { b.disabled = !q.value.trim(); }; voir(); q.oninput = voir; b.onclick = () => { E().sportNom = q.value.trim(); d.close(); fin(); }; }

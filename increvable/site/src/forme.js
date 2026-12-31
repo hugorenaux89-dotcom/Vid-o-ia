@@ -2,19 +2,19 @@
 import * as M from './memoire.js';
 import * as S from './sante.js';
 import { calme } from './seance.js';
-import { ESSAI, $, $$, I, pl, dateFr, vib, info, montrer, retour, boite, vivre, bruit, enQuittant, rangIc, pli, rond, IR, entete, bandeau } from './ui.js'; import { COULEUR } from './themes.js';
+import { ESSAI, $, $$, I, pl, dateFr, vib, info, montrer, retour, boite, vivre, bruit, enQuittant, rangIc, pli, rond, IR, entete } from './ui.js'; import { COULEUR } from './themes.js';
 import { ciel, animerCiel } from './decors.js';
 import { CLES } from './niveaux.js';
 import * as Pas from './pas.js'; import { maJournee, brancherJournee } from './accueil.js'; import { montre } from './montre.js'; import { questions } from './questions.js'; import { etirer, mauxPage, humeurPage, bilanSemaine, visage } from './soin.js'; import { humeur, HUMEURS, maux, ditMaux } from './bien.js'; import { tuileTension, tension } from './tension.js'; import { rangFiche, fiche } from './fiche.js'; import { mots, motDuJour } from './mots.js'; import { esc } from './ui.js';
 const E = () => M.etat, nivMax = () => Math.max(1, ...CLES.map(d => M.D(d).niveau)), maj = s => s[0].toUpperCase() + s.slice(1);
-const BLEU = '#2f6a8a'; let quandNuit = () => {}; export const surNuit = f => { quandNuit = f; };
+const BLEU = '#2f8fff'; let quandNuit = () => {}; export const surNuit = f => { quandNuit = f; };
 const PASMED = '<p class="doux petit-t">Un repère simple, calculé avec ce que tu notes. Ce n’est pas une mesure médicale.</p>';
 // l'athlète montre ses muscles : ceux qui brillent ont travaillé
 const allume = t => { const C = S.charge(), force = Object.fromEntries(Object.entries(C).map(([k, v]) => [k, Math.min(1, v)])); if (C.cuisses) force.ischios = force.adducteurs = force.cuisses * .8; if (C.biceps) force.avantbras = force.biceps * .5; return { P: { disc: 'debout', p: { souffle: Math.sin(t * 1.5) }, force, eff: 1 }, expo: 1.1 }; };
 export function forme() {
   const n = S.note(), L = S.muscles(), prets = L.filter(m => m.p >= 80).length, nuit = S.nuitDe(), c = S.cycle();
   const barre = (nom, v, max, dit) => `<div class="macro"><p><b>${nom}</b><span>${dit}</span></p><div role="img" aria-label="${v} points sur ${max}"><i style="width:${(100 * v / max).toFixed(1)}%;background:var(--or)"></i></div></div>`;
-  montrer('forme', `<div class="page">${entete('<h1>Santé</h1>')}${bandeau('sante')}
+  montrer('forme', `<div class="page">${entete('<h1>Santé</h1>')}
   <section class="carte sante-h">${rond(n ? n.t / 100 : 0, BLEU, 118, 13, n ? `<b>${n.t}</b><small>sur 100</small>` : IR.coeur, 'r-note')}<div>${n ? `<b class="titre">${n.dit}</b><p class="doux">${n.conseil}</p>` : '<b class="titre">Ta note du jour</b><p class="doux">Note ta nuit pour la voir.</p>'}</div>
   <div class="trois3">${[['Sommeil', n?.s, 40, COULEUR.nuit, IR.lune], ['Muscles', n?.r, 40, COULEUR.sport, IR.muscle], ['Énergie', n?.e, 20, COULEUR.lip, IR.eclair]].map(([t, v, m, c, i]) => `<div>${rond(n ? v / m : 0, c, 54, 6, i)}<small>${t}</small></div>`).join('')}</div>${n ? '' : '<button class="btn" id="nuit">Noter ma nuit</button>'}</section>
   <section><h2>À noter</h2><div class="rangs en-tuiles">${rangIc('som', 'lune', 'Sommeil', nuit ? S.dureeDite(S.dormi(nuit)) : 'Ma nuit, pas encore notée')}${rangIc('hum0', humeur() === undefined ? 'visage' : visage(humeur()), 'Mon humeur', humeur() === undefined ? 'Un bouton par jour' : HUMEURS[humeur()][0])}${rangIc('mal', 'pansement', 'J’ai mal quelque part', maux().length ? ditMaux() : 'Tes séances s’adaptent')}${Pas.ligne()}${tuileTension()}${rangIc('cyc', 'goutte', 'Mon cycle', c ? `Jour ${c.jour}` : E().cycle ? 'À commencer' : 'Si tu veux le suivre')}</div><div class="rangs" style="margin-top:12px">${rangFiche()}</div></section>
