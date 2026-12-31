@@ -7,7 +7,7 @@
   const L = [
     { k: 'a', th: 'peche', t: 'Tu reprends/le *sport, | et tu arrêtes/au bout d’*une *semaine ?' },
     { k: 'b', th: 'peche', t: 'Voici *Ravigo ! | Ton *sport, | tes *repas | et ta *santé, | dans *une/*seule *appli.', plus: .5 },
-    { k: 'c', th: 'peche', t: 'D’abord, tu coches/ton *niveau. | Même si tu pars/de *zéro.', F: [[0, 'niveau', .35, .74, 1.1, 34]], plus: .3 },
+    { k: 'c', th: 'peche', t: 'D’abord, tu coches/ton *niveau. | Même si tu pars/de *zéro.', F: [[0, 'niveau', .3, .9, 1.1, 34]], plus: .3 },
     { k: 'd', th: 'peche', t: 'Ensuite, tu bouges/*en *musique. | Quand la barre/touche *la *ligne, | c’est *à *toi !', F: [[0, 'seance', -.07, 1, 1.06, 60]], plus: .3 },
     { k: 'e', th: 'peche', t: 'Pompes, tractions,/squats, abdos, dips : | *50~9 *niveaux, | et *un *logo/à chaque fois.', F: [[0, 'exos', .1, 1, 1.05, 45], [2, 'gagne', .7, 1, 1.1, 25]], plus: .7 },
     { k: 'p', th: 'peche', t: 'Tu fais/un *autre *sport ? | *Natation, *tennis, | *foot, *danse : | *coche/*les *tiens !', F: [[0, 'sports', .1, 1, 1.08, 36]], plus: .4 },
