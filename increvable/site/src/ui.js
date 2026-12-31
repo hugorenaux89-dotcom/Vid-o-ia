@@ -14,8 +14,8 @@ export const I = {
   cadenas: '<svg class="cadenas" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="mt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2efe9"/><stop offset=".5" stop-color="#9c958c"/><stop offset=".55" stop-color="#6b655e"/><stop offset="1" stop-color="#c9c2b8"/></linearGradient></defs><path fill="none" stroke="url(#mt)" stroke-width="2.4" d="M8 11V7.5a4 4 0 0 1 8 0V11"/><rect x="5" y="10.5" width="14" height="10.5" rx="2.4" fill="url(#mt)"/><circle cx="12" cy="15.2" r="1.5" fill="#1a1715"/><path d="M12 15.5v2.3" stroke="#1a1715" stroke-width="1.6"/></svg>',
   coche: svg('<path stroke-width="3.6" d="m4.5 12.5 5 5L19.5 7"/>', 'coche'), retour: svg('<path d="m15 5-7 7 7 7"/>'), plus: svg('<path d="m9 5 7 7-7 7"/>', 'fleche'),
   reglages: svg('<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/>'),
-  seance: svg('<path class="p" d="M13 2 5 13.5h6L10 22l9-12.5h-6L13 2Z"/>'), parcours: svg('<path class="p" d="m2.5 20 6.8-12 4 6.4 2.4-3.4L21.500 20h-19Z"/><path d="M9.300 8V3.200l4 1.700-4 1.600"/>'),
-  jour: svg('<path class="p" d="M12 2.800c.6 3.400 5.700 5.600 5.700 11a5.700 5.700 0 0 1-11.400 0c0-2.300 1-3.700 2.200-4.900.3 1.500 1 2.200 1.700 2.500C10 8.500 10.500 5.200 12 2.800Z"/>'),
+  seance: svg('<path d="M8 12h8"/><rect class="p" x="4.500" y="6.500" width="3.500" height="11" rx="1.400"/><rect class="p" x="16" y="6.500" width="3.500" height="11" rx="1.400"/><path d="M2 10v4M22 10v4"/>'), parcours: svg('<path class="p" d="m2.5 20 6.8-12 4 6.4 2.4-3.4L21.500 20h-19Z"/><path d="M9.300 8V3.200l4 1.700-4 1.600"/>'),
+  jour: svg('<path class="p" d="M4 10.800 12 4l8 6.800V20h-5.500v-5.500h-5V20H4Z"/>'),
   defi: svg('<rect class="p" x="3.500" y="3.500" width="7" height="7" rx="1.600"/><rect class="p" x="13.500" y="3.500" width="7" height="7" rx="1.600"/><rect class="p" x="3.500" y="13.500" width="7" height="7" rx="1.600"/><rect x="13.500" y="13.500" width="7" height="7" rx="1.600"/>'),
   cartes: svg('<rect x="3" y="6.500" width="11" height="14.500" rx="2" transform="rotate(-9 8 14)"/><rect class="p" x="9.500" y="4" width="11" height="14.500" rx="2" transform="rotate(7 15 11)"/>'),
   nutri: svg('<path class="p" d="M12 8.200C10.300 6.700 4.500 6.500 4.500 12.600c0 4.400 2.900 8.400 5.300 8.400.9 0 1.400-.5 2.200-.5s1.300.5 2.200.5c2.400 0 5.300-4 5.300-8.400 0-6.100-5.800-5.900-7.500-4.400Z"/><path d="M12 8c0-2.600 1.300-4.500 3.800-5"/>'),
@@ -30,9 +30,11 @@ export function brancherDuo(apres) { $$('[data-corps]').forEach(b => b.onclick =
 let menage = [], minuteurInfo; export const enQuittant = f => menage.push(f);
 export function info(t) { const e = document.getElementById('info'); e.textContent = t; e.classList.add('vu'); clearTimeout(minuteurInfo); minuteurInfo = setTimeout(() => e.classList.remove('vu'), 4600); }
 const typo = h => h.replace(/ ([:;!?»])/g, '\u00a0$1').replace(/« /g, '«\u00a0').replace(/(\d) (s|kg|h|min|cl|g|kcal)\b/g, '$1\u00a0$2');
-let menu = {}; export const poserMenu = m => { menu = m; };
+// quatre parties, pas une de plus. Une page ouverte depuis une partie garde cette partie allumée en bas, et « Retour » y ramène
+const PARTIES = [['jour', 'Accueil'], ['seance', 'Exercices'], ['nutri', 'Repas'], ['moi', 'Moi']], RACINES = { jour: 'jour', attente: 'jour', seances: 'seance', nutri: 'nutri', moi: 'moi' };
+let menu = {}, partie = 'jour'; export const poserMenu = m => { menu = m; }, rentrer = () => menu[partie]();
 export function montrer(nom, html, { onglet } = {}) {
-  for (const f of menage) try { f(); } catch {} menage = []; app.innerHTML = typo(html + (onglet ? `<nav class="onglets" aria-label="Menu">${[['jour', 'Aujourd’hui'], ['defi', 'Défi'], ['seance', 'Séances'], ['nutri', 'Nutrition'], ['cartes', 'Cartes'], ['moi', 'Moi']].map(([k, n]) => `<button data-o="${k}" ${k === onglet ? 'aria-current="page"' : ''}>${I[k]}${n}</button>`).join('')}</nav>` : '')); app.dataset.ecran = nom; scrollTo(0, 0); poserTheme(nom, app); poserAide(nom);
+  for (const f of menage) try { f(); } catch {} menage = []; partie = RACINES[nom] || partie; const plis = app.dataset.ecran === nom ? $$('details.pli[open]').map(d => d.id) : []; app.innerHTML = typo(html + (onglet ? `<nav class="onglets" aria-label="Menu">${PARTIES.map(([k, n]) => `<button data-o="${k}" ${k === partie ? 'aria-current="page"' : ''}>${I[k]}${n}</button>`).join('')}</nav>` : '')); app.dataset.ecran = nom; for (const i of plis) { const d = document.getElementById(i); if (d) d.open = true; } scrollTo(0, 0); poserTheme(nom, app); poserAide(nom);
   animer(nom);
   $$('.onglets button').forEach(b => b.onclick = () => menu[b.dataset.o]()); $$('[data-regl]').forEach(b => b.onclick = () => menu.reglages()); $$('.puces.long').forEach(z => { const a = $('[aria-pressed=true]', z); if (a) z.scrollLeft = a.offsetLeft - z.clientWidth / 2 + a.clientWidth / 2; });
   const h = $('h1'); if (h) { h.tabIndex = -1; h.style.outline = 'none'; h.focus({ preventScroll: true }); }
@@ -58,7 +60,9 @@ export const IR = { visage: tr('<circle cx="12" cy="12" r="9"/><path d="M8 14.50
 // petite carte de l'accueil : un dessin, un titre, une ligne, et une barre si elle sert
 export const petite = (id, ic, titre, ligne, f = null, cl = '', attr = '') => `<button class="petite ${cl}" id="${id}" data-t="${themeCarte(id)}" ${attr}><span class="ic-p">${ic.startsWith('<') ? ic : IR[ic]}</span><b>${titre}</b><small>${ligne}</small>${f === null ? '' : `<i class="jauge" aria-hidden="true"><i style="width:${(100 * Math.min(1, f)).toFixed(1)}%"></i></i>`}</button>`;
 // une ligne de menu : un dessin, un titre, une phrase
-export const rangIc = (id, ic, titre, ligne) => `<button class="rang" id="${id}"><span class="ic-c">${IR[ic]}</span><span><b>${titre}</b><small>${ligne}</small></span>${I.plus}</button>`;
+export const rangIc = (id, ic, titre, ligne, cl = '') => `<button class="rang ${cl}" id="${id}"><span class="ic-c">${ic.startsWith('<') ? ic : IR[ic]}</span><span><b>${titre}</b><small>${ligne}</small></span>${I.plus}</button>`;
+// un pli : la même ligne, qui s'ouvre sur place. Ce qui sert moins souvent est rangé dedans
+export const pli = (id, ic, titre, ligne, dedans, ouvert = false) => `<details class="pli" id="${id}" ${ouvert ? 'open' : ''}><summary class="rang"><span class="ic-c">${IR[ic]}</span><span><b>${titre}</b><small>${ligne}</small></span>${I.plus}</summary><div class="dans">${dedans}</div></details>`;
 export const caseHtml = (etat, i) => { const K = ['avenir', 'vide', 'commencee', 'pleine', 'or', 'repos', 'gelee'], x = Math.max(0, K.indexOf(etat === 'aujourdhui' ? 'avenir' : etat)); return `background-position:${(x / 6 * 100).toFixed(2)}% ${(i * 7 % 3) * 50}%`; };
 export const bruit = (nom, g = .6, o) => { if (M.etat.reglages.son) Son.effet(nom, g, o); };
 // enregistre un fichier : téléchargement normal, ou fenêtre de Claude quand le site est ouvert dans claude.ai

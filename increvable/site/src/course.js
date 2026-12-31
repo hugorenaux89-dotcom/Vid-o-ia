@@ -2,21 +2,23 @@
 import { bloque, ditMaux } from './bien.js';
 import * as M from './memoire.js';
 import * as S from './sante.js';
-import { $, $$, CADRE, I, IR, pl, dateFr, vib, info, montrer, retour, boite, bruit, enQuittant } from './ui.js';
+import { $, $$, CADRE, I, IR, pl, dateFr, vib, info, montrer, retour, rentrer, boite, bruit, enQuittant } from './ui.js';
 import { ciel, animerCiel } from './decors.js';
 import { pouls, brancherPouls, direct, importer } from './montre.js';
-import { forme } from './forme.js'; import { carteHtml, poserCarte, segments } from './carte.js';
+import { carteHtml, poserCarte, segments } from './carte.js';
 const E = () => M.etat, court = j => dateFr(j, { day: 'numeric', month: 'long' }); let sport = 'course', repris = null;
 export const trajet = (t, c = '') => t.length > 2 ? `<svg class="trajet ${c}" viewBox="-60 -60 1120 1120" role="img" aria-label="Dessin du trajet"><polyline class="ombre-t" points="${t.map(p => p.join()).join(' ')}"/><polyline points="${t.map(p => p.join()).join(' ')}"/><circle cx="${t[0][0]}" cy="${t[0][1]}" r="22" class="dep"/><circle cx="${t.at(-1)[0]}" cy="${t.at(-1)[1]}" r="22" class="arr"/></svg>` : '';
 const rang = s => { const i = E().sorties.indexOf(s); return `<button class="rang" data-s="${i}">${s.t.length > 2 ? trajet(s.t, 'mini') : `<span class="ic-c">${IR.coureur}</span>`}<span><b>${S.km(s.m)} km</b><small>${S.SPORTS[s.sp]}, ${court(s.j)}, ${S.chrono(s.s)}</small></span>${I.plus}</button>`; };
-export function course() {
+let revenirC = () => rentrer();
+export function course(revenir) {
+  if (typeof revenir === 'function') revenirC = revenir;
   const L = E().sorties, lundi = M.ajout(M.jour(), -((M.semaine(M.jour()) + 6) % 7)), sem = L.filter(s => s.j >= lundi).reduce((a, s) => a + s.m, 0), R = S.records();
-  montrer('course', `<div class="page">${ciel('course', S.km(sem, 1), 'Cette semaine', L.length ? `${pl(L.length, 'sortie')} notée${L.length > 1 ? 's' : ''} en tout` : 'Lance ta première sortie, même 5 minutes.', { unite: 'km', haut: retour('Ma forme') })}
+  montrer('course', `<div class="page">${ciel('course', S.km(sem, 1), 'Cette semaine', L.length ? `${pl(L.length, 'sortie')} notée${L.length > 1 ? 's' : ''} en tout` : 'Lance ta première sortie, même 5 minutes.', { unite: 'km', haut: retour('Retour') })}
   ${bloque('course') ? `<p class="carte mess">${ditMaux()}. Mieux vaut attendre avant de repartir.</p>` : ''}<div class="puces" role="group" aria-label="Sport">${Object.entries(S.SPORTS).map(([k, n]) => `<button class="puce" data-sp="${k}" aria-pressed="${k === sport}">${n}</button>`).join('')}</div><button class="btn" id="go" style="margin-top:14px">Partir</button><div class="deux" style="margin-top:12px"><button class="btn second" id="man">Noter à la main</button><label class="btn second" for="fi">Fichier de ma montre</label></div><input type="file" id="fi" hidden>
   ${L.length ? `<section class="bloc"><h2>Mes sorties</h2><div class="rangs">${[...L].reverse().slice(0, 8).map(rang).join('')}</div></section>` : ''}
   ${R ? `<section class="bloc"><h2>Mes records</h2>${[['Plus longue distance', `${S.km(R.loin.m)} km`, R.loin.j], ['Plus longue durée', S.chrono(R.long.s), R.long.j], ['Meilleur kilomètre', R.k1 && S.chrono(R.k1.v), R.k1?.j], ['Meilleurs 5 km', R.k5 && S.chrono(R.k5.v), R.k5?.j]].map(([a, v, j]) => `<div class="ligne"><span>${a}<small>${j ? 'le ' + court(j) : 'Pas encore'}</small></span><b class="chiffre">${v || '–'}</b></div>`).join('')}</section>` : ''}
   <section class="bloc"><h2>Médailles</h2><div class="medailles">${S.RONDS.map((m, i) => { const s = R?.ronds[i].s; return `<div class="${s ? 'ok' : ''}"><i>${m === 21097 ? '21' : m === 42195 ? '42' : m / 1000}</i><b>${S.nomRond(m)}</b><small>${s ? court(s.j) : 'à courir'}</small></div>`; }).join('')}</div><p class="doux petit-t">En une seule course. La marche et le vélo ne comptent pas ici.</p></section></div>`, { onglet: 'jour' });
-  animerCiel(); $('#r').onclick = () => forme(); $$('[data-sp]').forEach(b => b.onclick = () => { sport = b.dataset.sp; $$('[data-sp]').forEach(x => x.setAttribute('aria-pressed', x === b)); }); $('#go').onclick = () => avant(); $('#man').onclick = () => main(); $('#fi').onchange = e => { const f = e.target.files[0]; e.target.value = ''; importer(f, s => sortie(s)); }; $$('[data-s]').forEach(b => b.onclick = () => sortie(L[b.dataset.s]));
+  animerCiel(); $('#r').onclick = () => revenirC(); $$('[data-sp]').forEach(b => b.onclick = () => { sport = b.dataset.sp; $$('[data-sp]').forEach(x => x.setAttribute('aria-pressed', x === b)); }); $('#go').onclick = () => avant(); $('#man').onclick = () => main(); $('#fi').onchange = e => { const f = e.target.files[0]; e.target.value = ''; importer(f, s => sortie(s)); }; $$('[data-s]').forEach(b => b.onclick = () => sortie(L[b.dataset.s]));
 }
 export function sortie(s, neuve) {
   const lent = Math.max(...s.k, 1), i = E().sorties.indexOf(s);

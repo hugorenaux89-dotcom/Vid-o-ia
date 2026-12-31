@@ -1,6 +1,6 @@
 // Les pas du jour : un objectif choisi par la personne, un nombre noté à la main. Un site ne peut pas lire les pas du téléphone.
 import * as M from './memoire.js';
-import { $, $$, I, petite, boite, info, montrer, retour, vib, bruit } from './ui.js';
+import { $, $$, I, IR, rangIc, boite, info, montrer, retour, vib, bruit } from './ui.js';
 const E = () => M.etat, nb = n => n.toLocaleString('fr-FR'), MIN = 1000, MAX = 50000;
 export const objectif = () => E().reglages.pasBut || 0, jamaisDemande = () => E().reglages.pasBut === null, faits = (j = M.jour()) => E().pas[j] || 0;
 export const TITRE = 'Ton objectif de pas par jour ?', CHOIX = [[4000, '4 000 pas', 'Pour commencer'], [6000, '6 000 pas', 'Un peu plus loin'], [8000, '8 000 pas', 'Une bonne habitude'], [10000, '10 000 pas', 'Tu marches déjà beaucoup'], [0, 'Pas d’objectif', 'Tu pourras en mettre un plus tard']];
@@ -14,8 +14,9 @@ export function demander(fin, { avant = null, entete = '' } = {}) {
   montrer('question', `<div class="page plein">${entete || retour(avant ? 'Retour' : 'Plus tard')}<h1>${TITRE}</h1><div class="choix-p">${CHOIX.map(([v, n, d], i) => `<button data-i="${i}" aria-pressed="${E().reglages.pasBut === v}"><b>${n}</b><small>${d}</small></button>`).join('')}</div><p class="doux pousse" style="padding-top:20px">Tu pourras le changer quand tu veux.</p></div>`);
   $('#r').onclick = avant || (() => { choisir(0); fin(); }); $$('[data-i]').forEach(b => b.onclick = () => { choisir(CHOIX[b.dataset.i][0]); fin(); });
 }
-export const rang = () => { const b = objectif(), n = faits(); return b ? `<button class="rang pas-j ${n >= b ? 'ok' : ''}" id="pasj"><span><b>Mes pas</b><small>${n ? `${nb(n)} sur ${nb(b)}` : `Objectif : ${nb(b)}. Touche pour noter`}</small><i class="jauge" aria-hidden="true"><i style="width:${Math.min(100, 100 * n / b).toFixed(1)}%"></i></i></span>${n >= b ? I.coche : I.plus}</button>` : ''; };
-export const carte = () => { const b = objectif(), n = faits(); return jamaisDemande() ? petite('pasj', 'pied', 'Mes pas', 'Choisis ton objectif') : b ? petite('pasj', 'pied', 'Mes pas', n ? `${nb(n)} sur ${nb(b)}` : `Objectif : ${nb(b)}`, n / b, n >= b ? 'ok' : '') : ''; };
+export const rang = () => { const b = objectif(), n = faits(); return b ? `<button class="rang pas-j ${n >= b ? 'ok' : ''}" id="pasj"><span class="ic-c">${IR.pied}</span><span><b>Mes pas</b><small>${n ? `${nb(n)} sur ${nb(b)}` : `Objectif : ${nb(b)}. Touche pour noter`}</small><i class="jauge" aria-hidden="true"><i style="width:${Math.min(100, 100 * n / b).toFixed(1)}%"></i></i></span>${n >= b ? I.coche : I.plus}</button>` : ''; };
+// la ligne de « Ma santé » : choisir un objectif la première fois, puis noter ses pas
+export const ligne = () => jamaisDemande() ? rangIc('pasj', 'pied', 'Mes pas', 'Choisis ton objectif') : rang();
 export function brancher(refaire) { const b = $('#pasj'); if (b) b.onclick = () => jamaisDemande() ? demander(refaire, { avant: refaire }) : ouvrir(() => { const y = scrollY; refaire(); scrollTo(0, y); $('#pasj')?.focus({ preventScroll: true }); }); }
 const lire = e => { const s = e.value.replace(/[\s.,]/g, ''); return /^\d{1,6}$/.test(s) ? +s : s ? -1 : 0; };
 export function ouvrir(fin) {

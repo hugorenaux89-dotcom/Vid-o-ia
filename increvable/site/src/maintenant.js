@@ -8,7 +8,7 @@ import { im } from './qui.js';
 import { ENCRE, DOUX } from './themes.js';
 import { img, lettres, pinceau, fond, rond, disque, perso } from './partage.js';
 import { athlete3D } from './athlete.js';
-import { partager, niveau, parcours } from './app.js';
+import { partager } from './app.js';
 import { defi } from './jour.js'; import { cartes, paquet } from './cartes.js'; import { sommeil } from './forme.js';
 const E = () => M.etat, jours = (a, b) => M.joursEntre(a, b) - 1;
 // ---------- depuis quand on n'est pas venu ----------
@@ -17,22 +17,14 @@ export function venue(auj = M.jour()) { let o = E().ouvert; if (o?.le !== auj) {
 export const repriseDouce = (auj = M.jour()) => { const d = E().jours.at(-1); return !!d && d < auj && jours(d, auj) >= 7; };
 export const REVOIR = 'Content de te revoir. On reprend doucement.';
 export const accueille = () => { const v = venue(); return v.absent >= 4 || repriseDouce() ? REVOIR : ''; };
-// ---------- ce qui a bougé : la flamme, la case, le prochain logo ----------
-const tuile = (id, ic, t, s, plus = '') => `<button class="bg ${plus}" id="bg-${id}"><span class="bg-i">${ic}</span><b>${t}</b><small>${s}</small></button>`;
-export function bouge(S, { prog = null } = {}) {
-  const auj = M.jour(), hier = M.ajout(auj, -1), g = Q.courant(), K = E().cartes, d = S.d, D = M.D(d), n = Math.min(10, Math.max(1, D.niveau)), e = Math.min(4, M.etapeDe(d, n)), T = [];
-  if (g && Q.statut(g, auj) !== 'attente') {
-    const F = Q.flamme(g, auj), H = Q.numero(g, hier) ? Q.flamme(g, hier).taille : 0, sem = F.semaines.findLast(s => s.etat !== 'avenir'), C = Q.etatCases(g, auj), h = C.find(c => c.j === hier), a = C.find(c => c.j === auj), pleines = Q.stats(g, auj).pleines;
-    T.push(tuile('fl', '<span class="flam" id="fl" aria-hidden="true"></span>', `Flamme ${F.taille}`, F.taille > H ? '+1' : sem?.etat === 'cours' ? `${Math.min(sem.ok, sem.besoin)} j sur ${sem.besoin}` : 'sur 13', F.taille > H ? 'plus' : ''));
-    T.push(tuile('ca', `<i class="case" style="${caseHtml(['pleine', 'or', 'commencee'].includes(a?.etat) ? a.etat : h && ['pleine', 'or'].includes(h.etat) ? h.etat : 'pleine', a?.i || 0)}"></i>`, pl(pleines, 'case'), a?.ok ? 'Remplie' : h && ['pleine', 'or'].includes(h.etat) ? '+1 hier' : 'pleines', a?.ok || h && ['pleine', 'or'].includes(h.etat) ? 'plus' : ''));
-  } else {
-    const s = M.serie(), c = Object.keys(K.a).length; if (s) T.push(tuile('se', IR.eclair, pl(s, 'jour'), 'd’affilée', E().jours.includes(hier) || E().jours.includes(auj) ? 'plus' : '')); if (c || K.paquets) T.push(tuile('ct', `<img src="${imPaquet()}" width="700" height="1018" alt="">`, pl(c, 'carte'), K.paquets ? `${pl(K.paquets, 'paquet')}` : 'sur 270', K.paquets ? 'plus' : ''));
-  }
-  T.push(prog && !D.niveau ? tuile('lo', `<img src="${prog.src}" width="720" height="720" alt="">`, prog.nom, prog.dit) : tuile('lo', `<img src="${logo(d, n)}" width="720" height="720" alt="">`, NIVEAUX[n - 1].nom, D.gagnes[n] ? 'Logo gagné' : `${Math.min(4, e + 1)} sur 4`, e ? 'plus' : ''));
-  const { neuf } = venue(); if (neuf) { E().ouvert.vu = 1; M.garder(); }
-  return `<div class="bouge n${T.length} ${neuf ? 'neuf' : ''}" role="group" aria-label="Ce qui a bougé">${T.join('')}</div>`;
+// ---------- sous le bouton, deux tuiles seulement : mon défi et mes cartes ----------
+const tuile = (id, ic, t, s, plus = '') => `<button class="bg ${plus}" id="bg-${id}"><span class="bg-i">${ic}</span><span><b>${t}</b><small>${s}</small></span></button>`;
+export const ditDefi = (g = Q.courant(), auj = M.jour()) => !g ? 'Une case par jour' : Q.statut(g, auj) === 'attente' ? `Départ le ${dateFr(g.depart, { day: 'numeric', month: 'long' })}` : `Jour ${Q.numero(g, auj)}${g.sansFin ? '' : ` sur ${g.duree}`}`, ditCartes = () => { const K = E().cartes; return K.paquets ? `${pl(K.paquets, 'paquet')} à ouvrir` : `${Object.keys(K.a).length} sur 270`; };
+export function tuiles() {
+  const g = Q.courant(), auj = M.jour(), en = g && Q.statut(g, auj) !== 'attente', hier = en && Q.numero(g, M.ajout(auj, -1)) ? Q.flamme(g, M.ajout(auj, -1)).taille : 0, F = en && Q.flamme(g, auj), { neuf } = venue(); if (neuf) { E().ouvert.vu = 1; M.garder(); }
+  return `<div class="bouge ${neuf ? 'neuf' : ''}">${tuile('fl', en ? '<span class="flam" id="fl" aria-hidden="true"></span>' : IR.mur, 'Mon défi', ditDefi(g), F && F.taille > hier ? 'plus' : '')}${tuile('ct', `<img src="${imPaquet()}" width="700" height="1018" alt="">`, 'Mes cartes', ditCartes(), E().cartes.paquets ? 'plus' : '')}</div>`;
 }
-export function brancherBouge(S, { prog = null } = {}) { const f = (id, g) => { const b = $('#bg-' + id); if (b) b.onclick = g; }; f('fl', () => defi()); f('ca', () => defi()); f('se', () => parcours(S.d)); f('ct', () => cartes()); f('lo', prog && !M.D(S.d).niveau ? prog.go : () => M.D(S.d).niveau ? niveau(S.d, Math.min(10, M.D(S.d).niveau)) : parcours(S.d)); }
+export const brancherTuiles = () => { $('#bg-fl').onclick = () => defi(); $('#bg-ct').onclick = () => cartes(); };
 // ---------- une seule chose à faire ----------
 // après la séance, ou un jour de repos : la prochaine petite chose utile
 function ensuite(nr) {

@@ -17,7 +17,7 @@ const SC = {
   gagne: { d: 2.4, js: "X.gagne('pompes',5)", A: [] },
   prog: { d: 3, js: "S.prog={rep:{but:'muscle',sait:{pompes:2,squats:2,tractions:1,gainage:2},gene:[],mat:['chaise','mur','barre'],jours:[1,3,5],temps:10,calme:true,sante:false},sem:3,num:2,faits:[],debut:M.ajout(j,-16),marche:[]};for(let i=0;i<7;i++)S.prog.faits.push({j:M.ajout(j,-16+i*2),s:1+Math.floor(i/3),n:1+i%3,t:600,f:'haut'});M.importer(M.exporter());X.Prog.monProgramme()", A: [defile(.7, 1.9, 520)] },
   photo: { d: 7.2, js: 'X.Repas.nutrition()', avant: "document.querySelector('#f1').closest('section,.bloc')?.scrollIntoView({block:'center'})", A: [tape(.8, 'label[for=f1],#ph1'), { t: .95, photo: 1 }, fait(3, 'window.__donne()'), defile(3.7, 1, 330), tape(6.2, '#ok')] },
-  nutri: { d: 3.4, js: 'X.Repas.nutrition()', avant: "[...document.querySelectorAll('.bloc')][0].scrollIntoView({block:'start'});scrollBy(0,-150)", A: [{ t: .5, txt: '+ 50 cl' }, { t: 1.1, txt: '+ 50 cl' }, { t: 2, fruit: 2 }, { t: 2.45, fruit: 3 }] },
+  nutri: { d: 3.4, js: 'X.Repas.nutrition()', avant: '1', A: [{ t: .5, txt: '+ 50 cl' }, { t: 1.1, txt: '+ 50 cl' }] },
   sommeil: { d: 3, js: 'X.Forme.sommeil()', A: [defile(1.1, 1.2, 330)] },
   course: { d: 4, js: "S.reglages.carte=true;X.Course.course()", avant: '1', court: 1, A: [] },
   muscles: { d: 3, js: 'X.Forme.muscles()', A: [defile(1, 1.2, 360)] },
