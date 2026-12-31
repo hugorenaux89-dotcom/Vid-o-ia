@@ -1,7 +1,7 @@
 // L'accueil : ce qui a bougé depuis hier, une seule grande chose à faire maintenant, et l'image du jour à partager.
 import { DISCIPLINES, NIVEAUX, ETAPES } from './niveaux.js';
 import * as M from './memoire.js';
-import * as Q from './defi90.js';
+import * as Q from './defi90.js'; import * as S from './sante.js';
 import * as Son from './son.js';
 import { $, pl, logo, heros, minus, caseHtml, imPaquet, vib, dateFr, IR } from './ui.js'; import { enAction } from './vues.js';
 import { ENCRE, DOUX } from './themes.js';
@@ -46,7 +46,7 @@ export const gainLogo = (d, n) => { const e = Math.min(4, M.etapeDe(d, n)); retu
 function chiffre() {
   const auj = M.jour(), P = Object.entries(E().parJour[auj] || {}).sort((a, b) => b[1] - a[1])[0], g = Q.courant(), f = [E().prog, ...E().progs].flatMap(p => p?.faits || []).filter(x => x.j === auj).at(-1), der = E().sorties.filter(s => s.j === auj).at(-1);
   if (P) return { d: P[0], v: P[1].toLocaleString('fr-FR'), mot: P[0] === 'abdos' ? 'secondes de planche' : `${minus(P[0])} aujourd’hui` };
-  if (f) return { v: String(Math.max(1, Math.round(f.t / 60))), mot: 'minutes d’exercice' }; if (der) return { v: (der.m / 1000).toFixed(1).replace('.', ','), mot: 'km aujourd’hui' };
+  if (f) return { v: String(Math.max(1, Math.round(f.t / 60))), mot: 'minutes d’exercice' }; if (der) { const [v, u] = S.mesure(der); return { v, mot: u === 'min' ? 'minutes de sport' : u ? `${u} aujourd’hui` : 'de sport aujourd’hui' }; }
   const pas = E().pas[auj]; if (pas) return { v: pas.toLocaleString('fr-FR'), mot: 'pas aujourd’hui' }; if (g && Q.numero(g, auj)) return { v: String(Q.numero(g, auj)), mot: g.sansFin ? 'jours de défi' : `jours sur ${g.duree}` };
   const s = M.serie(); return s ? { v: String(s), mot: s > 1 ? 'jours d’affilée' : 'jour d’affilée' } : { v: String(M.nbLogos()), mot: 'logos gagnés' };
 }

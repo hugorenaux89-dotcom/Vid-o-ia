@@ -13,7 +13,7 @@ import { trophees, reglages } from './annexes.js';
 import { cartes } from './cartes.js';
 import * as Prog from './programme.js';
 import * as Pas from './pas.js';
-import { forme, surNuit } from './forme.js';
+import { surNuit } from './forme.js';
 import { surEtire, toutVoir } from './soin.js'; import { pageAccueil, semaineHtml, unJour as jourDit, laFlamme } from './accueil.js'; import { defis } from './pagedefis.js'; import { flammeSvg } from './marque.js'; import { COULEUR } from './themes.js'; import { offre } from './offre.js';
 import { ditCartes, maintenant, REVOIR } from './maintenant.js';
 import { finDefi, bilanDefi, partagerDefi } from './fin90.js';
@@ -153,6 +153,6 @@ export function moi() {
   montrer('moi', `<div class="page">${entete(`<h1>${esc(E().prenom) || 'Moi'}</h1>`)}
   <section class="carte flam-c"><i class="flam-z" id="fz"></i><div><b>${s}</b><span>${s > 1 ? 'jours d’affilée' : 'jour d’affilée'}</span><small>${s ? 'Un repos prévu ne l’éteint pas.' : 'Une séance, et elle s’allume.'}</small></div></section>${semaineHtml()}
   <div class="trois deux3"><button class="tuile" id="t-lo"><b>${nl}</b><small>logos sur 50</small>${rond(nl / 50, COULEUR.sport, 64, 7, `<img src="${logo(but.d, but.n, true)}" width="192" height="192" alt="">`, 'r-lo')}</button><button class="tuile" id="t-ca"><b>${nc}</b><small>cartes sur 270</small>${rond(nc / 270, COULEUR.lip, 64, 7, IR.cadeau, 'r-ca')}</button></div>
-  <div class="rangs">${rangIc('for', 'coeur', 'Ma santé', 'Sommeil, humeur, douleurs, montre')}${rangIc('tr', 'eclair', 'Mes logos et records', der ? `Dernier : ${NIVEAUX[but.n - 1].nom}, ${DISCIPLINES[but.d].nom.toLowerCase()}` : 'Le premier t’attend')}${rangIc('car', 'cadeau', 'Mes cartes', ditCartes())}${rangIc('plu', 'feuille', 'Ravigo +', 'Repas en photo, bilan, menus')}${rangIc('tou', 'loupe', 'Toutes les pages', 'Chercher ce que tu veux')}${rangIc('rg', 'reglage', 'Réglages', 'Personnage, son, sauvegarde')}</div></div>`, { onglet: 'moi' });
-  poserFlamme($('#fz'), { taille: Math.min(13, s ? 3 + Math.floor(s / 7) : 1) }); $('#car').onclick = $('#t-ca').onclick = () => cartes(); $('#tr').onclick = $('#t-lo').onclick = () => trophees(); $('#for').onclick = () => forme(); $('#plu').onclick = () => offre(() => moi()); $('#tou').onclick = () => toutVoir(() => moi()); $('#rg').onclick = () => reglages(); $$('[data-jr]').forEach(b => b.onclick = () => jourDit(b.dataset.jr));
+  <div class="rangs">${rangIc('tr', 'eclair', 'Mes logos et records', der ? `Dernier : ${NIVEAUX[but.n - 1].nom}, ${DISCIPLINES[but.d].nom.toLowerCase()}` : 'Le premier t’attend')}${rangIc('car', 'cadeau', 'Mes cartes', ditCartes())}${rangIc('plu', 'feuille', 'Ravigo +', 'Repas en photo, bilan, menus')}${rangIc('tou', 'loupe', 'Toutes les pages', 'Chercher ce que tu veux')}${rangIc('rg', 'reglage', 'Réglages', 'Personnage, son, sauvegarde')}</div></div>`, { onglet: 'moi' });
+  poserFlamme($('#fz'), { taille: Math.min(13, s ? 3 + Math.floor(s / 7) : 1) }); $('#car').onclick = $('#t-ca').onclick = () => cartes(); $('#tr').onclick = $('#t-lo').onclick = () => trophees(); $('#plu').onclick = () => offre(() => moi()); $('#tou').onclick = () => toutVoir(() => moi()); $('#rg').onclick = () => reglages(); $$('[data-jr]').forEach(b => b.onclick = () => jourDit(b.dataset.jr));
 }

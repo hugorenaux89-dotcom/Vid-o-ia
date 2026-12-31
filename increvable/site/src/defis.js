@@ -1,7 +1,7 @@
 // Les défis, sans écran : le défi du mois, le boss du dimanche, la traversée de la France, toi contre toi et les défis courts. Un jour raté n'efface rien, le repos compte, et tout reste dans le téléphone.
 import { estAnniversaire } from './age.js';
 import * as M from './memoire.js';
-import { bloc } from './plus.js';
+import { bloc } from './plus.js'; import { SPORTS } from './sports.js';
 import { CARTES } from './donnees90.js';
 const E = () => M.etat, nb = n => n.toLocaleString('fr-FR'), s = n => n > 1 ? 's' : '';
 export const NOMS_MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
@@ -9,7 +9,8 @@ export const cleMois = (j = M.jour()) => j.slice(0, 7), suivant = m => { const [
 const jours = (a, b) => { const L = []; for (let j = a; j <= b && L.length < 800; j = M.ajout(j, 1)) L.push(j); return L; };
 // ---------- ce qu'on compte, entre deux dates ----------
 const reps = (d, a, b) => jours(a, b).reduce((n, j) => n + (E().parJour[j]?.[d] || 0), 0), dureeS = n => n < 60 ? `${n} seconde${s(n)}` : n % 60 ? `${Math.floor(n / 60)} min ${n % 60} s` : `${n / 60} minute${s(n / 60)}`;
-export const km = (a, b) => E().sorties.filter(x => x.j >= a && x.j <= b && x.sp !== 'velo').reduce((n, x) => n + x.m, 0) / 1000;
+const pied = x => !!SPORTS[x.sp].p;   // course, marche, randonnée
+export const km = (a, b) => E().sorties.filter(x => x.j >= a && x.j <= b && pied(x)).reduce((n, x) => n + x.m, 0) / 1000;
 export const ditKm = n => `${n.toLocaleString('fr-FR', { maximumFractionDigits: n < 100 ? 1 : 0 })} km`;
 const COMPTES = {
   pompes: { d: 'pompes', f: (a, b) => reps('pompes', a, b), dit: n => `${nb(n)} pompe${s(n)}` }, squats: { d: 'squats', f: (a, b) => reps('squats', a, b), dit: n => `${nb(n)} squat${s(n)}` },
@@ -44,13 +45,13 @@ export function battreBoss(j = M.jour()) { const B = E().boss; if (B.le === j) r
 // ---------- la traversée de la France, à pied : distances arrondies par la route ----------
 export const VILLES = [['Lille', 0, 50.63, 3.06], ['Arras', 52, 50.29, 2.78], ['Amiens', 118, 49.89, 2.30], ['Paris', 263, 48.86, 2.35], ['Fontainebleau', 331, 48.40, 2.70], ['Auxerre', 441, 47.80, 3.57], ['Dijon', 591, 47.32, 5.04], ['Beaune', 631, 47.02, 4.84], ['Lyon', 786, 45.76, 4.84], ['Valence', 886, 44.93, 4.89], ['Avignon', 1011, 43.95, 4.81], ['Aix-en-Provence', 1096, 43.53, 5.45], ['Marseille', 1129, 43.30, 5.37]];
 // un jour noté deux fois (une sortie et des pas) ne compte qu'une fois : la plus grande des deux distances. 1 000 pas, environ 700 m
-export const kmPied = (a, b = M.jour()) => { const S = {}; for (const x of E().sorties) if (x.j >= a && x.j <= b && x.sp !== 'velo') S[x.j] = (S[x.j] || 0) + x.m / 1000; for (const j in E().pas) if (j >= a && j <= b) S[j] = Math.max(S[j] || 0, E().pas[j] * .0007); return Object.values(S).reduce((n, x) => n + x, 0); };
+export const kmPied = (a, b = M.jour()) => { const S = {}; for (const x of E().sorties) if (x.j >= a && x.j <= b && pied(x)) S[x.j] = (S[x.j] || 0) + x.m / 1000; for (const j in E().pas) if (j >= a && j <= b) S[j] = Math.max(S[j] || 0, E().pas[j] * .0007); return Object.values(S).reduce((n, x) => n + x, 0); };
 export function etatRoute(j = M.jour()) { const r = E().route; if (!r) return null; const k = kmPied(r.de, j), i = VILLES.findLastIndex(v => k >= v[1]), a = VILLES[i], b = VILLES[i + 1]; return { ...r, km: k, i, ici: a, vers: b, reste: b ? b[1] - k : 0, v: Math.min(1, k / VILLES.at(-1)[1]) }; }
 export const partirRoute = () => { E().route = { de: M.jour(), ok: null }; M.garder(); };
 // ---------- toi contre toi : la semaine contre celle d'avant ----------
 export const lundi = (j = M.jour()) => M.ajout(j, -((M.semaine(j) + 6) % 7));
-// 1 point par répétition, 1 point pour 2 secondes de planche, 10 points par kilomètre
-export const points = j => { const P = E().parJour[j] || {}; return Math.round(Object.entries(P).reduce((n, [d, x]) => n + (d === 'abdos' ? x / 2 : x), 0) + km(j, j) * 10); };
+// 1 point par répétition, 1 point pour 2 secondes de planche, 10 points par kilomètre à pied, 1 point par minute des autres sports
+export const points = j => { const P = E().parJour[j] || {}; return Math.round(Object.entries(P).reduce((n, [d, x]) => n + (d === 'abdos' ? x / 2 : x), 0) + km(j, j) * 10 + E().sorties.reduce((n, x) => n + (x.j === j && !(pied(x) && x.m) ? x.s / 60 : 0), 0)); };
 export function duelSemaine(j = M.jour()) { const l = lundi(j), A = jours(l, M.ajout(l, 6)), B = jours(M.ajout(l, -7), M.ajout(l, -1)), a = A.map(x => x > j ? null : points(x)), b = B.map(points), S = L => L.reduce((n, x) => n + (x || 0), 0); return { l, a, b, sa: S(a), sb: S(b), gagne: S(b) > 0 && S(a) > S(b) }; }
 // ---------- les défis courts ----------
 export const COURTS = [

@@ -1,8 +1,10 @@
 // Séances sorties d'une montre : GPX, TCX et FIT. Le fichier est lu dans le téléphone, il ne part nulle part.
-import { metres, dessin, coder } from './sante.js'; import * as M from './memoire.js';
-const fin = x => Number.isFinite(x) ? x : null, sport = t => /bik|cycl|velo|vélo/i.test(t) ? 'velo' : /walk|hik|march|rando/i.test(t) ? 'marche' : 'course';
-function gpx(t) { const R = []; for (const x of t.matchAll(/<(?:\w+:)?trkpt\b([^>]*)>([\s\S]*?)<\/(?:\w+:)?trkpt>/g)) { const a = n => +new RegExp(`\\b${n}\\s*=\\s*["']([^"']+)`).exec(x[1])?.[1]; R.push({ lat: fin(a('lat')), lon: fin(a('lon')), t: fin(Date.parse(/<time>([^<]+)/.exec(x[2])?.[1]) / 1000), fc: fin(+/<(?:\w+:)?hr>\s*(\d+)/.exec(x[2])?.[1]) }); } return { P: R, sp: sport(/<type>([^<]*)/.exec(t)?.[1] || '') }; }
-function tcx(t) { const v = (x, n) => fin(parseFloat(new RegExp(`<${n}>\\s*([-\\d.]+)`).exec(x)?.[1])); return { P: [...t.matchAll(/<Trackpoint>([\s\S]*?)<\/Trackpoint>/g)].map(([, x]) => ({ lat: v(x, 'LatitudeDegrees'), lon: v(x, 'LongitudeDegrees'), d: v(x, 'DistanceMeters'), t: fin(Date.parse(/<Time>([^<]+)/.exec(x)?.[1]) / 1000), fc: fin(+/<HeartRateBpm[^>]*>\s*<Value>\s*(\d+)/.exec(x)?.[1]) })), sp: sport(/<Activity\s+Sport="([^"]*)/.exec(t)?.[1] || '') }; }
+import { metres, dessin, coder } from './sante.js'; import * as M from './memoire.js'; import { sportMot, sportFit } from './sports.js';
+const fin = x => Number.isFinite(x) ? x : null;
+function gpx(t) { const R = []; for (const x of t.matchAll(/<(?:\w+:)?trkpt\b([^>]*)>([\s\S]*?)<\/(?:\w+:)?trkpt>/g)) { const a = n => +new RegExp(`\\b${n}\\s*=\\s*["']([^"']+)`).exec(x[1])?.[1]; R.push({ lat: fin(a('lat')), lon: fin(a('lon')), t: fin(Date.parse(/<time>([^<]+)/.exec(x[2])?.[1]) / 1000), fc: fin(+/<(?:\w+:)?hr>\s*(\d+)/.exec(x[2])?.[1]) }); } return { P: R, sp: sportMot(/<type>([^<]*)/.exec(t)?.[1]) }; }
+function tcx(t) { const v = (x, n) => fin(parseFloat(new RegExp(`<${n}>\\s*([-\\d.]+)`).exec(x)?.[1])); return { P: [...t.matchAll(/<Trackpoint>([\s\S]*?)<\/Trackpoint>/g)].map(([, x]) => ({ lat: v(x, 'LatitudeDegrees'), lon: v(x, 'LongitudeDegrees'), d: v(x, 'DistanceMeters'), t: fin(Date.parse(/<Time>([^<]+)/.exec(x)?.[1]) / 1000), fc: fin(+/<HeartRateBpm[^>]*>\s*<Value>\s*(\d+)/.exec(x)?.[1]) })), sp: sportMot(/<Activity\s+Sport="([^"]*)/.exec(t)?.[1]), ...tours(t) }; }
+// TCX : le total de chaque tour. En piscine, la distance et le temps ne sont que là
+function tours(t) { let s = 0, m = 0; for (const [, a, b] of t.matchAll(/<TotalTimeSeconds>\s*([\d.]+)\s*<\/TotalTimeSeconds>(?:\s*<DistanceMeters>\s*([\d.]+))?/g)) { s += +a || 0; m += +b || 0; } return { s, m, de: fin(Date.parse(/<Lap\s+StartTime="([^"]+)/.exec(t)?.[1] || /<Id>([^<]+)/.exec(t)?.[1]) / 1000) }; }
 // FIT (Garmin, Coros, Wahoo, Suunto…) : on ne lit que les points (message 20) et le résumé (message 18)
 function fit(buf) {
   const v = new DataView(buf), n0 = v.getUint8(0), fini = Math.min(buf.byteLength, n0 + v.getUint32(4, true)), D = {}, P = []; let i = n0, S = null, T = 0;
@@ -14,12 +16,12 @@ function fit(buf) {
     if (court && T) { const x = h & 31; T += (x - (T & 31) + 32) & 31; o[253] ??= T; } else if (o[253]) T = o[253];
     if (d.g === 20) P.push({ lat: o[0] == null ? null : o[0] * 180 / 2 ** 31, lon: o[1] == null ? null : o[1] * 180 / 2 ** 31, d: o[5] == null ? null : o[5] / 100, t: o[253] ? o[253] + 631065600 : null, fc: o[3] ?? null }); else if (d.g === 18) S = o;
   }
-  return { P, sp: S?.[5] === 2 ? 'velo' : S?.[5] === 11 || S?.[5] === 17 ? 'marche' : 'course', m: S?.[9] ? S[9] / 100 : 0, s: S?.[8] ? S[8] / 1000 : 0, fc: S?.[16] || 0 };
+  return { P, sp: sportFit(S?.[5], S?.[6]), de: S?.[2] ? S[2] + 631065600 : null, m: S?.[9] ? S[9] / 100 : 0, s: S?.[8] ? S[8] / 1000 : 0, fc: S?.[16] || 0 };
 }
 export function lireSeance(buf) {
   const u = new Uint8Array(buf), estFit = u.length > 14 && String.fromCharCode(...u.slice(8, 12)) === '.FIT'; let R; if (estFit) R = fit(buf); else { const t = new TextDecoder().decode(buf); R = /<TrainingCenterDatabase/.test(t) ? tcx(t) : /<(?:\w+:)?gpx\b/i.test(t) ? gpx(t) : null; }
-  const P = R?.P.filter(p => p.t) || []; if (P.length < 2) return null; let m = 0, s = 0, av = null, fs = 0, nf = 0; const k = []; let sk = 0;
+  const P = R?.P.filter(p => p.t) || []; if (P.length < 2 && !(R?.de && R.s)) return null; let m = 0, s = 0, av = null, fs = 0, nf = 0; const k = []; let sk = 0;
   for (const p of P) { if (p.fc >= 30 && p.fc <= 240) { fs += p.fc; nf++; } if (av) { const dt = p.t - av.t, l = p.d != null && av.d != null ? Math.max(0, p.d - av.d) : p.lat != null && av.lat != null ? metres(av, p) : 0; if (dt <= 0) continue; const T = dt > 60 && l < 30 ? 0 : dt; if (l / dt < 30) { while (m + l >= (k.length + 1) * 1000) { const x = Math.round(s + T * (((k.length + 1) * 1000 - m) / l) - sk); k.push(Math.max(1, x)); sk += x; } m += l; } s += T; } av = p; }
-  const D = new Date(P[0].t * 1000), z = n => String(n).padStart(2, '0'), ecart = R.m && m && Math.abs(R.m - m) / R.m > .05;
-  return { j: `${D.getFullYear()}-${z(D.getMonth() + 1)}-${z(D.getDate())}`, h: `${z(D.getHours())}:${z(D.getMinutes())}`, sp: R.sp, m: Math.round(R.m || m), s: Math.round(R.s || s), k: ecart ? [] : k, t: dessin(P), g: M.etat.reglages.carte === false ? '' : coder(P), fc: Math.round(R.fc || (nf ? fs / nf : 0)), src: 'fichier' };
+  const D = new Date((P[0]?.t || R.de) * 1000), z = n => String(n).padStart(2, '0'), ecart = R.m && m && Math.abs(R.m - m) / R.m > .05;
+  return { j: `${D.getFullYear()}-${z(D.getMonth() + 1)}-${z(D.getDate())}`, h: `${z(D.getHours())}:${z(D.getMinutes())}`, sp: R.sp || (P.some(p => p.lat != null) || R.m || m ? 'course' : 'autre'), ...(R.sp ? {} : { doute: 1 }), m: Math.round(R.m || m), s: Math.round(R.s || s), k: ecart ? [] : k, t: dessin(P), g: M.etat.reglages.carte === false ? '' : coder(P), fc: Math.round(R.fc || (nf ? fs / nf : 0)), src: 'fichier' };
 }

@@ -1,5 +1,5 @@
 // Calculs simples et visibles : nuits, muscles, note du jour, courses, cycle. Rien n'est mesuré ici : tout vient de ce que la personne note.
-import * as M from './memoire.js';
+import * as M from './memoire.js'; import { SPORTS as LISTE, CLES_SPORTS } from './sports.js';
 const E = () => M.etat, borne = (x, a, b) => Math.min(b, Math.max(a, x)), min = h => { const [a, b] = h.split(':').map(Number); return a * 60 + b; };
 export const heure = m => { m = ((Math.round(m) % 1440) + 1440) % 1440; return `${Math.floor(m / 60)}\u00a0h\u00a0${String(m % 60).padStart(2, '0')}`; }, dureeDite = m => `${Math.floor(m / 60)}\u00a0h${m % 60 ? '\u00a0' + String(m % 60).padStart(2, '0') : ''}`;
 // ---------- sommeil ----------
@@ -13,12 +13,14 @@ export const semaineNuits = (auj = M.jour()) => Array.from({ length: 7 }, (_, i)
 export function coucher(auj = M.jour()) { const L = semaineNuits(auj).filter(n => n.m).map(n => min(nuitDe(n.j).f)).sort((a, b) => a - b); if (!L.length) return null; const lever = L[Math.floor(L.length / 2)]; return { lever, coucher: lever - viseNuit() - 15, sur: L.length }; }
 // ---------- muscles : estimation d'après les séances notées des 3 derniers jours ----------
 export const MUSCLES = { pectoraux: 'Pectoraux', epaules: 'Épaules', triceps: 'Triceps', dos: 'Dos', biceps: 'Biceps', ventre: 'Abdos', cuisses: 'Cuisses', fessiers: 'Fessiers', mollets: 'Mollets' };
-const PAR = { pompes: { pectoraux: 1, triceps: .8, epaules: .6, ventre: .25 }, tractions: { dos: 1, biceps: .9, epaules: .3 }, squats: { cuisses: 1, fessiers: .9, mollets: .35 }, abdos: { ventre: 1 }, dips: { triceps: 1, pectoraux: .7, epaules: .6 }, course: { mollets: 1, cuisses: .8, fessiers: .5 }, velo: { cuisses: 1, fessiers: .5, mollets: .4 }, marche: { mollets: .4, cuisses: .3 },
+const PAR = { pompes: { pectoraux: 1, triceps: .8, epaules: .6, ventre: .25 }, tractions: { dos: 1, biceps: .9, epaules: .3 }, squats: { cuisses: 1, fessiers: .9, mollets: .35 }, abdos: { ventre: 1 }, dips: { triceps: 1, pectoraux: .7, epaules: .6 },
   bas: { cuisses: .8, fessiers: .8, mollets: .3 }, haut: { pectoraux: .7, triceps: .6, epaules: .6, dos: .3 }, tire: { dos: .8, biceps: .7 }, pompe: { pectoraux: .7, triceps: .6, epaules: .4 }, souffle: { cuisses: .5, ventre: .4, mollets: .4 }, assis: { epaules: .5, triceps: .4 }, debout: { cuisses: .4, fessiers: .3 } };
-const GROS = { pompes: 40, tractions: 16, squats: 60, abdos: 120, dips: 30, course: 6000, velo: 20000, marche: 9000 }, RESTE = [1, .55, .22];   // une grosse journée ; ce qu'il en reste le jour même, le lendemain, le surlendemain
+const GROS = { pompes: 40, tractions: 16, squats: 60, abdos: 120, dips: 30 }, RESTE = [1, .55, .22];   // une grosse journée ; ce qu'il en reste le jour même, le lendemain, le surlendemain
+// une séance de sport, de 0 à 1,2 : la distance pour courir, marcher ou rouler, sinon la durée et l'effort
+const PLEIN = { course: 6000, velo: 20000, marche: 9000 }, grosse = s => Math.min(1.2, PLEIN[s.sp] && s.m ? s.m / PLEIN[s.sp] : s.s / 60 / LISTE[s.sp].t * [1, .7, 1, 1.25][s.e || 0]);
 export function charge(auj = M.jour()) {
   const C = Object.fromEntries(Object.keys(MUSCLES).map(m => [m, 0])), met = (q, k) => { for (const m in PAR[q] || {}) C[m] += PAR[q][m] * k; };
-  RESTE.forEach((r, i) => { const j = M.ajout(auj, -i); for (const [d, n] of Object.entries(E().parJour[j] || {})) met(d, r * Math.min(1.2, n / GROS[d])); for (const s of E().sorties) if (s.j === j) met(s.sp, r * Math.min(1.2, s.m / GROS[s.sp])); for (const f of [...(E().prog?.faits || []), ...E().progs.flatMap(p => p.faits)]) if (f.j === j) met(f.f, r * Math.min(1, f.t / 1200)); });
+  RESTE.forEach((r, i) => { const j = M.ajout(auj, -i); for (const [d, n] of Object.entries(E().parJour[j] || {})) met(d, r * Math.min(1.2, n / GROS[d])); for (const s of E().sorties) if (s.j === j) for (const m in LISTE[s.sp].mu) C[m] += LISTE[s.sp].mu[m] * r * grosse(s); for (const f of [...(E().prog?.faits || []), ...E().progs.flatMap(p => p.faits)]) if (f.j === j) met(f.f, r * Math.min(1, f.t / 1200)); });
   return C;
 }
 export function muscles(auj) { const C = charge(auj); return Object.keys(MUSCLES).map(k => ({ k, nom: MUSCLES[k], p: Math.round(100 - 75 * Math.min(1, C[k])) })); }
@@ -30,7 +32,14 @@ export function note(auj = M.jour()) {
 }
 // ---------- courses ----------
 export const metres = (a, b) => { const r = Math.PI / 180, x = Math.sin((b.lat - a.lat) * r / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin((b.lon - a.lon) * r / 2) ** 2; return 12742000 * Math.asin(Math.min(1, Math.sqrt(x))); };
-export const VITE = { course: 9, marche: 4, velo: 22 }, SPORTS = { course: 'Course', marche: 'Marche', velo: 'Vélo' };
+export const VITE = Object.fromEntries(CLES_SPORTS.map(k => [k, LISTE[k].v || 30])), nomSport = k => k === 'autre' && E().sportNom || LISTE[k].nom, aPied = s => !!LISTE[s.sp].p;
+// ce qu'on montre d'une séance : sa distance si elle en a une et que ça a du sens, sinon sa durée. [nombre, unité]
+export const distance = s => s.sp === 'natation' ? [s.m.toLocaleString('fr-FR'), 'm'] : [km(s.m), 'km'], duree = s => { const m = Math.max(1, Math.round(s / 60)); return m < 60 ? [String(m), 'min'] : [`${Math.floor(m / 60)} h${m % 60 ? ' ' + String(m % 60).padStart(2, '0') : ''}`, '']; };
+export const mesure = s => s.m && LISTE[s.sp].d ? distance(s) : duree(s.s), dite = L => L.filter(Boolean).join(' ');
+// la vitesse, comme on la dit dans ce sport : par km à pied, par 100 m dans l'eau, en km/h pour le reste
+export const vitesse = s => !s.m || !LISTE[s.sp].d ? null : aPied(s) ? [allure(s.s, s.m), 'par km'] : s.sp === 'natation' ? [chrono(s.s / s.m * 100), 'par 100 m'] : [(s.m / s.s * 3.6).toLocaleString('fr-FR', { maximumFractionDigits: 1 }), 'km/h'];
+export const EFFORTS = ['', 'Facile', 'Moyen', 'Dur'];
+export function cocher(k, oui = true) { const L = E().sports; if (oui && !L.includes(k)) L.push(k); else if (!oui) E().sports = L.filter(x => x !== k); }
 export const chrono = s => { s = Math.round(s); const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, x = String(s % 60).padStart(2, '0'); return h ? `${h}:${String(m).padStart(2, '0')}:${x}` : `${m}:${x}`; }, km = (m, n = 2) => (m / 1000).toLocaleString('fr-FR', { minimumFractionDigits: n, maximumFractionDigits: n }), allure = (s, m) => m < 50 ? '–' : chrono(s / m * 1000);
 // Suivi en direct : ajoute un point s'il est sûr. Temps en secondes, pauses déjà enlevées.
 export class Trace {
@@ -62,7 +71,7 @@ export function records(L = E().sorties.filter(s => s.sp === 'course')) {
   for (const s of L) { for (const v of s.k) if (!k1 || v < k1.v) k1 = { v, j: s.j }; for (let i = 0; i + 5 <= s.k.length; i++) { const v = s.k.slice(i, i + 5).reduce((a, b) => a + b, 0); if (!k5 || v < k5.v) k5 = { v, j: s.j }; } }
   return { loin, long, k1, k5, total: L.reduce((a, s) => a + s.m, 0), nb: L.length, ronds: RONDS.map(m => ({ m, s: L.filter(s => s.m >= m).sort((a, b) => a.j < b.j ? -1 : 1)[0] || null })) };
 }
-export function ajouterSortie(s) { const x = M.sortiePropre(s); if (!x) return null; if (E().sorties.some(y => y.j === x.j && y.h === x.h && Math.abs(y.m - x.m) < 30)) return 'double'; E().sorties.push(x); E().sorties.sort((a, b) => a.j + a.h < b.j + b.h ? -1 : 1); if (E().sorties.length > 600) E().sorties.shift(); M.marquer(x.j); return x; }
+export function ajouterSortie(s) { const x = M.sortiePropre(s); if (!x) return null; if (E().sorties.some(y => y.j === x.j && y.h === x.h && Math.abs(y.m - x.m) < 30 && (x.src === 'fichier' || y.sp === x.sp))) return 'double'; cocher(x.sp); E().sorties.push(x); E().sorties.sort((a, b) => a.j + a.h < b.j + b.h ? -1 : 1); if (E().sorties.length > 600) E().sorties.shift(); M.marquer(x.j); return x; }
 // ---------- cycle : seulement si la personne l'active. Une moyenne de ses propres dates, jamais un moyen de contraception ----------
 export function cycle(auj = M.jour()) {
   const C = E().cycle; if (!C?.d.length) return null; const D = C.d.filter(j => j <= auj).sort(); if (!D.length) return null; const E2 = D.slice(1).map((j, i) => M.joursEntre(D[i], j) - 1).filter(n => n >= 15 && n <= 60).slice(-6), moy = E2.length ? Math.round(E2.reduce((a, b) => a + b, 0) / E2.length) : null, jour = M.joursEntre(D.at(-1), auj);

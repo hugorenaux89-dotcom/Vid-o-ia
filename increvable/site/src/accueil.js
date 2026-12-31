@@ -13,7 +13,7 @@ import { venue } from './maintenant.js';
 import { enCours, voirDefi, feterAccueil } from './pagedefis.js';
 import { paquet } from './cartes.js';
 const E = () => M.etat, maj = s => s[0].toUpperCase() + s.slice(1), nb = n => n.toLocaleString('fr-FR');
-// ---------- « Ma journée », dans « Ma santé » ----------
+// ---------- « Ma journée », dans « Santé » ----------
 export const maJournee = () => { const j = M.jour(), nuit = S.dormi(S.nuitDe(j)), vise = S.viseNuit(E().profil?.age), b = bu(j), k = E().reglages.eauBut, p = Pas.faits(), o = Pas.objectif(), fait = E().jours.includes(j), repos = M.estRepos(j);
   return `<div class="bloc jauges-j"><h2>Ma journée</h2>${[['b-som', 'Sommeil', nuit ? S.dureeDite(nuit) : 'À noter', nuit / vise], ['b-sea', 'Séance', fait ? 'Faite' : repos ? 'Repos prévu' : 'À faire', fait ? 1 : 0], ['b-eau', 'Eau', `${litres(b)} sur ${litres(k)}`, b / k], ...(o ? [['b-pas', 'Pas', p ? `${nb(p)} sur ${nb(o)}` : 'À noter', p / o]] : [])].map(([c, n, t, x]) => `<div class="${c}"><p><b>${n}</b><span>${t}</span></p><i class="jauge" aria-hidden="true"><i style="width:${Math.round(Math.min(1, x) * 100)}%"></i></i></div>`).join('')}<div class="hum-j"><p><b>Mon humeur</b><button class="btn lien" id="hum">Ma semaine</button></p>${boutonsHumeur()}</div></div>`; };
 export const brancherJournee = refaire => { brancherHumeur(); $('#hum').onclick = () => humeurPage(refaire); };

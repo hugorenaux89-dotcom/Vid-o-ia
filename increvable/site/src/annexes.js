@@ -6,7 +6,7 @@ import * as Son from './son.js';
 import * as P from './plus.js';
 import * as Q from './defi90.js';
 import { demanderCalories } from './repas.js';
-import { logos as logosDuProg, essayer } from './programme.js'; import { course } from './course.js';
+import { logos as logosDuProg, essayer } from './programme.js';
 import * as Pas from './pas.js';
 import { assembler, sequence, demo, posture } from './sequence.js';
 import { lancerSeance } from './seance.js';
@@ -46,14 +46,13 @@ function graphe() {
 // ---------- autres séances ----------
 export function autres() {
   const L = P.pretes(), J = P.defiDuJour(), fait = E().defis.includes(M.jour()), sec = p => `${Math.round(assembler(p.blocs, { sansSaut: E().reglages.sansSaut }).effort)} s`;
-  montrer('autres', `<div class="page">${retour('Exercices')}<h1>Plus de séances</h1>
+  montrer('autres', `<div class="page">${retour('Sport')}<h1>Plus de séances</h1>
   <section><h2>Courtes</h2><div class="rangs">${rangIc('defi', 'eclair', 'Défi du jour', fait ? 'Fait aujourd’hui' : `${J.dit}, ${sec(J)}`)}${rangIc('mel', 'mur', 'Le mélange', '2 ou 3 exercices en 50 s')}${E().essai ? '' : rangIc('ess', 'pied', 'Premier essai', '30 secondes tout en douceur')}</div></section>
-  <section><h2>Dehors</h2><div class="rangs">${rangIc('cou', 'coureur', 'Course, marche, vélo', 'Distance, temps et trajet')}</div></section>
   <section><h2>À deux</h2><div class="rangs">${rangIc('duel', 'muscle', 'Duel', 'Deux personnes, un seul téléphone')}${rangIc('def', 'crayon', 'Créer une séance', 'Et l’envoyer à un ami')}</div></section>
   <section><h2>Pour t’aider</h2><div class="rangs">${rangIc('bib', 'livre', 'Tous les mouvements', '42 mouvements en 3D')}${rangIc('sem', 'lune', 'Ma semaine', 'Tes jours de sport et de repos')}</div></section>
   <section><h2>S’échauffer, 60 s</h2><div class="puces">${CLES.filter(M.possible).map(d => `<button class="puce" data-e="${d}">${DISCIPLINES[d].nom}</button>`).join('')}</div></section>
   <section><h2>Prêtes à jouer</h2><div class="rangs">${L.map((p, i) => `<button class="rang" data-i="${i}"><span><b>${p.nom}</b><small>${p.dit}</small></span><em>${sec(p)}</em></button>`).join('')}</div></section></div>`, { onglet: 'seance' });
-  $('#r').onclick = () => seances(); $('#defi').onclick = () => programme({ ...J, defi: true }); $('#mel').onclick = () => programme(P.melange()); if ($('#ess')) $('#ess').onclick = () => essayer(); $('#cou').onclick = () => course(autres); $('#bib').onclick = () => bibliotheque(E().courante, null, autres); $('#sem').onclick = semaine;
+  $('#r').onclick = () => seances(); $('#defi').onclick = () => programme({ ...J, defi: true }); $('#mel').onclick = () => programme(P.melange()); if ($('#ess')) $('#ess').onclick = () => essayer(); $('#bib').onclick = () => bibliotheque(E().courante, null, autres); $('#sem').onclick = semaine;
   $('#def').onclick = () => monDefi(); $('#duel').onclick = duel; $$('[data-i]').forEach(b => b.onclick = () => programme(L[b.dataset.i])); $$('[data-e]').forEach(b => b.onclick = () => chauffer(b.dataset.e, autres));
 }
 let brouillon = { d: 'pompes', suite: 'BGDBGD', tempo: 2 };

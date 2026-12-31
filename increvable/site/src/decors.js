@@ -1,4 +1,4 @@
-// Le décor des pages « Ma santé » : le paysage (posé par themes.js) et un nombre géant derrière le relief.
+// Le décor des pages « Santé » : le paysage (posé par themes.js) et un nombre géant derrière le relief.
 import { calme } from './seance.js'; import { $ } from './ui.js';
 // haut de page : décor, nombre géant, phrase. `n` est court (6 signes au plus)
 export const ciel = (coul, n, titre, sous = '', { unite = '', haut = '' } = {}) => `<header class="ciel ciel-${coul}"><div class="braises-v" aria-hidden="true"></div>${haut}<h1>${titre}</h1><div class="ciel-c"><p class="geant ${String(n).length > 4 ? 'fin-g' : ''}"><b>${n}</b>${unite ? `<span>${unite}</span>` : ''}</p>${sous ? `<p class="sous-c">${sous}</p>` : ''}</div></header>`;

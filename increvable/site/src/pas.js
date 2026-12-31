@@ -15,7 +15,7 @@ export function demander(fin, { avant = null, entete = '' } = {}) {
   $('#r').onclick = avant || (() => { choisir(0); fin(); }); $$('[data-i]').forEach(b => b.onclick = () => { choisir(CHOIX[b.dataset.i][0]); fin(); });
 }
 export const rang = () => { const b = objectif(), n = faits(); return b ? `<button class="rang pas-j ${n >= b ? 'ok' : ''}" id="pasj"><span class="ic-c">${IR.pied}</span><span><b>Mes pas</b><small>${n ? `${nb(n)} sur ${nb(b)}` : `Objectif : ${nb(b)}. Touche pour noter`}</small><i class="jauge" aria-hidden="true"><i style="width:${Math.min(100, 100 * n / b).toFixed(1)}%"></i></i></span>${n >= b ? I.coche : I.plus}</button>` : ''; };
-// la ligne de « Ma santé » : choisir un objectif la première fois, puis noter ses pas
+// la ligne de « Santé » : choisir un objectif la première fois, puis noter ses pas
 export const ligne = () => jamaisDemande() ? rangIc('pasj', 'pied', 'Mes pas', 'Choisis ton objectif') : rang();
 export function brancher(refaire) { const b = $('#pasj'); if (b) b.onclick = () => jamaisDemande() ? demander(refaire, { avant: refaire }) : ouvrir(() => { const y = scrollY; refaire(); scrollTo(0, y); $('#pasj')?.focus({ preventScroll: true }); }); }
 const lire = e => { const s = e.value.replace(/[\s.,]/g, ''); return /^\d{1,6}$/.test(s) ? +s : s ? -1 : 0; };
