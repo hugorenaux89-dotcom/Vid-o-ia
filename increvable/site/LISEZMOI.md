@@ -18,8 +18,16 @@ Voir `../METTRE-EN-LIGNE.md` (Netlify et Android) et `../MODIFIER-MOI-MEME.md`. 
 - `node outils/logos/images90.mjs` : refabrique les images des cases et des cartes.
 - `src/son.js` : musiques et bruitages, fabriqués par le code. `public/voix.json` : la voix (`outils/voix-coach.py`, mots dans `outils/voix/mots.json`). Les bruits d'arrivée (« hop », « tic ») viennent de `arrivees()` dans `src/sequence.js` ; le son, la vibration et les essais lisent la même liste.
 - Pub « Zéro pompe » : `node outils/pub/captures-app.mjs ecrans`, puis `jour`, `seance 0 124` et `piano 0 285`, `python3 outils/pub/voix-app.py tmp/pub2`, `PUB=app node outils/pub/pub.mjs film sortie.mp4`.
-- `src/pas.js` : objectif de pas et pas notés à la main.
-- `src/accueil.js` : « Ma journée » en barres, montrée dans « Ma santé ». L'application a 5 onglets : Accueil, Exercices, Défis, Repas, Moi (`PARTIES` dans `src/ui.js`). `src/decors.js` : le volcan et les grands nombres.
+- `src/pas.js` : objectif de pas et pas notés à la main. 5 jours tenus dans la semaine donnent un paquet de cartes.
+- `src/carnet.js` : le carnet de salle (séries, kilos, repos, records). `src/muscu.js` : ses exercices et ses séances toutes prêtes.
+- `src/ajouter.js` : le bouton « + » de l'accueil.
+- `src/plancourse.js` : courir 5 km puis 10 km, 8 semaines, sorties guidées.
+- `src/tension.js` : la tension recopiée d'un tensiomètre. Repère montré aux adultes seulement : 135/85 en moyenne à la maison (Assurance maladie, Société française d'hypertension artérielle).
+- `src/fiche.js` : médicaments, rendez-vous, vaccins, allergies, qui prévenir. `src/ics.js` : les rappels pour le calendrier du téléphone. Rien ne quitte le téléphone.
+- `src/mots.js` : le mot du jour et les trois bonnes choses.
+- `src/vitamines.js` : huit vitamines et minéraux par aliment, calculés par `outils/aliments.py` depuis la table USDA SR Legacy (domaine public).
+- `src/scan.js` et `src/lirecode.js` : scanner un produit. Éteint par défaut : `"produits": false` dans `site.json`. Allumé, le téléphone envoie le numéro du produit à Open Food Facts (gratuit, sans compte), et rien d'autre. Leur licence ODbL demande de les citer : la fiche du produit le fait.
+- `src/accueil.js` : « Ma journée » en barres, montrée dans « Ma santé ». L'application a 6 onglets : Accueil, Sport, Défis, Repas, Santé, Moi (`PARTIES` dans `src/ui.js`). `src/decors.js` : le volcan et les grands nombres.
 - `src/forme.js` : note du jour, sommeil, muscles, respirer, cycle. `src/sante.js` : ses calculs, et ceux des courses.
 - `src/course.js` : course par GPS. `src/carte.js` : la carte (fond OpenStreetMap, adresse à changer en une ligne ; mention obligatoire). `src/montre.js` : pouls en Bluetooth. `src/fichiers.js` : fichiers GPX, TCX et FIT.
 - `src/questions.js` : réponses. `src/phrase.js` : lit « 300 g de skyr et une banane ». `src/offre.js` : la page Ravigo +. `src/abonnement.js` : qui l'a, jusqu'à quand, les photos restantes. `src/plusfonctions.js` : menus, bilan du mois, style. Voir `../PAIEMENT.md`.
@@ -32,7 +40,7 @@ Voir `../METTRE-EN-LIGNE.md` (Netlify et Android) et `../MODIFIER-MOI-MEME.md`. 
 - `src/programme.js` : écrans du programme de 8 semaines. `src/plan.js` : ses règles. `src/mouvements.js` : ses exercices. Images : `node outils/logos/programme.mjs`.
 
 ## Vérifier
-- `npm run essai` : joue les 50 niveaux et le grand final, puis teste pause, fermeture, hors ligne, rythme et mise en page. Une partie seule : `npm run essai -- pompes tractions squats abdos dips simple prog pas debut cas plus ligne maj rythme arrivee pages depart paquets photo fin repas pages90 defisr nais abo`.
+- `npm run essai` : joue les 50 niveaux et le grand final, puis teste pause, fermeture, hors ligne, rythme et mise en page. Une partie seule : `npm run essai -- salle fiche vitam scan plan5 vues20 pompes tractions squats abdos dips simple prog pas debut cas plus ligne maj rythme arrivee pages depart paquets photo fin repas pages90 defisr nais abo`.
 - `npm run logique` : vérifie les 90 jours, la glace, la pause et les chances, sans navigateur.
 - `node outils/film.mjs sortie.mp4 "X.programme(X.P.pretes()[3])"` : filme une séance avec son vrai son.
 

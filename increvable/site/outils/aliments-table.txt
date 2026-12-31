@@ -1,0 +1,254 @@
+# Aliments : valeurs de la table USDA FoodData Central, SR Legacy 2018 (domaine public, fdc.nal.usda.gov).
+# ANCIENS : nom exact dans aliments.js|numéro USDA (seulement pour les vitamines et minéraux ; « - » : pas de valeur sûre)
+Poulet grillé|171477
+Œufs|173424
+Saumon|175168
+Steak haché 5 %|171791
+Thon en boîte|171986
+Dinde|171496
+Tofu|172475
+Riz cuit|169757
+Pâtes cuites|168928
+Pommes de terre|170440
+Pain complet|-
+Flocons d’avoine|173904
+Lentilles cuites|172421
+Brocoli|169967
+Carottes|170393
+Salade verte|169249
+Tomates|170457
+Concombre|169225
+Maïs|169999
+Banane|173944
+Pomme|171688
+Fraises|167762
+Orange|169097
+Myrtilles|171711
+Lait demi-écrémé|172205
+Yaourt grec|170894
+Fromage blanc|170894
+Emmental|171251
+Avocat|171705
+Amandes|170567
+Beurre de cacahuète|172470
+Huile d’olive|171413
+Chocolat noir|170273
+Barre protéinée|-
+Skyr|170894
+Yaourt nature|170886
+Pain|-
+Croissant|-
+Pain au chocolat|-
+Céréales|-
+Semoule cuite|169700
+Quinoa cuit|168917
+Patate douce|168483
+Frites|-
+Pizza|-
+Burger|-
+Kebab|-
+Sandwich jambon-beurre|-
+Quiche|-
+Soupe de légumes|-
+Jambon|-
+Cabillaud|171956
+Crevettes|171971
+Pois chiches cuits|173757
+Haricots rouges cuits|175194
+Haricots verts|169141
+Courgettes|169292
+Épinards|168463
+Petits pois|170420
+Champignons|169252
+Poivron|170108
+Ratatouille|-
+Kiwi|168153
+Poire|169118
+Raisin|174683
+Clémentine|169105
+Mangue|169910
+Compote|171695
+Mozzarella|170847
+Camembert|172178
+Beurre|173410
+Noix|170187
+Miel|169640
+Confiture|169641
+Biscuits|-
+Glace|167575
+Soda|174852
+Jus d’orange|169098
+Café|171890
+Thé|173227
+Protéine en poudre|-
+Boisson au soja|-
+Crêpe|-
+Chips|169677
+Sushis|-
+# NOUVEAUX : nom|portion|grammes|rayon|numéro USDA|- si les vitamines ne sont pas sûres (produit enrichi aux États-Unis)
+Steak de bœuf|150 g|150|0|168635
+Steak haché 15 %|125 g|125|0|174032
+Veau|120 g|120|0|173822
+Filet mignon de porc|120 g|120|0|168250
+Côte de porc|150 g|150|0|168253
+Cuisse de poulet|1 pilon|75|0|173612
+Haut de cuisse de poulet|120 g|120|0|172388
+Canard|120 g|120|0|172411
+Saucisse|1 saucisse|80|0|174579
+Chorizo|30 g|30|0|173859
+Saucisson|30 g|30|0|174603
+Bacon|2 tranches|20|0|168322
+Foie|100 g|100|0|168626
+Sardines|1 boîte|95|0|175139
+Maquereau|120 g|120|0|175120
+Truite|150 g|150|0|173718
+Thon frais|150 g|150|0|172006
+Saumon fumé|2 tranches|60|0|171985
+Hareng|100 g|100|0|175117
+Moules|100 g|100|0|174217
+Crabe|100 g|100|0|174202
+Surimi|4 bâtonnets|65|0|174203|-
+Noix de Saint-Jacques|100 g|100|0|167742
+Calamar|100 g|100|0|174223
+Blanc d’œuf|1 blanc|33|0|172183
+Tempeh|100 g|100|0|172467
+Edamame|100 g|100|0|169283
+Nuggets de poulet|6 pièces|100|0|173297|-
+Poisson pané|2 pièces|100|0|174195|-
+Omelette|1 omelette|120|0|172185
+Haricots blancs cuits|150 g|150|1|175203
+Haricots noirs cuits|150 g|150|1|173735
+Pois cassés cuits|150 g|150|1|172429
+Houmous|50 g|50|5|174289
+Haricots à la sauce tomate|150 g|150|1|175182
+Riz complet cuit|200 g|200|1|169704
+Riz sauvage cuit|150 g|150|1|168897
+Boulgour cuit|200 g|200|1|170287
+Sarrasin cuit|200 g|200|1|170686
+Millet cuit|200 g|200|1|168871
+Orge cuit|200 g|200|1|170285
+Pâtes complètes cuites|200 g|200|1|168910
+Nouilles cuites|200 g|200|1|168926
+Vermicelles de riz cuits|200 g|200|1|168914
+Purée|200 g|200|1|168555
+Pain de seigle|2 tranches|60|1|172684|-
+Tortilla de blé|1 tortilla|50|1|167535|-
+Tortilla de maïs|1 tortilla|25|1|175036
+Biscotte|2 biscottes|20|1|174977|-
+Galette de riz|2 galettes|18|1|170250
+Germe de blé|15 g|15|1|168892
+Chou-fleur|200 g|200|2|170397
+Chou rouge|100 g|100|2|169977
+Chou cuit|200 g|200|2|169976
+Choux de Bruxelles|150 g|150|2|169971
+Poireaux|200 g|200|2|168426
+Oignon|1 oignon|110|2|170000
+Ail|1 gousse|3|2|169230
+Aubergine|200 g|200|2|169229
+Betterave|100 g|100|2|169146
+Céleri branche|100 g|100|2|169988
+Céleri-rave|100 g|100|2|170400
+Radis|100 g|100|2|169276
+Fenouil|150 g|150|2|169385
+Endive|1 endive|100|2|168412
+Asperges|150 g|150|2|168390
+Artichaut|1 artichaut|120|2|168386
+Citrouille|200 g|200|2|168449
+Butternut|200 g|200|2|169296
+Navet|150 g|150|2|170058
+Chou kale|100 g|100|2|169238
+Roquette|50 g|50|2|169387
+Cresson|50 g|50|2|170068
+Poivron vert|1 poivron|150|2|170427
+Olives|10 olives|40|2|169094
+Choucroute|200 g|200|2|169279
+Sauce tomate|100 g|100|2|170054
+Persil|10 g|10|2|170416
+Abricot|2 abricots|90|3|171697
+Pêche|1 fruit|150|3|169928
+Nectarine|1 fruit|140|3|169914
+Prune|2 prunes|130|3|169949
+Cerises|150 g|150|3|171719
+Melon|150 g|150|3|169092
+Pastèque|250 g|250|3|167765
+Ananas|150 g|150|3|169124
+Framboises|125 g|125|3|167755
+Mûres|125 g|125|3|173946
+Groseilles|100 g|100|3|173964
+Pamplemousse|½ fruit|125|3|174673
+Citron|1 citron|60|3|167746
+Litchis|6 litchis|60|3|169086
+Fruit de la passion|1 fruit|18|3|169108
+Papaye|150 g|150|3|169926
+Grenade|½ fruit|140|3|169134
+Figue|2 figues|100|3|173021
+Figues sèches|30 g|30|3|174665
+Dattes|2 dattes|48|3|168191
+Raisins secs|30 g|30|3|168165
+Abricots secs|30 g|30|3|173941
+Pruneaux|4 pruneaux|40|3|168162
+Noix de coco|30 g|30|3|170169
+Lait entier|250 ml|250|4|172217
+Lait écrémé|250 ml|250|4|173432
+Lait de chèvre|250 ml|250|4|171278|-
+Lait fermenté|250 ml|250|4|170874
+Yaourt au lait entier|1 pot|125|4|171284
+Yaourt aux fruits|1 pot|125|4|171286
+Cottage|100 g|100|4|172182
+Fromage de chèvre|30 g|30|4|173435
+Feta|30 g|30|4|173420
+Parmesan|20 g|20|4|170848
+Cheddar|30 g|30|4|170899
+Roquefort|30 g|30|4|171250
+Gouda|30 g|30|4|171241
+Brie|30 g|30|4|172177
+Ricotta|60 g|60|4|171248
+Fromage à tartiner|30 g|30|4|173418
+Comté|30 g|30|4|171242
+Crème fraîche|30 g|30|4|170859
+Boisson aux amandes|250 ml|250|4|174832|-
+Lait de coco|100 ml|100|4|170173
+Noix de cajou|30 g|30|5|170162
+Noisettes|30 g|30|5|170581
+Pistaches|30 g|30|5|170184
+Cacahuètes|30 g|30|5|173806
+Noix de pécan|30 g|30|5|170182
+Noix du Brésil|2 noix|10|5|170569
+Graines de tournesol|20 g|20|5|170562
+Graines de courge|20 g|20|5|170556
+Graines de lin|10 g|10|5|169414
+Graines de chia|15 g|15|5|170554
+Graines de sésame|10 g|10|5|170150
+Huile de colza|1 cuillère à soupe|14|5|172336
+Huile de tournesol|1 cuillère à soupe|14|5|171025
+Margarine|10 g|10|5|173589|-
+Mayonnaise|15 g|15|5|171009
+Chocolat au lait|20 g|20|6|167587
+Cacao en poudre|10 g|10|6|169593
+Sucre|1 morceau|5|6|169655
+Sirop d’érable|20 g|20|6|169661
+Ketchup|15 g|15|6|168556
+Moutarde|10 g|10|6|172234
+Sauce soja|15 ml|15|6|174278
+Gâteau au chocolat|1 part|95|6|172697|-
+Brownie|1 part|60|6|174949|-
+Beignet|1 beignet|60|6|174990|-
+Muffin|1 muffin|70|6|172767|-
+Gaufre|1 gaufre|75|6|175039|-
+Tarte aux pommes|1 part|125|6|175012|-
+Crème dessert au chocolat|1 pot|125|6|168778|-
+Sorbet|2 boules|100|6|167577
+Pop-corn|30 g|30|6|167959
+Bretzels|30 g|30|6|167555|-
+Guimauve|30 g|30|6|167995
+Jus de pomme|200 ml|200|6|173933
+Jus de tomate|200 ml|200|6|170545
+Boisson énergisante|250 ml|250|6|173210|-
+Chocolat chaud|250 ml|250|6|171277|-
+Eau de coco|250 ml|250|6|174831
+Thé vert|1 tasse|200|6|171917
+Lasagnes|300 g|300|6|172114|-
+Macaronis au fromage|250 g|250|6|173342|-
+Chili con carne|300 g|300|6|172097|-
+Nem|2 nems|140|6|172103|-
+Falafels|4 falafels|70|6|172455

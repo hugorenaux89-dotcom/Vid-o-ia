@@ -1,5 +1,5 @@
 // Calculs simples et visibles : nuits, muscles, note du jour, courses, cycle. Rien n'est mesuré ici : tout vient de ce que la personne note.
-import * as M from './memoire.js'; import { SPORTS as LISTE, CLES_SPORTS } from './sports.js';
+import * as M from './memoire.js'; import { SPORTS as LISTE, CLES_SPORTS } from './sports.js'; import { muDe } from './muscu.js';
 const E = () => M.etat, borne = (x, a, b) => Math.min(b, Math.max(a, x)), min = h => { const [a, b] = h.split(':').map(Number); return a * 60 + b; };
 export const heure = m => { m = ((Math.round(m) % 1440) + 1440) % 1440; return `${Math.floor(m / 60)}\u00a0h\u00a0${String(m % 60).padStart(2, '0')}`; }, dureeDite = m => `${Math.floor(m / 60)}\u00a0h${m % 60 ? '\u00a0' + String(m % 60).padStart(2, '0') : ''}`;
 // ---------- sommeil ----------
@@ -20,7 +20,7 @@ const GROS = { pompes: 40, tractions: 16, squats: 60, abdos: 120, dips: 30 }, RE
 const PLEIN = { course: 6000, velo: 20000, marche: 9000 }, grosse = s => Math.min(1.2, PLEIN[s.sp] && s.m ? s.m / PLEIN[s.sp] : s.s / 60 / LISTE[s.sp].t * [1, .7, 1, 1.25][s.e || 0]);
 export function charge(auj = M.jour()) {
   const C = Object.fromEntries(Object.keys(MUSCLES).map(m => [m, 0])), met = (q, k) => { for (const m in PAR[q] || {}) C[m] += PAR[q][m] * k; };
-  RESTE.forEach((r, i) => { const j = M.ajout(auj, -i); for (const [d, n] of Object.entries(E().parJour[j] || {})) met(d, r * Math.min(1.2, n / GROS[d])); for (const s of E().sorties) if (s.j === j) for (const m in LISTE[s.sp].mu) C[m] += LISTE[s.sp].mu[m] * r * grosse(s); for (const f of [...(E().prog?.faits || []), ...E().progs.flatMap(p => p.faits)]) if (f.j === j) met(f.f, r * Math.min(1, f.t / 1200)); });
+  RESTE.forEach((r, i) => { const j = M.ajout(auj, -i); for (const [d, n] of Object.entries(E().parJour[j] || {})) met(d, r * Math.min(1.2, n / GROS[d])); for (const s of E().sorties) if (s.j === j) for (const m in LISTE[s.sp].mu) C[m] += LISTE[s.sp].mu[m] * r * grosse(s); for (const s of E().carnet.s) if (s.j === j) for (const l of s.L) { const mu = muDe(l.x, E().carnet.perso); for (const m in mu) C[m] += mu[m] * r * Math.min(1, l.s.length / 6); } for (const f of [...(E().prog?.faits || []), ...E().progs.flatMap(p => p.faits)]) if (f.j === j) met(f.f, r * Math.min(1, f.t / 1200)); });
   return C;
 }
 export function muscles(auj) { const C = charge(auj); return Object.keys(MUSCLES).map(k => ({ k, nom: MUSCLES[k], p: Math.round(100 - 75 * Math.min(1, C[k])) })); }

@@ -1,3 +1,4 @@
+import { PLUS, MICRO } from './vitamines.js';
 // Aliments, idées et recettes. Ordres de grandeur pour une portion.
 export const CATS = ['Protéines', 'Féculents', 'Légumes', 'Fruits', 'Laitiers', 'Bons gras', 'Autres'];
 // nom, portion, calories, protéines, catégorie, glucides, lipides, fibres, sucres
@@ -58,7 +59,7 @@ export const ALIMENTS = [['Poulet grillé', '150 g', 250, 46, 0, 0, 6, 0, 0], ['
   ['Boisson au soja', '250 ml', 100, 8, 4, 6, 5, 2, 5],
   ['Crêpe', '1 crêpe', 110, 4, 6, 15, 4, 1, 3],
   ['Chips', '30 g', 160, 2, 6, 16, 10, 1, 0],
-  ['Sushis', '6 pièces', 270, 11, 6, 45, 5, 2, 6]].map(([n, q, k, p, cat, c, l, fi, su]) => ({ n, q, k, p, cat, c, l, fi, su }));
+  ['Sushis', '6 pièces', 270, 11, 6, 45, 5, 2, 6], ...PLUS].map(([n, q, k, p, cat, c, l, fi, su, g], i) => ({ i, n, q, k, p, cat, c, l, fi, su, g }));
 export const NUTRI = ['k', 'p', 'c', 'l', 'fi', 'su'], valeurs = L => Object.fromEntries(NUTRI.map(q => [q, Math.round(L.reduce((s, [a, n]) => s + a[q] * n, 0))]));
 // idées toutes prêtes : nom, aliments, moments où elles sont proposées en premier
 export const IDEES = [['Œufs, pain, orange', ['Œufs', 'Pain complet', 'Orange'], [0]], ['Avoine, banane, yaourt', ['Flocons d’avoine', 'Banane', 'Yaourt grec'], [0, 3]], ['Tartines cacahuète et banane', ['Pain complet', 'Beurre de cacahuète', 'Banane'], [0, 3]], ['Poulet, riz, brocoli', ['Poulet grillé', 'Riz cuit', 'Brocoli'], [1, 2]], ['Saumon et pommes de terre', ['Saumon', 'Pommes de terre', 'Salade verte'], [1, 2]], ['Thon et pâtes', ['Thon en boîte', 'Pâtes cuites', 'Tomates'], [1, 2]], ['Lentilles, œufs, carottes', ['Lentilles cuites', 'Œufs', 'Carottes'], [1, 2]], ['Tofu, riz, légumes', ['Tofu', 'Riz cuit', 'Carottes'], [1, 2]], ['Fromage blanc et fraises', ['Fromage blanc', 'Fraises', 'Amandes'], [3, 0]], ['Pomme et amandes', ['Pomme', 'Amandes'], [3]]].map(([n, L, m]) => { const A = L.map(x => ALIMENTS.find(a => a.n === x)); return { n, dit: L.join(', '), m, ...valeurs(A.map(a => [a, 1])) }; });
@@ -82,3 +83,9 @@ const VIANDE = [0, 2, 3, 4, 5], LAIT = [24, 25, 26, 27, 32], GLUTEN = [8, 10, 11
 export const RECETTES = RC.map(([n, min, eco, m, ing, et]) => { const a = L => ing.some(([x]) => L.includes(x)); return { n, min, m, ing, et, f: { v: !a(VIANDE), p: true, l: !a(LAIT), g: !a(GLUTEN), b: !!eco, r: min <= 15 }, ...valeurs(ing.map(([x, q]) => [ALIMENTS[x], q])) }; });
 export const FILTRES = [['v', 'Végétarien'], ['p', 'Sans porc'], ['l', 'Sans lactose'], ['g', 'Sans gluten'], ['b', 'Petit budget'], ['r', 'Rapide']];
 export const quantite = (a, q) => { const [, x, u] = /^(½|\d+)\s*(.*)$/.exec(a.q), n = (x === '½' ? .5 : +x) * q; return `${n === .5 ? '½' : n.toLocaleString('fr-FR', { maximumFractionDigits: 1 })} ${n >= 2 && !/^(g|ml)$/.test(u) ? u.replace(/^(\S*[^s\s])(?=\s|$)/, '$1s') : u}`; };
+// ---------- vitamines et minéraux ----------
+// nom, unité, repère par jour d'un adulte (règlement européen 1169/2011, annexe XIII : les mêmes que sur les étiquettes), à quoi ça sert
+export const VITAMINES = [['Fer', 'mg', 14, 'Il aide le sang à porter l’oxygène.'], ['Calcium', 'mg', 800, 'Il construit les os et les dents.'], ['Magnésium', 'mg', 375, 'Il aide les muscles et les nerfs.'], ['Potassium', 'mg', 2000, 'Il aide les muscles et le cœur.'], ['Zinc', 'mg', 10, 'Il aide la peau et les défenses du corps.'], ['Vitamine C', 'mg', 80, 'Elle aide les défenses du corps et à prendre le fer des plantes.'], ['Vitamine D', 'µg', 5, 'Elle aide à garder le calcium. Le soleil en donne aussi.'], ['Vitamine B12', 'µg', 2.5, 'Elle aide le sang et les nerfs. Elle vient surtout des produits animaux.']];
+export const microDe = (i, g) => MICRO[i] ? MICRO[i].map(v => v * g / 100) : null;
+// ce qu'apportent des repas notés : le total de chaque vitamine, et le nombre d'éléments comptés
+export function apports(L) { const T = VITAMINES.map(() => 0); let n = 0; for (const m of L) { let ok = false; for (const [i, g] of m.a || []) { const v = microDe(i, g); if (v) { ok = true; v.forEach((x, k) => { T[k] += x; }); } } if (ok) n++; } return { T, n }; }

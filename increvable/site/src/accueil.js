@@ -12,6 +12,7 @@ import { boutonsHumeur, brancherHumeur, humeurPage, carteMal, mauxPage } from '.
 import { venue } from './maintenant.js';
 import { enCours, voirDefi, feterAccueil } from './pagedefis.js';
 import { paquet } from './cartes.js';
+import { boutonPlus, brancherPlus } from './ajouter.js'; import { rappelsHtml, brancherRappels } from './fiche.js';
 const E = () => M.etat, maj = s => s[0].toUpperCase() + s.slice(1), nb = n => n.toLocaleString('fr-FR');
 // ---------- « Ma journée », dans « Santé » ----------
 export const maJournee = () => { const j = M.jour(), nuit = S.dormi(S.nuitDe(j)), vise = S.viseNuit(E().profil?.age), b = bu(j), k = E().reglages.eauBut, p = Pas.faits(), o = Pas.objectif(), fait = E().jours.includes(j), repos = M.estRepos(j);
@@ -39,8 +40,8 @@ export function pageAccueil({ now, d, n = 1, avant = '', reste = '', refaire }) 
   const K = E().cartes, auj = M.jour(), c = enCours()[0], { neuf } = venue(auj); if (neuf) { E().ouvert.vu = 1; M.garder(); }
   montrer('jour', `<div class="page maison">${entete(`<h1 class="marque-r">${logoSvg(34)}Ravigo</h1>`, pastille())}${semaineHtml(auj)}
   ${grande({ d, titre: now.t, dit: now.p, bouton: `<button class="blanc" id="go">${now.b}</button>`, cl: now.img ? 'avec-i' : now.ph ? 'h-photo' : 'h-' + d, image: now.img ? `<img class="affiche obj" src="${now.img}" alt="">` : now.ph ? `<img class="affiche toute" src="ciel/v-${now.ph}.webp" alt="">` : '' })}${now.autre ? `<button class="btn lien" id="autre">${now.autre[0]}</button>` : ''}
-  ${avant}${carteMal()}${K.paquets && !now.img ? `<button class="defi-c" id="pq"><img class="pic-i" src="${imPaquet()}" width="700" height="1018" alt=""><span><b>${pl(K.paquets, 'paquet')} à ouvrir</b><small>3 cartes dans chaque paquet.</small></span>${I.plus}</button>` : ''}${carteDefi(c)}${troisCartes()}${reste}</div>`, { onglet: 'jour' });
-  $('#go').onclick = now.go; if (now.autre) $('#autre').onclick = now.autre[1]; $('#dc').onclick = () => voirDefi(c); if ($('#pq')) $('#pq').onclick = () => paquet(); if ($('#mal')) $('#mal').onclick = () => mauxPage(refaire); $('#fla').onclick = laFlamme; $$('[data-jr]').forEach(b => b.onclick = () => { vib(10); unJour(b.dataset.jr); }); brancherTrois(refaire); feterAccueil();
+  ${avant}${rappelsHtml()}${carteMal()}${K.paquets && !now.img ? `<button class="defi-c" id="pq"><img class="pic-i" src="${imPaquet()}" width="700" height="1018" alt=""><span><b>${pl(K.paquets, 'paquet')} à ouvrir</b><small>3 cartes dans chaque paquet.</small></span>${I.plus}</button>` : ''}${carteDefi(c)}${troisCartes()}${reste}</div>${boutonPlus()}`, { onglet: 'jour' });
+  brancherPlus(refaire); brancherRappels(refaire); $('#go').onclick = now.go; if (now.autre) $('#autre').onclick = now.autre[1]; $('#dc').onclick = () => voirDefi(c); if ($('#pq')) $('#pq').onclick = () => paquet(); if ($('#mal')) $('#mal').onclick = () => mauxPage(refaire); $('#fla').onclick = laFlamme; $$('[data-jr]').forEach(b => b.onclick = () => { vib(10); unJour(b.dataset.jr); }); brancherTrois(refaire); feterAccueil();
   if (!now.img && !now.ph) vivre($('#z'), n, enAction(d, calme()), '', { fps: 40, douce: true }).then(A => { if (A) requestAnimationFrame(() => requestAnimationFrame(() => $('.hero')?.classList.add('vit'))); });
 }
 export function laFlamme() { const s = M.serie(), d = boite(`<div class="pile centre"><h2>${s ? `${pl(s, 'jour')} d’affilée` : 'Ta flamme t’attend'}</h2><p>${s ? 'Un jour de repos prévu ne l’éteint pas.' : 'Fais une séance : elle s’allume.'}</p><button class="btn" id="vd">Voir les défis</button><button class="btn lien" data-non>Fermer</button></div>`); d.querySelector('#vd').onclick = () => { d.close(); voirDefi(null); }; }

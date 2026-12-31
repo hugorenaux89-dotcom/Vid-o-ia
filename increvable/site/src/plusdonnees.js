@@ -1,0 +1,27 @@
+// Ce que gardent le carnet de salle, la tension, la fiche santé, les mots du jour, le plan de course et les repas gardés. Tout reste dans le téléphone.
+import { EXOS, GROUPES } from './muscu.js';
+const ent = (x, a, b) => Math.min(b, Math.max(a, Math.round(Number(x)) || 0)), dat = s => typeof s === 'string' && /^\d{4}-\d\d-\d\d$/.test(s) ? s : null, hm = s => typeof s === 'string' && /^([01]\d|2[0-3]):[0-5]\d$/.test(s) ? s : null, txt = (s, n) => typeof s === 'string' ? s.replace(/\s+/g, ' ').trim().slice(0, n) : '', arr = x => Array.isArray(x) ? x : [];
+export const kilo = x => Math.min(500, Math.max(0, Math.round((Number(x) || 0) * 4) / 4));   // au quart de kilo
+export const ALLERGENES = { gluten: 'Gluten', lait: 'Lait', oeuf: 'Œuf', arachide: 'Arachide', noix: 'Fruits à coque', soja: 'Soja', poisson: 'Poisson', crustace: 'Crustacés', mollusque: 'Mollusques', sesame: 'Sésame', celeri: 'Céleri', moutarde: 'Moutarde', lupin: 'Lupin', sulfite: 'Sulfites' };
+export const SANGS = ['A+', 'A−', 'B+', 'B−', 'AB+', 'AB−', 'O+', 'O−'];
+export const plusVide = () => ({ carnet: { s: [], mod: [], perso: [], cours: null }, tension: [], fiche: { sang: '', al: [], alt: '', mal: '', med: { n: '', t: '' }, urg: { n: '', t: '' }, vac: [], tr: [], rdv: [] }, pris: {}, mots: { coeur: [], moi: [], bon: {} }, planc: null, gardes: [] });
+const idOk = (x, P) => EXOS[x] || P.some(p => p.id === x), tel = s => txt(s, 20).replace(/[^\d+ .()-]/g, '');
+const ligne = (l, P) => l && idOk(l.x, P) ? { x: l.x, s: arr(l.s).filter(Array.isArray).slice(0, 20).map(([r, k, f]) => [ent(r, 0, 3600), kilo(k), f ? 1 : 0]) } : null;
+export function plusPropres(o, e) {
+  const c = o.carnet; if (c && typeof c === 'object') {
+    const P = e.carnet.perso = arr(c.perso).filter(p => p && /^p[a-z0-9]{1,10}$/.test(p.id) && txt(p.n, 32) && GROUPES[p.g] && ['kg', 'pc', 's'].includes(p.t)).slice(0, 60).map(p => ({ id: p.id, n: txt(p.n, 32), g: p.g, t: p.t }));
+    e.carnet.s = arr(c.s).filter(s => s && dat(s.j)).map(s => ({ j: s.j, n: txt(s.n, 32) || 'Séance', d: ent(s.d, 0, 36000), L: arr(s.L).map(l => ligne(l, P)).filter(l => l && l.s.length).slice(0, 25) })).filter(s => s.L.length).slice(-600);
+    e.carnet.mod = arr(c.mod).filter(m => m && /^g[a-z0-9]{1,10}$/.test(m.id) && txt(m.n, 32)).slice(0, 30).map(m => ({ id: m.id, n: txt(m.n, 32), L: arr(m.L).filter(l => Array.isArray(l) && idOk(l[0], P)).slice(0, 25).map(([x, n, r]) => [x, ent(n, 1, 12), ent(r, 1, 600)]) })).filter(m => m.L.length);
+    const v = c.cours; if (v && typeof v === 'object' && Number.isFinite(v.t0)) e.carnet.cours = { n: txt(v.n, 32) || 'Séance', t0: v.t0, L: arr(v.L).map(l => ligne(l, P)).filter(Boolean).slice(0, 25) };
+  }
+  e.tension = arr(o.tension).filter(t => t && dat(t.j) && hm(t.h) && t.s >= 60 && t.s <= 260 && t.d >= 30 && t.d <= 160 && t.s > t.d).map(t => ({ j: t.j, h: t.h, s: ent(t.s, 60, 260), d: ent(t.d, 30, 160), p: t.p ? ent(t.p, 30, 220) : 0 })).sort((a, b) => a.j + a.h < b.j + b.h ? -1 : 1).slice(-500);
+  const f = o.fiche; if (f && typeof f === 'object') Object.assign(e.fiche, { sang: SANGS.includes(f.sang) ? f.sang : '', al: [...new Set(arr(f.al).filter(x => ALLERGENES[x]))], alt: txt(f.alt, 120), mal: txt(f.mal, 200), med: { n: txt(f.med?.n, 40), t: tel(f.med?.t) }, urg: { n: txt(f.urg?.n, 40), t: tel(f.urg?.t) },
+    vac: arr(f.vac).filter(v => v && txt(v.n, 40) && dat(v.j)).slice(0, 60).map(v => ({ n: txt(v.n, 40), j: v.j, r: dat(v.r) || '' })), tr: arr(f.tr).filter(t => t && /^t[a-z0-9]{1,10}$/.test(t.id) && txt(t.n, 40)).slice(0, 20).map(t => ({ id: t.id, n: txt(t.n, 40), d: txt(t.d, 40), h: [...new Set(arr(t.h).filter(hm))].sort().slice(0, 6) })), rdv: arr(f.rdv).filter(r => r && txt(r.n, 40) && dat(r.j)).slice(-80).map(r => ({ n: txt(r.n, 40), j: r.j, h: hm(r.h) || '', l: txt(r.l, 60) })) });
+  for (const k of Object.keys(o.pris || {}).filter(dat).sort().slice(-120)) { const L = arr(o.pris[k]).filter(x => typeof x === 'string' && /^t[a-z0-9]{1,10}@([01]\d|2[0-3]):[0-5]\d$/.test(x)).slice(0, 60); if (L.length) e.pris[k] = [...new Set(L)]; }
+  const m = o.mots; if (m && typeof m === 'object') { e.mots.coeur = [...new Set(arr(m.coeur).filter(x => typeof x === 'string').map(x => txt(x, 140)))].filter(Boolean).slice(0, 100); e.mots.moi = arr(m.moi).map(x => txt(x, 140)).filter(Boolean).slice(0, 60); for (const k of Object.keys(m.bon || {}).filter(dat).sort().slice(-400)) { const L = arr(m.bon[k]).slice(0, 3).map(x => txt(x, 140)); if (L.some(Boolean)) e.mots.bon[k] = L; } }
+  const p = o.planc; if (p && ['5', '10'].includes(p.k) && dat(p.de)) e.planc = { k: p.k, de: p.de, f: arr(p.f).filter(x => x && Number.isInteger(x.i) && x.i >= 0 && x.i < 24 && dat(x.j)).slice(0, 24).map(x => ({ i: x.i, j: x.j })) };
+  e.gardes = arr(o.gardes).filter(g => g && txt(g.n, 40) && Array.isArray(g.L)).slice(0, 30).map(g => ({ n: txt(g.n, 40), L: g.L.map(plat).filter(Boolean).slice(0, 15) })).filter(g => g.L.length);
+}
+// un aliment noté. `a` : les aliments et les grammes, pour les vitamines
+export const alims = a => arr(a).filter(x => Array.isArray(x) && Number.isInteger(x[0]) && x[0] >= 0 && x[0] < 1000 && x[1] > 0).slice(0, 12).map(x => [x[0], ent(x[1], 1, 5000)]);
+function plat(m) { if (!m || !txt(m.n, 60)) return null; const l = m.k === null || m.k === undefined, a = alims(m.a); return { n: txt(m.n, 60), k: l ? null : ent(m.k, 0, 5000), ...(l ? {} : { p: ent(m.p, 0, 900), c: ent(m.c, 0, 900), l: ent(m.l, 0, 900), fi: ent(m.fi, 0, 300), su: ent(m.su, 0, 900) }), ...(a.length ? { a } : {}) }; }

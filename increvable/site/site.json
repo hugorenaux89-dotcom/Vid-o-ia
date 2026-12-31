@@ -3,6 +3,7 @@
   "serveur": "",
   "cle": "",
   "vente": false,
+  "produits": false,
   "adresse": "",
   "editeur": { "nom": "", "adresse": "", "email": "", "telephone": "", "siret": "", "mediateur": "" },
   "hebergeur": { "nom": "", "adresse": "", "site": "" }
