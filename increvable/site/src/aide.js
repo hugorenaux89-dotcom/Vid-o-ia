@@ -1,7 +1,7 @@
 // Le guide : ce que fait chaque page, en mots simples. Une carte « Ici » à la première visite, un bouton « ? » pour la revoir, et le nom des chiffres géants.
 import * as M from './memoire.js';
-import { $, $$, boite, info } from './ui.js';
-const MENU = ['Le menu du bas', 'Aujourd’hui : quoi faire maintenant. Explorer : la muscu, les sports, les repas, la santé et les défis. Progrès : tes jours, tes logos, tes cartes, les réglages.'];
+import { $, $$, boite, info, typo } from './ui.js';
+const MENU = ['Le menu du bas', 'Aujourd’hui : quoi faire maintenant. Explorer : la muscu, les sports, les repas, la santé et les défis. Progrès : tes jours, tes logos, tes cartes, les réglages. Le « + » : noter un repas, de l’eau, une nuit, de n’importe où.'];
 const FLAMME = ['La flamme', 'Elle grandit à chaque semaine tenue. Une semaine est tenue quand il manque un jour au plus.'];
 // ici : une phrase. pts : ce qu'on voit, et à quoi ça sert
 export const AIDES = {
@@ -65,7 +65,7 @@ export function poserAide(nom) {
   const nb = lire(NOMBRES[nom]), G = $('.ciel .geant'); if (nb && G) { G.insertAdjacentHTML(G.matches('.geant') ? 'beforebegin' : 'afterend', `<p class="dit-n">${nb}</p>`); G.parentElement.classList.add('a-dit'); }
   if (!AIDES[nom]) return; const P = $('.page'), b = document.createElement('button'); if (!P) return; b.className = 'aide-q'; b.type = 'button'; b.textContent = '?'; b.setAttribute('aria-label', 'Comment ça marche'); b.onclick = () => expliquer(nom);
   const T = $('.page>.tete,.page>.haut-j,.fixe .haut,.page>.haut,.page>.ciel', P) || $('.ciel', P), droite = T && [...T.children].find(e => e.matches('.pil')); if (droite) droite.before(b); else if (T) T.append(b); else { b.classList.add('seul'); P.prepend(b); }
-  if (vues()[nom]) return; const fixe = $('.page>.fixe', P), h = $('h1', P); let t = $('.niv-b1', P) || $('.hero,.ciel', P) || nom === 'defi90' && !$('#mur') && $('#go') || h; while (t && t.parentElement !== P) t = t.parentElement; if (!fixe && !t) return;
-  (fixe || t).insertAdjacentHTML(fixe ? 'beforeend' : 'afterend', `<aside class="guide"><p>${lire(AIDES[nom]).ici}</p><button type="button" id="gu-o" aria-label="Compris">OK</button></aside>`); $('#gu-o').onclick = () => voir(nom);
+  if (vues()[nom]) return; const fixe = $('.page>.fixe', P), h = $('h1', P); let t = nom === 'jour' && ($('#autre', P) || $('#go', P)) || $('.niv-b1', P) || $('.hero,.ciel', P) || nom === 'defi90' && !$('#mur') && $('#go') || h; while (t && t.parentElement !== P) t = t.parentElement; if (!fixe && !t) return;
+  (fixe || t).insertAdjacentHTML(fixe ? 'beforeend' : 'afterend', `<aside class="guide"><p>${typo(lire(AIDES[nom]).ici)}</p><button type="button" id="gu-o" aria-label="Compris">OK</button></aside>`); $('#gu-o').onclick = () => voir(nom);
 }
 export const revoirAides = () => { M.etat.reglages.aides = {}; M.garder(); info('Les explications reviennent sur chaque page.'); };

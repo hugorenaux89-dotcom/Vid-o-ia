@@ -13,7 +13,7 @@ import { trophees, reglages } from './annexes.js';
 import { cartes } from './cartes.js';
 import * as Prog from './programme.js';
 import * as Pas from './pas.js';
-import { surNuit } from './forme.js';
+import { surNuit, forme } from './forme.js';
 import { surEtire, toutVoir } from './soin.js'; import { pageAccueil, semaineHtml, unJour as jourDit, laFlamme } from './accueil.js'; import { defis } from './pagedefis.js'; import { flammeSvg } from './marque.js'; import { COULEUR } from './themes.js'; import { offre } from './offre.js';
 import { ditCartes, maintenant, REVOIR } from './maintenant.js';
 import { finDefi, bilanDefi, partagerDefi } from './fin90.js';

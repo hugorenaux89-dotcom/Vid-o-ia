@@ -9,7 +9,7 @@ import { athlete3D } from './athlete.js'; import { im } from './qui.js';
 import { calme } from './seance.js';
 import { dessinFlamme } from './flamme.js';
 import { $, $$, esc, pl, dateFr, vib, enQuittant, montrer, boite, bruit, logo, grande } from './ui.js';
-import { img, lettres, pinceau, fond, rond, disque, perso, filmer } from './partage.js'; import { ENCRE, DOUX } from './themes.js';
+import { img, lettres, pinceau, fond, rond, disque, perso, filmer } from './partage.js'; import { enAction } from './vues.js'; import { ENCRE, DOUX } from './themes.js';
 import { partager } from './app.js';
 import { defi, depart, photos, dessinSignature, aujourdhui } from './jour.js';
 const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), li = (a, b, x) => { x = cl((x - a) / (b - a)); return x * x * (3 - 2 * x); }, KS = ['avenir', 'vide', 'commencee', 'pleine', 'or', 'repos', 'gelee'];
