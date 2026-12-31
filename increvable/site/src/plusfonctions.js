@@ -1,4 +1,4 @@
-// Les trois fonctions de Ravigo + qui marchent dans le téléphone : les menus de la semaine, le bilan du mois, le style du personnage.
+// Les trois fonctions de Ravigo + qui marchent dans le téléphone : les menus de la semaine, le bilan du mois, le style du personnage.
 import * as M from './memoire.js';
 import * as Plus from './abonnement.js';
 import * as S from './sante.js';

@@ -1,4 +1,4 @@
-// « Ravigo + » : qui l'a, jusqu'à quand, et les photos qu'il reste. Deux modes :
+// « Ravigo + » : qui l'a, jusqu'à quand, et les photos qu'il reste. Deux modes :
 //  - ESSAI (SERVEUR vide) : aucun argent. Un faux paiement, gardé dans ce téléphone, sert à montrer comment ça marche.
 //  - VRAI (SERVEUR rempli à la construction) : c'est le petit serveur qui dit qui a payé. Il signe un jeton ; ici on vérifie la signature. Changer la mémoire du téléphone ne sert à rien.
 // VENTE reste à false tant que le vrai paiement n'est pas voulu : le bouton d'achat reste éteint.
@@ -26,7 +26,7 @@ export async function retourPaiement(session) { return poser(await appeler('reto
 export async function arreter() { if (TEST) { if (S.faux) { S.faux.arret = true; garder(); } return demarrer(); } return poser(await appeler('arreter', { code: S.code })); }
 export async function reprendre() { if (TEST && S.faux) { S.faux.arret = false; garder(); return demarrer(); } return poser(await appeler('reprendre', { code: S.code })); }
 export async function restaurer(code) { code = String(code).trim().toUpperCase(); if (TEST) { if (S.faux && S.faux.code === code) return demarrer(); throw Object.assign(Error('code'), { code: 'code' }); } try { return await poser(await appeler('code', { code })); } catch (e) { if (['code', 'plus_fini'].includes(e.code) && code === S.code) { S.jeton = ''; garder(); droits = null; } throw e; } }
-// ---------- les photos : 3 essais gratuits, puis 10 par jour avec Ravigo + ----------
+// ---------- les photos : 3 essais gratuits, puis 10 par jour avec Ravigo + ----------
 const duJour = () => S.photos?.j === jour() ? S.photos.n : 0;
 export const essais = () => Math.max(0, ESSAIS - (S.essais || 0)), resteJour = () => { const n = Math.max(0, PAR_JOUR - duJour()); return `${n} photo${n > 1 ? 's' : ''}`; }, droitPhoto = () => actif() ? duJour() < PAR_JOUR : essais() > 0;
 const compter = () => { S.photos = { j: jour(), n: duJour() + 1 }; if (!actif()) S.essais = (S.essais || 0) + 1; garder(); };
@@ -39,5 +39,5 @@ export async function lirePlats(image, { etiquette, demande, signal }) {
   if (SERVEUR) { S.appareil ||= crypto.randomUUID(); garder(); const o = await appeler('photo', { image: await enTexte(image), etiquette: !!etiquette, code: actif() ? S.code : '', appareil: S.appareil }, signal); compter(); if (Number.isInteger(o.essais)) { S.essais = ESSAIS - o.essais; garder(); } return o; }
   const s = await claude(); if (!s) throw Object.assign(Error('lecteur'), { code: 'sans_lecteur' }); const o = await s.json(demande, { images: [image], signal }); if (o?.plats?.length) compter(); return o;
 }
-// ---------- le style du personnage : une matière. Rangé ici pour que l'arrêt de Ravigo + remette le style de base sans rien effacer ----------
+// ---------- le style du personnage : une matière. Rangé ici pour que l'arrêt de Ravigo + remette le style de base sans rien effacer ----------
 export const style = () => actif() ? S.style || 0 : 0, choisirStyle = n => { S.style = n; garder(); };

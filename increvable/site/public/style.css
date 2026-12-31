@@ -676,3 +676,9 @@ body{background:none}.maison{padding-top:calc(20px + var(--haut))}body:before{co
 @media(max-width:350px){.sem-r .cer{width:100%;max-width:38px;height:auto;aspect-ratio:1}.corps-m #dos{right:-4px}}
 .total h1{font-size:clamp(34px,10.4vw,60px)}
 @media(max-width:360px){.v-ronds{gap:4px}.v-ronds .cer{width:auto;height:auto;flex:1 1 0;min-width:0;max-width:40px;aspect-ratio:1}}
+.route-p .geant{margin-bottom:14px}.route-p .geant+p{margin-top:0}
+.hum button{background:#fff;border-color:transparent;box-shadow:0 3px 12px rgba(70,40,20,.08);font-size:14px}.hum button[aria-pressed=true]{background:#ffeadf;border-color:#ff5a1f}
+.champ{background:#fff;border-color:#e6ddd8}.reglages select,select{background-color:#fff;border-color:#e6ddd8}
+[data-ecran=sommeil] .nuits i:not(.but-n){background:linear-gradient(180deg,#4f9bff,#a9cdff)}
+.etir .heros{-webkit-mask-image:linear-gradient(90deg,transparent,#000 13%,#000 87%,transparent),linear-gradient(180deg,transparent,#000 13%,#000 92%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 13%,#000 87%,transparent),linear-gradient(180deg,transparent,#000 13%,#000 92%,transparent);mask-composite:intersect}
+#tr .ic-c,#car .ic-c{background:linear-gradient(160deg,#ffe3d3,#ffc3a2)}

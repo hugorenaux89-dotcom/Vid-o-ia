@@ -1,4 +1,4 @@
-# Mettre INCREVABLE en ligne
+# Mettre Ravigo en ligne
 
 Rien n'est en ligne tant que tu n'as pas fait l'étape 2.
 
@@ -10,6 +10,7 @@ La branche `main` est celle qui part en ligne. Quand une version te plaît, tu l
 2. Touche **Add new project**, puis **Import an existing project**, puis **GitHub**.
 3. Choisis `Vid-o-ia`. Branche : `main`. Ne remplis rien d'autre : `netlify.toml` s'en occupe.
 4. Lance la mise en ligne, puis choisis le nom du site **une fois pour toutes** : l'appli Android dépend de cette adresse.
+5. Dans `site/site.json`, mets `public` à `true` et l'adresse du site dans `adresse`. Remplis aussi `editeur` et `hebergeur` : la loi demande de dire qui s'occupe du site. Avant 18 ans, c'est un parent.
 
 À partir de là, chaque changement accepté dans `main` part en ligne tout seul.
 
@@ -18,15 +19,18 @@ La branche `main` est celle qui part en ligne. Quand une version te plaît, tu l
 - Raté quand même ? Dans Netlify, **Deploys**, ouvre une ancienne version et touche **Publish deploy**.
 - Sur les téléphones, la nouvelle version arrive à l'ouverture **suivante** de l'appli. La progression reste.
 
+Pour l'offre payante, tout est dans `PAIEMENT.md`. Rien ne s'ouvre tout seul.
+
 ## 3. L'appli Android
 Elle affiche le site en plein écran. Il faut l'adresse du site pour la fabriquer.
 
     cd increvable/android
-    SITE=mon-site.netlify.app NUMERO=1 VERSION=1.0 CLE=/chemin/increvable.jks CLE_CODE=… gradle bundleRelease
+    SITE=mon-site.netlify.app NUMERO=1 VERSION=1.0 CLE=/chemin/ravigo.jks CLE_CODE=… gradle bundleRelease
 
 - **La clé (`.jks`) et son code ne vont jamais sur GitHub.** Garde-les dans un endroit sûr.
-- Le nom technique `fr.increvable.app` (dans `site/android.json`) ne change plus jamais après le premier envoi.
+- Le nom technique `fr.ravigo.app` (dans `site/android.json`) ne change plus jamais après le premier envoi.
 - Après le premier envoi, dans la Play Console, copie l'empreinte **SHA-256** de la « clé de signature d'application » dans `empreintes`, dans `site/android.json`. Sans elle, une barre d'adresse reste en haut de l'appli.
 - Page de confidentialité à donner au Play Store : `https://mon-site.netlify.app/confidentialite.html`
+- Le bouton pour payer Ravigo + est coupé dans l'appli Android.
 
 Il faut renvoyer une version au Play Store seulement pour l'icône, le nom, des pubs ou les pas automatiques (`NUMERO` + 1 à chaque fois).

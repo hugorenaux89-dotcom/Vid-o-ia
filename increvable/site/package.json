@@ -1,1 +1,23 @@
-{"name":"increvable","private":true,"type":"module","scripts":{"build":"node outils/construire.mjs","essai":"node outils/essai.mjs","logique":"node outils/logique.mjs"},"dependencies":{"@anthropic-ai/sdk":"^1.25.0","@netlify/blobs":"^11.1.15","stripe":"^23.4.0","three":"0.180.0"},"devDependencies":{"esbuild":"^0.25.0"}}
+{
+  "name": "ravigo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node outils/construire.mjs",
+    "essai": "node outils/essai.mjs",
+    "logique": "node outils/logique.mjs",
+    "serveur": "node serveur/essai.mjs",
+    "essai-plus": "node outils/essai-plus.mjs",
+    "contraste": "node outils/contraste.mjs",
+    "partage": "node outils/partage.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@netlify/blobs": "^11.1.15",
+    "stripe": "^23.4.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

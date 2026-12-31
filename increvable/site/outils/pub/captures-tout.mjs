@@ -3,7 +3,7 @@
 import { serveur, lancer, T, R } from '../outil.mjs'; import fs from 'fs';
 // Réglages : QUI=femme, SORTIE=dossier, IPS=images par seconde, DPR=netteté, DERNIERE=1 pour ne garder que la dernière image
 const V = process.env, P = V.SORTIE || T + '/pub5', F = +V.IPS || 30, QUI = V.QUI || 'homme', s = await serveur(), choix = process.argv.slice(2); fs.mkdirSync(P, { recursive: true });
-const PRET = `S.materiel={barre:true,dips:true};S.reglages.profilVu=true;S.reglages.introVu=true;S.reglages.pasBut=8000;S.reglages.eauBut=200;S.reglages.calories=true;S.reglages.calBut={k:2400,p:120,c:290,l:80};S.essai=j;S.repos=[];S.profil={h:1,age:25,tai:178,poi:72,act:1,but:'garder'};
+const PRET = `S.materiel={barre:true,dips:true};S.naissance='2001-05-14';S.reglages.naisVu=true;S.anniv='2027';S.reglages.profilVu=true;S.reglages.introVu=true;S.reglages.pasBut=8000;S.reglages.eauBut=200;S.reglages.calories=true;S.reglages.calBut={k:2400,p:120,c:290,l:80};S.essai=j;S.repos=[];S.profil={h:1,age:25,tai:178,poi:72,act:1,but:'garder'};
 for(const d of X.CLES){S.consignes[d]=1;M.D(d).niveau=5;M.D(d).gagnes={1:M.ajout(j,-9),2:M.ajout(j,-6),3:M.ajout(j,-4),4:M.ajout(j,-2)};for(const k in X.DISCIPLINES[d].mouvements)S.vus[d+'-'+k]=1}
 for(let i=0;i<7;i++){const k=M.ajout(j,-i);S.nuits[k]={d:['22:40','23:00','22:45','22:30','23:10','22:50','23:00'][i],f:'07:05',q:2,e:2};if(i)S.humeurs[k]=[0,0,1,0,0,2,0][i];if(i)S.boire[k]=200}
 const t=Array.from({length:60},(_,i)=>[Math.round(500+400*Math.cos(i/9)*(1+.2*Math.sin(i))/1.2),Math.round(500+400*Math.sin(i/9)/1.2)]);S.sorties.push({j:M.ajout(j,-1),h:'18:10',sp:'course',m:5240,s:1710,k:[330,325,322,331,318],t,src:'gps'});S.boire[j]=100;S.fruits[j]=2;S.pas[j]=5200;

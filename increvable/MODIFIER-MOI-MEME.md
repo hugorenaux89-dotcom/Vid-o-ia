@@ -1,4 +1,4 @@
-# Modifier INCREVABLE toi-même, sans payer
+# Modifier Ravigo toi-même, sans payer
 
 1. Ouvre le fichier sur GitHub, dans la branche `main`.
 2. Touche le crayon.
@@ -13,7 +13,10 @@
 | La vitesse | [niveaux.js](site/src/niveaux.js) | `tempo: 3.0` : secondes entre deux. Plus petit = plus rapide |
 | La phrase du jour | [donnees90.js](site/src/donnees90.js) | après `PHRASES`, séparées par une barre droite |
 | Les recettes et aliments | [aliments.js](site/src/aliments.js) | |
-| Les couleurs | [style.css](site/public/style.css) | ligne 4 : `--or` et `--feu` |
+| Les couleurs des ronds | [themes.js](site/src/themes.js) | `COULEUR` : sport, eau, repas, nuit |
+| Le défi de chaque mois | [defis.js](site/src/defis.js) | après `MOIS` : doux, normal, dur |
+| Le nom et le logo | [marque.js](site/src/marque.js) | |
+| Le nom et l'e-mail de la personne responsable | [site.json](site/site.json) | `editeur` |
 
 ## Trois règles
 - Garde les `'`, les virgules et les accolades autour. Pour une apostrophe dans une phrase, utilise `’` et pas `'`.
