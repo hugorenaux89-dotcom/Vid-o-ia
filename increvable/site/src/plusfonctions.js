@@ -54,7 +54,7 @@ export function bilanMois(revenir, m = M.jour().slice(0, 7)) {
 const suivant = m => { const [a, b] = m.split('-').map(Number); return b === 12 ? `${a + 1}-01` : `${a}-${String(b + 1).padStart(2, '0')}`; };
 let partagerMois = () => {}; export const surPartage = f => { partagerMois = f; };
 // ---------- le style du personnage : 10 matières ----------
-export const NOMS_STYLES = ['Nuit', 'Pierre', 'Braise', 'Cuivre', 'Acier', 'Feu', 'Bronze', 'Chrome', 'Néon', 'Lave', 'Or'];
+export const NOMS_STYLES = ['Statue', 'Pierre', 'Braise', 'Cuivre', 'Acier', 'Feu', 'Bronze', 'Chrome', 'Néon', 'Lave', 'Or'];
 export function styles(revenir) {
   let n = Plus.style(), d = 'pompes'; const D = ['pompes', 'squats', 'tractions', 'abdos', 'dips'];
   montrer('styles', `<div class="page">${retour('Retour')}<h1>Le style du personnage</h1><div class="loupe-m st"><div class="vie" id="z"></div></div><p class="titre centre" id="nom" aria-live="polite">${NOMS_STYLES[n]}</p><div class="puces long" role="group" aria-label="Exercice" style="margin:12px 0">${D.map(k => `<button class="puce" data-d="${k}" aria-pressed="${k === d}">${DISCIPLINES[k].nom}</button>`).join('')}</div><div class="styles-g" role="group" aria-label="Style">${NOMS_STYLES.map((t, i) => `<button data-st="${i}" aria-pressed="${i === n}"><i class="st-${i}"></i><small>${t}</small></button>`).join('')}</div><p class="doux petit-p">Il change dans les séances et dans les démonstrations.</p></div>`, { onglet: 'moi' });

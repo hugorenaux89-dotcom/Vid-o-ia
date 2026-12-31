@@ -1,7 +1,7 @@
 // Les pistes de la séance, dessinées à plat : les barres qui descendent, la ligne des abdos, les étapes du programme.
 const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), sm = (a, b, x) => { x = cl((x - a) / (b - a)); return x * x * (3 - 2 * x); };
 const COL3 = { '-1': [-1, -1 / 3], 0: [-1 / 3, 1 / 3], 1: [1 / 3, 1] };
-export function creerPiste(cv, { voies = 3, couleur = '#ff5a1f' } = {}) {
+export function creerPiste(cv, { voies = 3, couleur = '#24382c' } = {}) {
   const RGB = [1, 3, 5].map(i => parseInt(couleur.slice(i, i + 2), 16)).join(), CL = '21,22,26', COL = voies === 1 ? { 0: [-.62, .62] } : COL3, bord = voies === 1 ? .66 : 1.03;
   const x = cv.getContext('2d'); let W = 0, H = 0, q = 1;
   const ZF = 1.62, ZC = .115, VOYAGE = 3.0, VIT = (ZF - ZC) / VOYAGE;
@@ -26,7 +26,7 @@ export function creerPiste(cv, { voies = 3, couleur = '#ff5a1f' } = {}) {
         x.globalAlpha = ap;
         if (long && z1 > z) { quad(a + .10, b - .10, z, Math.min(ZF, z1)); x.fillStyle = `rgba(${C},.38)`; x.fill(); }
         if (k >= 0) { quad(a + .07, b - .07, z - .042, z + .042); x.fillStyle = `rgb(${C})`; x.shadowColor = `rgba(${C},.35)`; x.shadowBlur = 8; x.fill(); x.shadowBlur = 0;
-          const p = pr((a + b) / 2, z + .042), f = Math.max(10, W * .056 * p[2]); x.font = `800 ${f}px Inter,system-ui,sans-serif`; x.textAlign = 'center'; x.fillStyle = r.special ? '#c23a00' : '#15161a'; if (p[1] - W * .012 * p[2] > f) x.fillText(r.M.nom, p[0], p[1] - W * .012 * p[2]); }
+          const p = pr((a + b) / 2, z + .042), f = Math.max(10, W * .056 * p[2]); x.font = `700 ${f}px Figtree,system-ui,sans-serif`; x.textAlign = 'center'; x.fillStyle = r.special ? '#b23a0a' : '#1c211d'; if (p[1] - W * .012 * p[2] > f) x.fillText(r.M.nom, p[0], p[1] - W * .012 * p[2]); }
         else if (!long || k + long < 0) { const v = cl(-(k + long) / .16), m = (a + b) / 2, l = ((b - a) / 2 - .07) * (1 + v * .5); quad(m - l, m + l, ZC - .04 - v * .05, ZC + .04 + v * .1); x.fillStyle = `rgba(${C},${(1 - v) * .9})`; x.fill(); }
         x.globalAlpha = 1; }
     },
@@ -34,25 +34,25 @@ export function creerPiste(cv, { voies = 3, couleur = '#ff5a1f' } = {}) {
 }
 
 // Ligne de temps pour les abdos : les mouvements défilent de droite à gauche
-export function creerLigne(cv, { couleur = '#ff5a1f' } = {}) {
+export function creerLigne(cv, { couleur = '#24382c' } = {}) {
   const x = cv.getContext('2d'); let W = 0, H = 0, q = 1; const X0 = .2, PX = .062;   // position du repère ; largeur d'une seconde
   return { taille(w, h) { const d = Math.min(2, window.devicePixelRatio || 1); if (w === W && h === H && d === q) return; W = w; H = h; q = d; cv.width = Math.round(w * d); cv.height = Math.round(h * d); },
     dessiner(sq, t, debut = 0) {
       x.setTransform(q, 0, 0, q, 0, 0); x.clearRect(0, 0, W, H); const y = H * .40, h = H * .40, px = s => W * (X0 + (s - t) * PX), f = Math.max(13, Math.min(H * .15, W * .05));
       for (let i = debut; i < sq.ev.length; i++) { const r = sq.ev[i], a = px(r.t), b = px(r.haut); if (b < -10 || a > W) continue; const act = t >= r.t && t < r.haut, L = Math.max(4, b - a - 5);
         x.beginPath(); x.roundRect(a, y, L, h, Math.min(14, L / 2)); x.fillStyle = act ? couleur : '#ffffff'; if (act) { x.shadowColor = couleur; x.shadowBlur = 14; } x.fill(); x.shadowBlur = 0;
-        if (act) { x.save(); x.beginPath(); x.roundRect(a, y, L, h, 14); x.clip(); x.fillStyle = 'rgba(120,28,0,.42)'; x.fillRect(a, y, px(t) - a, h); x.restore(); }
-        x.save(); x.beginPath(); x.rect(Math.max(a, 0), 0, W, H); x.clip(); x.font = `800 ${f}px Inter,system-ui,sans-serif`; x.textAlign = 'left'; x.fillStyle = '#15161a'; if (!act && L > 20) { x.fillText(r.M.nom, a + 2, y - f * .6); } x.restore();
-        x.font = `800 ${f}px Inter,system-ui,sans-serif`; x.fillStyle = act ? '#fff' : '#5b5f69'; x.textAlign = 'right'; if (L > f * 2.4 && b < W + 40) x.fillText(`${Math.round(r.maintien || 0)} s`, Math.min(b - 14, W - 8), y + h * .5 + f * .36); }
-      const c = px(t); x.fillStyle = '#15161a'; x.shadowColor = 'rgba(255,255,255,.9)'; x.shadowBlur = 8; x.beginPath(); x.roundRect(c - 2, y - H * .08, 4, h + H * .16, 2); x.fill(); x.shadowBlur = 0; } };
+        if (act) { x.save(); x.beginPath(); x.roundRect(a, y, L, h, 14); x.clip(); x.fillStyle = 'rgba(36,56,44,.42)'; x.fillRect(a, y, px(t) - a, h); x.restore(); }
+        x.save(); x.beginPath(); x.rect(Math.max(a, 0), 0, W, H); x.clip(); x.font = `700 ${f}px Figtree,system-ui,sans-serif`; x.textAlign = 'left'; x.fillStyle = '#1c211d'; if (!act && L > 20) { x.fillText(r.M.nom, a + 2, y - f * .6); } x.restore();
+        x.font = `700 ${f}px Figtree,system-ui,sans-serif`; x.fillStyle = act ? '#fff' : '#5d5f63'; x.textAlign = 'right'; if (L > f * 2.4 && b < W + 40) x.fillText(`${Math.round(r.maintien || 0)} s`, Math.min(b - 14, W - 8), y + h * .5 + f * .36); }
+      const c = px(t); x.fillStyle = '#1c211d'; x.shadowColor = 'rgba(255,255,255,.9)'; x.shadowBlur = 8; x.beginPath(); x.roundRect(c - 2, y - H * .08, 4, h + H * .16, 2); x.fill(); x.shadowBlur = 0; } };
 }
 
 // Programme : une barre par exercice, qui se remplit ; les repos sont les espaces
-export function creerEtapes(cv, { couleur = '#ff5a1f' } = {}) {
+export function creerEtapes(cv, { couleur = '#24382c' } = {}) {
   const x = cv.getContext('2d'); let W = 0, H = 0, q = 1;
   return { taille(w, h) { const d = Math.min(2, window.devicePixelRatio || 1); if (w === W && h === H && d === q) return; W = w; H = h; q = d; cv.width = Math.round(w * d); cv.height = Math.round(h * d); },
     dessiner(sq, t) { x.setTransform(q, 0, 0, q, 0, 0); x.clearRect(0, 0, W, H); const L = sq.ev.filter(e => !e.place), P = [0, 1, 2].map(p => L.filter(e => (e.partie ?? 1) === p)).filter(p => p.length), esp = 14, m = 16, tot = L.reduce((s, e) => s + e.temps, 0), larg = W - m * 2 - esp * (P.length - 1) - 3 * (L.length - P.length), noms = ['Échauffement', 'Exercices', 'Retour au calme']; let a = m; const actif = L.find(e => t < e.haut) || L.at(-1);
-      for (const p of P) { const a0 = a, ici = p.includes(actif); for (const e of p) { const l = Math.max(2, larg * e.temps / tot), f = Math.min(1, Math.max(0, (t - e.t) / e.temps)); x.fillStyle = e === actif ? 'rgba(255,90,31,.30)' : 'rgba(21,22,26,.12)'; x.beginPath(); x.roundRect(a, H * .5, l, 9, 4.5); x.fill(); if (f > 0) { x.fillStyle = couleur; x.beginPath(); x.roundRect(a, H * .5, Math.max(4, l * f), 9, 4.5); x.fill(); } a += l + 3; }
-        if (ici) { x.font = '700 14px Inter,system-ui,sans-serif'; x.fillStyle = '#15161a'; const n = P.length > 1 ? noms[p[0].partie] : '', w = x.measureText(n).width; x.textAlign = 'left'; x.fillText(n, Math.min(a0, W - m - w), H * .5 - 9); } a += esp - 3; }
-      const reste = Math.max(0, sq.fin - .35 - Math.max(t, L[0].t)); x.font = '600 14px Inter,system-ui,sans-serif'; x.textAlign = 'right'; x.fillStyle = '#5b5f69'; x.fillText(`reste ${Math.floor(reste / 60)}:${String(Math.floor(reste % 60)).padStart(2, '0')}`, W - m, H * .5 + 28); x.textAlign = 'left'; const i = L.indexOf(actif); x.fillText(`${i + 1} sur ${L.length}`, m, H * .5 + 28); } };
+      for (const p of P) { const a0 = a, ici = p.includes(actif); for (const e of p) { const l = Math.max(2, larg * e.temps / tot), f = Math.min(1, Math.max(0, (t - e.t) / e.temps)); x.fillStyle = e === actif ? 'rgba(36,56,44,.30)' : 'rgba(22,22,24,.12)'; x.beginPath(); x.roundRect(a, H * .5, l, 9, 4.5); x.fill(); if (f > 0) { x.fillStyle = couleur; x.beginPath(); x.roundRect(a, H * .5, Math.max(4, l * f), 9, 4.5); x.fill(); } a += l + 3; }
+        if (ici) { x.font = '700 14px Figtree,system-ui,sans-serif'; x.fillStyle = '#1c211d'; const n = P.length > 1 ? noms[p[0].partie] : '', w = x.measureText(n).width; x.textAlign = 'left'; x.fillText(n, Math.min(a0, W - m - w), H * .5 - 9); } a += esp - 3; }
+      const reste = Math.max(0, sq.fin - .35 - Math.max(t, L[0].t)); x.font = '600 14px Figtree,system-ui,sans-serif'; x.textAlign = 'right'; x.fillStyle = '#5d5f63'; x.fillText(`reste ${Math.floor(reste / 60)}:${String(Math.floor(reste % 60)).padStart(2, '0')}`, W - m, H * .5 + 28); x.textAlign = 'left'; const i = L.indexOf(actif); x.fillText(`${i + 1} sur ${L.length}`, m, H * .5 + 28); } };
 }

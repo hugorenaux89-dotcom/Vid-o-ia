@@ -1,39 +1,23 @@
-// La flamme et la glace, dessinées dans le téléphone : des courbes lisses, nettes à toutes les tailles. Aucune image, aucune 3D : marche partout.
-import { calme } from './seance.js';
+// La flamme et la glace, dessinées dans le téléphone : la forme du logo, nette à toutes les tailles. Aucune image, aucune 3D : marche partout.
+import { calme } from './seance.js'; import { tracerFlamme } from './marque.js';
 let g = 11; const rnd = () => (g = (g * 16807) % 2147483647) / 2147483647, B = new Float32Array(65536).map(rnd), cl = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x, li = (a, b, x) => { x = cl((x - a) / (b - a)); return x * x * (3 - 2 * x); };
 const br = (x, y) => { const i = Math.floor(x), j = Math.floor(y), u = x - i, v = y - j, s = u * u * (3 - 2 * u), t = v * v * (3 - 2 * v), a = (j & 255) << 8, c = (j + 1 & 255) << 8, k = i & 255, l = i + 1 & 255; return (B[a + k] * (1 - s) + B[a + l] * s) * (1 - t) + (B[c + k] * (1 - s) + B[c + l] * s) * t; };
 const bruit = (x, y) => .56 * br(x, y) + .29 * br(x * 2.1 + 7, y * 2.1 + 3) + .15 * br(x * 4.3 + 1, y * 4.3 + 9);
-// couleurs : la flamme passe du rouge braise à l'or blanc en grandissant
-const TEINTES = [[[150, 20, 4], [255, 74, 12], [255, 150, 40]], [[190, 34, 4], [255, 112, 18], [255, 208, 92]], [[220, 70, 6], [255, 162, 34], [255, 240, 170]], [[236, 120, 16], [255, 205, 84], [255, 255, 240]]];
+// couleurs : la flamme passe de la rouille à l'or en grandissant (bas, milieu, pointe)
+const TEINTES = [[[122, 44, 14], [166, 58, 16], [196, 92, 46]], [[140, 46, 10], [194, 65, 12], [222, 126, 66]], [[156, 54, 10], [204, 92, 28], [232, 170, 96]], [[150, 84, 18], [206, 146, 52], [240, 206, 128]]];
 const mel = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t], teinte = s => { const x = cl((s - 1) / 12) * 3, i = Math.min(2, Math.floor(x)); return [0, 1, 2].map(k => mel(TEINTES[i][k], TEINTES[i + 1][k], x - i)); };
 const C = document.createElement('canvas'), X = C.getContext('2d', { willReadFrequently: true });
 function points(w, h, f) { if (C.width !== w || C.height !== h) { C.width = w; C.height = h; } const D = X.createImageData(w, h), d = D.data; for (let j = 0, q = 0; j < h; j++) for (let i = 0; i < w; i++, q += 4) { const o = f(i / w, 1 - j / h); if (o) { d[q] = o[0]; d[q + 1] = o[1]; d[q + 2] = o[2]; d[q + 3] = o[3]; } } X.putImageData(D, 0, 0); return C; }
 const O = [0, 0, 0, 0];
-// Une langue de feu : une goutte lisse dont la pointe ondule. (cx, y) le pied, r la demi-largeur, h la hauteur, dx le balancement de la pointe
-function langue(x, cx, y, r, h, dx, coude = 0) {
-  const t = y - h, X0 = cx + dx; x.beginPath(); x.moveTo(X0, t); x.bezierCurveTo(X0 + r * .10 + coude, t + h * .26, cx + r * 1.12, y - h * .56, cx + r, y - h * .27); x.bezierCurveTo(cx + r * .93, y - h * .07, cx + r * .52, y, cx, y);
-  x.bezierCurveTo(cx - r * .52, y, cx - r * .93, y - h * .07, cx - r, y - h * .27); x.bezierCurveTo(cx - r * 1.10, y - h * .50, cx - r * .30 + coude, t + h * .34, X0, t); x.closePath();
-}
 const rgb = (c, a = 1) => `rgba(${Math.round(c[0])},${Math.round(c[1])},${Math.round(c[2])},${a})`, GLACE = [[70, 130, 190], [120, 185, 230], [214, 240, 255]];
 // dessine la flamme dans x, dans le cadre donné ; taille 0 à 13 (0 : une petite veilleuse à rallumer)
 export function dessinFlamme(x, a, b, w, h, taille, t, gel = 0) {
-  if (gel) t = 1.3; const n = Math.max(0, Math.min(13, taille)), k = Math.sqrt(n / 13), T0 = teinte(Math.max(1, n)), T = gel ? T0.map((c, i) => mel(c, GLACE[i], gel * .78)) : T0, H = h * (n ? .50 + .40 * k : .34), R = Math.min(w * (n ? .25 + .13 * k : .16), H * .37) * (gel ? .72 : 1), cx = a + w / 2, y = b + h * .95, v = gel ? 0 : 1, o = n || gel ? 1 : .62;
-  const s = (f, p) => v * Math.sin(t * f + p), bat = 1 + .035 * s(5.1, 0) + .02 * s(8.3, 2), HH = H * bat * (gel ? .86 : 1); x.save(); x.globalAlpha = o;
-  if (!gel) { const G = x.createRadialGradient(cx, y - HH * .42, 0, cx, y - HH * .42, Math.min(w * .5, h * .5)); G.addColorStop(0, rgb(T[1], .30 + .22 * k + .05 * s(4, 1))); G.addColorStop(.55, rgb(T[0], .10 + .08 * k)); G.addColorStop(1, rgb(T[0], 0)); x.fillStyle = G; x.fillRect(a, b, w, h); }
-  // le lit de lumière sous la flamme
-  { x.save(); x.translate(cx, y); x.scale(1, .16); const G = x.createRadialGradient(0, 0, 0, 0, 0, R * 1.5); G.addColorStop(0, rgb(T[2], .55)); G.addColorStop(.5, rgb(T[1], .28)); G.addColorStop(1, rgb(T[1], 0)); x.fillStyle = G; x.beginPath(); x.arc(0, 0, R * 1.5, 0, 7); x.fill(); x.restore(); }
-  // trois peaux, de la plus sombre à la plus claire ; chacune a sa langue du milieu et, dès que la flamme est installée, deux langues de côté
-  const cote = n < 2 ? 0 : Math.min(1, .55 + n / 20), PEAUX = [[1, 1, T[0], T[1], .0], [.74, .73, T[1], mel(T[1], T[2], .65), .9], [.45, .47, mel(T[1], T[2], .75), T[2].map(c => Math.min(255, c + 24)), 1.9]];
-  PEAUX.forEach(([pr, ph, bas, haut, dec], i) => {
-    const r = R * pr, hh = HH * ph, dx = (R * .30 * s(2.3, -dec) + R * .12 * s(4.7, -dec * 1.6)) * (.6 + .4 * ph) + R * .10 * ph, co = R * .16 * s(3.1, -dec), y0 = y - R * .06 * i, G = x.createLinearGradient(0, y0, 0, y0 - hh); G.addColorStop(0, rgb(i ? haut : mel(bas, haut, .55))); G.addColorStop(i ? .5 : .38, rgb(mel(haut, bas, i ? .35 : .45))); G.addColorStop(1, rgb(bas)); x.fillStyle = G;
-    if (i === 0) { x.shadowColor = rgb(T[1], gel ? 0 : .75); x.shadowBlur = R * .45; } else x.shadowBlur = 0;
-    if (cote && i < 2) for (const g of [-1, 1]) { const q = .60 + .10 * s(3.7, g * 2 + i), hc = HH * ph * cote * (g < 0 ? .66 : .56) * (1 + .10 * s(4.3, g + 3)); langue(x, cx + g * r * .50, y0 - R * .02, r * q, hc, g * r * (.34 + .16 * s(2.9, g * 1.7 - dec)), g * r * .08); x.fill(); }
-    langue(x, cx, y0, r, hh, dx, co); x.fill();
-  });
-  // le cœur, et un reflet doux sur le bord
-  x.shadowBlur = 0; { const c = [cx + R * .03 * s(3, 0), y - HH * .17], q = R * .42, G = x.createRadialGradient(...c, 0, ...c, q); G.addColorStop(0, rgb([255, 255, 246], n ? .95 : .6)); G.addColorStop(1, rgb([255, 255, 246], 0)); x.fillStyle = G; x.beginPath(); x.arc(...c, q, 0, 7); x.fill(); }
-  // les étincelles montent ; plus la flamme est grande, plus il y en a
-  if (v && n && w > 40) { x.globalCompositeOperation = 'lighter'; const nb = 3 + Math.round(n * .9); for (let i = 0; i < nb; i++) { const p = (t * (.22 + .20 * B[i * 3 + 1]) + B[i * 7 + 2]) % 1, X1 = cx + (B[i * 5 + 3] - .5) * R * 2.3 + Math.sin(t * 2 + i * 2) * R * .16, Y1 = y - HH * .35 - p * (HH * .75), q = Math.max(.5, w * (.006 + .012 * B[i * 11])) * (1 - p * .6), al = Math.sin(Math.PI * p) * .9; if (Y1 < b + 2) continue; x.fillStyle = rgb(T[2], al); x.beginPath(); x.arc(X1, Y1, q, 0, 7); x.fill(); x.fillStyle = rgb(T[1], al * .3); x.beginPath(); x.arc(X1, Y1, q * 2.6, 0, 7); x.fill(); } }
+  if (gel) t = 1.3; const n = Math.max(0, Math.min(13, taille)), k = Math.sqrt(n / 13), T0 = teinte(Math.max(1, n)), T = gel ? T0.map((c, i) => mel(c, GLACE[i], gel * .78)) : T0, v = gel ? 0 : 1, H = Math.min(h * (n ? .46 + .42 * k : .32), w * 1.02) * (gel ? .80 : 1) * (1 + v * (.012 * Math.sin(t * 2.1) + .008 * Math.sin(t * 3.7 + 1))), s = H / 2, cx = a + w / 2, y = b + h * .93, pente = v * (.030 * Math.sin(t * 1.3) + .014 * Math.sin(t * 2.9 + 2));
+  x.save(); x.globalAlpha = n || gel ? 1 : .42;
+  { x.save(); x.translate(cx, y); x.scale(1, .13); const G = x.createRadialGradient(0, 0, 0, 0, 0, H * .52); G.addColorStop(0, 'rgba(28,33,29,.20)'); G.addColorStop(1, 'rgba(28,33,29,0)'); x.fillStyle = G; x.beginPath(); x.arc(0, 0, H * .52, 0, 7); x.fill(); x.restore(); }   // l'ombre au sol
+  x.translate(cx, y); x.transform(1, 0, -pente, 1, 0, 0); const G = x.createLinearGradient(0, 0, 0, -H); G.addColorStop(0, rgb(T[0])); G.addColorStop(.5, rgb(T[1])); G.addColorStop(1, rgb(T[2])); x.fillStyle = G; tracerFlamme(x, 0, -s, s); x.fill();
+  // une seule lumière douce, qui suit le balancement
+  x.clip(); const L = x.createRadialGradient(s * .30, -H * .30, 0, s * .30, -H * .30, H * .46); L.addColorStop(0, rgb(mel(T[2], [255, 246, 226], .45), .55)); L.addColorStop(1, rgb(T[2], 0)); x.fillStyle = L; x.fillRect(-H, -H * 1.1, H * 2, H * 1.2);
   x.restore(); if (gel) glace(x, a, b, w, h, gel);
 }
 // cristal de glace : grandes facettes, arêtes claires, éclats au sol. k de 0 à 1 : il monte et craque
