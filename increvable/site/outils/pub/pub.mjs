@@ -1,9 +1,9 @@
-// PUB=ravigo : la vidéo « Ravigo », voix et vrais écrans (scene-ravigo.js, voix-ravigo.json lu par voix-tuto.py, captures-tout.mjs), dans tmp/pub7
+// PUB=ravigo : la vidéo « Ravigo », musique, textes et vrais écrans, sans voix (scene-ravigo.js, voix-ravigo.json lu par voix-tuto.py, captures-tout.mjs), dans tmp/pub7
 // PUB=tout : la vidéo « Tout dans une seule appli » (scene-tout.js, captures-tout.mjs). Sans voix : de la musique et de grands textes
 // PUB=tuto : la vidéo « Comment ça marche » (scene-tuto.js, voix-tuto.py, captures-tuto.mjs)
 // PUB=app devant la commande : la pub « Zéro pompe » (scene-app.js, écrans de captures-app.mjs)
 // node outils/pub/pub.mjs extraits   : filme les vraies séances du site (à faire d'abord)
-// node outils/pub/pub.mjs vue 1,5,8  : images fixes de contrôle   |   node outils/pub/pub.mjs film sortie.mp4 [de à : refait seulement ces secondes]
+// node outils/pub/pub.mjs vue 1,5,8  : images fixes de contrôle   |   node outils/pub/pub.mjs film sortie.mp4 [de à : refait seulement ces secondes ; 999 : refait seulement le son]
 import { serveur, lancer, T, R } from '../outil.mjs'; import fs from 'fs'; import { execFileSync } from 'child_process';
 const [, , quoi, arg] = process.argv, s = await serveur(), APP = process.env.PUB === 'app', TOUT = process.env.PUB === 'tout', TUTO = process.env.PUB === 'tuto', RAV = process.env.PUB === 'ravigo', P = T + (RAV ? '/pub7' : TOUT ? '/pub5' : TUTO ? '/pub3' : APP ? '/pub2' : '/pub'), F = 30; fs.mkdirSync(P, { recursive: true }); const err = [];
 // les icônes de l'appli, prises dans son code
