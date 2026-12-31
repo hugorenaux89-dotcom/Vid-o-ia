@@ -6,7 +6,7 @@ const V = process.env, P = V.SORTIE || T + '/pub5', F = +V.IPS || 30, QUI = V.QU
 const PRET = `S.materiel={barre:true,dips:true};S.naissance='2001-05-14';S.reglages.naisVu=true;S.anniv='2027';S.reglages.profilVu=true;S.reglages.introVu=true;S.reglages.pasBut=8000;S.reglages.eauBut=200;S.reglages.calories=true;S.reglages.calBut={k:2400,p:120,c:290,l:80};S.essai=j;S.repos=[];S.profil={h:1,age:25,tai:178,poi:72,act:1,but:'garder'};
 for(const d of X.CLES){S.consignes[d]=1;M.D(d).niveau=5;M.D(d).gagnes={1:M.ajout(j,-9),2:M.ajout(j,-6),3:M.ajout(j,-4),4:M.ajout(j,-2)};for(const k in X.DISCIPLINES[d].mouvements)S.vus[d+'-'+k]=1}
 for(let i=0;i<7;i++){const k=M.ajout(j,-i);S.nuits[k]={d:['22:40','23:00','22:45','22:30','23:10','22:50','23:00'][i],f:'07:05',q:2,e:2};if(i)S.humeurs[k]=[0,0,1,0,0,2,0][i];if(i)S.boire[k]=200}
-const t=Array.from({length:60},(_,i)=>[Math.round(500+400*Math.cos(i/9)*(1+.2*Math.sin(i))/1.2),Math.round(500+400*Math.sin(i/9)/1.2)]);S.sorties.push({j:M.ajout(j,-1),h:'18:10',sp:'course',m:5240,s:1710,k:[330,325,322,331,318],t,src:'gps'});S.boire[j]=100;S.fruits[j]=2;S.pas[j]=5200;
+const t=Array.from({length:60},(_,i)=>[Math.round(500+400*Math.cos(i/9)*(1+.2*Math.sin(i))/1.2),Math.round(500+400*Math.sin(i/9)/1.2)]);S.sorties.push({j:M.ajout(j,-1),h:'18:10',sp:'course',m:5240,s:1710,k:[330,325,322,331,318],t,src:'gps'},{j:M.ajout(j,-1),h:'10:00',sp:'tennis',m:0,s:5400,k:[],t:[],e:3,src:'main'});S.sports=['natation','tennis','foot','danse','course'];S.boire[j]=100;S.fruits[j]=2;S.pas[j]=5200;
 S.parJour[j]={pompes:14};S.parJour[M.ajout(j,-1)]={squats:30};S.parJour[M.ajout(j,-2)]={tractions:6,abdos:40};
 const g=X.Q.creer({regles:['seance','eau','sommeil'],route:true});g.depart=M.ajout(j,-75);for(let i=0;i<75;i++){const k=M.ajout(g.depart,i);g.faits[k]={eau:1,sommeil:1,seance:1};g.plein[k]=1;S.jours.push(k)}for(const e of [7,30,60])g.etapes[e]=1;g.gelVu=g.froidVu=99;X.Q.actualiser();S.cartes.paquets=3;M.garder();`;
 // chaque scène : durée, ouverture, puis ce qui se passe et quand. tape = le doigt touche ; fait = du code ; defile = la page glisse
@@ -18,18 +18,22 @@ const SC = {
   prog: { d: 3, js: "S.prog={rep:{but:'muscle',sait:{pompes:2,squats:2,tractions:1,gainage:2},gene:[],mat:['chaise','mur','barre'],jours:[1,3,5],temps:10,calme:true,sante:false},sem:3,num:2,faits:[],debut:M.ajout(j,-16),marche:[]};for(let i=0;i<7;i++)S.prog.faits.push({j:M.ajout(j,-16+i*2),s:1+Math.floor(i/3),n:1+i%3,t:600,f:'haut'});M.importer(M.exporter());X.Prog.monProgramme()", A: [defile(.7, 1.9, 520)] },
   photo: { d: 7.2, js: 'X.Repas.nutrition()', avant: "document.querySelector('#f1').closest('section,.bloc')?.scrollIntoView({block:'center'})", A: [tape(.8, 'label[for=f1],#ph1'), { t: .95, photo: 1 }, fait(3, 'window.__donne()'), defile(3.7, 1, 330), tape(6.2, '#ok')] },
   nutri: { d: 3.4, js: 'X.Repas.nutrition()', avant: '1', A: [{ t: .5, txt: '+ 50 cl' }, { t: 1.1, txt: '+ 50 cl' }] },
-  sommeil: { d: 3, js: 'X.Forme.sommeil()', A: [defile(1.1, 1.2, 330)] },
-  course: { d: 4, js: "S.reglages.carte=true;X.Course.course()", avant: '1', court: 1, A: [] },
+  sommeil: { d: 3, js: 'X.Forme.forme();X.Forme.sommeil()', A: [defile(1.1, 1.2, 330)] },
+  course: { d: 4, js: "S.reglages.carte=true;X.Course.sports();X.Course.course(X.Course.sports,'course')", avant: '1', court: 1, A: [] },
   muscles: { d: 3, js: 'X.Forme.muscles()', A: [defile(1, 1.2, 360)] },
-  mal: { d: 5, js: 'X.Soin.mauxPage()', A: [defile(.15, .5, 150), tape(1.1, '.point[data-z=genou]'), tape(1.9, 'dialog .puce,dialog button', 'Moyen'), tape(2.4, 'dialog .puce,dialog button', 'Quelques'), tape(2.95, 'dialog .btn'), defile(3.4, .4, 60)] },
+  mal: { d: 5, js: 'X.Forme.forme();X.Soin.mauxPage()', A: [defile(.15, .5, 150), tape(1.1, '.point[data-z=genou]'), tape(1.9, 'dialog .puce,dialog button', 'Moyen'), tape(2.4, 'dialog .puce,dialog button', 'Quelques'), tape(2.95, 'dialog .btn'), defile(3.4, .4, 60)] },
   etire: { d: 3, js: "X.Soin.etirer();document.querySelector('[data-k=apres]').click();__etir.suivant();__etir.avancer(9)", A: [] },
-  humeur: { d: 2.6, js: 'X.Soin.humeurPage()', A: [tape(.9, '.hum [data-h="0"]')] },
+  humeur: { d: 2.6, js: 'X.Forme.forme();X.Soin.humeurPage()', A: [tape(.9, '.hum [data-h="0"]')] },
   calme: { d: 3, js: "X.Forme.respirer({calmer:true});document.querySelector('#go').click();__souffle.avancer(69.6)", A: [] },
   question: { d: 4, js: 'X.Questions.questions()', A: [tape(.9, '.puce[data-q]', 'forcer'), tape(2.4, '.puce[data-q]', 'muscle')] },
   defi: { d: 3.6, js: 'X.defi()', A: [defile(1.4, 1, 300)] },
-  booster: { d: 7.4, js: 'X.cartes()', A: [fait(.5, 'let g=+(window.__g||30);__essai.M.etat.cartes.a={};const T=[.62,.5,.93,.4,.985,.7];Math.random=()=>{if(T.length)return T.shift();g=(g*16807)%2147483647;return g/2147483647}'), tape(.6, '#ouv'), { t: 1.3, dechire: .8 }, ...[0, 1, 2].flatMap(i => [tape(2.9 + i * 1.3, `[data-i="${i}"]`), tape(3.7 + i * 1.3, `[data-i="${i}"]`)])] },
+  booster: { d: 7.4, js: 'X.moi();X.cartes()', A: [fait(.5, 'let g=+(window.__g||30);__essai.M.etat.cartes.a={};const T=[.62,.5,.93,.4,.985,.7];Math.random=()=>{if(T.length)return T.shift();g=(g*16807)%2147483647;return g/2147483647}'), tape(.6, '#ouv'), { t: 1.3, dechire: .8 }, ...[0, 1, 2].flatMap(i => [tape(2.9 + i * 1.3, `[data-i="${i}"]`), tape(3.7 + i * 1.3, `[data-i="${i}"]`)])] },
   seance: { d: 4.5, js: "X.jouer('pompes',5,4)", A: [], joue: 1 },
   // la vidéo Ravigo : l'onglet Défis et ses pages, à la date qui les montre le mieux
+  sports: { d: 6.4, js: 'S.sports=[];X.Course.choisirSports()', A: [defile(.35, .8, 190), tape(1.84, '.coches [data-sp=natation]'), defile(2.04, .4, 140), tape(2.82, '.coches [data-sp=tennis]'), defile(3.02, .35, 260), tape(3.49, '.coches [data-sp=foot]'), defile(3.57, 0.36, 490), tape(3.97, '.coches [data-sp=danse]'), tape(4.76, '.colle #ok')] },
+  noter: { d: 4, js: "X.Course.sports();X.Course.course(X.Course.sports,'natation')", A: [tape(.35, '#man'), tape(.95, '[data-mn="45"]'), tape(1.4, 'dialog [data-e="2"]'), tape(1.95, 'dialog #ok')] },
+  fichier: { d: 3.4, js: 'X.Course.sports();X.Montre.montre(()=>{})', A: [defile(.05, .75, 640), tape(1.3, 'label[for=fi]')] },
+  sante: { d: 6, js: 'X.Defis.actualiser();S.cartes.paquets=3;X.accueil()', A: [tape(1.05, '[data-o=sante]'), defile(3, 1, 150)] },
   exos: { d: 2.8, js: 'X.seances()', A: [defile(.35, 2, 520)] },
   defis: { d: 2.6, le: [2027, 0, 1], js: 'S.cartes.paquets=0;X.defis()', A: [defile(1, 1.2, 300)] },
   mois: { d: 2.4, le: [2027, 0, 14], js: "S.mois={'2027-01':{t:1,q:'pompes',but:1000,de:'2027-01-01',ok:null}};for(let i=0;i<13;i++)S.parJour[M.ajout(j,-i)]={pompes:i%3===2?0:52};X.pageMois()", A: [] },

@@ -17,7 +17,7 @@ for k in K:
         mots = [(m.word.strip(), m.start, m.end) for z in w.transcribe(y, language='fr', word_timestamps=True, temperature=0, initial_prompt='Ravigo, Increvable, pompes, tractions, squats, abdos, dips.')[0] for m in z.words]; lu = ' '.join(m[0] for m in mots); n = difflib.SequenceMatcher(None, net(L[k]), net(lu)).ratio(); d = mots[-1][2] - mots[0][1] if mots else 99
         s = n - .02 * max(0, d - len(L[k]) / 15); print(k, f'{n:.2f} {d:.1f}s', lu, flush=True)
         if M is None or s > M[0]: M = (s, x, mots)
-        if s > .97: break
+        if s > .97 and n > .995: break   # un seul mot mal dit suffit pour recommencer
     a = max(0, M[2][0][1] - .08); b = M[2][-1][2] + .18; x = M[1][int(a * c.sr):int(b * c.sr)]; sf.write(f'{D}/brut-{k}.wav', x, c.sr)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{D}/brut-{k}.wav', '-af', 'atempo=1.08,highpass=f=75,equalizer=f=130:t=q:w=1:g=2,equalizer=f=3400:t=q:w=1.2:g=3,acompressor=threshold=-22dB:ratio=3.5:attack=4:release=90:makeup=4dB,loudnorm=I=-15:TP=-1.5:LRA=5,aresample=44100', '-ac', '1', f'{D}/voix-{k}.wav'], check=True)
     json.dump({'d': len(x) / c.sr / 1.08, 'mots': [[m, round((s - a) / 1.08, 3)] for m, s, e in M[2]]}, open(f'{D}/voix-{k}.json', 'w'))
