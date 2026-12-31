@@ -4,7 +4,7 @@ def site = System.getenv('SITE') ?: 'exemple.invalid'
 def paquet = new groovy.json.JsonSlurper().parse(file('../../site/android.json')).paquet
 def cle = System.getenv('CLE')   // la clé de signature reste hors du dépôt : elle ne doit jamais aller sur GitHub
 android {
-    namespace 'fr.increvable.app'
+    namespace 'fr.ravigo.app'
     compileSdk 36
     buildToolsVersion "36.0.0"
     defaultConfig {

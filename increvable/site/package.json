@@ -1,3 +1,1 @@
-{ "name": "increvable", "private": true, "type": "module",
-  "scripts": { "build": "node outils/construire.mjs", "essai": "node outils/essai.mjs", "logique": "node outils/logique.mjs" },
-  "dependencies": { "three": "0.180.0" }, "devDependencies": { "esbuild": "^0.25.0" } }
+{"name":"increvable","private":true,"type":"module","scripts":{"build":"node outils/construire.mjs","essai":"node outils/essai.mjs","logique":"node outils/logique.mjs"},"dependencies":{"@anthropic-ai/sdk":"^1.25.0","@netlify/blobs":"^11.1.15","stripe":"^23.4.0","three":"0.180.0"},"devDependencies":{"esbuild":"^0.25.0"}}

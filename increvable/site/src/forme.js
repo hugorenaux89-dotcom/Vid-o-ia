@@ -2,25 +2,25 @@
 import * as M from './memoire.js';
 import * as S from './sante.js';
 import { calme } from './seance.js';
-import { ESSAI, $, $$, I, pl, dateFr, vib, info, montrer, retour, boite, vivre, bruit, enQuittant, rangIc, pli, rentrer } from './ui.js';
+import { ESSAI, $, $$, I, pl, dateFr, vib, info, montrer, retour, boite, vivre, bruit, enQuittant, rangIc, pli, rentrer, rond, IR } from './ui.js'; import { COULEUR } from './themes.js';
 import { ciel, animerCiel } from './decors.js';
 import { CLES } from './niveaux.js';
 import * as Pas from './pas.js'; import { maJournee, brancherJournee } from './accueil.js'; import { montre } from './montre.js'; import { questions } from './questions.js'; import { etirer, mauxPage, humeurPage, bilanSemaine, visage } from './soin.js'; import { humeur, HUMEURS, maux, ditMaux } from './bien.js';
 const E = () => M.etat, nivMax = () => Math.max(1, ...CLES.map(d => M.D(d).niveau)), maj = s => s[0].toUpperCase() + s.slice(1);
-let quandNuit = () => {}; export const surNuit = f => { quandNuit = f; };
+const BLEU = '#2f8fff'; let quandNuit = () => {}; export const surNuit = f => { quandNuit = f; };
 const PASMED = '<p class="doux petit-t">Un repère simple, calculé avec ce que tu notes. Ce n’est pas une mesure médicale.</p>';
 // l'athlète montre ses muscles : ceux qui brillent ont travaillé
 const allume = t => { const C = S.charge(), force = Object.fromEntries(Object.entries(C).map(([k, v]) => [k, Math.min(1, v)])); if (C.cuisses) force.ischios = force.adducteurs = force.cuisses * .8; if (C.biceps) force.avantbras = force.biceps * .5; return { P: { disc: 'debout', p: { souffle: Math.sin(t * 1.5) }, force, eff: 1 }, expo: 1.1 }; };
 export function forme() {
   const n = S.note(), L = S.muscles(), prets = L.filter(m => m.p >= 80).length, nuit = S.nuitDe(), c = S.cycle();
   const barre = (nom, v, max, dit) => `<div class="macro"><p><b>${nom}</b><span>${dit}</span></p><div role="img" aria-label="${v} points sur ${max}"><i style="width:${(100 * v / max).toFixed(1)}%;background:var(--or)"></i></div></div>`;
-  montrer('forme', `<div class="page maison"><div class="scene0 sm"><div class="vie" id="z"></div><div class="barre0">${retour('Retour')}</div></div>
-  <div class="sante-h"><h1>Ma santé</h1>${n ? `<p class="a-faire"><b>${n.t} sur 100</b><span>${n.dit}</span></p><p class="doux">${n.conseil}</p>` : '<p class="doux">Note ta nuit : tu auras ta note du jour, sur 100.</p><button class="btn" id="nuit">Noter ma nuit</button>'}</div>
+  montrer('forme', `<div class="page">${retour('Retour')}<h1>Ma santé</h1>
+  <section class="carte sante-h">${rond(n ? n.t / 100 : 0, BLEU, 118, 13, n ? `<b>${n.t}</b><small>sur 100</small>` : IR.coeur, 'r-note')}<div>${n ? `<b class="titre">${n.dit}</b><p class="doux">${n.conseil}</p>` : '<b class="titre">Ta note du jour</b><p class="doux">Note ta nuit pour la voir.</p>'}</div>
+  <div class="trois3">${[['Sommeil', n?.s, 40, COULEUR.nuit, IR.lune], ['Muscles', n?.r, 40, COULEUR.sport, IR.muscle], ['Énergie', n?.e, 20, COULEUR.lip, IR.eclair]].map(([t, v, m, c, i]) => `<div>${rond(n ? v / m : 0, c, 54, 6, i)}<small>${t}</small></div>`).join('')}</div>${n ? '' : '<button class="btn" id="nuit">Noter ma nuit</button>'}</section>
   <section><h2>À noter</h2><div class="rangs">${rangIc('som', 'lune', 'Sommeil', nuit ? S.dureeDite(S.dormi(nuit)) : 'Ma nuit, pas encore notée')}${rangIc('hum0', humeur() === undefined ? 'visage' : visage(humeur()), 'Mon humeur', humeur() === undefined ? 'Un bouton par jour' : HUMEURS[humeur()][0])}${rangIc('mal', 'pansement', 'J’ai mal quelque part', maux().length ? ditMaux() : 'Tes séances s’adaptent')}${Pas.ligne()}${rangIc('cyc', 'goutte', 'Mon cycle', c ? `Jour ${c.jour}` : E().cycle ? 'À commencer' : 'Si tu veux le suivre')}</div></section>
   <section><h2>Pour te sentir mieux</h2><div class="rangs">${rangIc('eti', 'etire', 'Étirements', 'Matin, soir, dos')}${rangIc('sou', 'air', 'Respirer', '3 minutes de calme')}${rangIc('cal', 'calme', 'Calme-toi', 'Quand le stress monte')}</div></section>
   <section><h2>Comprendre</h2><div class="rangs">${pli('jou', 'graphe', 'Ma journée', 'Sommeil, séance, eau', maJournee())}${n ? pli('not', 'coeur', 'Ma note', `${n.t} sur 100`, `${barre('Sommeil', n.s, 40, `${n.s} sur 40`)}${barre('Muscles reposés', n.r, 40, `${n.r} sur 40`)}${barre('Énergie', n.e, 20, `${n.e} sur 20`)}<button class="btn lien" id="nuit">Corriger ma nuit</button>${PASMED}`) : ''}${rangIc('heb', 'mur', 'Mon bilan', 'Ma semaine en une page')}${rangIc('mus', 'muscle', 'Mes muscles', `${prets} sur ${L.length} prêts`)}${rangIc('mon', 'montre', 'Ma montre', 'La connecter')}${rangIc('que', 'bulle', 'Mes questions', 'Demande, je réponds')}</div></section></div>`, { onglet: 'moi' });
   $('#r').onclick = rentrer; brancherJournee(() => forme()); Pas.brancher(() => forme()); $('#hum0').onclick = () => humeurPage(); $('#nuit').onclick = () => noterNuit(() => forme()); $('#som').onclick = () => sommeil(); $('#mus').onclick = () => muscles(); $('#mon').onclick = () => montre(() => forme()); $('#que').onclick = () => questions(() => forme()); $('#sou').onclick = () => respirer(); $('#cyc').onclick = () => cycle(); $('#eti').onclick = () => etirer(); $('#cal').onclick = () => respirer({ calmer: true }); $('#mal').onclick = () => mauxPage(); $('#heb').onclick = () => bilanSemaine();
-  vivre($('#z'), nivMax(), allume, '', { fps: 40, douce: true });
 }
 // ---------- noter la nuit ----------
 export function noterNuit(fin, j = M.jour()) {
@@ -42,12 +42,12 @@ export function sommeil() {
   $$('[data-ec]').forEach(b => b.onclick = () => { E().reglages.ecranBut = +b.dataset.ec; M.garder(); re(); }); if ($('#ecok')) $('#ecok').onclick = () => { if (E().ecran[soir]) delete E().ecran[soir]; else { E().ecran[soir] = 1; bruit('pierre', .4); } M.garder(); vib(25); re(); };
 }
 // ---------- muscles prêts ----------
-let dos = false;
+let vueM = 0; const VUES_M = [['Haut', { az: 0, d: 34, y: 14.6, vis: [0, 13.6, 0], l: 8.6, h: 10.4 }], ['Bas', { az: 24, d: 34, y: 5.6, vis: [0, 5, 0], l: 8.6, h: 11.4 }], ['Dos', { az: 180, d: 34, y: 14.2, vis: [0, 13, 0], l: 8.6, h: 11 }]];
 export function muscles() {
   const L = S.muscles().sort((a, b) => a.p - b.p), las = L.filter(m => m.p < 80);
-  montrer('muscles', `<div class="page maison"><div class="scene0 sf"><b class="derriere" aria-hidden="true">${L.length - las.length}</b><div class="vie" id="z"></div><div class="barre0">${retour('Ma santé')}<button class="puce" id="dos" aria-pressed="${dos}">De dos</button></div><div class="bas0"><h1>${las.length ? las[0].p < 50 ? `${maj(las.slice(0, 2).map(m => m.nom.toLowerCase()).join(' et '))} à reposer` : 'Ça revient bien' : 'Tout est prêt'}</h1><p>${las.length ? 'Ce qui brille a travaillé ces trois derniers jours.' : 'Aucun muscle fatigué d’après tes séances.'}</p></div></div>
+  montrer('muscles', `<div class="page">${retour('Ma santé')}<h1>${las.length ? las[0].p < 50 ? `${maj(las.slice(0, 2).map(m => m.nom.toLowerCase()).join(' et '))} à reposer` : 'Ça revient bien' : 'Tout est prêt'}</h1><p>${las.length ? 'Ce qui est orange a travaillé ces trois derniers jours.' : 'Aucun muscle fatigué d’après tes séances.'}</p><div class="loupe-m"><div class="vie" id="z"></div></div><div class="tri" role="group" aria-label="Partie du corps">${VUES_M.map(([t], i) => `<button type="button" data-vm="${i}" aria-pressed="${i === vueM}">${t}</button>`).join('')}</div>
   <section class="bloc"><div class="tete-r"><h2>Mes muscles</h2><span>${L.length - las.length} prêts sur ${L.length}</span></div>${L.map(m => { const [t, c] = S.etatMuscle(m.p); return `<div class="macro mus ${c}"><p><b>${m.nom}</b><span>${t}, ${m.p} %</span></p><div><i style="width:${m.p}%"></i></div></div>`; }).join('')}<p class="doux petit-t">Une estimation d’après tes séances, ton programme et tes courses notées. Tu as mal ? Repose-toi, même si c’est écrit « Prêt ».</p></section></div>`, { onglet: 'jour' });
-  $('#r').onclick = () => forme(); $('#dos').onclick = () => { dos = !dos; $('#dos').setAttribute('aria-pressed', dos); }; vivre($('#z'), nivMax(), t => ({ ...allume(t), az: dos ? 180 - 40 : 0 }), '', { fps: 40 });
+  $('#r').onclick = () => forme(); $$('[data-vm]').forEach(b => b.onclick = () => { vueM = +b.dataset.vm; $$('[data-vm]').forEach(x => x.setAttribute('aria-pressed', x === b)); }); vivre($('#z'), nivMax(), t => ({ ...allume(t), vue: VUES_M[vueM][1] }), '', { fps: 40 });
 }
 // ---------- respirer : 5 secondes d'inspiration, 5 secondes d'expiration ----------
 // « Calme-toi » : 3 minutes guidées, étape par étape

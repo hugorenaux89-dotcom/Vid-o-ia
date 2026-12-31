@@ -13,7 +13,7 @@ export const COULEURS = ['#ff5a1f', '#c23a00', '#ff9a57', '#15161a', '#7a7d86', 
 // ---------- programmes ----------
 // sport : jours de sport par semaine conseillés (0 = dimanche) ; ordre : disciplines qui tournent
 export const PROGRAMMES = [
-  { id: 'complet', nom: 'Increvable complet', duree: 90, dit: 'Les 9 règles, tous les jours', regles: NEUF, sport: [1, 2, 4, 6] },
+  { id: 'complet', nom: 'Ravigo complet', duree: 90, dit: 'Les 9 règles, tous les jours', regles: NEUF, sport: [1, 2, 4, 6] },
   { id: 'premier', nom: 'Premier pas', duree: 30, dit: '3 règles, très facile', regles: ['seance', 'eau', 'dehors'], sport: [1, 4], ordre: ['squats', 'pompes', 'abdos'] },
   { id: 'sansmat', nom: 'Sans matériel', duree: 60, dit: 'Pompes, squats et abdos', regles: ['seance', 'eau', 'bouger', 'etirer', 'sommeil'], sport: [1, 2, 4, 6], ordre: ['pompes', 'squats', 'abdos'] },
   { id: 'tractions', nom: 'Spécial tractions', duree: 60, dit: 'Une séance sur deux à la barre', regles: ['seance', 'etirer', 'eau', 'sommeil'], sport: [1, 2, 4, 6], ordre: ['tractions', 'squats', 'tractions', 'abdos'], materiel: 'barre' },
@@ -43,12 +43,12 @@ export const RARETES = [
 export const LEGENDES = [
   { nom: 'Le premier souffle', d: 'pompes', c: 'h', q: .5, n: 1, az: 24, dit: 'Tout part d’une seule pompe.' }, { nom: 'Le tonnerre', d: 'pompes', c: 'C', q: .6, n: 9, az: -22, dit: 'Les mains quittent le sol. Le sol s’en souvient.' }, { nom: 'La barre sacrée', d: 'tractions', c: 'L', q: .5, n: 10, az: 180, dit: 'Le menton passe. Rien d’autre ne compte.' },
   { nom: 'L’envol', d: 'squats', c: 'J', q: .64, n: 8, az: 16, dit: 'Plus tu descends, plus tu montes.' }, { nom: 'Le pont de lave', d: 'abdos', c: 'P', q: .5, n: 9, az: -26, dit: 'Une planche. Le monde peut passer dessus.' }, { nom: 'La forge', d: 'dips', c: 'b', q: .5, n: 9, az: 20, dit: 'C’est en bas que l’acier se plie.' },
-  { nom: 'Le gardien', d: 'squats', c: 'b', q: .5, n: 7, az: -30, dit: 'Il ne bouge pas. Il t’attend.' }, { nom: 'Le vide', d: 'tractions', c: 'M', q: .5, n: 4, az: 150, dit: 'À mi-chemin, tout le monde veut lâcher.' }, { nom: 'La comète', d: 'abdos', c: 'C', q: .5, n: 10, az: 12, dit: 'Tendue comme un arc, brûlante comme une étoile.' }, { nom: 'L’Increvable', d: 'debout', c: '', q: 0, n: 10, az: 0, dit: 'Celui qui est revenu tous les jours.' },
+  { nom: 'Le gardien', d: 'squats', c: 'b', q: .5, n: 7, az: -30, dit: 'Il ne bouge pas. Il t’attend.' }, { nom: 'Le vide', d: 'tractions', c: 'M', q: .5, n: 4, az: 150, dit: 'À mi-chemin, tout le monde veut lâcher.' }, { nom: 'La comète', d: 'abdos', c: 'C', q: .5, n: 10, az: 12, dit: 'Tendue comme un arc, brûlante comme une étoile.' }, { nom: 'L’Inarrêtable', d: 'pompes', c: 'C', q: .1, n: 10, az: 0, dit: 'Celui qui est revenu tous les jours.' },
 ];
 export const CARTES = []; const ajout = c => { c.no = CARTES.length + 1; CARTES.push(c); };
 for (const d of CLES) for (const [c, m] of Object.entries(DISCIPLINES[d].mouvements)) if (c !== '_') for (let r = 0; r < 5; r++) ajout({ id: `m-${d}-${c}-${r}`, genre: 'm', d, c, r, nom: m.nom.replace(' !', ''), sous: DISCIPLINES[d].nom, muscles: m.muscles, conseil: m.aide[r % 2], img: `cartes/${d}-${c.charCodeAt(0)}.webp` });
 for (const d of CLES) for (let n = 1; n <= 10; n++) ajout({ id: `n-${d}-${n}`, genre: 'n', d, n, r: Math.floor((n - 1) / 2), nom: NIVEAUX[n - 1].nom, sous: `${DISCIPLINES[d].nom}, niveau ${n}`, muscles: DISCIPLINES[d].slogan, conseil: NIVEAUX[n - 1].phrase, img: `logos/${d}-${n}.webp` });
-LEGENDES.forEach((l, i) => ajout({ id: `l-${i + 1}`, genre: 'l', d: 'legendes', i, r: 5, nom: l.nom, sous: 'Légende', muscles: l.d === 'debout' ? 'Tout le corps' : DISCIPLINES[l.d].mouvements[l.c].muscles, conseil: l.dit, img: `cartes/legende-${i + 1}.webp` }));
+LEGENDES.forEach((l, i) => ajout({ id: `l-${i + 1}`, genre: 'l', d: 'legendes', i, r: 5, nom: l.nom, sous: 'Légende', muscles: DISCIPLINES[l.d].mouvements[l.c].muscles, conseil: l.dit, img: `cartes/legende-${i + 1}.webp` }));
 export const CARTE = Object.fromEntries(CARTES.map(c => [c.id, c]));
 // ---------- vérification de ce qui est gardé dans le téléphone ----------
 const dat = s => typeof s === 'string' && /^\d{4}-\d\d-\d\d$/.test(s) ? s : null, ent = (x, a, b) => Math.min(b, Math.max(a, Math.round(Number(x)) || 0)), mot = (s, n) => typeof s === 'string' ? s.slice(0, n) : '', cles = o => o && typeof o === 'object' && !Array.isArray(o) ? Object.keys(o) : [];

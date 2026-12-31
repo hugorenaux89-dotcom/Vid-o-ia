@@ -43,11 +43,11 @@ float noise(vec3 p){ vec3 i=floor(p), f=fract(p); f=f*f*(3.-2.*f);
 float voro(vec3 p){ vec3 b=floor(p),f=fract(p); float a=9.,c=9.; for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)for(int z=-1;z<=1;z++){ vec3 g=vec3(x,y,z),d=g+h3(b+g)-f; float l=dot(d,d); if(l<a){c=a;a=l;}else if(l<c)c=l; } return sqrt(c)-sqrt(a); }
 float bx(vec3 r, vec3 d, float a, float b){ float k=mix(.55,0.,clamp(poli,0.,1.)); return smoothstep(a-k,b,dot(r,normalize(d))); }
 void main(){
-  float av = mix(1., smoothstep(avant-8.5, avant-3.8, vP.z), fondu), avc = mix(1., smoothstep(avant-7.5, avant-1.2, vP.z), fondu);
+  float av = mix(1., smoothstep(avant-6.2, avant-2.6, vP.z), fondu), avc = mix(1., smoothstep(avant-7.5, avant-1.2, vP.z), fondu);
   if(av<.004) discard;
-  if(!gl_FrontFacing){ gl_FragColor=vec4(ombre*.18*avc,1.)*av; return; }
+  float dos_=gl_FrontFacing?1.:-1.;   // un pli de peau vu de l'intérieur (épaule en planche) : même matière, sans trou noir
   float red=vD.x, ph=vD.y, mu=vD.z, creux=vD.w;
-  vec3 N=normalize(vN), Vw=normalize(cameraPosition-vP);
+  vec3 N=normalize(vN)*dos_, Vw=normalize(cameraPosition-vP);
   float nz=noise(vR*1.7);
   float fib=(.5+.5*sin(ph*5.2+nz*1.2))*.68+(.5+.5*sin(ph*12.3+nz*1.6))*.32;
   float e=clamp(red*vF*vivid,0.,1.15);
@@ -103,7 +103,7 @@ void main(){
     float ph1=.5+.5*sin(ph*5.2+nz*1.2), fi=pow(fib,1.3)*.75+.25;
     vec3 ro=muscle*mix(.30,1.,fi)*(.30+.85*pow(max(dot(D,normalize(vec3(-.1,.35,1.))),0.),1.1))*mix(.35,1.,ao)+vec3(1.,.55,.5)*pow(ph1,9.)*.26*net*(key*.6+fa*.6);
     float e2=smoothstep(.12,.85,e*smoothstep(.0,.30,mu)); col=mix(noir,ro,clamp(e2,0.,.97)*mix(1.,mix(.42,.30,haut_),sh));
-    col+=vec3(.93,.95,1.)*trait*(fin*.95+fin2+vide_*.09)*mix(1.,.6,sh*(1.-fin));
+    if(dos_>0.) col+=vec3(.93,.95,1.)*trait*(fin*.26+fin2+vide_*.09)*mix(1.,.6,sh*(1.-fin)); else col=vec3(.10,.10,.108)*(.5+dif*.6+fa*.5);
     if(vF*vivid>.05) col+=muscle*.10*smoothstep(0.,.5,red)*bo;
   }
   col*=expo*avc*mix(.62,1.,smoothstep(sol-.1,sol+1.6,vP.y));

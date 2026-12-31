@@ -10,7 +10,7 @@ export const NIVEAUX = [
   { nom: 'Guerrier', couleur: '#e63d05', phrase: 'Tu ne recules plus.' },
   { nom: 'Machine', couleur: '#da3603', phrase: 'Rien ne t’arrête.' },
   { nom: 'Titan', couleur: '#cb2f00', phrase: 'Le sol tremble quand tu arrives.' },
-  { nom: 'Increvable', couleur: '#b82800', phrase: 'Le dernier. Le plus dur.' },
+  { nom: 'Inarrêtable', couleur: '#b82800', phrase: 'Le dernier. Le plus dur.' },
 ];
 // Un mouvement :
 //   nom : mot affiché ; dit : mot de la voix (si différent) ; muscles : texte ; f : force de chaque groupe de muscles, de 0 à 1
@@ -20,7 +20,7 @@ export const NIVEAUX = [
 const pec = { pectoraux: 1, triceps: 1 }, DOS = { dos: 1, biceps: .9, avantbras: .35 }, JAMBES = { cuisses: 1, fessiers: 1 };
 const M = (nom, muscles, f, aide, erreur, o = {}) => ({ nom, muscles, f, aide, erreur, ...o });
 export const DISCIPLINES = {
-  pompes: { nom: 'Pompes', un: 'pompe', voies: 3, materiel: '', place: 'Pose ton téléphone au sol, devant ta tête.', slogan: 'Aucun matériel', fini: 'INCREVABLE aux pompes',
+  pompes: { nom: 'Pompes', un: 'pompe', voies: 3, materiel: '', place: 'Pose ton téléphone au sol, devant ta tête.', slogan: 'Aucun matériel', fini: 'Inarrêtable aux pompes',
     securite: ['Échauffe tes poignets, tes coudes et tes épaules.', 'Pose ton téléphone au sol, juste devant ta tête, écran vers toi. Monte le son.'],
     mouvements: {
       B: M('Bas', 'Pectoraux, triceps, épaules', pec, ['Descends la poitrine près du sol, puis tends les bras.', 'Garde le corps bien droit, de la tête aux pieds.'], 'Fesses en l’air ou dos creux.', { id: 'bas' }),
@@ -43,7 +43,7 @@ export const DISCIPLINES = {
       { but: 23, tempo: 1.7, tempoFin: 1.0, ordre: 'CGDCbSGDCLlCGDSCb', tenir: 3 }, { but: 25, tempo: 1.6, tempoFin: .9, ordre: 'CGDSCbGDCLClGDCSbCC', tenir: 3.5 },
     ], entrainements: [{ part: .6, lent: 1.1 }, { part: .8, lent: 1.1 }, { part: 1, lent: 1.15 }], eclairs: ['BCBCBCBBCBC', 'bhbhb'], test: 'Fais le plus de pompes possible, sans pause.' },
 
-  tractions: { nom: 'Tractions', un: 'traction', voies: 1, materiel: 'barre', place: 'Pose ton téléphone à 2 ou 3 mètres.', slogan: 'Une barre', fini: 'INCREVABLE aux tractions',
+  tractions: { nom: 'Tractions', un: 'traction', voies: 1, materiel: 'barre', place: 'Pose ton téléphone à 2 ou 3 mètres.', slogan: 'Une barre', fini: 'Inarrêtable aux tractions',
     securite: ['Vérifie que ta barre tient ton poids. Ne saute pas dessus.', 'Garde de la place sous tes pieds.', 'Pose ton téléphone contre un mur, à 2 ou 3 mètres. La voix annonce tout.'],
     mouvements: {
       S: M('Suspendu', 'Avant-bras, dos', { avantbras: 1, dos: .6 }, ['Bras tendus, épaules actives.', 'Ne bouge plus et respire.'], 'Épaules collées aux oreilles.', { id: 'suspendu', special: 1, tenir: 10, genre: 'suspendu', libre: 1 }),
@@ -64,7 +64,7 @@ export const DISCIPLINES = {
       { but: 12, suite: 'XTTTTTXTTTTH', tempo: 3.8, tempoFin: 3.4, tenir: 3 }, { but: 15, suite: 'XTTTTXTTTTXTTTH', tempo: 3.6, tempoFin: 3.2, tenir: 4 },
     ], entrainements: [{ part: .6, lent: 1.1 }, { part: .8, lent: 1 }, { part: 1, lent: 1.1 }], eclairs: ['XXXXX', 'HMH'], elastique: 6, repos: 2, test: 'Fais le plus de tractions possible, sans lâcher la barre.' },
 
-  squats: { nom: 'Squats', un: 'squat', voies: 3, materiel: '', place: 'Pose ton téléphone debout, à 2 mètres.', slogan: 'Aucun matériel', fini: 'INCREVABLE aux squats',
+  squats: { nom: 'Squats', un: 'squat', voies: 3, materiel: '', place: 'Pose ton téléphone debout, à 2 mètres.', slogan: 'Aucun matériel', fini: 'Inarrêtable aux squats',
     securite: ['Échauffe tes chevilles, tes genoux et tes hanches.', 'Pour les squats sautés : atterris doucement, genoux dans l’axe des pieds.', 'Pose ton téléphone debout, à 2 mètres.'],
     mouvements: {
       S: M('Squat', 'Cuisses, fessiers', JAMBES, ['Envoie les fesses en arrière, comme pour t’asseoir.', 'Descends les cuisses à l’horizontale.'], 'Talons qui décollent.', { id: 'squat' }),
@@ -83,7 +83,7 @@ export const DISCIPLINES = {
       { but: 24, suite: 'SJGDdLSbGDJlSLGDSJSbLSSJ', tempo: 2.0, tempoFin: 1.5, tenir: 3 }, { but: 27, suite: 'JSGDdLSJbSSlSLJGDSSJbLSSSJJ', tempo: 1.8, tempoFin: 1.4, tenir: 3 }, { but: 30, suite: 'SGDLdSbSSlSLGDSSLSSGDbSSSJJJJJ', tempo: 1.7, tempoFin: 1.2, tenir: 3 },
     ], entrainements: [{ part: .6, lent: 1.1 }, { part: .8, lent: 1 }, { part: 1, lent: 1.05 }], eclairs: ['JSJSJSJSJSJ', 'bSbSb'], test: 'Fais le plus de squats possible, sans pause.' },
 
-  abdos: { nom: 'Abdos', un: 'seconde', voies: 0, materiel: '', place: 'Pose ton téléphone au sol, sur le côté.', slogan: 'Aucun matériel', fini: 'INCREVABLE aux abdos',
+  abdos: { nom: 'Abdos', un: 'seconde', voies: 0, materiel: '', place: 'Pose ton téléphone au sol, sur le côté.', slogan: 'Aucun matériel', fini: 'Inarrêtable aux abdos',
     securite: ['Garde le bas du dos collé au sol, ou bien droit en planche.', 'Ne tire jamais sur ta nuque.', 'Pose ton téléphone au sol, sur le côté. La voix annonce tout.'],
     mouvements: {   // cycle : secondes pour un aller-retour (ou un côté)
       P: M('Planche', 'Ventre', { ventre: 1, cotes: .5, epaules: .3 }, ['Sur les avant-bras, corps bien droit.', 'Serre le ventre et les fesses.'], 'Dos creux.', { id: 'planche', genre: 'temps', pose: 'planche' }),
@@ -101,7 +101,7 @@ export const DISCIPLINES = {
       { but: 52, vite: .85, temps: [['J', 6], ['V', 6], ['C', 6], ['R', 6], ['M', 6], ['P', 5], ['g', 6], ['d', 6], ['M', 5]] }, { but: 55, vite: .8, temps: [['M', 5], ['P', 5], ['g', 5], ['d', 5], ['M', 5], ['R', 5], ['V', 5], ['J', 5], ['V', 5], ['C', 10]] },
     ], entrainements: [{ part: .6, lent: 1.1 }, { part: .8, lent: 1 }, { part: 1, lent: 1.15 }], eclairs: [[['M', 6], ['P', 5], ['M', 6]], [['C', 10], ['P', 10]]], test: 'Tiens la planche le plus longtemps possible.' },
 
-  dips: { nom: 'Dips', un: 'dip', voies: 1, materiel: 'dips', place: 'Pose ton téléphone à 2 mètres.', slogan: 'Des barres ou une chaise', fini: 'INCREVABLE aux dips',
+  dips: { nom: 'Dips', un: 'dip', voies: 1, materiel: 'dips', place: 'Pose ton téléphone à 2 mètres.', slogan: 'Des barres ou une chaise', fini: 'Inarrêtable aux dips',
     securite: ['Prends un appui solide qui ne glisse pas. Une chaise doit être calée contre un mur.', 'Arrête si tu as mal à l’épaule.', 'Pose ton téléphone à 2 mètres. La voix annonce tout.'],
     mouvements: {
       D: M('Dip', 'Triceps, bas des pectoraux, épaules', { triceps: 1, pectoraux: .7, epaules: .4 }, ['Descends jusqu’aux coudes à angle droit.', 'Remonte bras tendus.'], 'Descendre trop bas.', { id: 'dip', dit: 'Descends' }),

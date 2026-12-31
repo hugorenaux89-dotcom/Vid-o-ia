@@ -1,0 +1,9 @@
+{
+  "public": false,
+  "serveur": "",
+  "cle": "",
+  "vente": false,
+  "adresse": "",
+  "editeur": { "nom": "", "adresse": "", "email": "", "telephone": "", "siret": "", "mediateur": "" },
+  "hebergeur": { "nom": "", "adresse": "", "site": "" }
+}

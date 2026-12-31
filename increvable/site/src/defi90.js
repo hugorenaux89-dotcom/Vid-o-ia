@@ -81,5 +81,5 @@ export function fabriquerCarte(c) { const K = E().cartes, p = RARETES[c.r].prix;
 // ---------- rappel pour le calendrier ----------
 export function calendrier(g, heure, auj = M.jour()) {
   const f = (g.depart > auj ? g.depart : auj).replace(/-/g, ''), h = heure.replace(':', '') + '00', n = g.sansFin ? 365 : Math.max(1, cases(g, auj).filter(c => c.j >= (g.depart > auj ? g.depart : auj)).length);
-  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Increvable//Defi//FR', 'BEGIN:VEVENT', `UID:${g.id}@increvable`, `DTSTAMP:${f}T000000Z`, `DTSTART:${f}T${h}`, 'DURATION:PT10M', `RRULE:FREQ=DAILY;COUNT=${n}`, 'SUMMARY:INCREVABLE\\, ta case du jour', 'DESCRIPTION:Valide tes règles du jour.', 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:INCREVABLE\\, ta case du jour', 'TRIGGER:PT0M', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR', ''].join('\r\n');
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Ravigo//Defi//FR', 'BEGIN:VEVENT', `UID:${g.id}@ravigo`, `DTSTAMP:${f}T000000Z`, `DTSTART:${f}T${h}`, 'DURATION:PT10M', `RRULE:FREQ=DAILY;COUNT=${n}`, 'SUMMARY:Ravigo\\, ta case du jour', 'DESCRIPTION:Valide tes règles du jour.', 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Ravigo\\, ta case du jour', 'TRIGGER:PT0M', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR', ''].join('\r\n');
 }

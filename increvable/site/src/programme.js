@@ -8,9 +8,9 @@ import { DOUX, plusDoux } from './mouvements.js';
 import { enchainer, demoDouce, posture } from './sequence.js';
 import { lancerSeance, calme } from './seance.js';
 import { athlete3D } from './athlete.js'; import { vigp, im } from './qui.js';
-import { filmer, pinceau, fond, rond, disque, perso, img, lettres } from './partage.js'; import { ENCRE, DOUX as DOUXC } from './themes.js'; import { tuiles, brancherTuiles, maintenant, blocNow, brancherNow, gains, gainSerie, gainDefi, partagerJour } from './maintenant.js';
+import { filmer, pinceau, fond, rond, disque, perso, img, lettres } from './partage.js'; import { ENCRE, DOUX as DOUXC } from './themes.js'; import { maintenant, gains, gainSerie, gainDefi, partagerJour } from './maintenant.js'; import { pageAccueil } from './accueil.js';
 import { profil, objectif, peser } from './repas.js';
-import { app, $, $$, I, IR, pl, dateFr, vib, info, montrer, boutonReglages, retour, rentrer, boite, vivre } from './ui.js';
+import { app, $, $$, I, IR, pl, dateFr, vib, info, montrer, retour, rentrer, boite, vivre, grande } from './ui.js'; import { eclats } from './vie.js';
 import { accueil as chezMoi, ctxSeance, partager } from './app.js';
 import { depart as departDefi } from './jour.js'; import { respirer } from './forme.js'; import { garde, carteMal, mauxPage } from './soin.js'; import * as Bien from './bien.js';
 
@@ -22,7 +22,7 @@ const MEDECIN = 'Cette appli ne remplace ni un médecin ni un kiné.', STOP = 'A
 // le programme en cours ; avant 18 ans, jamais de programme pour perdre du poids
 export function actuel() { const P = E().prog; if (P && P.rep.but === 'perte' && !adulte()) { P.rep.but = 'forme'; M.garder(); } return P && !P.fini ? P : null; }
 const enBoucle = c => { const m = demoDouce(c), d = m.a - m.de; return t => ({ P: posture(m, m.de + .6 + t % (d - 1)), expo: 1.05 }); };
-const nivDe = P => NIV[1 + G.etape8(P.sem)], marcheUtile = P => ['perte', 'forme', 'reprise'].includes(P.rep.but) && !P.rep.sante && !P.rep.gene.includes('a');
+const DISC = { bas: 'squats', souffle: 'squats', debout: 'squats', tire: 'tractions', mob: 'abdos', gainage: 'abdos' }, nivDe = P => NIV[1 + G.etape8(P.sem)], marcheUtile = P => ['perte', 'forme', 'reprise'].includes(P.rep.but) && !P.rep.sante && !P.rep.gene.includes('a');
 
 // ---------- A1 : l'essai de 30 secondes ----------
 const ESSAIS = [
@@ -34,7 +34,6 @@ export function essayer() {
 }
 // mouvements faits par l'athlète pendant le temps joué : la personne a suivi le même rythme
 function faitsDe(sq, sec) { let n = 0; for (const e of sq.ev) { if (e.place || e.saute || !e.cycle || e.M.tient) continue; const joue = Math.max(0, Math.min(e.temps, sec - (e.n - e.temps))); n += Math.floor(joue / e.cycle); } return n; }
-const victoire = t => ({ P: { disc: 'debout', p: { pose: 'victoire', souffle: Math.sin(t * 1.6) }, force: { pectoraux: .5, epaules: .4, ventre: .3 }, eff: .5 }, expo: 1.1 });
 function bravo(n, complet = true) {
   E().essai ??= M.jour(); M.marquer(); Son.accord(); vib([40, 50, 120]);
   montrer('bravo', `<div class="page plein centre"><img class="logo-p" src="${imgLogo('essai')}" width="720" height="720" alt="Logo Premier pas"><h1>Bravo, c’est ${complet ? 'fait' : 'commencé'}.</h1><p style="margin-top:12px"><b>${pl(n, 'mouvement')}</b>, au rythme de l’athlète.</p><p class="doux" style="margin-top:6px">Logo « Premier pas » gagné.</p><div class="carte" style="margin-top:22px"><h2 style="margin:0">On te fait ton programme ?</h2><p class="doux" style="margin-top:8px">8 semaines, faites pour toi.</p></div><div class="pile pousse"><button class="btn" id="oui">Oui</button><button class="btn lien" id="non">Plus tard</button></div></div>`);
@@ -106,13 +105,13 @@ export const lienRang = () => { if ($('#pro')) $('#pro').onclick = () => ouvrir(
 export function brancher(refaire) { lienRang(); Pas.brancher(refaire); if ($('#mar')) $('#mar').onclick = () => { const P = actuel(), j = M.jour(), ok = P.marche.includes(j), y = scrollY; P.marche = ok ? P.marche.filter(x => x !== j) : [...P.marche, j]; M.garder(); vib(25); refaire(); scrollTo(0, y); $('#mar')?.focus({ preventScroll: true }); }; }
 export const ouvrir = () => actuel() ? monProgramme() : E().prog?.fini ? bilan() : commencer();
 export function accueil() {
-  const P = actuel(), scene = (m, reste, n, f, c) => { montrer('jour', `<div class="page maison" style="--c:${c}"><div class="scene0"><b class="derriere" aria-hidden="true">${P ? P.sem : 8}</b><div class="vie" id="z"></div><div class="barre0"><b class="titre">INCREVABLE</b>${boutonReglages}</div>${blocNow(m)}</div>${tuiles()}${carteMal()}${reste}</div>`, { onglet: 'jour' }); vivre($('#z'), n, f, '', { fps: 40, douce: true }); if ($('#mal')) $('#mal').onclick = () => mauxPage(() => chezMoi()); brancherTuiles(); brancherNow(m); return true; };
-  if (!P) { if (!E().essai || E().prog?.fini || Object.values(E().disc).some(d => d.niveau)) return false; return scene({ t: 'Ton programme', p: '8 semaines faites pour toi, même en partant de zéro', b: 'Faire mon programme', go: () => commencer() }, '', 2, enBoucle('marche')); }
+  const P = actuel(), page = (now, d, n, avant = '') => { pageAccueil({ now, d, n, avant, refaire: () => chezMoi() }); return true; };
+  if (!P) { if (!E().essai || E().prog?.fini || Object.values(E().disc).some(d => d.niveau)) return false; return page({ t: 'Ton programme', p: '8 semaines faites pour toi, même en partant de zéro', b: 'Faire mon programme', go: () => commencer() }, 'squats', 2); }
   const e = etat(P), S = e.S, n = nivDe(P), titre = `Semaine\u00a0${P.sem}, séance\u00a0${P.num}`, msg = P.msg && !e.fait ? `<p class="carte mess">${P.msg}</p>` : '';
-  const SS = { d: 'pompes', n, nom: `${titre}`, dit: nomF(P, S.foyer), dure: minutes(S.minutes), go: () => lancer(P, S), respirer: () => respirer() }, L = P.rep.gene.includes('a') ? 'aepaules' : 'epaules';
-  if (e.mal && !e.fait) return scene({ t: 'Repose-toi aujourd’hui', p: repos().mal, b: 'Respirer 3 minutes', go: () => respirer() }, '', n, enBoucle('epaules'));
+  const assise = P.rep.gene.includes('a'), d = DISC[S.foyer] || 'pompes', SS = { d, n, nom: `${titre}`, dit: nomF(P, S.foyer), dure: minutes(S.minutes), go: () => lancer(P, S), respirer: () => respirer() };
+  if (e.mal && !e.fait) return page({ t: 'Repose-toi aujourd’hui', p: repos().mal, b: 'Respirer 3 minutes', go: () => respirer(), ph: 'etoiles' }, d, n);
   const m = maintenant(SS, { sport: e.fait, repos: !e.prevu }); if (e.fait) m.autre = ['Voir mon programme', () => monProgramme()]; if (e.fait || !e.prevu) m.p = `Prochaine séance : ${jourDit(e.suite)}`;
-  return scene(m, msg + (e.prevu && !e.fait && S.adouci ? `<p class="carte mess">${S.adouci}</p>` : ''), n, e.fait ? victoire : enBoucle(e.prevu ? S.exos[0] : L));
+  if (assise && !m.img && !m.ph) m.ph = 'halteres'; return page(m, d, n, msg + (e.prevu && !e.fait && S.adouci ? `<p class="carte mess">${S.adouci}</p>` : ''));
 }
 
 // ---------- « Mon programme » : le chemin de 8 semaines ----------
@@ -155,8 +154,8 @@ function ressenti(P, S, sec, complet, mouv) {
 }
 function resultat(P, S, o) {
   const m = Math.floor(o.sec / 60), s = Math.round(o.sec % 60), dur = `${m}:${String(s).padStart(2, '0')}`; Son.accord(); if (o.gagne) vib([80, 60, 200]);
-  montrer('resultat', `<div class="page plein centre">${o.gagne ? `<img class="logo-p" src="${imgLogo(o.gagne)}" width="720" height="720" alt=""><p class="or titre" style="font-weight:900;font-size:22px">Logo « ${G.ETAPES8[LOGOS.indexOf(o.gagne)]} » gagné</p>` : '<div class="vie heros" id="z" style="height:38dvh"></div>'}<h1>${o.complet ? 'C’est fait.' : 'Ce que tu as fait compte.'}</h1><div class="chiffres deux-c"><div><b>${dur}</b><span>d’exercice</span></div><div><b>${o.mouv.toLocaleString('fr-FR')}</b><span>mouvements au rythme de l’athlète</span></div></div>${gains([gainDefi(), gainSerie(), P.fini ? null : [IR.chemin, `Semaine ${P.sem} sur 8`, o.msg]])}<details class="autre"><summary>Autre chose</summary><button class="btn second" id="v">Ma vidéo</button><button class="btn second" id="pj">Partager ma journée</button></details><div class="pile pousse colle-b"><button class="btn" id="a">${P.fini ? 'Voir mon bilan' : 'Continuer'}</button></div></div>`); $('#pj').onclick = partagerJour;
-  if ($('#z')) vivre($('#z'), nivDe(P), victoire, '', { douce: true }); $('#a').onclick = () => P.fini ? bilan(true) : chezMoi(); $('#v').onclick = () => maVideo(P, S, { ...o, dur });
+  montrer('resultat', `<div class="page plein centre">${o.gagne ? `<img class="logo-p" src="${imgLogo(o.gagne)}" width="720" height="720" alt=""><p class="or titre" style="font-weight:900;font-size:22px">Logo « ${G.ETAPES8[LOGOS.indexOf(o.gagne)]} » gagné</p> <h1>${o.complet ? 'C’est fait.' : 'Ce que tu as fait compte.'}</h1>` : grande({ d: DISC[S.foyer] || 'pompes', h: 'h1', cl: 'cote fin-s h-' + (DISC[S.foyer] || 'pompes'), sur: `Semaine ${o.sem}, séance ${o.num}`, titre: 'C’est fait.', dit: o.complet ? 'Jusqu’au bout.' : 'Ce que tu as fait compte.' })}<div class="chiffres deux-c"><div><b>${dur}</b><span>d’exercice</span></div><div><b>${o.mouv.toLocaleString('fr-FR')}</b><span>mouvements au rythme de l’athlète</span></div></div>${gains([gainDefi(), gainSerie(), P.fini ? null : [IR.chemin, `Semaine ${P.sem} sur 8`, o.msg]])}<details class="autre"><summary>Autre chose</summary><button class="btn second" id="v">Ma vidéo</button><button class="btn second" id="pj">Partager ma journée</button></details><div class="pile pousse colle-b"><button class="btn" id="a">${P.fini ? 'Voir mon bilan' : 'Continuer'}</button></div></div>`); $('#pj').onclick = partagerJour;
+  if (o.complet) setTimeout(() => app.dataset.ecran === 'resultat' && eclats(54, document.body, .3), 260); $('#a').onclick = () => P.fini ? bilan(true) : chezMoi(); $('#v').onclick = () => maVideo(P, S, { ...o, dur });
 }
 export function bilan(premiere = false) {
   const P = E().prog, F = P.faits, t = Math.round(F.reduce((s, f) => s + f.t, 0) / 60), sem = Math.max(1, Math.ceil(M.joursEntre(P.debut, P.fini) / 7));
@@ -184,7 +183,7 @@ async function maVideo(P, S, o) {
     const T = pinceau(x), k = li((t - 7) / .4), i = Math.min(X.length - 1, Math.floor(t / 7 * X.length)); fond(x, or, 860); disque(x, 920, 440, 1 - k);
     if (k < 1) { x.save(); x.globalAlpha = 1 - k; if (A && bouge) { A.rendre(D[i](t + .4).P, { dt: 1 / 30, expo: 1.1 }); perso(x, A, 0, 380, 1080, 1080); } T(DOUX[X[i]].nom, 330, '800 92px Inter', ENCRE); const p = Math.min(1, t / 6.6), s = Math.round(o.sec * p); T(`${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`, 1580, '800 170px Inter', or); T(`${Math.round(o.mouv * p).toLocaleString('fr-FR')} mouvements`, 1660, '800 54px Inter', ENCRE); x.restore(); }
     if (k > 0) { x.save(); x.globalAlpha = k; const s = 720 * (1.2 - .2 * k); rond(x, L, 540 - s / 2, 620 - s / 2, s, .5); T(o.gagne ? 'Logo gagné' : 'C’est fait.', 1150, '800 110px Inter', ENCRE); T(o.dur, 1370, '800 190px Inter', or); T(`${o.mouv.toLocaleString('fr-FR')} mouvements`, 1460, '800 58px Inter', ENCRE); T(`Semaine ${o.sem}, séance ${o.num}`, 1540, '600 44px Inter', DOUXC); x.restore(); }
-    T('INCREVABLE', 1800, '800 84px Inter', 'or');
+    T('Ravigo', 1800, '800 84px Inter', 'or');
   };
   const image = async () => { const c = document.createElement('canvas'); c.width = 1080; c.height = 1920; dessin(c.getContext('2d'), DUREE, false); return new Promise((ok, non) => c.toBlob(b => b ? ok(b) : non(Error('image')), 'image/png')); };
   partager({ image, film: A ? async av => { const q = A.q, v = A.vu; try { let coup = false; return await filmer({ duree: DUREE, avance: av, A, avant: a => { a.q = 1.5; a.taille(720, 720); a.niveau(niv); a.calme = true; }, image: (x, t) => { if (!coup && t > 7) { coup = true; Son.effet('grave', 1); Son.accord(.1); } dessin(x, t); } }); } finally { A.q = q; A.vu = v; A.calme = calme(); } } : null }, `Séance finie : ${o.dur}`);
