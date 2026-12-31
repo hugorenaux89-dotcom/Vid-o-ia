@@ -1,0 +1,46 @@
+{
+  "marque": "",
+  "phraseFin": "Prochain niveau : Solide",
+  "couleur": [
+    "#2F9A50",
+    "#14451F",
+    "#050D07"
+  ],
+  "nombre": 12,
+  "titre": "Gauche, droite",
+  "round": 1,
+  "ordre": [
+    "bas",
+    "gauche",
+    "droite",
+    "tenir",
+    "bas",
+    "gauche",
+    "droite",
+    "haut"
+  ],
+  "premierImpact": 5,
+  "ecartDebut": 2.6,
+  "ecartFin": 1.9,
+  "textes": {
+    "round": "Round",
+    "sur": "sur",
+    "bas": "Bas",
+    "gauche": "Gauche",
+    "droite": "Droite",
+    "accelere": "Ça accélère",
+    "encore": "Encore",
+    "derniere": "Dernière",
+    "question": "T’as tenu jusqu’où ?",
+    "large": "Large",
+    "serree": "Serrée",
+    "claquee": "Claque !",
+    "tenir": "Tiens en bas",
+    "lente": "Lente",
+    "nebouge": "Ne remonte pas",
+    "haut": "Tiens en haut",
+    "gele": "Bras tendus"
+  },
+  "niveau": "3. Régulier",
+  "logo": "niveaux/03-regulier.webp"
+}

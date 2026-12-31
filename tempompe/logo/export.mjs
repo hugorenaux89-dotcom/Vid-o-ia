@@ -1,0 +1,7 @@
+import fs from 'fs';import {createRequire} from 'module';
+const {chromium}=createRequire('/opt/node22/lib/node_modules/')('playwright');const b=await chromium.launch(),p=await b.newPage();
+for(const f of fs.readdirSync('.').filter(f=>f.endsWith('.svg'))){const s=fs.readFileSync(f,'utf8'),[,w,h]=s.match(/viewBox="0 0 (\d+) (\d+)"/);await p.setViewportSize({width:+w,height:+h});await p.setContent(`<style>body{margin:0}svg{display:block}</style>${s}`);await p.screenshot({path:f.replace('.svg','.png'),omitBackground:f!=='icone.svg'})}
+const i=fs.readFileSync('icone.svg').toString('base64'),L=n=>`<img src="data:image/svg+xml;base64,${fs.readFileSync(n).toString('base64')}"`;
+await p.setViewportSize({width:1500,height:1500});
+await p.setContent(`<style>body{margin:0;display:grid;grid-template-rows:760px 370px 370px;font:0/0 a}div{display:flex;align-items:center;justify-content:center;gap:44px}</style><div style="background:#0c0420">${L('icone.svg')} style="width:560px;border-radius:126px">${[180,120,60,29].map(s=>`${L('icone.svg')} style="width:${s}px;border-radius:${s*.225}px">`).join('')}</div><div style="background:#160638">${L('logo-fond-sombre.svg')} style="height:230px"></div><div style="background:#fff">${L('logo-fond-clair.svg')} style="height:230px">${L('signe-noir.svg')} style="height:230px"></div>`);
+await p.waitForTimeout(500);await p.screenshot({path:'presentation.png'});await b.close();

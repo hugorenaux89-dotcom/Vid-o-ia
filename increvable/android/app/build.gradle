@@ -1,0 +1,26 @@
+plugins { id 'com.android.application' }
+// L'adresse du site et le nom du paquet viennent d'un seul endroit. SITE=mon-site.netlify.app gradle bundleRelease
+def site = System.getenv('SITE') ?: 'exemple.invalid'
+def paquet = new groovy.json.JsonSlurper().parse(file('../../site/android.json')).paquet
+def cle = System.getenv('CLE')   // la clé de signature reste hors du dépôt : elle ne doit jamais aller sur GitHub
+android {
+    namespace 'fr.increvable.app'
+    compileSdk 36
+    buildToolsVersion "36.0.0"
+    defaultConfig {
+        applicationId paquet
+        minSdk 24
+        targetSdk 36
+        versionCode((System.getenv('NUMERO') ?: '1') as int)   // +1 à chaque envoi sur le Play Store
+        versionName System.getenv('VERSION') ?: '1.0'
+        manifestPlaceholders = [site: site]
+        resValue 'string', 'adresse', "https://${site}/"
+        resValue 'string', 'liens', groovy.json.JsonOutput.toJson([[relation: ['delegate_permission/common.handle_all_urls'], target: [namespace: 'web', site: "https://${site}".toString()]]]).replace('"', '\\"')
+    }
+    if (cle) signingConfigs { envoi { storeFile file(cle); storePassword System.getenv('CLE_CODE'); keyAlias 'increvable'; keyPassword System.getenv('CLE_CODE') } }
+    buildTypes { release { minifyEnabled true; shrinkResources true; proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'); if (cle) signingConfig signingConfigs.envoi } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_11; targetCompatibility JavaVersion.VERSION_11 }
+}
+dependencies { implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.8.0' }
+// une vraie version ne se fabrique pas sans la vraie adresse
+gradle.taskGraph.whenReady { g -> if (site == 'exemple.invalid' && g.allTasks.any { it.name == 'bundleRelease' }) throw new GradleException('Donne l’adresse du site : SITE=mon-site.netlify.app') }

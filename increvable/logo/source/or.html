@@ -1,0 +1,26 @@
+<body style="margin:0;background:#000"><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three'; import {chargerMannequin} from '/src/mannequin.js';
+const S=1024,r=new THREE.WebGLRenderer({antialias:false,alpha:true,preserveDrawingBuffer:true});r.setPixelRatio(3);r.setSize(S,S);r.outputColorSpace=THREE.LinearSRGBColorSpace;
+const sc=new THREE.Scene(),c=new THREE.PerspectiveCamera(20,1,.1,100),m=await chargerMannequin('/assets/');sc.add(m.groupe);
+const mat=m.groupe.children[0].material;mat.uniforms.style={value:0};
+mat.fragmentShader=`precision highp float; varying vec3 vN,vP,vR; varying vec4 vD; uniform float avant,style;
+float bx(vec3 r,vec3 d,float a,float b){return smoothstep(a,b,dot(r,normalize(d)));}
+void main(){ float av=smoothstep(avant-5.4,avant-3.6,vP.z); if(av<.01) discard; if(!gl_FrontFacing){ if(av<.98) discard; gl_FragColor=vec4(0.,0.,0.,1.);return;}
+ float ph=vD.y,mu=vD.z,creux=vD.w; vec3 N=normalize(vN),V=normalize(cameraPosition-vP);
+ float fib=.5+.5*sin(ph*4.2+sin(vR.x*3.+vR.y*2.)*1.2); float h=fib*mu*.011;
+ vec3 dx=dFdx(vP),dy=dFdy(vP),r1=cross(dy,N),r2=cross(N,dx);float dt=dot(dx,r1);
+ vec3 B=normalize(abs(dt)*N-sign(dt)*(dFdx(h)*r1+dFdy(h)*r2));
+ vec3 R=reflect(-V,B); float nv=max(dot(B,V),0.); float ao=mix(.16,1.,smoothstep(0.,.95,creux));
+ float key=bx(R,vec3(-.55,.95,.45),.45,.95), k2=bx(R,vec3(.9,.45,.1),.60,.97), k3=bx(R,vec3(-1.,.0,-.1),.55,.95), top=bx(R,vec3(.1,1.,-.2),.35,.98);
+ float fr=bx(R,vec3(-.25,-.25,1.),.72,.99); float dif=max(dot(B,normalize(vec3(-.45,.85,.55))),0.), f2=max(dot(B,normalize(vec3(.8,.2,.4))),0.);
+ float rim=pow(1.-nv,3.);
+ vec3 or1=vec3(1.,.66,.20),or2=vec3(.62,.27,.04),bl=vec3(1.,.93,.74),col;
+ if(style<.5){ col=or2*(.05+.55*dif*dif+.12*f2+.30*pow(max(dot(B,normalize(vec3(-.15,.1,1.))),0.),3.))+or1*(key*.85+top*.35+k2*.5+k3*.4+fr*.30)+bl*pow(key,4.)*.55+bl*pow(k2,4.)*.25+or1*rim*.55; }
+ else { col=vec3(.012,.012,.016)+vec3(.05,.05,.06)*dif+vec3(.55,.57,.62)*(key*.35+top*.10)+or1*(k2*.9+k3*.9)+bl*pow(k2,3.)*.4+or1*rim*1.3; }
+ col*=ao*mix(.35,1.,smoothstep(-.2,2.2,vP.y)); col*=smoothstep(avant-6.,avant-1.0,vP.z);
+ col=col*(1.+col*.12)/(1.+col*.55); gl_FragColor=vec4(pow(clamp(col*1.25,0.,1.),vec3(1./1.55)),1.);
+ float a=av; gl_FragColor*=a; }`;
+mat.needsUpdate=true;
+window.go=(p,o)=>{mat.uniforms.style.value=o.st;c.fov=o.fov;c.position.set(...o.cam);c.lookAt(...o.vis);c.updateProjectionMatrix();m.poser(p);r.render(sc,c);return r.domElement.toDataURL('image/png').split(',')[1]};window.ok=1;
+</script>

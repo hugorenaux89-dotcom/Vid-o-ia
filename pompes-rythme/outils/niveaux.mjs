@@ -1,0 +1,9 @@
+// Crée un réglage de vidéo par niveau, avec les mouvements et la vitesse de l'appli.
+import fs from 'fs'; import path from 'path'; import { NIVEAUX, CODES } from '../../increvable/site/src/niveaux.js';
+const R = path.join(import.meta.dirname, '..'), C = JSON.parse(fs.readFileSync(path.join(R, 'config.json'))), L = path.join(R, '../increvable/logos-niveaux'); fs.mkdirSync(path.join(R, 'niveaux'), { recursive: true });
+Object.assign(C.textes, { haut: 'Tiens en haut', gele: 'Bras tendus', tenir: 'Tiens en bas', nebouge: 'Ne remonte pas', large: 'Large', serree: 'Serrée', claquee: 'Claque !', lente: 'Lente' });
+const FOND = [['#6F7C86', '#262D33', '#07090A'], ['#B8622A', '#4A2310', '#0C0604'], ['#2F9A50', '#14451F', '#050D07'], ['#2F7FC8', '#12385F', '#05090F'], ['#1E9A98', '#0E4548', '#040C0D'], ['#7A4BD0', '#2F1A5C', '#08050F'], ['#92202C', '#43101A', '#0C0406'], ['#8C8F96', '#2A2B31', '#060607'], ['#B24A18', '#4E1B0A', '#0D0503'], ['#C08A22', '#54380C', '#0C0803']];
+const TITRE = ['Suis le rythme', 'Garde le dos droit', 'Gauche, droite', 'Tiens le tempo', 'Ça se complique', 'Prêt à claquer ?', 'Ne lâche rien', 'Comme une machine', 'Ça va brûler', 'Le dernier niveau'];
+const dispo = fs.readdirSync(L);
+NIVEAUX.forEach((N, i) => { const f = dispo.find(x => x.startsWith(String(i + 1).padStart(2, '0')) && !x.includes('transparent')), nom = f.replace('.png', ''); fs.copyFileSync(path.join(R, `../increvable/site/public/logos/${i + 1}.webp`), path.join(R, `niveaux/${nom}.webp`));
+  fs.writeFileSync(path.join(R, `niveaux/${nom}.json`), JSON.stringify({ ...C, niveau: `${i + 1}. ${N.nom}`, titre: TITRE[i], couleur: FOND[i], logo: `niveaux/${nom}.webp`, nombre: N.pompes, ordre: [...N.ordre].map(c => CODES[c]), ecartDebut: N.tempo, ecartFin: N.tempoFin, phraseFin: i < 9 ? `Prochain niveau : ${NIVEAUX[i + 1].nom}` : 'Tu es INCREVABLE' }, null, 2)); });

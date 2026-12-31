@@ -1,0 +1,44 @@
+{
+  "marque": "",
+  "phraseFin": "Prochain niveau : Régulier",
+  "couleur": [
+    "#B8622A",
+    "#4A2310",
+    "#0C0604"
+  ],
+  "nombre": 10,
+  "titre": "Garde le dos droit",
+  "round": 1,
+  "ordre": [
+    "bas",
+    "bas",
+    "bas",
+    "tenir",
+    "bas",
+    "haut"
+  ],
+  "premierImpact": 5,
+  "ecartDebut": 2.8,
+  "ecartFin": 2.1,
+  "textes": {
+    "round": "Round",
+    "sur": "sur",
+    "bas": "Bas",
+    "gauche": "Gauche",
+    "droite": "Droite",
+    "accelere": "Ça accélère",
+    "encore": "Encore",
+    "derniere": "Dernière",
+    "question": "T’as tenu jusqu’où ?",
+    "large": "Large",
+    "serree": "Serrée",
+    "claquee": "Claque !",
+    "tenir": "Tiens en bas",
+    "lente": "Lente",
+    "nebouge": "Ne remonte pas",
+    "haut": "Tiens en haut",
+    "gele": "Bras tendus"
+  },
+  "niveau": "2. Motivé",
+  "logo": "niveaux/02-motive.webp"
+}

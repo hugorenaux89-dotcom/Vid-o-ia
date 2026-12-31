@@ -1,0 +1,3 @@
+{ "name": "pompes-rythme", "private": true, "type": "module",
+  "scripts": { "video": "node outils/rendu.mjs", "apercu": "node outils/rendu.mjs --apercu" },
+  "dependencies": { "three": "0.180.0", "@fontsource/inter": "^5.0.0" } }

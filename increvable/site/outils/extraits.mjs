@@ -1,0 +1,6 @@
+// node outils/extraits.mjs <dossier> : la vraie bande son de trois séances, à écouter
+import { serveur, lancer } from './outil.mjs'; import { writeFileSync } from 'fs'; import { execFileSync } from 'child_process';
+const s = await serveur(), b = await lancer(), p = await b.newPage(), D = process.argv[2]; await p.goto(s.url + '?essai'); await p.waitForFunction('window.__essai');
+for (const [d, n, e] of [['pompes', 5, 3], ['squats', 5, 2], ['tractions', 4, 2]]) { const x = await p.evaluate(async ([d, n, e]) => { const X = __essai; X.Son.reveiller(); const a = await X.Son.bande(X.sequence(d, n, e), { style: 3 }), N = Math.min(a.length, 32 * 44100), o = new Int16Array(N * 2); for (let c = 0; c < 2; c++) { const y = a.getChannelData(c); for (let i = 0; i < N; i++) o[i * 2 + c] = Math.max(-1, Math.min(1, y[i])) * 32767; } let t = ''; const u = new Uint8Array(o.buffer); for (let i = 0; i < u.length; i += 32768) t += String.fromCharCode(...u.subarray(i, i + 32768)); return btoa(t); }, [d, n, e]);
+  writeFileSync(D + '/b.pcm', Buffer.from(x, 'base64')); execFileSync('ffmpeg', ['-y', '-v', 'error', '-f', 's16le', '-ar', '44100', '-ac', '2', '-i', D + '/b.pcm', '-c:a', 'aac', '-b:a', '160k', `${D}/extrait-${d}.m4a`]); console.log(d); }
+await b.close(); process.exit(0);

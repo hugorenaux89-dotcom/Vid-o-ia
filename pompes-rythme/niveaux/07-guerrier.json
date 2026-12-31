@@ -1,0 +1,52 @@
+{
+  "marque": "",
+  "phraseFin": "Prochain niveau : Machine",
+  "couleur": [
+    "#92202C",
+    "#43101A",
+    "#0C0406"
+  ],
+  "nombre": 20,
+  "titre": "Ne lâche rien",
+  "round": 1,
+  "ordre": [
+    "bas",
+    "gauche",
+    "droite",
+    "claquee",
+    "tenir",
+    "serree",
+    "gauche",
+    "droite",
+    "large",
+    "claquee",
+    "lente",
+    "gauche",
+    "droite",
+    "bas"
+  ],
+  "premierImpact": 5,
+  "ecartDebut": 1.9,
+  "ecartFin": 1.2,
+  "textes": {
+    "round": "Round",
+    "sur": "sur",
+    "bas": "Bas",
+    "gauche": "Gauche",
+    "droite": "Droite",
+    "accelere": "Ça accélère",
+    "encore": "Encore",
+    "derniere": "Dernière",
+    "question": "T’as tenu jusqu’où ?",
+    "large": "Large",
+    "serree": "Serrée",
+    "claquee": "Claque !",
+    "tenir": "Tiens en bas",
+    "lente": "Lente",
+    "nebouge": "Ne remonte pas",
+    "haut": "Tiens en haut",
+    "gele": "Bras tendus"
+  },
+  "niveau": "7. Guerrier",
+  "logo": "niveaux/07-guerrier.webp"
+}

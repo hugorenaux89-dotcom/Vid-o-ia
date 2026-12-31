@@ -1,0 +1,209 @@
+"""Construit assets/corps.bin : corps CC0 officiel de MakeHuman + muscles sculptés.
+   MH=/chemin/makehuman python3 build_body.py ../assets"""
+from base import *
+import json, sys, os
+from scipy.sparse import coo_matrix, vstack, diags
+NIV=int(os.environ.get('NIVEAU','3'))   # finesse du buste : 3 pour la vidéo, 2 pour le site
+OUT=sys.argv[1] if len(sys.argv)>1 else '.'
+v,f,J,B,poids=load()
+n0=13380; v=v[:n0]; f=f.astype(np.int64)
+# ---------- os utiles ----------
+keep=['root','spine05','spine04','spine03','spine02','spine01','neck01','neck02','neck03','head']
+for s in 'LR': 
+    keep+=[f'{b}.{s}' for b in ['clavicle','shoulder01','upperarm01','upperarm02','lowerarm01','lowerarm02','wrist','upperleg01','upperleg02','lowerleg01','lowerleg02','foot','pelvis',
+      'metacarpal1','metacarpal2','metacarpal3','metacarpal4']+[f'finger{i}-{j}' for i in range(1,6) for j in (1,2,3)]]
+idx={b:i for i,b in enumerate(keep)}
+def red(b):
+    while b not in idx: b=B[b]['parent']
+    return idx[b]
+W=np.zeros((n0,len(keep)))
+for b,L in poids.items():
+    for i,w in L:
+        if i<n0: W[i,red(b)]+=w
+W/=W.sum(1,keepdims=True)
+# coude : poids adoucis pour un pli propre à 90 degrés
+_e=np.concatenate([f[(f<n0).all(1)][:,[a,b]] for a,b in((0,1),(1,2),(2,3),(3,0))]);_e=np.concatenate([_e,_e[:,::-1]])
+_A=coo_matrix((np.ones(len(_e)),(_e[:,0],_e[:,1])),(n0,n0)).tocsr();_s=np.asarray(_A.sum(1)).ravel();_s[_s==0]=1;_A=diags(1/_s)@_A
+_k=np.max([np.exp(-(np.linalg.norm(v-J[f'lowerarm01.{s}____head'],axis=1)/.62)**4) for s in 'LR'],0)[:,None]
+for _ in range(5): W=W*(1-.6*_k)+.6*_k*(_A@W)
+# aisselle et haut des pectoraux : la peau ne doit pas se replier quand le bras avance
+_c=np.stack([np.abs(v[:n0,0]),v[:n0,1],v[:n0,2]],1)
+_k=np.exp(-(np.linalg.norm((_c-[1.55,5.85,.7])/[1.15,.95,.9],axis=1))**4)[:,None]
+for _ in range(14): W=W*(1-.6*_k)+.6*_k*(_A@W)
+W/=W.sum(1,keepdims=True)
+# ---------- volume musculaire : gonfle bras et avant-bras autour de l'os ----------
+for S_ in 'LR':
+    for os_,A,Bb,k in [(('shoulder01','upperarm01','upperarm02'),'upperarm01','lowerarm01',.12),(('lowerarm01','lowerarm02'),'lowerarm01','wrist',.20)]:
+        a0=J[f'{A}.{S_}____head'];b0=J[f'{Bb}.{S_}____head'];ab=b0-a0
+        t=np.clip(((v-a0)@ab)/(ab@ab),0,1); q=v-(a0+t[:,None]*ab)
+        forme=np.sin(np.pi*np.clip(.16+t*.80,0,1))**.7 if A=='upperarm01' else np.interp(t,[0,.12,.35,.65,.85,1],[.4,.7,1.1,1.9,2.2,1.6])
+        v=v+q*(k*float(os.environ.get('MUSCLE','1'))*forme*sum(W[:,idx[f'{o}.{S_}']] for o in os_))[:,None]
+# trapèzes
+hx=np.abs(v[:,0]); v[:,1]+=.20*np.exp(-((hx-1.15)/.50)**2)*np.clip((v[:,1]-6.3)/.5,0,1)*np.clip((7.9-v[:,1])/.5,0,1)*np.clip((.7-v[:,2])/.7,0,1)
+# ---------- régions ----------
+arm=sum(W[:,idx[f'{b}.{s}']] for s in 'LR' for b in ['shoulder01','upperarm01','upperarm02','lowerarm01','lowerarm02'])
+armo=sum(W[:,idx[f'{b}.{s}']] for s in 'LR' for b in ['upperarm01','upperarm02','lowerarm01','lowerarm02'])
+hand=sum(W[:,i] for b,i in idx.items() if b[:5] in('wrist','metac','finge'))
+c=v[f].mean(1); fh=hand[f].mean(1)>.45
+headf=(c[:,1]>7.33+.5*np.clip(.95-c[:,2],0,.8))&(abs(c[:,0])<1.2)
+legf=(c[:,1]<1.6)&~fh&(abs(c[:,0])<3)
+fine=~headf&~legf&~fh
+print('faces fines',fine.sum(),'mains',fh.sum(),'jambes',legf.sum())
+# ---------- subdivision Catmull-Clark ----------
+def cc(f,n):
+    m=len(f); E=np.sort(np.stack([f,np.roll(f,-1,1)],2).reshape(-1,2),1)
+    e,inv,cnt=np.unique(E,axis=0,return_inverse=True,return_counts=True); inv=inv.reshape(-1); ne=len(e); fi=np.repeat(np.arange(m),4)
+    Fp=coo_matrix((np.full(4*m,.25),(fi,f.ravel())),(m,n)).tocsr()
+    mid=coo_matrix((np.full(2*ne,.5),(np.repeat(np.arange(ne),2),e.ravel())),(ne,n)).tocsr()
+    ef=coo_matrix((1/cnt[inv],(inv,fi)),(ne,m)).tocsr()
+    bd=cnt!=2
+    Ep=diags((~bd)*.5+bd*1.)@mid+diags((~bd)*.5)@(ef@Fp)
+    val=np.bincount(f.ravel(),minlength=n).astype(float); val[val==0]=1
+    vf=coo_matrix((1/val[f.ravel()],(f.ravel(),fi)),(n,m)).tocsr()
+    ev=np.bincount(e.ravel(),minlength=n).astype(float); ev[ev==0]=1
+    ve=coo_matrix((1/ev[e.ravel()],(e.ravel(),np.repeat(np.arange(ne),2))),(n,ne)).tocsr()
+    bv=np.zeros(n,bool); bv[e[bd].ravel()]=True
+    I=diags(np.ones(n))
+    V=diags((~bv)/val)@(vf@Fp)+diags((~bv)*2/val)@(ve@mid)+diags((~bv)*(val-3)/val+bv*1.)@I
+    S=vstack([V,Fp,Ep]).tocsr()
+    a=n+m+inv.reshape(m,4); q=n+np.arange(m)
+    nf=np.stack([np.stack([f[:,k],a[:,k],q,a[:,k-1]],1) for k in range(4)],1).reshape(-1,4)
+    return S,nf
+V=[v];FF=[f];WW=[W];lab=[np.arange(len(f))]
+for l in range(3):
+    S,nf=cc(FF[-1],len(V[-1])); V.append(S@V[-1]);WW.append(S@WW[-1]);FF.append(nf);lab.append(np.repeat(lab[-1],4))
+def part(l,mask):
+    F=FF[l][mask[lab[l]]]; u,i=np.unique(F,return_inverse=True); return V[l][u],WW[l][u],i.reshape(-1,4)
+def normals(p,F):
+    q=p[F]; n=np.cross(q[:,2]-q[:,0],q[:,3]-q[:,1]); o=np.zeros_like(p)
+    for k in range(4): np.add.at(o,F[:,k],n)
+    return o/(np.linalg.norm(o,axis=1,keepdims=True)+1e-12)
+# ---------- muscles ----------
+def sdpoly(P,poly):
+    poly=np.array(poly,float); d=np.full(len(P),1e9); ins=np.zeros(len(P),bool)
+    for a,b in zip(poly,np.roll(poly,-1,0)):
+        ab=b-a; t=np.clip(((P-a)@ab)/(ab@ab),0,1); d=np.minimum(d,np.linalg.norm(P-a-t[:,None]*ab,axis=1))
+        c=((a[1]>P[:,1])!=(b[1]>P[:,1])); 
+        with np.errstate(divide='ignore',invalid='ignore'): ins^=c&(P[:,0]<(b[0]-a[0])*(P[:,1]-a[1])/(b[1]-a[1])+a[0])
+    return np.where(ins,d,-d)
+def muscles(p,W):
+    """-> hauteur, rouge, phase des fibres, marge au bord"""
+    N=len(p); ax=abs(p[:,0]); x=ax; y=p[:,1]; z=p[:,2]
+    aw=sum(W[:,idx[f'{b}.{s}']] for s in 'LR' for b in ['upperarm01','upperarm02'])
+    fw=sum(W[:,idx[f'{b}.{s}']] for s in 'LR' for b in ['lowerarm01','lowerarm02','wrist'])
+    best=np.full(N,-1.);ph=np.zeros(N);rd=np.zeros(N);bg=np.zeros(N)
+    def add(sd,phase,red,bulge,ok):
+        k=ok&(sd>best); best[k]=sd[k]; ph[k]=phase[k]; rd[k]=red if np.isscalar(red) else red[k]; bg[k]=bulge
+    P=np.stack([ax,y],1); front=(z>.35)&(fw<.3)
+    # pectoraux : deux faisceaux convergeant vers l'humérus
+    I=np.array([2.95,5.72]); an=np.arctan2(y-I[1],I[0]-ax); r=np.hypot(ax-I[0],y-I[1])
+    tilt=an*16
+    add(sdpoly(P,[(.05,6.36),(.05,5.72),(1.2,5.70),(2.45,5.60),(2.02,6.02),(1.50,6.50),(.9,6.56),(.35,6.52)]),tilt,1,.085,front)
+    add(sdpoly(P,[(.05,5.70),(.05,4.95),(.28,4.68),(.8,4.56),(1.35,4.62),(1.9,5.0),(2.3,5.30),(2.55,5.48),(2.45,5.58),(1.2,5.68)]),tilt,1,.1,front)
+    # abdominaux
+    for a,b in [(4.5,3.98),(3.94,3.38),(3.34,2.74),(2.7,1.5)]:
+        add(sdpoly(P,[(.05,a),(.05,b),(.60,b),(.66,(a+b)/2),(.64,a)]),x*14,0,.07,front&(y<4.6))
+    # cou
+    add(sdpoly(P,[(.05,6.5),(.22,6.46),(.62,7.4),(.7,7.9),(.4,7.9)]),(x-.45*y)*16,.0,.07,(z>.1)&(fw<.3))
+    add(sdpoly(P,[(.34,6.62),(1.3,6.6),(.8,7.0),(.72,7.5)]),(x+y)*10,.0,.05,(z>.1)&(fw<.3))
+    # flancs : dentelés + obliques + grand dorsal
+    th=np.degrees(np.arctan2(z-.1,ax)); Q=np.stack([th/60,y],1); side=(aw<.45)&(fw<.2)
+    for i in range(5):
+        y0=5.0-i*.42
+        add(sdpoly(Q,[(.25,y0+.10),(.62,y0-.22),(.92,y0-.42),(.85,y0-.60),(.25,y0-.26)]),y*22+th*.12,0,.07,side&(z>0))
+    for i in range(4):
+        y0=3.0-i*.42
+        add(sdpoly(Q,[(-.1,y0+.3),(.85,y0-.08),(.85,y0-.44),(-.1,y0-.08)]),y*18+th*.1,0,.05,side)
+    add(sdpoly(Q,[(.22,5.7),(.2,3.3),(-.3,2.4),(-1.4,2.4),(-1.4,5.6)]),th*.4+y*5,0,.07,side)
+    # trapèze (dessus des épaules et dos)
+    add(sdpoly(P,[(.02,7.7),(.5,7.6),(.72,7.05),(1.3,6.7),(2.0,6.62),(1.9,6.3),(.02,5.0)]),np.arctan2(y-5.9,2.6-ax)*18,.0,.06,(z<.35)&(aw<.5))
+    # bras
+    S=J['upperarm01.L____head'];E_=J['lowerarm01.L____head'];H=J['wrist.L____head']; pm=np.stack([ax,y,z],1)
+    def cyl(A,Bb,ref):
+        a=Bb-A;L=np.linalg.norm(a);a=a/L; e1=ref-a*(ref@a);e1/=np.linalg.norm(e1);e2=np.cross(e1,a)
+        if e2@np.array([1,1,0])<0: e2=-e2
+        q=pm-A; return (q@a)/L, np.degrees(np.arctan2(q@e2,q@e1))
+    t,th=cyl(S,E_,np.array([0,0,1.])); ok=(aw+W[:,idx['shoulder01.L']]+W[:,idx['shoulder01.R']]>.25)&(fw<.75)
+    lig=np.where((z>-.1)&(y>5.2)&(fw<.2),((ax-1.50)*.92+(y-6.50)*1.05)/1.396-.02,9.)
+    def arm(poly,phase,red,bulge,t,th,ok,sy=100.,sx=2.6):
+        pp=np.array(poly,float); pp=pp*[sx,1/sy]
+        for o in(-360,0,360): add(np.minimum(sdpoly(np.stack([t*sx,(th+o)/sy],1),pp),lig),phase(t,th+o),red,bulge,ok)
+    fan=lambda t0,h0: (lambda t,h: np.arctan2((h-h0)/100,(t0-t)*2.6)*15)
+    lon=lambda k:(lambda t,h:h*k)
+    arm([(-.32,-75),(.12,-52),(.36,20),(.50,66),(.30,48),(-.05,30),(-.32,22)],fan(.62,75),0,.055,t,th,ok)
+    arm([(-.32,24),(-.05,32),(.30,50),(.53,75),(.32,104),(-.05,122),(-.32,125)],fan(.66,78),0,.055,t,th,ok)
+    arm([(-.32,127),(-.05,124),(.32,106),(.48,88),(.36,135),(.1,205),(-.3,215)],fan(.62,85),0,.05,t,th,ok)
+    arm([(.12,-52),(.36,18),(.60,42),(.80,38),(.99,5),(.99,-15),(.8,-48),(.5,-62)],lon(.11),0,.10,t,th,ok)
+    arm([(.50,68),(.62,44),(.82,40),(.98,20),(.97,60),(.8,86),(.6,92)],lon(.12),0,.06,t,th,ok)
+    arm([(.34,108),(.52,90),(.72,92),(.86,120),(.90,150),(.80,166),(.45,172),(.32,160)],lon(.10),1,.12,t,th,ok)
+    arm([(.14,206),(.34,163),(.48,174),(.80,170),(.86,200),(.7,238),(.45,262),(.16,258)],lon(.10),1,.10,t,th,ok)
+    arm([(.48,264),(.70,240),(.88,202),(.97,220),(.96,270),(.78,290),(.55,296)],lon(.11),.85,.06,t,th,ok)
+    t2,th2=cyl(E_,H,np.array([1,1,0.])); ok2=(fw>.25)
+    for i,(w0,w1,e) in enumerate([(-28,28,.8),(30,76,.72),(78,124,.75),(126,172,.68),(174,222,.72),(224,272,.75),(274,330,.7)]):
+        m=(w0+w1)/2
+        arm([(-.12,m-12),(.06,w0),(.42,w0+4),(e,m-9),(1.02,m-6),(1.02,m+6),(e,m+9),(.42,w1-4),(.06,w1),(-.12,m+12)],lon(.10),0,.055,t2,th2,ok2)
+    pec=front&(lig<.04)&(ax<2.6)&(y>4.5)&(y<6.62); ph[pec]=tilt[pec]
+    g=np.clip(best,0,None); h=.85*(.45+.55*float(os.environ.get('MUSCLE','1')))*bg*(1-np.exp(-g/.09)); h[best<=0]=0
+    sm=np.clip(best/.07,0,1); sm=sm*sm*(3-2*sm)
+    return h,rd*sm,ph,sm
+out=[];
+def emit(name,p,W,F,det):
+    n=normals(p,F)
+    if det:
+        # lisse téton / nombril avant de sculpter
+        m=((abs(abs(p[:,0])-1.02)<.35)&(abs(p[:,1]-4.88)<.35)|(abs(p[:,0])<.3)&(abs(p[:,1]-2.72)<.35))&(p[:,2]>.4)
+        e=np.concatenate([F[:,[0,1]],F[:,[1,2]],F[:,[2,3]],F[:,[3,0]]]);e=np.concatenate([e,e[:,::-1]])
+        A=coo_matrix((np.ones(len(e)),(e[:,0],e[:,1])),(len(p),)*2).tocsr(); D=diags(1/np.asarray(A.sum(1)).ravel()); A=D@A
+        k=m.astype(float)
+        for _ in range(12): k=np.maximum(k*.98,0)*.5+.5*(A@k)
+        for _ in range(140): p=p+k[:,None]*(A@p-p)
+        n=normals(p,F)
+        h,r,ph,sm=muscles(p,W)
+        for _ in range(7 if NIV>2 else 2): h=.4*h+.6*(A@h)
+        for _ in range(22 if NIV>2 else 6): r=.4*r+.6*(A@r)
+        fade=np.clip((7.75-p[:,1])/.4,0,1)
+        edge=np.clip((sum(W[:,idx[f'wrist.{s}']] for s in 'LR')),0,1); fade*=1-np.clip(edge*1.6,0,1)
+        fade*=np.clip((p[:,1]-1.6)/.6,0,1)*(abs(p[:,0])<3)+(abs(p[:,0])>=3)
+        p=p+n*((h-.045)*fade)[:,None]; n=normals(p,F); sm=sm*fade; cav=1-fade*(1-np.clip(h/.055,0,1))*np.where((sm<.02)&(np.abs(p[:,1]-6.8)<.45),.55,1)
+    else: r=ph=np.zeros(len(p)); sm=np.zeros(len(p)); cav=np.ones(len(p))
+    if det:
+        # referme le haut du cou à l'intérieur de la tête
+        e=np.concatenate([F[:,[k,(k+1)%4]] for k in range(4)]); cle=set(map(tuple,e.tolist()))
+        b=np.array([q for q in e.tolist() if (q[1],q[0]) not in cle and p[q[0],1]>7 and abs(p[q[0],0])<1.1])
+        u=np.unique(b); pos={int(a):i for i,a in enumerate(u)}; ctr=np.array([0,8.35,.55]); prec=u; N0=len(p); NF=len(F)
+        for t in (.12,.28,.5,.8):
+            q=p[u]*(1-t)+ctr*t; q[:,[0,2]]+=(p[u][:,[0,2]]-ctr[[0,2]])*.35*t*(1-t); base=len(p)
+            i=np.array([pos[int(a)] for a in b[:,0]]); j=np.array([pos[int(a)] for a in b[:,1]]); cur=np.arange(len(u))+base
+            F=np.concatenate([F,np.stack([prec[j],prec[i],cur[i],cur[j]],1)]); p=np.concatenate([p,q]); prec=cur
+            W=np.concatenate([W,W[u]*(1-t)+t*np.eye(len(keep))[idx['head']]])
+        z0=np.zeros(len(p)-N0); r=np.concatenate([r,z0]);ph=np.concatenate([ph,z0]);sm=np.concatenate([sm,z0]);cav=np.concatenate([cav,z0+1]); cav[u]=1; n=normals(p[:N0],F[:NF]); nb=n[u]+[0,0,.25]; nb/=np.linalg.norm(nb,axis=1,keepdims=True); n[u]=nb; n=np.concatenate([n]+[nb]*4)
+        print('bord du cou',len(u))
+    o=np.argsort(-W,1)[:,:4]; w=np.take_along_axis(W,o,1); w=w-np.sort(W,1)[:,-5][:,None]*.999; w/=w.sum(1,keepdims=True)
+    tri=np.concatenate([F[:,[0,1,2]],F[:,[0,2,3]]])
+    out.append(dict(name=name,p=p,n=n,a=np.stack([r,ph,sm,cav],1),si=o,sw=w,tri=tri)); print(name,len(p),len(tri))
+emit('buste',*part(NIV,fine),True); emit('mains',*part(1,fh),False); emit('jambes',*part(1 if NIV>2 else 0,legf),False)
+# ---------- tête lisse ovoïde ----------
+nu,nv=96,72; u,w=np.meshgrid(np.linspace(0,2*np.pi,nu,endpoint=False),np.linspace(0,np.pi,nv)); 
+Y=np.cos(w); R=np.sin(w); k=1+.16*Y-.05*Y**2      # crâne plus large, menton plus fin
+p=np.stack([.70*R*k*np.sin(u),1.27*Y,.90*R*k*np.cos(u)],-1).reshape(-1,3)
+p[:,2]+=.12*np.clip(-p[:,1],0,None)
+p+=np.array([0,8.25,.66])
+I=lambda a,b:a*nu+b%nu
+F=np.array([[I(a,b),I(a+1,b),I(a+1,b+1),I(a,b+1)] for a in range(nv-1) for b in range(nu)])
+WH=np.zeros((len(p),len(keep)));WH[:,idx['head']]=1
+n0_=normals(p,F)
+if (n0_*(p-[0,8.25,.66])).sum()<0: F=F[:,::-1]
+emit('tete',p,WH,F,False)
+meta=dict(parts=[])
+def par(b):
+    q=B[b]['parent']
+    while q and q not in idx: q=B[q]['parent']
+    return idx[q] if q else -1
+meta['os']=[dict(nom=b,parent=par(b),tete=J[b+'____head'].round(5).tolist(),queue=J[b+'____tail'].round(5).tolist()) for b in keep]
+buf=b''
+for o in out:
+    d=dict(name=o['name'],nv=len(o['p']),nt=len(o['tri']))
+    for key,ty in(('p','f4'),('n','f4'),('a','f4'),('si','u1'),('sw','f4'),('tri','u4')):
+        buf+=b'\0'*(-len(buf)%4); d[key]=len(buf); buf+=o[key].astype('<'+ty).tobytes()
+    meta['parts'].append(d)
+open(OUT+'/corps.bin','wb').write(buf); json.dump(meta,open(OUT+'/corps.json','w')); print(len(buf)/1e6,'Mo',len(keep),'os')

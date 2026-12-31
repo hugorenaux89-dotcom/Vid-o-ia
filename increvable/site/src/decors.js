@@ -1,0 +1,5 @@
+// Le décor des pages « Ma santé » : le paysage (posé par themes.js) et un nombre géant derrière le relief.
+import { calme } from './seance.js'; import { $ } from './ui.js';
+// haut de page : décor, nombre géant, phrase. `n` est court (6 signes au plus)
+export const ciel = (coul, n, titre, sous = '', { unite = '', haut = '' } = {}) => `<header class="ciel ciel-${coul}"><div class="braises-v" aria-hidden="true"></div>${haut}<p class="geant ${String(n).length > 4 ? 'fin-g' : ''}"><b>${n}</b>${unite ? `<span>${unite}</span>` : ''}</p><h1>${titre}</h1>${sous ? `<p class="sous-c">${sous}</p>` : ''}</header>`;
+export function animerCiel() { const z = $('.braises-v'); if (!z || calme()) return; for (let i = 0; i < 14; i++) { const e = document.createElement('i'), t = 3 + Math.random() * 4; e.style.cssText = `left:${50 + (Math.random() - .5) * 22}%;--dx:${((Math.random() - .5) * 130).toFixed(0)}px;animation-duration:${t.toFixed(2)}s;animation-delay:-${(Math.random() * t).toFixed(2)}s;scale:${(.5 + Math.random()).toFixed(2)}`; z.append(e); } }

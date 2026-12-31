@@ -1,0 +1,3 @@
+{ "name": "increvable", "private": true, "type": "module",
+  "scripts": { "build": "node outils/construire.mjs", "essai": "node outils/essai.mjs", "logique": "node outils/logique.mjs" },
+  "dependencies": { "three": "0.180.0" }, "devDependencies": { "esbuild": "^0.25.0" } }

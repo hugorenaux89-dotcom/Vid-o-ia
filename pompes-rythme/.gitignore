@@ -1,0 +1,4 @@
+node_modules/
+tmp/
+# vidéos des niveaux : lourdes, à refaire avec outils/rendu.mjs
+sortie/[01][0-9]-*

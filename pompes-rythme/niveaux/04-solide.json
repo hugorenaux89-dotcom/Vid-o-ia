@@ -1,0 +1,48 @@
+{
+  "marque": "",
+  "phraseFin": "Prochain niveau : Costaud",
+  "couleur": [
+    "#2F7FC8",
+    "#12385F",
+    "#05090F"
+  ],
+  "nombre": 14,
+  "titre": "Tiens le tempo",
+  "round": 1,
+  "ordre": [
+    "bas",
+    "gauche",
+    "droite",
+    "large",
+    "tenir",
+    "gauche",
+    "droite",
+    "bas",
+    "large",
+    "haut"
+  ],
+  "premierImpact": 5,
+  "ecartDebut": 2.4,
+  "ecartFin": 1.7,
+  "textes": {
+    "round": "Round",
+    "sur": "sur",
+    "bas": "Bas",
+    "gauche": "Gauche",
+    "droite": "Droite",
+    "accelere": "Ça accélère",
+    "encore": "Encore",
+    "derniere": "Dernière",
+    "question": "T’as tenu jusqu’où ?",
+    "large": "Large",
+    "serree": "Serrée",
+    "claquee": "Claque !",
+    "tenir": "Tiens en bas",
+    "lente": "Lente",
+    "nebouge": "Ne remonte pas",
+    "haut": "Tiens en haut",
+    "gele": "Bras tendus"
+  },
+  "niveau": "4. Solide",
+  "logo": "niveaux/04-solide.webp"
+}
