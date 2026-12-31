@@ -738,3 +738,6 @@ textarea{font-family:inherit}
 .tens-c em:first-child,.tens-c em:last-child,.tens-c em{top:auto!important;line-height:19px}
 
 @media(max-width:350px){#boite:has(.neuf-g){padding:20px 12px}.neuf-g button{font-size:13px;letter-spacing:-.035em}.montre-f .paire{grid-template-columns:1fr;gap:2px}.montre-f .paire b{text-align:left}}
+
+.manq{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin-top:8px}.manq .btn{width:auto;margin:0;padding:0 20px;min-height:54px;font-size:16px}#ph0 svg{width:24px;height:24px;margin-right:10px}
+#nom,#mq{text-align:left}#ph0{margin-bottom:6px;white-space:nowrap}@media(max-width:350px){#ph0{font-size:16.5px}#ph0 svg{margin-right:8px}}

@@ -13,7 +13,7 @@ Voir `../METTRE-EN-LIGNE.md` (Netlify et Android) et `../MODIFIER-MOI-MEME.md`. 
 - `src/poses.js` : les positions du corps. `src/scene.js` : caméras et piste. `src/decor.js` : barre, sol, effets.
 - `src/seance.js` : l'écran de séance. `src/app.js` et `src/annexes.js` : les autres écrans.
 - `src/donnees90.js` : règles, programmes, phrases, cartes et chances. `src/defi90.js` : le calcul des jours, de la flamme et des paquets.
-- `src/repas.js` : onglet Repas (repère de calories, repas, photo lue par Claude via `sample`, recettes, courses, eau). `src/aliments.js` : ses données. Photos `nutri.webp` et `ciel/v-*.webp` : Unsplash.
+- `src/repas.js` : onglet Repas (repère de calories, repas, photo lue par Claude via `sample` ; sans lecteur, la personne écrit ce qu'il y a dessus et le téléphone calcule ; jamais de calories avant 18 ans, recettes, courses, eau). `src/aliments.js` : ses données. Photos `nutri.webp` et `ciel/v-*.webp` : Unsplash.
 - `src/jour.js`, `src/cartes.js`, `src/fin90.js`, `src/photos.js`, `src/flamme.js` : les écrans du défi.
 - `node outils/logos/images90.mjs` : refabrique les images des cases et des cartes.
 - `src/son.js` : musiques et bruitages, fabriqués par le code. `public/voix.json` : la voix (`outils/voix-coach.py`, mots dans `outils/voix/mots.json`). Les bruits d'arrivée (« hop », « tic ») viennent de `arrivees()` dans `src/sequence.js` ; le son, la vibration et les essais lisent la même liste.
@@ -40,7 +40,7 @@ Voir `../METTRE-EN-LIGNE.md` (Netlify et Android) et `../MODIFIER-MOI-MEME.md`. 
 - `src/programme.js` : écrans du programme de 8 semaines. `src/plan.js` : ses règles. `src/mouvements.js` : ses exercices. Images : `node outils/logos/programme.mjs`.
 
 ## Vérifier
-- `npm run essai` : joue les 50 niveaux et le grand final, puis teste pause, fermeture, hors ligne, rythme et mise en page. Une partie seule : `npm run essai -- salle fiche vitam scan plan5 vues20 pompes tractions squats abdos dips simple prog pas debut cas plus ligne maj rythme arrivee pages depart paquets photo fin repas pages90 defisr nais abo`.
+- `npm run essai` : joue les 50 niveaux et le grand final, puis teste pause, fermeture, hors ligne, rythme et mise en page. Une partie seule : `npm run essai -- calories salle fiche vitam scan plan5 vues20 pompes tractions squats abdos dips simple prog pas debut cas plus ligne maj rythme arrivee pages depart paquets photo fin repas pages90 defisr nais abo`.
 - `npm run logique` : vérifie les 90 jours, la glace, la pause et les chances, sans navigateur.
 - `node outils/film.mjs sortie.mp4 "X.programme(X.P.pretes()[3])"` : filme une séance avec son vrai son.
 

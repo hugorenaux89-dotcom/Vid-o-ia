@@ -31,7 +31,7 @@ const duJour = () => S.photos?.j === jour() ? S.photos.n : 0;
 export const essais = () => Math.max(0, ESSAIS - (S.essais || 0)), resteJour = () => { const n = Math.max(0, PAR_JOUR - duJour()); return `${n} photo${n > 1 ? 's' : ''}`; }, droitPhoto = () => actif() ? duJour() < PAR_JOUR : essais() > 0;
 const compter = () => { S.photos = { j: jour(), n: duJour() + 1 }; if (!actif()) S.essais = (S.essais || 0) + 1; garder(); };
 // qui lit la photo : le serveur du site ; sinon Claude, quand la page est ouverte dans Claude
-let lect; const claude = () => lect ??= window.claude?.use ? window.claude.use('sample').then(async s => s && (await s.limits())?.images ? s : null).catch(() => null) : Promise.resolve(null);
+let lect = null; const claude = () => lect ??= (async () => { try { const s = window.claude?.use ? await window.claude.use('sample') : null; if (!s) return null; const l = await s.limits().catch(() => null); return !l || l.images ? s : null; } catch { return null; } })().then(s => { if (!s) lect = null; return s; });
 export const lecteur = async () => SERVEUR ? { serveur: true } : claude();
 const enTexte = b => new Promise((ok, non) => { const r = new FileReader(); r.onload = () => ok(r.result.split(',')[1]); r.onerror = non; r.readAsDataURL(b); });
 export async function lirePlats(image, { etiquette, demande, signal }) {
