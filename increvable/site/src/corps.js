@@ -19,8 +19,8 @@ export const MATIERES = [
   { ombre: [.03, .024, .026], metal: [.17, .14, .15], eclat: [.8, .62, .52], poli: 1.1, grain: 0, fissure: [1, .13, .01], muscle: [2.0, .42, .04] },
   { ombre: [.50, .21, .03], metal: [.95, .58, .15], eclat: [1, .92, .7], poli: 1.15, grain: 0, muscle: [2.3, 1.75, .75] },
 ];
-// le personnage de l'appli : corps noir, lignes de lumière blanche, muscles rouges au travail. Le même à tous les niveaux.
-export const MANNEQUIN = { ombre: [.03, .03, .034], metal: [.16, .16, .175], eclat: [.7, .72, .8], poli: .5, grain: 0, muscle: [1.9, .10, .07], tissu: [.05, .05, .056], lisere: [.05, .05, .056], trait: 1 };
+// le personnage de l'appli : corps graphite, muscles au travail en citron. Le même à tous les niveaux.
+export const MANNEQUIN = { ombre: [.10, .105, .095], metal: [.44, .46, .42], eclat: [1, 1, .95], poli: .3, grain: .1, muscle: [1.35, 1.8, .22], tissu: [.03, .032, .028], lisere: [.75, .95, .17], trait: 0 };
 const VS = `
 attribute vec4 si; attribute vec4 sw; attribute vec4 det; attribute vec4 grp; attribute vec4 chev;
 uniform mat4 os[NB]; uniform float echelle, phase; uniform float force[${NG}];

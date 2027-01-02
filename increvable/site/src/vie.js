@@ -14,7 +14,7 @@ export function animer(nom) {
 }
 // pluie d'éclats dorés, 2 secondes
 export function eclats(n = 60, z = document.body, haut = .42) {
-  if (calme()) return; const c = document.createElement('canvas'), W = c.width = innerWidth, H = c.height = innerHeight, x = c.getContext('2d'), t0 = performance.now(), C = ['#ff5a1f', '#ffb18c', '#ffc23d', '#ff8a4d', '#15161a']; c.className = 'eclats'; c.setAttribute('aria-hidden', 'true'); z.append(c);
+  if (calme()) return; const c = document.createElement('canvas'), W = c.width = innerWidth, H = c.height = innerHeight, x = c.getContext('2d'), t0 = performance.now(), C = ['#cdf24a', '#14160f', '#e4f8a0', '#ffffff', '#a9c93a']; c.className = 'eclats'; c.setAttribute('aria-hidden', 'true'); z.append(c);
   const P = Array.from({ length: n }, (_, i) => { const a = Math.random() * 6.283, v = (.35 + Math.random()) * Math.min(W, 520) * 1.15; return { x: Math.cos(a) * v, y: Math.sin(a) * v - 190, r: 3 + Math.random() * 6, s: Math.random() * 6, w: 3 + Math.random() * 7, c: C[i % 5], d: 1.1 + Math.random() * .9 }; });
   (function pas() { const t = (performance.now() - t0) / 1000; if (t > 2 || !c.isConnected) return c.remove(); x.clearRect(0, 0, W, H); for (const p of P) { const k = t / p.d; if (k >= 1) continue; const f = (1 - Math.exp(-2.6 * t)) / 2.6; x.save(); x.globalAlpha = 1 - k * k; x.translate(W / 2 + p.x * f, H * haut + p.y * f + 260 * t * t); x.rotate(p.s + p.w * t); x.scale(1, Math.cos(p.w * t * 1.3)); x.fillStyle = p.c; x.fillRect(-p.r, -p.r / 2, p.r * 2, p.r); x.restore(); } requestAnimationFrame(pas); })();
 }

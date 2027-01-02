@@ -7,14 +7,14 @@ import { nutrition, surEau, duJourRepas, bu, litres } from './repas.js';
 import * as Photo from './photos.js';
 import { poserFlamme, embraser } from './flamme.js';
 import { calme } from './seance.js'; import { moment, eclats } from './vie.js';
-import { app, $, $$, esc, I, IR, rangIc, rentrer, pl, dateFr, vib, logo, enQuittant, info, montrer, retour, boite, bruit, caseHtml, enregistrer, imPaquet, rond, entete, pastille } from './ui.js';
+import { app, $, $$, esc, I, IR, rangIc, rentrer, pl, dateFr, vib, logo, enQuittant, info, montrer, retour, boite, bruit, caseHtml, enregistrer, imPaquet, rond, entete } from './ui.js';
 import { duJour, seances } from './app.js';
 import { trophees, reglages } from './annexes.js';
 import { cartes } from './cartes.js';
 import * as Prog from './programme.js';
 import * as Pas from './pas.js';
 import { surNuit, forme } from './forme.js';
-import { surEtire, toutVoir } from './soin.js'; import { pageAccueil, semaineHtml, unJour as jourDit, laFlamme } from './accueil.js'; import { defis } from './pagedefis.js'; import { flammeSvg } from './marque.js'; import { COULEUR } from './themes.js'; import { offre } from './offre.js';
+import { surEtire, toutVoir } from './soin.js'; import { pageAccueil, unJour as jourDit, laFlamme } from './accueil.js'; import { defis } from './pagedefis.js'; import { flammeSvg } from './marque.js'; import { COULEUR } from './themes.js'; import { offre } from './offre.js';
 import { ditCartes, maintenant, REVOIR } from './maintenant.js';
 import { finDefi, bilanDefi, partagerDefi } from './fin90.js';
 const E = () => M.etat, nivFort = () => CLES.reduce((a, d) => M.D(d).niveau > M.D(a).niveau ? d : a, 'pompes'), SEM = [[1, 'lundi'], [2, 'mardi'], [3, 'mercredi'], [4, 'jeudi'], [5, 'vendredi'], [6, 'samedi'], [0, 'dimanche']], maj = s => s[0].toUpperCase() + s.slice(1), attendre = ms => new Promise(r => setTimeout(r, ms));
@@ -36,12 +36,12 @@ export function aujourdhui(forcee) {
   if (R.plein) embraser(); $$('[data-g]').forEach(b => b.onclick = () => { E().actif = b.dataset.g; hierVu = false; M.garder(); aujourdhui(); }); if (st !== 'pause') lister(g, j, auj, peutHier); if (R.plein || R.paquets || R.etapes.length) feter(R.plein === g || !R.plein ? R : { ...R });
 }
 // le repère d'eau atteint coche « L'eau d'abord » dans tous les défis du jour ; redescendre la décoche si c'est l'eau notée qui l'avait cochée
-const tout = new Set(); surNuit(m => cocher('sommeil', () => m >= 420, 'Ta règle de sommeil est cochée.'));
+const tout = new Set(); 
 // `ok(défi)` : la règle est-elle remplie ? Ne décoche que ce qui avait été coché tout seul.
 async function cocher(k, ok, texte) { const auj = M.jour(); let R = null, pq = 0; const et = []; for (const x of Q.actifs()) { if (Q.statut(x, auj) !== 'cours' || !Q.reglesDuJour(x, auj).includes(k)) continue; const cle = x.id + auj + k, atteint = ok(x), deja = Q.faite(x, auj, k); if (atteint ? deja : !deja || !tout.has(cle)) continue; const r = Q.toucher(x, auj, k, auj); if (!r) continue; atteint ? tout.add(cle) : tout.delete(cle); pq += r.paquets; et.push(...r.etapes); R = { ...r, plein: r.plein || R?.plein }; }
   if (R?.fait) { bruit('metal', .4); info(texte); } if (R && (R.plein || pq || et.length)) await feter({ ...R, paquets: pq, etapes: et }); }
 // après le chargement de tous les fichiers : ils s'appellent les uns les autres
-queueMicrotask(() => { surEtire(() => cocher('etirer', () => true, 'Ta règle « Étirements » est cochée.')); surEau(atteint => cocher('eau', () => atteint, 'Ta règle « L’eau d’abord » est cochée.')); Pas.surPas(n => cocher('pas', g => n >= g.pas, 'Ta règle de pas est cochée.')); });
+queueMicrotask(() => { surNuit(m => cocher('sommeil', () => m >= 420, 'Ta règle de sommeil est cochée.')); surEtire(() => cocher('etirer', () => true, 'Ta règle « Étirements » est cochée.')); surEau(atteint => cocher('eau', () => atteint, 'Ta règle « L’eau d’abord » est cochée.')); Pas.surPas(n => cocher('pas', g => n >= g.pas, 'Ta règle de pas est cochée.')); });
 // liste des règles : appui long de 0,6 s pour cocher ou annuler
 function lister(g, j, auj, peutHier) {
   const z = $('#rg'), L = Q.reglesDuJour(g, j), dejaHier = j !== auj, faits = L.filter(k => Q.faite(g, j, k)).length, manque = peutHier ? Q.restantes(g, M.ajout(auj, -1)).length : 0;
@@ -72,7 +72,7 @@ export function attente(g) {
 // ---------- départ d'un long défi : on le choisit dans l'onglet Défis ----------
 let B = null;
 export const depart = () => defis('long');
-const ligneRegle = r => `<span class="mini-r" style="--r:${r.coul || '#ff5a1f'}">${IR[r.ic]}</span>`;
+const ligneRegle = r => `<span class="mini-r" style="--r:${r.coul || '#14160f'}">${IR[r.ic]}</span>`;
 const PLEIN = () => info(`${Q.MAX} longs défis en même temps, c’est le maximum.`);
 // un défi tout prêt, ou « Mon défi à moi » : on choisit ses habitudes d'abord
 export function lancerLong(id) {
@@ -82,7 +82,7 @@ export function lancerLong(id) {
 const habitudes = () => reglesPage(B, { titre: 'Mes habitudes', min: 3, max: 12, suite: quand, avant: depart });
 // choix des règles : au départ, et plus tard pour les modifier
 function reglesPage(o, { titre, min, max, suite, avant, bouton = 'Continuer' }) {
-  const toutes = () => [...Object.entries(REGLES).map(([id, r]) => ({ id, coul: '#ff5a1f', ...r, ...(r.but ? { nom: `${o.pas.toLocaleString('fr-FR')} pas`, dit: 'Ton objectif se règle en dessous' } : {}) })), ...o.perso.filter(p => !p.vieille)];
+  const toutes = () => [...Object.entries(REGLES).map(([id, r]) => ({ id, coul: '#14160f', ...r, ...(r.but ? { nom: `${o.pas.toLocaleString('fr-FR')} pas`, dit: 'Ton objectif se règle en dessous' } : {}) })), ...o.perso.filter(p => !p.vieille)];
   montrer('regles90', `<div class="page" style="padding-bottom:calc(150px + var(--bas))">${retour('Retour')}<h1>${titre}</h1><p class="doux" id="nb-r" style="margin:12px 0 8px" aria-live="polite"></p><div class="liste-c" id="lc"></div><button class="btn second" id="plus" style="margin-top:16px">Ajouter ma règle</button><label class="ligne" id="lp" style="margin-top:12px"><span>Pas par jour</span><input class="champ court" type="number" inputmode="numeric" id="pas" min="500" max="50000" step="500" value="${o.pas}"></label><div class="colle bas90"><button class="btn" id="ok">${bouton}</button></div></div>`);
   const lignes = () => { $('#lc').innerHTML = toutes().map(r => `<div class="choix"><label><input type="checkbox" data-c="${r.id}" ${o.regles.includes(r.id) ? 'checked' : ''}>${ligneRegle(r)}<span><b>${esc(r.nom)}</b>${r.jours?.length ? `<small>${SEM.filter(([w]) => r.jours.includes(w)).map(x => x[1].slice(0, 3)).join(', ')}</small>` : r.dit ? `<small>${r.dit}</small>` : ''}</span></label>${/^p/.test(r.id) && !REGLES[r.id] ? `<button class="retour" data-x="${r.id}" aria-label="Modifier ${esc(r.nom)}">${IR.crayon}</button>` : ''}</div>`).join(''); const n = o.regles.length; $('#nb-r').textContent = `${pl(n, 'règle')} choisie${n > 1 ? 's' : ''}. ${n < min ? `Il en faut au moins ${min}.` : n >= max ? `C’est le maximum.` : 'Toutes sont facultatives.'}`; $('#ok').disabled = n < min; $('#lp').hidden = !o.regles.includes('pas');
     $$('[data-c]').forEach(c => c.onchange = () => { const k = c.dataset.c; if (!c.checked) o.regles = o.regles.filter(x => x !== k); else if (o.regles.length >= max) return void (c.checked = false, info(`${max} règles au maximum.`)); else o.regles.push(k); const y = scrollY; lignes(); scrollTo(0, y); $(`[data-c="${k}"]`)?.focus({ preventScroll: true }); }); $$('[data-x]').forEach(b => b.onclick = () => maRegle(o, o.perso.find(p => p.id === b.dataset.x), lignes, max)); };
@@ -110,7 +110,7 @@ function contrat() {
     if (B.regles.includes('seance')) M.changerRepos(B.repos); const g = Q.creer({ ...B, signature: sig }); await attendre(1100); if (!g) return defi(); B = null; hierVu = false; aujourdhui(); if (g.depart <= M.jour()) info('C’est parti. Jour 1.'); }; $('#ok').onclick = () => signer(S.map(a => [...a])); $('#sans').onclick = () => signer([]);
 }
 // encre d'or, plus fine quand le doigt va vite
-export function dessinSignature(x, S, a, b, w, h) { x.save(); if (!a && !b) x.clearRect(0, 0, w, h); const G = x.createLinearGradient(a, b, a + w, b + h); G.addColorStop(0, '#ff7a45'); G.addColorStop(.5, '#ff5a1f'); G.addColorStop(1, '#d63a00'); x.strokeStyle = G; x.lineCap = x.lineJoin = 'round'; x.shadowColor = 'rgba(255,90,31,.25)'; x.shadowBlur = h * .04; for (const t of S) for (let i = 2; i < t.length; i += 2) { const v = Math.hypot(t[i] - t[i - 2], (t[i + 1] - t[i - 1]) * h / w); x.lineWidth = h * (.045 - Math.min(.024, v * .0005)); x.beginPath(); x.moveTo(a + t[i - 2] / 1000 * w, b + t[i - 1] / 1000 * h); x.lineTo(a + t[i] / 1000 * w, b + t[i + 1] / 1000 * h); x.stroke(); } x.restore(); }
+export function dessinSignature(x, S, a, b, w, h) { x.save(); if (!a && !b) x.clearRect(0, 0, w, h); const G = x.createLinearGradient(a, b, a + w, b + h); G.addColorStop(0, '#14160f'); G.addColorStop(.5, '#14160f'); G.addColorStop(1, '#14160f'); x.strokeStyle = G; x.lineCap = x.lineJoin = 'round'; x.shadowColor = 'rgba(20,22,15,.25)'; x.shadowBlur = h * .04; for (const t of S) for (let i = 2; i < t.length; i += 2) { const v = Math.hypot(t[i] - t[i - 2], (t[i + 1] - t[i - 1]) * h / w); x.lineWidth = h * (.045 - Math.min(.024, v * .0005)); x.beginPath(); x.moveTo(a + t[i - 2] / 1000 * w, b + t[i - 1] / 1000 * h); x.lineTo(a + t[i] / 1000 * w, b + t[i + 1] / 1000 * h); x.stroke(); } x.restore(); }
 // ---------- le défi : flamme, mur, étapes ----------
 const NOMS = { avenir: 'À venir', vide: 'Vide', commencee: 'Commencée', pleine: 'Pleine', or: 'Pleine, semaine tenue', repos: 'Repos', gelee: 'Gelée', aujourdhui: 'Aujourd’hui' };
 let pageMur = null;
@@ -145,14 +145,16 @@ export async function photos(g) {
   if ($('#fi')) $('#fi').onchange = async e => { const f = e.target.files[0]; if (!f) return; let ok = false; try { ok = await Photo.garder(peut1 ? k1 : k2, f); } catch {} if (!ok) return info('Cette photo n’a pas pu être gardée dans ce navigateur.'); if (peut1) { bruit('metal', .5); info('Photo gardée et verrouillée.'); } photos(g); };
   if ($('#sup')) $('#sup').onclick = () => { const d = boite('<div class="pile"><h2>Supprimer tes photos ?</h2><p>Elles seront perdues pour toujours.</p><button class="btn" data-non>Garder</button><button class="btn second" id="oui">Supprimer</button></div>'); d.querySelector('#oui').onclick = async () => { await Photo.effacer(k1); await Photo.effacer(k2); d.close(); photos(g); }; };
 }
-// ---------- moi ----------
+// ---------- Progrès : mes jours, mes logos, mes cartes, les réglages ----------
 const AVENIR = [['Duo', 'Une flamme à deux'], ['Groupes', 'De 3 à 30 amis'], ['Duel à distance', 'Un score sur tout le défi'], ['Classement', 'Seulement si tu veux'], ['Inviter un ami', 'Un paquet offert'], ['Départs communs', '1er janvier, mars, juin, octobre'], ['Notifications', 'Un rappel le soir'], ['Compte et sauvegarde en ligne', 'Pour changer de téléphone'], ['Widget', 'Ta note sur l’écran du téléphone'], ['Code-barres', 'Scanner un aliment']];
 export const bientot = () => boite(`<div class="pile"><h2>Bientôt</h2><p class="doux">Ces fonctions ne marchent pas encore.</p><div class="bientot">${AVENIR.map(([a, b]) => `<div class="ligne"><span>${a}<small>${b}</small></span><em>Bientôt</em></div>`).join('')}</div><button class="btn second" data-non>Fermer</button></div>`);
 export function moi() {
   const K = E().cartes, s = M.serie(), G = CLES.flatMap(d => Object.entries(M.D(d).gagnes).map(([n, j]) => ({ d, n: +n, j }))).sort((a, b) => a.j < b.j ? -1 : a.j > b.j ? 1 : a.n - b.n), der = G.at(-1), d = nivFort(), but = der || { d, n: Math.max(1, M.D(d).niveau) }, nl = M.nbLogos(), nc = Object.keys(K.a).length;
-  montrer('moi', `<div class="page">${entete(`<h1>${esc(E().prenom) || 'Moi'}</h1>`)}
-  <section class="carte flam-c"><i class="flam-z" id="fz"></i><div><b>${s}</b><span>${s > 1 ? 'jours d’affilée' : 'jour d’affilée'}</span><small>${s ? 'Un repos prévu ne l’éteint pas.' : 'Une séance, et elle s’allume.'}</small></div></section>${semaineHtml()}
-  <div class="trois deux3"><button class="tuile" id="t-lo"><b>${nl}</b><small>logos sur 50</small>${rond(nl / 50, COULEUR.sport, 64, 7, `<img src="${logo(but.d, but.n, true)}" width="192" height="192" alt="">`, 'r-lo')}</button><button class="tuile" id="t-ca"><b>${nc}</b><small>cartes sur 270</small>${rond(nc / 270, COULEUR.lip, 64, 7, IR.cadeau, 'r-ca')}</button></div>
-  <div class="rangs">${rangIc('tr', 'eclair', 'Mes logos et records', der ? `Dernier : ${NIVEAUX[but.n - 1].nom}, ${DISCIPLINES[but.d].nom.toLowerCase()}` : 'Le premier t’attend')}${rangIc('car', 'cadeau', 'Mes cartes', ditCartes())}${rangIc('plu', 'feuille', 'Ravigo +', 'Repas en photo, bilan, menus')}${rangIc('tou', 'loupe', 'Toutes les pages', 'Chercher ce que tu veux')}${rangIc('rg', 'reglage', 'Réglages', 'Personnage, son, sauvegarde')}</div></div>`, { onglet: 'moi' });
-  poserFlamme($('#fz'), { taille: Math.min(13, s ? 3 + Math.floor(s / 7) : 1) }); $('#car').onclick = $('#t-ca').onclick = () => cartes(); $('#tr').onclick = $('#t-lo').onclick = () => trophees(); $('#plu').onclick = () => offre(() => moi()); $('#tou').onclick = () => toutVoir(() => moi()); $('#rg').onclick = () => reglages(); $$('[data-jr]').forEach(b => b.onclick = () => jourDit(b.dataset.jr));
+  const J = Array.from({ length: 35 }, (_, i) => M.ajout(M.jour(), -((M.semaine(M.jour()) + 6) % 7) - 28 + i)), auj = M.jour(), tot = E().jours.length;
+  montrer('moi', `<div class="page"><h1>Mon profil</h1>
+  <section class="suite-j"><div class="suite-n">${flammeSvg(74)}<b>${s}</b><span>${s > 1 ? 'jours' : 'jour'} d’affilée</span></div><p>${s ? 'Un repos prévu n’arrête pas ta flamme.' : 'Une séance, et ta flamme s’allume.'}</p></section>
+  <section class="bloc cinq-s"><div class="tete-r"><h2>5 semaines</h2><span>${pl(tot, 'jour')} de sport</span></div><div class="grille-j" role="group" aria-label="Mes 5 dernières semaines">${[...'LMMJVSD'].map(l => `<small aria-hidden="true">${l}</small>`).join('')}${J.map(j => `<button data-jr="${j}" class="${E().jours.includes(j) ? 'ok' : M.estRepos(j) && j <= auj ? 're' : ''} ${j === auj ? 'auj' : ''}" ${j > auj ? 'disabled' : ''} aria-label="${dateFr(j, { weekday: 'long', day: 'numeric', month: 'long' })}${E().jours.includes(j) ? ', sport fait' : ''}">${+j.slice(8)}</button>`).join('')}</div><p class="doux petit-t">Rempli : jour de sport. Touche un jour pour le voir.</p></section>
+  <div class="deux deux-v">${[['t-lo', nl, 'logos sur 50', nl / 50], ['t-ca', nc, 'cartes sur 270', nc / 270]].map(([id, n, t, v]) => `<button class="chif" id="${id}"><b>${n}</b><small>${t}</small><i class="barre" aria-hidden="true"><i style="width:${(100 * v).toFixed(1)}%"></i></i></button>`).join('')}</div>
+  <div class="rangs" style="margin-top:14px">${rangIc('tr', 'eclair', 'Mes logos et records', der ? `Dernier : ${NIVEAUX[but.n - 1].nom}, ${DISCIPLINES[but.d].nom.toLowerCase()}` : 'Le premier t’attend')}${rangIc('car', 'cadeau', 'Mes cartes', ditCartes())}${rangIc('plu', 'feuille', 'Ravigo +', 'Repas en photo, bilan, menus')}${rangIc('tou', 'loupe', 'Toutes les pages', 'Chercher ce que tu veux')}${rangIc('rg', 'reglage', 'Réglages', 'Personnage, son, sauvegarde')}</div></div>`, { onglet: 'moi' });
+  $('#car').onclick = $('#t-ca').onclick = () => cartes(); $('#tr').onclick = $('#t-lo').onclick = () => trophees(); $('#plu').onclick = () => offre(() => moi()); $('#tou').onclick = () => toutVoir(() => moi()); $('#rg').onclick = () => reglages(); $$('[data-jr]').forEach(b => b.onclick = () => jourDit(b.dataset.jr));
 }

@@ -1,28 +1,29 @@
-// node outils/logos/defi.mjs : les cases du mur, le dos des cartes et le papier du contrat (aucun personnage dessus)
-import fs from 'fs'; import { lancer, R } from '../outil.mjs'; import { FLAMME, FEUILLE } from '../../src/marque.js';
-const b = await lancer(), p = await b.newPage();
-const I = await p.evaluate(([tf, tl]) => {
-  const T = 300, toile = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return [c, c.getContext('2d')]; };
-  // la flamme et la feuille du logo (src/marque.js) : X, Y = milieu, s = moitié de la hauteur
-  const forme = d => (x, X, Y, s) => { const k = s * 1.95 / 79; x.beginPath(); const p = new Path2D(); p.addPath(new Path2D(d), new DOMMatrix([k, 0, 0, k, X - 50 * k, Y - 49.5 * k])); x._p = p; }, flamme = forme(tf), feuille = forme(tl), plein = x => x.fill(x._p), trait = x => x.stroke(x._p);
-  const [k, x] = toile(T * 7, T * 3), M = 14, L = T - M * 2, G = (a, b, y) => { const g = x.createLinearGradient(0, y, 0, y + T); g.addColorStop(0, a); g.addColorStop(1, b); return g; };
-  const carre = (X, Y, f, ombre) => { x.save(); if (ombre) { x.shadowColor = ombre; x.shadowBlur = 14; x.shadowOffsetY = 6; } x.fillStyle = f; x.beginPath(); x.roundRect(X + M, Y + M, L, L, 66); x.fill(); x.restore(); };
-  const reflet = (X, Y, v, a) => { x.save(); x.beginPath(); x.roundRect(X + M, Y + M, L, L, 66); x.clip(); const g = x.createLinearGradient(X, Y, X + T, Y + T); g.addColorStop(.18 + v * .10, 'rgba(255,255,255,0)'); g.addColorStop(.34 + v * .10, `rgba(255,255,255,${a})`); g.addColorStop(.40 + v * .10, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(X, Y, T, T); x.restore(); };
-  for (let v = 0; v < 3; v++) { const Y = v * T; let X = 0;
-    carre(X, Y, '#ffffff'); x.strokeStyle = 'rgba(21,22,26,.10)'; x.lineWidth = 5; x.beginPath(); x.roundRect(X + M + 2, Y + M + 2, L - 4, L - 4, 64); x.stroke();                                    // à venir
-    X += T; x.strokeStyle = 'rgba(21,22,26,.26)'; x.lineWidth = 8; x.setLineDash([22, 20]); x.lineCap = 'round'; x.beginPath(); x.roundRect(X + M + 6, Y + M + 6, L - 12, L - 12, 60); x.stroke(); x.setLineDash([]);   // manquée
-    X += T; carre(X, Y, G('#fff1e9', '#ffd9c5', Y)); x.strokeStyle = '#ff5a1f'; x.lineWidth = 13; x.lineJoin = 'round'; flamme(x, X + T / 2, Y + T / 2 + 2, 78); trait(x);                                   // commencée
-    X += T; carre(X, Y, G('#ff7a42', '#f2480d', Y), 'rgba(160,50,0,.35)'); reflet(X, Y, v, .30); x.fillStyle = '#fff'; flamme(x, X + T / 2, Y + T / 2 + 2, 88); plein(x); x.fillStyle = '#ff6a2c'; feuille(x, X + T / 2, Y + T / 2 + 2, 88); plein(x);   // pleine
-    X += T; carre(X, Y, G('#ffdc78', '#e8a01b', Y), 'rgba(150,90,0,.35)'); reflet(X, Y, v, .62); x.strokeStyle = 'rgba(255,255,255,.65)'; x.lineWidth = 7; x.beginPath(); x.roundRect(X + M + 14, Y + M + 14, L - 28, L - 28, 52); x.stroke(); x.fillStyle = '#fff'; x.shadowColor = 'rgba(140,80,0,.45)'; x.shadowBlur = 10; flamme(x, X + T / 2, Y + T / 2 + 2, 84); plein(x); x.shadowBlur = 0; x.shadowColor = 'transparent'; x.fillStyle = '#eda81f'; feuille(x, X + T / 2, Y + T / 2 + 2, 84); plein(x);   // or
-    X += T; carre(X, Y, '#e6e8ec'); x.fillStyle = '#8b8e97'; x.beginPath(); const c = X + T / 2, d = Y + T / 2; x.arc(c, d, 58, .35, Math.PI * 2 - 1.15); x.quadraticCurveTo(c - 22, d - 12, c + 54.5, d + 20); x.fill();                                                    // repos
-    X += T; carre(X, Y, G('#eef8ff', '#b7dcf5', Y), 'rgba(40,90,130,.25)'); reflet(X, Y, v, .8); x.strokeStyle = '#3f8fc4'; x.lineWidth = 11; for (let i = 0; i < 3; i++) { x.save(); x.translate(X + T / 2, Y + T / 2); x.rotate(i * Math.PI / 3); x.beginPath(); x.moveTo(0, -72); x.lineTo(0, 72); for (const s of [-1, 1]) { x.moveTo(-20, s * 58); x.lineTo(0, s * 40); x.lineTo(20, s * 58); } x.stroke(); x.restore(); } }   // gelée
-  const [c2, z] = toile(1050, 450); z.imageSmoothingQuality = 'high'; z.drawImage(k, 0, 0, 1050, 450);
-  // le dos des cartes
-  const W = 840, H = 1120, [dk, y] = toile(W, H); let g = y.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#ff8248'); g.addColorStop(.5, '#ff5a1f'); g.addColorStop(1, '#d63a00'); y.fillStyle = g; y.fillRect(0, 0, W, H); y.save(); y.translate(W / 2, H / 2); for (let i = 0; i < 24; i++) { y.rotate(Math.PI / 12); y.fillStyle = 'rgba(255,255,255,.07)'; y.beginPath(); y.moveTo(0, 0); y.lineTo(1000, -66); y.lineTo(1000, 66); y.fill(); } y.restore();
-  y.strokeStyle = 'rgba(255,255,255,.85)'; y.lineWidth = 7; y.beginPath(); y.roundRect(44, 44, W - 88, H - 88, 46); y.stroke(); y.lineWidth = 3; y.strokeStyle = 'rgba(255,255,255,.45)'; y.beginPath(); y.roundRect(62, 62, W - 124, H - 124, 34); y.stroke(); y.shadowColor = 'rgba(110,30,0,.45)'; y.shadowBlur = 40; y.shadowOffsetY = 14; y.fillStyle = '#fff'; flamme(y, W / 2, H / 2, 235); plein(y); y.shadowColor = 'transparent'; g = y.createLinearGradient(0, H / 2 - 40, 0, H / 2 + 230); g.addColorStop(0, '#ff8248'); g.addColorStop(1, '#ff5a1f'); y.fillStyle = g; feuille(y, W / 2, H / 2, 235); plein(y);
-  const [d2, w] = toile(420, 560); w.imageSmoothingQuality = 'high'; w.drawImage(dk, 0, 0, 420, 560);
+// node outils/logos/defi.mjs : les cases du mur, le dos des cartes, le papier du contrat et le sceau (aucun personnage dessus)
+import fs from 'fs'; import { lancer, R } from '../outil.mjs'; import { FLAMME, LOGO } from '../../src/marque.js';
+const b = await lancer(), p = await b.newPage(), f64 = f => fs.readFileSync(`${R}/public/polices/${f}.woff2`).toString('base64');
+await p.setContent(`<style>@font-face{font-family:Titre;font-weight:900;src:url(data:font/woff2;base64,${f64('titre')})}</style>`);
+const I = await p.evaluate(async ([tf, tr]) => {
+  await document.fonts.load('900 40px Titre'); const VIF = '#cdf24a', ENCRE = '#14160f', T = 300, toile = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return [c, c.getContext('2d')]; };
+  // la flamme du logo : X, Y = milieu, s = moitié de la hauteur
+  const flamme = (x, X, Y, s, f, l = 0) => { const k = s * 2 / 82, p = new Path2D(); p.addPath(new Path2D(tf), new DOMMatrix([k, 0, 0, k, X - 50 * k, Y - 50 * k])); if (l) { x.strokeStyle = f; x.lineWidth = l; x.lineJoin = 'round'; x.stroke(p); } else { x.fillStyle = f; x.fill(p); } };
+  const lettre = (x, X, Y, s, f) => { const k = s / 37.5, p = new Path2D(); p.addPath(new Path2D(tr), new DOMMatrix([k, 0, 0, k, X, Y]).multiply(new DOMMatrix([1, 0, -.158, 1, 0, 0])).multiply(new DOMMatrix([1, 0, 0, 1, -53, -50.5]))); x.fillStyle = f; x.fill(p, 'evenodd'); };
+  const [k, x] = toile(T * 7, T * 3), M = 14, L = T - M * 2, boite = (X, Y, f, d = 0) => { x.beginPath(); x.roundRect(X + M + d, Y + M + d, L - d * 2, L - d * 2, 84 - d); if (f) { x.fillStyle = f; x.fill(); } };
+  for (let v = 0; v < 3; v++) { const Y = v * T; let X = 0; const C = () => X + T / 2, D = Y + T / 2;
+    boite(X, Y, '#ffffff');                                                                                                   // à venir
+    X += T; boite(X, Y, null, 6); x.strokeStyle = 'rgba(20,22,15,.34)'; x.lineWidth = 9; x.setLineDash([22, 20]); x.lineCap = 'round'; x.stroke(); x.setLineDash([]);   // manquée
+    X += T; boite(X, Y, '#e4f8a0'); flamme(x, C(), D, 76, ENCRE, 13);                                                             // commencée
+    X += T; boite(X, Y, VIF); flamme(x, C(), D, 86, ENCRE);                                                                     // pleine
+    X += T; boite(X, Y, '#f2c64e'); x.save(); boite(X, Y); x.clip(); x.translate(C(), D); for (let i = 0; i < 12; i++) { x.rotate(Math.PI / 6); x.fillStyle = 'rgba(255,255,255,.34)'; x.beginPath(); x.moveTo(0, 0); x.lineTo(300, -40); x.lineTo(300, 40); x.fill(); } x.restore(); flamme(x, C(), D, 86, ENCRE);   // or
+    X += T; boite(X, Y, '#dfe2d7'); x.fillStyle = '#6d7263'; x.beginPath(); x.arc(C(), D, 58, .35, Math.PI * 2 - 1.15); x.quadraticCurveTo(C() - 22, D - 12, C() + 54.5, D + 20); x.fill();   // repos
+    X += T; boite(X, Y, '#c9dfee'); x.strokeStyle = '#2f5f82'; x.lineWidth = 12; x.lineCap = x.lineJoin = 'round'; for (let i = 0; i < 3; i++) { x.save(); x.translate(C(), D); x.rotate(i * Math.PI / 3); x.beginPath(); x.moveTo(0, -72); x.lineTo(0, 72); for (const s of [-1, 1]) { x.moveTo(-20, s * 58); x.lineTo(0, s * 40); x.lineTo(20, s * 58); } x.stroke(); x.restore(); } }   // gelée
+  const reduire = (c, w, h) => { const [d, z] = toile(w, h); z.imageSmoothingQuality = 'high'; z.drawImage(c, 0, 0, w, h); return d; };
+  // le dos des cartes : le citron, des bandes penchées comme la lettre, le logo à l'encre
+  const W = 840, H = 1120, [dk, y] = toile(W, H); y.fillStyle = VIF; y.fillRect(0, 0, W, H); y.save(); y.transform(1, 0, -.158, 1, 90, 0); y.fillStyle = 'rgba(255,255,255,.26)'; for (let i = -1; i < 9; i++) y.fillRect(i * 120, 0, 58, H); y.restore(); y.strokeStyle = ENCRE; y.lineWidth = 12; y.beginPath(); y.roundRect(42, 42, W - 84, H - 84, 54); y.stroke(); y.fillStyle = VIF; y.beginPath(); y.arc(W / 2, H / 2, 236, 0, 7); y.fill(); lettre(y, W / 2, H / 2, 150, ENCRE);
   // le papier du contrat et du diplôme
-  const [pk, u] = toile(640, 800); g = u.createLinearGradient(0, 0, 640, 800); g.addColorStop(0, '#ffffff'); g.addColorStop(1, '#fff3ec'); u.fillStyle = g; u.fillRect(0, 0, 640, 800); u.fillStyle = 'rgba(255,90,31,.055)'; flamme(u, 320, 420, 270); plein(u);
-  return [['cases', c2, .92], ['dos', d2, .9], ['papier', pk, .9]].map(([n, c, q]) => [n, c.toDataURL('image/webp', q).split(',')[1]]);
-}, [FLAMME, FEUILLE]);
+  const [pk, u] = toile(640, 800); u.fillStyle = '#ffffff'; u.fillRect(0, 0, 640, 800); flamme(u, 320, 410, 290, '#f3f5ec');
+  // le sceau : un tampon citron à bord festonné, le texte en rond
+  const S = 840, [sk, z] = toile(S, S); z.translate(S / 2, S / 2); z.fillStyle = VIF; z.beginPath(); for (let i = 0; i <= 720; i++) { const a = i / 720 * Math.PI * 2, r = 392 + 14 * Math.cos(a * 28); z.lineTo(Math.cos(a) * r, Math.sin(a) * r); } z.fill(); z.strokeStyle = ENCRE; z.lineWidth = 10; z.beginPath(); z.arc(0, 0, 246, 0, 7); z.stroke(); flamme(z, 0, 0, 150, ENCRE);
+  { const t = 'RAVIGO • JE TIENS PAROLE • '; z.fillStyle = ENCRE; z.font = '900 74px Titre'; z.textAlign = 'center'; [...t].forEach((l, i) => { z.save(); z.rotate((i + .5) / t.length * Math.PI * 2); z.fillText(l, 0, -284); z.restore(); }); }
+  return [['cases', reduire(k, 1050, 450), .92], ['dos', reduire(dk, 420, 560), .9], ['papier', pk, .9], ['sceau', reduire(sk, 420, 420), .92]].map(([n, c, q]) => [n, c.toDataURL('image/webp', q).split(',')[1]]);
+}, [FLAMME, LOGO]);
 for (const [n, d] of I) fs.writeFileSync(`${R}/public/defi/${n}.webp`, Buffer.from(d, 'base64')); await b.close(); process.exit(0);

@@ -2,9 +2,9 @@
 import * as M from './memoire.js';
 import { EXOS, GROUPES, MATERIEL, SEANCES, MU_GROUPE } from './muscu.js';
 import { kilo } from './plusdonnees.js';
-import { $, $$, esc, I, IR, pl, dateFr, montrer, retour, vib, bruit, boite, info, enQuittant, rangIc, entete, pastille } from './ui.js';
+import { $, $$, esc, I, IR, pl, dateFr, montrer, retour, vib, bruit, boite, info, enQuittant, rangIc, entete, photo } from './ui.js';
 import { net } from './phrase.js'; import { MUSCLES } from './sante.js'; import { maux } from './bien.js'; import { carteMal, mauxPage } from './soin.js';
-import { volets, brancherVolets } from './course.js'; import { laFlamme } from './accueil.js';
+import { volets, brancherVolets } from './course.js';
 // une zone qui fait mal : les exercices qui la font travailler sont signalés, jamais interdits
 const ZM = { cou: 'epaules dos', epaule: 'epaules pectoraux triceps dos', poitrine: 'pectoraux', coude: 'biceps triceps', poignet: 'biceps triceps pectoraux', ventre: 'ventre', dos: 'dos fessiers cuisses', hanche: 'fessiers cuisses', cuisse: 'cuisses', genou: 'cuisses mollets', cheville: 'mollets cuisses' };
 const touche = e => maux().some(m => (ZM[m.z] || '').split(' ').some(k => e.mu[k] >= .5));
@@ -23,15 +23,15 @@ export const nouveaux = s => { const av = C().s.filter(x => x !== s); return s.L
 export const lundi = () => M.ajout(M.jour(), -((M.semaine(M.jour()) + 6) % 7));
 export function parMuscle(L) { const R = {}; for (const l of L) { const m = exo(l.x)?.mu || {}; for (const k in m) if (m[k] >= .5) R[k] = (R[k] || 0) + l.s.length * (m[k] >= .9 ? 1 : .5); } return Object.entries(R).sort((a, b) => b[1] - a[1]); }
 // une séance de salle compte pour la flamme, les muscles et la note du jour
-// ---------- l'onglet Sport, volet « En salle » ----------
+// ---------- Muscu, volet « En salle » ----------
 export function carnet() {
   const S = C().s, sem = S.filter(s => s.j >= lundi()), v = volume(sem.flatMap(s => s.L)), PM = parMuscle(sem.flatMap(s => s.L)), max = Math.max(1, ...PM.map(x => x[1])), cours = C().cours, faits = [...new Set(S.flatMap(s => s.L.map(l => l.x)))].filter(x => exo(x));
-  montrer('carnet', `<div class="page">${entete('<h1>Sport</h1>', pastille())}${volets(2)}
-  <section class="hero cote h-photo salle"><img class="affiche toute" src="ciel/v-halteres.webp" alt=""><i class="voile"></i><div class="txt"><h2 class="${cours ? 'long' : ''}">${cours ? 'Ta séance t’attend' : 'Mon carnet de salle'}</h2><p>${cours ? `${esc(cours.n)}, ${pl(series(cours.L.map(l => ({ s: l.s.filter(x => x[2]) }))), 'série')} faite${series(cours.L.map(l => ({ s: l.s.filter(x => x[2]) }))) > 1 ? 's' : ''}` : 'Note tes séries. Tu verras tes progrès.'}</p><button class="blanc" id="go">${cours ? 'Reprendre' : 'Nouvelle séance'}</button></div></section>
+  montrer('carnet', `<div class="page"><h1>Muscu</h1>${volets(2)}
+  <section class="une"><img class="une-p" src="${photo('salle')}" width="960" height="1200" alt=""><div class="une-t"><h2 class="long">${cours ? 'Ta séance t’attend' : 'Mon carnet de salle'}</h2><p>${cours ? `${esc(cours.n)}, ${pl(series(cours.L.map(l => ({ s: l.s.filter(x => x[2]) }))), 'série')} faite${series(cours.L.map(l => ({ s: l.s.filter(x => x[2]) }))) > 1 ? 's' : ''}` : 'Note tes séries. Tu verras tes progrès.'}</p><button class="btn" id="go">${cours ? 'Reprendre' : 'Nouvelle séance'}</button></div></section>
   ${carteMal()}${sem.length ? `<section class="carte sem-c"><h2>Cette semaine</h2><div class="trois3"><div><b>${sem.length}</b><small>${sem.length > 1 ? 'séances' : 'séance'}</small></div><div><b>${series(sem.flatMap(s => s.L))}</b><small>séries</small></div><div><b>${v >= 10000 ? `${(v / 1000).toLocaleString('fr-FR', { maximumFractionDigits: 1 })} t` : `${v.toLocaleString('fr-FR')} kg`}</b><small>soulevés</small></div></div>${PM.length ? `<div class="mus-l">${PM.slice(0, 5).map(([m, n]) => `<p><span>${MUSCLES[m]}</span><i class="jauge" aria-hidden="true"><i style="width:${(100 * n / max).toFixed(0)}%"></i></i><b>${pl(Math.round(n), 'série')}</b></p>`).join('')}</div>` : ''}</section>` : ''}
   ${S.length ? `<section><h2>Dernières séances</h2><div class="rangs">${[...S].reverse().slice(0, 4).map(s => rangSeance(s)).join('')}</div>${S.length > 4 ? '<button class="btn lien" id="tt">Tout voir</button>' : ''}</section>` : ''}
   <section><h2>${faits.length ? 'Mes exercices' : 'Pour commencer'}</h2><div class="rangs">${faits.slice(-60).map(x => [x, record(x)]).sort((a, b) => (b[1]?.j || '') < (a[1]?.j || '') ? -1 : 1).slice(0, 4).map(([x, r]) => rangIc(`x-${x}`, 'altere', esc(exo(x).n), r ? `Record : ${diteSerie(x, r.v)}` : 'À noter')).join('')}${rangIc('bib', 'loupe', 'Tous les exercices', `${Object.keys(EXOS).length} exercices expliqués`)}</div></section></div>`, { onglet: 'seance' });
-  brancherVolets(); $('#fla').onclick = laFlamme; $('#go').onclick = () => cours ? enSeance() : choisir(); $('#bib').onclick = () => choisirExo(carnet, null); $$('[id^="x-"]').forEach(b => b.onclick = () => pageExo(b.id.slice(2), carnet)); lierSeances(carnet); if ($('#tt')) $('#tt').onclick = toutes; if ($('#mal')) $('#mal').onclick = () => mauxPage(carnet);
+  brancherVolets(); $('#go').onclick = () => cours ? enSeance() : choisir(); $('#bib').onclick = () => choisirExo(carnet, null); $$('[id^="x-"]').forEach(b => b.onclick = () => pageExo(b.id.slice(2), carnet)); lierSeances(carnet); if ($('#tt')) $('#tt').onclick = toutes; if ($('#mal')) $('#mal').onclick = () => mauxPage(carnet);
 }
 const rangSeance = s => `<button class="rang" data-s="${C().s.indexOf(s)}"><span class="ic-c">${IR.altere}</span><span><b>${esc(s.n)}</b><small>${court(s.j)}, ${pl(series(s.L), 'série')}${volume(s.L) ? `, ${volume(s.L).toLocaleString('fr-FR')} kg` : ''}</small></span>${I.plus}</button>`, lierSeances = ret => $$('[data-s]').forEach(b => b.onclick = () => seance(C().s[b.dataset.s], ret));
 function toutes() { montrer('carnet', `<div class="page">${retour('En salle')}<h1>Mes séances</h1><p class="doux" style="margin:6px 0 16px">${pl(C().s.length, 'séance')} en tout.</p><div class="rangs">${[...C().s].reverse().map(rangSeance).join('')}</div></div>`); $('#r').onclick = carnet; lierSeances(toutes); }

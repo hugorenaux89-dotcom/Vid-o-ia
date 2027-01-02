@@ -7,7 +7,7 @@ export const actifs = () => E().grands.filter(g => !g.vuFin || g.sansFin), archi
 export const courant = () => { const L = actifs(); return L.find(g => g.id === E().actif) || L[0] || null; };
 export const programme = g => PROGRAMMES.find(p => p.id === g.prog);
 // ---------- règles ----------
-export function regle(g, k) { const p = g.perso.find(x => x.id === k); if (p) return p; const r = REGLES[k]; return r ? { id: k, coul: '#ff5a1f', ...r, ...(r.but ? { nom: `${g.pas.toLocaleString('fr-FR')} pas` } : {}) } : null; }
+export function regle(g, k) { const p = g.perso.find(x => x.id === k); if (p) return p; const r = REGLES[k]; return r ? { id: k, coul: '#14160f', ...r, ...(r.but ? { nom: `${g.pas.toLocaleString('fr-FR')} pas` } : {}) } : null; }
 export const reglesDuJour = (g, j) => g.regles.filter(k => { const p = g.perso.find(x => x.id === k); return !p || !p.jours.length || p.jours.includes(M.semaine(j)); });
 export const faite = (g, j, k) => k === 'seance' ? E().jours.includes(j) || M.estRepos(j) : !!g.faits[j]?.[k];
 export const restantes = (g, j) => reglesDuJour(g, j).filter(k => !faite(g, j, k));
