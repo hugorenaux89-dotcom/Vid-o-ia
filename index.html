@@ -23,7 +23,7 @@ button:disabled{opacity:.4;cursor:default}
 .go:active{transform:scale(.98)}
 .sec{background:var(--pan);padding:12px 18px;font-weight:800}
 .bas{margin-top:auto;display:grid;gap:14px;padding-top:8px}
-.rang{display:flex;gap:10px;flex-wrap:wrap}.rang .sec{padding-inline:8px}.rang>*{flex:1 1 0}
+.rang{display:flex;gap:10px;flex-wrap:wrap}.rang .sec{padding-inline:4px;font-size:16px}.rang>*{flex:1 1 0}
 header{display:flex;align-items:center;gap:12px}header h2{flex:1}
 .ic{width:48px;flex:none;background:var(--pan);display:grid;place-items:center}
 .ic svg{width:24px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
@@ -32,6 +32,11 @@ header{display:flex;align-items:center;gap:12px}header h2{flex:1}
 .affiche::before{content:"";position:absolute;inset:0;background:var(--ink);clip-path:polygon(0 64%,100% 36%,100% 100%,0 100%)}
 .affiche b{position:absolute;font:900 clamp(66px,21vw,124px)/.8 Archivo,Arial,sans-serif;font-stretch:88%;letter-spacing:-.055em;transform:rotate(-8deg)}
 .affiche b:first-child{left:16px;top:17%}.affiche b:last-child{right:18px;bottom:17%}
+button.lien{text-decoration:underline;text-underline-offset:4px;font-weight:700}
+.mode em{display:block;width:fit-content;margin-top:5px;font-style:normal;font-size:14px;font-weight:700;color:var(--rouge)}.mode.on em{color:inherit}
+.vente{flex:none;min-height:0;padding:34px 20px 26px;display:grid;align-content:space-between;gap:34px}.vente::before{clip-path:polygon(0 78%,100% 58%,100% 100%,0 100%)}
+.vente p{position:relative;font-weight:700}.vente .gros{font-size:clamp(38px,11vw,62px);font-weight:900;font-stretch:88%;letter-spacing:-.045em;line-height:.95}.vente .gros+p{padding-top:14px}
+.compare{width:100%;border-collapse:collapse;font-size:15px;line-height:1.25}.compare th,.compare td{padding:11px 6px;text-align:center;border-bottom:1px solid #3a3235}.compare tr>:first-child{text-align:left;padding-left:0;font-weight:600}.compare tr>:last-child{color:var(--rouge);font-weight:800}
 .ligne{display:flex;gap:10px}.ligne input{flex:1}
 input,textarea,select{background:var(--pan);border:2px solid #594968;border-radius:12px;padding:12px 16px;min-height:52px;width:100%}
 .noms{list-style:none;margin:0;padding:0;display:grid;gap:8px}
@@ -87,9 +92,16 @@ const MODES={chill:['Chill','Pour lancer la soirée'],fun:['Fun','Pour se lâche
 const TYPES={q:'Vérité',d:'Action',c:'Action chrono',k:'Action à deux',j:'Je n’ai jamais',v:'Vote',u:'Duel',r:'Règle surprise'};
 // Durée du chrono : celle écrite sur la carte (« 20 secondes »), sinon 30 s pour les actions chrono
 const duree=c=>c.t==='q'?0:+(c.x.match(/(\d+)\s+secondes?/)?.[1]||(c.t==='c'?30:0));
+// ---- Gratuit et premium ----
+// TEST=true : le bouton d'achat débloque sans payer. À passer à false quand le paiement Google Play sera branché dans payer().
+const TEST=true,PRIX='2,99 €',GRATUITS=['chill','fun'],ESSAI_TOURS=10,ESSAI_CARTES=8,PERSO_MAX=5;
+const payer=async()=>TEST&&await demander(`<h2>Version test</h2><p>Aucun argent n’est demandé. Dans la vraie app, le paiement Google Play de ${PRIX} s’ouvrira ici.</p><button class="go" value="oui">Débloquer pour tester</button><button class="sec" value="">Annuler</button>`)==='oui';
+const verrou=m=>!S.premium&&m==='chaos',essai=m=>!S.premium&&m!=='chaos'&&!GRATUITS.includes(m);
+// En essai, un niveau payant ne montre que ses premières cartes de chaque sorte
+const cartesDe=m=>{if(!essai(m))return CARTES[m];const n={};return CARTES[m].filter(c=>{const k=estAction(c)?'a':c.t==='q'?'v':c.t;n[k]=(n[k]||0)+1;return n[k]<=(k==='a'||k==='v'?ESSAI_CARTES:2)})};
 const MAX_PASSES=2,estAction=c=>'dck'.includes(c.t);
 const KEY='capoupas1';
-let S={joueurs:[],mode:'fun',mix:['chill','fun','dossiers'],nb:20,perso:[],avecPerso:true,son:true,vib:true,partie:null,nom:'',txt:'',typ:'q',niv:'tous'};
+let S={joueurs:[],mode:'fun',mix:['chill','fun','dossiers'],nb:20,perso:[],avecPerso:true,son:true,vib:true,partie:null,nom:'',txt:'',typ:'q',niv:'tous',premium:false};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)))}catch{}
 if(!S.partie?.phase)S.partie=null; // partie d'une ancienne version
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
@@ -114,18 +126,19 @@ const vibre=n=>{if(S.vib)try{navigator.vibrate?.(n)}catch{}};
 const GROUPE=5; // une carte pour tout le monde tous les 5 tours
 const source=()=>S.mode==='chaos'?S.mix:[S.mode];
 function lancer(){
+  if(verrou(S.mode))return aller('premium');
   const src=source(),n=S.joueurs.length;
-  const toutes=src.flatMap(m=>CARTES[m].map(c=>({...c,m}))),perso=S.avecPerso?S.perso.filter(c=>!c.niv||c.niv==='tous'||src.includes(c.niv)).map(c=>({...c,m:src.includes(c.niv)?c.niv:src[0]})):[];
+  const toutes=src.flatMap(m=>cartesDe(m).map(c=>({...c,m}))),perso=S.avecPerso?S.perso.filter(c=>!c.niv||c.niv==='tous'||src.includes(c.niv)).map(c=>({...c,m:src.includes(c.niv)?c.niv:src[0]})):[];
   const pile=f=>[...melange(toutes.filter(f)),...melange(perso.filter(f))];
   const zero=()=>S.joueurs.map(()=>0);
-  S.partie={noms:[...S.joueurs],src,mode:S.mode,nb:S.nb,i:-1,piles:{a:pile(estAction),v:pile(c=>c.t==='q'),g:pile(c=>c.t==='j'||c.t==='u'||c.t==='v'&&n>2),r:S.mode==='chaos'?melange(CARTES.chaos).map(c=>({...c,m:'chaos'})):[]},
+  S.partie={noms:[...S.joueurs],src,mode:S.mode,essai:essai(S.mode),nb:essai(S.mode)?ESSAI_TOURS:S.nb,i:-1,piles:{a:pile(estAction),v:pile(c=>c.t==='q'),g:pile(c=>c.t==='j'||c.t==='u'||c.t==='v'&&n>2),r:S.mode==='chaos'?melange(CARTES.chaos).map(c=>({...c,m:'chaos'})):[]},
     sac:[],pts:zero(),refus:zero(),ok:zero(),votes:zero(),actions:zero(),passes:S.joueurs.map(()=>MAX_PASSES),regles:[],fini:false,phase:'roue',c:null,qui:0};
   tourSuivant();avant=null;save();bip(440,660,880);aller('jeu');
 }
 const autre=a=>hasard(S.partie.noms.map((_,i)=>i).filter(i=>i!==a));
 function auSac(){const p=S.partie;if(!p.sac.length){p.sac=melange(p.noms.map((_,i)=>i));if(p.sac.at(-1)===p.qui&&p.i)p.sac.reverse()}return p.sac.pop()}
 function piocher(k){const p=S.partie;
-  if(!p.piles[k].length){const f={a:estAction,v:c=>c.t==='q',g:c=>c.t==='j'||c.t==='u'||c.t==='v'&&p.noms.length>2}[k];p.piles[k]=melange(k==='r'?CARTES.chaos.map(c=>({...c,m:'chaos'})):p.src.flatMap(m=>CARTES[m].filter(f).map(c=>({...c,m}))))}
+  if(!p.piles[k].length){const f={a:estAction,v:c=>c.t==='q',g:c=>c.t==='j'||c.t==='u'||c.t==='v'&&p.noms.length>2}[k];p.piles[k]=melange(k==='r'?CARTES.chaos.map(c=>({...c,m:'chaos'})):p.src.flatMap(m=>cartesDe(m).filter(f).map(c=>({...c,m}))))}
   // Tension : la pile est triée du plus doux au plus osé, on pioche autour de l'avancée de la partie.
   // Une carte perso sort une fois sur deux tant qu'il en reste.
   const pile=p.piles[k];if(k==='r')return pile.pop();
@@ -156,17 +169,17 @@ accueil(){
   return`<h1>Cap ou Pas</h1><p class="dim" style="text-align:center">Entre amis ou en couple</p>
   <div class="affiche" role="img" aria-label="Action ou vérité"><b>Action</b><b>Vérité</b></div>
   <div class="bas">${p?`<button class="go" data-go="jeu">Reprendre la partie</button><button class="sec" data-go="joueurs">Nouvelle partie</button>`:`<button class="go" data-go="joueurs">Jouer</button>`}
-  <div class="rang"><button class="sec" data-go="regles">Règles</button><button class="sec" data-go="cartes">Mes cartes</button><button class="sec" data-go="reglages">Options</button></div></div>`},
+  <div class="rang"><button class="sec" data-go="regles">Règles</button><button class="sec" data-go="cartes">Mes cartes</button><button class="sec" data-go="reglages">Options</button></div>${S.premium?'':`<button class="lien" data-go="premium">Débloquer tous les niveaux</button>`}</div>`},
 joueurs(){const n=S.joueurs.length;
   return`${tete('Qui joue ?')}<form class="ligne" data-form="nom"><input id="nom" maxlength="14" autocomplete="off" placeholder="Prénom" aria-label="Prénom" value="${esc(S.nom)}"><button class="sec" style="background:var(--m);color:var(--noir)" ${n>11?'disabled':''}>Ajouter</button></form>
   <p class="dim" role="status">${n>11?'12 joueurs, c’est complet.':n<2?`Ajoute encore ${2-n} joueur${n<1?'s':''} pour commencer.`:`${n} joueurs`}</p>
   <ul class="noms">${S.joueurs.map((j,i)=>`<li><span>${esc(j)}</span>${ic('x',`data-oter="${i}"`,'Retirer '+esc(j))}</li>`).join('')}</ul>
   <div class="bas"><button class="go" data-go="modes" ${n<2?'disabled':''}>Choisir le niveau</button></div>`},
 modes(){const d=S.mode==='chaos'&&S.mix.length>1?60:40;if(S.nb>d)S.nb=40;
-  return`${tete('Choisis le niveau','joueurs')}<div class="liste">${Object.entries(MODES).map(([m,[t,s]])=>`<button class="mode ${S.mode===m?'on':''}" style="--rouge:var(--c-${m})" data-mode="${m}" aria-pressed="${S.mode===m}"><span><h3>${t}</h3><small>${s}</small></span>${feu(m)}</button>`).join('')}</div>
-  ${S.mode==='chaos'?`<p>Niveaux à mélanger</p><div class="puces">${['chill','fun','dossiers','couple','hard'].map(m=>`<button class="${S.mix.includes(m)?'on':''}" data-mix="${m}" aria-pressed="${S.mix.includes(m)}">${MODES[m][0]}</button>`).join('')}</div>`:''}
-  <p>Nombre de tours</p><div class="rang">${[20,40,60].map(n=>`<button class="choix ${S.nb===n?'on':''}" data-nb="${n}" aria-pressed="${S.nb===n}" ${n>d?'disabled':''}>${n}</button>`).join('')}</div>${d<60?'<p class="dim">Pour 60 tours, choisis Chaos avec plusieurs niveaux.</p>':''}
-  <div class="bas"><button class="go" data-do="lancer">C’est parti</button></div>`},
+  return`${tete('Choisis le niveau','joueurs')}<div class="liste">${Object.entries(MODES).map(([m,[t,s]])=>`<button class="mode ${S.mode===m?'on':''}" style="--rouge:var(--c-${m})" data-mode="${m}" aria-pressed="${S.mode===m}"><span><h3>${t}</h3><small>${s}</small>${verrou(m)?'<em>Premium</em>':essai(m)?`<em>Essai gratuit de ${ESSAI_TOURS} tours</em>`:''}</span>${feu(m)}</button>`).join('')}</div>
+  ${S.mode==='chaos'&&S.premium?`<p>Niveaux à mélanger</p><div class="puces">${['chill','fun','dossiers','couple','hard'].map(m=>`<button class="${S.mix.includes(m)?'on':''}" data-mix="${m}" aria-pressed="${S.mix.includes(m)}">${MODES[m][0]}</button>`).join('')}</div>`:''}
+  ${verrou(S.mode)?'<p class="dim">Chaos mélange tous les niveaux et ajoute des règles surprises. Il fait partie du premium.</p>':essai(S.mode)?`<p class="dim">Tu peux essayer ce niveau pendant ${ESSAI_TOURS} tours, autant de fois que tu veux, avec une sélection de cartes.</p>`:`<p>Nombre de tours</p><div class="rang">${[20,40,60].map(n=>`<button class="choix ${S.nb===n?'on':''}" data-nb="${n}" aria-pressed="${S.nb===n}" ${n>d?'disabled':''}>${n}</button>`).join('')}</div>${d<60?'<p class="dim">Pour 60 tours, choisis Chaos avec plusieurs niveaux.</p>':''}`}
+  <div class="bas">${verrou(S.mode)?'<button class="go" data-go="premium">Débloquer Chaos</button>':`<button class="go" data-do="lancer">${essai(S.mode)?'Essayer':'C’est parti'}</button>${essai(S.mode)?'<button class="sec" data-go="premium">Débloquer tout le niveau</button>':''}`}</div>`},
 jeu(){const p=S.partie;if(!p||p.fini)return SCENES.accueil();
   const nom=i=>esc(p.noms[i]);
   const haut=`<header>${ic('menu','data-do="menu"','Menu de la partie')}<div style="flex:1"><div class="barre"><i style="width:${(p.i+1)/p.nb*100}%"></i></div><span class="dim">Tour ${p.i+1} sur ${p.nb}</span></div>${ic('undo',`data-do="annuler" ${avant?'':'disabled'}`,'Revenir à la carte précédente')}</header>
@@ -194,12 +207,16 @@ resultats(){const p=S.partie;if(!p)return SCENES.accueil();
   t[o[0]]='La légende de la soirée';prix(p.refus,'L’as de l’esquive');prix(p.votes,'La star des votes');prix(p.actions,'Toujours cap');prix(p.ok,'La sincérité même');
   const reste=melangeFixe(['La force tranquille','Le mystère de la soirée','Un potentiel caché','L’ambiance à l’état pur','Le joker du groupe','La bonne surprise','Le calme avant la tempête','Un grand cœur','La discrétion incarnée','Le futur champion','L’esprit de la fête','La revanche arrive'],p.nb+p.noms.length);
   return`${tete('Résultats')}<div class="liste">${o.map(i=>{const r=1+p.pts.filter(x=>x>p.pts[i]).length;return`<div class="score"><span class="gros">${r}</span><div><h3>${esc(p.noms[i])}</h3><span class="dim">${t[i]||reste.pop()}</span></div><span class="gros">${p.pts[i]}</span></div>`}).join('')}</div>
-  <div class="bas"><button class="go" data-do="rejouer">Rejouer</button><button class="sec" data-go="modes">Changer de niveau</button></div>`},
-cartes(){return`${tete('Mes cartes')}<form data-form="carte" style="display:grid;gap:12px"><select id="typ" aria-label="Type de carte"><option value="q">Vérité</option><option value="d" ${S.typ==='d'?'selected':''}>Action</option></select><select id="niv" aria-label="Niveau de la carte"><option value="tous">Tous les niveaux</option>${Object.keys(FEU).filter(m=>m!=='chaos').map(m=>`<option value="${m}" ${S.niv===m?'selected':''}>${MODES[m][0]}</option>`).join('')}</select><textarea id="txt" rows="3" maxlength="140" placeholder="Ex. : Raconte ta pire soirée." aria-label="Texte de la carte">${esc(S.txt)}</textarea><p class="dim">Écris {b} pour citer un autre joueur au hasard.</p><button class="go">Ajouter la carte</button></form>
+  <div class="bas">${p.essai&&!S.premium?`<p style="text-align:center">L’essai s’arrête ici. Il reste ${CARTES[p.mode].length-CARTES[p.mode].filter(c=>cartesDe(p.mode).includes(c)).length} cartes à découvrir dans ce niveau.</p><button class="go" data-go="premium">Continuer avec le premium</button><button class="sec" data-do="rejouer">Rejouer l’essai</button>`:'<button class="go" data-do="rejouer">Rejouer</button>'}<button class="sec" data-go="modes">Changer de niveau</button></div>`},
+cartes(){return`${tete('Mes cartes')}<form data-form="carte" style="display:grid;gap:12px"><select id="typ" aria-label="Type de carte"><option value="q">Vérité</option><option value="d" ${S.typ==='d'?'selected':''}>Action</option></select><select id="niv" aria-label="Niveau de la carte"><option value="tous">Tous les niveaux</option>${Object.keys(FEU).filter(m=>m!=='chaos').map(m=>`<option value="${m}" ${S.niv===m?'selected':''}>${MODES[m][0]}</option>`).join('')}</select><textarea id="txt" rows="3" maxlength="140" placeholder="Ex. : Raconte ta pire soirée." aria-label="Texte de la carte">${esc(S.txt)}</textarea><p class="dim">Écris {b} pour citer un autre joueur au hasard.</p>${S.premium||S.perso.length<PERSO_MAX?'<button class="go">Ajouter la carte</button>':`<p>Tu as tes ${PERSO_MAX} cartes gratuites.</p><button type="button" class="go" data-go="premium">Cartes illimitées avec le premium</button>`}</form>
   <button class="choix ${S.avecPerso?'on':''}" data-opt="avecPerso" aria-pressed="${S.avecPerso}">Mes cartes dans les parties : ${S.avecPerso?'oui':'non'}</button>
   ${S.perso.length?`<ul class="noms">${S.perso.map((c,i)=>`<li><span>${esc(c.x)}<br><small class="dim">${TYPES[c.t]}, ${MODES[c.niv]?.[0]||'tous les niveaux'}</small></span>${ic('x',`data-osupp="${i}"`,'Supprimer la carte')}</li>`).join('')}</ul>`:'<p>Tu n’as pas encore de carte. Ajoute des cartes que seul ton groupe peut comprendre.</p>'}`},
+premium(){const tot=Object.values(CARTES).flat().length,l=(a,b,c)=>`<tr><th scope="row">${a}</th><td>${b}</td><td>${c}</td></tr>`;
+  return`${tete('Premium')}<div class="affiche vente"><p class="gros">${S.premium?'Tout est débloqué':'Toute la soirée, sans limite'}</p><p>${S.premium?'Tu as accès à tout le jeu.':`${tot} cartes, tous les niveaux`}</p></div>
+  <table class="compare"><thead><tr><td></td><th scope="col">Gratuit</th><th scope="col">Premium</th></tr></thead><tbody>${l('Chill et Fun','Complet','Complet')}${l('Dossiers, Couple, Hard',`Essai ${ESSAI_TOURS} tours`,'Complet')}${l('Chaos','Non','Complet')}${l('Tes cartes',PERSO_MAX+' maximum','Illimité')}${l('Publicité','Aucune','Aucune')}</tbody></table>
+  <div class="bas">${S.premium?'<button class="go" data-go="modes">Choisir un niveau</button>':`<p style="text-align:center">Un seul achat, pas d’abonnement.</p><button class="go" data-do="acheter">Tout débloquer pour ${PRIX}</button><button class="sec" data-go="joueurs">Continuer gratuitement</button>`}</div>`},
 regles(){return`${tete('Règles du jeu')}<ol class="regles"><li>Entrez les prénoms et choisissez un niveau.</li><li>La roue désigne un joueur. Il choisit action ou vérité.</li><li>Il fait le défi ou répond : 1 point gagné.</li><li>S’il refuse, il perd 1 point et reçoit un petit gage.</li><li>Pour une action à deux, l’autre joueur peut refuser : personne ne perd de point et une autre carte sort.</li><li>Les cartes deviennent plus osées au fil de la partie.</li><li>Chacun peut changer de carte 2 fois par partie.</li><li>Tous les 5 tours, une carte fait jouer tout le monde.</li><li>À la fin, le plus grand score gagne.</li></ol><p>Chacun a le droit de refuser, toujours. On joue pour rire, pas pour mettre mal à l’aise.</p><div class="bas"><button class="go" data-go="joueurs">Jouer</button></div>`},
-reglages(){return`${tete('Options')}${[['son','Son'],['vib','Vibration']].map(([k,l])=>`<button class="choix ${S[k]?'on':''}" data-opt="${k}" aria-pressed="${S[k]}">${l} : ${S[k]?'oui':'non'}</button>`).join('')}<p class="dim">Les prénoms et tes cartes restent sur ce téléphone.</p>`}
+reglages(){return`${tete('Options')}${[['son','Son'],['vib','Vibration']].map(([k,l])=>`<button class="choix ${S[k]?'on':''}" data-opt="${k}" aria-pressed="${S[k]}">${l} : ${S[k]?'oui':'non'}</button>`).join('')}${TEST?`<button class="choix ${S.premium?'on':''}" data-opt="premium" aria-pressed="${S.premium}">Premium (test) : ${S.premium?'oui':'non'}</button>`:S.premium?'<p>Premium activé. Merci !</p>':'<button class="sec" data-go="premium">Voir le premium</button>'}<p class="dim">Les prénoms et tes cartes restent sur ce téléphone.</p>`}
 };
 const melangeFixe=(a,n)=>a.map((_,i)=>a[(i+n)%a.length]);
 
@@ -221,6 +238,7 @@ dlg.addEventListener('submit',e=>{e.preventDefault();dlg.close(e.submitter?.valu
 const adulte=async()=>await demander('<h2>Réservé aux adultes</h2><p>Ce niveau parle de sexe et de séduction. Est-ce que tous les joueurs ont 18 ans ou plus ?</p><button class="go" value="oui">Oui, tous</button><button class="sec" value="">Non</button>')==='oui';
 
 const ACTIONS={
+  async acheter(){if(!await payer())return;S.premium=true;save();bip(523,659,784,1047);rendre()},
   lancer,
   async rejouer(){if(source().some(m=>ADULTE.includes(m))){if(!await adulte())return}if(S.joueurs.length<2)return aller('joueurs');lancer()},
   fait(p,c){memo();point(c.a,1);p.ok[c.a]++;if(estAction(c))p.actions[c.a]++;bip(660,880);suivante()},
@@ -267,7 +285,7 @@ app.addEventListener('submit',e=>{e.preventDefault();
   if(e.target.dataset.form==='nom'){const n=S.nom.trim();if(!n||S.joueurs.length>11)return;
     if(S.joueurs.some(j=>j.toLowerCase()===n.toLowerCase())){$('[role=status]').textContent=`${n} est déjà dans la partie. Ajoute une lettre pour les différencier.`;return}
     S.joueurs.push(n);S.nom='';save();bip(600);rendre();$('#nom').focus()}
-  else{const x=S.txt.trim();if(!x)return;S.perso.unshift({t:S.typ,x,niv:S.niv,perso:1});S.txt='';save();bip(600);rendre()}
+  else{const x=S.txt.trim();if(!x||!S.premium&&S.perso.length>=PERSO_MAX)return;S.perso.unshift({t:S.typ,x,niv:S.niv,perso:1});S.txt='';save();bip(600);rendre()}
 });
 rendre();
 if('serviceWorker'in navigator&&location.protocol==='https:')try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch{}
