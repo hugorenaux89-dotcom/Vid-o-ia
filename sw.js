@@ -1,5 +1,5 @@
 // Réseau d'abord, copie locale si pas d'Internet.
-const C = 'capoupas-7';
+const C = 'capoupas-9';
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(['./', 'cartes.js', 'manifest.webmanifest', 'icone.svg'])).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {
