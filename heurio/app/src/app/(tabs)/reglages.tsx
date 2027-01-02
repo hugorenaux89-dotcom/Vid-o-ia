@@ -7,6 +7,7 @@ import { JOURS } from '../../calcul/format';
 import { useHeurio } from '../../donnees/etat';
 import { creerSauvegarde, donneesVides, lireSauvegarde } from '../../donnees/modele';
 import { Bouton, Carte, ChampHeure, Ecran, Interrupteur, Lien, Puces, s, Texte } from '../../ui/composants';
+import { ESSAI } from '../../ui/essai';
 import { avertir, confirmer } from '../../ui/dialogue';
 import { useTheme } from '../../ui/theme';
 
@@ -45,7 +46,7 @@ export default function Reglages() {
       <Texte genre="titre">Réglages</Texte>
       <Carte><Lien titre="Mes missions" detail="Taux horaire, horaires habituels, primes" onPress={() => router.push('/missions')} /></Carte>
       <Carte>
-        {web ? <Texte>Le rappel quotidien marche seulement sur téléphone.</Texte> : (
+        {web ? <Texte>Le rappel quotidien marche seulement dans l’application installée.</Texte> : (
           <Interrupteur nom="Rappel quotidien" aide="Seulement si ta journée n’est pas remplie." valeur={r.rappelActif} onChange={rappel} />
         )}
         {refuse ? (
@@ -79,7 +80,7 @@ export default function Reglages() {
       </Carte>
       <Carte>
         <Texte genre="sous">Mes données</Texte>
-        <Texte genre="doux">Tes heures sont seulement sur ce téléphone. Garde une sauvegarde au cas où tu le perds ou le changes.</Texte>
+        <Texte genre="doux">{ESSAI ? 'Version d’essai : tes heures sont enregistrées dans l’espace privé de cette page, sur ton compte Claude.' : 'Tes heures sont seulement sur ce téléphone. Garde une sauvegarde au cas où tu le perds ou le changes.'}</Texte>
         <Bouton titre="Sauvegarder mes données" onPress={sauver} />
         <Bouton genre="contour" titre="Restaurer une sauvegarde" onPress={restaurer} />
         <Bouton genre="danger" titre="Effacer toutes mes données" onPress={effacer} />

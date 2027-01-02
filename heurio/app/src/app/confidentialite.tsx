@@ -1,6 +1,19 @@
+import { ESSAI } from '../ui/essai';
 import { Carte, Ecran, Texte } from '../ui/composants';
 
 export default function Confidentialite() {
+  if (ESSAI) {
+    return (
+      <Ecran>
+        <Carte>
+          <Texte genre="sous">Version d’essai</Texte>
+          <Texte>Ici, tes missions, tes heures et ton taux horaire sont enregistrés dans l’espace privé de cette page, sur ton compte Claude. Une autre personne qui ouvrirait ce lien ne verrait pas tes heures.</Texte>
+          <Texte>Dans la vraie application, tout restera sur ton téléphone.</Texte>
+          <Texte>« Effacer toutes mes données », dans Réglages, vide ce qui est enregistré ici.</Texte>
+        </Carte>
+      </Ecran>
+    );
+  }
   return (
     <Ecran>
       <Carte>

@@ -6,6 +6,7 @@ import { CONDITIONS_DEFAUT } from '../calcul/types';
 import { lundiDe } from '../calcul/temps';
 import { nouvelId, useHeurio } from '../donnees/etat';
 import { Bouton, Champ, ChampHeure, ChampPause, Ecran, Erreur, Texte } from '../ui/composants';
+import { ESSAI } from '../ui/essai';
 import { SUP, useTheme } from '../ui/theme';
 
 export default function Accueil() {
@@ -52,6 +53,7 @@ export default function Accueil() {
         <>
           <Texte genre="titre">Note tes heures. Vérifie ta paie.</Texte>
           <Texte>Trois questions, et c’est bon. Pas de compte à créer.</Texte>
+          {ESSAI ? <Texte genre="petit">Version d’essai : tes heures et ton taux sont enregistrés dans l’espace privé de cette page, sur ton compte Claude.</Texte> : null}
           <Champ nom="Où travailles-tu en ce moment ?" valeur={nom} onChange={setNom} exemple="Entrepôt, usine, chantier…" />
         </>
       ) : etape === 1 ? (

@@ -17,6 +17,10 @@ npm test
 npm run types
 ```
 
+## Version d'essai par lien
+
+`sh essai/preparer.sh DOSSIER` crée une page web autonome (navigation et enregistrement adaptés). Le dossier ne doit pas exister.
+
 ## Organisation
 
 - `src/calcul` : calculs d'heures et de paie, sans interface.
