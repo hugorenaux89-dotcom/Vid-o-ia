@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr" data-niv="chaos"><head><meta charset="utf-8">
 <title>Action ou Vérité : Sans Pitié</title>
-<meta name="claude:search" content="Jeu d'action ou vérité en français pour soirées entre adultes, de 2 à 12 joueurs sur un seul téléphone. On entre les prénoms, on choisit un niveau (Chill, Fun, Dossiers, Couple 18+, Hard 18+ ou Chaos), une roue de casino désigne un joueur, puis il choisit une carte Action ou Vérité qui se retourne. Ambiance nuit, rouge profond et ivoire, cartes à jouer. Party game avec points, gages, duels et chrono.">
+<meta name="claude:search" content="Jeu d'action ou vérité en français pour soirées entre adultes, de 2 à 12 joueurs sur un seul téléphone. On entre les prénoms, on choisit un niveau (Chill, Fun, Dossiers, Couple, Hard ou Chaos), une roue de casino désigne un joueur, puis il choisit une carte Action ou Vérité qui se retourne. Ambiance nuit, rouge profond et ivoire, cartes à jouer. Party game avec points, gages, duels et chrono.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0b0608">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icone.svg">
@@ -122,7 +122,7 @@ dialog::backdrop{background:#080305d9}dialog form{display:grid;gap:15px}dialog{-
 <script>{
 const $=s=>document.querySelector(s),app=$('#app'),dlg=$('#dlg');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const MODES={chill:['Chill','Pour lancer la soirée'],fun:['Fun','Pour se lâcher un peu'],dossiers:['Dossiers','Secrets et moments gênants'],couple:['Couple','Romantique et complice, 18 ans et plus'],hard:['Hard','Vérités qui piquent, 18 ans et plus'],chaos:['Chaos','Tout se mélange, les règles changent']};
+const MODES={chill:['Chill','Pour lancer la soirée'],fun:['Fun','Pour se lâcher un peu'],dossiers:['Dossiers','Secrets et moments gênants'],couple:['Couple','Romantique et complice'],hard:['Hard','Les vérités qui piquent'],chaos:['Chaos','Tout se mélange, les règles changent']};
 const TYPES={q:'Vérité',d:'Action',c:'Action chrono',k:'Action à deux',j:'Je n’ai jamais',v:'Vote',u:'Duel',r:'Règle surprise'};
 // Durée du chrono : celle écrite sur la carte (« 20 secondes »), sinon 30 s pour les actions chrono
 const duree=c=>c.t==='q'?0:+(c.x.match(/(\d+)\s+secondes?/)?.[1]||(c.t==='c'?30:0));
@@ -295,7 +295,7 @@ addEventListener('hashchange',()=>{if(scene()===vue)return;dlg.close();rendre()}
 // Fenêtre : renvoie la valeur du bouton touché
 const demander=html=>new Promise(r=>{dlg.returnValue='';dlg.innerHTML=`<form method="dialog">${html}</form>`;dlg.onclose=()=>r(dlg.returnValue);dlg.showModal()});
 dlg.addEventListener('submit',e=>{e.preventDefault();dlg.close(e.submitter?.value||'')});
-const adulte=async()=>await demander('<h2>Réservé aux adultes</h2><p>Ce niveau parle de séduction et de vie amoureuse. Est-ce que tous les joueurs ont 18 ans ou plus ?</p><button class="go" value="oui">Oui, tous</button><button class="sec" value="">Non</button>')==='oui';
+const adulte=async()=>await demander('<h2>Réservé aux adultes</h2><p>Ce niveau parle d’amour et d’ex. Est-ce que tous les joueurs ont 18 ans ou plus ?</p><button class="go" value="oui">Oui, tous</button><button class="sec" value="">Non</button>')==='oui';
 
 const ACTIONS={
   async acheter(){if(!await payer())return;S.premium=true;save();bip(523,659,784,1047);if(S.partie?.phase==='mur')aller('jeu');else rendre()},

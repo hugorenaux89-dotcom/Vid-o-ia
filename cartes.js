@@ -309,20 +309,20 @@ k|Donne à manger à {b} les yeux fermés. Vise bien.
 k|Danse collé à {b} pendant 20 secondes.
 k1|Chuchote quelque chose de troublant à l'oreille de {b}.
 k3|Embrasse {b} pendant 5 secondes.
-k|Souffle doucement dans le cou de {b} pendant 5 secondes.
+k|Fixe {b} en silence. Le premier qui rougit a perdu.
 k|Laisse {b} te faire une trace de rouge à lèvres, ou un bisou sur la joue.
 k1|Caresse les cheveux de {b} jusqu'au prochain tour.
 k1|Regarde {b} dans les yeux, à 5 centimètres, pendant 15 secondes.
-k3|Fais ta danse la plus séductrice devant {b} pendant 20 secondes, sans rire.
+k3|Fais une parade amoureuse d'oiseau devant {b} pendant 20 secondes, sans rire.
 k|Embrasse la main de {b}, puis remonte jusqu'au coude.
-k3|Fais un bisou à {b} tout près des lèvres.
+k3|Fais un baisemain à {b}, à genoux, comme dans un film.
 k|Devine quelle partie du visage de {b} tu touches, les yeux fermés.
 k|Laisse {b} te prendre un accessoire. Tu le récupères dans 3 tours.
 k3|Nourris {b} comme dans un film romantique, sans casser le regard.
 k|Fais un bisou sur le front de {b}, comme dans un adieu de cinéma.
-k1|Masse un pied de {b} pendant 20 secondes.
+k1|Masse la main de {b} pendant 20 secondes.
 k|Échange tes chaussures avec {b}, si elles vous vont.
-k|Laisse {b} te donner un ordre ridicule. Tu obéis pendant 1 tour.
+k|Laisse {b} choisir ton accent pendant 1 tour.
 k3|Tiens un glaçon avec {b}, main dans la main. Le premier qui lâche a perdu la face.
 k1|Fais un câlin de 15 secondes à {b}, sans parler.
 k|Passe la main dans les cheveux de {b}, lentement, sans rire.
@@ -351,7 +351,7 @@ q|Quelle est la chose la plus folle que tu as faite pour séduire ?
 q|Quel joueur a le plus de charme, selon toi ?
 q|As-tu déjà été tenté par l'infidélité ?
 d|Chuchote le début d'une histoire d'amour interdite. Coupe au meilleur moment.
-k|Assieds-toi sur les genoux de {b} pendant 2 tours.
+k|Reste épaule contre épaule avec {b} pendant 2 tours.
 d|Danse comme si ton crush te regardait, pendant 15 secondes.
 d|Chuchote à {b} ce que tu trouves le plus attirant chez cette personne.
 d|Raconte ton rêve le plus gênant, sans donner de nom.
@@ -368,7 +368,7 @@ q|Quelle est ta plus longue période de célibat ?
 q|As-tu déjà eu un faible pour quelqu'un présent ce soir ?
 q|Quelle est la phrase de drague la plus osée que tu as envoyée par message ?
 q|Quelle est la plus belle rencontre que tu as faite en soirée ?
-q|As-tu déjà pensé à quelqu'un d'autre au mauvais moment ?
+q|As-tu déjà appelé quelqu'un par le prénom de ton ex ?
 q|Quelle petite attention te donne des frissons ?
 q|Plutôt dire « je t'aime » en premier ou attendre ? Justifie.
 q|Quelle est ta technique de drague la plus efficace ?
@@ -406,10 +406,10 @@ q|Dans quel endroit aimerais-tu embrasser {b} ?
 q|À quel moment de la journée {b} te manque le plus ?
 q3|Quel rêve à deux n'as-tu jamais avoué à {b} ?
 q|Connais-tu le nombre d'ex de {b} ? Et {b}, le tien ?
-q|Quelle tenue de {b} te rend fou ou folle ?
+q|Quel look de {b} te fait craquer ?
 q3|Qu'aimerais-tu vivre avec {b}, sans oser le dire ?
 q|Quel geste de {b} te fait craquer tout de suite ?
-q|As-tu déjà pensé à {b} à un moment vraiment gênant ?
+q|As-tu déjà parlé de {b} sans pouvoir t'arrêter ?
 q1|Quel a été votre meilleur baiser ?
 q|Plutôt {b} qui organise les rendez-vous, ou toi ?
 q|Quel message aimerais-tu recevoir de {b} demain matin ?
@@ -419,14 +419,14 @@ k|Embrasse {b} sur le front, la joue et la main.
 k1|Danse un slow avec {b} pendant 30 secondes.
 k|Chuchote ton plus beau souvenir à l'oreille de {b}.
 k3|Remets {b} en beauté : cheveux, col, sourire. Prends ton temps.
-k3|Masse un pied de {b} pendant 20 secondes, sans grimace.
-k|Embrasse le cou de {b} pendant 10 secondes.
+k3|Masse les mains de {b} pendant 20 secondes.
+k|Fais un bisou sur chaque joue de {b}, très lentement.
 k1|Caresse le visage de {b} les yeux fermés.
-k3|Invite {b} à danser comme au premier soir, collés serrés.
+k3|Invite {b} à danser comme au premier soir.
 k|Embrasse {b} sans utiliser tes mains.
 k3|Fais un bisou dans le cou de {b}, sans le ou la chatouiller.
 k|Masse le dos de {b} pendant 30 secondes.
-k|Frôle les lèvres de {b} sans l'embrasser, pendant 10 secondes.
+k|Nez contre nez avec {b} pendant 10 secondes. Le premier qui rit a perdu.
 k3|Yeux fermés, {b} te fait un bisou surprise sur la joue ou la main.
 k|Partage un dessert ou un verre d'eau avec {b}, comme dans un film.
 k1|Prends {b} dans tes bras jusqu'au prochain tour.
