@@ -40,6 +40,18 @@ const SC = {
   n_sante: { d: 4, js: 'X.Forme.forme()', A: [defile(.9, 1.6, 620)] },
   n_manger: { d: 4, js: "S.repas[j]=[{n:'Tartines et yaourt',k:420,p:16,c:58,l:12,s:0},{n:'Riz, poulet, brocolis',k:640,p:42,c:80,l:14,s:1}];X.Repas.nutrition()", A: [defile(.4, 1.6, 620)] },
   n_sports: { d: 4.4, js: 'S.sports=[];X.Course.choisirSports()', A: [tape(.6, '.coches button >> 0'), tape(1.1, '.coches button >> 2'), defile(1.3, .5, 330), tape(2, '.coches button >> 9'), tape(2.5, '.coches button >> 11'), defile(2.7, .5, 330), tape(3.4, '.coches button >> 13')] },
+  // la vidéo qui explique Ravigo (scene-guide.js, SORTIE=tmp/pub9)
+  g_niveau: { d: 4, neuf: 1, js: 'X.choisir()', A: [defile(.35, .5, 190), tape(1, '[data-d=pompes][data-n="3"]'), tape(1.6, '[data-d=tractions][data-n="1"]'), defile(1.9, .5, 330), tape(2.6, '[data-d=squats][data-n="5"]'), tape(3.2, '[data-d=abdos][data-n="3"]')] },
+  g_menu: { d: 5.6, js: 'X.Defis.actualiser();S.cartes.paquets=0;X.accueil()', A: [tape(1.25, '[data-o=bouger]'), tape(2.25, '[data-o=nutri]'), tape(3.25, '[data-o=sante]'), tape(4.25, '#noter')] },
+  g_jour: { d: 5, js: 'X.Defis.actualiser();S.boire[j]=125;S.cartes.paquets=0;S.pas[j]=5200;X.accueil()', A: [defile(.8, 1, 520), tape(2.3, '#t-eau .act'), tape(3, '#t-eau .act'), tape(3.7, '#t-eau .act')] },
+  g_manger: { d: 4.4, js: "S.repas[j]=[{n:'Tartines et yaourt',k:420,p:16,c:58,l:12,s:0},{n:'Riz, poulet, brocolis',k:640,p:42,c:80,l:14,s:1}];X.Repas.nutrition()", A: [defile(1.3, 1.6, 560)] },
+  g_sante: { d: 4.4, js: 'X.Forme.forme()', A: [defile(1.3, 1.8, 620)] },
+  g_plus: { d: 3.4, js: "X.Defis.actualiser();S.cartes.paquets=0;X.accueil()", A: [tape(.5, '#noter'), tape(2.3, 'dialog [data-n=eau]')] },
+  g_defis: { d: 4, le: [2027, 0, 10], js: "S.cartes.paquets=0;S.miens=[];X.defis('grands')", A: [defile(.5, 1, 690), tape(3, '[data-p=sport]')] },
+  g_ecrire: { d: 9.4, js: 'S.miens=[];S.courts={};X.creer()', A: [tape(.5, '#dit'), { t: .8, ecrit: '20 pompes, lire 10 pages et boire 2 litres d’eau pendant 1 mois', d: 2.9 }, tape(4.1, '#go'), tape(5.5, '[data-k="1"] >> 0'), defile(6, .9, 700), tape(7.4, '#go')] },
+  g_bingo: { d: 2.4, js: "for(const k of ['2026-12-28','2027-01-04','2027-01-11'])S.cartes.recus['contre-'+k]=1;X.pageBingo()", A: [tape(.3, '.bingo button[aria-pressed=false] >> 0'), tape(.75, '.bingo button[aria-pressed=false] >> 0'), tape(1.2, '.bingo button[aria-pressed=false] >> 0')] },
+  g_des: { d: 2.4, js: 'X.pageDes()', A: [tape(.4, '#re')] },
+  g_myst: { d: 2.4, js: 'X.pageMystere()', A: [tape(.5, '#go')] },
   exos: { d: 2.8, js: 'X.seances()', A: [defile(.35, 2, 520)] },
   defis: { d: 2.6, le: [2027, 0, 1], js: 'S.cartes.paquets=0;X.defis()', A: [defile(1, 1.2, 300)] },
   mois: { d: 2.4, le: [2027, 0, 14], js: "S.mois={'2027-01':{t:1,q:'pompes',but:1000,de:'2027-01-01',ok:null}};for(let i=0;i<13;i++)S.parJour[M.ajout(j,-i)]={pompes:i%3===2?0:52};X.pageMois()", A: [] },
@@ -73,6 +85,7 @@ async function filmer(b, nom) {
       if ((a.sel || a.txt || a.fruit) && !a.fini && t >= a.t) { a.fini = 1; const r = await trouve(a); if (!r) { manque.push(a.sel || a.txt || 'fruit'); continue; } doigts.push([a.t, Math.round(r[0]), Math.round(r[1])]); await p.evaluate(() => { const e = document.querySelector('.__c'); if (e.tagName !== 'LABEL' && !(e.id || '').startsWith('ph')) e.click(); }); }
       if (a.js && !a.fini && t >= a.t) { a.fini = 1; await p.evaluate(a.js); } if (a.photo && !a.fini && t >= a.t) { a.fini = 1; await p.setInputFiles('#f1', R + '/outils/pub/photos/assiette.jpg'); await p.evaluate(() => new Promise(r => { const c = new MessageChannel(); let n = 0; c.port1.onmessage = () => ++n > 400 ? r() : c.port2.postMessage(0); c.port2.postMessage(0); })); }
       if (a.dechire && t >= a.t && t <= a.t + a.dechire + .1) { const r = a.r ??= await trouve(a), k = lis((t - a.t) / a.dechire), x = r[0] - r[2] * .4 + r[2] * .8 * k, y = r[1] - r[3] * .4; if (!a.g) { a.g = 1; doigts.push([a.t, Math.round(x), Math.round(y), a.dechire, Math.round(r[0] + r[2] * .4)]); } await p.evaluate(([x, y, d]) => { const e = document.querySelector('#pq'); e.dispatchEvent(new PointerEvent(d ? 'pointerdown' : 'pointermove', { clientX: x, clientY: y, pointerId: 1, bubbles: true, cancelable: true })); }, [x, y, a.pose ? 0 : 1]); a.pose = 1; } }
+    for (const a of A) if (a.ecrit && t >= a.t && !a.fini) { const n = Math.min(a.ecrit.length, Math.ceil((t - a.t) / a.d * a.ecrit.length)); await p.evaluate(x => { const z = document.querySelector('#dit'); z.value = x; z.oninput(); }, a.ecrit.slice(0, n)); if (n === a.ecrit.length) a.fini = 1; }
     if (o.court) for (let q = 0; q < 5; q++) { km += 9; await p.evaluate(([la, lo]) => { window.__gps?.({ coords: { latitude: la, longitude: lo, accuracy: 5, speed: 3 }, timestamp: Date.now() }); }, ici(km)); await pas(2900); }
     await pas(1000 / F); if ((!o.fixe && !V.DERNIERE) || i === N - 1) await p.screenshot({ path: `${P}/${nom}-${String(o.fixe || V.DERNIERE ? 0 : i).padStart(3, '0')}.jpg`, type: 'jpeg', quality: 90 }); }
   fs.writeFileSync(`${P}/${nom}.json`, JSON.stringify({ n: o.fixe ? 1 : N, doigts })); console.log(nom, N, manque.length ? 'MANQUE ' + manque.join() : '', er.join(' | ')); await c.close();
