@@ -3,10 +3,11 @@ import { useState } from 'react';
 import { Linking, Platform, Pressable, Text, View } from 'react-native';
 import { choisirFichier, envoyerFichier } from '../../appareil/fichiers';
 import { demanderAutorisation } from '../../appareil/rappel';
-import { JOURS } from '../../calcul/format';
+import { COTISATIONS_DEFAUT } from '../../calcul/bilan';
+import { centiemes, JOURS, lireCentiemes, pourcent } from '../../calcul/format';
 import { useHeurio } from '../../donnees/etat';
 import { creerSauvegarde, donneesVides, lireSauvegarde } from '../../donnees/modele';
-import { Bouton, Carte, ChampHeure, Ecran, Interrupteur, Lien, Puces, s, Texte } from '../../ui/composants';
+import { Bouton, Carte, Champ, ChampHeure, Ecran, Interrupteur, Lien, Puces, s, Texte } from '../../ui/composants';
 import { ESSAI } from '../../ui/essai';
 import { avertir, confirmer } from '../../ui/dialogue';
 import { useTheme } from '../../ui/theme';
@@ -14,6 +15,7 @@ import { useTheme } from '../../ui/theme';
 export default function Reglages() {
   const { d, jour, active, reglages: r, regler, remplacer } = useHeurio();
   const { c } = useTheme();
+  const [retenue, setRetenue] = useState(() => centiemes(r.cotisations));
   const [refuse, setRefuse] = useState(false);
   const web = Platform.OS === 'web';
 
@@ -76,6 +78,12 @@ export default function Reglages() {
             </View>
           </>
         ) : null}
+      </Carte>
+      <Carte>
+        <Texte genre="sous">Salaire net estimé</Texte>
+        <Champ nom="Cotisations retirées du brut" valeur={retenue} suffixe="%" clavier="decimal-pad" max={5}
+          onChange={(t) => { setRetenue(t); const v = lireCentiemes(t); if (v !== null && v < 10_000) regler({ cotisations: v }); }}
+          aide={`En général autour de ${pourcent(COTISATIONS_DEFAUT)}. C’est le net avant impôt : ta fiche de paie te donnera le chiffre exact.`} />
       </Carte>
       <Carte>
         <Texte genre="sous">Apparence</Texte>

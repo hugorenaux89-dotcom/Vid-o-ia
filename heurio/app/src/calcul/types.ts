@@ -51,6 +51,19 @@ export interface JourSpecial {
   type: TypeJour;
 }
 
+/** Ce que la personne recopie de sa fiche de paie ; null pour une ligne absente. Heures en minutes, montants en centimes. */
+export interface Fiche {
+  /** « mission-AAAA-MM » : une fiche par mission et par mois. */
+  id: string;
+  missionId: string;
+  mois: string;
+  normales: number | null;
+  sup: number | null;
+  brut: number | null;
+  ifm: number | null;
+  iccp: number | null;
+}
+
 export const CONDITIONS_DEFAUT = {
   taux: null, seuil1: 2100, seuil2: 2580, maj1: 2500, maj2: 5000, ifm: 1000, iccp: 1000, primeJour: 0, fraisJour: 0,
 } as const;

@@ -19,6 +19,8 @@ export const MIGRATIONS = [
    CREATE TABLE jours (id TEXT PRIMARY KEY, type TEXT NOT NULL);
    CREATE TABLE reglages (id TEXT PRIMARY KEY, theme TEXT NOT NULL, rappelActif INTEGER NOT NULL, rappelHeure INTEGER NOT NULL, rappelJours TEXT NOT NULL);`,
   `CREATE TABLE plannings (id TEXT PRIMARY KEY, depuis TEXT NOT NULL, jusquau TEXT, rempli TEXT NOT NULL, semaine TEXT NOT NULL);`,
+  `CREATE TABLE fiches (id TEXT PRIMARY KEY, missionId TEXT NOT NULL, mois TEXT NOT NULL, normales INTEGER, sup INTEGER, brut INTEGER, ifm INTEGER, iccp INTEGER);
+   ALTER TABLE reglages ADD COLUMN cotisations INTEGER NOT NULL DEFAULT 2200;`,
 ];
 
 export function depotSqlite(p: Pilote): Depot {

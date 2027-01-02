@@ -19,6 +19,7 @@ function Navigation() {
           <Stack.Screen name="missions" options={{ title: 'Mes missions' }} />
           <Stack.Screen name="mission" options={{ title: 'Mission' }} />
           <Stack.Screen name="planning" options={{ title: 'Mon planning' }} />
+          <Stack.Screen name="fiche" options={{ title: 'Ma fiche de paie' }} />
           <Stack.Screen name="confidentialite" options={{ title: 'Confidentialité' }} />
         </Stack.Protected>
         <Stack.Protected guard={!pret}>

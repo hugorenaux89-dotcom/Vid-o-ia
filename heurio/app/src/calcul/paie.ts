@@ -115,6 +115,21 @@ export function totalSemaine(mission: Mission, conditions: Conditions[], creneau
   return r;
 }
 
+export interface Journee { date: DateJour; total: number; sup: number }
+/** Heures de chaque jour de la semaine, de lundi à dimanche. */
+export function joursSemaine(mission: Mission, conditions: Conditions[], creneaux: Creneau[], date: DateJour): Journee[] {
+  const lundi = lundiDe(date);
+  const r = Array.from({ length: 7 }, (_, i): Journee => ({ date: ajouterJours(lundi, i), total: 0, sup: 0 }));
+  const proches = creneaux.filter((c) => c.date >= ajouterJours(lundi, -1) && c.date <= r[6].date);
+  for (const p of repartir(mission, conditions, proches)) {
+    const j = r.find((x) => x.date === p.jour);
+    if (!j) continue;
+    j.total += p.minutes;
+    if (p.palier) j.sup += p.minutes;
+  }
+  return r;
+}
+
 export interface LigneHeures { palier: Palier; minutes: number; taux: number; majoration: number; montant: number }
 export interface LigneJours { jours: number; parJour: number; montant: number }
 export interface LigneIndemnite { pourcent: number; base: number; montant: number }
@@ -137,8 +152,10 @@ export interface Paie {
 
 const somme = (l: { montant: number }[]) => l.reduce((t, x) => t + x.montant, 0);
 
-/** `mois` (AAAA-MM) limite le calcul à un mois ; sans lui, toute la mission est comptée. */
-export function calculerPaie(mission: Mission, conditions: Conditions[], creneaux: Creneau[], mois?: string): Paie {
+/** `periode` limite le calcul à un mois (AAAA-MM) ou à une semaine (date de son lundi) ; sans elle, toute la mission est comptée. */
+export function calculerPaie(mission: Mission, conditions: Conditions[], creneaux: Creneau[], periode?: string): Paie {
+  const semaine = periode?.length === 10;
+  const dedans = (jour: DateJour) => !periode || (semaine ? lundiDe(jour) : moisDe(jour)) === periode;
   const siennes = conditions.filter((c) => c.missionId === mission.id);
   const siens = creneaux.filter((c) => c.missionId === mission.id);
   const paie: Paie = {
@@ -147,7 +164,7 @@ export function calculerPaie(mission: Mission, conditions: Conditions[], creneau
   for (const p of repartir(mission, siennes, siens)) {
     // Heures normales : mois du jour travaillé. Heures sup : mois du dimanche de la semaine.
     const jour = p.palier ? ajouterJours(p.lundi, 6) : p.jour;
-    if (mois && moisDe(jour) !== mois) continue;
+    if (!dedans(jour)) continue;
     paie.minutes += p.minutes;
     if (p.palier) paie.minutesSup += p.minutes;
     const { taux, maj1, maj2 } = p.conditions;
@@ -163,7 +180,7 @@ export function calculerPaie(mission: Mission, conditions: Conditions[], creneau
   for (const l of paie.heures) l.montant = diviser(l.minutes * l.taux * (10_000 + l.majoration), 600_000);
   paie.heures.sort((a, b) => a.palier - b.palier || a.taux - b.taux);
 
-  const jours = [...new Set(siens.map((c) => c.date))].filter((d) => !mois || moisDe(d) === mois).sort();
+  const jours = [...new Set(siens.map((c) => c.date))].filter(dedans).sort();
   const ajouter = (lignes: LigneJours[], parJour: number) => {
     if (!parJour) return;
     const l = lignes.find((x) => x.parJour === parJour);

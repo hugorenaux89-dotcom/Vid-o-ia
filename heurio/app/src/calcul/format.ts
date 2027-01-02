@@ -21,6 +21,17 @@ export function lireHeure(t: string): number | null {
   return (h % 24) * 60 + min;
 }
 
+/** Durée d'une fiche de paie : 151,67 (centièmes d'heure), 151 h 40, 151:40 ou 45 min. */
+export function lireDuree(t: string): number | null {
+  const s = t.toLowerCase().replace(/\s/g, '');
+  const min = /^(\d{1,4})min$/.exec(s);
+  if (min) return Number(min[1]);
+  const m = /^(\d{1,4})[h:](\d{2})?$/.exec(s);
+  if (m) return Number(m[2] ?? 0) < 60 ? Number(m[1]) * 60 + Number(m[2] ?? 0) : null;
+  const c = lireCentiemes(s);
+  return c === null ? null : Math.round((c * 60) / 100);
+}
+
 export function euros(centimes: number): string {
   const e = String(Math.floor(centimes / 100)).replace(/\B(?=(\d{3})+$)/g, '\u202f');
   return `${e},${p2(centimes % 100)}\u00a0€`;

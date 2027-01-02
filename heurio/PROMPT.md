@@ -10,7 +10,7 @@ Heurio s'adresse aux **intérimaires en France**. Chaque jour, ils notent leurs 
 
 - **Promesse :** « Note tes heures. Vérifie ta paie. »
 - **Cible :** intérimaires en logistique, industrie et BTP, qui changent souvent de mission, d'agence et d'horaires, et travaillent parfois de nuit.
-- **Hors de la version 1 :** gestion d'équipe, GPS, QR code, factures, recherche de missions, salaire net. Les serveurs viendront dans une version 2.
+- **Hors de la version 1 :** gestion d'équipe, GPS, QR code, factures, recherche de missions. Les serveurs viendront dans une version 2.
 
 ## 2. Ce qui existe déjà
 
@@ -26,10 +26,10 @@ Inspire-toi des bonnes idées, sans copier les textes, les écrans ni les logos.
 
 Navigation en bas avec 4 onglets : **Aujourd'hui, Calendrier, Paie, Réglages**.
 
-1. **Premier lancement (3 étapes au plus)** : nom de la mission, taux horaire brut, puis planning de la semaine (jours, horaires, pause) avec sa date de fin. L'app remplit ensuite chaque journée toute seule après l'heure de fin ; la personne ne change que les jours différents. Pas de création de compte. Le taux peut être ajouté plus tard.
-2. **Aujourd'hui** : la mission en cours et un gros bouton « Comme d'habitude » qui enregistre les horaires habituels en un geste. Sinon : début, fin, pause. En dessous, le total de la semaine, avec les heures sup en jaune.
-3. **Calendrier** : vue du mois, heures de chaque jour. Toucher un jour permet d'ajouter, modifier ou supprimer. Un jour peut contenir plusieurs créneaux, ou être marqué repos, congé, maladie ou férié (0 heure travaillée).
-4. **Paie** : choix du mois ou de la mission, avec le détail : heures normales, heures sup par taux, primes et paniers, indemnité de fin de mission, congés payés, total brut estimé. Chaque ligne s'ouvre pour montrer son calcul.
+1. **Premier lancement** : trois écrans illustrés qu'on peut passer, puis trois questions : nom de la mission, taux horaire brut, puis planning de la semaine (jours, horaires, pause) avec sa date de fin. L'app remplit ensuite chaque journée toute seule après l'heure de fin ; la personne ne change que les jours différents. Pas de création de compte. Le taux peut être ajouté plus tard.
+2. **Aujourd'hui** : la mission en cours et un gros bouton « Comme d'habitude » qui enregistre les horaires habituels en un geste. Sinon : début, fin, pause. En haut, l'argent gagné cette semaine (brut et net estimés). En dessous, la prochaine journée, l'anneau et les barres de la semaine avec les heures sup en jaune, puis ce qu'il reste de la mission (jours et montant).
+3. **Calendrier** : vue du mois, heures de chaque jour. Toucher un jour permet d'ajouter, modifier ou supprimer. Un jour peut contenir plusieurs créneaux, ou être marqué repos, congé, maladie ou férié (0 heure travaillée), avec une couleur, une icône et un nom. Sous le mois : heures faites, prévues, heures sup et absences.
+4. **Paie** : choix du mois ou de la mission, avec le détail : heures normales, heures sup par taux, primes et paniers, indemnité de fin de mission, congés payés, total brut estimé. Chaque ligne s'ouvre pour montrer son calcul. Le net avant impôt est estimé avec un pourcentage de cotisations modifiable (22 % par défaut). Un graphique compare les six derniers mois.
 5. **Vérifier ma fiche de paie (Premium)** : l'utilisateur recopie les heures, les heures sup, l'IFM, l'ICCP et le brut de sa fiche. L'app affiche les écarts ligne par ligne. Formulation neutre : « Écart de 3 h à vérifier avec ton agence », jamais « ton agence te vole ».
 6. **Missions** : agence, entreprise, dates, taux horaire, horaires habituels, taux de majoration, primes par jour. Modifier un taux ne change pas les jours passés : il s'applique à partir d'une date.
 7. **Réglages** : rappel quotidien, thème clair ou sombre, sauvegarde et restauration par fichier, abonnement, confidentialité, suppression de toutes les données.

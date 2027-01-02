@@ -2,12 +2,15 @@ import { router } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { dateLongue, duree, heure, JOURS, majuscule, nomMois } from '../../calcul/format';
-import { totalSemaine } from '../../calcul/paie';
+import { creneauxPrevus } from '../../calcul/bilan';
+import { calculerPaie, totalSemaine } from '../../calcul/paie';
 import { prevuLe } from '../../calcul/planning';
 import { ajouterJours, jourSemaine, joursDuMois, moisDe } from '../../calcul/temps';
 import { useHeurio } from '../../donnees/etat';
 import { Carte, Ecran, EtiquetteSup, s, Texte } from '../../ui/composants';
 import { NOMS_JOUR, useMinutesDuJour } from '../../ui/journee';
+import { IconeJour, Tuile } from '../../ui/graphiques';
+import type { TypeJour } from '../../calcul/types';
 import { ChoixMois } from '../../ui/mois';
 import { useTheme } from '../../ui/theme';
 
@@ -25,6 +28,10 @@ export default function Calendrier() {
     return { lundi, total: r.reduce((t, x) => t + x.total, 0), sup: r.reduce((t, x) => t + x.sup, 0) };
   });
   const total = minutes(d.creneaux.filter((x) => moisDe(x.date) === mois));
+  const sup = d.missions.reduce((t, m) => t + calculerPaie(m, conditionsDe(m.id), d.creneaux, mois).minutesSup, 0);
+  const aVenir = minutes(creneauxPrevus(d, premier, `${mois}-${joursDuMois(mois)}`));
+  const marques = d.jours.filter((x) => moisDe(x.id) === mois && !d.creneaux.some((k) => k.date === x.id));
+  const types = (Object.keys(NOMS_JOUR) as TypeJour[]).map((t) => [t, marques.filter((x) => x.type === t).length] as const).filter(([, n]) => n);
 
   return (
     <Ecran haut>
@@ -45,9 +52,10 @@ export default function Calendrier() {
               const dit = m ? duree(m) : special ? NOMS_JOUR[special.type] : prevu ? `prévu ${duree(minutesPrevues)}` : 'rien de noté';
               return (
                 <Pressable key={date} accessibilityRole="button" accessibilityLabel={`${dateLongue(date)}, ${dit}`} onPress={() => router.push({ pathname: '/jour/[date]', params: { date } })}
-                  style={({ pressed }) => [st.case, { backgroundColor: m ? c.action : c.carte, borderColor: auj ? c.texte : prevu ? c.doux : c.trait, borderStyle: prevu && !auj ? 'dashed' : 'solid', borderWidth: auj ? 3 : prevu ? 1.5 : 1, opacity: pressed ? 0.6 : 1 }]}>
+                  style={({ pressed }) => [st.case, { backgroundColor: m ? c.action : special ? c.jours[special.type].fond : c.carte, borderColor: auj ? c.texte : prevu ? c.doux : special ? c.jours[special.type].encre : c.trait, borderStyle: prevu && !auj ? 'dashed' : 'solid', borderWidth: auj ? 3 : prevu ? 1.5 : 1, opacity: pressed ? 0.6 : 1 }]}>
                   <Text maxFontSizeMultiplier={1.4} style={[st.numero, auj && { textDecorationLine: 'underline' }, { color: m ? c.surAction : c.texte }]}>{Number(date.slice(8))}</Text>
-                  <Text maxFontSizeMultiplier={1.2} numberOfLines={1} adjustsFontSizeToFit style={[st.heures, { color: m ? c.surAction : c.doux }]}>{m ? court(m) : special ? NOMS_JOUR[special.type] : prevu ? court(minutesPrevues) : ' '}</Text>
+                  {!m && special ? <IconeJour type={special.type} taille={15} /> : null}
+                  <Text maxFontSizeMultiplier={1.2} numberOfLines={1} adjustsFontSizeToFit style={[st.heures, !m && special && { fontSize: 11, letterSpacing: -0.3 }, { color: m ? c.surAction : special ? c.jours[special.type].encre : c.doux }]}>{m ? court(m) : special ? NOMS_JOUR[special.type] : prevu ? court(minutesPrevues) : ' '}</Text>
                 </Pressable>
               );
             })}
@@ -57,6 +65,21 @@ export default function Calendrier() {
       {d.plannings.length ? <Texte genre="petit">En pointillés : prévu par ton planning, pas encore compté.</Texte> : null}
       <Carte>
         <Texte genre="sous">{duree(total)} en {nomMois(mois)}</Texte>
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+          <Tuile valeur={duree(aVenir)} nom="encore prévues" />
+          <Tuile valeur={duree(sup)} nom="d’heures sup" sup={sup > 0} />
+          <Tuile valeur={String(marques.length)} nom={marques.length > 1 ? 'absences' : 'absence'} />
+        </View>
+        {types.length ? (
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+            {types.map(([t, n]) => (
+              <View key={t} style={{ flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: c.jours[t].fond, borderRadius: 10, paddingHorizontal: 10, paddingVertical: 6 }}>
+                <IconeJour type={t} />
+                <Text style={{ fontSize: 15, fontWeight: '600', color: c.jours[t].encre }}>{NOMS_JOUR[t]} : {n}</Text>
+              </View>
+            ))}
+          </View>
+        ) : null}
         {semaines.filter((x) => x.total).map((x) => (
           <View key={x.lundi} style={s.rang}>
             <Texte>{majuscule(dateLongue(x.lundi)).replace('Lundi', 'Semaine du')}</Texte>

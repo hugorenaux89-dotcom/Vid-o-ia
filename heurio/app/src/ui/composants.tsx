@@ -1,17 +1,21 @@
-import { useState, type ReactNode } from 'react';
-import { KeyboardAvoidingView, Pressable, ScrollView, StyleSheet, Switch, Text, TextInput, View, type KeyboardTypeOptions, type StyleProp, type TextStyle, type ViewStyle } from 'react-native';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { KeyboardAvoidingView, Pressable, ScrollView, StyleSheet, Switch, Text, TextInput, View, type KeyboardTypeOptions, type ScrollViewInstance, type StyleProp, type TextStyle, type ViewStyle } from 'react-native';
 import { SafeAreaView, type Edge } from 'react-native-safe-area-context';
 import Svg, { Circle, Path } from 'react-native-svg';
 import { duree, heure, lireHeure } from '../calcul/format';
+import { useEntree } from './entree';
 import { SUP, SUR_SUP, useTheme } from './theme';
 
-export function Ecran({ children, haut = false }: { children: ReactNode; haut?: boolean }) {
+/** L'écran revient en haut chaque fois que `remonter` change. */
+export function Ecran({ children, haut = false, remonter = 0 }: { children: ReactNode; haut?: boolean; remonter?: number }) {
+  const liste = useRef<ScrollViewInstance>(null);
+  useEffect(() => { if (remonter) liste.current?.scrollTo({ y: 0, animated: true }); }, [remonter]);
   const { c } = useTheme();
   const bords: Edge[] = haut ? ['top', 'left', 'right'] : ['left', 'right', 'bottom'];
   return (
     <SafeAreaView edges={bords} style={{ flex: 1, backgroundColor: c.fond }}>
       <KeyboardAvoidingView behavior="padding" style={{ flex: 1 }}>
-        <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={s.ecran}>{children}</ScrollView>
+        <ScrollView ref={liste} keyboardShouldPersistTaps="handled" contentContainerStyle={s.ecran}>{children}</ScrollView>
       </KeyboardAvoidingView>
     </SafeAreaView>
   );
@@ -32,14 +36,15 @@ export function Carte({ children, style }: { children: ReactNode; style?: StyleP
   return <View style={[s.carte, { backgroundColor: c.carte, borderColor: c.trait }, style]}>{children}</View>;
 }
 
-export function Bouton({ titre, detail, onPress, genre = 'plein', desactive }: { titre: string; detail?: string; onPress: () => void; genre?: 'plein' | 'contour' | 'danger'; desactive?: boolean }) {
+export function Bouton({ titre, detail, onPress, genre = 'plein', desactive }: { titre: string; detail?: string; onPress: () => void; genre?: 'plein' | 'contour' | 'danger' | 'clair'; desactive?: boolean }) {
   const { c } = useTheme();
   const plein = genre === 'plein';
-  const couleur = plein ? c.surAction : genre === 'danger' ? c.danger : c.texte;
+  const clair = genre === 'clair';
+  const couleur = clair ? '#0F3D33' : plein ? c.surAction : genre === 'danger' ? c.danger : c.texte;
   return (
     <Pressable accessibilityRole="button" accessibilityState={{ disabled: !!desactive }} disabled={desactive} onPress={onPress}
       style={({ pressed }) => [s.bouton, detail ? { minHeight: 84 } : null, {
-        backgroundColor: plein ? c.action : 'transparent', borderColor: plein ? c.action : genre === 'danger' ? c.danger : c.trait,
+        backgroundColor: clair ? '#FFFFFF' : plein ? c.action : 'transparent', borderColor: clair ? '#FFFFFF' : plein ? c.action : genre === 'danger' ? c.danger : c.trait,
         opacity: desactive ? 0.45 : pressed ? 0.75 : 1,
       }]}>
       <Text style={[detail ? s.boutonGrand : s.boutonTexte, { color: couleur }]}>{titre}</Text>
@@ -161,11 +166,12 @@ export function Erreur({ children }: { children: ReactNode }) {
 /** L'anneau du logo : il se remplit avec les heures normales, puis le jaune arrive avec les heures sup. */
 export function Anneau({ normales, sup, objectif, children }: { normales: number; sup: number; objectif: number; children: ReactNode }) {
   const { c } = useTheme();
+  const entree = useEntree();
   const R = 88;
   const tour = 2 * Math.PI * R;
   const echelle = Math.max(objectif, normales + sup, 1);
-  const a = (normales / echelle) * tour;
-  const b = (sup / echelle) * tour;
+  const a = (normales / echelle) * tour * entree;
+  const b = (sup / echelle) * tour * entree;
   const arc = (longueur: number, depart: number, couleur: string) => longueur > 0
     ? <Circle cx={104} cy={104} r={R} fill="none" stroke={couleur} strokeWidth={22} strokeDasharray={`${longueur} ${tour}`} strokeDashoffset={-depart} transform="rotate(-90 104 104)" /> : null;
   return (

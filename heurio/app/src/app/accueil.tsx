@@ -7,12 +7,14 @@ import { lundiDe } from '../calcul/temps';
 import { nouvelId, useHeurio } from '../donnees/etat';
 import { EditeurPlanning, etatPlanning, planningDepuis } from '../ui/planning';
 import { Bouton, Champ, Ecran, Erreur, Texte } from '../ui/composants';
+import { Presentation } from '../ui/presentation';
 import { ESSAI } from '../ui/essai';
 import { SUP, useTheme } from '../ui/theme';
 
 export default function Accueil() {
   const { ecrire, jour } = useHeurio();
   const { c } = useTheme();
+  const [page, setPage] = useState<number | null>(0);
   const [etape, setEtape] = useState(0);
   const [nom, setNom] = useState('');
   const [taux, setTaux] = useState('');
@@ -49,6 +51,7 @@ export default function Accueil() {
         </Svg>
         <Texte genre="titre">Heurio</Texte>
       </View>
+      {page !== null ? <Presentation page={page} onChange={setPage} onFini={() => setPage(null)} /> : <>
       {etape === 0 ? (
         <>
           <Texte genre="titre">Note tes heures. Vérifie ta paie.</Texte>
@@ -72,6 +75,7 @@ export default function Accueil() {
       <Bouton titre={etape === 2 ? 'C’est parti' : etape === 1 && !taux.trim() ? 'Plus tard' : 'Continuer'} onPress={suite} />
       {etape ? <Bouton genre="contour" titre="Retour" onPress={() => { setErreur(null); setEtape(etape - 1); }} /> : null}
       <Texte genre="petit" style={{ textAlign: 'center' }}>Étape {etape + 1} sur 3</Texte>
+      </>}
     </Ecran>
   );
 }

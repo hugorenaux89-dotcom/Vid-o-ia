@@ -85,6 +85,7 @@ export default function EcranMission() {
       { action: 'oter', table: 'missions', id: m.id },
       { action: 'oter', table: 'plannings', id: m.id },
       ...historique.map((c): Operation => ({ action: 'oter', table: 'conditions', id: c.id })),
+      ...d.fiches.filter((f) => f.missionId === m.id).map((f): Operation => ({ action: 'oter', table: 'fiches', id: f.id })),
       ...d.creneaux.filter((c) => c.missionId === m.id).map((c): Operation => ({ action: 'oter', table: 'creneaux', id: c.id })),
     ]);
     if (ok && d.missions.length > 1) router.back();
