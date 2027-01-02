@@ -4,7 +4,7 @@ import { useHeurio } from '../donnees/etat';
 import { Bouton, Carte, Ecran, Lien, Texte } from '../ui/composants';
 
 export default function Missions() {
-  const { d, active } = useHeurio();
+  const { d } = useHeurio();
   const tri = [...d.missions].sort((a, b) => b.debut.localeCompare(a.debut));
   return (
     <Ecran>
@@ -14,8 +14,8 @@ export default function Missions() {
             onPress={() => router.push({ pathname: '/mission', params: { id: m.id } })} />
         </Carte>
       ))}
-      {active ? <Texte genre="doux">Pour commencer une nouvelle mission, ouvre celle en cours et termine-la. Ses heures seront gardées.</Texte>
-        : <Bouton titre="Ajouter une mission" onPress={() => router.push('/mission')} />}
+      <Bouton titre="Ajouter une mission" onPress={() => router.push('/mission')} />
+      <Texte genre="doux">Tu peux avoir plusieurs missions en même temps. Pour en finir une, ouvre-la et termine-la : ses heures seront gardées.</Texte>
     </Ecran>
   );
 }

@@ -34,6 +34,18 @@ Navigation en bas avec 4 onglets : **Aujourd'hui, Calendrier, Paie, Réglages**.
 6. **Missions** : agence, entreprise, dates, taux horaire, horaires habituels, taux de majoration, primes par jour. Modifier un taux ne change pas les jours passés : il s'applique à partir d'une date.
 7. **Réglages** : rappel quotidien, thème clair ou sombre, sauvegarde et restauration par fichier, abonnement, confidentialité, suppression de toutes les données.
 
+8. **Outils** (menu ouvert depuis Aujourd'hui et Réglages) : primes, frais, kilomètres et acomptes ; simulateur (« Si je travaille samedi, je gagne combien ? ») ; comparaison des missions ; bilan de l'année ; copie d'une journée ou d'une semaine ; modèles d'horaires ; relevé d'heures en PDF et pour Excel ; carnet d'agences ; bouton « J'arrive / Je pars ».
+
+Autres fonctions :
+
+- **Planning** : jusqu'à 3 semaines qui alternent. Un jour férié n'est jamais rempli tout seul : l'app demande s'il est travaillé.
+- **Plusieurs missions en même temps**, avec un choix de la mission affichée.
+- **Majorations** de nuit, du dimanche et des jours fériés, réglées par mission (0 par défaut). Le 1er mai travaillé est compté double.
+- **Du net au reste à toucher** : impôt à la source, puis acomptes. Objectif net du mois avec une barre de progression.
+- **Aujourd'hui** affiche le bilan de la semaine le dimanche et le lundi, et prévient avant la fin du planning.
+- **Notes** par journée, **couleur** de l'app (vert, bleu, violet, bordeaux, jamais jaune), **code** à 4 chiffres avec visage ou empreinte. Le code n'est jamais écrit dans une sauvegarde.
+- **Reste à faire avec l'app installée** : photo par journée et widget.
+
 Rappel quotidien : une notification à l'heure choisie, seulement si la journée n'est pas remplie. Demande l'autorisation quand l'utilisateur active le rappel, pas au lancement.
 
 ## 4. Les calculs (la partie la plus importante)

@@ -40,7 +40,7 @@ export function Bouton({ titre, detail, onPress, genre = 'plein', desactive }: {
   const { c } = useTheme();
   const plein = genre === 'plein';
   const clair = genre === 'clair';
-  const couleur = clair ? '#0F3D33' : plein ? c.surAction : genre === 'danger' ? c.danger : c.texte;
+  const couleur = clair ? c.encre : plein ? c.surAction : genre === 'danger' ? c.danger : c.texte;
   return (
     <Pressable accessibilityRole="button" accessibilityState={{ disabled: !!desactive }} disabled={desactive} onPress={onPress}
       style={({ pressed }) => [s.bouton, detail ? { minHeight: 84 } : null, {
@@ -70,16 +70,16 @@ export function Puces<T extends string | number>({ choix, valeur, onChange, nom 
   );
 }
 
-export function Champ({ nom, valeur, onChange, aide, suffixe, clavier, exemple, onBlur, max = 80 }: {
-  nom: string; valeur: string; onChange: (t: string) => void; aide?: string; suffixe?: string; clavier?: KeyboardTypeOptions; exemple?: string; onBlur?: () => void; max?: number;
+export function Champ({ nom, valeur, onChange, aide, suffixe, clavier, exemple, onBlur, max = 80, secret, long }: {
+  nom: string; valeur: string; onChange: (t: string) => void; aide?: string; suffixe?: string; clavier?: KeyboardTypeOptions; exemple?: string; onBlur?: () => void; max?: number; secret?: boolean; long?: boolean;
 }) {
   const { c } = useTheme();
   return (
     <View style={{ gap: 6 }}>
       <Texte genre="fort">{nom}</Texte>
       <View style={[s.champ, { borderColor: c.doux, backgroundColor: c.champ }]}>
-        <TextInput accessibilityLabel={nom} value={valeur} onChangeText={onChange} onBlur={onBlur} keyboardType={clavier} maxLength={max}
-          placeholder={exemple} placeholderTextColor={c.doux} style={[s.saisie, { color: c.texte }]} />
+        <TextInput accessibilityLabel={nom} value={valeur} onChangeText={onChange} onBlur={onBlur} keyboardType={clavier} maxLength={max} secureTextEntry={secret} multiline={long}
+          placeholder={exemple} placeholderTextColor={c.doux} style={[s.saisie, { color: c.texte }, long && { minHeight: 96, textAlignVertical: 'top' }]} />
         {suffixe ? <Texte genre="doux">{suffixe}</Texte> : null}
       </View>
       {aide ? <Texte genre="petit">{aide}</Texte> : null}

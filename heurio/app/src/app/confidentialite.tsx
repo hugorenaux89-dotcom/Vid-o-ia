@@ -7,7 +7,7 @@ export default function Confidentialite() {
       <Ecran>
         <Carte>
           <Texte genre="sous">Version d’essai</Texte>
-          <Texte>Ici, tes missions, tes heures, ton taux horaire et ce que tu recopies de ta fiche de paie sont enregistrés dans l’espace privé de cette page, sur ton compte Claude. Une autre personne qui ouvrirait ce lien ne verrait pas tes heures.</Texte>
+          <Texte>Ici, tes missions, tes heures, ton taux horaire et tout ce que tu ajoutes (fiche de paie, notes, agences…) sont enregistrés dans l’espace privé de cette page, sur ton compte Claude. Une autre personne qui ouvrirait ce lien ne verrait pas tes heures.</Texte>
           <Texte>Dans la vraie application, tout restera sur ton téléphone.</Texte>
           <Texte>« Effacer toutes mes données », dans Réglages, vide ce qui est enregistré ici.</Texte>
         </Carte>
@@ -18,7 +18,7 @@ export default function Confidentialite() {
     <Ecran>
       <Carte>
         <Texte genre="sous">Tes données restent sur ton téléphone</Texte>
-        <Texte>Tes missions, tes heures, ton salaire et ce que tu recopies de ta fiche de paie sont enregistrés dans l’app. Heurio n’a pas de compte, pas de serveur et pas de publicité.</Texte>
+        <Texte>Tes missions, tes heures, ton salaire et tout ce que tu ajoutes (fiche de paie, notes, agences…) sont enregistrés dans l’app. Heurio n’a pas de compte, pas de serveur et pas de publicité.</Texte>
       </Carte>
       <Carte>
         <Texte genre="sous">Quand elles peuvent en sortir</Texte>

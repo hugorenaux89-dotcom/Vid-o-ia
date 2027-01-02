@@ -1,5 +1,6 @@
-import { ajouterJours, lundiDe, minuteAbsolue, moisDe, type DateJour } from './temps';
-import type { Conditions, Creneau, Mission } from './types';
+import { nomFerie } from './feries';
+import { ajouterJours, jourSemaine, lundiDe, minuteAbsolue, moisDe, type DateJour } from './temps';
+import type { Conditions, Creneau, Extra, Mission } from './types';
 
 /** Division entière arrondie au plus proche (0,5 vers le haut), sans nombre à virgule. */
 export function diviser(n: number, d: number): number {
@@ -70,6 +71,28 @@ function segments(c: Creneau, mission: Mission, conditions: Conditions[]): Segme
   ];
 }
 
+export type Supplement = 'nuit' | 'dimanche' | 'ferie';
+/** Minutes de nuit, de dimanche et de jour férié, jour par jour. La pause est supposée au milieu du créneau. */
+function supplements(c: Creneau, mission: Mission, cond: Conditions): { jour: DateJour; type: Supplement; minutes: number; majoration: number }[] {
+  const [a, b] = bornes(c);
+  const pause = mission.pausePayee ? 0 : c.pause;
+  const p = Math.floor((a + b - pause) / 2);
+  const commun = (x: number, y: number) => [[a, p], [p + pause, b]].reduce((t, [u, v]) => t + Math.max(0, Math.min(v, y) - Math.max(u, x)), 0);
+  return [c.date, ajouterJours(c.date, 1)].flatMap((jour) => {
+    const le = (m: number) => (m === 1440 ? minuteAbsolue(ajouterJours(jour, 1), 0) : minuteAbsolue(jour, m));
+    const { nuitDebut: d, nuitFin: f } = cond;
+    const nuit = d > f ? commun(le(0), le(f)) + commun(le(d), le(1440)) : commun(le(d), le(f));
+    const tout = commun(le(0), le(1440));
+    // Le 1er mai travaillé est payé double.
+    const ferie = jour.endsWith('-05-01') ? Math.max(cond.majFerie, 10_000) : cond.majFerie;
+    return [
+      { jour, type: 'nuit' as const, minutes: nuit, majoration: cond.majNuit },
+      { jour, type: 'dimanche' as const, minutes: jourSemaine(jour) === 6 ? tout : 0, majoration: cond.majDimanche },
+      { jour, type: 'ferie' as const, minutes: nomFerie(jour) ? tout : 0, majoration: ferie },
+    ].filter((x) => x.minutes && x.majoration);
+  });
+}
+
 export type Palier = 0 | 1 | 2;
 interface Part { jour: DateJour; lundi: DateJour; palier: Palier; minutes: number; conditions: Conditions }
 
@@ -134,6 +157,8 @@ export interface LigneHeures { palier: Palier; minutes: number; taux: number; ma
 export interface LigneJours { jours: number; parJour: number; montant: number }
 export interface LigneIndemnite { pourcent: number; base: number; montant: number }
 
+export interface LigneSupplement { type: Supplement; minutes: number; taux: number; majoration: number; montant: number }
+
 export interface Paie {
   minutes: number;
   minutesSup: number;
@@ -142,6 +167,10 @@ export interface Paie {
   heures: LigneHeures[];
   primes: LigneJours[];
   frais: LigneJours[];
+  supplements: LigneSupplement[];
+  /** Primes, frais et acomptes ajoutés à la main sur la période. */
+  extras: Extra[];
+  totalAcomptes: number;
   /** Heures et primes, avant indemnités. */
   brut: number;
   ifm: LigneIndemnite[];
@@ -153,13 +182,13 @@ export interface Paie {
 const somme = (l: { montant: number }[]) => l.reduce((t, x) => t + x.montant, 0);
 
 /** `periode` limite le calcul à un mois (AAAA-MM) ou à une semaine (date de son lundi) ; sans elle, toute la mission est comptée. */
-export function calculerPaie(mission: Mission, conditions: Conditions[], creneaux: Creneau[], periode?: string): Paie {
+export function calculerPaie(mission: Mission, conditions: Conditions[], creneaux: Creneau[], periode?: string, extras: Extra[] = []): Paie {
   const semaine = periode?.length === 10;
   const dedans = (jour: DateJour) => !periode || (semaine ? lundiDe(jour) : moisDe(jour)) === periode;
   const siennes = conditions.filter((c) => c.missionId === mission.id);
   const siens = creneaux.filter((c) => c.missionId === mission.id);
   const paie: Paie = {
-    minutes: 0, minutesSup: 0, minutesSansTaux: 0, heures: [], primes: [], frais: [], brut: 0, ifm: [], iccp: [], totalBrut: 0, totalFrais: 0,
+    minutes: 0, minutesSup: 0, minutesSansTaux: 0, heures: [], primes: [], frais: [], supplements: [], extras: [], totalAcomptes: 0, brut: 0, ifm: [], iccp: [], totalBrut: 0, totalFrais: 0,
   };
   for (const p of repartir(mission, siennes, siens)) {
     // Heures normales : mois du jour travaillé. Heures sup : mois du dimanche de la semaine.
@@ -180,6 +209,23 @@ export function calculerPaie(mission: Mission, conditions: Conditions[], creneau
   for (const l of paie.heures) l.montant = diviser(l.minutes * l.taux * (10_000 + l.majoration), 600_000);
   paie.heures.sort((a, b) => a.palier - b.palier || a.taux - b.taux);
 
+  for (const c of siens) {
+    const cond = conditionsLe(siennes, c.date);
+    if (!cond?.taux) continue;
+    const { taux } = cond;
+    for (const x of supplements(c, mission, cond)) {
+      if (!dedans(x.jour)) continue;
+      const l = paie.supplements.find((y) => y.type === x.type && y.taux === taux && y.majoration === x.majoration);
+      if (l) l.minutes += x.minutes;
+      else paie.supplements.push({ type: x.type, minutes: x.minutes, taux, majoration: x.majoration, montant: 0 });
+    }
+  }
+  for (const l of paie.supplements) l.montant = diviser(l.minutes * l.taux * l.majoration, 600_000);
+
+  paie.extras = extras.filter((e) => e.missionId === mission.id && dedans(e.date)).sort((a, b) => a.date.localeCompare(b.date));
+  const extra = (type: Extra['type']) => somme(paie.extras.filter((e) => e.type === type));
+  paie.totalAcomptes = extra('acompte');
+
   const jours = [...new Set(siens.map((c) => c.date))].filter(dedans).sort();
   const ajouter = (lignes: LigneJours[], parJour: number) => {
     if (!parJour) return;
@@ -192,8 +238,8 @@ export function calculerPaie(mission: Mission, conditions: Conditions[], creneau
     ajouter(paie.frais, c.fraisJour);
   }
 
-  paie.brut = somme(paie.heures) + somme(paie.primes);
-  paie.totalFrais = somme(paie.frais);
+  paie.brut = somme(paie.heures) + somme(paie.supplements) + somme(paie.primes) + extra('prime');
+  paie.totalFrais = somme(paie.frais) + extra('frais');
   // Les indemnités suivent le dernier pourcentage connu sur la période.
   const fin = siennes.length ? conditionsLe(siennes, jours.at(-1) ?? mission.debut) : undefined;
   if (fin && paie.brut > 0) {

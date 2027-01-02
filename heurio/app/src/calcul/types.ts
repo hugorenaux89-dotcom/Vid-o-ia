@@ -33,6 +33,12 @@ export interface Conditions {
   /** Prime brute et frais remboursés par jour travaillé, en centimes. */
   primeJour: number;
   fraisJour: number;
+  /** Majorations en plus du taux de base, en centièmes de pour cent ; heures de nuit en minutes depuis minuit. */
+  majNuit: number;
+  majDimanche: number;
+  majFerie: number;
+  nuitDebut: number;
+  nuitFin: number;
 }
 
 export interface Creneau {
@@ -64,6 +70,18 @@ export interface Fiche {
   iccp: number | null;
 }
 
+/** Somme ponctuelle, en centimes : prime brute, frais remboursés ou acompte déjà reçu. */
+export type TypeExtra = 'prime' | 'frais' | 'acompte';
+export interface Extra { id: string; missionId: string; date: DateJour; type: TypeExtra; montant: number; libelle: string }
+
+export interface Modele { id: string; nom: string; debut: number; fin: number; pause: number }
+/** Journée commencée avec « J'arrive ». Il n'y en a qu'une à la fois. */
+export interface Pointage { id: 'pointage'; missionId: string; date: DateJour; debut: number }
+/** Note d'une journée ; la date sert d'identifiant. */
+export interface Note { id: DateJour; texte: string }
+export interface Agence { id: string; nom: string; contact: string; telephone: string; email: string }
+
 export const CONDITIONS_DEFAUT = {
   taux: null, seuil1: 2100, seuil2: 2580, maj1: 2500, maj2: 5000, ifm: 1000, iccp: 1000, primeJour: 0, fraisJour: 0,
+  majNuit: 0, majDimanche: 0, majFerie: 0, nuitDebut: 1260, nuitFin: 360,
 } as const;

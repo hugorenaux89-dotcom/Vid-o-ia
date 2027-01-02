@@ -25,7 +25,7 @@ export function planifierRappels(d: Donnees): Promise<void> {
     if (numero !== demande) return; // un changement plus récent suit
     await Notifications.cancelAllScheduledNotificationsAsync();
     const r = d.reglages[0];
-    if (!r.rappelActif || !d.missions.some((m) => !m.fin) || !(await Notifications.getPermissionsAsync()).granted) return;
+    if (!r.rappelActif || !d.missions.some((m) => !m.fin || m.fin >= aujourdhui()) || !(await Notifications.getPermissionsAsync()).granted) return;
     const remplis = new Set([...d.creneaux.map((c) => c.date), ...d.jours.map((j) => j.id)]);
     for (let i = 0; i < 30 && numero === demande; i++) {
       const jour = ajouterJours(aujourdhui(), i);
@@ -35,6 +35,18 @@ export function planifierRappels(d: Donnees): Promise<void> {
       if (date.getTime() <= Date.now()) continue;
       await Notifications.scheduleNotificationAsync({
         content: { title: 'Tes heures du jour', body: 'Note-les maintenant, ça prend 10 secondes.' },
+        trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date, channelId: 'rappel' },
+      });
+    }
+    for (const m of d.missions) {
+      const p = d.plannings.find((x) => x.id === m.id);
+      const fin = [m.fin, p?.jusquau].filter((x): x is string => !!x).sort()[0];
+      if (!fin || numero !== demande) continue;
+      const [a, mo, j] = ajouterJours(fin, -3).split('-').map(Number);
+      const date = new Date(a, mo - 1, j, Math.floor(r.rappelHeure / 60), r.rappelHeure % 60);
+      if (date.getTime() <= Date.now()) continue;
+      await Notifications.scheduleNotificationAsync({
+        content: { title: 'Ta mission finit dans 3 jours', body: `${m.nom} : pense à appeler ton agence pour la suite.` },
         trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date, channelId: 'rappel' },
       });
     }

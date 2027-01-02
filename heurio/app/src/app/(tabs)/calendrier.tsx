@@ -3,8 +3,9 @@ import { useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { dateLongue, duree, heure, JOURS, majuscule, nomMois } from '../../calcul/format';
 import { creneauxPrevus } from '../../calcul/bilan';
-import { calculerPaie, totalSemaine } from '../../calcul/paie';
-import { prevuLe } from '../../calcul/planning';
+import { nomFerie } from '../../calcul/feries';
+import { totalSemaine } from '../../calcul/paie';
+import { prevusLe } from '../../calcul/planning';
 import { ajouterJours, jourSemaine, joursDuMois, moisDe } from '../../calcul/temps';
 import { useHeurio } from '../../donnees/etat';
 import { Carte, Ecran, EtiquetteSup, s, Texte } from '../../ui/composants';
@@ -15,7 +16,7 @@ import { ChoixMois } from '../../ui/mois';
 import { useTheme } from '../../ui/theme';
 
 export default function Calendrier() {
-  const { d, jour, conditionsDe } = useHeurio();
+  const { d, jour, conditionsDe, paieDe } = useHeurio();
   const { c } = useTheme();
   const minutes = useMinutesDuJour();
   const [mois, setMois] = useState(() => moisDe(jour));
@@ -28,7 +29,7 @@ export default function Calendrier() {
     return { lundi, total: r.reduce((t, x) => t + x.total, 0), sup: r.reduce((t, x) => t + x.sup, 0) };
   });
   const total = minutes(d.creneaux.filter((x) => moisDe(x.date) === mois));
-  const sup = d.missions.reduce((t, m) => t + calculerPaie(m, conditionsDe(m.id), d.creneaux, mois).minutesSup, 0);
+  const sup = d.missions.reduce((t, m) => t + paieDe(m, mois).minutesSup, 0);
   const aVenir = minutes(creneauxPrevus(d, premier, `${mois}-${joursDuMois(mois)}`));
   const marques = d.jours.filter((x) => moisDe(x.id) === mois && !d.creneaux.some((k) => k.date === x.id));
   const types = (Object.keys(NOMS_JOUR) as TypeJour[]).map((t) => [t, marques.filter((x) => x.type === t).length] as const).filter(([, n]) => n);
@@ -44,16 +45,18 @@ export default function Calendrier() {
               const date = ajouterJours(lundi, i);
               if (moisDe(date) !== mois) return <View key={date} style={st.case} />;
               const m = minutes(d.creneaux.filter((x) => x.date === date));
-              const special = d.jours.find((x) => x.id === date);
-              const prevu = m || special ? null : prevuLe(d, date);
-              const minutesPrevues = prevu ? minutes([{ ...prevu, id: '', date }]) : 0;
+              const special = d.jours.find((x) => x.id === date) ?? (nomFerie(date) ? { type: 'ferie' as const } : undefined);
+              const note = d.notes.some((x) => x.id === date);
+              const prevus = m ? [] : prevusLe(d, date);
+              const prevu = prevus.length > 0;
+              const minutesPrevues = minutes(prevus.map((x) => ({ ...x, id: '', date })));
               const court = (x: number) => heure(x).replace(/^0(\d)/, '$1').replace(':', 'h');
               const auj = date === jour;
               const dit = m ? duree(m) : special ? NOMS_JOUR[special.type] : prevu ? `prévu ${duree(minutesPrevues)}` : 'rien de noté';
               return (
-                <Pressable key={date} accessibilityRole="button" accessibilityLabel={`${dateLongue(date)}, ${dit}`} onPress={() => router.push({ pathname: '/jour/[date]', params: { date } })}
+                <Pressable key={date} accessibilityRole="button" accessibilityLabel={`${dateLongue(date)}, ${dit}${note ? ', avec une note' : ''}`} onPress={() => router.push({ pathname: '/jour/[date]', params: { date } })}
                   style={({ pressed }) => [st.case, { backgroundColor: m ? c.action : special ? c.jours[special.type].fond : c.carte, borderColor: auj ? c.texte : prevu ? c.doux : special ? c.jours[special.type].encre : c.trait, borderStyle: prevu && !auj ? 'dashed' : 'solid', borderWidth: auj ? 3 : prevu ? 1.5 : 1, opacity: pressed ? 0.6 : 1 }]}>
-                  <Text maxFontSizeMultiplier={1.4} style={[st.numero, auj && { textDecorationLine: 'underline' }, { color: m ? c.surAction : c.texte }]}>{Number(date.slice(8))}</Text>
+                  <Text maxFontSizeMultiplier={1.4} style={[st.numero, auj && { textDecorationLine: 'underline' }, { color: m ? c.surAction : c.texte }]}>{Number(date.slice(8))}{note ? ' •' : ''}</Text>
                   {!m && special ? <IconeJour type={special.type} taille={15} /> : null}
                   <Text maxFontSizeMultiplier={1.2} numberOfLines={1} adjustsFontSizeToFit style={[st.heures, !m && special && { fontSize: 11, letterSpacing: -0.3 }, { color: m ? c.surAction : special ? c.jours[special.type].encre : c.doux }]}>{m ? court(m) : special ? NOMS_JOUR[special.type] : prevu ? court(minutesPrevues) : ' '}</Text>
                 </Pressable>
@@ -62,6 +65,7 @@ export default function Calendrier() {
           </View>
         ))}
       </View>
+      {d.notes.some((x) => moisDe(x.id) === mois) ? <Texte genre="petit">Un point • signale une note.</Texte> : null}
       {d.plannings.length ? <Texte genre="petit">En pointillés : prévu par ton planning, pas encore compté.</Texte> : null}
       <Carte>
         <Texte genre="sous">{duree(total)} en {nomMois(mois)}</Texte>

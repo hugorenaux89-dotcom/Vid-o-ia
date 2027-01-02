@@ -2,25 +2,25 @@ import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { Text, View } from 'react-native';
 import { dateCourte, dateLongue, duree, euros, heure, majuscule } from '../../calcul/format';
-import { creneauxPrevus, netEstime, suiteMission } from '../../calcul/bilan';
-import { calculerPaie, conditionsLe, joursSemaine, totalSemaine } from '../../calcul/paie';
-import { prevuLe } from '../../calcul/planning';
-import { ajouterJours, lundiDe } from '../../calcul/temps';
+import { creneauxPrevus, detailNet, netEstime, suiteMission } from '../../calcul/bilan';
+import { conditionsLe, joursSemaine, totalSemaine } from '../../calcul/paie';
+import { feriesARegler, prevuLe } from '../../calcul/planning';
+import { ajouterJours, jourSemaine, joursDuMois, lundiDe, moisDe, numeroJour } from '../../calcul/temps';
 import { nouvelId, useHeurio } from '../../donnees/etat';
-import { Anneau, Bouton, Carte, Ecran, Erreur, EtiquetteSup, Texte } from '../../ui/composants';
+import { Anneau, Bouton, Carte, Ecran, Erreur, EtiquetteSup, Lien, Puces, Texte } from '../../ui/composants';
 import { useEntree } from '../../ui/entree';
-import { BarresSemaine } from '../../ui/graphiques';
+import { BarresSemaine, Tuile } from '../../ui/graphiques';
 import { useTheme } from '../../ui/theme';
 import { ListeCreneaux, NOMS_JOUR, useMinutesDuJour } from '../../ui/journee';
 
 export default function Aujourdhui() {
-  const { d, active, jour, conditionsDe, noter, ecrire, reglages } = useHeurio();
+  const { d, active, jour, conditionsDe, noter, ecrire, reglages, regler, actives, paieDe } = useHeurio();
   const { c } = useTheme();
   const entree = useEntree();
   const suite = useMemo(() => (active ? suiteMission(d, active, d.conditions.filter((x) => x.missionId === active.id), jour) : null), [d, active, jour]);
   const minutes = useMinutesDuJour();
   const [erreur, setErreur] = useState<string | null>(null);
-  const dujour = d.creneaux.filter((c) => c.date === jour);
+  const dujour = d.creneaux.filter((c) => c.date === jour && (actives.length < 2 || c.missionId === active?.id));
   const special = d.jours.find((j) => j.id === jour);
 
   if (!active) {
@@ -36,13 +36,14 @@ export default function Aujourdhui() {
   const sem = totalSemaine(active, conditions, d.creneaux, jour);
   const planning = d.plannings.find((p) => p.id === active.id);
   const fini = planning?.jusquau && planning.jusquau < jour ? planning.jusquau : null;
-  const prevu = prevuLe(d, jour);
+  const prevu = prevuLe(d, jour, active.id);
   const lundi = lundiDe(jour);
-  const prevus = creneauxPrevus(d, lundi, ajouterJours(lundi, 6)).filter((x) => x.missionId === active.id);
+  const tousPrevus = creneauxPrevus(d, lundi, ajouterJours(lundi, 6));
+  const prevus = tousPrevus.filter((x) => x.missionId === active.id);
   const reste = minutes(prevus);
   const barres = joursSemaine(active, conditions, d.creneaux, jour).map((j) => ({ ...j, prevu: minutes(prevus.filter((x) => x.date === j.date)) }));
-  const gain = calculerPaie(active, conditions, d.creneaux, lundi);
-  const gainFinal = calculerPaie(active, conditions, [...d.creneaux, ...prevus], lundi);
+  const gain = paieDe(active, lundi);
+  const gainFinal = paieDe(active, lundi, prevus);
   const sansTaux = conditionsLe(conditions, jour).taux === null;
   // La prochaine journée : demain si possible, sinon la première prévue dans les deux semaines.
   const demain = ajouterJours(jour, 1);
@@ -50,12 +51,28 @@ export default function Aujourdhui() {
     const marque = d.jours.find((j) => j.id === demain);
     for (let i = 1; i <= 14; i++) {
       const date = ajouterJours(jour, i);
-      const x = d.creneaux.filter((k) => k.date === date).sort((a, b) => a.debut - b.debut)[0] ?? prevuLe(d, date);
+      const x = d.creneaux.filter((k) => k.date === date && k.missionId === active.id).sort((a, b) => a.debut - b.debut)[0] ?? prevuLe(d, date, active.id);
       if (x) return `${date === demain ? 'Demain' : majuscule(dateLongue(date))} : ${heure(x.debut)} à ${heure(x.fin)}`;
       if (i === 1 && marque) return `Demain : ${NOMS_JOUR[marque.type].toLowerCase()}`;
     }
     return null;
   })();
+  // La durée maximale se compte sur toutes les missions.
+  const semaineEntiere = d.missions.reduce((t, m) => t + totalSemaine(m, conditionsDe(m.id), d.creneaux, jour).total, 0) + minutes(tousPrevus);
+  const ferie = feriesARegler(d, jour).find((x) => x.missionId === active.id);
+  const pointage = d.pointages[0];
+  const maintenant = () => { const t = new Date(); return t.getHours() * 60 + t.getMinutes(); };
+  const mois = moisDe(jour);
+  const netMois = (plus: typeof prevus) => d.missions.reduce((t, m) => { const n = detailNet(paieDe(m, mois, plus), reglages); return t + n.net + n.frais; }, 0);
+  const objectif = reglages.objectif ? { fait: netMois([]), fin: netMois(creneauxPrevus(d, `${mois}-01`, `${mois}-${joursDuMois(mois)}`)) } : null;
+  const finMission = [planning?.jusquau, active.fin].filter((x): x is string => !!x).sort()[0];
+  const avantFin = finMission ? numeroJour(finMission) - numeroJour(jour) : null;
+  // Le bilan s'affiche le dimanche pour la semaine en cours, le lundi pour la précédente.
+  const bilan = [0, 6].includes(jourSemaine(jour)) ? (() => {
+    const l = jourSemaine(jour) ? lundi : ajouterJours(lundi, -7);
+    const p = paieDe(active, l);
+    return p.minutes ? { p, ecart: p.minutes - paieDe(active, ajouterJours(l, -7)).minutes } : null;
+  })() : null;
   const versPlanning = () => router.push('/planning');
   const habitude = () => setErreur(noter({
     id: nouvelId(), missionId: active.id, date: jour, debut: active.habitDebut, fin: active.habitFin, pause: active.habitPause,
@@ -68,6 +85,16 @@ export default function Aujourdhui() {
         <Texte genre="titre">{majuscule(dateLongue(jour))}</Texte>
         <Texte genre="doux">{[active.nom, active.agence].filter(Boolean).join(' · ')}</Texte>
       </View>
+      <Erreur>{erreur}</Erreur>
+      {actives.length > 1 ? <Puces nom="Mission affichée" valeur={active.id} onChange={(mission) => regler({ mission })} choix={actives.map((m) => [m.id, m.nom] as const)} /> : null}
+      {ferie ? (
+        <Carte style={{ backgroundColor: c.jours.ferie.fond, borderColor: c.jours.ferie.encre }}>
+          <Texte genre="sous">{majuscule(dateLongue(ferie.date))} : {ferie.nom}</Texte>
+          <Texte>{ferie.date < jour ? 'As-tu travaillé ce jour férié ?' : 'Est-ce que tu travailles ce jour férié ?'}</Texte>
+          <Bouton titre={`Oui, ${heure(ferie.debut)} à ${heure(ferie.fin)}`} onPress={() => setErreur(noter({ id: nouvelId(), missionId: active.id, date: ferie.date, debut: ferie.debut, fin: ferie.fin, pause: ferie.pause }))} />
+          <Bouton genre="contour" titre="Non, c’est férié" onPress={() => ecrire([{ action: 'mettre', table: 'jours', ligne: { id: ferie.date, type: 'ferie' } }])} />
+        </Carte>
+      ) : null}
       <View style={{ backgroundColor: c.heros, borderRadius: 24, padding: 20, gap: 4 }}>
         <Text accessibilityRole="header" style={{ fontSize: 17, lineHeight: 24, fontWeight: '600', color: c.douxHeros }}>{sansTaux ? 'Travaillé cette semaine' : 'Gagné cette semaine'}</Text>
         <Text adjustsFontSizeToFit numberOfLines={1} style={{ fontSize: 46, lineHeight: 54, fontWeight: '800', letterSpacing: -1.5, color: c.surHeros }}>{sansTaux ? duree(sem.total) : euros(gain.totalBrut)}</Text>
@@ -83,7 +110,34 @@ export default function Aujourdhui() {
           </>
         )}
       </View>
-      {dujour.length ? (
+      {semaineEntiere > 48 * 60 ? (
+        <Carte style={{ backgroundColor: c.jours.maladie.fond, borderColor: c.jours.maladie.encre }}>
+          <Texte genre="sous">Attention : {duree(semaineEntiere)} cette semaine</Texte>
+          <Texte>La durée maximale habituelle est de 48 h par semaine, toutes missions comprises.</Texte>
+        </Carte>
+      ) : null}
+      {avantFin !== null && avantFin >= 0 && avantFin <= 3 ? (
+        <Carte>
+          <Texte genre="sous">{avantFin ? `Fin prévue dans ${avantFin} jour${avantFin > 1 ? 's' : ''}` : 'Dernier jour prévu'}</Texte>
+          <Texte>Si tu continues, prolonge ton planning. Sinon, appelle ton agence pour la suite.</Texte>
+          <Bouton genre="contour" titre="Prolonger" onPress={versPlanning} />
+          {d.agences.length ? <Bouton genre="contour" titre="Mes agences" onPress={() => router.push('/agences')} /> : null}
+        </Carte>
+      ) : null}
+      {pointage ? (
+        <Carte>
+          <Texte genre="sous">{pointage.date === jour ? 'Arrivée' : `Arrivée ${dateLongue(pointage.date)}`} à {heure(pointage.debut)}</Texte>
+          <Bouton titre="Je pars" onPress={() => router.push({ pathname: '/creneau', params: {
+            date: pointage.date, mission: pointage.missionId, debut: String(pointage.debut),
+            // Départ oublié depuis plus d'un jour : l'heure est à remplir à la main.
+            ...(pointage.date >= ajouterJours(jour, -1) ? { fin: String(maintenant()) } : {}),
+          } })} />
+          <Bouton genre="contour" titre="Annuler l’arrivée" onPress={() => ecrire([{ action: 'oter', table: 'pointages', id: 'pointage' }])} />
+        </Carte>
+      ) : reglages.pointage && !dujour.length ? (
+        <Bouton titre="J’arrive" detail="Noter l’heure maintenant" onPress={() => ecrire([{ action: 'mettre', table: 'pointages', ligne: { id: 'pointage', missionId: active.id, date: jour, debut: maintenant() } }])} />
+      ) : null}
+      {pointage && !dujour.length ? null : dujour.length ? (
         <Carte>
           <Texte genre="sous">Journée notée ✓</Texte>
           <ListeCreneaux creneaux={dujour} />
@@ -108,7 +162,6 @@ export default function Aujourdhui() {
           {special ? <Texte>Ce jour est marqué « {NOMS_JOUR[special.type]} ». Noter des heures retirera cette marque.</Texte> : null}
           <Bouton titre="Comme d’habitude" detail={`${heure(active.habitDebut)} à ${heure(active.habitFin)}${active.habitPause ? `, pause ${duree(active.habitPause)}` : ''}`} onPress={habitude} />
           <Bouton genre="contour" titre="D’autres horaires" onPress={autres} />
-          <Erreur>{erreur}</Erreur>
         </View>
       )}
       {suivante ? (
@@ -132,8 +185,27 @@ export default function Aujourdhui() {
         </Anneau>
         <BarresSemaine jours={barres} aujourdhui={jour} entree={entree} />
         {reste ? <Texte genre="doux" style={{ textAlign: 'center' }}>Encore {duree(reste)} prévues cette semaine</Texte> : null}
-        {sem.total > 48 * 60 ? <Texte genre="petit">Tu dépasses 48 h cette semaine, la durée maximale habituelle.</Texte> : null}
       </Carte>
+      {bilan ? (
+        <Carte>
+          <Texte genre="sous">Bilan de ta semaine</Texte>
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+            <Tuile valeur={duree(bilan.p.minutes)} nom="travaillées" />
+            <Tuile valeur={duree(bilan.p.minutesSup)} nom="d’heures sup" sup={bilan.p.minutesSup > 0} />
+            {bilan.p.totalBrut ? <Tuile valeur={euros(bilan.p.totalBrut)} nom="brut" /> : null}
+          </View>
+          <Texte genre="doux">{bilan.ecart ? `${duree(Math.abs(bilan.ecart))} de ${bilan.ecart > 0 ? 'plus' : 'moins'} que la semaine d’avant.` : 'Autant que la semaine d’avant.'}</Texte>
+        </Carte>
+      ) : null}
+      {objectif ? (
+        <Carte>
+          <Texte genre="sous">Objectif du mois : {euros(reglages.objectif)} net</Texte>
+          <View accessible accessibilityLabel={`${Math.floor((100 * objectif.fait) / reglages.objectif)} % de l’objectif`} style={{ height: 14, borderRadius: 7, backgroundColor: c.piste, overflow: 'hidden' }}>
+            <View style={{ height: 14, borderRadius: 7, width: `${Math.min(100, (100 * objectif.fait) / reglages.objectif) * entree}%`, backgroundColor: c.anneau }} />
+          </View>
+          <Texte>{objectif.fait >= reglages.objectif ? 'Objectif atteint ! ' : ''}Environ {euros(objectif.fait)} gagnés{objectif.fin > objectif.fait ? `, ${euros(objectif.fin)} à la fin du mois avec ton planning` : ''}.</Texte>
+        </Carte>
+      ) : null}
       {suite ? (
         <Carte>
           <Texte genre="sous">Ta mission</Texte>
@@ -146,6 +218,7 @@ export default function Aujourdhui() {
           {suite.sansFin ? <Texte genre="petit">Ton planning n’a pas de date de fin : ce calcul s’arrête à la fin du mois.</Texte> : <Texte genre="petit">{suite.faits} jour{suite.faits > 1 ? 's' : ''} déjà fait{suite.faits > 1 ? 's' : ''}.</Texte>}
         </Carte>
       ) : null}
+      <Carte><Lien titre="Tous les outils" detail="Simulateur, relevé PDF, primes, modèles…" onPress={() => router.push('/outils')} /></Carte>
       {sansTaux ? null : <Texte genre="petit">Montants estimés, indemnités d’intérim comprises. Ils ne remplacent pas ta fiche de paie.</Texte>}
     </Ecran>
   );

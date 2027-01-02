@@ -16,6 +16,8 @@ export default function Reglages() {
   const { d, jour, active, reglages: r, regler, remplacer } = useHeurio();
   const { c } = useTheme();
   const [retenue, setRetenue] = useState(() => centiemes(r.cotisations));
+  const [impot, setImpot] = useState(() => (r.impot ? centiemes(r.impot) : ''));
+  const [objectif, setObjectif] = useState(() => (r.objectif ? centiemes(r.objectif) : ''));
   const [refuse, setRefuse] = useState(false);
   const web = Platform.OS === 'web';
 
@@ -25,7 +27,7 @@ export default function Reglages() {
     regler({ rappelActif: oui });
   };
   const sauver = async () => {
-    try { await envoyerFichier(`heurio-${jour}.json`, creerSauvegarde(d, jour)); }
+    try { await envoyerFichier(`heurio-${jour}.json`, creerSauvegarde({ ...d, reglages: [{ ...r, code: '', biometrie: false }] }, jour)); }
     catch { avertir('La sauvegarde n’a pas marché', 'Réessaie dans un instant.'); }
   };
   const restaurer = async () => {
@@ -34,7 +36,7 @@ export default function Reglages() {
       if (t === null) return;
       const n = lireSauvegarde(t);
       if (!(await confirmer('Remplacer tes données ?', `La sauvegarde contient ${n.creneaux.length} créneau(x) et ${n.missions.length} mission(s). Elle remplacera tout ce qui est dans l’app.`, 'Remplacer'))) return;
-      if (remplacer(n)) avertir('C’est restauré', 'Tes heures sont de retour.');
+      if (remplacer({ ...n, reglages: [{ ...n.reglages[0], code: r.code, biometrie: r.biometrie }] })) avertir('C’est restauré', 'Tes heures sont de retour.');
     } catch (e) {
       avertir('Impossible de restaurer', e instanceof Error ? e.message : 'Ce fichier ne peut pas être lu.');
     }
@@ -47,6 +49,7 @@ export default function Reglages() {
     <Ecran haut>
       <Texte genre="titre">Réglages</Texte>
       <Carte>
+        <Lien titre="Outils" detail="Simulateur, relevé PDF, primes, bilan de l’année…" onPress={() => router.push('/outils')} />
         {active ? <Lien titre="Mon planning" detail="Jours, horaires et date de fin" onPress={() => router.push('/planning')} /> : null}
         <Lien titre="Mes missions" detail="Taux horaire, primes, dates" onPress={() => router.push('/missions')} />
       </Carte>
@@ -80,14 +83,21 @@ export default function Reglages() {
         ) : null}
       </Carte>
       <Carte>
-        <Texte genre="sous">Salaire net estimé</Texte>
+        <Texte genre="sous">Salaire net et objectif</Texte>
         <Champ nom="Cotisations retirées du brut" valeur={retenue} suffixe="%" clavier="decimal-pad" max={5}
           onChange={(t) => { setRetenue(t); const v = lireCentiemes(t); if (v !== null && v < 10_000) regler({ cotisations: v }); }}
           aide={`En général autour de ${pourcent(COTISATIONS_DEFAUT)}. C’est le net avant impôt : ta fiche de paie te donnera le chiffre exact.`} />
+        <Champ nom="Impôt à la source" valeur={impot} suffixe="%" clavier="decimal-pad" max={5} exemple="0"
+          onChange={(t) => { setImpot(t); const v = t.trim() ? lireCentiemes(t) : 0; if (v !== null && v < 10_000) regler({ impot: v }); }}
+          aide="Ton taux est écrit sur ta fiche de paie et sur impots.gouv.fr." />
+        <Champ nom="Objectif net du mois" valeur={objectif} suffixe="€" clavier="decimal-pad" max={8} exemple="Aucun"
+          onChange={(t) => { setObjectif(t); const v = t.trim() ? lireCentiemes(t) : 0; if (v !== null) regler({ objectif: v }); }}
+          aide="Ta progression s’affiche sur la page Aujourd’hui." />
       </Carte>
       <Carte>
         <Texte genre="sous">Apparence</Texte>
         <Puces nom="Apparence" valeur={r.theme} onChange={(theme) => regler({ theme })} choix={[['auto', 'Comme le téléphone'], ['clair', 'Clair'], ['sombre', 'Sombre']]} />
+        <Puces nom="Couleur" valeur={r.couleur} onChange={(couleur) => regler({ couleur })} choix={[['vert', 'Vert'], ['bleu', 'Bleu'], ['violet', 'Violet'], ['bordeaux', 'Bordeaux']]} />
       </Carte>
       <Carte>
         <Texte genre="sous">Mes données</Texte>
@@ -96,7 +106,10 @@ export default function Reglages() {
         <Bouton genre="contour" titre="Restaurer une sauvegarde" onPress={restaurer} />
         <Bouton genre="danger" titre="Effacer toutes mes données" onPress={effacer} />
       </Carte>
-      <Carte><Lien titre="Confidentialité" detail="Ce que l’app fait de tes données" onPress={() => router.push('/confidentialite')} /></Carte>
+      <Carte>
+        <Lien titre="Code de l’app" detail={r.code ? 'Activé' : 'Désactivé'} onPress={() => router.push('/securite')} />
+        <Lien titre="Confidentialité" detail="Ce que l’app fait de tes données" onPress={() => router.push('/confidentialite')} />
+      </Carte>
     </Ecran>
   );
 }

@@ -3,7 +3,7 @@ import { AppState } from 'react-native';
 import { planifierRappels } from '../appareil/rappel';
 import { aujourdhui, type DateJour } from '../calcul/temps';
 import type { Conditions, Creneau, Mission } from '../calcul/types';
-import { erreurCreneau } from '../calcul/paie';
+import { calculerPaie, erreurCreneau, type Paie } from '../calcul/paie';
 import { aRemplir } from '../calcul/planning';
 import { avertir } from '../ui/dialogue';
 import { ouvrirDepot } from './depot';
@@ -14,6 +14,10 @@ interface Heurio {
   reglages: Reglages;
   /** Mission en cours, s'il y en a une. */
   active: Mission | undefined;
+  /** Toutes les missions sans date de fin. */
+  actives: Mission[];
+  /** Paie d'une mission sur un mois, une semaine ou en entier. `plus` ajoute des heures prévues ou simulées. */
+  paieDe(m: Mission, periode?: string, plus?: Creneau[]): Paie;
   jour: DateJour;
   conditionsDe(missionId: string): Conditions[];
   /** Renvoie true si c'est enregistré. */
@@ -75,10 +79,12 @@ export function FournisseurHeurio({ children }: { children: ReactNode }) {
 
   const valeur = useMemo<Heurio>(() => {
     const ecrire = (ops: Operation[]) => garder(() => depot.ecrire(ops), () => appliquer(ref.current, ops));
+    const actives = d.missions.filter((m) => !m.fin);
     return {
-      d, jour, ecrire,
+      d, jour, ecrire, actives,
+      paieDe: (m, periode, plus = []) => calculerPaie(m, d.conditions, [...d.creneaux, ...plus], periode, d.extras),
       reglages: d.reglages[0],
-      active: d.missions.find((m) => !m.fin),
+      active: actives.find((m) => m.id === d.reglages[0].mission) ?? actives[0],
       conditionsDe: (id) => d.conditions.filter((c) => c.missionId === id),
       remplacer: (n) => garder(() => depot.remplacer(n), () => n),
       regler: (r) => ecrire([{ action: 'mettre', table: 'reglages', ligne: { ...ref.current.reglages[0], ...r } }]),

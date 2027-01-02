@@ -57,14 +57,14 @@ export function BarresSemaine({ jours, aujourdhui, entree }: { jours: { date: Da
 }
 
 /** Brut estimé des derniers mois. Toucher une barre ouvre le mois. */
-export function BarresMois({ mois, choisi, onChange, entree }: { mois: { mois: string; brut: number }[]; choisi: string; onChange: (m: string) => void; entree: number }) {
+export function BarresMois({ mois, choisi, onChange, entree, initiales }: { mois: { mois: string; brut: number }[]; choisi: string; onChange: (m: string) => void; entree: number; initiales?: boolean }) {
   const { c } = useTheme();
   const max = Math.max(1, ...mois.map((m) => m.brut));
   const actuel = mois.find((m) => m.mois === choisi);
   return (
     <View style={{ gap: 12 }}>
       {actuel ? <Texte><Text style={{ fontWeight: '800' }}>{euros(actuel.brut)}</Text> en {nomMois(actuel.mois)}</Texte> : null}
-      <View accessibilityRole="radiogroup" accessibilityLabel="Mois" style={{ flexDirection: 'row', gap: 6, borderColor: c.trait }}>
+      <View accessibilityRole="radiogroup" accessibilityLabel="Mois" style={{ flexDirection: 'row', gap: initiales ? 3 : 6 }}>
         {mois.map((m) => {
           const oui = m.mois === choisi;
           return (
@@ -73,7 +73,7 @@ export function BarresMois({ mois, choisi, onChange, entree }: { mois: { mois: s
               <View style={{ height: 110, width: '100%', maxWidth: 34, justifyContent: 'flex-end' }}>
                 <View style={{ height: m.brut ? Math.max(4, Math.round((m.brut / max) * 110 * entree)) : 3, backgroundColor: !m.brut ? c.piste : oui ? c.anneau : c.barre, borderTopLeftRadius: 4, borderTopRightRadius: 4 }} />
               </View>
-              <Text maxFontSizeMultiplier={1.2} numberOfLines={1} style={{ fontSize: 13, fontWeight: oui ? '800' : '500', color: oui ? c.texte : c.doux, textDecorationLine: oui ? 'underline' : 'none' }}>{COURTS[Number(m.mois.slice(5)) - 1]}</Text>
+              <Text maxFontSizeMultiplier={1.2} numberOfLines={1} style={{ fontSize: 13, fontWeight: oui ? '800' : '500', color: oui ? c.texte : c.doux, textDecorationLine: oui ? 'underline' : 'none' }}>{initiales ? COURTS[Number(m.mois.slice(5)) - 1][0].toUpperCase() : COURTS[Number(m.mois.slice(5)) - 1]}</Text>
             </Pressable>
           );
         })}

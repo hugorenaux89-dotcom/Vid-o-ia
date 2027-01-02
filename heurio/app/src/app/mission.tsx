@@ -6,14 +6,15 @@ import { CONDITIONS_DEFAUT, type Conditions, type Mission } from '../calcul/type
 import { nouvelId, useHeurio } from '../donnees/etat';
 import type { Operation } from '../donnees/modele';
 import { Bouton, Carte, Champ, ChampHeure, ChampPause, Ecran, Erreur, Interrupteur, Texte } from '../ui/composants';
+import { ChampDate } from '../ui/date';
 import { confirmer } from '../ui/dialogue';
 
-const PAYE = ['taux', 'seuil1', 'seuil2', 'maj1', 'maj2', 'ifm', 'iccp', 'primeJour', 'fraisJour'] as const;
+const PAYE = ['taux', 'seuil1', 'seuil2', 'maj1', 'maj2', 'ifm', 'iccp', 'primeJour', 'fraisJour', 'majNuit', 'majDimanche', 'majFerie'] as const;
 type Cle = (typeof PAYE)[number];
 
 export default function EcranMission() {
   const { id } = useLocalSearchParams<{ id?: string }>();
-  const { d, active, jour, conditionsDe, ecrire } = useHeurio();
+  const { d, jour, conditionsDe, ecrire } = useHeurio();
   const existante = d.missions.find((m) => m.id === id);
   const historique = existante ? conditionsDe(existante.id) : [];
   const actuelles = historique.length ? conditionsLe(historique, '9999-12-31') : null;
@@ -24,6 +25,7 @@ export default function EcranMission() {
   const [debut, setDebut] = useState(dateCourte(m.debut));
   const [fin, setFin] = useState(m.fin ? dateCourte(m.fin) : '');
   const [depuis, setDepuis] = useState(dateCourte(jour));
+  const [nuit, setNuit] = useState<{ nuitDebut: number | null; nuitFin: number | null }>(() => { const { nuitDebut, nuitFin } = actuelles ?? CONDITIONS_DEFAUT; return { nuitDebut, nuitFin }; });
   const [plus, setPlus] = useState(false);
   const [erreur, setErreur] = useState<string | null>(null);
   const [t, setT] = useState<Record<Cle, string>>(() => {
@@ -44,10 +46,11 @@ export default function EcranMission() {
       if (k === 'taux' && t.taux.trim() && !v) return null;
       r[k] = k.startsWith('seuil') ? Math.round((v! * 60) / 100) : v;
     }
-    return r as Omit<Conditions, 'id' | 'missionId' | 'depuis'>;
+    if (nuit.nuitDebut === null || nuit.nuitFin === null) return null;
+    return { ...r, ...nuit } as Omit<Conditions, 'id' | 'missionId' | 'depuis'>;
   };
   const lues = lire();
-  const change = !!actuelles && !!lues && PAYE.some((k) => lues[k] !== actuelles[k]);
+  const change = !!actuelles && !!lues && [...PAYE, 'nuitDebut' as const, 'nuitFin' as const].some((k) => lues[k] !== actuelles[k]);
   // Sans taux jusque-là, rien n'a été calculé : le nouveau taux vaut pour toute la mission.
   const demanderDate = change && actuelles?.taux !== null;
 
@@ -61,7 +64,6 @@ export default function EcranMission() {
     if (!dd) return setErreur('Écris la date de début comme 15/06/2026.');
     if (fin.trim() && !df) return setErreur('Écris la date de fin comme 15/06/2026.');
     if (df && df < dd) return setErreur('La fin est avant le début.');
-    if (!df && d.missions.some((x) => !x.fin && x.id !== m.id)) return setErreur('Tu as déjà une mission en cours. Termine-la d’abord, ou donne une date de fin à celle-ci.');
     if (!lues) return setErreur('Vérifie les montants et les pourcentages : deux chiffres au plus après la virgule.');
     if (lues.seuil2 < lues.seuil1) return setErreur('Le deuxième palier doit commencer après le premier.');
     if (demanderDate && (!dc || dc < dd)) return setErreur('Écris à partir de quand la nouvelle paie s’applique, après le début de la mission.');
@@ -85,6 +87,8 @@ export default function EcranMission() {
       { action: 'oter', table: 'missions', id: m.id },
       { action: 'oter', table: 'plannings', id: m.id },
       ...historique.map((c): Operation => ({ action: 'oter', table: 'conditions', id: c.id })),
+      ...d.extras.filter((x) => x.missionId === m.id).map((x): Operation => ({ action: 'oter', table: 'extras', id: x.id })),
+      ...d.pointages.filter((x) => x.missionId === m.id).map((x): Operation => ({ action: 'oter', table: 'pointages', id: x.id })),
       ...d.fiches.filter((f) => f.missionId === m.id).map((f): Operation => ({ action: 'oter', table: 'fiches', id: f.id })),
       ...d.creneaux.filter((c) => c.missionId === m.id).map((c): Operation => ({ action: 'oter', table: 'creneaux', id: c.id })),
     ]);
@@ -99,9 +103,9 @@ export default function EcranMission() {
       <Carte>
         <Champ nom="Nom de la mission" valeur={m.nom} onChange={(nom) => setM({ ...m, nom })} exemple="Entrepôt, usine, chantier…" />
         <Champ nom="Agence d’intérim" valeur={m.agence} onChange={(agence) => setM({ ...m, agence })} exemple="Facultatif" />
-        <Champ nom="Début" valeur={debut} onChange={setDebut} clavier="numbers-and-punctuation" exemple="JJ/MM/AAAA" max={10} />
-        <Champ nom="Fin" valeur={fin} onChange={setFin} clavier="numbers-and-punctuation" exemple="Vide si en cours" max={10} />
-        {existante && existante.id === active?.id && !fin ? <Bouton genre="contour" titre="Terminer aujourd’hui" onPress={() => setFin(dateCourte(jour))} /> : null}
+        <ChampDate nom="Début" valeur={debut} onChange={setDebut} />
+        <ChampDate nom="Fin" valeur={fin} onChange={setFin} exemple="Vide si en cours" />
+        {existante && !fin ? <Bouton genre="contour" titre="Terminer aujourd’hui" onPress={() => setFin(dateCourte(jour))} /> : null}
       </Carte>
       <Carte>
         <Texte genre="sous">Horaires habituels</Texte>
@@ -117,6 +121,17 @@ export default function EcranMission() {
         {nombre('taux', 'Taux horaire brut', '€ / h', 'Il est écrit sur ton contrat de mission.')}
         {nombre('primeJour', 'Primes brutes par jour', '€', 'Elles comptent dans le calcul des indemnités.')}
         {nombre('fraisJour', 'Panier et trajet par jour', '€', 'Frais remboursés, ajoutés à part.')}
+        <Texte genre="fort">Majorations</Texte>
+        <Texte genre="petit">Regarde ton contrat : elles dépendent de l’entreprise. Chaque pourcentage s’ajoute au taux de base, en plus des heures sup.</Texte>
+        {nombre('majNuit', 'Heures de nuit', '% en plus')}
+        {lues?.majNuit || Number(t.majNuit.replace(',', '.')) ? (
+          <>
+            <ChampHeure nom="La nuit commence à" valeur={nuit.nuitDebut} onChange={(nuitDebut) => setNuit({ ...nuit, nuitDebut })} />
+            <ChampHeure nom="La nuit finit à" valeur={nuit.nuitFin} onChange={(nuitFin) => setNuit({ ...nuit, nuitFin })} />
+          </>
+        ) : null}
+        {nombre('majDimanche', 'Dimanche', '% en plus')}
+        {nombre('majFerie', 'Jours fériés', '% en plus', 'Le 1er mai travaillé est toujours compté double.')}
         <Interrupteur nom="Indemnité de fin de mission (IFM)" aide="Désactive-la si elle n’est pas due : CDI juste après dans l’entreprise, départ avant la fin, contrat saisonnier." valeur={m.ifmDue} onChange={(ifmDue) => setM({ ...m, ifmDue })} />
         <Bouton genre="contour" titre={plus ? 'Masquer les pourcentages' : 'Modifier les pourcentages'} onPress={() => setPlus(!plus)} />
         {plus ? (
@@ -130,7 +145,7 @@ export default function EcranMission() {
             {nombre('iccp', 'Indemnité de congés payés (ICCP)', '%')}
           </>
         ) : null}
-        {demanderDate ? <Champ nom="Nouvelle paie à partir du" valeur={depuis} onChange={setDepuis} clavier="numbers-and-punctuation" max={10} aide="Les jours d’avant gardent l’ancienne paie." /> : null}
+        {demanderDate ? <ChampDate nom="Nouvelle paie à partir du" valeur={depuis} onChange={setDepuis} aide="Les jours d’avant gardent l’ancienne paie." /> : null}
       </Carte>
       <Erreur>{erreur}</Erreur>
       <Bouton titre="Enregistrer" onPress={enregistrer} />

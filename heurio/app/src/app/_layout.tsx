@@ -1,6 +1,7 @@
 import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { FournisseurHeurio, useHeurio } from '../donnees/etat';
+import { Verrou } from '../ui/verrou';
 import { useTheme } from '../ui/theme';
 
 function Navigation() {
@@ -20,6 +21,16 @@ function Navigation() {
           <Stack.Screen name="mission" options={{ title: 'Mission' }} />
           <Stack.Screen name="planning" options={{ title: 'Mon planning' }} />
           <Stack.Screen name="fiche" options={{ title: 'Ma fiche de paie' }} />
+          <Stack.Screen name="outils" options={{ title: 'Outils' }} />
+          <Stack.Screen name="copier" options={{ title: 'Copier' }} />
+          <Stack.Screen name="modeles" options={{ title: 'Modèles d’horaires' }} />
+          <Stack.Screen name="simuler" options={{ title: 'Simulateur' }} />
+          <Stack.Screen name="extras" options={{ title: 'Primes, frais, acomptes' }} />
+          <Stack.Screen name="releve" options={{ title: 'Relevé d’heures' }} />
+          <Stack.Screen name="annee" options={{ title: 'Bilan de l’année' }} />
+          <Stack.Screen name="comparer" options={{ title: 'Mes missions comparées' }} />
+          <Stack.Screen name="agences" options={{ title: 'Carnet d’agences' }} />
+          <Stack.Screen name="securite" options={{ title: 'Code' }} />
           <Stack.Screen name="confidentialite" options={{ title: 'Confidentialité' }} />
         </Stack.Protected>
         <Stack.Protected guard={!pret}>
@@ -31,5 +42,5 @@ function Navigation() {
 }
 
 export default function Racine() {
-  return <FournisseurHeurio><Navigation /></FournisseurHeurio>;
+  return <FournisseurHeurio><Verrou><Navigation /></Verrou></FournisseurHeurio>;
 }

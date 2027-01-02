@@ -3,7 +3,6 @@ import { useState } from 'react';
 import { View } from 'react-native';
 import { comparerFiche, type Ecart } from '../calcul/bilan';
 import { centiemes, duree, euros, lireCentiemes, lireDuree, majuscule, nomMois } from '../calcul/format';
-import { calculerPaie } from '../calcul/paie';
 import { moisDe } from '../calcul/temps';
 import type { Fiche } from '../calcul/types';
 import { useHeurio } from '../donnees/etat';
@@ -29,7 +28,7 @@ function Comparaison({ e }: { e: Ecart }) {
 
 export default function EcranFiche() {
   const { missionId, mois } = useLocalSearchParams<{ missionId: string; mois: string }>();
-  const { d, jour, conditionsDe, ecrire } = useHeurio();
+  const { d, jour, paieDe, ecrire } = useHeurio();
   const mission = d.missions.find((m) => m.id === missionId);
   const id = `${missionId}-${mois}`;
   const fiche = d.fiches.find((f) => f.id === id);
@@ -42,7 +41,7 @@ export default function EcranFiche() {
   const [erreur, setErreur] = useState<string | null>(null);
   if (!mission || !/^\d{4}-\d{2}$/.test(mois ?? '')) return <Ecran><Texte>Cette fiche n’existe pas.</Texte></Ecran>;
 
-  const paie = calculerPaie(mission, conditionsDe(mission.id), d.creneaux, mois);
+  const paie = paieDe(mission, mois);
   const ecarts = fiche && !change ? comparerFiche(paie, fiche) : [];
   const moins = ecarts.filter((e) => !e.ok && e.ecart < 0);
   const comparer = () => {

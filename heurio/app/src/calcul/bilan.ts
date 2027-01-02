@@ -1,5 +1,5 @@
 import { calculerPaie, diviser, type Paie } from './paie';
-import { prevuLe, type Planning } from './planning';
+import { prevusLe, type Planning } from './planning';
 import { ajouterJours, joursDuMois, moisDe, type DateJour } from './temps';
 import type { Conditions, Creneau, Fiche, JourSpecial, Mission } from './types';
 
@@ -10,14 +10,20 @@ export const COTISATIONS_DEFAUT = 2200;
 export const netEstime = (p: Pick<Paie, 'totalBrut' | 'totalFrais'>, cotisations: number): number =>
   diviser(p.totalBrut * (10_000 - cotisations), 10_000) + p.totalFrais;
 
+/** Du brut à ce qui arrive sur le compte. Le prélèvement est calculé sur le net estimé, hors frais. */
+export function detailNet(p: Pick<Paie, 'totalBrut' | 'totalFrais' | 'totalAcomptes'>, r: { cotisations: number; impot: number }) {
+  const net = diviser(p.totalBrut * (10_000 - r.cotisations), 10_000);
+  const impot = diviser(net * r.impot, 10_000);
+  return { net, impot, frais: p.totalFrais, acomptes: p.totalAcomptes, verse: net - impot + p.totalFrais - p.totalAcomptes };
+}
+
 interface Base { missions: Mission[]; plannings: Planning[]; creneaux: Creneau[]; jours: JourSpecial[] }
 
 /** Journées prévues par le planning et pas encore comptées, bornes comprises. */
 export function creneauxPrevus(d: Base, du: DateJour, au: DateJour): Creneau[] {
   const r: Creneau[] = [];
   for (let date = du; date <= au; date = ajouterJours(date, 1)) {
-    const p = prevuLe(d, date);
-    if (p) r.push({ ...p, id: `prevu-${date}`, date });
+    for (const p of prevusLe(d, date)) r.push({ ...p, id: `prevu-${date}-${p.missionId}`, date });
   }
   return r;
 }

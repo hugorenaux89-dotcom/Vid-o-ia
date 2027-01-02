@@ -1,6 +1,7 @@
+import { nomFerie } from './feries';
 import { bornes, erreurCreneau } from './paie';
-import { ajouterJours, jourSemaine, type DateJour } from './temps';
-import type { Creneau, JourSpecial, Mission } from './types';
+import { ajouterJours, jourSemaine, lundiDe, numeroJour, type DateJour } from './temps';
+import type { Creneau, JourSpecial, Mission, Pointage } from './types';
 
 export interface Horaires { debut: number; fin: number; pause: number }
 /** De lundi à dimanche ; null pour un jour non travaillé. */
@@ -14,7 +15,8 @@ export interface Planning {
   jusquau: DateJour | null;
   /** Dernier jour déjà traité. Un jour traité n'est plus jamais rempli, même si on efface ses heures. */
   rempli: DateJour;
-  /** « 480-960-30 » pour chaque jour, séparés par des virgules ; vide si non travaillé. */
+  /** « 480-960-30 » pour chaque jour, séparés par des virgules ; vide si non travaillé.
+   * Plusieurs semaines séparées par « ; » s'alternent, en commençant par celle de `depuis`. */
   semaine: string;
 }
 
@@ -35,6 +37,16 @@ export function lireSemaine(t: string): SemaineType | null {
   return r;
 }
 
+export const SEMAINES_MAX = 4;
+export const ecrireSemaines = (l: SemaineType[]): string => l.map(ecrireSemaine).join(';');
+export function lireSemaines(t: string): SemaineType[] | null {
+  const l = t.split(';').map(lireSemaine);
+  return l.length <= SEMAINES_MAX && l.every((x) => x) ? (l as SemaineType[]) : null;
+}
+/** Rang de la semaine d'une date dans l'alternance. */
+export const rangSemaine = (depuis: DateJour, date: DateJour, nombre: number): number =>
+  ((((numeroJour(lundiDe(date)) - numeroJour(lundiDe(depuis))) / 7) % nombre) + nombre) % nombre;
+
 export function erreurHoraires(h: Horaires): string | null {
   if (h.debut === h.fin) return 'Le début et la fin sont identiques.';
   return h.pause >= (h.fin - h.debut + 1440) % 1440 ? 'La pause est plus longue que la journée.' : null;
@@ -42,20 +54,42 @@ export function erreurHoraires(h: Horaires): string | null {
 
 function horairesDuJour(p: Planning, m: Mission, date: DateJour): Horaires | null {
   if (date < p.depuis || (p.jusquau && date > p.jusquau) || (m.fin && date > m.fin)) return null;
-  return lireSemaine(p.semaine)?.[jourSemaine(date)] ?? null;
+  const l = lireSemaines(p.semaine);
+  return l?.[rangSemaine(p.depuis, date, l.length)][jourSemaine(date)] ?? null;
 }
 
-interface Base { missions: Mission[]; plannings: Planning[]; creneaux: Creneau[]; jours: JourSpecial[] }
+interface Base { missions: Mission[]; plannings: Planning[]; creneaux: Creneau[]; jours: JourSpecial[]; pointages?: Pointage[] }
 
-/** Ce qui est prévu un jour pas encore rempli, ou null. */
-export function prevuLe(d: Base, date: DateJour): (Horaires & { missionId: string }) | null {
-  if (d.jours.some((j) => j.id === date) || d.creneaux.some((c) => c.date === date)) return null;
-  for (const p of d.plannings) {
+const noteCeJour = (d: Base, missionId: string, date: DateJour) => d.creneaux.some((c) => c.missionId === missionId && c.date === date);
+
+/** Ce qui est prévu un jour pas encore rempli, une ligne par mission. Un jour férié attend une réponse : voir `feriesARegler`. */
+export function prevusLe(d: Base, date: DateJour): (Horaires & { missionId: string })[] {
+  if (d.jours.some((j) => j.id === date) || nomFerie(date)) return [];
+  return d.plannings.flatMap((p) => {
     const m = d.missions.find((x) => x.id === p.id);
-    const h = m && date > p.rempli ? horairesDuJour(p, m, date) : null;
-    if (h) return { ...h, missionId: p.id };
+    const h = m && date > p.rempli && !noteCeJour(d, p.id, date) ? horairesDuJour(p, m, date) : null;
+    if (!h) return [];
+    const proches = d.creneaux.filter((c) => c.date >= ajouterJours(date, -1) && c.date <= ajouterJours(date, 1));
+    return erreurCreneau({ ...h, id: '', missionId: p.id, date }, proches) ? [] : [{ ...h, missionId: p.id }];
+  });
+}
+export const prevuLe = (d: Base, date: DateJour, missionId?: string) => prevusLe(d, date).find((x) => !missionId || x.missionId === missionId) ?? null;
+
+export interface FerieARegler extends Horaires { date: DateJour; nom: string; missionId: string }
+/** Jours fériés prévus au planning, du mois passé aux deux semaines à venir, sans réponse. */
+export function feriesARegler(d: Base, jour: DateJour): FerieARegler[] {
+  const r: FerieARegler[] = [];
+  for (let i = -31; i <= 14; i++) {
+    const date = ajouterJours(jour, i);
+    const nom = nomFerie(date);
+    if (!nom || d.jours.some((j) => j.id === date)) continue;
+    for (const p of d.plannings) {
+      const m = d.missions.find((x) => x.id === p.id);
+      const h = m && !noteCeJour(d, p.id, date) ? horairesDuJour(p, m, date) : null;
+      if (h) r.push({ ...h, date, nom, missionId: p.id });
+    }
   }
-  return null;
+  return r;
 }
 
 /**
@@ -72,13 +106,15 @@ export function aRemplir(d: Base, jour: DateJour, maintenant: number, id: () => 
     let rempli = p.rempli;
     while (rempli < jour) {
       const date = ajouterJours(rempli, 1);
-      const h = horairesDuJour(p, m, date);
-      const pris = d.jours.some((j) => j.id === date) || d.creneaux.some((c) => c.date === date);
+      // Journée pointée en direct : elle sera ajoutée au départ.
+      if (d.pointages?.some((x) => x.date === date && x.missionId === m.id)) break;
+      const h = nomFerie(date) ? null : horairesDuJour(p, m, date);
+      const pris = d.jours.some((j) => j.id === date) || noteCeJour(d, m.id, date);
       if (h && !pris) {
         const c: Creneau = { id: id(), missionId: m.id, date, debut: h.debut, fin: h.fin, pause: h.pause };
         if (bornes(c)[1] > maintenant) break;
         if (!erreurCreneau(c, [...d.creneaux, ...creneaux])) creneaux.push(c);
-      } else if (date === jour && !d.creneaux.some((c) => c.date === date)) break; // repos du jour : on peut encore changer d'avis
+      } else if (date === jour && !noteCeJour(d, m.id, date)) break; // repos du jour : on peut encore changer d'avis
       rempli = date;
     }
     if (rempli !== p.rempli) plannings.push({ ...p, rempli });

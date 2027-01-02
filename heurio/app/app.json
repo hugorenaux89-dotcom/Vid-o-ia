@@ -30,6 +30,12 @@
       "expo-router",
       "expo-sqlite",
       "expo-sharing",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Heurio utilise Face ID pour ouvrir l’app sans taper ton code."
+        }
+      ],
       "expo-notifications",
       [
         "expo-splash-screen",

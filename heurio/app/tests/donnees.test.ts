@@ -26,6 +26,11 @@ const ops: Operation[] = [
   { action: 'mettre', table: 'creneaux', ligne: { id: 'x', missionId: 'm', date: '2026-01-05', debut: 480, fin: 960, pause: 30 } },
   { action: 'mettre', table: 'jours', ligne: { id: '2026-01-06', type: 'repos' } },
   { action: 'mettre', table: 'fiches', ligne: { id: 'm-2026-01', missionId: 'm', mois: '2026-01', normales: 9100, sup: null, brut: 150000, ifm: null, iccp: 0 } },
+  { action: 'mettre', table: 'extras', ligne: { id: 'e', missionId: 'm', date: '2026-01-07', type: 'acompte', montant: 20000, libelle: 'Virement' } },
+  { action: 'mettre', table: 'modeles', ligne: { id: 'mo', nom: 'Matin', debut: 300, fin: 780, pause: 30 } },
+  { action: 'mettre', table: 'pointages', ligne: { id: 'pointage', missionId: 'm', date: '2026-01-08', debut: 482 } },
+  { action: 'mettre', table: 'notes', ligne: { id: '2026-01-05', texte: 'Chef : Léa' } },
+  { action: 'mettre', table: 'agences', ligne: { id: 'a', nom: 'Agence', contact: '', telephone: '', email: '' } },
   { action: 'mettre', table: 'plannings', ligne: { id: 'm', depuis: '2026-01-05', jusquau: null, rempli: '2026-01-06', semaine: ecrireSemaine([{ debut: 480, fin: 960, pause: 30 }, null, null, null, null, null, null]) } },
 ];
 const exemple = (): Donnees => appliquer(donneesVides(), ops);
@@ -54,9 +59,13 @@ it('sauvegarde puis restauration', () => {
   expect(lireSauvegarde(creerSauvegarde(exemple(), '2026-01-06'))).toEqual(exemple());
 });
 it('ouvre une sauvegarde faite avant les plannings', () => {
-  const { plannings, fiches, ...avant } = exemple();
-  delete (avant.reglages[0] as Partial<Donnees['reglages'][0]>).cotisations;
-  expect(lireSauvegarde(JSON.stringify({ application: 'heurio', version: 1, donnees: avant }))).toEqual({ ...exemple(), plannings: [], fiches: [] });
+  const e = exemple();
+  const avant = {
+    missions: e.missions, creneaux: e.creneaux, jours: e.jours,
+    conditions: e.conditions.map(({ majNuit, majDimanche, majFerie, nuitDebut, nuitFin, ...c }) => c),
+    reglages: e.reglages.map(({ id, theme, rappelActif, rappelHeure, rappelJours }) => ({ id, theme, rappelActif, rappelHeure, rappelJours })),
+  };
+  expect(lireSauvegarde(JSON.stringify({ application: 'heurio', version: 1, donnees: avant }))).toEqual({ ...exemple(), plannings: [], fiches: [], extras: [], modeles: [], pointages: [], notes: [], agences: [] });
 });
 it('une base déjà installée reçoit la nouvelle table sans perdre ses données', () => {
   const p = pilote(':memory:');
@@ -66,7 +75,7 @@ it('une base déjà installée reçoit la nouvelle table sans perdre ses donnée
   p.run('INSERT INTO jours VALUES (?, ?)', ['2026-01-06', 'repos']);
   const d = depotSqlite(p);
   expect([d.charger().jours.length, d.charger().plannings]).toEqual([1, []]);
-  expect(d.charger().reglages[0]).toMatchObject({ theme: 'sombre', cotisations: 2200 });
+  expect(d.charger().reglages[0]).toMatchObject({ theme: 'sombre', cotisations: 2200, couleur: 'vert', pointage: false });
 });
 it('refuse un mauvais fichier', () => {
   const avec = (f: (d: any) => void) => { const d = structuredClone(exemple()); f(d); return () => lireSauvegarde(creerSauvegarde(d, '')); };
