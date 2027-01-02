@@ -1,0 +1,90 @@
+import { router } from 'expo-router';
+import { useState } from 'react';
+import { Linking, Platform, Pressable, Text, View } from 'react-native';
+import { choisirFichier, envoyerFichier } from '../../appareil/fichiers';
+import { demanderAutorisation } from '../../appareil/rappel';
+import { JOURS } from '../../calcul/format';
+import { useHeurio } from '../../donnees/etat';
+import { creerSauvegarde, donneesVides, lireSauvegarde } from '../../donnees/modele';
+import { Bouton, Carte, ChampHeure, Ecran, Interrupteur, Lien, Puces, s, Texte } from '../../ui/composants';
+import { avertir, confirmer } from '../../ui/dialogue';
+import { useTheme } from '../../ui/theme';
+
+export default function Reglages() {
+  const { d, jour, reglages: r, regler, remplacer } = useHeurio();
+  const { c } = useTheme();
+  const [refuse, setRefuse] = useState(false);
+  const web = Platform.OS === 'web';
+
+  const rappel = async (oui: boolean) => {
+    if (oui && !(await demanderAutorisation().catch(() => false))) { setRefuse(true); return; }
+    setRefuse(false);
+    regler({ rappelActif: oui });
+  };
+  const sauver = async () => {
+    try { await envoyerFichier(`heurio-${jour}.json`, creerSauvegarde(d, jour)); }
+    catch { avertir('La sauvegarde n’a pas marché', 'Réessaie dans un instant.'); }
+  };
+  const restaurer = async () => {
+    try {
+      const t = await choisirFichier();
+      if (t === null) return;
+      const n = lireSauvegarde(t);
+      if (!(await confirmer('Remplacer tes données ?', `La sauvegarde contient ${n.creneaux.length} créneau(x) et ${n.missions.length} mission(s). Elle remplacera tout ce qui est dans l’app.`, 'Remplacer'))) return;
+      if (remplacer(n)) avertir('C’est restauré', 'Tes heures sont de retour.');
+    } catch (e) {
+      avertir('Impossible de restaurer', e instanceof Error ? e.message : 'Ce fichier ne peut pas être lu.');
+    }
+  };
+  const effacer = async () => {
+    if (await confirmer('Tout effacer ?', 'Tes missions et toutes tes heures seront supprimées. Sans sauvegarde, tu ne pourras pas les récupérer.', 'Tout effacer')) remplacer(donneesVides());
+  };
+
+  return (
+    <Ecran haut>
+      <Texte genre="titre">Réglages</Texte>
+      <Carte><Lien titre="Mes missions" detail="Taux horaire, horaires habituels, primes" onPress={() => router.push('/missions')} /></Carte>
+      <Carte>
+        {web ? <Texte>Le rappel quotidien marche seulement sur téléphone.</Texte> : (
+          <Interrupteur nom="Rappel quotidien" aide="Seulement si ta journée n’est pas remplie." valeur={r.rappelActif} onChange={rappel} />
+        )}
+        {refuse ? (
+          <View style={{ gap: 10 }}>
+            <Texte>Les notifications sont bloquées pour Heurio. Autorise-les dans les réglages du téléphone.</Texte>
+            <Bouton genre="contour" titre="Ouvrir les réglages" onPress={() => Linking.openSettings()} />
+          </View>
+        ) : null}
+        {r.rappelActif && !web ? (
+          <>
+            <ChampHeure nom="Heure du rappel" valeur={r.rappelHeure} onChange={(v) => { if (v !== null) regler({ rappelHeure: v }); }} />
+            <Texte genre="fort">Jours du rappel</Texte>
+            <View style={{ flexDirection: 'row', gap: 6 }}>
+              {JOURS.map((j, i) => {
+                const oui = r.rappelJours[i] === '1';
+                return (
+                  <Pressable key={j} accessibilityRole="checkbox" accessibilityLabel={j} accessibilityState={{ checked: oui }}
+                    onPress={() => regler({ rappelJours: [...r.rappelJours].map((x, k) => (k === i ? (oui ? '0' : '1') : x)).join('') })}
+                    style={{ flex: 1, minHeight: 48, borderRadius: 12, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center', borderColor: oui ? c.action : c.trait, backgroundColor: oui ? c.action : 'transparent' }}>
+                    <Text style={[s.fort, { color: oui ? c.surAction : c.doux }]}>{j[0].toUpperCase()}</Text>
+                  </Pressable>
+                );
+              })}
+            </View>
+          </>
+        ) : null}
+      </Carte>
+      <Carte>
+        <Texte genre="sous">Apparence</Texte>
+        <Puces nom="Apparence" valeur={r.theme} onChange={(theme) => regler({ theme })} choix={[['auto', 'Comme le téléphone'], ['clair', 'Clair'], ['sombre', 'Sombre']]} />
+      </Carte>
+      <Carte>
+        <Texte genre="sous">Mes données</Texte>
+        <Texte genre="doux">Tes heures sont seulement sur ce téléphone. Garde une sauvegarde au cas où tu le perds ou le changes.</Texte>
+        <Bouton titre="Sauvegarder mes données" onPress={sauver} />
+        <Bouton genre="contour" titre="Restaurer une sauvegarde" onPress={restaurer} />
+        <Bouton genre="danger" titre="Effacer toutes mes données" onPress={effacer} />
+      </Carte>
+      <Carte><Lien titre="Confidentialité" detail="Ce que l’app fait de tes données" onPress={() => router.push('/confidentialite')} /></Carte>
+    </Ecran>
+  );
+}

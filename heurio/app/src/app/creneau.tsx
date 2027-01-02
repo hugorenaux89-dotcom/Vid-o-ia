@@ -1,0 +1,51 @@
+import { router, Stack, useLocalSearchParams } from 'expo-router';
+import { useState } from 'react';
+import { dateLongue, duree, majuscule } from '../calcul/format';
+import { dureeTravaillee, erreurCreneau } from '../calcul/paie';
+import { dateValide } from '../calcul/temps';
+import { nouvelId, useHeurio } from '../donnees/etat';
+import { Bouton, Carte, ChampHeure, ChampPause, Ecran, Erreur, Puces, Texte } from '../ui/composants';
+import { confirmer } from '../ui/dialogue';
+
+export default function EcranCreneau() {
+  const { date, id } = useLocalSearchParams<{ date: string; id?: string }>();
+  const { d, active, noter, ecrire } = useHeurio();
+  const existant = d.creneaux.find((c) => c.id === id);
+  const possibles = d.missions.filter((m) => m.debut <= date && (!m.fin || m.fin >= date));
+  const defaut = d.missions.find((m) => m.id === existant?.missionId) ?? possibles.find((m) => m.id === active?.id) ?? possibles[0] ?? active ?? d.missions[0];
+  const [missionId, setMissionId] = useState(defaut.id);
+  const [debut, setDebut] = useState<number | null>(existant?.debut ?? defaut.habitDebut);
+  const [fin, setFin] = useState<number | null>(existant?.fin ?? defaut.habitFin);
+  const [pause, setPause] = useState(existant?.pause ?? defaut.habitPause);
+  const [cle] = useState(() => existant?.id ?? nouvelId());
+  const [erreur, setErreur] = useState<string | null>(null);
+  if (!dateValide(date)) return <Ecran><Texte>Ce jour n’existe pas.</Texte></Ecran>;
+
+  const mission = d.missions.find((m) => m.id === missionId) ?? defaut;
+  const c = debut !== null && fin !== null ? { id: cle, missionId: mission.id, date, debut, fin, pause } : null;
+  const probleme = c ? erreurCreneau(c, d.creneaux) : null;
+  const garder = () => {
+    if (!c) return;
+    const e = noter(c);
+    if (e) setErreur(e); else router.back();
+  };
+  const supprimer = async () => {
+    if (existant && await confirmer('Supprimer ce créneau ?', 'Ces heures ne seront plus comptées.', 'Supprimer') && ecrire([{ action: 'oter', table: 'creneaux', id: existant.id }])) router.back();
+  };
+  return (
+    <Ecran>
+      <Stack.Screen options={{ title: majuscule(dateLongue(date)) }} />
+      {d.missions.length > 1 ? <Puces nom="Mission" valeur={mission.id} onChange={setMissionId} choix={d.missions.map((m) => [m.id, m.nom] as const)} /> : null}
+      <Carte>
+        <ChampHeure nom="Début" valeur={debut} onChange={setDebut} />
+        <ChampHeure nom="Fin" valeur={fin} onChange={setFin} />
+        {c && fin! < debut! ? <Texte genre="petit">La fin est comptée le lendemain.</Texte> : null}
+        <ChampPause valeur={pause} onChange={setPause} />
+      </Carte>
+      {c && !probleme ? <Texte genre="sous" style={{ textAlign: 'center' }}>{duree(dureeTravaillee(c, mission.pausePayee))} de travail{mission.pausePayee && pause ? ', pause payée' : ''}</Texte> : null}
+      <Erreur>{probleme ?? erreur}</Erreur>
+      <Bouton titre="Enregistrer" desactive={!c || !!probleme} onPress={garder} />
+      {existant ? <Bouton genre="danger" titre="Supprimer" onPress={supprimer} /> : null}
+    </Ecran>
+  );
+}

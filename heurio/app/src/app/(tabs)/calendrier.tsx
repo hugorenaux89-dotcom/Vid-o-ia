@@ -1,0 +1,76 @@
+import { router } from 'expo-router';
+import { useState } from 'react';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { dateLongue, duree, heure, JOURS, majuscule, nomMois } from '../../calcul/format';
+import { totalSemaine } from '../../calcul/paie';
+import { ajouterJours, jourSemaine, joursDuMois, moisDe } from '../../calcul/temps';
+import { useHeurio } from '../../donnees/etat';
+import { Carte, Ecran, EtiquetteSup, s, Texte } from '../../ui/composants';
+import { NOMS_JOUR, useMinutesDuJour } from '../../ui/journee';
+import { ChoixMois } from '../../ui/mois';
+import { useTheme } from '../../ui/theme';
+
+export default function Calendrier() {
+  const { d, jour, conditionsDe } = useHeurio();
+  const { c } = useTheme();
+  const minutes = useMinutesDuJour();
+  const [mois, setMois] = useState(() => moisDe(jour));
+  const premier = `${mois}-01`;
+  const debut = ajouterJours(premier, -jourSemaine(premier));
+  const nbSemaines = Math.ceil((jourSemaine(premier) + joursDuMois(mois)) / 7);
+  const semaines = Array.from({ length: nbSemaines }, (_, i) => {
+    const lundi = ajouterJours(debut, i * 7);
+    const r = d.missions.map((m) => totalSemaine(m, conditionsDe(m.id), d.creneaux, lundi));
+    return { lundi, total: r.reduce((t, x) => t + x.total, 0), sup: r.reduce((t, x) => t + x.sup, 0) };
+  });
+  const total = minutes(d.creneaux.filter((x) => moisDe(x.date) === mois));
+
+  return (
+    <Ecran haut>
+      <ChoixMois mois={mois} onChange={setMois} />
+      <View style={{ gap: 4 }}>
+        <View style={st.semaine}>{JOURS.map((j) => <Text key={j} accessibilityLabel={j} style={[st.nom, { color: c.doux }]}>{j[0].toUpperCase()}</Text>)}</View>
+        {semaines.map(({ lundi }) => (
+          <View key={lundi} style={st.semaine}>
+            {JOURS.map((_, i) => {
+              const date = ajouterJours(lundi, i);
+              if (moisDe(date) !== mois) return <View key={date} style={st.case} />;
+              const m = minutes(d.creneaux.filter((x) => x.date === date));
+              const special = d.jours.find((x) => x.id === date);
+              const auj = date === jour;
+              const dit = m ? duree(m) : special ? NOMS_JOUR[special.type] : 'rien de noté';
+              return (
+                <Pressable key={date} accessibilityRole="button" accessibilityLabel={`${dateLongue(date)}, ${dit}`} onPress={() => router.push({ pathname: '/jour/[date]', params: { date } })}
+                  style={({ pressed }) => [st.case, { backgroundColor: m ? c.action : c.carte, borderColor: auj ? c.texte : c.trait, borderWidth: auj ? 3 : 1, opacity: pressed ? 0.6 : 1 }]}>
+                  <Text maxFontSizeMultiplier={1.4} style={[st.numero, auj && { textDecorationLine: 'underline' }, { color: m ? c.surAction : c.texte }]}>{Number(date.slice(8))}</Text>
+                  <Text maxFontSizeMultiplier={1.2} numberOfLines={1} adjustsFontSizeToFit style={[st.heures, { color: m ? c.surAction : c.doux }]}>{m ? heure(m).replace(/^0(\d)/, '$1').replace(':', 'h') : special ? NOMS_JOUR[special.type] : ' '}</Text>
+                </Pressable>
+              );
+            })}
+          </View>
+        ))}
+      </View>
+      <Carte>
+        <Texte genre="sous">{duree(total)} en {nomMois(mois)}</Texte>
+        {semaines.filter((x) => x.total).map((x) => (
+          <View key={x.lundi} style={s.rang}>
+            <Texte>{majuscule(dateLongue(x.lundi)).replace('Lundi', 'Semaine du')}</Texte>
+            <View style={{ alignItems: 'flex-end', gap: 4 }}>
+              <Texte genre="fort">{duree(x.total)}</Texte>
+              {x.sup ? <EtiquetteSup minutes={x.sup} /> : null}
+            </View>
+          </View>
+        ))}
+        {total ? null : <Texte genre="doux">Touche un jour pour noter tes heures.</Texte>}
+      </Carte>
+    </Ecran>
+  );
+}
+
+const st = StyleSheet.create({
+  semaine: { flexDirection: 'row', gap: 4 },
+  nom: { flex: 1, textAlign: 'center', fontSize: 14, fontWeight: '700' },
+  case: { flex: 1, minWidth: 0, minHeight: 60, borderRadius: 12, alignItems: 'center', justifyContent: 'center', padding: 2 },
+  numero: { fontSize: 17, fontWeight: '700' },
+  heures: { fontSize: 12 },
+});
