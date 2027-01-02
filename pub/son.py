@@ -1,6 +1,6 @@
-"""Musique et bruitages originaux, synthétisés ici (libres de droits). Usage : son.py sortie.wav [dossier_voix]"""
-import sys,wave,subprocess,numpy as np
-R=44100;N=int(23*R);rng=np.random.default_rng(4);mu=np.zeros(N);fx=np.zeros(N)
+"""Musique et bruitages originaux, synthétisés ici (libres de droits). Usage : son.py sortie.wav"""
+import sys,wave,numpy as np
+R=44100;N=int(41*R);rng=np.random.default_rng(4);mu=np.zeros(N);fx=np.zeros(N)
 def add(b,s,t,g=1):
     i=int(t*R);n=min(len(s),N-i)
     if n>0:b[i:i+n]+=s[:n]*g
@@ -19,35 +19,35 @@ def souffle(d=.4):
     t=T(d);return bruit(d,500,6000)*np.sin(np.pi*t/d)**2
 la=55.0;notes=[0,0,3,0,-2,-2,1,-4]
 b=.5
-for k in range(46):
+for k in range(82):
     t=k*b
     if t<2.5 and k%2==0: add(mu,kick,t,.8);add(mu,kick,t+.17,.45)            # battement de coeur
-    if 7.5<=t<11.5 or 12.5<=t<18.5:
-        add(mu,kick,t,.95)
-        if k%2: add(mu,clap,t,.4)
+    plein=13<=t<25 or 26<=t<37
+    if 2.5<=t<13 or plein:
+        add(mu,kick,t,.95 if plein else .7)
+        if k%2: add(mu,clap,t,.4 if plein else .22)
         for h in range(4): add(mu,hat,t+h*.125,.16 if h%2 else .09)
         n=notes[(k//2)%8]
-        for s in(0,.25,.375): add(mu,basse(la*2**(n/12),.24),t+s,.27)
-    if t>=15 and t<18.5:
+        for s in(0,.25,.375) if plein else (0,.25): add(mu,basse(la*2**(n/12),.24),t+s,.27 if plein else .2)
+    if 28.5<=t<37:
         for h,m in enumerate((12,15,19,24)): add(mu,cloche(la*4*2**(m/12),.3),t+h*.125,.12)
-    if 7.5<=t<15 and k%4==0:
+    if 2.5<=t<28.5 and k%4==1:
         for h,m in enumerate((24,27,31)): add(mu,cloche(la*2*2**(m/12),.9),t+h*.25,.1)
-t=T(23);add(mu,np.sin(2*np.pi*55*t)*(.5+.5*np.sin(2*np.pi*.25*t))*.10,0)
-t=T(2.4);add(mu,bruit(2.4,300,5000)*(t/2.4)**3,2.55,.20)                       # montée pendant la roue
-for m in(0,7,12,15): t=T(3.9);add(mu,np.sin(2*np.pi*la*2*2**(m/12)*t)*np.exp(-t*1.1)*np.minimum(1,t*60),18.92,.13)
-# déclics de la roue, calés sur sa rotation
-tt=np.linspace(0,2.35,40000);a=1440*(1-(1-tt/2.35)**4)
-for d in range(36,1440,72): add(fx,bruit(.03,1500,6000)*np.exp(-T(.03)*130),2.6+tt[np.searchsorted(a,d)],.4)
-for x in(1.95,4.95,5.5,12.47,15.1,16.2,17.45,18.92): add(fx,impact(),x,.62)
-for x in(2.35,5.4,6.75,7.45,13.4,15.9,18.45): add(fx,souffle(),x,.34)
-t=T(.35);add(fx,np.sign(np.sin(2*np.pi*(150-130*t)*t))*np.exp(-t*7),12.47,.16)
+t=T(41);add(mu,np.sin(2*np.pi*55*t)*(.5+.5*np.sin(2*np.pi*.25*t))*.10,0)
+t=T(2);add(mu,bruit(2,300,5000)*(t/2)**3,8.0,.20);add(mu,bruit(2,300,5000)*(t/2)**3,35.3,.16)      # montées
+for m in(0,7,12,15): t=T(3.5);add(mu,np.sin(2*np.pi*la*2*2**(m/12)*t)*np.exp(-t*1.1)*np.minimum(1,t*60),37.42,.13)
+def roue(debut,d,angle):                                                        # déclics calés sur la rotation
+    tt=np.linspace(0,d,40000);a=angle*(1-(1-tt/d)**4)
+    for x in range(36,int(angle),72): add(fx,bruit(.03,1500,6000)*np.exp(-T(.03)*130),debut+.05+tt[np.searchsorted(a,x)],.4)
+roue(8,2.1,1440);roue(17.5,1.5,1368)
+for i in range(5): add(fx,cloche(440*2**(i*2/12),.3),2.8+i*.25,.3)              # prénoms
+for i in range(6): add(fx,hat,5.9+i*.2,.9)                                      # niveaux
+for i in range(17): add(fx,cloche(1320,.08),14.7+i*.1,.16)                      # chrono
+for m in(0,4,7,12): add(fx,cloche(880*2**(m/12),.8),16.5+m*.008,.2)             # +1
+for x in(1.6,7.1,9.68,12.1,16.5,18.7,20.25,25.92,35.3,37.42): add(fx,impact(),x,.6)
+for x in(2.3,4.8,7.8,10.8,12.95,17.3,19.3,20.95,26.8,28.4,29.85,31.35,32.85,34.35,36.85): add(fx,souffle(),x,.34)
+t=T(.35);add(fx,np.sign(np.sin(2*np.pi*(150-130*t)*t))*np.exp(-t*7),25.92,.16)
 mu=np.tanh(mu*.95)*.55
-if len(sys.argv)>2:
-    vo=np.zeros(N)
-    for i,d in enumerate((.1,2.6,5.6,7.9,11.6,15.1,18.95)):
-        raw=subprocess.run(["ffmpeg","-v","error","-i",f"{sys.argv[2]}/v{i}.mp3","-f","f32le","-ac","1","-ar",str(R),"-"],capture_output=True).stdout
-        x=np.frombuffer(raw,np.float32);add(vo,x/np.abs(x).max(),d,.95)
-    k=int(.12*R);env=np.convolve(np.abs(vo),np.ones(k)/k,"same");g=1-.62*np.minimum(1,env*9);mix=mu*g+fx*.5*(.5+.5*g)+vo
-else: mix=mu*1.1+fx*.62
+mix=mu*1.1+fx*.62
 f=int(.5*R);mix[-f:]*=np.linspace(1,0,f);mix=np.tanh(mix/np.abs(mix).max()*1.25)*.92
 w=wave.open(sys.argv[1],"wb");w.setnchannels(1);w.setsampwidth(2);w.setframerate(R);w.writeframes((mix*32767).astype(np.int16).tobytes());w.close()
