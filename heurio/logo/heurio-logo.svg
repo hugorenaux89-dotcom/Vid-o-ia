@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 260" role="img" aria-label="Heurio">
+<g transform="translate(-16,-8) scale(.27)"><g fill="none" stroke-width="84" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#0F3D33" d="M780.9,620.6 A290,290 0 1 1 403.4,243.1"/>
+<path stroke="#FFC233" d="M532.2,222.7 A290,290 0 0 1 801.3,491.8"/>
+<path stroke="#0F3D33" stroke-width="72" d="M404,508 L490,596 L640,424"/></g></g>
+<g transform="translate(290,-2)" fill="none" stroke="#0F3D33" stroke-width="23" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0,60V200M90,60V200M0,130H90M134,150H234A50,50 0 1 0 219.4,185.4M278,100V155A45,45 0 0 0 368,155V100M368,100V200M412,100V200M412,145A45,45 0 0 1 457,100M497,100V200"/><circle cx="591" cy="150" r="50"/></g>
+<circle cx="787" cy="58" r="15" fill="#FFC233"/>
+</svg>
