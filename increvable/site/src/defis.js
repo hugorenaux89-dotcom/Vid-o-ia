@@ -1,7 +1,7 @@
 // Les défis, sans écran : le défi du mois, le boss du dimanche, la traversée de la France, toi contre toi et les défis courts. Un jour raté n'efface rien, le repos compte, et tout reste dans le téléphone.
 import { estAnniversaire } from './age.js';
 import * as M from './memoire.js';
-import { bloc, defiAMoi } from './plus.js'; import { SPORTS } from './sports.js'; import { CREER, DUREES, mienPropre } from './defispropres.js'; export { CREER, DUREES };
+import { bloc, defiAMoi } from './plus.js'; import { SPORTS } from './sports.js'; import { CREER, DUREES, mienPropre } from './defispropres.js'; import { refuse } from './comprendre.js'; export { CREER, DUREES };
 import { CARTES } from './donnees90.js'; import { gains, bonnes } from './jeux.js';
 const E = () => M.etat, nb = n => n.toLocaleString('fr-FR'), s = n => n > 1 ? 's' : '';
 export const NOMS_MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
@@ -109,21 +109,34 @@ export function etatAn(auj = M.jour()) {
 // ---------- mes défis à moi : une chose par jour, pendant 7 à 100 jours ----------
 const MIEN = { pompes: 'pompes', squats: 'squats', tractions: 'tractions', dips: 'dips', planche: 'abdos' };
 export const litresDe = cl => `${(cl / 100).toLocaleString('fr-FR')} L`, discDe = q => MIEN[q] || null;
-export const ditQuantite = (q, n) => q === 'eau' ? `${litresDe(n)} d’eau` : q === 'planche' ? `${dureeS(n)} de planche` : q === 'pas' ? `${nb(n)} pas` : COMPTES[q].dit(n), nomMien = x => x.q === 'libre' ? x.nom : `${ditQuantite(x.q, x.n)} par jour`;
-export const faitJour = (q, j = M.jour()) => q === 'pas' ? E().pas[j] || 0 : q === 'eau' ? E().boire[j] || 0 : E().parJour[j]?.[MIEN[q]] || 0;
+export const ditQuantite = (q, n) => q === 'eau' ? `${litresDe(n)} d’eau` : q === 'planche' ? `${dureeS(n)} de planche` : q === 'pas' ? `${nb(n)} pas` : q === 'pied' ? `${ditKm(n / 10)} à pied` : COMPTES[q].dit(n);
+// un défi à soi peut demander plusieurs choses. Le nom reste court : deux choses, ou la première et le compte des autres
+export const parties = x => [{ q: x.q, n: x.n, nom: x.nom }, ...(x.plus || [])], ditPartie = p => p.q === 'libre' ? p.nom : ditQuantite(p.q, p.n), doux = t => /^(?:\p{Lu}\p{Ll}|[ÀÉÊ]\p{Ll})/u.test(t) ? t[0].toLowerCase() + t.slice(1) : t;
+export function nomMien(x) { const P = parties(x).map(ditPartie), jour = x.sem || parties(x).some(p => p.q === 'libre') ? '' : ' par jour'; if (x.pl) return `${ditQuantite(x.q, x.pl.n)} de plus par ${x.pl.t === 7 ? 'semaine' : 'jour'}`; if (P.length === 1) return P[0] + jour; const t = [P[0], ...P.slice(1).map(doux)], long = t.slice(0, -1).join(', ') + ' et ' + t.at(-1) + jour; return long.length <= 44 ? long : `${P[0]} et ${P.length - 1} autre${P.length > 2 ? 's' : ''} chose${P.length > 2 ? 's' : ''}`; }
+export const faitJour = (q, j = M.jour()) => q === 'pas' ? E().pas[j] || 0 : q === 'eau' ? E().boire[j] || 0 : q === 'pied' ? Math.round(km(j, j) * 10) : E().parJour[j]?.[MIEN[q]] || 0;
 export const mien = id => E().miens.find(x => x.id === id);
 export function creerMien(o, j = M.jour()) { const x = mienPropre(o); if (!x) return null; const m = { id: 'm' + Date.now().toString(36) + E().miens.length, ...x, de: j, j: {}, ok: null }; E().miens.push(m); M.garder(); return m.id; }
 export const arreterMien = id => { E().miens = E().miens.filter(x => x.id !== id); M.garder(); };
-export function etatMien(x, auj = M.jour()) { const bon = j => x.q === 'libre' ? !!x.j[j] : faitJour(x.q, j) >= x.n, f = x.ok ? x.jours : Math.min(x.jours, jours(x.de, auj).filter(bon).length), a = x.q === 'libre' ? 0 : faitJour(x.q, auj); return { ...x, nomD: nomMien(x), fait: f, v: f / x.jours, auj: bon(auj), a, reste: Math.max(0, x.n - a) }; }
+// ce qu'il faut pour la première chose après k jours réussis, quand le défi monte petit à petit
+const besoin = (x, k) => x.pl ? Math.min(CREER[x.q][1], x.n + x.pl.n * Math.floor(k / x.pl.t)) : x.n;
+export function etatMien(x, auj = M.jour()) {
+  const P = parties(x), L = (j, k) => P.map((p, i) => { const n = i ? p.n : besoin(x, k), a = p.q === 'libre' ? (x.j[j] >> i) & 1 : faitJour(p.q, j); return { ...p, i, n, a, ok: p.q === 'libre' ? !!a : a >= n, reste: p.q === 'libre' ? 0 : Math.max(0, n - a) }; }), bon = (j, k) => L(j, k).every(p => p.ok), lun = lundi(auj); let k = 0, hier = 0, sem = 0;
+  for (const j of jours(x.de, auj)) { if (j === auj) hier = k; if (k < x.jours && bon(j, k)) { k++; if (j >= lun) sem++; } } const f = x.ok ? x.jours : k, T = L(auj, hier), une = T.find(p => !p.ok) || T[0];
+  return { ...x, nomD: nomMien(x), fait: f, v: f / x.jours, auj: T.every(p => p.ok), P: T, une, a: une.a, reste: une.reste, semF: sem, fois: x.sem ? 'fois' : 'jour', dernier: x.pl ? besoin(x, x.jours - 1) : 0 };
+}
+const nu = t => t.toLowerCase().replace(/[^\p{L}\p{N}]/gu, ''); export const meme = (a, b) => nu(a).includes(nu(b));
+export const cocherMien = (x, i, j = M.jour()) => { const v = (x.j[j] || 0) ^ (1 << i); if (v) x.j[j] = v; else delete x.j[j]; M.garder(); };
 // 3 petits défis à la fois, pas plus : mieux vaut en finir un que d'en commencer dix
 export const MAX = 3, petits = () => [...COURTS.filter(c => E().courts[c.id] && !E().courts[c.id].ok).map(c => ({ t: 'court', id: c.id, nom: c.nom })), ...E().miens.filter(x => !x.ok).map(x => ({ t: 'mien', id: x.id, nom: nomMien(x) }))], plein = () => petits().length >= MAX;
 // ---------- le défi du jour : 7 faits, un paquet ----------
 export function defiJour(auj = M.jour()) { const J = defiAMoi(auj), n = E().defis.length, fait = E().defis.includes(auj); return { J, n, fait, ici: fait && n % 7 === 0 ? 7 : n % 7 }; }
 // ---------- défier un ami : le défi tient dans un petit code, rien ne passe par un serveur ----------
-export const codeDefi = c => c.t === 'an' ? 'defi-an' : c.t === 'court' ? `defi-c-${c.id}` : (x => `defi-m-${x.q}-${x.n}-${x.jours}${x.q === 'libre' ? '-' + encodeURIComponent(x.nom.replace(/ /g, '_')) : ''}`)(mien(c.id));
+export const codeDefi = c => c.t === 'an' ? 'defi-an' : c.t === 'court' ? `defi-c-${c.id}` : (x => x.plus || x.sem || x.pl ? `defi-x-${x.jours}-${x.sem || 0}-${x.pl ? x.pl.n : 0}${x.pl?.t === 7 ? 's' : 'j'}-${encodeURIComponent(parties(x).map(p => p.q === 'libre' ? 'libre~' + p.nom.replace(/ /g, '_') : `${p.q}~${p.n}`).join('~~'))}` : `defi-m-${x.q}-${x.n}-${x.jours}${x.q === 'libre' ? '-' + encodeURIComponent(x.nom.replace(/ /g, '_')) : ''}`)(mien(c.id));
 export function decoderDefi(txt) {
-  let t = String(txt || ''); try { t = decodeURIComponent(t); } catch {} const m = /defi-(an(?![a-z])|c-([a-z0-9]{2,12})|m-([a-z]{2,10})-(\d{1,6})-(\d{1,3})(?:-([^\n]{1,120}))?)/.exec(t); if (!m) return null; if (m[1] === 'an') return { t: 'an', nom: 'Une pompe de plus' };
-  if (m[2]) return Object.hasOwn(COURT, m[2]) ? { t: 'court', id: m[2], nom: COURT[m[2]].nom } : null; const o = mienPropre({ q: m[3], n: +m[4], jours: +m[5], nom: (m[6] || '').replace(/_/g, ' ') }); return o && { t: 'mien', o, nom: nomMien(o) };
+  let t = String(txt || ''); try { t = decodeURIComponent(t); } catch {}
+  const z = /defi-x-(\d{1,3})-(\d)-(\d{1,4})([js])-([^\n]{1,500})/.exec(t); if (z) { const P = z[5].split('~~').slice(0, 6).map(p => { const [q, v = ''] = p.split('~'); return q === 'libre' ? { q, nom: v.replace(/_/g, ' ') } : { q, n: parseInt(v, 10) }; }), o = mienPropre({ ...P[0], plus: P.slice(1), jours: +z[1], sem: +z[2], pl: +z[3] ? { n: +z[3], t: z[4] === 's' ? 7 : 1 } : null }); return o && !parties(o).some(p => refuse(p.nom)) ? { t: 'mien', o, nom: nomMien(o) } : null; }
+  const m = /defi-(an(?![a-z])|c-([a-z0-9]{2,12})|m-([a-z]{2,10})-(\d{1,6})-(\d{1,3})(?:-([^\n]{1,120}))?)/.exec(t); if (!m) return null; if (m[1] === 'an') return { t: 'an', nom: 'Une pompe de plus' };
+  if (m[2]) return Object.hasOwn(COURT, m[2]) ? { t: 'court', id: m[2], nom: COURT[m[2]].nom } : null; const o = mienPropre({ q: m[3], n: +m[4], jours: +m[5], nom: (m[6] || '').replace(/_/g, ' ') }); return o && !refuse(o.nom) ? { t: 'mien', o, nom: nomMien(o) } : null;
 }
 // ---------- ce qui vient d'être gagné : une seule fois chacun ----------
 const don = c => { const K = E().cartes; if (K.recus[c]) return false; K.recus[c] = 1; K.paquets++; return true; };
@@ -133,7 +146,7 @@ export function actualiser(auj = M.jour()) {
   const F = [], an = auj.slice(0, 4); if (E().anniv !== an && estAnniversaire(E().naissance, auj)) { E().anniv = an; const c = carteRare('anniv-' + an); F.push({ t: 'anniv', titre: 'Bon anniversaire !', texte: c ? 'Une carte rare, rien que pour toi.' : 'Un paquet de cartes, rien que pour toi.', carte: c }); }
   for (const m in E().mois) { const x = etatMois(m, auj); if (!x.ok && x.fait >= x.but) { E().mois[m].ok = auj; F.push({ t: 'mois', titre: defiMois(m).nom, texte: 'Tu es allé au bout. Une carte rare est à toi.', carte: carteRare('mois-' + m) }); } }
   for (const id in E().courts) { const x = etatCourt(id, auj); if (!x.ok && x.v >= 1) { E().courts[id].ok = auj; don(`court-${id}-${x.de}`); F.push({ t: 'court', id, titre: x.C.nom, texte: 'Défi réussi. Tu gagnes un paquet de cartes.' }); } }
-  for (const x of E().miens) if (!x.ok && etatMien(x, auj).v >= 1) { x.ok = auj; don('mien-' + x.id); F.push({ t: 'mien', titre: 'Tu l’as fait', texte: `${nomMien(x)}, ${x.jours} jours. Tu gagnes un paquet de cartes.` }); }
+  for (const x of E().miens) if (!x.ok && etatMien(x, auj).v >= 1) { x.ok = auj; don('mien-' + x.id); F.push({ t: 'mien', titre: 'Tu l’as fait', texte: `${nomMien(x)}, ${x.jours} ${x.sem ? 'fois' : x.jours > 1 ? 'jours' : 'jour'}. Tu gagnes un paquet de cartes.` }); }
   const A = etatAn(auj); if (A && !A.ok) { const P = PALIERS.filter(p => p <= A.k && p < AN && don('an-' + p)).at(-1); if (P) F.push({ t: 'an', titre: `${P} jours`, texte: `${nb(somme(P))} pompes depuis le départ. Tu gagnes un paquet de cartes.` }); if (A.k >= AN) { E().an.ok = auj; F.push({ t: 'an', titre: 'Un an !', texte: `365 jours, ${nb(somme(AN))} pompes. Une carte rare est à toi.`, carte: carteRare('an-fin') }); } }
   { const s = Math.floor(E().defis.length / 7); let g = 0; for (let i = 1; i <= s; i++) if (don('jour7-' + i)) g = i; if (g) F.push({ t: 'jour', titre: '7 défis du jour', texte: 'Tu gagnes un paquet de cartes. On repart pour 7.' }); }
   const r = etatRoute(auj); if (r) { let v = 0; for (let i = 1; i <= r.i; i++) if (don(`ville-${i}`)) v = i; if (v) F.push({ t: 'route', titre: VILLES[v][0], texte: v === VILLES.length - 1 ? 'Tu as traversé la France.' : `Tu es arrivé à ${VILLES[v][0]}. Tu gagnes un paquet de cartes.` }); if (r.v >= 1 && !E().route.ok) E().route.ok = auj; }

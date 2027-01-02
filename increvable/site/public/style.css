@@ -486,6 +486,7 @@ b.or{background:none;color:var(--encre);-webkit-text-fill-color:currentColor;fil
 .moment{position:fixed;inset:0;z-index:40;display:grid;align-content:center;justify-items:center;gap:10px;padding:24px;text-align:center;overflow:hidden;animation:fondu-m .22s;color:var(--encre);background:radial-gradient(80% 50% at 50% 40%,#e4e2dc,var(--fond) 78%)}
 .moment .case.geante{width:min(46vw,190px);margin:0;filter:drop-shadow(0 16px 26px rgba(36,56,44,.35))}
 .mot.sp{color:var(--encre)}
+.r0{--rc:#626366}
 .r1{--rc:#5c646c}
 .r2{--rc:#c0beb1}
 .l1{--l:#586570}
@@ -536,6 +537,7 @@ b.or{background:none;color:var(--encre);-webkit-text-fill-color:currentColor;fil
 .dos small{font-size:15px;color:var(--doux)}
 .holo{position:absolute;inset:0;animation:holo 5s linear infinite;background:conic-gradient(from calc(var(--ry,0deg)*9 + var(--rx,0deg)*6 + 20deg) at var(--mx,50%) var(--my,40%),#ff9fb0aa,#ffe08faa,#d6e8d6aa,#c4d4e2aa,#bec9e1aa,#ff9fb0aa);mix-blend-mode:soft-light;opacity:.95}
 .r1 .reflet{background:linear-gradient(calc(112deg + var(--ry,0deg)*2),transparent 30%,rgba(232,238,243,.65) 42%,transparent 54%),radial-gradient(circle at var(--mx,30%) var(--my,10%),rgba(255,255,255,.4),transparent 40%)}
+.r0 .reflet{opacity:.25}
 .r2 .reflet{background:radial-gradient(circle at var(--mx,30%) var(--my,10%),rgba(255,255,255,.62),transparent 46%),linear-gradient(115deg,transparent 38%,rgba(255,255,255,.28) 50%,transparent 62%)}
 .deux-f:focus-visible{outline-offset:6px;border-radius:7%/5.1%}
 .ouvre #pa{width:auto;margin:0 auto;padding:0 30px;background:#fff}
@@ -1287,3 +1289,8 @@ h1 b,h2 b{font-weight:inherit}.fil small{overflow-wrap:anywhere}[type=range]{hei
 .tenir{display:grid;place-items:center;margin:20px 0}.tenir>.cer>i b{font-size:96px}.tenir .cer .v{animation:none}
 .puces.quatre .puce{min-width:0;padding-inline:4px}@media(max-width:360px){.jeu{column-gap:9px;padding:10px 8px}.jeu .pic{width:42px;height:42px}.jeu b{font-size:16px}}
 .centre .regles{text-align:left}.tour-c+p{margin-top:18px}
+textarea.champ.ecrire{display:block;min-height:150px;margin:16px 0 14px;padding:18px 20px;border-radius:26px;font-size:20px;line-height:1.4;resize:none}.idees{display:grid;gap:8px}.idees .puce{width:100%;min-height:54px;padding:12px 18px;border-radius:20px;justify-content:flex-start;text-align:left;white-space:normal;line-height:1.3}
+.dit-d{margin:12px 0 18px;color:var(--doux);font-size:17px;font-weight:560;overflow-wrap:anywhere}.part-d{text-align:center}.part-d p{margin-top:12px}.part-d .enl{min-height:44px;margin:6px auto 0}.combien-d b small{display:block;margin-top:6px;font-family:var(--texte,inherit);font-size:16px;font-weight:600;line-height:1.1;text-transform:none;color:var(--doux)}.combien-d b{overflow-wrap:anywhere;min-width:0}
+.libre-d{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px;text-align:left}.libre-d .pic{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#cdf24a}.libre-d svg{width:24px;height:24px}.libre-d b{display:block;font-size:19px;line-height:1.25;overflow-wrap:anywhere}.libre-d small{display:block;margin-top:3px;font-size:15.5px;color:var(--doux)}
+.une .tres-l{font-size:clamp(34px,10.4vw,48px);line-height:.92;overflow-wrap:anywhere}
+.taches{display:grid;gap:10px;margin-top:12px}.taches button{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px;width:100%;min-height:70px;padding:12px 18px;border-radius:24px;background:var(--carte);text-align:left}.taches i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;box-shadow:inset 0 0 0 2px #868b7c}.taches .ok i{background:#cdf24a;box-shadow:inset 0 0 0 2px var(--encre)}.taches i svg{width:20px;height:20px}.taches b{display:block;font-size:18px;line-height:1.25;overflow-wrap:anywhere}.taches small{display:block;margin-top:2px;font-size:15.5px;color:var(--doux)}
