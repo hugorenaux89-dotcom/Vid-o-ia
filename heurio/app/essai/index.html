@@ -21,11 +21,12 @@ button{min-height:48px;padding:0 20px;border:0;border-radius:14px;background:#0F
 <div id="root"><div id="attente">Heurio s’ouvre…</div></div>
 <script type="text/plain" id="app">/*APP*/</script>
 <script type="module">
-// Toute erreur s'affiche à l'écran, pour pouvoir la signaler.
-let pret = false;
+// Une erreur s'affiche seulement si l'app n'est pas à l'écran : elle ne doit jamais effacer une app qui marche.
+let derniere = null;
 const details = (e) => String(e?.code ?? '') + ' ' + String(e?.message ?? e ?? 'inconnue').slice(0, 200);
-addEventListener('error', (e) => { if (!pret) probleme('Heurio n’a pas pu s’ouvrir.', e.error ?? e.message); });
-addEventListener('unhandledrejection', (e) => { if (!pret) probleme('Heurio n’a pas pu s’ouvrir.', e.reason); });
+const noter = (e) => { derniere ??= e ?? null; console.warn(e); };
+addEventListener('error', (e) => noter(e.error ?? e.message));
+addEventListener('unhandledrejection', (e) => noter(e.reason));
 function probleme(titre, e) {
   console.warn(e);
   const zone = $('attente') ?? $('root');
@@ -103,7 +104,7 @@ function demarrer(r) {
   const s = document.createElement('script');
   s.textContent = $('app').textContent;
   document.body.append(s);
-  setTimeout(() => { pret = !!$('root').firstElementChild; if (!pret) probleme('Heurio n’a pas pu s’afficher.', 'écran vide'); }, 4000);
+  setTimeout(() => { if (!$('root').firstElementChild) probleme('Heurio n’a pas pu s’afficher.', derniere ?? 'écran vide'); }, 5000);
 }
 async function lancer() {
   $('attente').textContent = 'Heurio s’ouvre…';
