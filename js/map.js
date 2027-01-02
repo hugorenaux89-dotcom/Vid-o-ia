@@ -33,7 +33,7 @@ function mountMap() {
   <div class="wrap"><div class="stack"><h2>Tous les lieux de Leonida</h2><p class="mute">${LIEUX.length} lieux relevés sur la carte officielle. Touche un nom pour le voir sur la carte.</p></div>
     ${Object.entries(TYPES).map(([k, t]) => `<div class="stack" style="gap:8px"><h3>${t[1]}</h3><p class="names">${LIEUX.filter(l => l.cat === k).map(l => `<a href="#lieu-${l.id}">${l.name}</a>`).join('')}</p></div>`).join('')}</div>`;
   map = L.map('map', { crs: L.CRS.Simple, minZoom: -1, maxZoom: 6, zoomSnap: .25, zoomDelta: 1, wheelPxPerZoomLevel: 90, zoomControl: false, attributionControl: false, maxBounds: L.latLngBounds(ll(-900, -900), ll(MW + 900, MH + 900)), maxBoundsViscosity: .7 });
-  L.tileLayer('tuiles/{z}/{x}/{y}.webp', { tileSize: 512, minZoom: -1, minNativeZoom: 0, maxNativeZoom: 4, maxZoom: 6, noWrap: true, bounds: L.latLngBounds(ll(0, 0), ll(MW - 1, MH - 1)), keepBuffer: 3 }).addTo(map);
+  L.tileLayer('tuiles/{z}/{x}/{y}.webp', { tileSize: 1024, minZoom: -1, minNativeZoom: 2, maxNativeZoom: 4, maxZoom: 6, noWrap: true, bounds: L.latLngBounds(ll(0, 0), ll(MW - 1, MH - 1)), keepBuffer: 3 }).addTo(map);
   gRoute = L.layerGroup().addTo(map); gRuler = L.layerGroup().addTo(map); gPins = L.layerGroup().addTo(map); gSel = L.layerGroup().addTo(map);
   map.fitBounds(L.latLngBounds(ll(700, 450), ll(4900, 7000)), pads());
   map.on('click', e => tapMap(px(e.latlng))).on('contextmenu', e => showPoint(px(e.latlng))).on('zoomend move', drawScale);

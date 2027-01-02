@@ -14,9 +14,9 @@ im = cv2.imread(sys.argv[1])[200:7700, 200:5574]  # sans la marge blanche
 H, W = im.shape[:2]  # 7500 x 5374, 600 px = 1 mile
 
 # ---------- Tuiles : zoom 4 = pleine résolution ----------
-T = 512
+T = 1024
 rgb = Image.fromarray(cv2.cvtColor(im, cv2.COLOR_BGR2RGB))
-for z in range(5):
+for z in (2, 3, 4):
     k = 2 ** (4 - z)
     w, h = math.ceil(W / k), math.ceil(H / k)
     lv = rgb if k == 1 else rgb.resize((w, h), Image.LANCZOS)
