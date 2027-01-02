@@ -19,3 +19,7 @@ Les réglages sont en haut du script de `index.html` : `PRIX`, `PAYANTS` (niveau
 ## Logo
 
 `logo/icone-512.png` (icône Play Store), `logo/banniere-1024x500.png` (image de présentation), `logo/signe-transparent.svg` (signe seul).
+
+## Pub TikTok
+
+`pub/tiktok-sans-voix.mp4` : vidéo verticale de 23 s, musique originale. Sources : `tiktok.html` (images), `son.py` (son), `render.js` (capture).
