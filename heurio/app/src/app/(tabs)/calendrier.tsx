@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { dateLongue, duree, heure, JOURS, majuscule, nomMois } from '../../calcul/format';
 import { totalSemaine } from '../../calcul/paie';
+import { prevuLe } from '../../calcul/planning';
 import { ajouterJours, jourSemaine, joursDuMois, moisDe } from '../../calcul/temps';
 import { useHeurio } from '../../donnees/etat';
 import { Carte, Ecran, EtiquetteSup, s, Texte } from '../../ui/composants';
@@ -37,19 +38,23 @@ export default function Calendrier() {
               if (moisDe(date) !== mois) return <View key={date} style={st.case} />;
               const m = minutes(d.creneaux.filter((x) => x.date === date));
               const special = d.jours.find((x) => x.id === date);
+              const prevu = m || special ? null : prevuLe(d, date);
+              const minutesPrevues = prevu ? minutes([{ ...prevu, id: '', date }]) : 0;
+              const court = (x: number) => heure(x).replace(/^0(\d)/, '$1').replace(':', 'h');
               const auj = date === jour;
-              const dit = m ? duree(m) : special ? NOMS_JOUR[special.type] : 'rien de noté';
+              const dit = m ? duree(m) : special ? NOMS_JOUR[special.type] : prevu ? `prévu ${duree(minutesPrevues)}` : 'rien de noté';
               return (
                 <Pressable key={date} accessibilityRole="button" accessibilityLabel={`${dateLongue(date)}, ${dit}`} onPress={() => router.push({ pathname: '/jour/[date]', params: { date } })}
-                  style={({ pressed }) => [st.case, { backgroundColor: m ? c.action : c.carte, borderColor: auj ? c.texte : c.trait, borderWidth: auj ? 3 : 1, opacity: pressed ? 0.6 : 1 }]}>
+                  style={({ pressed }) => [st.case, { backgroundColor: m ? c.action : c.carte, borderColor: auj ? c.texte : prevu ? c.doux : c.trait, borderStyle: prevu && !auj ? 'dashed' : 'solid', borderWidth: auj ? 3 : prevu ? 1.5 : 1, opacity: pressed ? 0.6 : 1 }]}>
                   <Text maxFontSizeMultiplier={1.4} style={[st.numero, auj && { textDecorationLine: 'underline' }, { color: m ? c.surAction : c.texte }]}>{Number(date.slice(8))}</Text>
-                  <Text maxFontSizeMultiplier={1.2} numberOfLines={1} adjustsFontSizeToFit style={[st.heures, { color: m ? c.surAction : c.doux }]}>{m ? heure(m).replace(/^0(\d)/, '$1').replace(':', 'h') : special ? NOMS_JOUR[special.type] : ' '}</Text>
+                  <Text maxFontSizeMultiplier={1.2} numberOfLines={1} adjustsFontSizeToFit style={[st.heures, { color: m ? c.surAction : c.doux }]}>{m ? court(m) : special ? NOMS_JOUR[special.type] : prevu ? court(minutesPrevues) : ' '}</Text>
                 </Pressable>
               );
             })}
           </View>
         ))}
       </View>
+      {d.plannings.length ? <Texte genre="petit">En pointillés : prévu par ton planning, pas encore compté.</Texte> : null}
       <Carte>
         <Texte genre="sous">{duree(total)} en {nomMois(mois)}</Texte>
         {semaines.filter((x) => x.total).map((x) => (

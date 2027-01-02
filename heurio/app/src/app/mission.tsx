@@ -73,7 +73,9 @@ export default function EcranMission() {
       for (const c of historique) if (c.depuis >= dc!) ops.push({ action: 'oter', table: 'conditions', id: c.id });
       ops.push({ action: 'mettre', table: 'conditions', ligne: { ...lues, id: nouvelId(), missionId: m.id, depuis: dc! } });
     } else if (change) ops.push({ action: 'mettre', table: 'conditions', ligne: { ...actuelles, ...lues } });
-    if (ecrire(ops)) router.back();
+    if (!ecrire(ops)) return;
+    if (existante) router.back();
+    else router.replace({ pathname: '/planning', params: { id: m.id } });
   };
 
   const supprimer = async () => {
@@ -81,6 +83,7 @@ export default function EcranMission() {
     if (!(await confirmer('Supprimer cette mission ?', nb ? `Ses ${nb} créneau(x) d’heures seront aussi supprimés.` : 'Aucune heure n’est notée pour cette mission.', 'Supprimer'))) return;
     const ok = ecrire([
       { action: 'oter', table: 'missions', id: m.id },
+      { action: 'oter', table: 'plannings', id: m.id },
       ...historique.map((c): Operation => ({ action: 'oter', table: 'conditions', id: c.id })),
       ...d.creneaux.filter((c) => c.missionId === m.id).map((c): Operation => ({ action: 'oter', table: 'creneaux', id: c.id })),
     ]);
@@ -101,9 +104,11 @@ export default function EcranMission() {
       </Carte>
       <Carte>
         <Texte genre="sous">Horaires habituels</Texte>
+        <Texte genre="doux">{existante ? 'Ils sont proposés quand tu ajoutes des heures à la main.' : 'Tu choisiras tes jours juste après.'}</Texte>
         <ChampHeure nom="Début de journée" valeur={hd} onChange={setHd} />
         <ChampHeure nom="Fin de journée" valeur={hf} onChange={setHf} />
         <ChampPause valeur={m.habitPause} onChange={(habitPause) => setM({ ...m, habitPause })} />
+        {existante ? <Bouton genre="contour" titre="Voir mon planning" onPress={() => router.push({ pathname: '/planning', params: { id: m.id } })} /> : null}
         <Interrupteur nom="Pause payée" aide="Vaut pour toute la mission, jours passés compris." valeur={m.pausePayee} onChange={(pausePayee) => setM({ ...m, pausePayee })} />
       </Carte>
       <Carte>

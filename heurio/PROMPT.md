@@ -26,7 +26,7 @@ Inspire-toi des bonnes idées, sans copier les textes, les écrans ni les logos.
 
 Navigation en bas avec 4 onglets : **Aujourd'hui, Calendrier, Paie, Réglages**.
 
-1. **Premier lancement (3 étapes au plus)** : nom de la mission, taux horaire brut, horaires habituels. Pas de création de compte. Le taux peut être ajouté plus tard.
+1. **Premier lancement (3 étapes au plus)** : nom de la mission, taux horaire brut, puis planning de la semaine (jours, horaires, pause) avec sa date de fin. L'app remplit ensuite chaque journée toute seule après l'heure de fin ; la personne ne change que les jours différents. Pas de création de compte. Le taux peut être ajouté plus tard.
 2. **Aujourd'hui** : la mission en cours et un gros bouton « Comme d'habitude » qui enregistre les horaires habituels en un geste. Sinon : début, fin, pause. En dessous, le total de la semaine, avec les heures sup en jaune.
 3. **Calendrier** : vue du mois, heures de chaque jour. Toucher un jour permet d'ajouter, modifier ou supprimer. Un jour peut contenir plusieurs créneaux, ou être marqué repos, congé, maladie ou férié (0 heure travaillée).
 4. **Paie** : choix du mois ou de la mission, avec le détail : heures normales, heures sup par taux, primes et paniers, indemnité de fin de mission, congés payés, total brut estimé. Chaque ligne s'ouvre pour montrer son calcul.

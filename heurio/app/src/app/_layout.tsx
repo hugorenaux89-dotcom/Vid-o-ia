@@ -18,6 +18,7 @@ function Navigation() {
           <Stack.Screen name="creneau" options={{ title: 'Horaires' }} />
           <Stack.Screen name="missions" options={{ title: 'Mes missions' }} />
           <Stack.Screen name="mission" options={{ title: 'Mission' }} />
+          <Stack.Screen name="planning" options={{ title: 'Mon planning' }} />
           <Stack.Screen name="confidentialite" options={{ title: 'Confidentialité' }} />
         </Stack.Protected>
         <Stack.Protected guard={!pret}>

@@ -4,6 +4,7 @@ import { planifierRappels } from '../appareil/rappel';
 import { aujourdhui, type DateJour } from '../calcul/temps';
 import type { Conditions, Creneau, Mission } from '../calcul/types';
 import { erreurCreneau } from '../calcul/paie';
+import { aRemplir } from '../calcul/planning';
 import { avertir } from '../ui/dialogue';
 import { ouvrirDepot } from './depot';
 import { appliquer, type Depot, type Donnees, type Operation, type Reglages } from './modele';
@@ -32,18 +33,6 @@ export function FournisseurHeurio({ children }: { children: ReactNode }) {
   const [jour, setJour] = useState(() => aujourdhui());
   const ref = useRef(d);
 
-  useEffect(() => { planifierRappels(d); }, [d, jour]);
-  useEffect(() => {
-    const maj = () => setJour(aujourdhui());
-    const t = setInterval(maj, 30_000);
-    const s = AppState.addEventListener('change', (e) => {
-      if (e !== 'active') return;
-      maj();
-      planifierRappels(ref.current);
-    });
-    return () => { clearInterval(t); s.remove(); };
-  }, []);
-
   const garder = useCallback((action: () => void, suite: () => Donnees) => {
     try {
       action();
@@ -56,6 +45,33 @@ export function FournisseurHeurio({ children }: { children: ReactNode }) {
     setD(ref.current);
     return true;
   }, []);
+
+  const enPanne = useRef(false);
+  /** Ajoute les journées du planning qui sont terminées. */
+  const remplir = useCallback(() => {
+    if (enPanne.current) return;
+    const { creneaux, plannings } = aRemplir(ref.current, aujourdhui(), Math.floor(Date.now() / 60_000), nouvelId);
+    if (!creneaux.length && !plannings.length) return;
+    const ops: Operation[] = [
+      ...creneaux.map((ligne): Operation => ({ action: 'mettre', table: 'creneaux', ligne })),
+      ...plannings.map((ligne): Operation => ({ action: 'mettre', table: 'plannings', ligne })),
+    ];
+    // Après un échec, on attend la prochaine ouverture pour ne pas répéter le message.
+    enPanne.current = !garder(() => depot.ecrire(ops), () => appliquer(ref.current, ops));
+  }, [depot, garder]);
+
+  useEffect(() => { remplir(); }, [d, jour, remplir]);
+  useEffect(() => { planifierRappels(d); }, [d, jour]);
+  useEffect(() => {
+    const maj = () => { setJour(aujourdhui()); remplir(); };
+    const t = setInterval(maj, 30_000);
+    const s = AppState.addEventListener('change', (e) => {
+      if (e !== 'active') return;
+      maj();
+      planifierRappels(ref.current);
+    });
+    return () => { clearInterval(t); s.remove(); };
+  }, [remplir]);
 
   const valeur = useMemo<Heurio>(() => {
     const ecrire = (ops: Operation[]) => garder(() => depot.ecrire(ops), () => appliquer(ref.current, ops));

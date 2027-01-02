@@ -12,7 +12,7 @@ import { avertir, confirmer } from '../../ui/dialogue';
 import { useTheme } from '../../ui/theme';
 
 export default function Reglages() {
-  const { d, jour, reglages: r, regler, remplacer } = useHeurio();
+  const { d, jour, active, reglages: r, regler, remplacer } = useHeurio();
   const { c } = useTheme();
   const [refuse, setRefuse] = useState(false);
   const web = Platform.OS === 'web';
@@ -44,10 +44,13 @@ export default function Reglages() {
   return (
     <Ecran haut>
       <Texte genre="titre">Réglages</Texte>
-      <Carte><Lien titre="Mes missions" detail="Taux horaire, horaires habituels, primes" onPress={() => router.push('/missions')} /></Carte>
+      <Carte>
+        {active ? <Lien titre="Mon planning" detail="Jours, horaires et date de fin" onPress={() => router.push('/planning')} /> : null}
+        <Lien titre="Mes missions" detail="Taux horaire, primes, dates" onPress={() => router.push('/missions')} />
+      </Carte>
       <Carte>
         {web ? <Texte>Le rappel quotidien marche seulement dans l’application installée.</Texte> : (
-          <Interrupteur nom="Rappel quotidien" aide="Seulement si ta journée n’est pas remplie." valeur={r.rappelActif} onChange={rappel} />
+          <Interrupteur nom="Rappel quotidien" aide="Seulement les jours sans heures ni planning." valeur={r.rappelActif} onChange={rappel} />
         )}
         {refuse ? (
           <View style={{ gap: 10 }}>

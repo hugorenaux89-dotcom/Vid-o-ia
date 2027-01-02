@@ -1,4 +1,5 @@
 import { dateValide, type DateJour } from '../calcul/temps';
+import { lireSemaine, type Planning } from '../calcul/planning';
 import type { Conditions, Creneau, JourSpecial, Mission } from '../calcul/types';
 
 export interface Reglages {
@@ -16,6 +17,7 @@ export interface Donnees {
   conditions: Conditions[];
   creneaux: Creneau[];
   jours: JourSpecial[];
+  plannings: Planning[];
   reglages: Reglages[];
 }
 export type Table = keyof Donnees;
@@ -32,7 +34,7 @@ export interface Depot {
   remplacer(d: Donnees): void;
 }
 
-export const donneesVides = (): Donnees => ({ missions: [], conditions: [], creneaux: [], jours: [], reglages: [{ ...REGLAGES_DEFAUT }] });
+export const donneesVides = (): Donnees => ({ missions: [], conditions: [], creneaux: [], jours: [], plannings: [], reglages: [{ ...REGLAGES_DEFAUT }] });
 
 export function appliquer(d: Donnees, ops: Operation[]): Donnees {
   const r: Record<Table, { id: string }[]> = { ...d };
@@ -45,12 +47,13 @@ export function appliquer(d: Donnees, ops: Operation[]): Donnees {
 }
 
 /** Type de chaque colonne. Sert à SQLite et au contrôle des fichiers restaurés. */
-type Nature = 'texte' | 'date' | 'date?' | 'minute' | 'entier' | 'entier?' | 'oui/non' | readonly string[];
+type Nature = 'texte' | 'date' | 'date?' | 'minute' | 'entier' | 'entier?' | 'oui/non' | 'semaine' | readonly string[];
 export const COLONNES: { [T in Table]: Record<keyof Ligne<T>, Nature> } = {
   missions: { id: 'texte', nom: 'texte', agence: 'texte', debut: 'date', fin: 'date?', habitDebut: 'minute', habitFin: 'minute', habitPause: 'entier', pausePayee: 'oui/non', ifmDue: 'oui/non' },
   conditions: { id: 'texte', missionId: 'texte', depuis: 'date', taux: 'entier?', seuil1: 'entier', seuil2: 'entier', maj1: 'entier', maj2: 'entier', ifm: 'entier', iccp: 'entier', primeJour: 'entier', fraisJour: 'entier' },
   creneaux: { id: 'texte', missionId: 'texte', date: 'date', debut: 'minute', fin: 'minute', pause: 'entier' },
   jours: { id: 'date', type: ['repos', 'conge', 'maladie', 'ferie'] },
+  plannings: { id: 'texte', depuis: 'date', jusquau: 'date?', rempli: 'date', semaine: 'semaine' },
   reglages: { id: ['reglages'], theme: ['auto', 'clair', 'sombre'], rappelActif: 'oui/non', rappelHeure: 'minute', rappelJours: 'texte' },
 };
 export const TABLES = Object.keys(COLONNES) as Table[];
@@ -60,6 +63,7 @@ function correct(v: unknown, n: Nature): boolean {
   if (n.endsWith('?') && v === null) return true;
   switch (n) {
     case 'texte': return typeof v === 'string' && v.length <= 200;
+    case 'semaine': return typeof v === 'string' && lireSemaine(v) !== null;
     case 'date': case 'date?': return dateValide(v);
     case 'oui/non': return typeof v === 'boolean';
     case 'minute': return Number.isInteger(v) && (v as number) >= 0 && (v as number) < 1440;
@@ -80,7 +84,8 @@ export function lireSauvegarde(texte: string): Donnees {
   const abimee = () => new Error('Cette sauvegarde est abîmée. Rien n’a été changé.');
   const r: Record<string, unknown[]> = {};
   for (const t of TABLES) {
-    const lignes = f.donnees[t];
+    // Les sauvegardes d'avant les plannings n'ont pas cette liste.
+    const lignes = t === 'plannings' ? f.donnees[t] ?? [] : f.donnees[t];
     if (!Array.isArray(lignes)) throw abimee();
     const cols = Object.entries(COLONNES[t]) as [string, Nature][];
     r[t] = lignes.map((l) => {
@@ -94,6 +99,7 @@ export function lireSauvegarde(texte: string): Donnees {
   const avecConditions = new Set(d.conditions.map((c) => c.missionId));
   if (d.reglages.length !== 1 || !/^[01]{7}$/.test(d.reglages[0].rappelJours)
     || [...d.creneaux, ...d.conditions].some((x) => !missions.has(x.missionId))
+    || d.plannings.some((p) => !missions.has(p.id))
     || d.missions.some((m) => !avecConditions.has(m.id))) throw abimee();
   return d;
 }

@@ -4,6 +4,7 @@ const p2 = (n: number) => String(n).padStart(2, '0');
 
 /** 510 → « 8 h 30 » */
 export function duree(min: number): string {
+  if (min > 0 && min < 60) return `${min} min`;
   return min % 60 ? `${Math.floor(min / 60)} h ${p2(min % 60)}` : `${Math.floor(min / 60)} h`;
 }
 /** 510 → « 08:30 » */

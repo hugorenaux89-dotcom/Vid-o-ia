@@ -5,7 +5,8 @@ import { lireCentiemes } from '../calcul/format';
 import { CONDITIONS_DEFAUT } from '../calcul/types';
 import { lundiDe } from '../calcul/temps';
 import { nouvelId, useHeurio } from '../donnees/etat';
-import { Bouton, Champ, ChampHeure, ChampPause, Ecran, Erreur, Texte } from '../ui/composants';
+import { EditeurPlanning, etatPlanning, planningDepuis } from '../ui/planning';
+import { Bouton, Champ, Ecran, Erreur, Texte } from '../ui/composants';
 import { ESSAI } from '../ui/essai';
 import { SUP, useTheme } from '../ui/theme';
 
@@ -15,9 +16,7 @@ export default function Accueil() {
   const [etape, setEtape] = useState(0);
   const [nom, setNom] = useState('');
   const [taux, setTaux] = useState('');
-  const [debut, setDebut] = useState<number | null>(480);
-  const [fin, setFin] = useState<number | null>(960);
-  const [pause, setPause] = useState(30);
+  const [e, setE] = useState(() => etatPlanning(lundiDe(jour), { debut: 480, fin: 960, pause: 30 }));
   const [erreur, setErreur] = useState<string | null>(null);
 
   const suite = () => {
@@ -25,13 +24,14 @@ export default function Accueil() {
     if (etape === 0 && !nom.trim()) return setErreur('Donne un nom à ta mission.');
     if (etape === 1 && taux.trim() && !centimes) return setErreur('Écris ton taux comme 12,50.');
     if (etape === 2) {
-      if (debut === null || fin === null || debut === fin) return setErreur('Vérifie tes horaires.');
-      if (pause >= (fin - debut + 1440) % 1440) return setErreur('La pause est plus longue que la journée.');
       const id = nouvelId();
-      const depuis = lundiDe(jour); // permet de noter toute la semaine en cours
+      const r = planningDepuis(e, id);
+      if (typeof r === 'string') return setErreur(r);
+      const { depuis } = r.planning;
       ecrire([
-        { action: 'mettre', table: 'missions', ligne: { id, nom: nom.trim(), agence: '', debut: depuis, fin: null, habitDebut: debut, habitFin: fin, habitPause: pause, pausePayee: false, ifmDue: true } },
+        { action: 'mettre', table: 'missions', ligne: { id, nom: nom.trim(), agence: '', debut: depuis, fin: null, habitDebut: r.habitude.debut, habitFin: r.habitude.fin, habitPause: r.habitude.pause, pausePayee: false, ifmDue: true } },
         { action: 'mettre', table: 'conditions', ligne: { ...CONDITIONS_DEFAUT, id: nouvelId(), missionId: id, depuis, taux: centimes } },
+        { action: 'mettre', table: 'plannings', ligne: r.planning },
       ]);
       return;
     }
@@ -63,11 +63,9 @@ export default function Accueil() {
         </>
       ) : (
         <>
-          <Texte genre="titre">Tes horaires habituels</Texte>
-          <Texte>Tu pourras noter une journée normale en un seul geste.</Texte>
-          <ChampHeure nom="Début" valeur={debut} onChange={setDebut} />
-          <ChampHeure nom="Fin" valeur={fin} onChange={setFin} />
-          <ChampPause valeur={pause} onChange={setPause} />
+          <Texte genre="titre">Ton planning de la semaine</Texte>
+          <Texte>Remplis-le une seule fois. Heurio notera tes journées à ta place, et tu changeras seulement les jours différents.</Texte>
+          <EditeurPlanning e={e} onChange={(x) => { setErreur(null); setE(x); }} jour={jour} />
         </>
       )}
       <Erreur>{erreur}</Erreur>
