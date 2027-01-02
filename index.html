@@ -189,7 +189,7 @@ function piocher(k){const p=S.partie;
   // Tension : la pile est triée du plus doux au plus osé, on pioche autour de l'avancée de la partie.
   // Une carte perso sort une fois sur deux tant qu'il en reste.
   const pile=p.piles[k];if(k==='r')return pile.pop();
-  if(limite(p.mode))S.vues++;if(!S.premium)S.pub++;
+  if(limite(p.mode))S.vues++;else if(!S.premium)S.pub++; // pas de pub dans les niveaux PAYANTS (règles Google)
   const perso=pile.findIndex(c=>c.perso);if(perso>=0&&Math.random()<.5)return pile.splice(perso,1)[0];
   const force=c=>FEU[c.m]*2+(c.h||2);pile.sort((a,b)=>force(a)-force(b));
   const but=p.i/Math.max(1,p.nb-1)+(Math.random()-.5)*.45,i=Math.round(Math.min(1,Math.max(0,but))*(pile.length-1));
@@ -204,7 +204,7 @@ function suivante(){
   if(p.i+1>=p.nb){p.fini=true;fete=true;save();bip(523,659,784,1047);return aller('resultats')}
   // Plus de questions gratuites : la partie est gardée et reprend après l'achat
   if(bloque(p.mode)){p.phase='mur';save();return aller('premium')}
-  const pub=!S.premium&&S.pub>=PUB_TOUS;if(pub)S.pub=0;
+  const pub=!S.premium&&!limite(p.mode)&&S.pub>=PUB_TOUS;if(pub)S.pub=0;
   tourSuivant();save();rendre();scrollTo(0,0);if(pub)montrerPub();
 }
 function tirer(k){const p=S.partie;p.c=piocher(k);p.c.a=p.qui;p.c.b=autre(p.qui);p.phase='carte';save();rendre();scrollTo(0,0)}
@@ -269,7 +269,7 @@ cartes(){return`${tete('Mes cartes')}<form data-form="carte" style="display:grid
 premium(){const tot=Object.values(CARTES).flat().length,mur=!S.premium&&!reste(),enCours=S.partie&&!S.partie.fini,attend=enCours&&S.partie.phase==='mur',l=(a,b,c)=>`<tr><th scope="row">${a}</th><td>${b}</td><td>${c}</td></tr>`;
   return`${tete(mur?'La suite ?':'Premium')}<div class="vente">${signe(IVOIRE,IVOIRE)}<p class="gros">${S.premium?'Tout est débloqué':mur?'Ça devenait intéressant':'Toute la soirée, sans limite'}</p><p>${S.premium?'Tu as accès à tout le jeu.':mur?`Tes ${GRATUITES} questions gratuites de Couple, Hard et Chaos sont terminées.`:`${tot} cartes, tous les niveaux, zéro pub`}</p></div>
   ${mur&&attend?'<p>Votre partie et vos scores sont gardés. Elle reprend juste après l’achat.</p>':''}
-  <table class="compare"><thead><tr><td></td><th scope="col">Gratuit</th><th scope="col">Premium</th></tr></thead><tbody>${l('Chill, Fun, Dossiers','Illimité','Illimité')}${l('Couple, Hard, Chaos',GRATUITES+' questions en tout','Illimité')}${l('Publicité',`Toutes les ${PUB_TOUS} questions`,'Aucune')}</tbody></table>
+  <table class="compare"><thead><tr><td></td><th scope="col">Gratuit</th><th scope="col">Premium</th></tr></thead><tbody>${l('Chill, Fun, Dossiers',`Illimité, une pub toutes les ${PUB_TOUS} questions`,'Illimité, sans pub')}${l('Couple, Hard, Chaos',GRATUITES+' questions en tout, sans pub','Illimité, sans pub')}</tbody></table>
   <div class="bas">${S.premium?(enCours?'<button class="go" data-go="jeu">Reprendre la partie</button>':'<button class="go" data-go="joueurs">Jouer</button>'):`<p style="text-align:center">Un seul achat, pas d’abonnement.</p><button class="go" data-do="acheter">Débloquer pour ${PRIX}</button>${mur?'<button class="sec" data-go="modes">Jouer à un niveau gratuit</button>':'<button class="sec" data-go="joueurs">Continuer gratuitement</button>'}`}</div>`},
 regles(){return`${tete('Règles du jeu')}<ol class="regles"><li>Entrez les prénoms et choisissez un niveau.</li><li>La roue désigne un joueur. Il choisit action ou vérité.</li><li>Il fait le défi ou répond : 1 point gagné.</li><li>S’il refuse, il perd 1 point et reçoit un petit gage.</li><li>Pour une action à deux, l’autre joueur peut refuser : personne ne perd de point et une autre carte sort.</li><li>Les cartes deviennent plus osées au fil de la partie.</li><li>Chacun peut changer de carte 2 fois par partie.</li><li>Tous les 5 tours, une carte fait jouer tout le monde.</li><li>À la fin, le plus grand score gagne.</li></ol><p>Chacun a le droit de refuser, toujours. On joue pour rire, pas pour mettre mal à l’aise.</p><div class="bas"><button class="go" data-go="joueurs">Jouer</button></div>`},
 reglages(){return`${tete('Options')}${[['son','Son'],['vib','Vibration']].map(([k,l])=>`<button class="choix ${S[k]?'on':''}" data-opt="${k}" aria-pressed="${S[k]}">${l} : ${S[k]?'oui':'non'}</button>`).join('')}${TEST?`<button class="choix ${S.premium?'on':''}" data-opt="premium" aria-pressed="${S.premium}">Premium (test) : ${S.premium?'oui':'non'}</button><button class="sec" data-do="zero">Remettre les 50 questions (test)</button>`:S.premium?'<p>Premium activé. Merci !</p>':'<button class="sec" data-go="premium">Voir le premium</button>'}<p class="dim">Les prénoms et tes cartes restent sur ce téléphone.</p>`}

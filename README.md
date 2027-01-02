@@ -10,7 +10,7 @@ Pour essayer : `python3 -m http.server`, puis ouvrir http://localhost:8000.
 
 ## Gratuit et premium
 
-Les réglages sont en haut du script de `index.html` : `PRIX`, `PAYANTS` (niveaux limités), `GRATUITES` (questions offertes sur ces niveaux), `PUB_TOUS` (une pub toutes les 10 questions).
+Les réglages sont en haut du script de `index.html` : `PRIX`, `PAYANTS` (niveaux limités), `GRATUITES` (questions offertes sur ces niveaux), `PUB_TOUS` (une pub toutes les 10 questions, jamais dans les niveaux `PAYANTS`).
 
 `montrerPub()` affiche un faux encart : y brancher la vraie publicité dans l'app Android.
 
