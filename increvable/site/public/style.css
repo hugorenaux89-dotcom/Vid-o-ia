@@ -1265,3 +1265,5 @@ h1 b,h2 b{font-weight:inherit}.fil small{overflow-wrap:anywhere}[type=range]{hei
 @media(max-width:350px){.cal-n .geant{font-size:54px}.leg-n,.socle b{font-size:13px}}
 @media(max-width:350px){.cb .bas-c{padding-inline:1px}.cb .bas-c b{font-size:13px;letter-spacing:-.03em}}
 .tuile-p#mot>img{filter:brightness(.78)}
+#app>.colle{max-width:560px;margin:0 auto;padding-inline:var(--m)}
+.mal .deux .btn{justify-content:center;padding-inline:10px;text-align:center}.mal .deux .btn:after,.mal .deux .btn:before{display:none}

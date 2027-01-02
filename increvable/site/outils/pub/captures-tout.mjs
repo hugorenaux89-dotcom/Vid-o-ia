@@ -34,6 +34,12 @@ const SC = {
   noter: { d: 4, js: "X.Course.sports();X.Course.course(X.Course.sports,'natation')", A: [tape(.35, '#man'), tape(.95, '[data-mn="45"]'), tape(1.4, 'dialog [data-e="2"]'), tape(1.95, 'dialog #ok')] },
   fichier: { d: 3.4, js: 'X.Course.sports();X.Montre.montre(()=>{})', A: [defile(.05, .75, 640), tape(1.3, 'label[for=fi]')] },
   sante: { d: 6, js: 'X.Defis.actualiser();S.cartes.paquets=3;X.accueil()', A: [tape(1.05, '[data-o=sante]'), defile(3, 1, 150)] },
+  // la vidéo de la nouvelle application (scene-neuf.js)
+  n_jour: { d: 4, js: 'X.Defis.actualiser();S.boire[j]=150;S.cartes.paquets=0;S.pas[j]=5200;X.accueil()', A: [defile(.5, 1.1, 430), tape(2.1, '#t-eau .act'), tape(2.8, '#t-eau .act')] },
+  n_bouger: { d: 4, js: 'X.bouger()', A: [defile(.4, .7, 170), defile(1.3, .5, -170), tape(2, '#x-muscu'), defile(2.5, 1.2, 380)] },
+  n_sante: { d: 4, js: 'X.Forme.forme()', A: [defile(.9, 1.6, 620)] },
+  n_manger: { d: 4, js: "S.repas[j]=[{n:'Tartines et yaourt',k:420,p:16,c:58,l:12,s:0},{n:'Riz, poulet, brocolis',k:640,p:42,c:80,l:14,s:1}];X.Repas.nutrition()", A: [defile(.4, 1.6, 620)] },
+  n_sports: { d: 4.4, js: 'S.sports=[];X.Course.choisirSports()', A: [tape(.6, '.coches button >> 0'), tape(1.1, '.coches button >> 2'), defile(1.3, .5, 330), tape(2, '.coches button >> 9'), tape(2.5, '.coches button >> 11'), defile(2.7, .5, 330), tape(3.4, '.coches button >> 13')] },
   exos: { d: 2.8, js: 'X.seances()', A: [defile(.35, 2, 520)] },
   defis: { d: 2.6, le: [2027, 0, 1], js: 'S.cartes.paquets=0;X.defis()', A: [defile(1, 1.2, 300)] },
   mois: { d: 2.4, le: [2027, 0, 14], js: "S.mois={'2027-01':{t:1,q:'pompes',but:1000,de:'2027-01-01',ok:null}};for(let i=0;i<13;i++)S.parJour[M.ajout(j,-i)]={pompes:i%3===2?0:52};X.pageMois()", A: [] },
