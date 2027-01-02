@@ -1,7 +1,7 @@
 // Les défis, sans écran : le défi du mois, le boss du dimanche, la traversée de la France, toi contre toi et les défis courts. Un jour raté n'efface rien, le repos compte, et tout reste dans le téléphone.
 import { estAnniversaire } from './age.js';
 import * as M from './memoire.js';
-import { bloc } from './plus.js'; import { SPORTS } from './sports.js';
+import { bloc, defiAMoi } from './plus.js'; import { SPORTS } from './sports.js'; import { CREER, DUREES, mienPropre } from './defispropres.js'; export { CREER, DUREES };
 import { CARTES } from './donnees90.js';
 const E = () => M.etat, nb = n => n.toLocaleString('fr-FR'), s = n => n > 1 ? 's' : '';
 export const NOMS_MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
@@ -57,22 +57,65 @@ export function duelSemaine(j = M.jour()) { const l = lundi(j), A = jours(l, M.a
 export const COURTS = [
   { id: 'planche', g: 'sport', d: 'abdos', nom: 'Planche 2 minutes', dit: 'Tu commences à 20 secondes.', duree: '30 jours', n: 20, mot: 'planches', apres: 'traction', explique: ['20 planches, de 20 secondes à 2 minutes.', 'Deux jours de planche, puis un jour de repos.', 'Un jour raté ? Tu reprends où tu en étais.'] },
   { id: 'traction', g: 'sport', d: 'tractions', nom: 'Première traction', dit: 'De zéro à une vraie traction.', duree: '8 semaines', n: 24, mot: 'séances', apres: 'planche', mat: 'tractions', explique: ['3 petites séances par semaine.', 'Tu te suspends, tu descends lentement, puis tu montes.', 'Toujours un jour de repos entre deux séances.'] },
+  { id: 'cinquante', g: 'sport', d: 'pompes', nom: '50 pompes d’affilée', dit: 'Une seule série, un peu plus longue à chaque fois.', duree: '8 semaines', n: 24, mot: 'séances', apres: 'squats', explique: ['24 séances, une seule série à chaque fois.', 'Tu commences doucement et tu finis à 50.', 'Un jour de repos entre deux séances. Genoux au sol, c’est permis.'] },
+  { id: 'squats', g: 'sport', d: 'squats', nom: '30 jours de squats', dit: 'Jusqu’à 40 squats d’affilée.', duree: '30 jours', n: 20, mot: 'séances', apres: 'ventre', explique: ['20 séances de moins d’une minute.', 'Deux jours de squats, puis un jour de repos.', 'Un jour raté ? Tu reprends où tu en étais.'] },
+  { id: 'ventre', g: 'sport', d: 'abdos', nom: '10 séances d’abdos', dit: '45 secondes, jamais la même.', duree: 'À ton rythme', n: 10, mot: 'séances', apres: 'planche', explique: ['Une séance de 45 secondes, à ton niveau.', 'Une par jour au plus.'] },
+  { id: 'pas8', g: 'marche', photo: 'marche', nom: '7 jours à 8 000 pas', dit: 'Environ 1 h 20 de marche, en plusieurs fois.', duree: '7 jours', n: 7, mot: 'jours', apres: 'dehors', explique: ['Le jour compte quand tu notes 8 000 pas ou plus.', 'Les 7 jours n’ont pas besoin de se suivre.'] },
+  { id: 'dehors', g: 'marche', photo: 'route', nom: '10 sorties dehors', dit: 'Marche, course, vélo, roller…', duree: 'À ton rythme', n: 10, mot: 'sorties', apres: 'km', explique: ['Chaque sortie dehors notée dans l’appli compte.', 'Longue ou courte, c’est pareil.'] },
   { id: 'km', g: 'marche', photo: 'route', nom: '100 km', dit: 'En marchant ou en courant.', duree: 'À ton rythme', n: 100, mot: 'km', apres: 'eau', explique: ['Chaque sortie notée dans l’appli compte.', 'Il n’y a pas de date de fin.'] },
   { id: 'eau', g: 'sante', photo: 'eau', nom: '7 jours d’eau', dit: 'Bois assez, 7 jours.', duree: '7 jours', n: 7, mot: 'jours', apres: 'maison', explique: ['Le jour compte quand ton eau est au bout.', 'Les 7 jours n’ont pas besoin de se suivre.'] },
   { id: 'reveil', g: 'sante', d: 'squats', nom: 'Réveil actif', dit: '3 minutes pour se réveiller.', duree: '10 matins', n: 10, mot: 'matins', apres: 'ecran', explique: ['Des mouvements tout doux, montrés un par un.', 'Un réveil par jour, avant midi si tu peux.'] },
   { id: 'ecran', g: 'sante', photo: 'etoiles', nom: 'Soir sans téléphone', dit: 'Une heure avant de dormir.', duree: '7 soirs', n: 7, mot: 'soirs', apres: 'reveil', explique: ['Pose ton téléphone une heure avant de dormir.', 'Le lendemain, dis si tu as réussi.'] },
   { id: 'maison', g: 'sante', photo: 'assiette', nom: 'Repas fait maison', dit: 'Même tout simple.', duree: '7 repas', n: 7, mot: 'repas', apres: 'km', explique: ['Un repas cuisiné à la maison, par toi ou avec quelqu’un.', 'Un repas par jour au plus.'] },
+  { id: 'coucher', g: 'sante', photo: 'etoiles', nom: '7 nuits à l’heure', dit: 'Couche-toi à la même heure.', duree: '7 nuits', n: 7, mot: 'nuits', apres: 'ecran', explique: ['Choisis ton heure, et garde-la 7 nuits.', 'Le lendemain, dis si tu as réussi.'] },
+  { id: 'soda', g: 'sante', photo: 'eau', nom: '7 jours sans soda', dit: 'De l’eau à la place.', duree: '7 jours', n: 7, mot: 'jours', apres: 'fruits', explique: ['Un jour sans soda, c’est un jour gagné.', 'Les 7 jours n’ont pas besoin de se suivre.'] },
+  { id: 'fruits', g: 'sante', photo: 'legumes', nom: '7 jours de fruits et légumes', dit: '3 portions par jour, ou plus.', duree: '7 jours', n: 7, mot: 'jours', apres: 'maison', explique: ['Le jour compte à partir de 3 portions notées. L’idéal, c’est 5.', 'Les 7 jours n’ont pas besoin de se suivre.'] },
 ];
 export const COURT = Object.fromEntries(COURTS.map(c => [c.id, c]));
-export const commencer = (id, j = M.jour()) => { E().courts[id] = { de: j, j: {}, ok: null }; M.garder(); }, arreter = id => { delete E().courts[id]; M.garder(); };
+// une série qui grandit : on part de la moitié de son record, et on garde ce départ
+const MONTE = { cinquante: [5, 25, 50], squats: [10, 25, 40] };
+export const commencer = (id, j = M.jour()) => { const g = MONTE[id]; E().courts[id] = { de: j, j: {}, ok: null, ...(g ? { b: Math.min(g[1], Math.max(g[0], Math.round(M.D(COURT[id].d).record / 2))) } : {}) }; M.garder(); }, arreter = id => { delete E().courts[id]; M.garder(); };
 export const commence = id => !!E().courts[id];
 export function etatCourt(id, auj = M.jour()) {
-  const x = E().courts[id], C = COURT[id]; if (!x) return null; const fait = id === 'km' ? km(x.de, auj) : id === 'eau' ? COMPTES.eau.f(x.de, auj) : id === 'ecran' ? Object.keys(E().ecran).filter(j => j >= x.de && j <= auj).length : Object.keys(x.j).length, L = Object.keys(x.j).sort(), hier = M.ajout(auj, -1);
-  const repos = id === 'planche' ? !!x.j[hier] && !!x.j[M.ajout(auj, -2)] : id === 'traction' ? !!x.j[hier] : false; return { ...x, id, C, fait: x.ok ? C.n : Math.min(fait, C.n), v: x.ok ? 1 : fait / C.n, auj: !!x.j[auj], repos, dernier: L.at(-1) || null };
+  const x = E().courts[id], C = COURT[id]; if (!x) return null; const fait = id === 'km' ? km(x.de, auj) : id === 'eau' ? COMPTES.eau.f(x.de, auj) : id === 'ecran' ? Object.keys(E().ecran).filter(j => j >= x.de && j <= auj).length : id === 'pas8' ? jours(x.de, auj).filter(j => (E().pas[j] || 0) >= 8000).length : id === 'fruits' ? jours(x.de, auj).filter(j => (E().fruits[j] || 0) >= 3).length : id === 'dehors' ? E().sorties.filter(s => s.j >= x.de && s.j <= auj && SPORTS[s.sp].f === 0).length : Object.keys(x.j).length, L = Object.keys(x.j).sort(), hier = M.ajout(auj, -1);
+  const repos = ['planche', 'squats'].includes(id) ? !!x.j[hier] && !!x.j[M.ajout(auj, -2)] : ['traction', 'cinquante'].includes(id) ? !!x.j[hier] : false; return { ...x, id, C, fait: x.ok ? C.n : Math.min(fait, C.n), v: x.ok ? 1 : fait / C.n, auj: !!x.j[auj], repos, dernier: L.at(-1) || null };
 }
 export const secPlanche = k => 20 + Math.round(100 * Math.min(19, k) / 19 / 5) * 5;   // 20 s, puis un peu plus à chaque fois, jusqu'à 120 s
 export const nivTraction = k => [1, 1, 2, 2, 2, 3, 3, 3][Math.min(7, Math.floor(k / 3))];
 export const noter = (id, j = M.jour(), v = 1) => { const x = E().courts[id]; if (x) { x.j[j] = v; M.garder(); } };
+export const serieCourt = (id, k) => { const [, , but] = MONTE[id], b = E().courts[id]?.b || MONTE[id][0], n = COURT[id].n - 1; return Math.round(b + (but - b) * Math.min(k, n) / n); };
+// des répétitions toutes simples, toujours en moins d'une minute
+const BASE = { pompes: 'B', squats: 'S', tractions: 'T', dips: 'D' }, VITE = { pompes: 2.2, squats: 2.3, tractions: 4.4, dips: 2.6 };
+export const serieDe = (d, n) => d === 'abdos' ? { d, temps: [['P', n]] } : { d, suite: BASE[d].repeat(n), tempo: Math.min(VITE[d], 54 / n), tempoFin: Math.min(VITE[d], 54 / n), tenir: 2 };
+// la taille d'une série, selon le niveau : mieux vaut plusieurs petites séries bien faites
+export const tailleSerie = d => { const n = M.D(d).niveau || 1; return d === 'abdos' ? Math.min(60, 20 + 5 * n) : d === 'tractions' ? Math.max(1, Math.min(10, n - 2)) : 5 * Math.min(4, Math.ceil(n / 2.5)); };
+// ---------- une pompe de plus chaque jour, pendant un an ----------
+// Rien n'est compté à part : ce sont les vraies pompes de chaque jour. Un jour raté ne recule pas, on refait le même nombre
+export const AN = 365, somme = k => k * (k + 1) / 2, PALIERS = [7, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330, AN];
+export const partirAn = (j = M.jour()) => { E().an = { de: j, ok: null }; M.garder(); }, arreterAn = () => { E().an = null; M.garder(); };
+export function etatAn(auj = M.jour()) {
+  const x = E().an; if (!x) return null; let k = 0, la = false; for (let j = x.de, i = 0; j <= auj && k < AN && i < 4000; j = M.ajout(j, 1), i++) { la = (E().parJour[j]?.pompes || 0) > k; if (la) k++; if (j !== auj) la = false; }
+  const but = la || k >= AN ? k : k + 1, fait = E().parJour[auj]?.pompes || 0; return { ...x, k, auj: la, but, fait, reste: la || k >= AN ? 0 : but - fait, v: k / AN, total: somme(k), palier: PALIERS.find(p => p > k) || AN };
+}
+// ---------- mes défis à moi : une chose par jour, pendant 7 à 100 jours ----------
+const MIEN = { pompes: 'pompes', squats: 'squats', tractions: 'tractions', dips: 'dips', planche: 'abdos' };
+export const litresDe = cl => `${(cl / 100).toLocaleString('fr-FR')} L`, discDe = q => MIEN[q] || null;
+export const ditQuantite = (q, n) => q === 'eau' ? `${litresDe(n)} d’eau` : q === 'planche' ? `${dureeS(n)} de planche` : q === 'pas' ? `${nb(n)} pas` : COMPTES[q].dit(n), nomMien = x => x.q === 'libre' ? x.nom : `${ditQuantite(x.q, x.n)} par jour`;
+export const faitJour = (q, j = M.jour()) => q === 'pas' ? E().pas[j] || 0 : q === 'eau' ? E().boire[j] || 0 : E().parJour[j]?.[MIEN[q]] || 0;
+export const mien = id => E().miens.find(x => x.id === id);
+export function creerMien(o, j = M.jour()) { const x = mienPropre(o); if (!x) return null; const m = { id: 'm' + Date.now().toString(36) + E().miens.length, ...x, de: j, j: {}, ok: null }; E().miens.push(m); M.garder(); return m.id; }
+export const arreterMien = id => { E().miens = E().miens.filter(x => x.id !== id); M.garder(); };
+export function etatMien(x, auj = M.jour()) { const bon = j => x.q === 'libre' ? !!x.j[j] : faitJour(x.q, j) >= x.n, f = x.ok ? x.jours : Math.min(x.jours, jours(x.de, auj).filter(bon).length), a = x.q === 'libre' ? 0 : faitJour(x.q, auj); return { ...x, nomD: nomMien(x), fait: f, v: f / x.jours, auj: bon(auj), a, reste: Math.max(0, x.n - a) }; }
+// 3 petits défis à la fois, pas plus : mieux vaut en finir un que d'en commencer dix
+export const MAX = 3, petits = () => [...COURTS.filter(c => E().courts[c.id] && !E().courts[c.id].ok).map(c => ({ t: 'court', id: c.id, nom: c.nom })), ...E().miens.filter(x => !x.ok).map(x => ({ t: 'mien', id: x.id, nom: nomMien(x) }))], plein = () => petits().length >= MAX;
+// ---------- le défi du jour : 7 faits, un paquet ----------
+export function defiJour(auj = M.jour()) { const J = defiAMoi(auj), n = E().defis.length, fait = E().defis.includes(auj); return { J, n, fait, ici: fait && n % 7 === 0 ? 7 : n % 7 }; }
+// ---------- défier un ami : le défi tient dans un petit code, rien ne passe par un serveur ----------
+export const codeDefi = c => c.t === 'an' ? 'defi-an' : c.t === 'court' ? `defi-c-${c.id}` : (x => `defi-m-${x.q}-${x.n}-${x.jours}${x.q === 'libre' ? '-' + encodeURIComponent(x.nom.replace(/ /g, '_')) : ''}`)(mien(c.id));
+export function decoderDefi(txt) {
+  let t = String(txt || ''); try { t = decodeURIComponent(t); } catch {} const m = /defi-(an(?![a-z])|c-([a-z0-9]{2,12})|m-([a-z]{2,10})-(\d{1,6})-(\d{1,3})(?:-([^\n]{1,120}))?)/.exec(t); if (!m) return null; if (m[1] === 'an') return { t: 'an', nom: 'Une pompe de plus' };
+  if (m[2]) return Object.hasOwn(COURT, m[2]) ? { t: 'court', id: m[2], nom: COURT[m[2]].nom } : null; const o = mienPropre({ q: m[3], n: +m[4], jours: +m[5], nom: (m[6] || '').replace(/_/g, ' ') }); return o && { t: 'mien', o, nom: nomMien(o) };
+}
 // ---------- ce qui vient d'être gagné : une seule fois chacun ----------
 const don = c => { const K = E().cartes; if (K.recus[c]) return false; K.recus[c] = 1; K.paquets++; return true; };
 // la carte rare du mois : une carte Lave, Or ou Légende qu'on n'a pas encore
@@ -81,6 +124,9 @@ export function actualiser(auj = M.jour()) {
   const F = [], an = auj.slice(0, 4); if (E().anniv !== an && estAnniversaire(E().naissance, auj)) { E().anniv = an; const c = carteRare('anniv-' + an); F.push({ t: 'anniv', titre: 'Bon anniversaire !', texte: c ? 'Une carte rare, rien que pour toi.' : 'Un paquet de cartes, rien que pour toi.', carte: c }); }
   for (const m in E().mois) { const x = etatMois(m, auj); if (!x.ok && x.fait >= x.but) { E().mois[m].ok = auj; F.push({ t: 'mois', titre: defiMois(m).nom, texte: 'Tu es allé au bout. Une carte rare est à toi.', carte: carteRare('mois-' + m) }); } }
   for (const id in E().courts) { const x = etatCourt(id, auj); if (!x.ok && x.v >= 1) { E().courts[id].ok = auj; don(`court-${id}-${x.de}`); F.push({ t: 'court', id, titre: x.C.nom, texte: 'Défi réussi. Tu gagnes un paquet de cartes.' }); } }
+  for (const x of E().miens) if (!x.ok && etatMien(x, auj).v >= 1) { x.ok = auj; don('mien-' + x.id); F.push({ t: 'mien', titre: 'Tu l’as fait', texte: `${nomMien(x)}, ${x.jours} jours. Tu gagnes un paquet de cartes.` }); }
+  const A = etatAn(auj); if (A && !A.ok) { const P = PALIERS.filter(p => p <= A.k && p < AN && don('an-' + p)).at(-1); if (P) F.push({ t: 'an', titre: `${P} jours`, texte: `${nb(somme(P))} pompes depuis le départ. Tu gagnes un paquet de cartes.` }); if (A.k >= AN) { E().an.ok = auj; F.push({ t: 'an', titre: 'Un an !', texte: `365 jours, ${nb(somme(AN))} pompes. Une carte rare est à toi.`, carte: carteRare('an-fin') }); } }
+  { const s = Math.floor(E().defis.length / 7); let g = 0; for (let i = 1; i <= s; i++) if (don('jour7-' + i)) g = i; if (g) F.push({ t: 'jour', titre: '7 défis du jour', texte: 'Tu gagnes un paquet de cartes. On repart pour 7.' }); }
   const r = etatRoute(auj); if (r) { let v = 0; for (let i = 1; i <= r.i; i++) if (don(`ville-${i}`)) v = i; if (v) F.push({ t: 'route', titre: VILLES[v][0], texte: v === VILLES.length - 1 ? 'Tu as traversé la France.' : `Tu es arrivé à ${VILLES[v][0]}. Tu gagnes un paquet de cartes.` }); if (r.v >= 1 && !E().route.ok) E().route.ok = auj; }
   const S = duelSemaine(auj); if (S.gagne && don('contre-' + S.l)) F.push({ t: 'contre', titre: 'Tu t’es dépassé', texte: 'Ta semaine bat la précédente. Tu gagnes un paquet de cartes.' });
   if (F.length) M.garder(); return F;

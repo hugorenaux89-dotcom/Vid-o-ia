@@ -1,7 +1,7 @@
 // L'accueil : ce qui a bougé depuis hier, une seule grande chose à faire maintenant, et l'image du jour à partager.
 import { DISCIPLINES, NIVEAUX, ETAPES } from './niveaux.js';
 import * as M from './memoire.js';
-import * as Q from './defi90.js'; import * as S from './sante.js';
+import * as Q from './defi90.js'; import * as S from './sante.js'; import * as D from './defis.js';
 import * as Son from './son.js';
 import { $, pl, logo, heros, minus, caseHtml, imPaquet, vib, dateFr, IR } from './ui.js'; import { enAction } from './vues.js';
 import { ENCRE, DOUX } from './themes.js';
@@ -41,6 +41,7 @@ export function maintenant(S, { st = '', nr = 0, sport = false, repos = false, b
 export const gains = L => `<ul class="gains">${L.filter(Boolean).map(([ic, t, s, x], i) => `<li style="--i:${i}"><span class="bg-i">${ic}</span><span><b>${t}</b><small>${s}</small>${x === undefined ? '' : `<i class="jauge" aria-hidden="true"><i style="width:${Math.round(x * 100)}%"></i></i>`}</span></li>`).join('')}</ul>`;
 export const gainSerie = () => { const s = M.serie(); return s ? [IR.eclair, `${pl(s, 'jour')} d’affilée`, 'Repos prévus compris'] : null; };
 export const gainDefi = () => { const g = Q.courant(), auj = M.jour(); if (!g || Q.statut(g, auj) !== 'cours' || !Q.reglesDuJour(g, auj).includes('seance')) return null; const r = Q.restantes(g, auj).length; return [`<i class="case" style="${caseHtml(r ? 'commencee' : 'pleine', 0)}"></i>`, r ? 'Ta séance est cochée' : 'Ta case est pleine', r ? `Encore ${pl(r, 'règle')} pour ta case` : `Jour ${Q.numero(g, auj)} tenu`]; };
+export const gainJour = () => { const J = D.defiJour(); return [IR.cadeau, `Défi du jour, ${J.ici} sur 7`, J.ici === 7 ? 'Un paquet de cartes t’attend' : 'Un paquet de cartes au bout', J.ici / 7]; };
 export const gainLogo = (d, n) => { const e = Math.min(4, M.etapeDe(d, n)); return [`<img src="${logo(d, n)}" width="720" height="720" alt="">`, `Logo ${NIVEAUX[n - 1].nom}`, e === 4 ? 'Il est à toi' : `${pl(e, 'étape')} sur 4. ${e === 3 ? 'L’épreuve est ouverte' : `Ensuite : ${ETAPES[e].toLowerCase()}`}`, e / 4]; };
 // ---------- l'image du jour : mon personnage et mon vrai chiffre ----------
 function chiffre() {

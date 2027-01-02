@@ -8,7 +8,7 @@ import { sommeil, noterNuit } from './forme.js';
 import { bu, litres, duJourRepas, ouvrirNutri, noter, verser } from './repas.js';
 import { boutonsHumeur, brancherHumeur, humeurPage, carteMal, mauxPage } from './soin.js';
 import { humeur, HUMEURS } from './bien.js'; import { venue } from './maintenant.js';
-import { enCours, voirDefi, feterAccueil } from './pagedefis.js';
+import { enCours, voirDefi, feterAccueil } from './pagedefis.js'; import { defiJour } from './defis.js'; import { lancerJour, ditJour } from './defisplus.js';
 import { paquet } from './cartes.js';
 import { rappelsHtml, brancherRappels } from './fiche.js';
 const E = () => M.etat, maj = s => s[0].toUpperCase() + s.slice(1), nb = n => n.toLocaleString('fr-FR');
@@ -53,14 +53,14 @@ const carteDefi = c => c ? `<button class="defi-c" id="dc"><span class="pic">${I
 // ---------- la page : toujours le même ordre ----------
 // now : { t, p, b, go, autre, ph } ; d : l'exercice du jour, pour la photo ; reste : ce qui vient en dessous (règles d'un long défi)
 export function pageAccueil({ now, d, avant = '', reste = '', refaire }) {
-  const K = E().cartes, auj = M.jour(), c = enCours()[0], { neuf } = venue(auj), t = now.t.length, x = jourPlein(auj), F = leFil(refaire, auj); if (neuf) { E().ouvert.vu = 1; M.garder(); }
+  const K = E().cartes, auj = M.jour(), c = enCours()[0], { neuf } = venue(auj), t = now.t.length, x = jourPlein(auj), F = leFil(refaire, auj), J = defiJour(auj), dj = J.J && !J.fait && E().jours.length ? J : null; if (neuf) { E().ouvert.vu = 1; M.garder(); }
   montrer('jour', `<div class="page maison"><header class="haut-j"><p>${maj(dateFr(auj, { weekday: 'long' }))}<small>${dateFr(auj, { day: 'numeric', month: 'long' })}</small></p>${pastille()}${hautDroit()}</header>
   ${semaineHtml(auj)}
   <section class="une jour-u">${now.img ? `<div class="une-o"><img src="${now.img}" alt=""></div>` : `<img class="une-p" src="${photo(now.ph || d)}" width="960" height="1200" alt="">`}<div class="une-t"><small>Maintenant</small><h1 class="${t > 10 ? 'long' : ''}">${now.t}</h1><p>${now.p}</p><button class="btn" id="go">${now.b}</button></div></section>
   ${now.autre ? `<button class="btn lien" id="autre">${now.autre[0]}</button>` : ''}
   ${avant}${rappelsHtml()}${carteMal()}${filHtml(F, x.sport, x.repos)}
-  <section>${reste ? '' : '<h2>Mon défi</h2>'}${K.paquets && !now.img ? `<button class="defi-c" id="pq"><img class="pic-i" src="${imPaquet()}" width="700" height="1018" alt=""><span><b>${pl(K.paquets, 'paquet')} à ouvrir</b><small>3 cartes dans chaque paquet.</small></span>${I.plus}</button>` : ''}${carteDefi(c)}</section>${reste}</div>`, { onglet: 'jour' });
-  brancherRappels(refaire); $('#go').onclick = now.go; if (now.autre) $('#autre').onclick = now.autre[1]; $('#dc').onclick = () => voirDefi(c); if ($('#pq')) $('#pq').onclick = () => paquet(); if ($('#mal')) $('#mal').onclick = () => mauxPage(refaire); $('#fla').onclick = laFlamme; $$('[data-jr]').forEach(b => b.onclick = () => { vib(10); unJour(b.dataset.jr); });
+  <section>${reste ? '' : '<h2>Mes défis</h2>'}${K.paquets && !now.img ? `<button class="defi-c" id="pq"><img class="pic-i" src="${imPaquet()}" width="700" height="1018" alt=""><span><b>${pl(K.paquets, 'paquet')} à ouvrir</b><small>3 cartes dans chaque paquet.</small></span>${I.plus}</button>` : ''}${dj ? `<button class="defi-c" id="dj"><span class="pic">${IR.eclair}</span><span><b>Défi du jour : ${dj.J.dit.toLowerCase()}</b><small>${ditJour(dj)}</small></span>${I.plus}</button>` : ''}${carteDefi(c)}</section>${reste}</div>`, { onglet: 'jour' });
+  brancherRappels(refaire); $('#go').onclick = now.go; if (now.autre) $('#autre').onclick = now.autre[1]; $('#dc').onclick = () => voirDefi(c); if (dj) $('#dj').onclick = lancerJour; if ($('#pq')) $('#pq').onclick = () => paquet(); if ($('#mal')) $('#mal').onclick = () => mauxPage(refaire); $('#fla').onclick = laFlamme; $$('[data-jr]').forEach(b => b.onclick = () => { vib(10); unJour(b.dataset.jr); });
   for (const f of F) { const e = $('#' + f.id); if (e) { $('.va', e).onclick = f.voir; $('.act', e).onclick = f.ok ? f.voir : f.go; } } feterAccueil();
 }
 export function laFlamme() { const s = M.serie(), d = boite(`<div class="pile centre"><h2>${s ? `${pl(s, 'jour')} d’affilée` : 'Ta flamme t’attend'}</h2><p>${s ? 'Un jour de repos prévu ne l’éteint pas.' : 'Fais une séance : elle s’allume.'}</p><button class="btn" id="vd">Voir les défis</button><button class="btn lien" data-non>Fermer</button></div>`); d.querySelector('#vd').onclick = () => { d.close(); voirDefi(null); }; }

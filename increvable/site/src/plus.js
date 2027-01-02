@@ -15,6 +15,12 @@ export function defiDuJour(date = M.jour()) {   // le même pour tout le monde :
   const r = graine('increvable ' + date), L = ['pompes', 'squats', 'abdos'], n = 3 + Math.floor(r() * 4), seul = r() < .4; let ds = L.sort(() => r() - .5).slice(0, seul ? 1 : 2); const part = seul ? 45 : 20;
   const blocs = ds.map(d => bloc(d, n, part, r, true)); return { nom: 'Défi du jour', blocs, dit: ds.map(d => DISCIPLINES[d].nom).join(' et '), date, niveau: 6 };
 }
+// le même, à ma portée : mon niveau, et jamais une zone qui fait mal. Rien si tout est en pause
+export function defiAMoi(date = M.jour()) {
+  const J = defiDuJour(date), L = ['pompes', 'squats', 'abdos'].filter(d => !enPause(d)); let ds = J.blocs.map(b => b.d).filter(d => L.includes(d)); if (!ds.length) ds = L.slice(0, 1); if (!ds.length) return null;
+  const r = graine('à moi ' + date), base = 3 + Math.floor(r() * 4), niv = d => Math.max(1, Math.min(base, (M.D(d).niveau || 1) + 1)), part = (ds.length > 1 ? 20 : 45) * Math.min(...ds.map(d => M.D(d).niveau <= 2 ? .5 : M.D(d).niveau === 3 ? .7 : 1));
+  return { ...J, blocs: ds.map(d => bloc(d, niv(d), part, r, true)), dit: ds.map(d => DISCIPLINES[d].nom).join(' et '), ds, niveau: Math.max(...ds.map(niv)) };
+}
 const jouables = () => CLES.filter(d => M.possible(d) && M.D(d).niveau > 0 && !enPause(d));
 export function melange(rnd = Math.random) { let L = jouables(); if (L.length < 2) { L = ['pompes', 'squats', 'abdos'].filter(d => !enPause(d)); if (L.length < 2) L = ['pompes', 'squats', 'abdos']; } const ds = L.sort(() => rnd() - .5).slice(0, L.length > 2 && rnd() < .5 ? 3 : 2), part = (50 - 5.4 * (ds.length - 1)) / ds.length; return { nom: 'Le mélange', dit: ds.map(d => DISCIPLINES[d].nom).join(', '), blocs: ds.map(d => bloc(d, Math.max(d === 'tractions' ? 4 : 1, M.D(d).niveau || 1), part, rnd)), niveau: Math.max(1, ...ds.map(d => M.D(d).niveau)) }; }
 export function finale(ds = M.finies(), rnd = graine('final')) { const L = ds.slice(0, 4), part = (59 - 5.6 * (L.length - 1)) / L.length; return { nom: 'Le grand final', dit: L.map(d => DISCIPLINES[d].nom).join(', '), blocs: L.map(d => bloc(d, 9, part, rnd)), niveau: 10, finale: true }; }
