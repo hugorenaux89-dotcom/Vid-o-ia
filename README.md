@@ -22,4 +22,4 @@ Les réglages sont en haut du script de `index.html` : `PRIX`, `PAYANTS` (niveau
 
 ## Pub TikTok
 
-`pub/tiktok-action-ou-verite.mp4` : vidéo verticale de 41 s qui montre une partie complète, musique originale. Sources : `tiktok.html` (images), `son.py` (son), `render.js` (capture).
+`pub/tiktok-action-ou-verite.mp4` : vidéo verticale de 45 s qui montre les 6 niveaux, puis une partie complète, musique originale. Sources : `tiktok.html` (images), `son.py` (son), `render.js` (capture).
