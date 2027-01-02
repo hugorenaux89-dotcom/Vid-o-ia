@@ -192,8 +192,8 @@ export default function Aujourdhui() {
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
             <Tuile valeur={duree(bilan.p.minutes)} nom="travaillées" />
             <Tuile valeur={duree(bilan.p.minutesSup)} nom="d’heures sup" sup={bilan.p.minutesSup > 0} />
-            {bilan.p.totalBrut ? <Tuile valeur={euros(bilan.p.totalBrut)} nom="brut" /> : null}
           </View>
+          {bilan.p.totalBrut ? <Texte genre="fort">{euros(bilan.p.totalBrut)} brut estimés</Texte> : null}
           <Texte genre="doux">{bilan.ecart ? `${duree(Math.abs(bilan.ecart))} de ${bilan.ecart > 0 ? 'plus' : 'moins'} que la semaine d’avant.` : 'Autant que la semaine d’avant.'}</Texte>
         </Carte>
       ) : null}
