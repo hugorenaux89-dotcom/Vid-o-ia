@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Cap ou Pas</title>
+<meta name="claude:search" content="Jeu de soirée en français pour 3 à 12 amis, sur un seul téléphone. On entre les prénoms, on choisit un mode (Chill, Fun, Dossiers, Hard 18+ ou Chaos), puis on suit de grandes cartes colorées : questions, défis, votes, duels et chrono. Fond sombre, couleurs néon et petites mascottes. Party game de type action ou vérité, sans alcool.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17101f">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icone.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&display=swap">
+<style>
+:root{--bg:#17101f;--pan:#2a1e36;--ink:#fff6ea;--dim:#c9bbd6;--noir:#17101f;--chill:#3df08b;--fun:#ffe03d;--dossiers:#b98aff;--hard:#ff5a68;--chaos:#4fd8ff;--m:var(--fun)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);color-scheme:dark;font:600 17px/1.45 Nunito,system-ui,sans-serif;overflow-x:clip}
+#app{min-height:100%;max-width:600px;margin:auto;display:flex;flex-direction:column;gap:16px;padding:max(16px,env(safe-area-inset-top)) 18px max(20px,env(safe-area-inset-bottom))}
+h1,h2,h3,.gros{font-family:'Lilita One',Impact,sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(58px,17vw,92px);text-align:center}h2{font-size:34px}h3{font-size:23px}p{margin:0}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;min-height:48px;border-radius:16px;touch-action:manipulation}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+button:disabled{opacity:.4;cursor:default}
+.go{background:var(--m);color:var(--noir);font:400 25px/1 'Lilita One',Impact,sans-serif;padding:19px;width:100%;box-shadow:0 6px 0 color-mix(in srgb,var(--m) 60%,#000)}
+.go:active{transform:translateY(4px);box-shadow:0 2px 0 color-mix(in srgb,var(--m) 60%,#000)}
+.sec{background:var(--pan);padding:12px 18px;font-weight:800}
+.bas{margin-top:auto;display:grid;gap:14px;padding-top:8px}
+.rang{display:flex;gap:10px;flex-wrap:wrap}.rang .sec{padding-inline:8px}.rang>*{flex:1 1 0}
+header{display:flex;align-items:center;gap:12px}header h2{flex:1}
+.ic{width:48px;flex:none;background:var(--pan);display:grid;place-items:center}
+.ic svg{width:24px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.dim{color:var(--dim)}
+.eventail{position:relative;flex:1;min-height:270px;max-height:420px}
+.eventail div{position:absolute;left:50%;top:50%;width:min(38%,175px);aspect-ratio:.7;border-radius:20px;border:5px solid var(--noir);display:grid;place-items:center;transform:translate(-50%,-50%) translate(var(--x),var(--y)) rotate(var(--r))}
+.eventail svg{width:84%}
+.ligne{display:flex;gap:10px}.ligne input{flex:1}
+input,textarea,select{background:var(--pan);border:2px solid #594968;border-radius:16px;padding:12px 16px;min-height:52px;width:100%}
+.noms{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.noms li{background:var(--pan);border-radius:16px;padding:4px 4px 4px 18px;display:flex;align-items:center;gap:8px;overflow-wrap:anywhere}
+.noms span{flex:1}
+.mode{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;align-items:center;text-align:left;color:var(--noir);background:var(--c);padding:8px 16px 8px 10px;border-radius:20px;width:100%;line-height:1.25}
+.mode.on{outline:4px solid #fff;outline-offset:3px}
+.mode svg{width:76px}.liste{display:grid;gap:12px}
+.arc{background:linear-gradient(100deg,var(--chill) 0 25%,var(--fun) 25% 50%,var(--dossiers) 50% 75%,var(--hard) 75%)}
+.choix{background:var(--pan);font-weight:800;padding:10px}.choix.on{background:var(--ink);color:var(--noir)}
+.barre{height:8px;border-radius:9px;background:var(--pan);overflow:hidden}.barre i{display:block;height:100%;background:var(--m)}
+.regle{background:var(--ink);color:var(--noir);border-radius:16px;padding:6px 6px 6px 16px;display:flex;gap:10px;align-items:center;line-height:1.25}.regle span{flex:1}
+.regle button{background:var(--noir);color:var(--ink);padding:0 14px;font-weight:800;border-radius:12px;min-height:44px}
+.carte{flex:1;min-height:320px;background:var(--m);color:var(--noir);border-radius:28px;padding:22px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden;animation:tour .4s ease-out}
+@keyframes tour{from{transform:perspective(900px) rotateY(85deg)}}
+.carte .type{font-weight:800;font-size:18px}
+.carte .qui{font-size:clamp(36px,11vw,56px);overflow-wrap:anywhere}
+.carte .txt{font-size:clamp(28px,8.2vw,42px);line-height:1.12;position:relative;z-index:1;overflow-wrap:anywhere}
+.carte .aide{font-size:17px;position:relative;z-index:1}
+.carte>svg{position:absolute;right:-22px;bottom:-26px;width:150px;opacity:.95}
+.chrono{align-self:start;background:var(--noir);color:var(--m);font:400 30px/1 'Lilita One',Impact,sans-serif;padding:14px 22px;position:relative;z-index:1}
+.puces{display:flex;flex-wrap:wrap;gap:8px}.puces button{background:var(--pan);padding:8px 18px;font-weight:800;overflow-wrap:anywhere}
+.puces .on{background:var(--m);color:var(--noir)}
+dialog{border:0;border-radius:26px;background:var(--ink);color:var(--noir);padding:26px;width:min(430px,calc(100% - 32px))}
+dialog::backdrop{background:#0b0610d9}
+dialog form{display:grid;gap:16px}dialog .sec{background:#e4d8cb}dialog .go{--m:var(--fun)}dialog .puces button{background:var(--noir);color:var(--ink)}
+.score{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--pan);border-radius:18px;padding:12px 18px;overflow-wrap:anywhere}
+.score:first-child{background:var(--fun);color:var(--noir);padding-block:22px}.score:first-child .dim{color:inherit}
+.score .gros{font-size:28px}.regles{display:grid;gap:14px;padding-left:22px;margin:0}
+.conf{position:fixed;top:-20px;width:11px;height:17px;pointer-events:none;animation:chute 3.5s linear forwards}
+@keyframes chute{to{transform:translateY(110vh) rotate(900deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.conf{display:none}}
+@media(max-height:640px){.carte{min-height:270px}}
+</style></head><body><main id="app"></main><dialog id="dlg"></dialog>
+<script src="cartes.js"></script>
+<script>{
+const $=s=>document.querySelector(s),app=$('#app'),dlg=$('#dlg');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const MODES={chill:['Chill','Léger, pour tout le monde'],fun:['Fun','Mimes et défis drôles'],dossiers:['Dossiers','Secrets et moments gênants'],hard:['Hard','Questions osées, 18 ans et plus'],chaos:['Chaos','Tout mélangé, avec des règles surprises']};
+const TYPES={q:'Question',d:'Défi',c:'Défi chrono',j:'Je n’ai jamais',v:'Vote',u:'Duel',r:'Règle surprise'};
+const MAX_PASSES=2;
+const KEY='capoupas1';
+let S={joueurs:[],mode:'fun',mix:['chill','fun','dossiers'],nb:20,perso:[],avecPerso:true,son:true,vib:true,partie:null,nom:'',txt:'',typ:'q'};
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)))}catch{}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+let avant=null,tic=null,fete=false,vue='';
+
+const melange=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const hasard=a=>a[Math.random()*a.length|0];
+
+// Mascottes
+const oeil=(x,y,r=11,dx=0,dy=0)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff"/><circle cx="${x+dx}" cy="${y+dy}" r="${r*.5}" fill="#17101f"/>`;
+const T='fill="none" stroke="#17101f" stroke-width="5" stroke-linecap="round"';
+const MASC={
+chill:`<path d="M14 92C6 46 26 16 60 16s56 30 46 76c-6 18-18 6-28 14-10 7-22 7-34 0-10-7-25 4-30-14Z" fill="#0f9d5a"/><path d="M24 46c8-16 20-22 34-23" fill="none" stroke="#7dffb9" stroke-width="5" stroke-linecap="round"/>${oeil(42,56,13,2,4)}${oeil(78,56,13,2,4)}<path d="M28 42h28v14H28zM64 42h28v14H64z" fill="#0f9d5a"/><path d="M29 56h26M65 56h26M46 80q16 12 30-2" ${T}/>`,
+fun:`<path d="m60 6 13 20 23-9 1 25 21 10-15 19 10 23-25 4-7 21-21-12-21 12-7-21-25-4 10-23L2 52l21-10 1-25 23 9Z" fill="#ff8a1f"/>${oeil(44,50,13,3,-3)}<path d="m68 42 16 8-16 8" ${T}/><path d="M36 70h48q-4 26-24 26T36 70Z" fill="#17101f"/><path d="M50 84q12-10 22 0v16q-11 12-22 0Z" fill="#ff5a8a"/>`,
+dossiers:`<path d="M18 108V56c0-28 18-44 42-44s42 16 42 44v52l-14-9-14 9-14-9-14 9-14-9Z" fill="#6a35c9"/><path d="M12 42q48 18 96 0l-4 28q-22 12-44-4-22 16-44 4Z" fill="#17101f"/>${oeil(40,58,10,5,0)}${oeil(80,58,10,5,0)}<circle cx="60" cy="86" r="6" fill="#17101f"/><path d="M60 82v24" stroke="#d9c2ff" stroke-width="9" stroke-linecap="round"/>`,
+hard:`<path d="M24 42 14 8l30 18M96 42l10-34-30 18" fill="#7d0f2b"/><path d="M60 14c30 0 46 20 46 48s-18 48-46 48-46-20-46-48 16-48 46-48Z" fill="#b3163b"/><path d="M26 46c6-12 14-18 24-20" fill="none" stroke="#ff8a95" stroke-width="5" stroke-linecap="round"/>${oeil(42,58,12,3,2)}${oeil(78,58,12,-3,2)}<path d="m26 42 28 10M94 42 66 52" ${T}/><path d="M34 78q28 22 54-4" ${T}/><path d="m44 84 6 11 6-8Z" fill="#fff"/>`,
+chaos:`<path d="m20 24 22 8L56 6l14 24 28-12-4 28 22 14-20 14 8 28-28-6-16 18-16-18-28 8 6-30L4 62l20-12Z" fill="#1767d8"/>${oeil(42,54,17,-5,4)}${oeil(80,50,9,2,-2)}<path d="m34 84 10-8 10 10 10-10 10 10 10-8" ${T}/>`};
+const masc=m=>`<svg viewBox="0 0 120 120" aria-hidden="true">${MASC[m]}</svg>`;
+const ico={ret:'<path d="M15 5l-7 7 7 7"/>',x:'<path d="M6 6l12 12M18 6L6 18"/>',undo:'<path d="M8 5L4 9l4 4M4 9h10a5 5 0 010 10h-4"/>',menu:'<path d="M5 7h14M5 12h14M5 17h14"/>'};
+const ic=(n,a,l)=>`<button class="ic" ${a} aria-label="${l}"><svg viewBox="0 0 24 24">${ico[n]}</svg></button>`;
+const tete=(t,vers='accueil')=>`<header>${ic('ret',`data-go="${vers}"`,'Retour')}<h2>${t}</h2></header>`;
+
+// Son et vibration
+let ac;
+const bip=(...f)=>{if(!S.son)return;try{ac??=new AudioContext();ac.resume();f.forEach((h,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.09;o.type='triangle';o.frequency.value=h;g.gain.setValueAtTime(.16,t);g.gain.exponentialRampToValueAtTime(.001,t+.16);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.17)})}catch{}};
+const vibre=n=>{if(S.vib)try{navigator.vibrate?.(n)}catch{}};
+
+// Partie
+const reserve=()=>{const src=S.mode==='chaos'?S.mix:[S.mode];return[...src.flatMap(m=>CARTES[m].map(c=>({...c,m}))),...(S.avecPerso?S.perso.map(c=>({...c,m:src[0]||'fun'})):[])]};
+const dispo=()=>reserve().length+(S.mode==='chaos'?CARTES.chaos.length:0);
+function lancer(){
+  let pile=melange(reserve()),regles=S.mode==='chaos'?melange(CARTES.chaos):[],sac=[],cartes=[];
+  // Les cartes perso passent toujours en priorité
+  const perso=pile.filter(c=>c.perso).slice(0,S.nb>>1);
+  const autres=pile.filter(c=>!perso.includes(c));
+  const nr=Math.min(regles.length,Math.max(S.nb/5|0,S.nb-pile.length))*(S.mode==='chaos');
+  pile=melange([...perso,...autres.slice(0,S.nb-nr-perso.length)]);
+  const tour=()=>{if(!sac.length)sac=melange(S.joueurs.map((_,i)=>i));return sac.pop()};
+  const pas=nr?S.nb/nr:0;
+  for(let i=0;i<S.nb;i++){
+    const r=nr&&Math.floor((i+1)/pas)>Math.floor(i/pas)&&regles.length;
+    const c=r||!pile.length?{...regles.pop(),m:'chaos'}:pile.pop();
+    if(!c.t)break;
+    if('qdcu'.includes(c.t)){c.a=tour();c.b=hasard(S.joueurs.map((_,i)=>i).filter(i=>i!==c.a))}
+    cartes.push(c);
+  }
+  S.partie={noms:[...S.joueurs],cartes,i:0,pts:S.joueurs.map(()=>0),refus:S.joueurs.map(()=>0),ok:S.joueurs.map(()=>0),votes:S.joueurs.map(()=>0),passes:S.joueurs.map(()=>MAX_PASSES),regles:[],fini:false};
+  avant=null;save();bip(440,660,880);aller('jeu');
+}
+const memo=()=>{avant=JSON.stringify(S.partie)};
+function suivante(){
+  const p=S.partie;p.i++;p.regles=p.regles.filter(r=>r.fin>=p.i);
+  if(p.i>=p.cartes.length){p.fini=true;fete=true;save();bip(523,659,784,1047);return aller('resultats')}
+  save();rendre();scrollTo(0,0);
+}
+const point=(j,n)=>S.partie.pts[j]+=n;
+
+const SCENES={
+accueil(){
+  const p=S.partie&&!S.partie.fini,k=['chill','hard','dossiers','chaos','fun'],pos=[[-92,26,-24],[92,26,24],[-52,2,-12],[52,2,12],[0,-8,0]];
+  return`<h1>Cap ou Pas</h1><p style="text-align:center">Le jeu de soirée sur un seul téléphone, de 3 à 12 joueurs.</p>
+  <div class="eventail">${k.map((m,i)=>`<div style="background:var(--${m});--x:${pos[i][0]}%;--y:${pos[i][1]}%;--r:${pos[i][2]}deg">${masc(m)}</div>`).join('')}</div>
+  <div class="bas">${p?`<button class="go" data-go="jeu">Reprendre la partie</button><button class="sec" data-go="joueurs">Nouvelle partie</button>`:`<button class="go" data-go="joueurs">Jouer</button>`}
+  <div class="rang"><button class="sec" data-go="regles">Règles</button><button class="sec" data-go="cartes">Mes cartes</button><button class="sec" data-go="reglages">Options</button></div></div>`},
+joueurs(){const n=S.joueurs.length;
+  return`${tete('Qui joue ?')}<form class="ligne" data-form="nom"><input id="nom" maxlength="14" autocomplete="off" placeholder="Prénom" aria-label="Prénom" value="${esc(S.nom)}"><button class="sec" style="background:var(--m);color:var(--noir)" ${n>11?'disabled':''}>Ajouter</button></form>
+  <p class="dim" role="status">${n>11?'12 joueurs, c’est complet.':n<3?`Ajoute encore ${3-n} joueur${n<2?'s':''} pour commencer.`:`${n} joueurs`}</p>
+  <ul class="noms">${S.joueurs.map((j,i)=>`<li><span>${esc(j)}</span>${ic('x',`data-oter="${i}"`,'Retirer '+esc(j))}</li>`).join('')}</ul>
+  <div class="bas"><button class="go" data-go="modes" ${n<3?'disabled':''}>Choisir le mode</button></div>`},
+modes(){const d=dispo();if(S.nb>d)S.nb=[60,40,20].find(x=>x<=d)||20;
+  return`${tete('Choisis le mode','joueurs')}<div class="liste">${Object.entries(MODES).map(([m,[t,s]])=>`<button class="mode ${m==='chaos'?'arc':''} ${S.mode===m?'on':''}" style="--c:var(--${m})" data-mode="${m}" aria-pressed="${S.mode===m}">${masc(m)}<span><h3>${t}</h3>${s}</span></button>`).join('')}</div>
+  ${S.mode==='chaos'?`<p>Modes à mélanger</p><div class="puces">${['chill','fun','dossiers','hard'].map(m=>`<button style="--m:var(--${m})" class="${S.mix.includes(m)?'on':''}" data-mix="${m}" aria-pressed="${S.mix.includes(m)}">${MODES[m][0]}</button>`).join('')}</div>`:''}
+  <p>Nombre de cartes</p><div class="rang">${[20,40,60].map(n=>`<button class="choix ${S.nb===n?'on':''}" data-nb="${n}" aria-pressed="${S.nb===n}" ${n>d?'disabled':''}>${n}</button>`).join('')}</div>${d<60?'<p class="dim">Pour 60 cartes, choisis Chaos avec plusieurs modes.</p>':''}
+  <div class="bas"><button class="go" data-do="lancer" style="--m:var(--${S.mode})">C’est parti</button></div>`},
+jeu(){const p=S.partie;if(!p||p.fini)return SCENES.accueil();
+  const c=p.cartes[p.i],nom=i=>esc(p.noms[i]),txt=esc(c.x).replace(/\{b\}/g,()=>nom(c.b));
+  const qui=c.t==='u'?`${nom(c.a)} contre ${nom(c.b)}`:c.a!=null?nom(c.a):'Tout le monde';
+  const aide={j:'Ceux qui l’ont déjà fait gagnent 1 point pour leur honnêteté.',v:'À 3, chacun montre quelqu’un. La personne la plus choisie gagne 1 point.',u:'Le gagnant prend 1 point.',r:`Valable pendant ${c.n} cartes. Celui qui oublie perd 1 point.`}[c.t]||'';
+  const tous=k=>p.noms.map((n,i)=>`<button data-${k}="${i}">${esc(n)}</button>`).join('');
+  const act=c.t==='j'?`<p>Touchez ceux qui l’ont déjà fait</p><div class="puces">${tous('coche')}</div><button class="go" data-do="jamais">Carte suivante</button>`
+  :c.t==='v'?`<p>Touchez la personne choisie</p><div class="puces">${tous('vote')}</div><button class="sec" data-do="suite">Égalité</button>`
+  :c.t==='u'?`<p>Qui a gagné ?</p><div class="rang"><button class="go" data-duel="${c.a}" style="overflow-wrap:anywhere">${nom(c.a)}</button><button class="go" data-duel="${c.b}" style="overflow-wrap:anywhere">${nom(c.b)}</button></div><button class="sec" data-do="suite">Égalité</button>`
+  :c.t==='r'?`<button class="go" data-do="regle">Compris</button>`
+  :`<button class="go" data-do="fait">${c.t==='c'?'Réussi':'C’est fait'} : +1</button><div class="rang"><button class="sec" data-do="refus">${c.t==='c'?'Raté':'Je refuse'} : −1</button><button class="sec" data-do="passe" ${p.passes[c.a]?'':'disabled'}>Passer (reste ${p.passes[c.a]})</button></div>`;
+  return`<header>${ic('menu','data-do="menu"','Menu de la partie')}<div style="flex:1"><div class="barre"><i style="width:${(p.i+1)/p.cartes.length*100}%"></i></div><span class="dim">Carte ${p.i+1} sur ${p.cartes.length}</span></div>${ic('undo',`data-do="annuler" ${avant?'':'disabled'}`,'Revenir à la carte précédente')}</header>
+  ${p.regles.map(r=>`<div class="regle"><span>${esc(r.x)} <small>(encore ${r.fin-p.i+1})</small></span><button data-do="oubli">Oublié !</button></div>`).join('')}
+  <section class="carte"><span class="type">${c.perso?'Carte perso : ':''}${TYPES[c.t]}</span><div class="gros qui">${qui}</div><p class="gros txt">${txt}</p>${aide?`<p class="aide" style="max-width:calc(100% - 110px)">${aide}</p>`:''}${c.t==='c'?'<button class="chrono" data-do="chrono">Lancer 30 s</button>':''}${masc(c.m)}</section><div class="bas" style="margin-top:0">${act}</div>`},
+resultats(){const p=S.partie;if(!p)return SCENES.accueil();
+  const o=p.noms.map((_,i)=>i).sort((a,b)=>p.pts[b]-p.pts[a]),t={};
+  const prix=(tab,nom)=>{const i=o.filter(i=>!t[i]&&tab[i]>0).sort((a,b)=>tab[b]-tab[a])[0];if(i!=null)t[i]=nom};
+  t[o[0]]='La légende de la soirée';prix(p.refus,'L’as de l’esquive');prix(p.votes,'La star des votes');prix(p.ok,'Toujours cap');
+  const reste=melangeFixe(['La force tranquille','Le mystère de la soirée','Un potentiel caché','L’ambiance à l’état pur','Le joker du groupe','La bonne surprise','Le calme avant la tempête','Un grand cœur','La discrétion incarnée','Le futur champion','L’esprit de la fête','La revanche arrive'],p.cartes.length+p.noms.length);
+  return`${tete('Résultats')}<div class="liste">${o.map(i=>{const r=1+p.pts.filter(x=>x>p.pts[i]).length;return`<div class="score"><span class="gros">${r}</span><div><h3>${esc(p.noms[i])}</h3><span class="dim">${t[i]||reste.pop()}</span></div><span class="gros">${p.pts[i]}</span></div>`}).join('')}</div>
+  <div class="bas"><button class="go" data-do="rejouer">Rejouer</button><button class="sec" data-go="modes">Changer de mode</button></div>`},
+cartes(){return`${tete('Mes cartes')}<form data-form="carte" style="display:grid;gap:12px"><select id="typ" aria-label="Type de carte"><option value="q">Question</option><option value="d" ${S.typ==='d'?'selected':''}>Défi</option></select><textarea id="txt" rows="3" maxlength="140" placeholder="Ex. : Raconte ton pire voyage." aria-label="Texte de la carte">${esc(S.txt)}</textarea><p class="dim">Écris {b} pour citer un autre joueur au hasard.</p><button class="go">Ajouter la carte</button></form>
+  <button class="choix ${S.avecPerso?'on':''}" data-opt="avecPerso" aria-pressed="${S.avecPerso}">Mes cartes dans les parties : ${S.avecPerso?'oui':'non'}</button>
+  ${S.perso.length?`<ul class="noms">${S.perso.map((c,i)=>`<li><span>${esc(c.x)}</span>${ic('x',`data-osupp="${i}"`,'Supprimer la carte')}</li>`).join('')}</ul>`:'<p>Tu n’as pas encore de carte. Ajoute une blague que seul ton groupe peut comprendre.</p>'}`},
+regles(){return`${tete('Règles du jeu')}<ol class="regles"><li>Entrez les prénoms et choisissez un mode.</li><li>La personne affichée lit sa carte, puis répond ou fait le défi : 1 point gagné.</li><li>Si elle refuse, elle perd 1 point et reçoit un petit gage.</li><li>Chacun peut passer 2 cartes par partie sans perdre de point.</li><li>Votes, duels et « Je n’ai jamais » se jouent ensemble.</li><li>À la fin, le plus grand score gagne.</li></ol><p>Chacun a le droit de refuser, toujours. On joue pour rire, pas pour mettre mal à l’aise.</p><div class="bas"><button class="go" data-go="joueurs">Jouer</button></div>`},
+reglages(){return`${tete('Options')}${[['son','Son'],['vib','Vibration']].map(([k,l])=>`<button class="choix ${S[k]?'on':''}" data-opt="${k}" aria-pressed="${S[k]}">${l} : ${S[k]?'oui':'non'}</button>`).join('')}<p class="dim">Les prénoms et tes cartes restent sur ce téléphone.</p>`}
+};
+const melangeFixe=(a,n)=>a.map((_,i)=>a[(i+n)%a.length]);
+
+const scene=()=>{const h=location.hash.slice(1);return Object.hasOwn(SCENES,h)?h:'accueil'};
+function rendre(){
+  clearInterval(tic);tic=null;const s=vue=scene(),p=S.partie;
+  app.style.setProperty('--m',`var(--${s==='jeu'&&p&&!p.fini?p.cartes[p.i].m:'fun'})`);
+  app.innerHTML=SCENES[s]();
+  if(s==='resultats'&&fete){fete=false;app.insertAdjacentHTML('beforeend',Array.from({length:60},(_,i)=>`<i class="conf" style="left:${Math.random()*100}%;background:var(--${hasard(Object.keys(MODES))});animation-delay:${Math.random()*1.5}s"></i>`).join(''))}
+}
+const aller=s=>{if(scene()!==s)location.hash=s;rendre();scrollTo(0,0)};
+addEventListener('hashchange',()=>{if(scene()===vue)return;dlg.close();rendre()});
+
+// Fenêtre : renvoie la valeur du bouton touché
+const demander=html=>new Promise(r=>{dlg.returnValue='';dlg.innerHTML=`<form method="dialog">${html}</form>`;dlg.onclose=()=>r(dlg.returnValue);dlg.showModal()});
+dlg.addEventListener('submit',e=>{e.preventDefault();dlg.close(e.submitter?.value||'')});
+const adulte=async()=>await demander('<h2>Mode Hard</h2><p>Ce mode parle de sexe et de séduction. Est-ce que tous les joueurs ont 18 ans ou plus ?</p><button class="go" value="oui">Oui, tous</button><button class="sec" value="">Non</button>')==='oui';
+
+const ACTIONS={
+  lancer,
+  async rejouer(){if(S.mode==='hard'||S.mode==='chaos'&&S.mix.includes('hard')){if(!await adulte())return}if(S.joueurs.length<3)return aller('joueurs');S.nb=Math.min(S.nb,[60,40,20].find(x=>x<=dispo())||20);lancer()},
+  fait(p,c){memo();point(c.a,1);p.ok[c.a]++;bip(660,880);suivante()},
+  async refus(p,c){memo();point(c.a,-1);p.refus[c.a]++;save();bip(300,200);vibre(120);clearInterval(tic);
+    await demander(`<h2>Petit gage</h2><p class="gros" style="font-size:27px">${esc(hasard(GAGES))}</p><button class="go" value="ok">Gage fait</button>`);suivante()},
+  passe(p,c){memo();p.passes[c.a]--;suivante()},
+  suite(){memo();suivante()},
+  regle(p,c){memo();p.regles.push({x:c.x,fin:p.i+c.n});bip(500,400,600);suivante()},
+  jamais(p){memo();document.querySelectorAll('[data-coche].on').forEach(b=>point(+b.dataset.coche,1));bip(660);suivante()},
+  async oubli(p){const r=await demander(`<h2>Qui a oublié ?</h2><div class="puces">${p.noms.map((n,i)=>`<button value="${i}">${esc(n)}</button>`).join('')}</div><button class="sec" value="">Personne</button>`);if(r!==''){point(+r,-1);save();bip(250)}},
+  chrono(p,c,b){if(tic)return;const fin=Date.now()+30000;bip(880);const f=()=>{const s=Math.max(0,Math.ceil((fin-Date.now())/1000));b.textContent=s?s+' s':'Temps écoulé !';if(!s){clearInterval(tic);bip(300,300,200);vibre([200,80,200])}};f();tic=setInterval(f,250)},
+  annuler(){if(avant){S.partie=JSON.parse(avant);avant=null;save();rendre()}},
+  async menu(p){const r=await demander(`<h2>Scores</h2><div>${p.noms.map((n,i)=>`<p>${esc(n)} : <b>${p.pts[i]}</b></p>`).join('')}</div><button class="go" value="">Continuer</button><button class="sec" value="fin">Finir maintenant</button><button class="sec" value="home">Accueil, garder la partie</button>`);
+    if(r==='fin'){p.fini=true;fete=true;save();aller('resultats')}if(r==='home')aller('accueil')}
+};
+app.addEventListener('click',async e=>{
+  const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset,p=S.partie;
+  // Une action redessine l'écran : ignore un second appui sur un bouton déjà remplacé
+  if(!b.isConnected||dlg.open)return;
+  if(d.go)return aller(d.go);
+  if(d.do)return ACTIONS[d.do](p,p&&p.cartes[p.i],b);
+  if(d.oter){S.joueurs.splice(d.oter,1)}
+  else if(d.osupp){S.perso.splice(d.osupp,1)}
+  else if(d.opt){S[d.opt]=!S[d.opt];if(d.opt==='son')bip(660)}
+  else if(d.nb)S.nb=+d.nb;
+  else if(d.coche){b.classList.toggle('on');return b.setAttribute('aria-pressed',b.classList.contains('on'))}
+  else if(d.vote||d.duel){memo();const i=+(d.vote||d.duel);point(i,1);if(d.vote)p.votes[i]++;else p.ok[i]++;bip(660,880);return suivante()}
+  else if(d.mode){if(d.mode==='hard'&&S.mode!=='hard'&&!await adulte())return;if(d.mode==='chaos'&&S.mode!=='chaos')S.mix=S.mix.filter(m=>m!=='hard');S.mode=d.mode;bip(520)}
+  else if(d.mix){const on=S.mix.includes(d.mix);if(on&&S.mix.length<2)return;if(!on&&d.mix==='hard'&&!await adulte())return;S.mix=on?S.mix.filter(m=>m!==d.mix):[...S.mix,d.mix]}
+  else return;
+  save();rendre();
+});
+app.addEventListener('input',e=>{if(['nom','txt','typ'].includes(e.target.id)){S[e.target.id]=e.target.value;save()}});
+app.addEventListener('submit',e=>{e.preventDefault();
+  if(e.target.dataset.form==='nom'){const n=S.nom.trim();if(!n||S.joueurs.length>11)return;
+    if(S.joueurs.some(j=>j.toLowerCase()===n.toLowerCase())){$('[role=status]').textContent=`${n} est déjà dans la partie. Ajoute une lettre pour les différencier.`;return}
+    S.joueurs.push(n);S.nom='';save();bip(600);rendre();$('#nom').focus()}
+  else{const x=S.txt.trim();if(!x)return;S.perso.unshift({t:S.typ,x,perso:1});S.txt='';save();bip(600);rendre()}
+});
+rendre();
+if('serviceWorker'in navigator&&location.protocol==='https:')try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch{}
+}</script></body></html>
