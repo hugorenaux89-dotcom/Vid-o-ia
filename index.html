@@ -85,6 +85,8 @@ const $=s=>document.querySelector(s),app=$('#app'),dlg=$('#dlg');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const MODES={chill:['Chill','Pour lancer la soirée'],fun:['Fun','Pour se lâcher un peu'],dossiers:['Dossiers','Secrets et moments gênants'],couple:['Couple','Sensuel et complice, 18 ans et plus'],hard:['Hard','Questions osées, 18 ans et plus'],chaos:['Chaos','Tout se mélange, les règles changent']};
 const TYPES={q:'Vérité',d:'Action',c:'Action chrono',k:'Action à deux',j:'Je n’ai jamais',v:'Vote',u:'Duel',r:'Règle surprise'};
+// Durée du chrono : celle écrite sur la carte (« 20 secondes »), sinon 30 s pour les actions chrono
+const duree=c=>c.t==='q'?0:+(c.x.match(/(\d+)\s+secondes?/)?.[1]||(c.t==='c'?30:0));
 const MAX_PASSES=2,estAction=c=>'dck'.includes(c.t);
 const KEY='capoupas1';
 let S={joueurs:[],mode:'fun',mix:['chill','fun','dossiers'],nb:20,perso:[],avecPerso:true,son:true,vib:true,partie:null,nom:'',txt:'',typ:'q',niv:'tous'};
@@ -185,7 +187,7 @@ jeu(){const p=S.partie;if(!p||p.fini)return SCENES.accueil();
   :c.t==='r'?`<button class="go" data-do="regle">Compris</button>`
   :`<button class="go" data-do="fait">${c.t==='c'?'Réussi':'C’est fait'} : +1</button><div class="rang"><button class="sec" data-do="refus">${c.t==='c'?'Raté':'Je refuse'} : −1</button><button class="sec" data-do="passe" ${p.passes[c.a]?'':'disabled'}>Autre carte (${p.passes[c.a]})</button></div>${duo?`<button class="sec" data-do="nonb" style="overflow-wrap:anywhere">${nom(c.b)} refuse : 0 point perdu</button>`:''}`;
   return`${haut}
-  <section class="carte"><span class="type">${c.perso?'Carte perso : ':''}${TYPES[c.t]}</span><div class="gros qui">${qui}</div><p class="gros txt" style="--t:${taille}">${txt}</p>${aide?`<p class="aide" style="max-width:calc(100% - 110px)">${aide}</p>`:''}${c.t==='c'?'<button class="chrono" data-do="chrono">Lancer 30 s</button>':''}<i aria-hidden="true">${{q:'V',d:'A',c:'A',k:'A',r:'!'}[c.t]||'+'}</i></section><div class="bas" style="margin-top:0">${act}</div>`},
+  <section class="carte"><span class="type">${c.perso?'Carte perso : ':''}${TYPES[c.t]}</span><div class="gros qui">${qui}</div><p class="gros txt" style="--t:${taille}">${txt}</p>${aide?`<p class="aide" style="max-width:calc(100% - 110px)">${aide}</p>`:''}${duree(c)?`<button class="chrono" data-do="chrono">Lancer ${duree(c)} s</button>`:''}<i aria-hidden="true">${{q:'V',d:'A',c:'A',k:'A',r:'!'}[c.t]||'+'}</i></section><div class="bas" style="margin-top:0">${act}</div>`},
 resultats(){const p=S.partie;if(!p)return SCENES.accueil();
   const o=p.noms.map((_,i)=>i).sort((a,b)=>p.pts[b]-p.pts[a]),t={};
   const prix=(tab,nom)=>{const i=o.filter(i=>!t[i]&&tab[i]>0).sort((a,b)=>tab[b]-tab[a])[0];if(i!=null)t[i]=nom};
@@ -234,7 +236,10 @@ const ACTIONS={
   regle(p,c){memo();p.regles.push({x:c.x,fin:p.i+c.n});bip(500,400,600);suivante()},
   jamais(p){memo();document.querySelectorAll('[data-coche].on').forEach(b=>point(+b.dataset.coche,1));bip(660);suivante()},
   async oubli(p){const r=await demander(`<h2>Qui a oublié ?</h2><div class="puces">${p.noms.map((n,i)=>`<button value="${i}">${esc(n)}</button>`).join('')}</div><button class="sec" value="">Personne</button>`);if(r!==''){point(+r,-1);save();bip(250)}},
-  chrono(p,c,b){if(tic)return;const fin=Date.now()+30000;bip(880);const f=()=>{const s=Math.max(0,Math.ceil((fin-Date.now())/1000));b.textContent=s?s+' s':'Temps écoulé !';if(!s){clearInterval(tic);bip(300,300,200);vibre([200,80,200])}};f();tic=setInterval(f,250)},
+  // Un second appui arrête le chrono et le remet au départ
+  chrono(p,c,b){const n=duree(c);if(tic){clearInterval(tic);tic=null;b.textContent=`Lancer ${n} s`;return}
+    const fin=Date.now()+n*1000;let vu=n;bip(880);
+    const f=()=>{const s=Math.max(0,Math.ceil((fin-Date.now())/1000));b.textContent=s?s+' s':'Temps écoulé !';if(s<vu&&s&&s<4)bip(700);vu=s;if(!s){clearInterval(tic);tic=null;bip(300,300,200);vibre([200,80,200])}};f();tic=setInterval(f,200)},
   annuler(){if(avant){S.partie=JSON.parse(avant);avant=null;save();rendre()}},
   async menu(p){const r=await demander(`<h2>Scores</h2><div>${p.noms.map((n,i)=>`<p>${esc(n)} : <b>${p.pts[i]}</b></p>`).join('')}</div><button class="go" value="">Continuer</button><button class="sec" value="fin">Finir maintenant</button><button class="sec" value="home">Accueil, garder la partie</button>`);
     if(r==='fin'){p.fini=true;fete=true;save();aller('resultats')}if(r==='home')aller('accueil');else if(!p.fini)rendre()}
