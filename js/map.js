@@ -27,7 +27,7 @@ function mountMap() {
     </section>
     <div class="gm-chips scroll" id="m-types" aria-label="Types de lieux"></div>
     <div class="gm-ctl"><button class="icon" data-act="m-style" id="m-style" aria-label="Mode nuit" title="Mode nuit">${ic('moon')}</button><button class="icon" data-act="tool" data-id="add" aria-label="Ajouter un marqueur" title="Ajouter un marqueur">${ic('pin')}</button><button class="icon" data-act="tool" data-id="measure" aria-label="Mesurer une distance" title="Mesurer une distance">${ic('ruler')}</button><button class="icon" data-act="map-full" id="m-full" aria-label="Plein écran" title="Plein écran">${ic('full')}</button><span class="gm-zoom"><button class="icon" data-act="zoom-in" aria-label="Zoomer">${ic('plus')}</button><button class="icon" data-act="zoom-out" aria-label="Dézoomer">${ic('minus')}</button></span></div>
-    <div class="gm-hint" id="m-hint" hidden></div>
+    <div class="gm-hint" id="m-hint" hidden></div><div id="play" hidden></div>
     <div class="gm-foot"><span id="m-scale"><i></i><b></b></span><span>Carte © Rockstar Games</span></div>
   </div>
   <div class="wrap"><div class="stack"><h2>Tous les lieux de Leonida</h2><p class="mute">${LIEUX.length} lieux relevés sur la carte officielle. Touche un nom pour le voir sur la carte.</p></div>
@@ -36,7 +36,7 @@ function mountMap() {
   L.tileLayer('tuiles/{z}/{x}/{y}.webp', { tileSize: 1024, minZoom: -1, minNativeZoom: 2, maxNativeZoom: 4, maxZoom: 6, noWrap: true, bounds: L.latLngBounds(ll(0, 0), ll(MW - 1, MH - 1)), keepBuffer: 3 }).addTo(map);
   gRoute = L.layerGroup().addTo(map); gRuler = L.layerGroup().addTo(map); gPins = L.layerGroup().addTo(map); gSel = L.layerGroup().addTo(map);
   map.fitBounds(L.latLngBounds(ll(700, 450), ll(4900, 7000)), pads());
-  map.on('click', e => tapMap(px(e.latlng))).on('contextmenu', e => showPoint(px(e.latlng))).on('zoomend move', drawScale);
+  map.on('click', e => tapMap(px(e.latlng))).on('contextmenu', e => showPoint(px(e.latlng))).on('zoomend', drawScale);
   map.on('zoomend', drawPins);
   const q = $('#m-q');
   q.oninput = drawSearch; q.onfocus = drawSearch;
@@ -46,11 +46,11 @@ function mountMap() {
   drawMap(); drawScale();
 }
 function drawMap() {
-  $('#gm').classList.toggle('night', S.mapStyle === 'nuit'); $('#gm').classList.toggle('full', M.full); document.body.classList.toggle('noscroll', M.full);
+  $('#gm').classList.toggle('night', S.mapStyle === 'nuit'); $('#gm').classList.toggle('full', M.full); document.body.classList.toggle('noscroll', M.full || PJ.on);
   $('#m-style').setAttribute('aria-pressed', S.mapStyle === 'nuit'); $('#m-full').setAttribute('aria-pressed', M.full);
   $$('.gm-ctl [data-act=tool]').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === M.tool));
   $('#map').classList.toggle('aim', !!M.tool);
-  $('#m-types').innerHTML = Object.entries(TYPES).filter(([k]) => k !== 'comte').map(([k, t]) => `<button class="chip" data-act="m-type" data-id="${k}" aria-pressed="${M.type === k}">${ic(t[2])}${t[1]}</button>`).join('');
+  $('#m-types').innerHTML = `<button class="chip playbtn" data-act="play">${ic('user')}Me balader</button>` + Object.entries(TYPES).filter(([k]) => k !== 'comte').map(([k, t]) => `<button class="chip" data-act="m-type" data-id="${k}" aria-pressed="${M.type === k}">${ic(t[2])}${t[1]}</button>`).join('');
   const len = M.ruler.slice(1).reduce((n, p, i) => n + gap(p, M.ruler[i]), 0), h = $('#m-hint');
   h.hidden = !M.tool; h.innerHTML = M.tool === 'add' ? 'Touche l’endroit du marqueur' : M.tool === 'pick' ? 'Touche la carte pour choisir ce point' : `${M.ruler.length > 1 ? kmTxt(len * KM) : 'Touche deux points ou plus'}${M.ruler.length ? '<button data-act="ruler-x">Effacer</button>' : ''}`;
   gRuler.clearLayers();
@@ -83,13 +83,14 @@ function drawSearch() {
 
 // ---------- Sélection ----------
 function tapMap(p) {
+  if (PJ.on) { PJ.to = p; return; }
   if (M.tool === 'add') { M.tool = ''; drawMap(); return editMarker(null, p); }
   if (M.tool === 'measure') { M.ruler.push(p); return drawMap(); }
   if (M.tool === 'pick') { M.tool = ''; const [d, n] = around(p)[0]; M.stops[M.pick] = { ...p, name: d < 60 ? n.name : `Point ${square(p)}` }; return compute(); }
   const near = around(p, () => true)[0]; near[0] * map.getZoomScale(map.getZoom(), 0) / 16 < 26 ? showPlace(near[1]) : showPoint(p);
 }
 function showPlace(l) { M.sel = l; focusSel(); if (current === 'carte') history.replaceState(null, '', '#lieu-' + l.id); }
-function showPoint(p) { const [d, n] = around(p)[0]; M.sel = { ...p, name: d < 260 ? 'Près de ' + n.name : 'Point sur la carte', pt: 1 }; focusSel(); }
+function showPoint(p) { if (PJ.on) return; const [d, n] = around(p)[0]; M.sel = { ...p, name: d < 260 ? 'Près de ' + n.name : 'Point sur la carte', pt: 1 }; focusSel(); }
 function focusSel() {
   M.tab = 'lieux'; M.open = true; drawMap(); const p = M.sel;
   gSel.clearLayers(); L.marker(ll(p.x, p.y), { icon: pin('#e2483f', 'pin', 'hot'), zIndexOffset: 1000, interactive: false }).addTo(gSel); flyTo([p]);
@@ -103,6 +104,7 @@ async function road() {
   const im = new Image(); im.src = 'donnees/terrain.png'; await im.decode();
   const c = document.createElement('canvas'), w = c.width = im.naturalWidth, h = c.height = im.naturalHeight, x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(im, 0, 0);
   const d = x.getImageData(0, 0, w, h).data, grid = new Uint8Array(w * h); for (let i = 0; i < grid.length; i++) grid[i] = Math.min(4, Math.round(d[i * 4] / 50));
+  M.grid = grid.slice();
   worker = new Worker('js/trajet.js'); worker.postMessage({ grid, w, h }, [grid.buffer]);
   worker.onmessage = e => showRoute(e.data); worker.onerror = () => showRoute({ n: M.job, err: 1 });
   return worker;
@@ -141,10 +143,10 @@ function drawSide() {
 }
 function sLieux() {
   const p = M.sel;
-  if (!p) { const l = LIEUX.filter(l => M.type ? l.cat === M.type : l.cat === 'ville'); return `<h2>${M.type ? TYPES[M.type][1] : 'Villes de Leonida'}</h2><div class="items">${l.map(l => placeBtn(l, 'm-go', 'l:' + l.id)).join('')}</div>`; }
+  if (!p) { const l = LIEUX.filter(l => M.type ? l.cat === M.type : l.cat === 'ville'); return `${M.type ? '' : `<button class="btn main" data-act="play">${ic('user')}Me balader avec un personnage</button>`}<h2>${M.type ? TYPES[M.type][1] : 'Villes de Leonida'}</h2><div class="items">${l.map(l => placeBtn(l, 'm-go', 'l:' + l.id)).join('')}</div>`; }
   const near = around(p).filter(([d, l]) => l.id !== p.id).slice(0, 4), tr = TRIPS.filter(c => c.trip.stops.includes(p.id));
   return `<div class="row between" style="flex-wrap:nowrap"><h2>${esc(p.name)}</h2><button class="icon" data-act="m-unsel" aria-label="Fermer la fiche">${ic('x')}</button></div><p class="mute">${p.mine ? cat(p.cat)[1] : p.pt ? 'Position choisie' : TYPES[p.cat][0]}, case ${square(p)} de la carte</p>
-    <div class="row"><button class="btn main" data-act="m-to">${ic('route')}Itinéraire</button><button class="btn" data-act="m-from">Partir d’ici</button>${p.mine ? `<button class="btn" data-act="m-edit" data-id="${p.id}">Modifier</button>` : `<button class="btn" data-act="m-keep">${ic('heart')}Enregistrer</button>`}</div>
+    <div class="row"><button class="btn main" data-act="m-to">${ic('route')}Itinéraire</button><button class="btn" data-act="m-from">Partir d’ici</button><button class="btn" data-act="play-here">${ic('user')}Me balader ici</button>${p.mine ? `<button class="btn" data-act="m-edit" data-id="${p.id}">Modifier</button>` : `<button class="btn" data-act="m-keep">${ic('heart')}Enregistrer</button>`}</div>
     ${p.mine && p.note ? `<p>${esc(p.note)}</p>` : ''}${p.mine && p.photo ? `<img class="photo" src="${p.photo}" alt="Photo du marqueur">` : ''}
     ${tr.length ? `<h3>Défis qui passent ici</h3><div class="items">${tr.map(tripBtn).join('')}</div>` : ''}
     <h3>À côté</h3><div class="items">${near.map(([d, l]) => `<button class="item" data-act="m-go" data-id="l:${l.id}"><span class="dot" style="background:${TYPES[l.cat][3]}">${ic(TYPES[l.cat][2])}</span><span class="grow">${l.name}</span><span class="mute small">${kmTxt(d * KM)}</span></button>`).join('')}</div>`;
@@ -159,7 +161,7 @@ function sTrajet() {
     ${M.wait ? '<p role="status">Calcul du trajet…</p>' : r?.err ? '<p role="alert">Le trajet n’a pas pu être calculé. Vérifie ta connexion, puis réessaie.</p>' : r ? `<div class="sum" role="status"><div class="big">${minTxt(r.s)}</div><div class="big">${kmTxt(r.m / 1000)}</div></div>
       ${M.mode !== 'boat' && M.mode !== 'plane' && r.eau > 80 ? '<p><span class="tag warn">Attention</span> Il faut traverser de l’eau : essaie le bateau.</p>' : ''}${M.mode === 'boat' && r.terre > 300 ? '<p><span class="tag warn">Attention</span> Une partie du trajet passe par la terre.</p>' : ''}
       ${r.via.length ? `<p>Tu passes par ${r.via.slice(0, 8).join(', ')}.</p>` : ''}${r.legs.length > 1 ? `<div class="items">${r.legs.map((l, i) => `<div class="leg"><b>${String.fromCharCode(65 + i)} → ${String.fromCharCode(66 + i)}</b><span class="grow">${esc(st[i + 1].name)}</span><span class="mute">${kmTxt(l[0] / 1000)}</span></div>`).join('')}</div>` : ''}
-      <p class="small mute">Distance mesurée avec l’échelle de la carte. Le temps est une estimation.</p><div class="row"><button class="btn" data-act="r-save">Enregistrer le trajet</button><button class="btn" data-act="r-clear">Effacer</button></div>` : '<p class="mute">Écris un lieu ou choisis-le sur la carte.</p>'}
+      <p class="small mute">Distance mesurée avec l’échelle de la carte. Le temps est une estimation.</p><div class="row"><button class="btn main" data-act="play-trip">${ic('user')}Le parcourir moi-même</button><button class="btn" data-act="r-save">Enregistrer le trajet</button><button class="btn" data-act="r-clear">Effacer</button></div>` : '<p class="mute">Écris un lieu ou choisis-le sur la carte.</p>'}
     ${S.routes.length ? `<h3>Mes trajets</h3><div class="items">${S.routes.map((t, i) => `<div class="stop-row"><button class="item grow" data-act="r-load" data-id="${i}">${esc(t.name)}</button><button class="icon" data-act="r-drop" data-id="${i}" aria-label="Supprimer ${esc(t.name)}">${ic('x')}</button></div>`).join('')}</div>` : ''}`;
 }
 function bindStops() {
@@ -229,4 +231,4 @@ Object.assign(act, {
   'r-load': i => { M.stops = S.routes[i].pts.map(p => ({ ...p })); M.trip = ''; compute(); },
   'r-drop': i => { const [r] = S.routes.splice(+i, 1); save(); drawSide(); toast('Trajet supprimé', () => { S.routes.push(r); save(); if (current === 'carte') drawSide(); }); },
 });
-addEventListener('keydown', e => { if (e.key !== 'Escape' || dlg.open || current !== 'carte') return; if (M.tool) { M.tool = ''; drawMap(); } else if (M.full) { M.full = false; drawMap(); } });
+addEventListener('keydown', e => { if (e.key !== 'Escape' || dlg.open || current !== 'carte') return; if (PJ.on) return; if (M.tool) { M.tool = ''; drawMap(); } else if (M.full) { M.full = false; drawMap(); } });

@@ -16,7 +16,7 @@ const ACCENTS = { corail: ['Corail', '#ff6f61', '#b8322a', '#ff9a8f'], turquoise
 const KEY = 'leonida-carte';
 const blank = () => ({
   v: 1, theme: 'auto', size: 16, reduce: false, steps: {}, wins: {}, daily: {}, weekly: {}, timer: null,
-  codes: {}, train: {}, trained: 0, markers: [], route: [], routes: [], zones: {}, mapStyle: 'officielle', off: {}, tro: {},
+  codes: {}, train: {}, trained: 0, markers: [], route: [], routes: [], zones: {}, mapStyle: 'officielle', off: {}, tro: {}, seen: {}, me: { look: 0, x: 0, y: 0 },
   custom: [], robs: {}, chaos: 0, games: 0, notes: '', draft: {},
   money: [], goal: { name: '', amount: 0 }, plan: { rob: 'superette', how: 'discret', exit: 'route', done: {} }, unlock: {}, best: 0, quiz: 0, sound: false, accent: 'corail',
 });
@@ -51,6 +51,7 @@ function clean(raw) {
   s.goal = { name: txt(s.goal.name, 50), amount: clampN(s.goal.amount, 0, 999999999) };
   s.plan = { rob: txt(s.plan.rob, 30), how: txt(s.plan.how, 20), exit: txt(s.plan.exit, 20), done: isObj(s.plan.done) ? s.plan.done : {} };
   for (const i in s.unlock) s.unlock[i] = clampN(s.unlock[i], 0, 999999);
+  s.me = { look: Math.round(clampN(s.me.look, 0, 5)), x: clampN(s.me.x, 0, 5370), y: clampN(s.me.y, 0, 7498) };
   if (!ACCENTS[s.accent]) s.accent = 'corail';
   const t = raw.timer;
   s.timer = isObj(t) && t.id ? { id: String(t.id), name: txt(t.name, 60), kind: t.kind === 't' ? 't' : 'l', total: clampN(t.total, 1, 1e8), end: t.end ? +t.end || null : null, left: clampN(t.left, 0, 1e8), rang: !!t.rang } : null;
@@ -128,7 +129,7 @@ const explored = () => Math.round(ZONES.reduce((n, z) => n + (S.zones[z.id]?.pct
 function xp() {
   return STEPS.filter(s => S.steps[s[0]]).length * 20 + CHALLENGES.reduce((n, c) => n + (S.wins[c.id] ? LEVELS[c.lvl][1] : 0), 0)
     + S.custom.reduce((n, c) => n + (S.wins[c.id] ? 25 : 0), 0) + dailyWins() * 25 + Object.keys(S.weekly).length * 100
-    + offN() * 40 + troN() * 50 + ROBS.reduce((n, r) => n + (S.robs[r.id] ? r.lvl * 25 : 0), 0) + Math.min(S.markers.length, 100) * 5 + tested() * 5 + unlocked() * 10 + explored() * 5;
+    + offN() * 40 + troN() * 50 + ROBS.reduce((n, r) => n + (S.robs[r.id] ? r.lvl * 25 : 0), 0) + Math.min(S.markers.length, 100) * 5 + tested() * 5 + seenN() * 3 + unlocked() * 10 + explored() * 5;
 }
 const levelXp = l => 10 * (l - 1) ** 2;
 const level = () => Math.min(30, Math.floor(Math.sqrt(xp() / 10)) + 1);
@@ -140,6 +141,7 @@ function streak() {
   return n;
 }
 const BADGES = [
+  ['Promeneur', 'Visite 20 lieux avec ton personnage', () => seenN() >= 20], ['Guide de Leonida', 'Visite tous les lieux avec ton personnage', () => seenN() === PLACES.length],
   ['Premier pas', 'Coche une étape du guide', () => STEPS.some(s => S.steps[s[0]])],
   ['Prêt à jouer', 'Termine le guide du débutant', () => STEPS.every(s => S.steps[s[0]])],
   ['Premier défi', 'Réussis un défi', () => wonCount() >= 1], ['En forme', 'Réussis 10 défis', () => wonCount() >= 10],
@@ -228,12 +230,12 @@ const TITRES = { accueil: 'GTA 6 : carte interactive, 80 défis et 61 codes de t
 function route() {
   let id = location.hash.slice(1) || document.body.dataset.page || 'accueil';
   if (id === 'main') return;
-  const spot = id.startsWith('lieu-') && lieu(id.slice(5)); if (spot) id = 'carte';
+  const spot = id.startsWith('lieu-') && lieu(id.slice(5)); if (spot) id = 'carte'; const play = id === 'balade'; if (play) id = 'carte';
   if (!PAGES.some(p => p[0] === id)) id = 'accueil';
   closeDialog(); current = id; document.body.classList.remove('noscroll'); document.title = TITRES[id] || TITRES.accueil; document.body.classList.toggle('on-map', id === 'carte');
   $$('.page').forEach(p => p.hidden = p.id !== id);
   $$('#nav a,#tabs a').forEach(a => a.hash === '#' + id ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  renderers[id]?.(); scrollTo(0, 0); if (spot) showPlace(spot);
+  renderers[id]?.(); scrollTo(0, 0); if (spot) showPlace(spot); if (play) startPlay();
 }
 function go(id) { location.hash === '#' + id ? route() : location.hash = id; }
 function refresh() { // redessine la page sans perdre le focus
