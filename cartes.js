@@ -550,7 +550,7 @@ r|5|Interdit de dire un prénom.
 r|4|Tout le monde chuchote.
 r|5|On ne montre plus rien du doigt.
 r|4|Celui qui rit doit une vérité au groupe.
-r|5|Interdit de dire « non ».
+r|5|Interdit de dire « peut-être ».
 r|4|On se vouvoie tous.
 r|3|Interdit de se justifier.
 r|5|Interdit de toucher son téléphone, sauf pour jouer.
