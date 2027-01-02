@@ -7,10 +7,11 @@
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icone.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
 <style>
-:root{--bg:#0c0a0b;--pan:#1e1a1c;--ink:#f5ede3;--dim:#b3a7a4;--noir:#0c0a0b;--rouge:#ff2e47;--vin:#7d0c22;--m:var(--rouge);--on:var(--noir)}
+:root{--bg:#0c0a0b;--pan:#1e1a1c;--ink:#f5ede3;--dim:#b3a7a4;--noir:#0c0a0b;--rouge:#ff2e47;--vin:color-mix(in srgb,var(--rouge) 46%,#0c0a0b);--c-chill:#e3b06b;--c-fun:#ff7a3c;--c-dossiers:#57b0a8;--c-couple:#e8638a;--c-hard:#e5162f;--c-chaos:#ff2e47;--m:var(--rouge);--on:var(--noir)}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);color-scheme:dark;font:500 17px/1.45 Archivo,system-ui,sans-serif;overflow-x:clip}
+#app,.mode{--vin:color-mix(in srgb,var(--rouge) 46%,#0c0a0b)}
 #app{min-height:100%;max-width:600px;margin:auto;display:flex;flex-direction:column;gap:16px;padding:max(16px,env(safe-area-inset-top)) 18px max(20px,env(safe-area-inset-bottom))}
 h1,h2,h3,.gros{font-family:Archivo,Arial,sans-serif;font-weight:850;font-stretch:112%;letter-spacing:-.025em;line-height:1.02;margin:0;text-wrap:balance}
 h1{font-size:clamp(40px,11vw,60px);text-align:center}h2{font-size:34px}h3{font-size:23px}p{margin:0}
@@ -48,8 +49,8 @@ input,textarea,select{background:var(--pan);border:2px solid #594968;border-radi
 .carte{flex:1;min-height:320px;background:var(--m);color:var(--on);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden;animation:tour .4s ease-out}
 @keyframes tour{from{transform:perspective(900px) rotateY(85deg)}}
 .carte .type{font-weight:800;font-size:18px}
-.carte .qui{font-size:clamp(36px,11vw,56px);overflow-wrap:anywhere}
-.carte .txt{font-size:clamp(28px,8.2vw,42px);line-height:1.12;position:relative;z-index:1;overflow-wrap:anywhere}
+.carte .qui{font-size:clamp(26px,7.6vw,42px);overflow-wrap:anywhere}
+.carte .txt{font-size:min(calc(var(--t)*1vw),calc(var(--t)*5.6px));line-height:1.06;position:relative;z-index:1;overflow-wrap:anywhere}
 .carte .aide{font-size:17px;position:relative;z-index:1}
 .carte>i{position:absolute;right:-.04em;bottom:-.2em;font:900 min(62vw,350px)/1 Archivo,Arial,sans-serif;letter-spacing:-.06em;opacity:.09;pointer-events:none}
 .chrono{align-self:start;background:var(--on);color:var(--m);font:800 30px/1 Archivo,Arial,sans-serif;padding:14px 22px;position:relative;z-index:1}
@@ -83,10 +84,10 @@ dialog form{display:grid;gap:16px}dialog .sec{background:#e4d8cb}dialog .go{--m:
 const $=s=>document.querySelector(s),app=$('#app'),dlg=$('#dlg');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const MODES={chill:['Chill','Pour lancer la soirée'],fun:['Fun','Pour se lâcher un peu'],dossiers:['Dossiers','Secrets et moments gênants'],couple:['Couple','Sensuel et complice, 18 ans et plus'],hard:['Hard','Questions osées, 18 ans et plus'],chaos:['Chaos','Tout se mélange, les règles changent']};
-const TYPES={q:'Vérité',d:'Action',c:'Action chrono',j:'Je n’ai jamais',v:'Vote',u:'Duel',r:'Règle surprise'};
-const MAX_PASSES=2,estAction=c=>c.t==='d'||c.t==='c';
+const TYPES={q:'Vérité',d:'Action',c:'Action chrono',k:'Action à deux',j:'Je n’ai jamais',v:'Vote',u:'Duel',r:'Règle surprise'};
+const MAX_PASSES=2,estAction=c=>'dck'.includes(c.t);
 const KEY='capoupas1';
-let S={joueurs:[],mode:'fun',mix:['chill','fun','dossiers'],nb:20,perso:[],avecPerso:true,son:true,vib:true,partie:null,nom:'',txt:'',typ:'q'};
+let S={joueurs:[],mode:'fun',mix:['chill','fun','dossiers'],nb:20,perso:[],avecPerso:true,son:true,vib:true,partie:null,nom:'',txt:'',typ:'q',niv:'tous'};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)))}catch{}
 if(!S.partie?.phase)S.partie=null; // partie d'une ancienne version
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
@@ -112,8 +113,7 @@ const GROUPE=5; // une carte pour tout le monde tous les 5 tours
 const source=()=>S.mode==='chaos'?S.mix:[S.mode];
 function lancer(){
   const src=source(),n=S.joueurs.length;
-  const toutes=src.flatMap(m=>CARTES[m].map(c=>({...c,m}))),perso=S.avecPerso?S.perso.map(c=>({...c,m:src[0]})):[];
-  // Les piles se vident par la fin : les cartes perso sortent en premier
+  const toutes=src.flatMap(m=>CARTES[m].map(c=>({...c,m}))),perso=S.avecPerso?S.perso.filter(c=>!c.niv||c.niv==='tous'||src.includes(c.niv)).map(c=>({...c,m:src.includes(c.niv)?c.niv:src[0]})):[];
   const pile=f=>[...melange(toutes.filter(f)),...melange(perso.filter(f))];
   const zero=()=>S.joueurs.map(()=>0);
   S.partie={noms:[...S.joueurs],src,mode:S.mode,nb:S.nb,i:-1,piles:{a:pile(estAction),v:pile(c=>c.t==='q'),g:pile(c=>c.t==='j'||c.t==='u'||c.t==='v'&&n>2),r:S.mode==='chaos'?melange(CARTES.chaos).map(c=>({...c,m:'chaos'})):[]},
@@ -124,7 +124,13 @@ const autre=a=>hasard(S.partie.noms.map((_,i)=>i).filter(i=>i!==a));
 function auSac(){const p=S.partie;if(!p.sac.length){p.sac=melange(p.noms.map((_,i)=>i));if(p.sac.at(-1)===p.qui&&p.i)p.sac.reverse()}return p.sac.pop()}
 function piocher(k){const p=S.partie;
   if(!p.piles[k].length){const f={a:estAction,v:c=>c.t==='q',g:c=>c.t==='j'||c.t==='u'||c.t==='v'&&p.noms.length>2}[k];p.piles[k]=melange(k==='r'?CARTES.chaos.map(c=>({...c,m:'chaos'})):p.src.flatMap(m=>CARTES[m].filter(f).map(c=>({...c,m}))))}
-  return p.piles[k].pop()}
+  // Tension : la pile est triée du plus doux au plus osé, on pioche autour de l'avancée de la partie.
+  // Une carte perso sort une fois sur deux tant qu'il en reste.
+  const pile=p.piles[k];if(k==='r')return pile.pop();
+  const perso=pile.findIndex(c=>c.perso);if(perso>=0&&Math.random()<.5)return pile.splice(perso,1)[0];
+  const force=c=>FEU[c.m]*2+(c.h||2);pile.sort((a,b)=>force(a)-force(b));
+  const but=p.i/Math.max(1,p.nb-1)+(Math.random()-.5)*.45,i=Math.round(Math.min(1,Math.max(0,but))*(pile.length-1));
+  return pile.splice(i,1)[0]}
 function tourSuivant(){const p=S.partie;p.i++;p.c=null;p.regles=p.regles.filter(r=>r.fin>=p.i);
   const k=p.i%GROUPE;
   if(k===GROUPE-1||p.mode==='chaos'&&k===2){p.c=piocher(p.mode==='chaos'&&k===2?'r':'g');if(p.c.t==='u'){p.c.a=auSac();p.c.b=autre(p.c.a)}p.phase='carte'}
@@ -136,7 +142,7 @@ function suivante(){
   tourSuivant();save();rendre();scrollTo(0,0);
 }
 function tirer(k){const p=S.partie;p.c=piocher(k);p.c.a=p.qui;p.c.b=autre(p.qui);p.phase='carte';save();rendre();scrollTo(0,0)}
-function roue(){const p=S.partie,n=p.noms.length,pas=360/n,pal=[['#ff2e47','#0c0a0b'],['#f5ede3','#0c0a0b'],['#7d0c22','#f5ede3'],['#3a3235','#f5ede3']];
+function roue(){const p=S.partie,n=p.noms.length,pas=360/n,pal=[['var(--rouge)','#0c0a0b'],['#f5ede3','#0c0a0b'],['var(--vin)','#f5ede3'],['#3a3235','#f5ede3']];
   const pt=(a,r)=>{const t=(a-90)*Math.PI/180;return(100+r*Math.cos(t)).toFixed(2)+' '+(100+r*Math.sin(t)).toFixed(2)};
   return`<svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#3a3235"/><g class="tourne" style="transform-origin:100px 100px">${p.noms.map((x,i)=>{const a=i*pas-pas/2;const[col,enc]=pal[n%4===1&&i===n-1?2:i%4];return`<path d="M100 100L${pt(a,95)}A95 95 0 ${pas>180?1:0} 1 ${pt(a+pas,95)}Z" fill="${col}" stroke="#0c0a0b" stroke-width="2"/><text transform="rotate(${i*pas-90} 100 100)" x="180" y="100" text-anchor="end" dominant-baseline="central" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="${Math.min(n>8?10:14,112/x.length)}" fill="${enc}">${esc(x)}</text>`}).join('')}</g></svg>`}
 const memo=()=>{avant=JSON.stringify(S.partie)};
@@ -155,7 +161,7 @@ joueurs(){const n=S.joueurs.length;
   <ul class="noms">${S.joueurs.map((j,i)=>`<li><span>${esc(j)}</span>${ic('x',`data-oter="${i}"`,'Retirer '+esc(j))}</li>`).join('')}</ul>
   <div class="bas"><button class="go" data-go="modes" ${n<2?'disabled':''}>Choisir le niveau</button></div>`},
 modes(){const d=S.mode==='chaos'&&S.mix.length>1?60:40;if(S.nb>d)S.nb=40;
-  return`${tete('Choisis le niveau','joueurs')}<div class="liste">${Object.entries(MODES).map(([m,[t,s]])=>`<button class="mode ${S.mode===m?'on':''}" data-mode="${m}" aria-pressed="${S.mode===m}"><span><h3>${t}</h3><small>${s}</small></span>${feu(m)}</button>`).join('')}</div>
+  return`${tete('Choisis le niveau','joueurs')}<div class="liste">${Object.entries(MODES).map(([m,[t,s]])=>`<button class="mode ${S.mode===m?'on':''}" style="--rouge:var(--c-${m})" data-mode="${m}" aria-pressed="${S.mode===m}"><span><h3>${t}</h3><small>${s}</small></span>${feu(m)}</button>`).join('')}</div>
   ${S.mode==='chaos'?`<p>Niveaux à mélanger</p><div class="puces">${['chill','fun','dossiers','couple','hard'].map(m=>`<button class="${S.mix.includes(m)?'on':''}" data-mix="${m}" aria-pressed="${S.mix.includes(m)}">${MODES[m][0]}</button>`).join('')}</div>`:''}
   <p>Nombre de tours</p><div class="rang">${[20,40,60].map(n=>`<button class="choix ${S.nb===n?'on':''}" data-nb="${n}" aria-pressed="${S.nb===n}" ${n>d?'disabled':''}>${n}</button>`).join('')}</div>${d<60?'<p class="dim">Pour 60 tours, choisis Chaos avec plusieurs niveaux.</p>':''}
   <div class="bas"><button class="go" data-do="lancer">C’est parti</button></div>`},
@@ -165,7 +171,11 @@ jeu(){const p=S.partie;if(!p||p.fini)return SCENES.accueil();
   ${p.regles.map(r=>`<div class="regle"><span>${esc(r.x)} <small>(encore ${r.fin-p.i+1})</small></span><button data-do="oubli">Oublié !</button></div>`).join('')}`;
   if(p.phase==='roue')return`${haut}<div class="roue"><h2 role="status">À qui le tour ?</h2><div class="disque">${roue()}<b></b></div></div><div class="bas"><button class="go" data-do="tourner">Tourner la roue</button></div>`;
   if(p.phase==='choix')return`${haut}<h2 style="text-align:center;overflow-wrap:anywhere">${nom(p.qui)}, tu choisis ?</h2><div class="duo"><button data-tirer="a"><span class="gros">Action</span><span>Tu oses</span></button><button data-tirer="v"><span class="gros">Vérité</span><span>Tu avoues</span></button></div><button class="sec" data-do="auhasard">Choisir au hasard</button>`;
-  const c=p.c,txt=esc(c.x).replace(/\{b\}/g,()=>nom(c.b));
+  const c=p.c,voy=c.b!=null&&/^[aeiouyœæ]/i.test(p.noms[c.b].normalize('NFD'));
+  const brut=(voy?c.x.replace(/\b([Dd]|[Qq]u)e \{b\}/g,'$1’{b}'):c.x).replace(/\{b\}/g,()=>p.noms[c.b]??''),txt=esc(brut);
+  const mot=Math.max(...brut.split(/[\s-]/).map(m=>m.length)),seul='qdck'.includes(c.t);
+  const taille=Math.min(seul?(brut.length<48?12:brut.length<80?10.2:8.6):brut.length<60?8.8:7.6,78/(.66*mot)).toFixed(1);
+  const duo=c.b!=null&&(c.t==='k'||c.perso&&/\{b\}/.test(c.x)&&estAction(c));
   const qui=c.t==='u'?`${nom(c.a)} contre ${nom(c.b)}`:c.a!=null?nom(c.a):'Tout le monde';
   const aide={j:'Ceux qui l’ont déjà fait gagnent 1 point pour leur honnêteté.',v:'À 3, chacun montre quelqu’un. La personne la plus choisie gagne 1 point.',u:'Le gagnant prend 1 point.',r:`Valable pendant ${c.n} tours. Celui qui oublie perd 1 point.`}[c.t]||'';
   const tous=k=>p.noms.map((n,i)=>`<button data-${k}="${i}">${esc(n)}</button>`).join('');
@@ -173,9 +183,9 @@ jeu(){const p=S.partie;if(!p||p.fini)return SCENES.accueil();
   :c.t==='v'?`<p>Touchez la personne choisie</p><div class="puces">${tous('vote')}</div><button class="sec" data-do="suite">Égalité</button>`
   :c.t==='u'?`<p>Qui a gagné ?</p><div class="rang"><button class="go" data-duel="${c.a}" style="overflow-wrap:anywhere">${nom(c.a)}</button><button class="go" data-duel="${c.b}" style="overflow-wrap:anywhere">${nom(c.b)}</button></div><button class="sec" data-do="suite">Égalité</button>`
   :c.t==='r'?`<button class="go" data-do="regle">Compris</button>`
-  :`<button class="go" data-do="fait">${c.t==='c'?'Réussi':'C’est fait'} : +1</button><div class="rang"><button class="sec" data-do="refus">${c.t==='c'?'Raté':'Je refuse'} : −1</button><button class="sec" data-do="passe" ${p.passes[c.a]?'':'disabled'}>Autre carte (${p.passes[c.a]})</button></div>`;
+  :`<button class="go" data-do="fait">${c.t==='c'?'Réussi':'C’est fait'} : +1</button><div class="rang"><button class="sec" data-do="refus">${c.t==='c'?'Raté':'Je refuse'} : −1</button><button class="sec" data-do="passe" ${p.passes[c.a]?'':'disabled'}>Autre carte (${p.passes[c.a]})</button></div>${duo?`<button class="sec" data-do="nonb" style="overflow-wrap:anywhere">${nom(c.b)} refuse : 0 point perdu</button>`:''}`;
   return`${haut}
-  <section class="carte"><span class="type">${c.perso?'Carte perso : ':''}${TYPES[c.t]}</span><div class="gros qui">${qui}</div><p class="gros txt">${txt}</p>${aide?`<p class="aide" style="max-width:calc(100% - 110px)">${aide}</p>`:''}${c.t==='c'?'<button class="chrono" data-do="chrono">Lancer 30 s</button>':''}<i aria-hidden="true">${{q:'V',d:'A',c:'A',r:'!'}[c.t]||'+'}</i></section><div class="bas" style="margin-top:0">${act}</div>`},
+  <section class="carte"><span class="type">${c.perso?'Carte perso : ':''}${TYPES[c.t]}</span><div class="gros qui">${qui}</div><p class="gros txt" style="--t:${taille}">${txt}</p>${aide?`<p class="aide" style="max-width:calc(100% - 110px)">${aide}</p>`:''}${c.t==='c'?'<button class="chrono" data-do="chrono">Lancer 30 s</button>':''}<i aria-hidden="true">${{q:'V',d:'A',c:'A',k:'A',r:'!'}[c.t]||'+'}</i></section><div class="bas" style="margin-top:0">${act}</div>`},
 resultats(){const p=S.partie;if(!p)return SCENES.accueil();
   const o=p.noms.map((_,i)=>i).sort((a,b)=>p.pts[b]-p.pts[a]),t={};
   const prix=(tab,nom)=>{const i=o.filter(i=>!t[i]&&tab[i]>0).sort((a,b)=>tab[b]-tab[a])[0];if(i!=null)t[i]=nom};
@@ -183,10 +193,10 @@ resultats(){const p=S.partie;if(!p)return SCENES.accueil();
   const reste=melangeFixe(['La force tranquille','Le mystère de la soirée','Un potentiel caché','L’ambiance à l’état pur','Le joker du groupe','La bonne surprise','Le calme avant la tempête','Un grand cœur','La discrétion incarnée','Le futur champion','L’esprit de la fête','La revanche arrive'],p.nb+p.noms.length);
   return`${tete('Résultats')}<div class="liste">${o.map(i=>{const r=1+p.pts.filter(x=>x>p.pts[i]).length;return`<div class="score"><span class="gros">${r}</span><div><h3>${esc(p.noms[i])}</h3><span class="dim">${t[i]||reste.pop()}</span></div><span class="gros">${p.pts[i]}</span></div>`}).join('')}</div>
   <div class="bas"><button class="go" data-do="rejouer">Rejouer</button><button class="sec" data-go="modes">Changer de niveau</button></div>`},
-cartes(){return`${tete('Mes cartes')}<form data-form="carte" style="display:grid;gap:12px"><select id="typ" aria-label="Type de carte"><option value="q">Vérité</option><option value="d" ${S.typ==='d'?'selected':''}>Action</option></select><textarea id="txt" rows="3" maxlength="140" placeholder="Ex. : Raconte ta pire soirée." aria-label="Texte de la carte">${esc(S.txt)}</textarea><p class="dim">Écris {b} pour citer un autre joueur au hasard.</p><button class="go">Ajouter la carte</button></form>
+cartes(){return`${tete('Mes cartes')}<form data-form="carte" style="display:grid;gap:12px"><select id="typ" aria-label="Type de carte"><option value="q">Vérité</option><option value="d" ${S.typ==='d'?'selected':''}>Action</option></select><select id="niv" aria-label="Niveau de la carte"><option value="tous">Tous les niveaux</option>${Object.keys(FEU).filter(m=>m!=='chaos').map(m=>`<option value="${m}" ${S.niv===m?'selected':''}>${MODES[m][0]}</option>`).join('')}</select><textarea id="txt" rows="3" maxlength="140" placeholder="Ex. : Raconte ta pire soirée." aria-label="Texte de la carte">${esc(S.txt)}</textarea><p class="dim">Écris {b} pour citer un autre joueur au hasard.</p><button class="go">Ajouter la carte</button></form>
   <button class="choix ${S.avecPerso?'on':''}" data-opt="avecPerso" aria-pressed="${S.avecPerso}">Mes cartes dans les parties : ${S.avecPerso?'oui':'non'}</button>
-  ${S.perso.length?`<ul class="noms">${S.perso.map((c,i)=>`<li><span>${esc(c.x)}</span>${ic('x',`data-osupp="${i}"`,'Supprimer la carte')}</li>`).join('')}</ul>`:'<p>Tu n’as pas encore de carte. Ajoute des cartes que seul ton groupe peut comprendre.</p>'}`},
-regles(){return`${tete('Règles du jeu')}<ol class="regles"><li>Entrez les prénoms et choisissez un niveau.</li><li>La roue désigne un joueur. Il choisit action ou vérité.</li><li>Il fait le défi ou répond : 1 point gagné.</li><li>S’il refuse, il perd 1 point et reçoit un petit gage.</li><li>Chacun peut changer de carte 2 fois par partie.</li><li>Tous les 5 tours, une carte fait jouer tout le monde.</li><li>À la fin, le plus grand score gagne.</li></ol><p>Chacun a le droit de refuser, toujours. On joue pour rire, pas pour mettre mal à l’aise.</p><div class="bas"><button class="go" data-go="joueurs">Jouer</button></div>`},
+  ${S.perso.length?`<ul class="noms">${S.perso.map((c,i)=>`<li><span>${esc(c.x)}<br><small class="dim">${TYPES[c.t]}, ${MODES[c.niv]?.[0]||'tous les niveaux'}</small></span>${ic('x',`data-osupp="${i}"`,'Supprimer la carte')}</li>`).join('')}</ul>`:'<p>Tu n’as pas encore de carte. Ajoute des cartes que seul ton groupe peut comprendre.</p>'}`},
+regles(){return`${tete('Règles du jeu')}<ol class="regles"><li>Entrez les prénoms et choisissez un niveau.</li><li>La roue désigne un joueur. Il choisit action ou vérité.</li><li>Il fait le défi ou répond : 1 point gagné.</li><li>S’il refuse, il perd 1 point et reçoit un petit gage.</li><li>Pour une action à deux, l’autre joueur peut refuser : personne ne perd de point et une autre carte sort.</li><li>Les cartes deviennent plus osées au fil de la partie.</li><li>Chacun peut changer de carte 2 fois par partie.</li><li>Tous les 5 tours, une carte fait jouer tout le monde.</li><li>À la fin, le plus grand score gagne.</li></ol><p>Chacun a le droit de refuser, toujours. On joue pour rire, pas pour mettre mal à l’aise.</p><div class="bas"><button class="go" data-go="joueurs">Jouer</button></div>`},
 reglages(){return`${tete('Options')}${[['son','Son'],['vib','Vibration']].map(([k,l])=>`<button class="choix ${S[k]?'on':''}" data-opt="${k}" aria-pressed="${S[k]}">${l} : ${S[k]?'oui':'non'}</button>`).join('')}<p class="dim">Les prénoms et tes cartes restent sur ce téléphone.</p>`}
 };
 const melangeFixe=(a,n)=>a.map((_,i)=>a[(i+n)%a.length]);
@@ -195,7 +205,8 @@ const scene=()=>{const h=location.hash.slice(1);return Object.hasOwn(SCENES,h)?h
 function rendre(){
   clearInterval(tic);tic=null;const s=vue=scene(),p=S.partie;
   const t=s==='jeu'&&p&&!p.fini&&p.phase==='carte'?p.c.t:'d',[m,on]=t==='q'?['ink','noir']:estAction({t})?['rouge','noir']:t==='r'?['pan','ink']:['vin','ink'];
-  app.style.setProperty('--m',`var(--${m})`);app.style.setProperty('--on',`var(--${on})`);
+  const niv=s==='modes'?S.mode:(s==='jeu'||s==='resultats')&&p?(p.mode==='chaos'&&p.phase==='carte'&&!p.fini?p.c.m:p.mode):'chaos';
+  app.style.setProperty('--rouge',`var(--c-${niv})`);app.style.setProperty('--m',`var(--${m})`);app.style.setProperty('--on',`var(--${on})`);
   app.innerHTML=SCENES[s]();
   if(s==='resultats'&&fete){fete=false;app.insertAdjacentHTML('beforeend',Array.from({length:60},(_,i)=>`<i class="conf" style="left:${Math.random()*100}%;background:var(--${hasard(['rouge','ink','vin'])});animation-delay:${Math.random()*1.5}s"></i>`).join(''))}
 }
@@ -214,6 +225,7 @@ const ACTIONS={
   async refus(p,c){memo();point(c.a,-1);p.refus[c.a]++;save();bip(300,200);vibre(120);clearInterval(tic);
     await demander(`<h2>Petit gage</h2><p class="gros" style="font-size:27px">${esc(hasard(GAGES))}</p><button class="go" value="ok">Gage fait</button>`);suivante()},
   passe(p,c){p.passes[c.a]--;tirer(estAction(c)?'a':'v')},
+  nonb(){bip(440);tirer('a')},
   auhasard(){tirer(hasard(['a','v']))},
   tourner(p,c,b){b.disabled=true;const g=$('.tourne'),calme=matchMedia('(prefers-reduced-motion:reduce)').matches;
     g.style.transform=`rotate(${1440-p.qui*360/p.noms.length}deg)`;if(!calme)for(let i=0;i<9;i++)setTimeout(()=>bip(500+i*25),i*i*26);
@@ -245,12 +257,12 @@ app.addEventListener('click',async e=>{
   else return;
   save();rendre();
 });
-app.addEventListener('input',e=>{if(['nom','txt','typ'].includes(e.target.id)){S[e.target.id]=e.target.value;save()}});
+app.addEventListener('input',e=>{if(['nom','txt','typ','niv'].includes(e.target.id)){S[e.target.id]=e.target.value;save()}});
 app.addEventListener('submit',e=>{e.preventDefault();
   if(e.target.dataset.form==='nom'){const n=S.nom.trim();if(!n||S.joueurs.length>11)return;
     if(S.joueurs.some(j=>j.toLowerCase()===n.toLowerCase())){$('[role=status]').textContent=`${n} est déjà dans la partie. Ajoute une lettre pour les différencier.`;return}
     S.joueurs.push(n);S.nom='';save();bip(600);rendre();$('#nom').focus()}
-  else{const x=S.txt.trim();if(!x)return;S.perso.unshift({t:S.typ,x,perso:1});S.txt='';save();bip(600);rendre()}
+  else{const x=S.txt.trim();if(!x)return;S.perso.unshift({t:S.typ,x,niv:S.niv,perso:1});S.txt='';save();bip(600);rendre()}
 });
 rendre();
 if('serviceWorker'in navigator&&location.protocol==='https:')try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch{}
