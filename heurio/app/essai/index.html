@@ -19,7 +19,29 @@ button{min-height:48px;padding:0 20px;border:0;border-radius:14px;background:#0F
 <body>
 <div id="note" role="status" hidden></div>
 <div id="root"><div id="attente">Heurio s’ouvre…</div></div>
+<script type="text/plain" id="app">/*APP*/</script>
 <script type="module">
+// Toute erreur s'affiche à l'écran, pour pouvoir la signaler.
+let pret = false;
+const details = (e) => String(e?.code ?? '') + ' ' + String(e?.message ?? e ?? 'inconnue').slice(0, 200);
+addEventListener('error', (e) => { if (!pret) probleme('Heurio n’a pas pu s’ouvrir.', e.error ?? e.message); });
+addEventListener('unhandledrejection', (e) => { if (!pret) probleme('Heurio n’a pas pu s’ouvrir.', e.reason); });
+function probleme(titre, e) {
+  console.warn(e);
+  const zone = $('attente') ?? $('root');
+  zone.replaceChildren();
+  const ajouter = (balise, texte) => { const x = document.createElement(balise); x.textContent = texte; zone.append(x); return x; };
+  ajouter('p', titre);
+  ajouter('small', `Détail : ${details(e)}`);
+  if (zone.id !== 'attente') return;
+  ajouter('p', '').append(Object.assign(document.createElement('button'), { textContent: 'Réessayer', onclick: lancer }));
+  ajouter('button', 'Essayer sans compte').onclick = () => demarrer(null);
+}
+// Sans compte, les heures vont dans ce navigateur, si c'est permis.
+const local = {
+  lire() { try { return localStorage.getItem('heurio-essai'); } catch { return null; } },
+  garder(t) { try { localStorage.setItem('heurio-essai', t); return true; } catch { return false; } },
+};
 // Charge les heures enregistrées, puis seulement l'app : elle ne démarre jamais vide par erreur.
 const $ = (i) => document.getElementById(i);
 const delai = (p, ms) => Promise.race([p, new Promise((_, non) => setTimeout(() => non(new Error('délai')), ms))]);
@@ -48,7 +70,8 @@ async function ouvrir() {
   throw new Error('non confirmé');
 }
 function demarrer(r) {
-  let texte = r?.texte ?? null;
+  if (globalThis.heurioEssai) return;
+  let texte = r ? r.texte : local.lire();
   let fait = texte;
   let enCours = false;
   async function envoyer() {
@@ -71,22 +94,31 @@ function demarrer(r) {
     }
     enCours = false;
   }
-  globalThis.heurioEssai = { lire: () => texte, garder: (t) => { texte = t; envoyer(); } };
+  globalThis.heurioEssai = { lire: () => texte, garder: (t) => { texte = t; if (r) envoyer(); else prevenir(local.garder(t)); } };
+  const prevenir = (ok) => note(ok ? 'Essai sans compte : tes heures restent seulement dans ce navigateur.' : 'Essai sans compte : tes heures seront perdues en fermant la page.');
   addEventListener('beforeunload', (e) => { if (r && fait !== texte) e.preventDefault(); });
-  if (!r) note('Tes heures ne seront pas gardées : connecte-toi à Claude avec ton compte pour les enregistrer.');
+  if (!r) prevenir(local.garder(texte ?? ''));
   $('attente').remove();
+  // L'app est dans cette page : aucun autre fichier à charger.
   const s = document.createElement('script');
-  s.src = 'app.js';
+  s.textContent = $('app').textContent;
   document.body.append(s);
+  setTimeout(() => { pret = !!$('root').firstElementChild; if (!pret) probleme('Heurio n’a pas pu s’afficher.', 'écran vide'); }, 4000);
 }
 async function lancer() {
   $('attente').textContent = 'Heurio s’ouvre…';
+  const t = setTimeout(() => {
+    const b = document.createElement('button');
+    b.textContent = 'Essayer sans attendre';
+    b.onclick = () => demarrer(null);
+    $('attente')?.append(document.createElement('br'), b);
+  }, 6000);
   try {
     demarrer(await ouvrir());
   } catch (e) {
-    console.warn(e);
-    $('attente').innerHTML = '<p>Tes heures n’ont pas pu être chargées. Vérifie ta connexion.</p><button>Réessayer</button>';
-    $('attente').querySelector('button').onclick = lancer;
+    if (!globalThis.heurioEssai) probleme('Tes heures n’ont pas pu être chargées.', e);
+  } finally {
+    clearTimeout(t);
   }
 }
 lancer();
