@@ -3,7 +3,7 @@ import { DISCIPLINES, CLES, PRETES } from './niveaux.js';
 import { assembler } from './sequence.js';
 import * as M from './memoire.js';
 import { bloque as enPause } from './bien.js';
-const graine = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return () => { h = Math.imul(h ^ h >>> 15, 2246822507); h = Math.imul(h ^ h >>> 13, 3266489909); h ^= h >>> 16; return (h >>> 0) / 4294967296; }; };
+export const graine = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return () => { h = Math.imul(h ^ h >>> 15, 2246822507); h = Math.imul(h ^ h >>> 13, 3266489909); h ^= h >>> 16; return (h >>> 0) / 4294967296; }; };
 // remplit un bloc jusqu'à la durée voulue, avec les mouvements d'un niveau
 export function bloc(d, n, secondes, rnd = Math.random, simple = false) {
   const D = DISCIPLINES[d], N = D.niveaux[n - 1]; if (N.temps) { const L = N.temps.map(x => x[0]).sort(() => rnd() - .5).slice(0, Math.max(1, Math.min(N.temps.length, Math.floor(secondes / 6)))).sort((a, b) => !!D.mouvements[b].dos - !!D.mouvements[a].dos), s = Math.floor((secondes - (new Set(L.map(c => !!D.mouvements[c].dos)).size > 1 ? 2 : 0)) / L.length); return { d, temps: L.map(c => [c, s]) }; }

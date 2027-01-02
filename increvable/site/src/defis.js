@@ -2,7 +2,7 @@
 import { estAnniversaire } from './age.js';
 import * as M from './memoire.js';
 import { bloc, defiAMoi } from './plus.js'; import { SPORTS } from './sports.js'; import { CREER, DUREES, mienPropre } from './defispropres.js'; export { CREER, DUREES };
-import { CARTES } from './donnees90.js';
+import { CARTES } from './donnees90.js'; import { gains, bonnes } from './jeux.js';
 const E = () => M.etat, nb = n => n.toLocaleString('fr-FR'), s = n => n > 1 ? 's' : '';
 export const NOMS_MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 export const cleMois = (j = M.jour()) => j.slice(0, 7), suivant = m => { const [a, n] = m.split('-').map(Number); return n === 12 ? `${a + 1}-01` : `${a}-${String(n + 1).padStart(2, '0')}`; }, finMois = m => M.ajout(suivant(m) + '-01', -1), deMois = m => (/^[ao]/.test(NOMS_MOIS[+m.slice(5) - 1]) ? 'd’' : 'de ') + NOMS_MOIS[+m.slice(5) - 1];
@@ -60,6 +60,9 @@ export const COURTS = [
   { id: 'cinquante', g: 'sport', d: 'pompes', nom: '50 pompes d’affilée', dit: 'Une seule série, un peu plus longue à chaque fois.', duree: '8 semaines', n: 24, mot: 'séances', apres: 'squats', explique: ['24 séances, une seule série à chaque fois.', 'Tu commences doucement et tu finis à 50.', 'Un jour de repos entre deux séances. Genoux au sol, c’est permis.'] },
   { id: 'squats', g: 'sport', d: 'squats', nom: '30 jours de squats', dit: 'Jusqu’à 40 squats d’affilée.', duree: '30 jours', n: 20, mot: 'séances', apres: 'ventre', explique: ['20 séances de moins d’une minute.', 'Deux jours de squats, puis un jour de repos.', 'Un jour raté ? Tu reprends où tu en étais.'] },
   { id: 'ventre', g: 'sport', d: 'abdos', nom: '10 séances d’abdos', dit: '45 secondes, jamais la même.', duree: 'À ton rythme', n: 10, mot: 'séances', apres: 'planche', explique: ['Une séance de 45 secondes, à ton niveau.', 'Une par jour au plus.'] },
+  { id: 'chaise', g: 'sport', d: 'squats', nom: 'La chaise', dit: 'Dos au mur, jusqu’à 2 minutes.', duree: '30 jours', n: 20, mot: 'chaises', apres: 'squats', explique: ['Dos collé au mur, cuisses à plat, comme sur une chaise.', '20 fois, de 20 secondes à 2 minutes.', 'Deux jours de chaise, puis un jour de repos.'] },
+  { id: 'chanson', g: 'sport', d: 'squats', nom: 'Toute la chanson', dit: 'Des squats au rythme de la musique.', duree: '6 chansons', n: 6, mot: 'chansons', apres: 'chaise', explique: ['6 musiques, de plus en plus longues. La dernière dure presque une minute.', 'Un squat à chaque temps fort. Tu peux descendre moins bas.', 'Une par jour au plus.'] },
+  { id: 'cinqsports', g: 'sport', photo: 'sports', nom: '5 sports différents', dit: 'Vélo, foot, natation, danse…', duree: 'Un mois pour essayer', n: 5, mot: 'sports', apres: 'dehors', explique: ['Chaque nouveau sport noté dans l’appli compte une fois.', 'Même 10 minutes, même pour rire.', 'Plus d’un mois ? Ce n’est pas grave, ça compte encore.'] },
   { id: 'pas8', g: 'marche', photo: 'marche', nom: '7 jours à 8 000 pas', dit: 'Environ 1 h 20 de marche, en plusieurs fois.', duree: '7 jours', n: 7, mot: 'jours', apres: 'dehors', explique: ['Le jour compte quand tu notes 8 000 pas ou plus.', 'Les 7 jours n’ont pas besoin de se suivre.'] },
   { id: 'dehors', g: 'marche', photo: 'route', nom: '10 sorties dehors', dit: 'Marche, course, vélo, roller…', duree: 'À ton rythme', n: 10, mot: 'sorties', apres: 'km', explique: ['Chaque sortie dehors notée dans l’appli compte.', 'Longue ou courte, c’est pareil.'] },
   { id: 'km', g: 'marche', photo: 'route', nom: '100 km', dit: 'En marchant ou en courant.', duree: 'À ton rythme', n: 100, mot: 'km', apres: 'eau', explique: ['Chaque sortie notée dans l’appli compte.', 'Il n’y a pas de date de fin.'] },
@@ -70,6 +73,10 @@ export const COURTS = [
   { id: 'coucher', g: 'sante', photo: 'etoiles', nom: '7 nuits à l’heure', dit: 'Couche-toi à la même heure.', duree: '7 nuits', n: 7, mot: 'nuits', apres: 'ecran', explique: ['Choisis ton heure, et garde-la 7 nuits.', 'Le lendemain, dis si tu as réussi.'] },
   { id: 'soda', g: 'sante', photo: 'eau', nom: '7 jours sans soda', dit: 'De l’eau à la place.', duree: '7 jours', n: 7, mot: 'jours', apres: 'fruits', explique: ['Un jour sans soda, c’est un jour gagné.', 'Les 7 jours n’ont pas besoin de se suivre.'] },
   { id: 'fruits', g: 'sante', photo: 'legumes', nom: '7 jours de fruits et légumes', dit: '3 portions par jour, ou plus.', duree: '7 jours', n: 7, mot: 'jours', apres: 'maison', explique: ['Le jour compte à partir de 3 portions notées. L’idéal, c’est 5.', 'Les 7 jours n’ont pas besoin de se suivre.'] },
+  { id: 'etire7', g: 'sante', photo: 'reveil', nom: 'S’étirer 7 jours', dit: 'Quelques minutes par jour.', duree: '7 jours', n: 7, mot: 'jours', apres: 'calme', explique: ['L’athlète te montre, tu fais comme lui.', 'Ça tire un peu, mais ça ne fait jamais mal.'] },
+  { id: 'calme', g: 'sante', photo: 'calme', nom: '7 jours de calme', dit: '2 minutes pour respirer.', duree: '7 jours', n: 7, mot: 'jours', apres: 'bonnes', explique: ['Assieds-toi et suis le rond.', 'Une fois par jour, quand tu veux.'] },
+  { id: 'bonnes', g: 'sante', photo: 'etoiles', nom: '3 bonnes choses', dit: 'Écris ce qui t’a plu aujourd’hui.', duree: '7 soirs', n: 7, mot: 'soirs', apres: 'etire7', explique: ['Trois petites choses, même toutes simples.', 'Personne d’autre ne les lit. Elles restent dans ton téléphone.'] },
+  { id: 'nouveau', g: 'sante', photo: 'legumes', nom: 'Un goût nouveau', dit: 'Un fruit ou un légume jamais goûté.', duree: '4 semaines', n: 4, mot: 'goûts', apres: 'fruits', explique: ['Un nouveau par semaine.', 'Tu n’aimes pas ? Ça compte quand même. Tu as goûté.'] },
 ];
 export const COURT = Object.fromEntries(COURTS.map(c => [c.id, c]));
 // une série qui grandit : on part de la moitié de son record, et on garde ce départ
@@ -77,14 +84,16 @@ const MONTE = { cinquante: [5, 25, 50], squats: [10, 25, 40] };
 export const commencer = (id, j = M.jour()) => { const g = MONTE[id]; E().courts[id] = { de: j, j: {}, ok: null, ...(g ? { b: Math.min(g[1], Math.max(g[0], Math.round(M.D(COURT[id].d).record / 2))) } : {}) }; M.garder(); }, arreter = id => { delete E().courts[id]; M.garder(); };
 export const commence = id => !!E().courts[id];
 export function etatCourt(id, auj = M.jour()) {
-  const x = E().courts[id], C = COURT[id]; if (!x) return null; const fait = id === 'km' ? km(x.de, auj) : id === 'eau' ? COMPTES.eau.f(x.de, auj) : id === 'ecran' ? Object.keys(E().ecran).filter(j => j >= x.de && j <= auj).length : id === 'pas8' ? jours(x.de, auj).filter(j => (E().pas[j] || 0) >= 8000).length : id === 'fruits' ? jours(x.de, auj).filter(j => (E().fruits[j] || 0) >= 3).length : id === 'dehors' ? E().sorties.filter(s => s.j >= x.de && s.j <= auj && SPORTS[s.sp].f === 0).length : Object.keys(x.j).length, L = Object.keys(x.j).sort(), hier = M.ajout(auj, -1);
-  const repos = ['planche', 'squats'].includes(id) ? !!x.j[hier] && !!x.j[M.ajout(auj, -2)] : ['traction', 'cinquante'].includes(id) ? !!x.j[hier] : false; return { ...x, id, C, fait: x.ok ? C.n : Math.min(fait, C.n), v: x.ok ? 1 : fait / C.n, auj: !!x.j[auj], repos, dernier: L.at(-1) || null };
+  const x = E().courts[id], C = COURT[id]; if (!x) return null; const fait = id === 'km' ? km(x.de, auj) : id === 'eau' ? COMPTES.eau.f(x.de, auj) : id === 'ecran' ? Object.keys(E().ecran).filter(j => j >= x.de && j <= auj).length : id === 'pas8' ? jours(x.de, auj).filter(j => (E().pas[j] || 0) >= 8000).length : id === 'fruits' ? jours(x.de, auj).filter(j => (E().fruits[j] || 0) >= 3).length : id === 'dehors' ? E().sorties.filter(s => s.j >= x.de && s.j <= auj && SPORTS[s.sp].f === 0).length : id === 'cinqsports' ? new Set(E().sorties.filter(s => s.j >= x.de && s.j <= auj).map(s => s.sp)).size : id === 'etire7' ? COMPTES.etire.f(x.de, auj) : id === 'bonnes' ? jours(x.de, auj).filter(bonnes).length : Object.keys(x.j).length, L = Object.keys(x.j).sort(), hier = M.ajout(auj, -1);
+  const repos = ['planche', 'squats', 'chaise'].includes(id) ? !!x.j[hier] && !!x.j[M.ajout(auj, -2)] : ['traction', 'cinquante'].includes(id) ? !!x.j[hier] : false; return { ...x, id, C, fait: x.ok ? C.n : Math.min(fait, C.n), v: x.ok ? 1 : fait / C.n, auj: id === 'etire7' ? !!E().etires[auj] : id === 'bonnes' ? bonnes(auj) : id === 'nouveau' ? !!x.j[lundi(auj)] : !!x.j[auj], repos, dernier: L.at(-1) || null };
 }
 export const secPlanche = k => 20 + Math.round(100 * Math.min(19, k) / 19 / 5) * 5;   // 20 s, puis un peu plus à chaque fois, jusqu'à 120 s
 export const nivTraction = k => [1, 1, 2, 2, 2, 3, 3, 3][Math.min(7, Math.floor(k / 3))];
 export const noter = (id, j = M.jour(), v = 1) => { const x = E().courts[id]; if (x) { x.j[j] = v; M.garder(); } };
 export const serieCourt = (id, k) => { const [, , but] = MONTE[id], b = E().courts[id]?.b || MONTE[id][0], n = COURT[id].n - 1; return Math.round(b + (but - b) * Math.min(k, n) / n); };
 // des répétitions toutes simples, toujours en moins d'une minute
+export const nomReps = d => ({ pompes: 'pompes', squats: 'squats', tractions: 'tractions', dips: 'dips', abdos: 'secondes' })[d];
+export const repsChanson = k => 14 + 2 * Math.min(5, k);   // 6 chansons, de 14 à 24 squats
 const BASE = { pompes: 'B', squats: 'S', tractions: 'T', dips: 'D' }, VITE = { pompes: 2.2, squats: 2.3, tractions: 4.4, dips: 2.6 };
 export const serieDe = (d, n) => d === 'abdos' ? { d, temps: [['P', n]] } : { d, suite: BASE[d].repeat(n), tempo: Math.min(VITE[d], 54 / n), tempoFin: Math.min(VITE[d], 54 / n), tenir: 2 };
 // la taille d'une série, selon le niveau : mieux vaut plusieurs petites séries bien faites
@@ -129,5 +138,5 @@ export function actualiser(auj = M.jour()) {
   { const s = Math.floor(E().defis.length / 7); let g = 0; for (let i = 1; i <= s; i++) if (don('jour7-' + i)) g = i; if (g) F.push({ t: 'jour', titre: '7 défis du jour', texte: 'Tu gagnes un paquet de cartes. On repart pour 7.' }); }
   const r = etatRoute(auj); if (r) { let v = 0; for (let i = 1; i <= r.i; i++) if (don(`ville-${i}`)) v = i; if (v) F.push({ t: 'route', titre: VILLES[v][0], texte: v === VILLES.length - 1 ? 'Tu as traversé la France.' : `Tu es arrivé à ${VILLES[v][0]}. Tu gagnes un paquet de cartes.` }); if (r.v >= 1 && !E().route.ok) E().route.ok = auj; }
   const S = duelSemaine(auj); if (S.gagne && don('contre-' + S.l)) F.push({ t: 'contre', titre: 'Tu t’es dépassé', texte: 'Ta semaine bat la précédente. Tu gagnes un paquet de cartes.' });
-  if (F.length) M.garder(); return F;
+  gains(F, don, carteRare, auj); if (F.length) M.garder(); return F;
 }

@@ -1,5 +1,7 @@
 // Ce qui est gardé des défis (mois, boss, France, défis courts) est vérifié ici avant de servir. Fichier à part : memoire.js le lit avant tout le reste.
-export const QUOI = ['pompes', 'squats', 'tractions', 'dips', 'planche', 'km', 'pas', 'eau', 'bouge', 'etire', 'tout'], IDS = ['planche', 'traction', 'km', 'eau', 'reveil', 'ecran', 'maison', 'cinquante', 'squats', 'ventre', 'pas8', 'dehors', 'coucher', 'soda', 'fruits'];
+export const QUOI = ['pompes', 'squats', 'tractions', 'dips', 'planche', 'km', 'pas', 'eau', 'bouge', 'etire', 'tout'], IDS = ['planche', 'traction', 'km', 'eau', 'reveil', 'ecran', 'maison', 'cinquante', 'squats', 'ventre', 'pas8', 'dehors', 'coucher', 'soda', 'fruits', 'chaise', 'chanson', 'cinqsports', 'etire7', 'nouveau', 'calme', 'bonnes'];
+// les défis pour jouer
+export const HAUTEURS = [4, 6, 8, 10]; const CASES = ['pompes', 'squats', 'planche', 'eau', 'pas', 'fruits', 'jour', 'etire', 'bonnes', 'marche', 'calme', 'escalier', 'dehors', 'maison', 'merci', 'appel', 'range', 'danse', 'lire', 'rire', 'pied', 'soda', 'ecran'], PYR = ['pompes', 'squats', 'tractions', 'dips'];
 // un défi créé soi-même : [le moins, le plus, le pas des boutons, proposé au départ] par jour. « libre » : une phrase à soi, on coche
 export const CREER = { pompes: [1, 500, 5, 20], squats: [1, 500, 5, 30], planche: [10, 600, 10, 60], tractions: [1, 100, 1, 5], dips: [1, 200, 5, 10], pas: [1000, 40000, 1000, 8000], eau: [50, 350, 25, 200], libre: [0, 0, 0, 0] }, DUREES = [7, 14, 30, 100];
 export const phrase = t => String(t ?? '').normalize('NFC').replace(/[^\p{L}\p{N} ’'-]/gu, ' ').replace(/ +/g, ' ').trim().slice(0, 32).trim();
@@ -10,5 +12,11 @@ export function defisPropres(o, e) {
   if (o.boss) e.boss = { v: ent(o.boss.v, 0, 999), le: dat(o.boss.le) }; if (dat(o.route?.de)) e.route = { de: o.route.de, ok: dat(o.route.ok) };
   for (const id of IDS) { const x = o.courts?.[id]; if (!dat(x?.de)) continue; const j = {}; for (const k of Object.keys(x.j || {}).filter(dat).sort().slice(-400)) j[k] = ent(x.j[k], 1, 999); e.courts[id] = { de: x.de, j, ok: dat(x.ok), ...(x.b ? { b: ent(x.b, 1, 50) } : {}) }; }
   if (dat(o.an?.de)) e.an = { de: o.an.de, ok: dat(o.an.ok) };
+  const B = o.bingo, g = Array.isArray(B?.g) ? B.g.filter(x => Array.isArray(x) && CASES.includes(x[0])).map(x => [x[0], ent(x[1], 1, 999)]) : []; if (dat(B?.s) && g.length === 9 && new Set(g.map(x => x[0])).size === 9) { e.bingo = { s: B.s, g, c: {} }; for (const [k] of g) if (B.c?.[k]) e.bingo.c[k] = 1; }
+  const Y = o.myst; if (dat(Y?.j) && CASES.includes(Y.id)) e.myst = { j: Y.j, id: Y.id, n: ent(Y.n, 1, 999), b: ent(Y.b, 0, 1e5), ok: Y.ok ? 1 : 0, f: ent(Y.f, 0, 1e5) };
+  e.des = [...new Set((Array.isArray(o.des) ? o.des : []).filter(dat))].slice(-4000); if (/^\d{4}-(0[1-9]|1[0-2])$/.test(o.fam)) e.fam = o.fam;
+  const P = o.pyr; if (P) { if (dat(P.j) && PYR.includes(P.d) && HAUTEURS.includes(P.h)) Object.assign(e.pyr, { d: P.d, h: P.h, k: ent(P.k, 0, 19), j: P.j }); for (const d of PYR) if (HAUTEURS.includes(P.r?.[d])) e.pyr.r[d] = P.r[d]; }
+  if (dat(o.tour?.de)) { e.tour = { de: o.tour.de, j: {}, ok: dat(o.tour.ok) }; for (const k of Object.keys(o.tour.j || {}).filter(dat).sort().slice(-800)) { const n = ent(o.tour.j[k], 0, 200); if (n) e.tour.j[k] = n; } }
+  for (const k of Object.keys(o.saisons && typeof o.saisons === 'object' ? o.saisons : {}).filter(k => /^\d{4}-(hiver|printemps|ete|rentree|noel)$/.test(k)).sort().slice(-60)) { const x = o.saisons[k]; if (dat(x?.de)) e.saisons[k] = { de: x.de, n: ent(x.n, 1, 90), ok: dat(x.ok) }; }
   for (const x of (Array.isArray(o.miens) ? o.miens : []).slice(-60)) { const m = mienPropre(x); if (!m || !dat(x.de) || !/^[a-z0-9]{4,16}$/.test(x.id) || e.miens.some(y => y.id === x.id)) continue; const j = {}; for (const k of Object.keys(x.j || {}).filter(dat).sort().slice(-400)) j[k] = 1; e.miens.push({ id: x.id, ...m, de: x.de, j, ok: dat(x.ok) }); }
 }
