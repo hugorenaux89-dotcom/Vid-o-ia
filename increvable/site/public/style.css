@@ -766,7 +766,6 @@ body:has(.seance):before{display:none}
 .prod h1{margin:0;font-size:26px;line-height:1.12}
 .prod img{width:84px;height:84px;object-fit:contain;border-radius:20px;background:#fff;flex:none}
 .prod p{margin:4px 0 0}
-.alerte{box-shadow:inset 0 0 0 2.5px #14160f}
 .nutri-s{display:flex;gap:6px;align-items:center}
 .nutri-s i{flex:1;display:grid;place-items:center;height:42px;border-radius:20px;font-weight:650;font-size:18px;opacity:.38}
 .nutri-s .ici{opacity:1;height:58px;font-size:26px;box-shadow:none}
@@ -784,15 +783,6 @@ body:has(.seance):before{display:none}
 .tens-c span:before{content:"";flex:1}
 .tens-c i{position:absolute;left:50%;width:12px;translate:-50% 0;border-radius:20px;background:var(--encre);margin-bottom:18px}
 .tens-c{display:flex;gap:4px;height:210px;margin:18px 0 6px;padding-bottom:16px}
-.prise{display:flex;align-items:center;gap:14px;width:100%;min-height:60px;padding:8px 0;border:0;border-bottom:1px solid #eae9e3;background:none;color:var(--encre);text-align:left}
-.prise:last-child{border:0}
-.prise i{display:grid;place-items:center;flex:none;width:34px;height:34px;border:2.5px solid #c2c8cf;border-radius:50%;color:transparent}
-.prise i svg{width:20px;height:20px}
-.prise[aria-pressed=true] i{background:var(--encre);border-color:var(--encre);color:#fff}
-.prise b{display:block}
-.prise small{display:block;color:var(--doux);font-size:15px}
-.heures{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.heures .btn{margin:0;min-height:52px}
 .sangs{display:grid!important;grid-template-columns:repeat(4,1fr)}
 .secours{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .secours a{display:grid;align-content:start;gap:2px;padding:14px;border-radius:20px;background:#f2f4f8;color:var(--encre);text-decoration:none}
@@ -885,7 +875,6 @@ body:has(.seance):before{display:none}
 .corps-m #dos{right:-4px}
 .sem-c .trois3 b{font-size:20px}
 .sem-c .trois3 small{font-size:13px}
-.heures{grid-template-columns:1fr}
 .montre-f .paire{grid-template-columns:1fr;gap:2px}
 .montre-f .paire b{text-align:left}
 .lig .photo img{width:88px;height:79px}
@@ -1294,3 +1283,4 @@ textarea.champ.ecrire{display:block;min-height:150px;margin:16px 0 14px;padding:
 .libre-d{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px;text-align:left}.libre-d .pic{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#cdf24a}.libre-d svg{width:24px;height:24px}.libre-d b{display:block;font-size:19px;line-height:1.25;overflow-wrap:anywhere}.libre-d small{display:block;margin-top:3px;font-size:15.5px;color:var(--doux)}
 .une .tres-l{font-size:clamp(34px,10.4vw,48px);line-height:.92;overflow-wrap:anywhere}
 .taches{display:grid;gap:10px;margin-top:12px}.taches button{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px;width:100%;min-height:70px;padding:12px 18px;border-radius:24px;background:var(--carte);text-align:left}.taches i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;box-shadow:inset 0 0 0 2px #868b7c}.taches .ok i{background:#cdf24a;box-shadow:inset 0 0 0 2px var(--encre)}.taches i svg{width:20px;height:20px}.taches b{display:block;font-size:18px;line-height:1.25;overflow-wrap:anywhere}.taches small{display:block;margin-top:2px;font-size:15.5px;color:var(--doux)}
+.btn.appel-t{width:auto;min-height:46px;flex:none;padding:8px 20px}.bloc+.mess{margin-top:14px}
