@@ -15,9 +15,9 @@ q|Plutôt une semaine sans musique ou sans dessert ?
 q|Quelle est la meilleure décision que tu as prise cette année ?
 d|Fais deviner un film avec seulement trois mots.
 d|Marche comme un mannequin jusqu'au bout de la pièce.
-d|Écris ton prénom dans le vide avec le nez.
+d|Porte un toast à {b}, avec ou sans verre.
 d|Raconte un souvenir avec {b}.
-d|Imite le bruit de trois appareils de cuisine.
+d|Défends une opinion que tu détestes pendant 20 secondes.
 d|Tiens en équilibre sur un pied jusqu'à la prochaine carte.
 d|Présente le joueur de ton choix comme à la télé.
 q|Quelle chanson connais-tu par cœur sans oser le dire ?
@@ -31,8 +31,8 @@ q|Tu gagnes un million ce soir. Quel est ton premier achat ?
 q|Quelle habitude de {b} te fait sourire ?
 q|Quel objet sauverais-tu en premier dans ta chambre ?
 d|Imite un joueur. Les autres doivent deviner qui.
-d|Fais deviner un animal sans faire de bruit.
-d|Raconte ta journée comme un conte pour enfants.
+d|Fais deviner une célébrité sans dire un mot.
+d|Raconte ta journée comme un fait divers à la télé.
 d|Fais un compliment sincère à {b}.
 d|Dessine {b} avec le doigt dans le vide. Les autres notent sur 10.
 d|Chante le refrain de ton choix. Les autres doivent trouver le titre.
@@ -51,7 +51,7 @@ j|Je n'ai jamais oublié l'anniversaire d'un proche.
 j|Je n'ai jamais dit « j'arrive » en étant encore au lit.
 v|Qui est le plus susceptible de se perdre avec un GPS ?
 v|Qui est le plus susceptible de devenir célèbre ?
-v|Qui est le plus susceptible de pleurer devant un dessin animé ?
+v|Qui est le plus susceptible de tout quitter pour partir vivre ailleurs ?
 v|Qui est le plus susceptible d'adopter cinq chats ?
 v|Qui est le plus susceptible d'arriver en retard à son mariage ?
 v|Qui survivrait le plus longtemps sur une île déserte ?
@@ -59,7 +59,7 @@ u|Pierre, feuille, ciseaux en 3 manches.
 u|Le premier qui rit a perdu. Regardez-vous dans les yeux.
 u|Citez une marque de voiture chacun votre tour. Le premier qui bloque a perdu.
 u|Qui retient sa note le plus longtemps ? Chantez « Aaaah ».
-u|Citez un légume chacun votre tour. Le premier qui bloque a perdu.`),
+u|Citez une série chacun votre tour. Le premier qui bloque a perdu.`),
 fun: lignes(`q|Quel est le pire cadeau que tu as offert ?
 q|Quelle est ta danse secrète quand personne ne regarde ?
 q|Quel objet volerais-tu chez {b} ?
@@ -79,20 +79,20 @@ d|Parle comme un présentateur météo pendant 2 cartes.
 d|Fais ton entrée dans la pièce comme une star sur un tapis rouge.
 d|Commente ce que fait {b} comme un match de foot.
 d|Danse sans musique jusqu'à la prochaine carte.
-d|Imite un bébé qui goûte un citron.
+d|Imite {b} après une soirée trop longue.
 d|Vends {b} aux enchères comme une œuvre d'art.
 d|Fais un discours de victoire pour avoir ouvert une bouteille d'eau.
-d|Joue une scène de rupture avec une chaise.
+d|Joue une scène de rupture avec {b}.
 d|Lis le texte d'une étiquette comme un poème d'amour.
-d|Invente un cri de guerre et fais-le répéter au groupe.
-d|Mime ton réveil un lundi matin.
+d|Improvise le discours de mariage de {b}.
+d|Mime ton retour de soirée à 5 h du matin.
 d|Parle en chantant jusqu'à ton prochain tour.
 d|Présente {b} comme le prochain président.
-d|Fais la statue jusqu'à la prochaine carte.
+d|Laisse le groupe choisir ta prochaine photo de profil. Garde-la 1 heure.
 q|Quel est ton talent le plus bizarre ? Montre-le.
 q|Quelle est la pire coupe de cheveux que tu as portée ?
-q|Si {b} était un animal, ce serait lequel ?
-q|Quel serait ton nom de super-héros, et ton pouvoir ridicule ?
+q|Quel genre de fêtard est {b} ?
+q|Quelle est ta soirée la plus folle ?
 q|Quel mensonge as-tu cru beaucoup trop longtemps ?
 c|Fais rire {b} sans parler.
 c|Fais deviner 3 films en mimant.
@@ -110,8 +110,8 @@ v|Qui est le plus susceptible de parler en dormant ?
 v|Qui tiendrait le moins longtemps sans téléphone ?
 v|Qui est le plus susceptible de rire au mauvais moment ?
 v|Qui ferait le meilleur méchant de film ?
-u|Bataille de grimaces. Le groupe choisit la meilleure.
-u|Concours de la meilleure imitation de poule.
+u|Chacun se défend : pourquoi êtes-vous le meilleur coup de cœur de la soirée ?
+u|Chacun raconte son pire lendemain de soirée. Le groupe choisit.
 u|Dansez 20 secondes. Le groupe choisit.
 u|Chacun raconte une blague. Le groupe choisit la meilleure.
 u|Parlez sans dire « oui » ni « non ». Le premier qui craque a perdu.`),
@@ -172,14 +172,14 @@ u|Dites chacun une anecdote, vraie ou fausse. Le meilleur menteur gagne.`),
 hard: lignes(`q|Quel est ton plus gros râteau ?
 q|Quelle est la chose la plus folle que tu as faite pour séduire ?
 q|Quel joueur a le plus de charme, selon toi ?
-q|Plutôt une nuit inoubliable ou dix rendez-vous parfaits ?
+q|As-tu déjà été tenté par l'infidélité ?
 d|Chuchote le début d'une histoire torride. Coupe au meilleur moment.
-d|Invente un nom de film coquin avec le prénom de {b}.
-d|Fais une danse sensuelle avec un coussin pendant 10 secondes.
-d|Dis « passe-moi le sel » de la façon la plus sexy possible.
+d|Assieds-toi sur les genoux de {b} pendant 2 tours, si {b} est d'accord.
+d|Fais une danse sensuelle pendant 15 secondes.
+d|Chuchote à {b} ce que tu trouves le plus attirant chez cette personne.
 d|Décris ton dernier rêve osé, sans donner de nom.
-d|Mime une position de yoga en gardant un regard séducteur.
-d|Fais une déclaration enflammée à un fruit ou à un verre d'eau.
+d|Embrasse {b} sur la joue ou dans le cou, si {b} est d'accord.
+d|Fais une déclaration enflammée à {b}.
 d|Donne trois adjectifs pour décrire ta façon d'embrasser.
 d|Rejoue ton pire plan drague avec {b} dans le rôle de l'autre.
 q|Quel est l'endroit le plus fou où tu as fait l'amour ?
@@ -192,20 +192,20 @@ q|As-tu déjà eu un faible pour quelqu'un présent ce soir ?
 q|Quelle est la chose la plus osée que tu as envoyée par message ?
 q|Quel est ton meilleur coup d'un soir, ou pourquoi jamais ?
 q|As-tu déjà pensé à quelqu'un d'autre au mauvais moment ?
-q|Quelle partie de ton corps préfères-tu ?
+q|Quelle zone de ton corps te fait frissonner ?
 q|Lumière allumée ou éteinte ? Justifie.
 q|Quelle est ta technique de drague la plus efficace ?
 q|Quelqu'un t'a déjà surpris en pleine action ? Raconte.
-q|Quel métier trouves-tu le plus sexy ?
+q|Avec quel joueur passerais-tu une nuit, si personne ne le savait ?
 q|As-tu déjà embrassé deux personnes le même jour ?
 d|Lis à voix haute ton dernier message envoyé.
-d|Fais ta meilleure voix sexy pour commander une pizza.
-d|Drague une chaise comme si ta vie en dépendait.
+d|Fais un massage des épaules à {b}, si {b} est d'accord.
+d|Drague {b} pendant 20 secondes, sans sourire.
 d|Décris ton type idéal. Le groupe devine une célébrité.
 d|Fais ton regard le plus séducteur à tout le groupe.
 d|Invente la bio la plus osée pour le profil de rencontre de {b}.
-d|Lis une recette de cuisine avec une voix torride.
-d|Classe ces trois choses : désir, humour, argent. Explique.
+d|Enlève un vêtement de ton choix, ou avoue un fantasme.
+d|Désigne les deux joueurs qui iraient le mieux ensemble au lit.
 c|Trouve 5 phrases de drague ridicules.
 c|Cite 6 endroits où faire l'amour serait une mauvaise idée.
 c|Fais deviner 3 scènes de films romantiques en mimant.
@@ -233,23 +233,23 @@ q|À quel moment as-tu su que {b} comptait pour toi ?
 q|Quelle tenue de {b} préfères-tu ?
 q|Quelle qualité de {b} aimerais-tu avoir ?
 q|Comment imagines-tu votre vie dans dix ans ?
-q|Quel est ton souvenir le plus drôle avec {b} ?
+q|Quelle est votre nuit la plus mémorable ?
 q|Qu'est-ce qui te rend un peu jaloux ou jalouse ?
-q|Quelle est la meilleure surprise qu'on pourrait te faire ?
+q|Qu'est-ce que {b} fait qui t'excite sans le savoir ?
 q|Quel geste simple te fait fondre ?
 q|Qu'est-ce que {b} fait mieux que tout le monde ?
 q|Quel rêve aimerais-tu réaliser à deux ?
 q|Quand as-tu caché une petite bêtise à {b} ?
-q|Quel film raconterait le mieux votre histoire ?
+q|Quel fantasme aimerais-tu réaliser avec {b} ?
 q|Quel défaut de {b} finit par te faire rire ?
 d|Regarde {b} dans les yeux et dis trois choses que tu aimes.
-d|Invente un surnom ridicule pour {b}. Il tient 5 cartes.
+d|Embrasse {b} comme au premier soir, si {b} est d'accord.
 d|Rejoue votre première rencontre.
 d|Écris un poème de deux lignes pour {b} et lis-le.
-d|Imite {b} au réveil.
+d|Fais un massage de la nuque à {b}, si {b} est d'accord.
 d|Chante une chanson d'amour à {b}, même faux.
-d|Prépare une fausse demande en mariage avec l'objet le plus proche.
-d|Décris {b} comme un guide décrit un monument.
+d|Chuchote à {b} ce que tu aimerais faire ce soir.
+d|Dis à {b} ce que tu trouves irrésistible chez lui ou elle.
 d|Promets une petite surprise à {b} pour cette semaine.
 d|Fais ton plus beau regard amoureux pendant 10 secondes.
 d|Imite {b} en train de râler.
@@ -274,32 +274,32 @@ chaos: lignes(`r|5|Interdit de dire « oui ».
 r|5|Interdit de dire un prénom.
 r|4|Tout le monde chuchote.
 r|5|On ne montre plus rien du doigt.
-r|4|Chaque phrase se termine par « mon capitaine ».
+r|4|Celui qui rit doit une vérité au groupe.
 r|5|Interdit de dire « non ».
 r|4|On se vouvoie tous.
-r|3|Tout le monde parle au futur.
+r|3|Interdit de se justifier.
 r|5|Interdit de toucher son téléphone, sauf pour jouer.
-r|4|Avant de parler, on lève la main.
+r|4|Interdit de dire « c'est faux ».
 r|3|Interdit de montrer ses dents en riant.
 r|5|Interdit de croiser les bras ou les jambes.
-r|4|On applaudit après chaque réponse.
+r|4|Chaque réponse doit contenir un prénom.
 r|5|Interdit de dire « je ».
-r|3|Tout le monde parle comme un robot.
+r|3|On se parle comme lors d'un premier rendez-vous.
 r|4|On parle de soi à la troisième personne.
 r|5|Interdit de dire « quoi ».
-r|3|Tout le monde garde une main sur sa propre tête.
+r|4|On garde le contact visuel quand on parle.
 r|4|Chaque phrase commence par « Franchement ».
 r|5|Le mot « carte » est interdit.`)
 };
-const GAGES = `Fais le bruit de la poule.
-Applaudis-toi pendant 10 secondes.
-Dis « je suis une patate » avec sérieux.
-Fais 5 sauts sur place.
-Parle en rimes jusqu'à la prochaine carte.
-Fais ta pire grimace et tiens 5 secondes.
-Fais le tour de la pièce comme un crabe.
-Chante « Joyeux anniversaire » à un objet.
-Fais un compliment à chaque joueur.
-Imite une alarme de voiture.
-Fais la révérence à tout le monde.
-Raconte une blague. Si personne ne rit, raconte-en une autre.`.split('\n');
+const GAGES = `Réponds à une question du groupe, sans mentir.
+Le joueur de ton choix te pose une question. Une seule.
+Avoue ta dernière petite honte.
+Dis ce que tu penses vraiment de la soirée.
+Laisse le groupe lire le titre de tes 3 derniers onglets.
+Fais un compliment sincère au joueur que tu connais le moins.
+Donne ton téléphone à ton voisin. Il choisit une photo à commenter.
+Parle de toi à la troisième personne jusqu'à ton prochain tour.
+Sers à boire à tout le monde, de l'eau par exemple.
+Raconte ton pire râteau.
+Dis quel joueur te fait le plus d'effet ce soir, ou pourquoi aucun.
+Porte un toast au gagnant actuel.`.split('\n');

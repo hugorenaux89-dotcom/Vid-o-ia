@@ -1,25 +1,25 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <title>Cap ou Pas</title>
-<meta name="claude:search" content="Jeu d'action ou vérité en français, de 2 à 12 joueurs, sur un seul téléphone. On entre les prénoms, on choisit un niveau (Chill, Fun, Dossiers, Couple, Hard 18+ ou Chaos), une roue désigne un joueur, puis il choisit action ou vérité. Fond sombre, couleurs néon et petites mascottes. Party game avec points, gages, duels et votes, sans alcool.">
+<meta name="claude:search" content="Jeu d'action ou vérité en français pour soirées entre adultes, de 2 à 12 joueurs sur un seul téléphone. On entre les prénoms, on choisit un niveau (Chill, Fun, Dossiers, Couple 18+, Hard 18+ ou Chaos), une roue désigne un joueur, puis il choisit action ou vérité. Style noir, rouge et ivoire, grande typographie. Party game avec points, gages, duels et votes, sans alcool.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#17101f">
+<meta name="theme-color" content="#0c0a0b">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icone.svg">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
 <style>
-:root{--bg:#17101f;--pan:#2a1e36;--ink:#fff6ea;--dim:#c9bbd6;--noir:#17101f;--chill:#3df08b;--fun:#ffe03d;--dossiers:#b98aff;--hard:#ff5a68;--chaos:#4fd8ff;--couple:#ff9ad5;--action:#ffb02e;--verite:#5cc8ff;--m:var(--fun)}
+:root{--bg:#0c0a0b;--pan:#1e1a1c;--ink:#f5ede3;--dim:#b3a7a4;--noir:#0c0a0b;--rouge:#ff2e47;--vin:#7d0c22;--m:var(--rouge);--on:var(--noir)}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
-body{background:var(--bg);color:var(--ink);color-scheme:dark;font:600 17px/1.45 Nunito,system-ui,sans-serif;overflow-x:clip}
+body{background:var(--bg);color:var(--ink);color-scheme:dark;font:500 17px/1.45 Archivo,system-ui,sans-serif;overflow-x:clip}
 #app{min-height:100%;max-width:600px;margin:auto;display:flex;flex-direction:column;gap:16px;padding:max(16px,env(safe-area-inset-top)) 18px max(20px,env(safe-area-inset-bottom))}
-h1,h2,h3,.gros{font-family:'Lilita One',Impact,sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
-h1{font-size:clamp(58px,17vw,92px);text-align:center}h2{font-size:34px}h3{font-size:23px}p{margin:0}
+h1,h2,h3,.gros{font-family:Archivo,Arial,sans-serif;font-weight:850;font-stretch:112%;letter-spacing:-.025em;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,11vw,60px);text-align:center}h2{font-size:34px}h3{font-size:23px}p{margin:0}
 button,input,textarea,select{font:inherit;color:inherit}
-button{cursor:pointer;border:0;background:none;min-height:48px;border-radius:16px;touch-action:manipulation}
+button{cursor:pointer;border:0;background:none;min-height:48px;border-radius:12px;touch-action:manipulation}
 :focus-visible{outline:3px solid #fff;outline-offset:3px}
 button:disabled{opacity:.4;cursor:default}
-.go{background:var(--m);color:var(--noir);font:400 25px/1 'Lilita One',Impact,sans-serif;padding:19px;width:100%;box-shadow:0 6px 0 color-mix(in srgb,var(--m) 60%,#000)}
-.go:active{transform:translateY(4px);box-shadow:0 2px 0 color-mix(in srgb,var(--m) 60%,#000)}
+.go{background:var(--m);color:var(--on);font:800 25px/1 Archivo,Arial,sans-serif;padding:19px;width:100%}
+.go:active{transform:scale(.98)}
 .sec{background:var(--pan);padding:12px 18px;font-weight:800}
 .bas{margin-top:auto;display:grid;gap:14px;padding-top:8px}
 .rang{display:flex;gap:10px;flex-wrap:wrap}.rang .sec{padding-inline:8px}.rang>*{flex:1 1 0}
@@ -27,37 +27,39 @@ header{display:flex;align-items:center;gap:12px}header h2{flex:1}
 .ic{width:48px;flex:none;background:var(--pan);display:grid;place-items:center}
 .ic svg{width:24px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 .dim{color:var(--dim)}
-.eventail{position:relative;flex:1;min-height:270px;max-height:420px}
-.eventail div{position:absolute;left:50%;top:50%;width:min(38%,175px);aspect-ratio:.7;border-radius:20px;border:5px solid var(--noir);display:grid;place-items:center;transform:translate(-50%,-50%) translate(var(--x),var(--y)) rotate(var(--r))}
-.eventail svg{width:84%}
+.affiche{position:relative;flex:1;min-height:330px;margin-inline:-18px;overflow:hidden;background:var(--rouge);color:var(--noir)}
+.affiche::before{content:"";position:absolute;inset:0;background:var(--ink);clip-path:polygon(0 64%,100% 36%,100% 100%,0 100%)}
+.affiche b{position:absolute;font:900 clamp(66px,21vw,124px)/.8 Archivo,Arial,sans-serif;font-stretch:88%;letter-spacing:-.055em;transform:rotate(-8deg)}
+.affiche b:first-child{left:16px;top:17%}.affiche b:last-child{right:18px;bottom:17%}
 .ligne{display:flex;gap:10px}.ligne input{flex:1}
-input,textarea,select{background:var(--pan);border:2px solid #594968;border-radius:16px;padding:12px 16px;min-height:52px;width:100%}
+input,textarea,select{background:var(--pan);border:2px solid #594968;border-radius:12px;padding:12px 16px;min-height:52px;width:100%}
 .noms{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.noms li{background:var(--pan);border-radius:16px;padding:4px 4px 4px 18px;display:flex;align-items:center;gap:8px;overflow-wrap:anywhere}
+.noms li{background:var(--pan);border-radius:12px;padding:4px 4px 4px 18px;display:flex;align-items:center;gap:8px;overflow-wrap:anywhere}
 .noms span{flex:1}
-.mode{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;align-items:center;text-align:left;color:var(--noir);background:var(--c);padding:8px 16px 8px 10px;border-radius:20px;width:100%;line-height:1.25}
-.mode.on{outline:4px solid #fff;outline-offset:3px}
-.mode svg{width:76px}.liste{display:grid;gap:12px}
-.arc{background:linear-gradient(100deg,var(--chill) 0 25%,var(--fun) 25% 50%,var(--dossiers) 50% 75%,var(--hard) 75%)}
+.mode{display:flex;gap:14px;align-items:center;text-align:left;background:var(--pan);padding:13px 18px;border-radius:12px;width:100%;line-height:1.3}
+.mode>span:first-child{flex:1}.mode small{font-size:15px;color:var(--dim)}
+.mode.on{background:var(--rouge);color:var(--noir)}.mode.on small{color:inherit}
+.feu{display:flex;gap:4px;align-items:end;flex:none}.feu i{width:7px;background:currentColor;opacity:.2}.feu .p{opacity:1;background:var(--rouge)}.on .feu .p{background:var(--noir)}
+.liste{display:grid;gap:9px}
 .choix{background:var(--pan);font-weight:800;padding:10px}.choix.on{background:var(--ink);color:var(--noir)}
-.barre{height:8px;border-radius:9px;background:var(--pan);overflow:hidden}.barre i{display:block;height:100%;background:var(--m)}
-.regle{background:var(--ink);color:var(--noir);border-radius:16px;padding:6px 6px 6px 16px;display:flex;gap:10px;align-items:center;line-height:1.25}.regle span{flex:1}
+.barre{height:8px;border-radius:9px;background:var(--pan);overflow:hidden}.barre i{display:block;height:100%;background:var(--rouge)}
+.regle{background:var(--ink);color:var(--noir);border-radius:12px;padding:6px 6px 6px 16px;display:flex;gap:10px;align-items:center;line-height:1.25}.regle span{flex:1}
 .regle button{background:var(--noir);color:var(--ink);padding:0 14px;font-weight:800;border-radius:12px;min-height:44px}
-.carte{flex:1;min-height:320px;background:var(--m);color:var(--noir);border-radius:28px;padding:22px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden;animation:tour .4s ease-out}
+.carte{flex:1;min-height:320px;background:var(--m);color:var(--on);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden;animation:tour .4s ease-out}
 @keyframes tour{from{transform:perspective(900px) rotateY(85deg)}}
 .carte .type{font-weight:800;font-size:18px}
 .carte .qui{font-size:clamp(36px,11vw,56px);overflow-wrap:anywhere}
 .carte .txt{font-size:clamp(28px,8.2vw,42px);line-height:1.12;position:relative;z-index:1;overflow-wrap:anywhere}
 .carte .aide{font-size:17px;position:relative;z-index:1}
-.carte>svg{position:absolute;right:-22px;bottom:-26px;width:150px;opacity:.95}
-.chrono{align-self:start;background:var(--noir);color:var(--m);font:400 30px/1 'Lilita One',Impact,sans-serif;padding:14px 22px;position:relative;z-index:1}
+.carte>i{position:absolute;right:-.04em;bottom:-.2em;font:900 min(62vw,350px)/1 Archivo,Arial,sans-serif;letter-spacing:-.06em;opacity:.09;pointer-events:none}
+.chrono{align-self:start;background:var(--on);color:var(--m);font:800 30px/1 Archivo,Arial,sans-serif;padding:14px 22px;position:relative;z-index:1}
 .puces{display:flex;flex-wrap:wrap;gap:8px}.puces button{background:var(--pan);padding:8px 18px;font-weight:800;overflow-wrap:anywhere}
-.puces .on{background:var(--m);color:var(--noir)}
-dialog{border:0;border-radius:26px;background:var(--ink);color:var(--noir);padding:26px;width:min(430px,calc(100% - 32px))}
+.puces .on{background:var(--m);color:var(--on)}
+dialog{border:0;border-radius:12px;background:var(--ink);color:var(--noir);padding:26px;width:min(430px,calc(100% - 32px))}
 dialog::backdrop{background:#0b0610d9}
-dialog form{display:grid;gap:16px}dialog .sec{background:#e4d8cb}dialog .go{--m:var(--fun)}dialog .puces button{background:var(--noir);color:var(--ink)}
-.score{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--pan);border-radius:18px;padding:12px 18px;overflow-wrap:anywhere}
-.score:first-child{background:var(--fun);color:var(--noir);padding-block:22px}.score:first-child .dim{color:inherit}
+dialog form{display:grid;gap:16px}dialog .sec{background:#e4d8cb}dialog .go{--m:var(--rouge);--on:var(--noir)}dialog .puces button{background:var(--noir);color:var(--ink)}
+.score{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--pan);border-radius:12px;padding:12px 18px;overflow-wrap:anywhere}
+.score:first-child{background:var(--rouge);color:var(--noir);padding-block:22px}.score:first-child .dim{color:inherit}
 .score .gros{font-size:28px}.regles{display:grid;gap:14px;padding-left:22px;margin:0}
 .conf{position:fixed;top:-20px;width:11px;height:17px;pointer-events:none;animation:chute 3.5s linear forwards}
 @keyframes chute{to{transform:translateY(110vh) rotate(900deg)}}
@@ -66,12 +68,13 @@ dialog form{display:grid;gap:16px}dialog .sec{background:#e4d8cb}dialog .go{--m:
 .disque{position:relative;width:min(100%,370px,58vh)}.disque>svg{display:block;width:100%}
 .disque .tourne{transition:transform 2.3s cubic-bezier(.12,.75,.15,1)}
 .disque::before{content:"";position:absolute;z-index:1;left:50%;top:-8px;margin-left:-17px;border:17px solid transparent;border-top:32px solid #fff;border-bottom:0}
-.disque b{position:absolute;inset:0;margin:auto;width:25%;aspect-ratio:1;height:fit-content;border-radius:50%;background:var(--bg);display:grid;place-items:center}.disque b svg{width:88%}
-.duo{flex:1;display:grid;grid-template-rows:1fr 1fr;gap:14px;min-height:340px}
-.duo button{position:relative;overflow:hidden;border-radius:28px;color:var(--noir);text-align:left;padding:24px;display:flex;flex-direction:column;justify-content:center;gap:6px;animation:monte .35s ease-out backwards}
-.duo button+button{animation-delay:.08s}.duo button:active{transform:scale(.97)}
-.duo .gros{font-size:clamp(46px,14vw,70px);z-index:1}.duo span:not(.gros){z-index:1;max-width:60%}
-.duo svg{position:absolute;right:-14px;bottom:-22px;width:min(46%,190px)}
+.disque b{position:absolute;inset:0;margin:auto;width:17%;aspect-ratio:1;height:fit-content;border-radius:50%;background:var(--bg);border:5px solid var(--ink)}
+.duo{flex:1;display:grid;min-height:360px;margin-inline:-18px}
+.duo button{grid-area:1/1;color:var(--noir);text-align:left;padding:0 22px;border-radius:0;display:flex;flex-direction:column;gap:8px;animation:monte .3s ease-out backwards}
+.duo button:first-child{background:var(--rouge);clip-path:polygon(0 0,100% 0,100% 41%,0 57%);padding-top:13%}
+.duo button:last-child{background:var(--ink);clip-path:polygon(0 59%,100% 43%,100% 100%,0 100%);justify-content:end;align-items:end;text-align:right;padding-bottom:12%}
+.duo button:focus-visible{outline-offset:-8px;outline-color:var(--noir)}.duo button:active{filter:brightness(.88)}
+.duo .gros{font-size:clamp(60px,18vw,104px);font-weight:900;font-stretch:88%;letter-spacing:-.055em;line-height:.95}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.conf{display:none}}
 @media(max-height:640px){.carte{min-height:270px}}
 </style></head><body><main id="app"></main><dialog id="dlg"></dialog>
@@ -79,7 +82,7 @@ dialog form{display:grid;gap:16px}dialog .sec{background:#e4d8cb}dialog .go{--m:
 <script>{
 const $=s=>document.querySelector(s),app=$('#app'),dlg=$('#dlg');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const MODES={chill:['Chill','Léger, pour tout le monde'],fun:['Fun','Mimes et défis drôles'],dossiers:['Dossiers','Secrets et moments gênants'],couple:['Couple','Tendre et complice, pour les amoureux'],hard:['Hard','Questions osées, 18 ans et plus'],chaos:['Chaos','Tout mélangé, avec des règles surprises']};
+const MODES={chill:['Chill','Pour lancer la soirée'],fun:['Fun','Pour se lâcher un peu'],dossiers:['Dossiers','Secrets et moments gênants'],couple:['Couple','Sensuel et complice, 18 ans et plus'],hard:['Hard','Questions osées, 18 ans et plus'],chaos:['Chaos','Tout se mélange, les règles changent']};
 const TYPES={q:'Vérité',d:'Action',c:'Action chrono',j:'Je n’ai jamais',v:'Vote',u:'Duel',r:'Règle surprise'};
 const MAX_PASSES=2,estAction=c=>c.t==='d'||c.t==='c';
 const KEY='capoupas1';
@@ -92,24 +95,16 @@ let avant=null,tic=null,fete=false,vue='';
 const melange=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const hasard=a=>a[Math.random()*a.length|0];
 
-// Mascottes
-const oeil=(x,y,r=11,dx=0,dy=0)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff"/><circle cx="${x+dx}" cy="${y+dy}" r="${r*.5}" fill="#17101f"/>`;
-const T='fill="none" stroke="#17101f" stroke-width="5" stroke-linecap="round"';
-const MASC={
-chill:`<path d="M14 92C6 46 26 16 60 16s56 30 46 76c-6 18-18 6-28 14-10 7-22 7-34 0-10-7-25 4-30-14Z" fill="#0f9d5a"/><path d="M24 46c8-16 20-22 34-23" fill="none" stroke="#7dffb9" stroke-width="5" stroke-linecap="round"/>${oeil(42,56,13,2,4)}${oeil(78,56,13,2,4)}<path d="M28 42h28v14H28zM64 42h28v14H64z" fill="#0f9d5a"/><path d="M29 56h26M65 56h26M46 80q16 12 30-2" ${T}/>`,
-fun:`<path d="m60 6 13 20 23-9 1 25 21 10-15 19 10 23-25 4-7 21-21-12-21 12-7-21-25-4 10-23L2 52l21-10 1-25 23 9Z" fill="#ff8a1f"/>${oeil(44,50,13,3,-3)}<path d="m68 42 16 8-16 8" ${T}/><path d="M36 70h48q-4 26-24 26T36 70Z" fill="#17101f"/><path d="M50 84q12-10 22 0v16q-11 12-22 0Z" fill="#ff5a8a"/>`,
-dossiers:`<path d="M18 108V56c0-28 18-44 42-44s42 16 42 44v52l-14-9-14 9-14-9-14 9-14-9Z" fill="#6a35c9"/><path d="M12 42q48 18 96 0l-4 28q-22 12-44-4-22 16-44 4Z" fill="#17101f"/>${oeil(40,58,10,5,0)}${oeil(80,58,10,5,0)}<circle cx="60" cy="86" r="6" fill="#17101f"/><path d="M60 82v24" stroke="#d9c2ff" stroke-width="9" stroke-linecap="round"/>`,
-hard:`<path d="M24 42 14 8l30 18M96 42l10-34-30 18" fill="#7d0f2b"/><path d="M60 14c30 0 46 20 46 48s-18 48-46 48-46-20-46-48 16-48 46-48Z" fill="#b3163b"/><path d="M26 46c6-12 14-18 24-20" fill="none" stroke="#ff8a95" stroke-width="5" stroke-linecap="round"/>${oeil(42,58,12,3,2)}${oeil(78,58,12,-3,2)}<path d="m26 42 28 10M94 42 66 52" ${T}/><path d="M34 78q28 22 54-4" ${T}/><path d="m44 84 6 11 6-8Z" fill="#fff"/>`,
-couple:`<path d="M60 108C18 82 4 62 8 38c5-26 38-30 52-6 14-24 47-20 52 6 4 24-10 44-52 70Z" fill="#d81e7a"/><path d="M20 42c2-10 8-15 17-16" fill="none" stroke="#ffb3dc" stroke-width="5" stroke-linecap="round"/>${oeil(42,52,12,3,0)}${oeil(78,52,12,-3,0)}<path d="M46 74q14 12 28 0" ${T}/>`,
-chaos:`<path d="m20 24 22 8L56 6l14 24 28-12-4 28 22 14-20 14 8 28-28-6-16 18-16-18-28 8 6-30L4 62l20-12Z" fill="#1767d8"/>${oeil(42,54,17,-5,4)}${oeil(80,50,9,2,-2)}<path d="m34 84 10-8 10 10 10-10 10 10 10-8" ${T}/>`};
-const masc=m=>`<svg viewBox="0 0 120 120" aria-hidden="true">${MASC[m]}</svg>`;
+// Intensité du niveau, de 1 à 5 barres
+const FEU={chill:1,fun:2,dossiers:3,couple:4,hard:5,chaos:0},ADULTE=['couple','hard'];
+const feu=m=>`<span class="feu" aria-hidden="true">${[1,2,3,4,5].map(i=>`<i class="${m==='chaos'?(i%2?'p':''):i<=FEU[m]?'p':''}" style="height:${8+i*5}px"></i>`).join('')}</span>`;
 const ico={ret:'<path d="M15 5l-7 7 7 7"/>',x:'<path d="M6 6l12 12M18 6L6 18"/>',undo:'<path d="M8 5L4 9l4 4M4 9h10a5 5 0 010 10h-4"/>',menu:'<path d="M5 7h14M5 12h14M5 17h14"/>'};
 const ic=(n,a,l)=>`<button class="ic" ${a} aria-label="${l}"><svg viewBox="0 0 24 24">${ico[n]}</svg></button>`;
 const tete=(t,vers='accueil')=>`<header>${ic('ret',`data-go="${vers}"`,'Retour')}<h2>${t}</h2></header>`;
 
 // Son et vibration
 let ac;
-const bip=(...f)=>{if(!S.son)return;try{ac??=new AudioContext();ac.resume();f.forEach((h,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.09;o.type='triangle';o.frequency.value=h;g.gain.setValueAtTime(.16,t);g.gain.exponentialRampToValueAtTime(.001,t+.16);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.17)})}catch{}};
+const bip=(...f)=>{if(!S.son)return;try{ac??=new AudioContext();ac.resume();f.forEach((h,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.09;o.type='sine';o.frequency.value=h;g.gain.setValueAtTime(.16,t);g.gain.exponentialRampToValueAtTime(.001,t+.16);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.17)})}catch{}};
 const vibre=n=>{if(S.vib)try{navigator.vibrate?.(n)}catch{}};
 
 // Partie
@@ -141,17 +136,17 @@ function suivante(){
   tourSuivant();save();rendre();scrollTo(0,0);
 }
 function tirer(k){const p=S.partie;p.c=piocher(k);p.c.a=p.qui;p.c.b=autre(p.qui);p.phase='carte';save();rendre();scrollTo(0,0)}
-function roue(){const p=S.partie,n=p.noms.length,pas=360/n,pal=['chill','fun','dossiers','hard','chaos','couple'];
+function roue(){const p=S.partie,n=p.noms.length,pas=360/n,pal=[['#ff2e47','#0c0a0b'],['#f5ede3','#0c0a0b'],['#7d0c22','#f5ede3'],['#3a3235','#f5ede3']];
   const pt=(a,r)=>{const t=(a-90)*Math.PI/180;return(100+r*Math.cos(t)).toFixed(2)+' '+(100+r*Math.sin(t)).toFixed(2)};
-  return`<svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#fff6ea"/><g class="tourne" style="transform-origin:100px 100px">${p.noms.map((x,i)=>{const a=i*pas-pas/2;const col=pal[(n%6===1&&i===n-1&&n>1)?1:i%6];return`<path d="M100 100L${pt(a,95)}A95 95 0 ${pas>180?1:0} 1 ${pt(a+pas,95)}Z" fill="var(--${col})" stroke="#17101f" stroke-width="2"/><text transform="rotate(${i*pas-90} 100 100)" x="180" y="100" text-anchor="end" dominant-baseline="central" font-family="Lilita One,Impact,sans-serif" font-size="${Math.min(n>8?10:14,112/x.length)}" fill="#17101f">${esc(x)}</text>`}).join('')}</g></svg>`}
+  return`<svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#3a3235"/><g class="tourne" style="transform-origin:100px 100px">${p.noms.map((x,i)=>{const a=i*pas-pas/2;const[col,enc]=pal[n%4===1&&i===n-1?2:i%4];return`<path d="M100 100L${pt(a,95)}A95 95 0 ${pas>180?1:0} 1 ${pt(a+pas,95)}Z" fill="${col}" stroke="#0c0a0b" stroke-width="2"/><text transform="rotate(${i*pas-90} 100 100)" x="180" y="100" text-anchor="end" dominant-baseline="central" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="${Math.min(n>8?10:14,112/x.length)}" fill="${enc}">${esc(x)}</text>`}).join('')}</g></svg>`}
 const memo=()=>{avant=JSON.stringify(S.partie)};
 const point=(j,n)=>S.partie.pts[j]+=n;
 
 const SCENES={
 accueil(){
-  const p=S.partie&&!S.partie.fini,k=['couple','hard','dossiers','chaos','fun'],pos=[[-92,26,-24],[92,26,24],[-52,2,-12],[52,2,12],[0,-8,0]];
-  return`<h1>Cap ou Pas</h1><p style="text-align:center">Action ou vérité, entre amis ou en couple.</p>
-  <div class="eventail">${k.map((m,i)=>`<div style="background:var(--${m});--x:${pos[i][0]}%;--y:${pos[i][1]}%;--r:${pos[i][2]}deg">${masc(m)}</div>`).join('')}</div>
+  const p=S.partie&&!S.partie.fini;
+  return`<h1>Cap ou Pas</h1><p class="dim" style="text-align:center">Entre amis ou en couple</p>
+  <div class="affiche" role="img" aria-label="Action ou vérité"><b>Action</b><b>Vérité</b></div>
   <div class="bas">${p?`<button class="go" data-go="jeu">Reprendre la partie</button><button class="sec" data-go="joueurs">Nouvelle partie</button>`:`<button class="go" data-go="joueurs">Jouer</button>`}
   <div class="rang"><button class="sec" data-go="regles">Règles</button><button class="sec" data-go="cartes">Mes cartes</button><button class="sec" data-go="reglages">Options</button></div></div>`},
 joueurs(){const n=S.joueurs.length;
@@ -160,16 +155,16 @@ joueurs(){const n=S.joueurs.length;
   <ul class="noms">${S.joueurs.map((j,i)=>`<li><span>${esc(j)}</span>${ic('x',`data-oter="${i}"`,'Retirer '+esc(j))}</li>`).join('')}</ul>
   <div class="bas"><button class="go" data-go="modes" ${n<2?'disabled':''}>Choisir le niveau</button></div>`},
 modes(){const d=S.mode==='chaos'&&S.mix.length>1?60:40;if(S.nb>d)S.nb=40;
-  return`${tete('Choisis le niveau','joueurs')}<div class="liste">${Object.entries(MODES).map(([m,[t,s]])=>`<button class="mode ${m==='chaos'?'arc':''} ${S.mode===m?'on':''}" style="--c:var(--${m})" data-mode="${m}" aria-pressed="${S.mode===m}">${masc(m)}<span><h3>${t}</h3>${s}</span></button>`).join('')}</div>
-  ${S.mode==='chaos'?`<p>Niveaux à mélanger</p><div class="puces">${['chill','fun','dossiers','couple','hard'].map(m=>`<button style="--m:var(--${m})" class="${S.mix.includes(m)?'on':''}" data-mix="${m}" aria-pressed="${S.mix.includes(m)}">${MODES[m][0]}</button>`).join('')}</div>`:''}
+  return`${tete('Choisis le niveau','joueurs')}<div class="liste">${Object.entries(MODES).map(([m,[t,s]])=>`<button class="mode ${S.mode===m?'on':''}" data-mode="${m}" aria-pressed="${S.mode===m}"><span><h3>${t}</h3><small>${s}</small></span>${feu(m)}</button>`).join('')}</div>
+  ${S.mode==='chaos'?`<p>Niveaux à mélanger</p><div class="puces">${['chill','fun','dossiers','couple','hard'].map(m=>`<button class="${S.mix.includes(m)?'on':''}" data-mix="${m}" aria-pressed="${S.mix.includes(m)}">${MODES[m][0]}</button>`).join('')}</div>`:''}
   <p>Nombre de tours</p><div class="rang">${[20,40,60].map(n=>`<button class="choix ${S.nb===n?'on':''}" data-nb="${n}" aria-pressed="${S.nb===n}" ${n>d?'disabled':''}>${n}</button>`).join('')}</div>${d<60?'<p class="dim">Pour 60 tours, choisis Chaos avec plusieurs niveaux.</p>':''}
-  <div class="bas"><button class="go" data-do="lancer" style="--m:var(--${S.mode})">C’est parti</button></div>`},
+  <div class="bas"><button class="go" data-do="lancer">C’est parti</button></div>`},
 jeu(){const p=S.partie;if(!p||p.fini)return SCENES.accueil();
   const nom=i=>esc(p.noms[i]);
   const haut=`<header>${ic('menu','data-do="menu"','Menu de la partie')}<div style="flex:1"><div class="barre"><i style="width:${(p.i+1)/p.nb*100}%"></i></div><span class="dim">Tour ${p.i+1} sur ${p.nb}</span></div>${ic('undo',`data-do="annuler" ${avant?'':'disabled'}`,'Revenir à la carte précédente')}</header>
   ${p.regles.map(r=>`<div class="regle"><span>${esc(r.x)} <small>(encore ${r.fin-p.i+1})</small></span><button data-do="oubli">Oublié !</button></div>`).join('')}`;
-  if(p.phase==='roue')return`${haut}<div class="roue"><h2 role="status">À qui le tour ?</h2><div class="disque">${roue()}<b>${masc(p.mode)}</b></div></div><div class="bas"><button class="go" data-do="tourner">Tourner la roue</button></div>`;
-  if(p.phase==='choix')return`${haut}<h2 style="text-align:center;overflow-wrap:anywhere">${nom(p.qui)}, tu choisis ?</h2><div class="duo"><button style="background:var(--action)" data-tirer="a"><span class="gros">Action</span><span>Tu fais le défi</span>${masc('fun')}</button><button style="background:var(--verite)" data-tirer="v"><span class="gros">Vérité</span><span>Tu réponds sans mentir</span>${masc('dossiers')}</button></div><button class="sec" data-do="auhasard">Choisir au hasard</button>`;
+  if(p.phase==='roue')return`${haut}<div class="roue"><h2 role="status">À qui le tour ?</h2><div class="disque">${roue()}<b></b></div></div><div class="bas"><button class="go" data-do="tourner">Tourner la roue</button></div>`;
+  if(p.phase==='choix')return`${haut}<h2 style="text-align:center;overflow-wrap:anywhere">${nom(p.qui)}, tu choisis ?</h2><div class="duo"><button data-tirer="a"><span class="gros">Action</span><span>Tu oses</span></button><button data-tirer="v"><span class="gros">Vérité</span><span>Tu avoues</span></button></div><button class="sec" data-do="auhasard">Choisir au hasard</button>`;
   const c=p.c,txt=esc(c.x).replace(/\{b\}/g,()=>nom(c.b));
   const qui=c.t==='u'?`${nom(c.a)} contre ${nom(c.b)}`:c.a!=null?nom(c.a):'Tout le monde';
   const aide={j:'Ceux qui l’ont déjà fait gagnent 1 point pour leur honnêteté.',v:'À 3, chacun montre quelqu’un. La personne la plus choisie gagne 1 point.',u:'Le gagnant prend 1 point.',r:`Valable pendant ${c.n} tours. Celui qui oublie perd 1 point.`}[c.t]||'';
@@ -180,7 +175,7 @@ jeu(){const p=S.partie;if(!p||p.fini)return SCENES.accueil();
   :c.t==='r'?`<button class="go" data-do="regle">Compris</button>`
   :`<button class="go" data-do="fait">${c.t==='c'?'Réussi':'C’est fait'} : +1</button><div class="rang"><button class="sec" data-do="refus">${c.t==='c'?'Raté':'Je refuse'} : −1</button><button class="sec" data-do="passe" ${p.passes[c.a]?'':'disabled'}>Autre carte (${p.passes[c.a]})</button></div>`;
   return`${haut}
-  <section class="carte"><span class="type">${c.perso?'Carte perso : ':''}${TYPES[c.t]}</span><div class="gros qui">${qui}</div><p class="gros txt">${txt}</p>${aide?`<p class="aide" style="max-width:calc(100% - 110px)">${aide}</p>`:''}${c.t==='c'?'<button class="chrono" data-do="chrono">Lancer 30 s</button>':''}${masc(c.m)}</section><div class="bas" style="margin-top:0">${act}</div>`},
+  <section class="carte"><span class="type">${c.perso?'Carte perso : ':''}${TYPES[c.t]}</span><div class="gros qui">${qui}</div><p class="gros txt">${txt}</p>${aide?`<p class="aide" style="max-width:calc(100% - 110px)">${aide}</p>`:''}${c.t==='c'?'<button class="chrono" data-do="chrono">Lancer 30 s</button>':''}<i aria-hidden="true">${{q:'V',d:'A',c:'A',r:'!'}[c.t]||'+'}</i></section><div class="bas" style="margin-top:0">${act}</div>`},
 resultats(){const p=S.partie;if(!p)return SCENES.accueil();
   const o=p.noms.map((_,i)=>i).sort((a,b)=>p.pts[b]-p.pts[a]),t={};
   const prix=(tab,nom)=>{const i=o.filter(i=>!t[i]&&tab[i]>0).sort((a,b)=>tab[b]-tab[a])[0];if(i!=null)t[i]=nom};
@@ -188,9 +183,9 @@ resultats(){const p=S.partie;if(!p)return SCENES.accueil();
   const reste=melangeFixe(['La force tranquille','Le mystère de la soirée','Un potentiel caché','L’ambiance à l’état pur','Le joker du groupe','La bonne surprise','Le calme avant la tempête','Un grand cœur','La discrétion incarnée','Le futur champion','L’esprit de la fête','La revanche arrive'],p.nb+p.noms.length);
   return`${tete('Résultats')}<div class="liste">${o.map(i=>{const r=1+p.pts.filter(x=>x>p.pts[i]).length;return`<div class="score"><span class="gros">${r}</span><div><h3>${esc(p.noms[i])}</h3><span class="dim">${t[i]||reste.pop()}</span></div><span class="gros">${p.pts[i]}</span></div>`}).join('')}</div>
   <div class="bas"><button class="go" data-do="rejouer">Rejouer</button><button class="sec" data-go="modes">Changer de niveau</button></div>`},
-cartes(){return`${tete('Mes cartes')}<form data-form="carte" style="display:grid;gap:12px"><select id="typ" aria-label="Type de carte"><option value="q">Vérité</option><option value="d" ${S.typ==='d'?'selected':''}>Action</option></select><textarea id="txt" rows="3" maxlength="140" placeholder="Ex. : Raconte ton pire voyage." aria-label="Texte de la carte">${esc(S.txt)}</textarea><p class="dim">Écris {b} pour citer un autre joueur au hasard.</p><button class="go">Ajouter la carte</button></form>
+cartes(){return`${tete('Mes cartes')}<form data-form="carte" style="display:grid;gap:12px"><select id="typ" aria-label="Type de carte"><option value="q">Vérité</option><option value="d" ${S.typ==='d'?'selected':''}>Action</option></select><textarea id="txt" rows="3" maxlength="140" placeholder="Ex. : Raconte ta pire soirée." aria-label="Texte de la carte">${esc(S.txt)}</textarea><p class="dim">Écris {b} pour citer un autre joueur au hasard.</p><button class="go">Ajouter la carte</button></form>
   <button class="choix ${S.avecPerso?'on':''}" data-opt="avecPerso" aria-pressed="${S.avecPerso}">Mes cartes dans les parties : ${S.avecPerso?'oui':'non'}</button>
-  ${S.perso.length?`<ul class="noms">${S.perso.map((c,i)=>`<li><span>${esc(c.x)}</span>${ic('x',`data-osupp="${i}"`,'Supprimer la carte')}</li>`).join('')}</ul>`:'<p>Tu n’as pas encore de carte. Ajoute une blague que seul ton groupe peut comprendre.</p>'}`},
+  ${S.perso.length?`<ul class="noms">${S.perso.map((c,i)=>`<li><span>${esc(c.x)}</span>${ic('x',`data-osupp="${i}"`,'Supprimer la carte')}</li>`).join('')}</ul>`:'<p>Tu n’as pas encore de carte. Ajoute des cartes que seul ton groupe peut comprendre.</p>'}`},
 regles(){return`${tete('Règles du jeu')}<ol class="regles"><li>Entrez les prénoms et choisissez un niveau.</li><li>La roue désigne un joueur. Il choisit action ou vérité.</li><li>Il fait le défi ou répond : 1 point gagné.</li><li>S’il refuse, il perd 1 point et reçoit un petit gage.</li><li>Chacun peut changer de carte 2 fois par partie.</li><li>Tous les 5 tours, une carte fait jouer tout le monde.</li><li>À la fin, le plus grand score gagne.</li></ol><p>Chacun a le droit de refuser, toujours. On joue pour rire, pas pour mettre mal à l’aise.</p><div class="bas"><button class="go" data-go="joueurs">Jouer</button></div>`},
 reglages(){return`${tete('Options')}${[['son','Son'],['vib','Vibration']].map(([k,l])=>`<button class="choix ${S[k]?'on':''}" data-opt="${k}" aria-pressed="${S[k]}">${l} : ${S[k]?'oui':'non'}</button>`).join('')}<p class="dim">Les prénoms et tes cartes restent sur ce téléphone.</p>`}
 };
@@ -199,9 +194,10 @@ const melangeFixe=(a,n)=>a.map((_,i)=>a[(i+n)%a.length]);
 const scene=()=>{const h=location.hash.slice(1);return Object.hasOwn(SCENES,h)?h:'accueil'};
 function rendre(){
   clearInterval(tic);tic=null;const s=vue=scene(),p=S.partie;
-  app.style.setProperty('--m',`var(--${s==='jeu'&&p&&!p.fini?(p.phase==='carte'?(estAction(p.c)?'action':p.c.t==='q'?'verite':p.c.m):p.mode):'fun'})`);
+  const t=s==='jeu'&&p&&!p.fini&&p.phase==='carte'?p.c.t:'d',[m,on]=t==='q'?['ink','noir']:estAction({t})?['rouge','noir']:t==='r'?['pan','ink']:['vin','ink'];
+  app.style.setProperty('--m',`var(--${m})`);app.style.setProperty('--on',`var(--${on})`);
   app.innerHTML=SCENES[s]();
-  if(s==='resultats'&&fete){fete=false;app.insertAdjacentHTML('beforeend',Array.from({length:60},(_,i)=>`<i class="conf" style="left:${Math.random()*100}%;background:var(--${hasard(Object.keys(MODES))});animation-delay:${Math.random()*1.5}s"></i>`).join(''))}
+  if(s==='resultats'&&fete){fete=false;app.insertAdjacentHTML('beforeend',Array.from({length:60},(_,i)=>`<i class="conf" style="left:${Math.random()*100}%;background:var(--${hasard(['rouge','ink','vin'])});animation-delay:${Math.random()*1.5}s"></i>`).join(''))}
 }
 const aller=s=>{if(scene()!==s)location.hash=s;rendre();scrollTo(0,0)};
 addEventListener('hashchange',()=>{if(scene()===vue)return;dlg.close();rendre()});
@@ -209,11 +205,11 @@ addEventListener('hashchange',()=>{if(scene()===vue)return;dlg.close();rendre()}
 // Fenêtre : renvoie la valeur du bouton touché
 const demander=html=>new Promise(r=>{dlg.returnValue='';dlg.innerHTML=`<form method="dialog">${html}</form>`;dlg.onclose=()=>r(dlg.returnValue);dlg.showModal()});
 dlg.addEventListener('submit',e=>{e.preventDefault();dlg.close(e.submitter?.value||'')});
-const adulte=async()=>await demander('<h2>Niveau Hard</h2><p>Ce niveau parle de sexe et de séduction. Est-ce que tous les joueurs ont 18 ans ou plus ?</p><button class="go" value="oui">Oui, tous</button><button class="sec" value="">Non</button>')==='oui';
+const adulte=async()=>await demander('<h2>Réservé aux adultes</h2><p>Ce niveau parle de sexe et de séduction. Est-ce que tous les joueurs ont 18 ans ou plus ?</p><button class="go" value="oui">Oui, tous</button><button class="sec" value="">Non</button>')==='oui';
 
 const ACTIONS={
   lancer,
-  async rejouer(){if(S.mode==='hard'||S.mode==='chaos'&&S.mix.includes('hard')){if(!await adulte())return}if(S.joueurs.length<2)return aller('joueurs');lancer()},
+  async rejouer(){if(source().some(m=>ADULTE.includes(m))){if(!await adulte())return}if(S.joueurs.length<2)return aller('joueurs');lancer()},
   fait(p,c){memo();point(c.a,1);p.ok[c.a]++;if(estAction(c))p.actions[c.a]++;bip(660,880);suivante()},
   async refus(p,c){memo();point(c.a,-1);p.refus[c.a]++;save();bip(300,200);vibre(120);clearInterval(tic);
     await demander(`<h2>Petit gage</h2><p class="gros" style="font-size:27px">${esc(hasard(GAGES))}</p><button class="go" value="ok">Gage fait</button>`);suivante()},
@@ -244,8 +240,8 @@ app.addEventListener('click',async e=>{
   else if(d.nb)S.nb=+d.nb;
   else if(d.coche){b.classList.toggle('on');return b.setAttribute('aria-pressed',b.classList.contains('on'))}
   else if(d.vote||d.duel){memo();const i=+(d.vote||d.duel);point(i,1);if(d.vote)p.votes[i]++;else p.ok[i]++;bip(660,880);return suivante()}
-  else if(d.mode){if(d.mode==='hard'&&S.mode!=='hard'&&!await adulte())return;if(d.mode==='chaos'&&S.mode!=='chaos')S.mix=S.mix.filter(m=>m!=='hard');S.mode=d.mode;bip(520)}
-  else if(d.mix){const on=S.mix.includes(d.mix);if(on&&S.mix.length<2)return;if(!on&&d.mix==='hard'&&!await adulte())return;S.mix=on?S.mix.filter(m=>m!==d.mix):[...S.mix,d.mix]}
+  else if(d.mode){if(ADULTE.includes(d.mode)&&S.mode!==d.mode&&!await adulte())return;if(d.mode==='chaos'&&S.mode!=='chaos')S.mix=S.mix.filter(m=>!ADULTE.includes(m));S.mode=d.mode;bip(520)}
+  else if(d.mix){const on=S.mix.includes(d.mix);if(on&&S.mix.length<2)return;if(!on&&ADULTE.includes(d.mix)&&!await adulte())return;S.mix=on?S.mix.filter(m=>m!==d.mix):[...S.mix,d.mix]}
   else return;
   save();rendre();
 });
