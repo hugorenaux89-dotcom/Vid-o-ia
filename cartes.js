@@ -103,7 +103,7 @@ q|Quelle habitude étrange as-tu quand tu es seul chez toi ?
 k|Danse un slow avec {b}, même sans musique.
 k|Laisse {b} te recoiffer comme il veut.
 k|Fais un câlin gênant et trop long à {b}.
-k|Échange un vêtement ou un accessoire avec {b}.
+k|Échange un accessoire avec {b}.
 k|Tiens la main de {b} jusqu'à ton prochain tour.
 k|Fais un portrait de {b} en touchant son visage, les yeux fermés.
 k|Porte {b} sur ton dos pendant 5 secondes, si tu peux.
@@ -250,7 +250,7 @@ d|Montre tes 3 derniers emojis et explique-les.
 d|Imite ta façon de draguer.
 d|Lis la dernière note écrite dans ton téléphone.
 d|Laisse {b} te poser une question. Réponds sans mentir.
-d|Raconte ton crush d'école le plus gênant.
+d|Raconte ton crush le plus gênant.
 c|Dis 5 choses que tu caches à ta famille.
 c|Raconte ta pire honte avant la fin du chrono.
 c|Dis 3 qualités et 1 défaut de {b}.
@@ -268,175 +268,175 @@ v|Qui met le plus de temps à répondre aux messages ?
 v|Qui ment le mieux ?
 u|Chacun raconte sa pire honte. Le groupe choisit la plus gênante.
 u|Dites chacun une anecdote, vraie ou fausse. Le meilleur menteur gagne.`),
-hard: lignes(`q3|C'est quoi ton body count ?
-q3|Ton body count est-il plus haut ou plus bas que celui de {b}, à ton avis ?
-q3|Sur ton body count, combien en regrettes-tu ?
-q1|À quand remonte la dernière fois ?
-q|Quelle est ta position préférée ?
-q|Plutôt dominer ou te laisser faire ?
-q3|As-tu déjà fait un plan à trois ? Si non, tu dirais oui ?
-q|Préliminaires : trop longs, trop courts ou jamais assez ?
-q|Quelle est la chose la plus osée que tu as faite dans une voiture ?
-q3|Quel joueur imagines-tu le plus doué au lit ?
-q|As-tu déjà couché avec quelqu'un dont tu avais honte ?
-q|As-tu déjà couché dès le premier soir ?
-q|Qu'est-ce qui te coupe toute envie ?
-q|Qu'est-ce qui t'excite et que tu n'avoues jamais ?
-q3|As-tu déjà eu un rêve osé sur quelqu'un ici ?
-q|Quel est le pire moment où quelqu'un t'a interrompu ?
-q1|Plutôt sexe du matin ou du soir ?
-q|Plutôt tendre ou sauvage ?
-q|As-tu déjà utilisé un jouet intime ?
-q|Quelle est la tenue la plus sexy que tu possèdes ?
-q|As-tu déjà eu un ami avec avantages ?
+hard: lignes(`q3|Combien de vraies histoires d'amour as-tu eues ? Le chiffre exact.
+q3|Qui a brisé le plus de cœurs : toi ou {b} ?
+q3|Parmi tes ex, combien en regrettes-tu ?
+q1|À quand remonte ton dernier baiser ?
+q|Quel est le baiser que tu n'oublieras jamais ?
+q|Plutôt faire le premier pas ou attendre qu'on vienne vers toi ?
+q3|As-tu déjà eu deux crushs dans le même groupe d'amis ? Qui a gagné ?
+q|Baiser au premier rendez-vous : toujours, jamais, ou ça dépend de qui ?
+q|Quelle est la chose la plus osée que tu as faite pour impressionner quelqu'un ?
+q3|Quel joueur embrasserait le mieux, à ton avis ?
+q|As-tu déjà caché une relation par honte ? Avec qui ?
+q|As-tu déjà embrassé quelqu'un moins d'une heure après l'avoir rencontré ?
+q|Qu'est-ce qui te fait fuir au premier rendez-vous ?
+q|Qu'est-ce qui te fait rougir et que tu n'avoues jamais ?
+q3|As-tu déjà rêvé de quelqu'un ici ? Raconte.
+q|Quelqu'un vous a déjà interrompus en plein baiser ? Raconte.
+q1|Plutôt rendez-vous chic ou soirée sur le canapé ?
+q|En amour, plutôt tendre ou plutôt tornade ?
+q|As-tu déjà eu un rendez-vous secret ? Avec qui ?
+q|Quelle tenue mets-tu quand tu veux vraiment plaire ?
+q|As-tu déjà eu une amitié devenue beaucoup trop ambiguë ?
 q3|As-tu déjà trompé quelqu'un ?
-q|Quelle note te donnes-tu au lit, sur 10 ?
-q3|Quelle note donnerait ton ex à tes performances ?
-q|Quel est ton record en une nuit ?
-q|As-tu déjà filmé ou envoyé quelque chose que tu regrettes ?
+q|Quelle note te donnes-tu quand tu embrasses, sur 10 ?
+q3|Quelle note ton ex donnerait-il ou donnerait-elle à votre histoire ?
+q|Quel est ton record de messages envoyés sans réponse ?
+q|As-tu déjà envoyé une déclaration que tu regrettes ?
 q3|Si tu devais embrasser, épouser et éviter trois joueurs, qui et pourquoi ?
-q|Quelle est ta plus grande différence d'âge avec un partenaire, entre adultes ?
-q1|La taille, ça compte ? Réponds franchement.
+q|Quel est le plus gros mensonge que tu as dit à un ou une ex ?
+q1|Le physique, ça compte ? Réponds franchement.
 q|As-tu déjà dit le mauvais prénom ?
-q|Quel est le message le plus chaud que tu as reçu ?
-q3|As-tu déjà fantasmé sur le ou la partenaire d'un ami ?
-q|Combien de temps, en moyenne ? Sans mentir.
-q|Quel endroit interdit te tente encore ?
-q|As-tu déjà menti sur ton body count ?
-k3|Lèche le pied de {b}.
-k|Retire une chaussette de {b} avec les dents.
-k|Mange un morceau de chocolat dans la main de {b}, sans les mains.
+q|Quel est le message le plus romantique que tu as reçu ?
+q3|As-tu déjà eu un crush sur le ou la partenaire d'un ami ?
+q|Combien de temps dure ton histoire la plus courte ?
+q|Dans quel endroit insolite as-tu déjà embrassé quelqu'un ?
+q|As-tu déjà menti sur ton nombre d'ex ?
+k3|Sens le pied de {b} et donne une note sur 10, avec un commentaire.
+k|Porte une chaussette de {b} sur la main pendant 3 tours. Donne-lui un prénom.
+k|Donne à manger à {b} les yeux fermés. Vise bien.
 k|Danse collé à {b} pendant 20 secondes.
-k1|Chuchote quelque chose d'osé à l'oreille de {b}.
+k1|Chuchote quelque chose de troublant à l'oreille de {b}.
 k3|Embrasse {b} pendant 5 secondes.
-k|Mordille l'oreille de {b}.
-k|Laisse {b} te faire un suçon, ou un bisou dans le cou.
+k|Souffle doucement dans le cou de {b} pendant 5 secondes.
+k|Laisse {b} te faire une trace de rouge à lèvres, ou un bisou sur la joue.
 k1|Caresse les cheveux de {b} jusqu'au prochain tour.
 k1|Regarde {b} dans les yeux, à 5 centimètres, pendant 15 secondes.
-k3|Fais un lap dance de 20 secondes à {b}.
+k3|Fais ta danse la plus séductrice devant {b} pendant 20 secondes, sans rire.
 k|Embrasse la main de {b}, puis remonte jusqu'au coude.
-k3|Fais un bisou sur le ventre de {b}.
+k3|Fais un bisou à {b} tout près des lèvres.
 k|Devine quelle partie du visage de {b} tu touches, les yeux fermés.
-k|Laisse {b} t'enlever un accessoire ou un vêtement du haut.
-k3|Lèche un peu de sucre ou de chantilly sur le bras de {b}.
-k|Fais un bisou sur la cuisse de {b}, par-dessus les vêtements.
+k|Laisse {b} te prendre un accessoire. Tu le récupères dans 3 tours.
+k3|Nourris {b} comme dans un film romantique, sans casser le regard.
+k|Fais un bisou sur le front de {b}, comme dans un adieu de cinéma.
 k1|Masse un pied de {b} pendant 20 secondes.
-k|Échange ton haut avec {b}.
-k|Laisse {b} te donner une petite fessée.
-k3|Partage un glaçon avec {b}, de bouche à bouche.
+k|Échange tes chaussures avec {b}, si elles vous vont.
+k|Laisse {b} te donner un ordre ridicule. Tu obéis pendant 1 tour.
+k3|Tiens un glaçon avec {b}, main dans la main. Le premier qui lâche a perdu la face.
 k1|Fais un câlin de 15 secondes à {b}, sans parler.
-k|Passe un doigt sur les lèvres de {b}, lentement.
+k|Passe la main dans les cheveux de {b}, lentement, sans rire.
 k|Mime un slow très serré avec {b} jusqu'au prochain tour.
-k3|Écris un mot avec ta langue sur la main de {b}. {b} doit deviner.
-d|Imite ton visage au meilleur moment.
-d|Simule un orgasme pendant 5 secondes.
-d|Mime ta position préférée, en solo.
-d3|Classe tous les joueurs du plus au moins sexy.
+k3|Écris un mot avec ton doigt dans le dos de {b}. {b} doit deviner.
+d|Imite ton visage quand ton crush t'écrit.
+d|Joue un coup de foudre, à voix haute, pendant 10 secondes.
+d|Mime ta technique pour dormir à deux sans donner de coups.
+d3|Classe tous les joueurs du plus au moins charmeur.
 d|Montre comment tu embrasses, sur ta propre main.
-d|Décris ta nuit idéale en trois étapes.
+d|Décris ton rendez-vous idéal en trois étapes.
 d1|Fais un clin d'œil à la personne qui te plaît le plus ici.
-d|Enlève tes chaussettes de la façon la plus sexy possible.
-j3|Je n'ai jamais fait de plan à trois.
-j|Je n'ai jamais couché dès le premier soir.
+d|Enlève ta veste ou ta montre comme dans une pub de parfum.
+j3|Je n'ai jamais aimé deux personnes en même temps.
+j|Je n'ai jamais embrassé quelqu'un dès le premier soir.
 j3|Je n'ai jamais trompé quelqu'un.
-j|Je n'ai jamais utilisé de jouet intime.
-j|Je n'ai jamais couché avec un ex après la rupture.
-v|Qui a le plus gros body count ?
-v|Qui a le body count le plus surprenant ?
-v3|Qui est le plus doué au lit, selon vous ?
-v|Qui est le plus susceptible de dire oui à un plan à trois ?
+j|Je n'ai jamais eu de rendez-vous secret.
+j|Je n'ai jamais embrassé un ex après la rupture.
+v|Qui a brisé le plus de cœurs ?
+v|Qui a la liste d'ex la plus surprenante ?
+v3|Qui serait le meilleur partenaire pour une nuit blanche ?
+v|Qui est le plus susceptible de partir en week-end avec un inconnu ?
 v|Qui embrasse le mieux, à votre avis ?
 q1|Quel est ton plus gros râteau ?
 q|Quelle est la chose la plus folle que tu as faite pour séduire ?
 q|Quel joueur a le plus de charme, selon toi ?
 q|As-tu déjà été tenté par l'infidélité ?
-d|Chuchote le début d'une histoire torride. Coupe au meilleur moment.
+d|Chuchote le début d'une histoire d'amour interdite. Coupe au meilleur moment.
 k|Assieds-toi sur les genoux de {b} pendant 2 tours.
-d|Fais une danse sensuelle pendant 15 secondes.
+d|Danse comme si ton crush te regardait, pendant 15 secondes.
 d|Chuchote à {b} ce que tu trouves le plus attirant chez cette personne.
-d|Décris ton dernier rêve osé, sans donner de nom.
+d|Raconte ton rêve le plus gênant, sans donner de nom.
 k|Fais un bisou dans le cou de {b}.
 d|Fais une déclaration enflammée à {b}.
 d|Donne trois adjectifs pour décrire ta façon d'embrasser.
 d|Rejoue ton pire plan drague avec {b} dans le rôle de l'autre.
-q3|Quel est l'endroit le plus fou où tu as fait l'amour ?
+q3|Quel est l'endroit le plus fou de tous tes rendez-vous ?
 q|Qui ici embrasserais-tu ?
-q3|Quel est ton plus grand fantasme, en une phrase ?
+q3|Quel est ton plus grand rêve romantique, en une phrase ?
 q1|Qu'est-ce qui te fait craquer tout de suite chez quelqu'un ?
-q|Quel est ton pire souvenir au lit ?
-q|Quelle est ta plus longue période sans faire l'amour ?
+q|Quel est ton pire souvenir de baiser ?
+q|Quelle est ta plus longue période de célibat ?
 q|As-tu déjà eu un faible pour quelqu'un présent ce soir ?
-q|Quelle est la chose la plus osée que tu as envoyée par message ?
-q|Quel est ton meilleur coup d'un soir, ou pourquoi jamais ?
+q|Quelle est la phrase de drague la plus osée que tu as envoyée par message ?
+q|Quelle est la plus belle rencontre que tu as faite en soirée ?
 q|As-tu déjà pensé à quelqu'un d'autre au mauvais moment ?
-q|Quelle zone de ton corps te fait frissonner ?
-q|Lumière allumée ou éteinte ? Justifie.
+q|Quelle petite attention te donne des frissons ?
+q|Plutôt dire « je t'aime » en premier ou attendre ? Justifie.
 q|Quelle est ta technique de drague la plus efficace ?
-q|Quelqu'un t'a déjà surpris en pleine action ? Raconte.
-q3|Avec quel joueur passerais-tu une nuit, si personne ne le savait ?
+q|Tes parents t'ont déjà surpris avec quelqu'un ? Raconte, version tout public.
+q3|Avec quel joueur partirais-tu une semaine, si personne ne le savait ?
 q|As-tu déjà embrassé deux personnes le même jour ?
 d|Lis à voix haute ton dernier message envoyé.
 k1|Masse les épaules de {b} pendant 20 secondes.
 d|Drague {b} pendant 20 secondes, sans sourire.
 d|Décris ton type idéal. Le groupe devine une célébrité.
 d|Fais ton regard le plus séducteur à tout le groupe.
-d|Invente la bio la plus osée pour le profil de rencontre de {b}.
-d3|Enlève un vêtement de ton choix, ou avoue un fantasme.
-d3|Désigne les deux joueurs qui iraient le mieux ensemble au lit.
+d|Invente la bio la plus drôle pour le profil de rencontre de {b}.
+d3|Avoue un crush secret, ou laisse {b} te recoiffer.
+d3|Désigne les deux joueurs qui iraient le mieux ensemble en couple.
 c|Trouve 5 phrases de drague ridicules.
-c|Cite 6 endroits où faire l'amour serait une mauvaise idée.
+c|Cite 6 endroits où faire une demande en mariage serait une mauvaise idée.
 c|Fais deviner 3 scènes de films romantiques en mimant.
-j|Je n'ai jamais simulé.
-j|Je n'ai jamais eu de coup d'un soir.
+j|Je n'ai jamais fait semblant d'aimer un baiser.
+j|Je n'ai jamais oublié de rappeler quelqu'un exprès.
 j|Je n'ai jamais embrassé un ami ou une amie.
-j|Je n'ai jamais envoyé une photo osée.
-j|Je n'ai jamais oublié le prénom de la personne au réveil.
-j|Je n'ai jamais fait l'amour en dehors d'une chambre.
-j|Je n'ai jamais couché avec un ou une collègue.
+j|Je n'ai jamais envoyé un cœur à la mauvaise personne.
+j|Je n'ai jamais oublié le prénom de la personne pendant un rendez-vous.
+j|Je n'ai jamais embrassé quelqu'un dans un ascenseur.
+j|Je n'ai jamais eu de crush sur un ou une collègue.
 v|Qui a la vie amoureuse la plus mouvementée ?
-v|Qui cache le mieux son côté coquin ?
+v|Qui cache le mieux son côté romantique ?
 v|Qui est le plus susceptible d'écrire à son ex à 3 h du matin ?
 v|Qui drague sans s'en rendre compte ?
 u|Chacun sort sa meilleure phrase de drague. Le groupe choisit.
 u|Regardez-vous dans les yeux sans sourire. Le premier qui craque a perdu.`),
-couple: lignes(`q3|Quelle est la chose que tu aimerais que {b} te fasse plus souvent ?
+couple: lignes(`q3|Quelle attention aimerais-tu recevoir de {b} plus souvent ?
 q|Quel est ton endroit préféré à embrasser sur {b} ?
-q3|Quelle position préfères-tu avec {b} ?
-q|Dans quel endroit aimerais-tu faire l'amour avec {b} ?
-q|À quel moment de la journée as-tu le plus envie de {b} ?
-q3|Quel fantasme n'as-tu jamais avoué à {b} ?
-q|Connais-tu le body count de {b} ? Et {b}, le tien ?
+q3|Quel est le baiser de {b} que tu n'oublieras jamais ?
+q|Dans quel endroit aimerais-tu embrasser {b} ?
+q|À quel moment de la journée {b} te manque le plus ?
+q3|Quel rêve à deux n'as-tu jamais avoué à {b} ?
+q|Connais-tu le nombre d'ex de {b} ? Et {b}, le tien ?
 q|Quelle tenue de {b} te rend fou ou folle ?
-q3|Qu'aimerais-tu essayer avec {b}, mais sans oser le dire ?
-q|Quel geste de {b} te donne envie tout de suite ?
+q3|Qu'aimerais-tu vivre avec {b}, sans oser le dire ?
+q|Quel geste de {b} te fait craquer tout de suite ?
 q|As-tu déjà pensé à {b} à un moment vraiment gênant ?
 q1|Quel a été votre meilleur baiser ?
-q|Plutôt {b} qui prend les commandes, ou toi ?
-q|Quel message osé aimerais-tu recevoir de {b} ?
+q|Plutôt {b} qui organise les rendez-vous, ou toi ?
+q|Quel message aimerais-tu recevoir de {b} demain matin ?
 q1|Qu'est-ce qui t'a attiré chez {b} en premier, honnêtement ?
-q3|Quelle a été votre fois la plus folle ?
-k|Embrasse {b} à trois endroits différents.
+q3|Quelle a été votre aventure la plus folle ?
+k|Embrasse {b} sur le front, la joue et la main.
 k1|Danse un slow avec {b} pendant 30 secondes.
-k|Mordille l'oreille de {b}.
-k3|Enlève un vêtement à {b}, lentement.
-k3|Lèche le pied de {b}.
+k|Chuchote ton plus beau souvenir à l'oreille de {b}.
+k3|Remets {b} en beauté : cheveux, col, sourire. Prends ton temps.
+k3|Masse un pied de {b} pendant 20 secondes, sans grimace.
 k|Embrasse le cou de {b} pendant 10 secondes.
 k1|Caresse le visage de {b} les yeux fermés.
-k3|Fais un lap dance à {b}.
+k3|Invite {b} à danser comme au premier soir, collés serrés.
 k|Embrasse {b} sans utiliser tes mains.
-k3|Trace un chemin de baisers du cou à l'épaule de {b}.
+k3|Fais un bisou dans le cou de {b}, sans le ou la chatouiller.
 k|Masse le dos de {b} pendant 30 secondes.
 k|Frôle les lèvres de {b} sans l'embrasser, pendant 10 secondes.
-k3|Bande les yeux de {b} et embrasse l'endroit de ton choix.
-k|Fais goûter quelque chose à {b}, de bouche à bouche.
+k3|Yeux fermés, {b} te fait un bisou surprise sur la joue ou la main.
+k|Partage un dessert ou un verre d'eau avec {b}, comme dans un film.
 k1|Prends {b} dans tes bras jusqu'au prochain tour.
-d|Décris à {b} votre prochaine nuit, sans rougir.
-d|Envoie un message osé à {b}, maintenant.
-j|Je n'ai jamais simulé avec toi.
+d|Décris à {b} votre prochain rendez-vous, sans rougir.
+d|Envoie un message d'amour à {b}, maintenant.
+j|Je n'ai jamais fait semblant d'aimer un de tes cadeaux.
 j|Je n'ai jamais rêvé d'une autre personne en dormant à côté de toi.
 j|Je n'ai jamais voulu rentrer plus tôt d'une soirée pour être seul avec toi.
 u|Embrassez-vous. Le premier qui sourit a perdu.
-u|Devinez le fantasme de l'autre. Le plus proche gagne.
+u|Devinez la destination de rêve de l'autre. Le plus proche gagne.
 q|Quelle a été ta toute première pensée en voyant {b} ?
 q|Quel est ton moment préféré avec {b} ?
 q|Quelle petite manie de {b} trouves-tu adorable ?
@@ -448,14 +448,14 @@ q|À quel moment as-tu su que {b} comptait pour toi ?
 q|Quelle tenue de {b} préfères-tu ?
 q|Quelle qualité de {b} aimerais-tu avoir ?
 q|Comment imagines-tu votre vie dans dix ans ?
-q|Quelle est votre nuit la plus mémorable ?
+q|Quelle est votre soirée la plus mémorable ?
 q|Qu'est-ce qui te rend un peu jaloux ou jalouse ?
-q|Qu'est-ce que {b} fait qui t'excite sans le savoir ?
-q|Quel geste simple te fait fondre ?
+q|Qu'est-ce que {b} fait qui te fait fondre sans le savoir ?
+q|Quel petit geste de {b} change ta journée ?
 q|Qu'est-ce que {b} fait mieux que tout le monde ?
 q|Quel rêve aimerais-tu réaliser à deux ?
 q|Quand as-tu caché une petite bêtise à {b} ?
-q|Quel fantasme aimerais-tu réaliser avec {b} ?
+q|Quelle folie aimerais-tu faire avec {b} ?
 q|Quel défaut de {b} finit par te faire rire ?
 d|Regarde {b} dans les yeux et dis trois choses que tu aimes.
 k|Embrasse {b} comme au premier soir.
@@ -463,7 +463,7 @@ d|Rejoue votre première rencontre.
 d|Écris un poème de deux lignes pour {b} et lis-le.
 k1|Masse la nuque de {b} pendant 30 secondes.
 d|Chante une chanson d'amour à {b}, même faux.
-d|Chuchote à {b} ce que tu aimerais faire ce soir.
+d|Chuchote à {b} un projet pour votre prochain week-end.
 d|Dis à {b} ce que tu trouves irrésistible chez lui ou elle.
 d|Promets une petite surprise à {b} pour cette semaine.
 d|Fais ton plus beau regard amoureux pendant 10 secondes.

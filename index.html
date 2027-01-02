@@ -93,6 +93,7 @@ input,textarea,select{background:#ffffff0d;border:1px solid #ffffff33;border-rad
 .chrono{align-self:start;background:var(--ink);color:var(--noir);font-weight:750;font-size:23px;font-variant-numeric:tabular-nums;padding:13px 24px;border-radius:99px}.verite .chrono{background:var(--noir);color:var(--ink)}
 .puces{display:flex;flex-wrap:wrap;gap:8px}.puces button{background:#ffffff0f;border:1px solid #ffffff2b;border-radius:99px;padding:8px 19px;font-weight:650;overflow-wrap:anywhere}
 .puces .on{background:var(--ink);color:var(--noir)}
+.conf-txt{display:grid;gap:10px}.conf-txt h3{margin-top:10px}
 /* fenêtres */
 dialog{border:1px solid color-mix(in srgb,var(--h) 55%,#0000);border-radius:22px;background:radial-gradient(100% 60% at 50% 0,var(--z),#0000),#170b0f;color:var(--ink);padding:28px 24px 24px;width:min(430px,calc(100% - 32px));box-shadow:0 40px 90px #000}
 dialog[open]{animation:monte .28s ease-out}@keyframes monte{from{transform:translateY(24px);opacity:0}}
@@ -121,7 +122,7 @@ dialog::backdrop{background:#080305d9}dialog form{display:grid;gap:15px}dialog{-
 <script>{
 const $=s=>document.querySelector(s),app=$('#app'),dlg=$('#dlg');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const MODES={chill:['Chill','Pour lancer la soirée'],fun:['Fun','Pour se lâcher un peu'],dossiers:['Dossiers','Secrets et moments gênants'],couple:['Couple','Sensuel et complice, 18 ans et plus'],hard:['Hard','Questions osées, 18 ans et plus'],chaos:['Chaos','Tout se mélange, les règles changent']};
+const MODES={chill:['Chill','Pour lancer la soirée'],fun:['Fun','Pour se lâcher un peu'],dossiers:['Dossiers','Secrets et moments gênants'],couple:['Couple','Romantique et complice, 18 ans et plus'],hard:['Hard','Vérités qui piquent, 18 ans et plus'],chaos:['Chaos','Tout se mélange, les règles changent']};
 const TYPES={q:'Vérité',d:'Action',c:'Action chrono',k:'Action à deux',j:'Je n’ai jamais',v:'Vote',u:'Duel',r:'Règle surprise'};
 // Durée du chrono : celle écrite sur la carte (« 20 secondes »), sinon 30 s pour les actions chrono
 const duree=c=>c.t==='q'?0:+(c.x.match(/(\d+)\s+secondes?/)?.[1]||(c.t==='c'?30:0));
@@ -133,6 +134,9 @@ const payer=async()=>TEST&&await demander(`<h2>Version test</h2><p>Aucun argent 
 // Chaque question, action ou carte de groupe affichée compte. Les règles surprises ne comptent pas.
 const limite=m=>!S.premium&&PAYANTS.includes(m),reste=()=>Math.max(0,GRATUITES-S.vues),bloque=m=>limite(m)&&!reste();
 // Emplacement de la publicité. À remplacer par une vraie annonce plein écran dans l'app Android.
+// Google interdit les pubs surprises : on montre d'abord les scores, et on prévient qu'une pub suit
+const scores=p=>`<div>${p.noms.map((n,i)=>`<p class="sc"><span>${esc(n)}</span><b>${p.pts[i]}</b></p>`).join('')}</div>`;
+async function pause(p){const v=await demander(`<h2>Petite pause</h2>${scores(p)}<p class="dim">Une pub, puis la partie continue.</p><button class="go" value="ok">Continuer</button><button class="sec" value="premium">Jouer sans pub</button>`);v==='premium'?aller('premium'):montrerPub()}
 function montrerPub(){let n=PUB_SECONDES,h;const fini=demander(`<p class="dim">Publicité</p><div class="pub"><p class="gros">Ta pub ici</p><p>Espace réservé, version test</p></div><button class="go" value="ok" disabled>Fermer dans ${n} s</button><button type="button" class="sec" data-sanspub>Jouer sans pub</button>`);
   const b=dlg.querySelector('.go');h=setInterval(()=>{if(--n>0)b.textContent=`Fermer dans ${n} s`;else{clearInterval(h);b.disabled=false;b.textContent='Continuer la partie'}},1000);
   dlg.querySelector('[data-sanspub]').onclick=()=>{dlg.close();aller('premium')};
@@ -204,7 +208,7 @@ function suivante(){
   // Plus de questions gratuites : la partie est gardée et reprend après l'achat
   if(bloque(p.mode)){p.phase='mur';save();return aller('premium')}
   const pub=!S.premium&&!limite(p.mode)&&S.pub>=PUB_TOUS;if(pub)S.pub=0;
-  tourSuivant();save();rendre();scrollTo(0,0);if(pub)montrerPub();
+  tourSuivant();save();rendre();scrollTo(0,0);if(pub)pause(p);
 }
 function tirer(k){const p=S.partie;p.c=piocher(k);p.c.a=p.qui;p.c.b=autre(p.qui);p.phase='carte';save();rendre();scrollTo(0,0)}
 function roue(){const p=S.partie,n=p.noms.length,pas=360/n,pal=[['var(--a)','#f8efe4'],['#f1e4d6','#160a0e'],['var(--z)','#f8efe4'],['#2c1a20','#f8efe4']];
@@ -271,7 +275,8 @@ premium(){const tot=Object.values(CARTES).flat().length,mur=!S.premium&&!reste()
   <table class="compare"><thead><tr><td></td><th scope="col">Gratuit</th><th scope="col">Premium</th></tr></thead><tbody>${l('Chill, Fun, Dossiers',`Illimité, une pub toutes les ${PUB_TOUS} questions`,'Illimité, sans pub')}${l('Couple, Hard, Chaos',GRATUITES+' questions en tout, sans pub','Illimité, sans pub')}</tbody></table>
   <div class="bas">${S.premium?(enCours?'<button class="go" data-go="jeu">Reprendre la partie</button>':'<button class="go" data-go="joueurs">Jouer</button>'):`<p style="text-align:center">Un seul achat, pas d’abonnement.</p><button class="go" data-do="acheter">Débloquer pour ${PRIX}</button>${mur?'<button class="sec" data-go="modes">Jouer à un niveau gratuit</button>':'<button class="sec" data-go="joueurs">Continuer gratuitement</button>'}`}</div>`},
 regles(){return`${tete('Règles du jeu')}<ol class="regles"><li>Entrez les prénoms et choisissez un niveau.</li><li>La roue désigne un joueur. Il choisit action ou vérité.</li><li>Il fait le défi ou répond : 1 point gagné.</li><li>S’il refuse, il perd 1 point et reçoit un petit gage.</li><li>Pour une action à deux, l’autre joueur peut refuser : personne ne perd de point et une autre carte sort.</li><li>Les cartes deviennent plus osées au fil de la partie.</li><li>Chacun peut changer de carte 2 fois par partie.</li><li>Tous les 5 tours, une carte fait jouer tout le monde.</li><li>À la fin, le plus grand score gagne.</li></ol><p>Chacun a le droit de refuser, toujours. On joue pour rire, pas pour mettre mal à l’aise.</p><div class="bas"><button class="go" data-go="joueurs">Jouer</button></div>`},
-reglages(){return`${tete('Options')}${[['son','Son'],['vib','Vibration']].map(([k,l])=>`<button class="choix ${S[k]?'on':''}" data-opt="${k}" aria-pressed="${S[k]}">${l} : ${S[k]?'oui':'non'}</button>`).join('')}${TEST?`<button class="choix ${S.premium?'on':''}" data-opt="premium" aria-pressed="${S.premium}">Premium (test) : ${S.premium?'oui':'non'}</button><button class="sec" data-do="zero">Remettre les 50 questions (test)</button>`:S.premium?'<p>Premium activé. Merci !</p>':'<button class="sec" data-go="premium">Voir le premium</button>'}<p class="dim">Les prénoms et tes cartes restent sur ce téléphone.</p>`}
+confidentialite(){return`${tete('Confidentialité')}<div class="conf-txt">${TEST?'<p><b>Version de test : les pubs et l’achat sont encore fictifs. Ce texte décrit la future app.</b></p>':''}<p>Dernière mise à jour : 2 janvier 2027.</p><h3>Ce qui reste sur ton téléphone</h3><p>Les prénoms, tes cartes, les scores et tes réglages. Nous ne les recevons jamais. Il n’y a pas de compte à créer.</p><h3>Publicité</h3><p>La version gratuite affiche des pubs avec Google AdMob. Google peut utiliser l’identifiant publicitaire du téléphone, son adresse IP et des données d’utilisation. En Europe, l’app te demande ton accord avant.</p><h3>Achat</h3><p>Le premium est payé avec Google Play. Nous ne voyons jamais ta carte bancaire.</p><h3>Effacer tes données</h3><p>Désinstalle l’app, ou efface ses données dans les réglages du téléphone.</p><h3>Âge</h3><p>Le jeu est réservé aux personnes de 18 ans et plus.</p></div>`},
+reglages(){return`${tete('Options')}${[['son','Son'],['vib','Vibration']].map(([k,l])=>`<button class="choix ${S[k]?'on':''}" data-opt="${k}" aria-pressed="${S[k]}">${l} : ${S[k]?'oui':'non'}</button>`).join('')}${TEST?`<button class="choix ${S.premium?'on':''}" data-opt="premium" aria-pressed="${S.premium}">Premium (test) : ${S.premium?'oui':'non'}</button><button class="sec" data-do="zero">Remettre les 50 questions (test)</button>`:S.premium?'<p>Premium activé. Merci !</p>':'<button class="sec" data-go="premium">Voir le premium</button>'}<button class="sec" data-go="confidentialite">Confidentialité</button><p class="dim">Les prénoms et tes cartes restent sur ce téléphone.</p>`}
 };
 const melangeFixe=(a,n)=>a.map((_,i)=>a[(i+n)%a.length]);
 
@@ -290,7 +295,7 @@ addEventListener('hashchange',()=>{if(scene()===vue)return;dlg.close();rendre()}
 // Fenêtre : renvoie la valeur du bouton touché
 const demander=html=>new Promise(r=>{dlg.returnValue='';dlg.innerHTML=`<form method="dialog">${html}</form>`;dlg.onclose=()=>r(dlg.returnValue);dlg.showModal()});
 dlg.addEventListener('submit',e=>{e.preventDefault();dlg.close(e.submitter?.value||'')});
-const adulte=async()=>await demander('<h2>Réservé aux adultes</h2><p>Ce niveau parle de sexe et de séduction. Est-ce que tous les joueurs ont 18 ans ou plus ?</p><button class="go" value="oui">Oui, tous</button><button class="sec" value="">Non</button>')==='oui';
+const adulte=async()=>await demander('<h2>Réservé aux adultes</h2><p>Ce niveau parle de séduction et de vie amoureuse. Est-ce que tous les joueurs ont 18 ans ou plus ?</p><button class="go" value="oui">Oui, tous</button><button class="sec" value="">Non</button>')==='oui';
 
 const ACTIONS={
   async acheter(){if(!await payer())return;S.premium=true;save();bip(523,659,784,1047);if(S.partie?.phase==='mur')aller('jeu');else rendre()},
@@ -315,7 +320,7 @@ const ACTIONS={
     const fin=Date.now()+n*1000;let vu=n;bip(880);
     const f=()=>{const s=Math.max(0,Math.ceil((fin-Date.now())/1000));b.textContent=s?s+' s':'Temps écoulé !';if(s<vu&&s&&s<4)bip(700);vu=s;if(!s){clearInterval(tic);tic=null;bip(300,300,200);vibre([200,80,200])}};f();tic=setInterval(f,200)},
   annuler(){if(avant){S.partie=JSON.parse(avant);avant=null;save();rendre()}},
-  async menu(p){const r=await demander(`<h2>Scores</h2><div>${p.noms.map((n,i)=>`<p class="sc"><span>${esc(n)}</span><b>${p.pts[i]}</b></p>`).join('')}</div><button class="go" value="">Continuer</button><button class="sec" value="fin">Finir maintenant</button><button class="sec" value="home">Accueil, garder la partie</button>`);
+  async menu(p){const r=await demander(`<h2>Scores</h2>${scores(p)}<button class="go" value="">Continuer</button><button class="sec" value="fin">Finir maintenant</button><button class="sec" value="home">Accueil, garder la partie</button>`);
     if(r==='fin'){p.fini=true;fete=true;save();aller('resultats')}if(r==='home')aller('accueil');else if(!p.fini)rendre()}
 };
 app.addEventListener('click',async e=>{
