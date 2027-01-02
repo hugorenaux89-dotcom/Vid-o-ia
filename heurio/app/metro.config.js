@@ -5,8 +5,8 @@ if (process.env.HEURIO_ESSAI) {
   const suite = config.resolver.resolveRequest;
   config.resolver.resolveRequest = (ctx, nom, plateforme) => {
     if (nom.endsWith('/browserHistoryAdapter')) return { type: 'sourceFile', filePath: `${__dirname}/essai/historique.js` };
-    const cible = nom === './useLinking' && ctx.originModulePath.includes('expo-router') ? './useLinking.native' : nom;
-    return (suite ?? ctx.resolveRequest)(ctx, cible, plateforme);
+    if (nom === './useLinking' && ctx.originModulePath.includes('expo-router')) return { type: 'sourceFile', filePath: `${__dirname}/essai/liens.js` };
+    return (suite ?? ctx.resolveRequest)(ctx, nom, plateforme);
   };
 }
 module.exports = config;

@@ -30,7 +30,8 @@ export function createBrowserHistoryAdapter() {
     },
     listen(suite) {
       const retour = () => {
-        if (!attendus) suite({ id: history.state?.id ?? null, path: history.state?.path ?? '/' });
+        // Une entrée sans identifiant ne vient pas de l'app : on l'ignore.
+        if (!attendus && history.state?.id) suite({ id: history.state.id, path: history.state.path });
       };
       addEventListener('popstate', retour);
       return () => removeEventListener('popstate', retour);
