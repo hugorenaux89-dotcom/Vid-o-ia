@@ -268,9 +268,9 @@ v|Qui met le plus de temps à répondre aux messages ?
 v|Qui ment le mieux ?
 u|Chacun raconte sa pire honte. Le groupe choisit la plus gênante.
 u|Dites chacun une anecdote, vraie ou fausse. Le meilleur menteur gagne.`),
-hard: lignes(`q3|Combien de vraies histoires d'amour as-tu eues ? Le chiffre exact.
-q3|Qui a brisé le plus de cœurs : toi ou {b} ?
-q3|Parmi tes ex, combien en regrettes-tu ?
+hard: lignes(`q3|Combien de partenaires as-tu eus dans ta vie ? Le chiffre exact.
+q3|Ton nombre de conquêtes est-il plus haut ou plus bas que celui de {b}, à ton avis ?
+q3|Sur toutes tes conquêtes, combien en regrettes-tu ?
 q1|À quand remonte ton dernier baiser ?
 q|Quel est le baiser que tu n'oublieras jamais ?
 q|Plutôt faire le premier pas ou attendre qu'on vienne vers toi ?
@@ -302,7 +302,7 @@ q3|Si {b} voulait t'embrasser maintenant, tu répondrais quoi ?
 q3|As-tu déjà eu un crush sur le ou la partenaire d'un ami ?
 q|Combien de temps dure ton histoire la plus courte ?
 q|Dans quel endroit insolite as-tu déjà embrassé quelqu'un ?
-q|As-tu déjà menti sur ton nombre d'ex ?
+q|As-tu déjà menti sur ton nombre de partenaires ? Dans quel sens ?
 k3|Sens le pied de {b} et donne une note sur 10, avec un commentaire.
 k|Laisse {b} te murmurer ce qu'il ou elle pense vraiment de ton charme.
 k3|Approche tes lèvres de celles de {b} et arrête-toi à 1 centimètre, pendant 10 secondes.
@@ -341,8 +341,8 @@ j|Je n'ai jamais embrassé quelqu'un dès le premier soir.
 j3|Je n'ai jamais trompé quelqu'un.
 j|Je n'ai jamais eu de rendez-vous secret.
 j|Je n'ai jamais embrassé un ex après la rupture.
-v|Qui a brisé le plus de cœurs ?
-v|Qui a la liste d'ex la plus surprenante ?
+v3|Qui a le plus gros tableau de chasse ?
+v|Qui a le nombre de conquêtes le plus surprenant ?
 v3|Quel regard fait le plus de dégâts ici ?
 v3|Qui serait capable de voler le crush d'un ami ?
 v|Qui embrasse le mieux, à votre avis ?
@@ -405,7 +405,7 @@ q3|Quel est le baiser de {b} que tu n'oublieras jamais ?
 q|Dans quel endroit aimerais-tu embrasser {b} ?
 q|À quel moment de la journée {b} te manque le plus ?
 q3|Quel rêve à deux n'as-tu jamais avoué à {b} ?
-q|Connais-tu le nombre d'ex de {b} ? Et {b}, le tien ?
+q3|Connais-tu le nombre de partenaires de {b} ? Et {b}, le tien ?
 q|Quel look de {b} te fait craquer ?
 q3|Qu'aimerais-tu vivre avec {b}, sans oser le dire ?
 q|Quel geste de {b} te fait craquer tout de suite ?
