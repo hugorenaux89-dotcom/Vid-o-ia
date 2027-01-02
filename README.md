@@ -10,6 +10,6 @@ Pour essayer : `python3 -m http.server`, puis ouvrir http://localhost:8000.
 
 ## Gratuit et premium
 
-Les réglages sont en haut du script de `index.html` : `PRIX`, `GRATUITS`, `ESSAI_TOURS`, `ESSAI_CARTES`, `PERSO_MAX`.
+Les réglages sont en haut du script de `index.html` : `PRIX` et `GRATUITES` (nombre de questions gratuites, 50).
 
 `TEST = true` débloque le premium sans paiement. Avant de publier : brancher Google Play Billing dans `payer()` (avec la restauration d'achat), puis passer `TEST` à `false`.
