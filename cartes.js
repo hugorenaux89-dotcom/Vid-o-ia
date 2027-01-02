@@ -177,6 +177,16 @@ u|Dansez 20 secondes. Le groupe choisit.
 u|Chacun raconte une blague. Le groupe choisit la meilleure.
 u|Parlez sans dire « oui » ni « non ». Le premier qui craque a perdu.`),
 dossiers: lignes(`q|Combien d'ex as-tu, vraiment ?
+q|Qui ici as-tu trouvé attirant dès la première rencontre ?
+q|As-tu déjà dragué quelqu'un de déjà pris, en le sachant ?
+q|Quel ou quelle ex de {b} as-tu trouvé à ton goût ?
+q|À qui as-tu envoyé un message ce soir en cachette ?
+q|As-tu déjà recontacté un ou une ex par ennui ?
+q|Quel joueur ferait le pire beau-frère ou la pire belle-sœur ?
+d|Dis à qui tu écrirais à 3 h du matin, là, sans réfléchir.
+d|Donne un indice sur ton crush actuel. Le groupe a droit à un essai.
+j|Je n'ai jamais souri à quelqu'un juste pour énerver une autre personne.
+v|Qui est le plus susceptible de tomber amoureux ce soir ?
 q|Combien de personnes as-tu embrassées dans ta vie ?
 q|Qui ici aurait pu te plaire dans une autre vie ?
 q|As-tu déjà été en couple avec deux personnes en même temps ?
@@ -269,6 +279,36 @@ v|Qui ment le mieux ?
 u|Chacun raconte sa pire honte. Le groupe choisit la plus gênante.
 u|Dites chacun une anecdote, vraie ou fausse. Le meilleur menteur gagne.`),
 hard: lignes(`q3|Combien de partenaires as-tu eus dans ta vie ? Le chiffre exact.
+q3|Si tu devais embrasser une seule personne ici, qui ? Pas de joker.
+q3|Qui ici a déjà occupé tes pensées avant de dormir ?
+q3|As-tu déjà menti à ton couple sur la personne avec qui tu passais la soirée ?
+q3|Quel joueur aurait pu briser ton dernier couple ?
+q3|Avec qui ici serais-tu en danger après minuit ?
+q3|As-tu déjà embrassé quelqu'un sans connaître son prénom ?
+q3|Combien de personnes vois-tu en même temps, en ce moment ? Sois franc ou franche.
+q3|Quelle est ta plus grosse trahison en amour ?
+q3|Quel message as-tu effacé pour que ton couple ne le voie pas ?
+q3|As-tu déjà été la personne cachée dans l'histoire de quelqu'un ?
+q3|Qui regrettes-tu de ne pas avoir embrassé ?
+q3|Quel ou quelle ex pourrait encore te faire craquer en un message ?
+q|As-tu déjà plu à l'ami ou l'amie de ton ou ta partenaire ?
+q|Quelle est la chose la plus folle que tu as faite pour revoir quelqu'un ?
+q|As-tu déjà embrassé quelqu'un pour gagner un pari ?
+q|Quel regard ici as-tu déjà évité, et pourquoi ?
+q3|{b} te propose un rendez-vous ce soir, personne ne le saura. Tu réponds quoi ?
+q3|Note le charme de {b} sur 10, puis défends ta note.
+k3|Embrasse {b} dans le cou, puis dis-lui un secret à l'oreille.
+k3|Prends le visage de {b} dans tes mains et fais-lui croire que tu vas l'embrasser.
+k3|Laisse {b} t'embrasser où il ou elle veut sur le visage.
+k3|Danse derrière {b}, les mains sur ses épaules, pendant 20 secondes.
+k|Tiens les deux mains de {b} et avoue-lui ce qui te plaît chez cette personne.
+k|Remets une mèche de cheveux de {b} derrière son oreille, comme dans un film.
+d3|Désigne le joueur avec qui tu passerais une soirée secrète.
+d3|Montre du doigt la personne qui te fait le plus rougir, sans parler.
+v3|Qui a déjà embrassé quelqu'un dont il ou elle ne parlera jamais ?
+v3|Entre quels joueurs y a-t-il de la tension ? Montrez l'un des deux.
+j3|Je n'ai jamais embrassé quelqu'un de déjà en couple.
+j3|Je n'ai jamais effacé une conversation avant de rentrer chez moi.
 q3|Ton nombre de conquêtes est-il plus haut ou plus bas que celui de {b}, à ton avis ?
 q3|Sur toutes tes conquêtes, combien en regrettes-tu ?
 q1|À quand remonte ton dernier baiser ?
@@ -400,6 +440,26 @@ v|Qui drague sans s'en rendre compte ?
 u|Chacun sort sa meilleure phrase de drague. Le groupe choisit.
 u|Rapprochez vos visages, lentement. Le premier qui recule a perdu.`),
 couple: lignes(`q3|Quelle attention aimerais-tu recevoir de {b} plus souvent ?
+q3|Quand as-tu été jaloux ou jalouse sans le dire à {b} ?
+q3|Quel baiser de {b} voudrais-tu revivre ce soir ?
+q3|As-tu déjà failli tout arrêter avec {b} ? Pourquoi es-tu resté ou restée ?
+q3|Lequel de tes ex {b} devrait-il ou devrait-elle craindre le plus ?
+q3|Que ferait {b} s'il ou elle voulait te faire craquer en dix secondes ?
+q3|As-tu déjà menti à {b} pour éviter une dispute ? Sur quoi ?
+q3|Quel ami ou quelle amie de {b} t'aurait plu dans une autre vie ?
+q3|À quel moment as-tu failli embrasser {b} avant votre premier baiser ?
+q|Quel regard de {b} te fait perdre tes mots ?
+q|Quelle est la chose la plus folle que tu ferais pour reconquérir {b} ?
+q|Qui a le plus dragué l'autre au début ? Donne une preuve.
+q|Quel est le détail physique de {b} que tu regardes toujours en premier ?
+k3|Embrasse {b} pendant 10 secondes, sans ouvrir les yeux.
+k3|Approche-toi de {b} comme pour un baiser, puis recule. {b} a le droit de se venger.
+k3|Danse collé à {b} pendant 30 secondes, front contre front.
+k3|Chuchote à {b} une chose que tu n'as jamais dite à personne.
+d3|Dis à {b} les trois moments où il ou elle t'a le plus fait craquer.
+d3|Rejoue votre premier baiser avec {b}, avec tous les détails.
+j3|Je n'ai jamais caché un message reçu d'un ou une ex.
+u|Regardez-vous, bouches à 2 centimètres. Le premier qui embrasse l'autre a perdu.
 q|Quel est ton endroit préféré à embrasser sur {b} ?
 q3|Quel est le baiser de {b} que tu n'oublieras jamais ?
 q|Dans quel endroit aimerais-tu embrasser {b} ?

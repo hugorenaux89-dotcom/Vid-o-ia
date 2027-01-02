@@ -2,12 +2,12 @@
 
 ## Textes de la fiche
 - **Titre** (30 max) : Action ou Vérité : Sans Pitié
-- **Description courte** (80 max) : Le jeu de soirée entre adultes : une roue, 500 cartes et zéro pitié.
+- **Description courte** (80 max) : Le jeu de soirée entre adultes : une roue, 560 cartes et zéro pitié.
 - **Description longue** :
 
 Pose ton téléphone sur la table, entre les prénoms et tourne la roue. Elle désigne un joueur : action ou vérité ?
 
-• 500 cartes : vérités, défis, votes, duels et règles surprises
+• 560 cartes : vérités, défis, votes, duels et règles surprises
 • 6 niveaux, de Chill à Chaos
 • De 2 à 12 joueurs sur un seul téléphone
 • Points, gages, chrono et podium de fin de partie
